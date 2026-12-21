@@ -217,30 +217,30 @@
 const API = "https://astro-rapor.onrender.com";
 
 const REPORTS = {
-  natal:        { name: "Haritanı Tanı Raporu",       price: 750 },
-  cocuk:        { name: "Çocuğunu Tanı Raporu",        price: 750 },
-  solar_return: { name: "Solar Return Raporu",        price: 400 },
-  lunar_return: { name: "Lunar Return Raporu",        price: 300 },
-  sinastri:     { name: "Sinastri Raporu",            price: 750 },
-  matrix:       { name: "Kader Matrisi Raporu",       price: 600 },
-  matrix_uyum:  { name: "Kader Matrisi Uyum Raporu",  price: 750 },
-  transit:      { name: "Transit Raporu",             price: 450 },
-  horary:       { name: "Soru Astrolojisi (Horary) Raporu", price: 675 },
-  astrokartografi: { name: "Astrokartografi — Dünyada Senin Yerin", price: 900 },
-  secim:        { name: "Seçim Astrolojisi — En Uygun Tarih", price: 900 },
-  iliski_haritasi: { name: "İlişki Haritası (Kompozit + Davison)", price: 750 },
-  kariyer:      { name: "Kariyer ve Meslek Haritası", price: 675 },
-  ask:          { name: "Aşk Haritası", price: 675 },
-  vedik:        { name: "Vedik Doğum Haritası", price: 675 },
-  progresyon:   { name: "Progresyon — Ruhsal Olgunlaşma Haritası", price: 600 },
-  karmik:       { name: "Karmik Harita", price: 600 },
-  numeroloji:   { name: "Kişisel Numeroloji Raporu", price: 525 },
-  pusula_is:     { name: "İş Pusulası — Yapılacak İş ve Adım Adım Planı", price: 3000 },
-  pusula_ask:    { name: "Aşk Pusulası — İlişki Yol Planı", price: 3000 },
-  pusula_para:   { name: "Para Pusulası — Kazanç ve Birikim Planı", price: 3000 },
-  pusula_beceri: { name: "Yetenek Pusulası — Beceri ve Öğrenme Planı", price: 3000 },
-  pusula_yasam:  { name: "Yaşam Pusulası — Günlük Düzen ve Yaşam Alanı Planı", price: 3000 },
-  pusula_butun:  { name: "Altın Pusula — Hayatının Bütün Yol Planı", price: 10000 }
+  natal:        { name: "Haritanı Tanı Raporu",       price: 400 },
+  cocuk:        { name: "Çocuğunu Tanı Raporu",        price: 400 },
+  solar_return: { name: "Solar Return Raporu",        price: 200 },
+  lunar_return: { name: "Lunar Return Raporu",        price: 120 },
+  sinastri:     { name: "Sinastri Raporu",            price: 400 },
+  matrix:       { name: "Kader Matrisi Raporu",       price: 300 },
+  matrix_uyum:  { name: "Kader Matrisi Uyum Raporu",  price: 400 },
+  transit:      { name: "Transit Raporu",             price: 250 },
+  horary:       { name: "Soru Astrolojisi (Horary) Raporu", price: 350 },
+  astrokartografi: { name: "Astrokartografi — Dünyada Senin Yerin", price: 450 },
+  secim:        { name: "Seçim Astrolojisi — En Uygun Tarih", price: 450 },
+  iliski_haritasi: { name: "İlişki Haritası (Kompozit + Davison)", price: 400 },
+  kariyer:      { name: "Kariyer ve Meslek Haritası", price: 350 },
+  ask:          { name: "Aşk Haritası", price: 350 },
+  vedik:        { name: "Vedik Doğum Haritası", price: 350 },
+  progresyon:   { name: "Progresyon — Ruhsal Olgunlaşma Haritası", price: 300 },
+  karmik:       { name: "Karmik Harita", price: 300 },
+  numeroloji:   { name: "Kişisel Numeroloji Raporu", price: 250 },
+  pusula_is:     { name: "İş Pusulası — Yapılacak İş ve Adım Adım Planı", price: 590 },
+  pusula_ask:    { name: "Aşk Pusulası — İlişki Yol Planı", price: 590 },
+  pusula_para:   { name: "Para Pusulası — Kazanç ve Birikim Planı", price: 590 },
+  pusula_beceri: { name: "Yetenek Pusulası — Beceri ve Öğrenme Planı", price: 590 },
+  pusula_yasam:  { name: "Yaşam Pusulası — Günlük Düzen ve Yaşam Alanı Planı", price: 590 },
+  pusula_butun:  { name: "Altın Pusula — Hayatının Bütün Yol Planı", price: 1490 }
 };
 // ✦ Yeni raporların form ayarları: saat zorunlu mu, ilişki/cinsiyet sorulur mu, özel kutu
 const YENI = {
@@ -302,7 +302,7 @@ if (Y && Y.pusula && window.AY_PUSULA) {
   const A = window.AY_PUSULA, U = A.bul(Y.pusula);
   if (A.tanitimda()) document.getElementById("price").innerHTML = "&#8378;" + A.bin(U.tanitim) + " <s style='font-size:20px;color:var(--muted)'>&#8378;" + A.bin(U.liste) + "</s>" +
     "<div style='font-size:13px;color:var(--gold);margin-top:6px'>Tanıtım fiyatı" + (A.bitis ? " · " + A.bitisYazi() + "'a kadar" : " · ilk ay") + " — sonrasında &#8378;" + A.bin(U.liste) + "</div>";
-  else fiyatYaz(U.liste);
+  else fiyatYaz(A.bin(U.liste));
 }
 
 // ✦ SESLİ seçenek — sunucu bu rapor için açıksa göster; kapalıysa form hiç değişmez
