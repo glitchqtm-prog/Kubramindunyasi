@@ -1,0 +1,80 @@
+/* Astro Yuvam — Aydınlık tema.
+ * Yalnızca ziyaretçi menüden aydınlık temayı seçtiyse yüklenir (sayfa başındaki küçük betik
+ * <html data-tema="acik"> koyar ve bu dosyayı ekler). Karanlık tema hiçbir şekilde etkilenmez.
+ * Renkler: krem zemin, koyu lacivert yazı, koyulaştırılmış altın (krem üstünde okunaklı). */
+
+html[data-tema="acik"]{
+  color-scheme:light;
+  /* ortak sayfa değişkenleri */
+  --bg:#f6f0e4;--bg-1:#f6f0e4;--bg-2:#f2ebdc;--bg2:#efe6d4;--bg3:#eadfca;--bg-elevated:#fffbf3;
+  --panel:#fffbf3;--panel-2:#f7efde;--card:#fffbf3;--field:#fffdf8;--field-2:#f7efde;
+  --ink:#1d1a33;--cream:#1d1a33;--text:#2e2a45;--muted:#57516b;--muted-2:rgba(29,26,51,.55);--mut:#57516b;
+  --gold:#8a6522;--gold-soft:#74541b;--gold2:#74541b;
+  --line:#e2d4b6;--line-2:rgba(138,101,34,.4);--hair:rgba(29,26,51,.12);--panel-line:rgba(138,101,34,.25);
+  --violet:#5847c9;--violet-soft:#6f62d6;--rose:#b02f5c;--mor:#6a52b8;--error:#b4472a;--ok:#2f7a3d;
+  /* sayfa ailelerine özel ön ekler */
+  --ay-gold:#8a6522;--ay-panel:#fffbf3;--ay-line:#e2d4b6;--ay-ink:#1d1a33;--ay-muted:#57516b;--ay-violet:#5847c9;
+  --dh-gold:#8a6522;--dh-gold-soft:#74541b;--dh-panel:#fffbf3;--dh-panel-2:#f7efde;--dh-line:#e2d4b6;--dh-ink:#1d1a33;--dh-muted:#57516b;--dh-violet:#5847c9;
+  --as-gold:#8a6522;--as-gold-soft:#74541b;--as-panel:#fffbf3;--as-panel-2:#f7efde;--as-line:#e2d4b6;--as-ink:#1d1a33;--as-muted:#57516b;--as-violet:#5847c9;
+  background:#f6f0e4;
+}
+html[data-tema="acik"] body{background:#f6f0e4;color:#1d1a33}
+html[data-tema="acik"] ::selection{background:rgba(138,101,34,.22);color:#1d1a33}
+
+/* Karanlık kalan bölümler: açılış filmi ve kapanış videosu gece için çekildi.
+   İçlerindeki yazılar karanlık temadaki renklerine döner. */
+html[data-tema="acik"] .hero,html[data-tema="acik"] .kp{
+  --ink:#f0e6d2;--cream:#f0e6d2;--mut:#aaa5ba;--muted:#a39db6;--gold:#d9b96a;--gold2:#e7cf95;--gold-soft:#e7cf95;
+  --line:rgba(217,185,106,.2);--hair:rgba(240,230,210,.1);color:#f0e6d2;
+}
+
+/* ---- Ortak menü ---- */
+html[data-tema="acik"] #astro-menu{background:rgba(246,240,228,.94)}
+html[data-tema="acik"] .am-brand{color:#8a6522}
+html[data-tema="acik"] .am-links>a,html[data-tema="acik"] .am-drop-btn{color:#1d1a33}
+html[data-tema="acik"] .am-links>a:hover,html[data-tema="acik"] .am-drop-btn:hover,html[data-tema="acik"] .am-drop-btn[aria-expanded="true"]{color:#74541b}
+html[data-tema="acik"] .am-links{border-color:rgba(29,26,51,.12)}
+html[data-tema="acik"] .am-drop-menu,html[data-tema="acik"] #astro-menu .am-drop-menu{background:#fffbf3;border-color:#e2d4b6;box-shadow:0 18px 40px rgba(60,45,20,.18)}
+html[data-tema="acik"] .am-cat + .am-cat{border-color:#ece2cc}
+html[data-tema="acik"] .am-cat-btn{color:#8a6522}
+html[data-tema="acik"] .am-cat-btn:hover,html[data-tema="acik"] .am-cat.open>.am-cat-btn{color:#74541b;background:rgba(138,101,34,.06)}
+html[data-tema="acik"] .am-drop-menu a{color:#1d1a33}
+html[data-tema="acik"] .am-drop-menu a:hover,html[data-tema="acik"] #astro-menu .am-drop-menu a:hover{background:rgba(138,101,34,.08);color:#74541b}
+html[data-tema="acik"] .am-drop-menu a[aria-current="page"]{color:#74541b;background:rgba(138,101,34,.08)}
+html[data-tema="acik"] .am-sub{color:#6b6580}
+html[data-tema="acik"] .am-cta,html[data-tema="acik"] #astro-menu .am-cta{color:#74541b;border-color:rgba(138,101,34,.55)}
+html[data-tema="acik"] .am-cta:hover,html[data-tema="acik"] #astro-menu .am-cta:hover{background:#8a6522;color:#fffbf3}
+html[data-tema="acik"] .am-tema{color:#1d1a33;border-color:rgba(29,26,51,.2)}
+
+/* ---- Çerez bandı ---- */
+html[data-tema="acik"] #ay-cerez,html[data-tema="acik"] body #ay-cerez{background:rgba(255,251,243,.98);border-color:#e2d4b6;box-shadow:0 10px 30px rgba(60,45,20,.16)}
+html[data-tema="acik"] .ay-cerez-tx,html[data-tema="acik"] body #ay-cerez .ay-cerez-tx{color:#2e2a45}
+html[data-tema="acik"] .ay-cerez-tx a{color:#74541b}
+
+/* ---- Asterna ---- */
+html[data-tema="acik"] body #asterna-panel{background:#fffbf3;border-color:rgba(138,101,34,.3);box-shadow:0 20px 50px rgba(60,45,20,.22);color:#1d1a33}
+html[data-tema="acik"] body #asterna-panel .ast-akis{background:#f7efde}
+html[data-tema="acik"] body #asterna-panel .ast-msg.bot{background:#fff;color:#1d1a33;border-color:#e2d4b6}
+html[data-tema="acik"] body #asterna-panel .ast-alt{background:#f2ebdc}
+html[data-tema="acik"] body #asterna-panel .ast-cip{color:#2e2a45;border-color:#e2d4b6}
+html[data-tema="acik"] body #asterna-panel .ast-giris textarea{background:#fff;color:#1d1a33;border-color:#e2d4b6}
+html[data-tema="acik"] body #asterna-panel .ast-feragat{color:#6b6580}
+html[data-tema="acik"] body #asterna-panel .ast-rapor-oge{background:rgba(29,26,51,.04)}
+
+/* ---- Alt bilgi ---- */
+html[data-tema="acik"] .ft{background:#efe6d4;color:#2e2a45}
+html[data-tema="acik"] .ft-b{color:#8a6522}
+html[data-tema="acik"] .ft li a,html[data-tema="acik"] .ft-s{color:#2e2a45}
+
+/* ---- Ana sayfa ---- */
+html[data-tema="acik"] .tab[aria-selected=true]{color:#17120a}
+html[data-tema="acik"] .kat-t span{color:#f0e6d2}
+html[data-tema="acik"] .kat-t b{color:#f0e6d2}
+html[data-tema="acik"] .rk{background:linear-gradient(180deg,#fffdf8,#f7efde);border-color:#e2d4b6}
+html[data-tema="acik"] .rk p{color:#3d3854}
+html[data-tema="acik"] .mt{background:#fffbf3;border-color:#e2d4b6}
+html[data-tema="acik"] .mt select{background:#fff;color:#1d1a33;border-color:#c9b48a}
+html[data-tema="acik"] .mt-k span,html[data-tema="acik"] .mt-c p{color:#3d3854}
+html[data-tema="acik"] .mt-e{color:#b4472a}
+html[data-tema="acik"] .kt a,html[data-tema="acik"] .uv-liste li,html[data-tema="acik"] .faq .ans{color:#3d3854}
+html[data-tema="acik"] .b2:not(.hero .b2):not(.kp .b2){color:#1d1a33;border-color:rgba(29,26,51,.3);background:transparent}
