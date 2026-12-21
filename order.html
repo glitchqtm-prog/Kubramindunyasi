@@ -295,14 +295,14 @@ const type = new URLSearchParams(location.search).get("type") || "natal";
 const info = REPORTS[type] || REPORTS.natal;
 const Y = YENI[type] || null;
 document.getElementById("reportName").textContent = info.name;
-const fiyatYaz = f => { document.getElementById("price").innerHTML = "&#8378;" + f + " <span style='font-size:16px;color:var(--muted)'>tek seferlik</span>"; };
+const fiyatYaz = f => { document.getElementById("price").innerHTML = "&#8378;" + String(f).replace(/\B(?=(\d{3})+(?!\d))/g, ".") + " <span style='font-size:16px;color:var(--muted)'>tek seferlik</span>"; };
 fiyatYaz(info.price);
 // ✦ PUSULA: tanıtım dönemi fiyatı (pusula-ayar.js). Shopier'deki fiyat esastır; burada aynısı gösterilir.
 if (Y && Y.pusula && window.AY_PUSULA) {
   const A = window.AY_PUSULA, U = A.bul(Y.pusula);
   if (A.tanitimda()) document.getElementById("price").innerHTML = "&#8378;" + A.bin(U.tanitim) + " <s style='font-size:20px;color:var(--muted)'>&#8378;" + A.bin(U.liste) + "</s>" +
     "<div style='font-size:13px;color:var(--gold);margin-top:6px'>Tanıtım fiyatı" + (A.bitis ? " · " + A.bitisYazi() + "'a kadar" : " · ilk ay") + " — sonrasında &#8378;" + A.bin(U.liste) + "</div>";
-  else fiyatYaz(A.bin(U.liste));
+  else fiyatYaz(U.liste);
 }
 
 // ✦ SESLİ seçenek — sunucu bu rapor için açıksa göster; kapalıysa form hiç değişmez
