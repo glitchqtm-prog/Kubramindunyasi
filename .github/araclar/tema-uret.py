@@ -246,13 +246,15 @@ def sayfa_css(src):
 def anahtar(yol):
     p = yol[:-5] if yol.endswith(".html") else yol
     s = p.split("/")
-    return s[0] + "__x" if len(s) > 1 else s[0]
+    q = ""
+    if s[0] == "en": s = s[1:]; q = "en__"
+    return q + (s[0] + "__x" if len(s) > 1 else s[0])
 
 def main():
     os.makedirs(OUT, exist_ok=True)
     gruplar = {}
     for yol in sorted(glob.glob("**/*.html", root_dir=ROOT, recursive=True)):
-        if yol.startswith((".github", "tema/")) or yol in ATLA_SAYFA: continue
+        if yol.startswith((".github", "tema/")) or yol in ATLA_SAYFA or re.sub(r"^en/", "", yol) == "index.html": continue
         src = open(os.path.join(ROOT, yol), encoding="utf-8").read()
         if "ay-tema-css" not in src: continue
         gruplar.setdefault(anahtar(yol), []).extend(sayfa_css(src))
