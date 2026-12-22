@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>(function(){var d=document.documentElement,h=location.hostname.slice(-11)==="githack.com"?location.pathname.split("/").slice(0,4).join("/")+"/":"/",p=location.pathname.slice(h.length).replace(/\.html$/,"").split("/"),q=p[0]==="en"?(p.shift(),"en__"):"",k=q+(p.length>1?p[0]+"__x":(p[0]||"index")),u=[h+"/tema-acik.css"].concat(/index$/.test(k)?[]:[h+"tema/"+k+".css"]);function y(){if(!document.getElementById("ay-tema-css"))u.forEach(function(f,i){var l=document.createElement("link");if(!i)l.id="ay-tema-css";l.rel="stylesheet";l.href=f;document.head.appendChild(l)})}try{if(localStorage.getItem("ay-tema")==="acik"){d.setAttribute("data-tema","acik");document.write(u.map(function(f,i){return'<link '+(i?"":'id="ay-tema-css" ')+'rel="stylesheet" href="'+f+'">'}).join(""))}}catch(e){}document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".am-tema");if(!b)return;var a=d.getAttribute("data-tema")!=="acik";if(a){y();d.setAttribute("data-tema","acik")}else d.removeAttribute("data-tema");try{localStorage.setItem("ay-tema",a?"acik":"koyu")}catch(x){}})})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Cosmic Panel | Astro Yuvam</title>
+<meta name="description" content="Astro Yuvam’s members-only Cosmic Panel: the house the Moon is in today, your personal day number, aspects to your chart and a 30-day personal sky calendar.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon-32x32.png" sizes="32x32">
+<link rel="icon" href="/favicon-16x16.png" sizes="16x16">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root{--bg-1:#03050b;--bg-2:#04060d;--panel:#0b1020;--panel-2:#0e1630;--gold:#d9b96a;--gold-soft:#e7cf95;--cream:#f0e6d2;--muted:#a39db6;--line:#1f2942;--mor:#a99cf0;--yesil:#8fd8b0;--pembe:#e98ea2}
+  *{box-sizing:border-box}html,body{margin:0}html{background:#03050b}
+  body{background:radial-gradient(ellipse at 50% -10%,#0e1630 0%,var(--bg-2) 55%,var(--bg-1) 100%) fixed;color:var(--cream);font-family:'Segoe UI',system-ui,-apple-system,sans-serif;min-height:100vh;-webkit-font-smoothing:antialiased;line-height:1.55}
+  a{color:var(--gold-soft);text-decoration:none}
+  .wrap{max-width:1040px;margin:0 auto;padding:10px 18px 70px}
+  .sym{font-family:'Segoe UI Symbol','Noto Sans Symbols 2','DejaVu Sans',sans-serif}
+  .serif{font-family:Georgia,'Times New Roman',serif}
+  .gizli{display:none!important}
+  /* üst karşılama */
+  .ust{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;margin:18px 0 18px}
+  .ust .k{font-size:11.5px;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
+  .ust h1{font-family:Georgia,serif;font-weight:600;font-size:32px;margin:4px 0 2px;line-height:1.15}
+  .ust .t{color:var(--muted);font-size:14px}
+  .seri{display:flex;align-items:center;gap:10px;background:rgba(217,185,106,.08);border:1px solid rgba(217,185,106,.3);border-radius:14px;padding:9px 14px}
+  .seri b{font-family:Georgia,serif;font-size:24px;color:var(--gold-soft);line-height:1}
+  .seri span{font-size:12px;color:var(--muted);line-height:1.3}
+  /* kartlar */
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:860px){.grid3{grid-template-columns:1fr}}
+  .kart{background:linear-gradient(180deg,rgba(14,22,48,.72),rgba(11,16,32,.72));border:1px solid var(--line);border-radius:20px;padding:18px 18px 16px;position:relative;overflow:hidden}
+  .kart h2{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin:0 0 10px;font-weight:600}
+  .kart .buyuk{font-family:Georgia,serif;font-size:26px;line-height:1.2;margin:0}
+  .kart p{font-size:14.5px;color:#e9e1f2;margin:8px 0 0}
+  .kart .kucuk{font-size:12.5px;color:var(--muted)}
+  .ay-kart{display:grid;grid-template-columns:86px 1fr;gap:14px;align-items:center}
+  .ay-kart svg{width:86px;height:86px}
+  .ev-rozet{display:inline-block;font-size:12px;color:#2a1e08;background:linear-gradient(180deg,var(--gold-soft),var(--gold));border-radius:10px;padding:2px 9px;margin-top:6px;font-weight:600}
+  .sayi{display:flex;align-items:center;gap:14px}
+  .sayi .n{font-family:Georgia,serif;font-size:58px;line-height:1;color:var(--gold-soft);min-width:56px;text-align:center;text-shadow:0 0 30px rgba(217,185,106,.35)}
+  .sayi .alt{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+  .sayi .alt span{font-size:12px;color:var(--cream);border:1px solid var(--line);border-radius:10px;padding:2px 8px;background:rgba(4,6,13,.5)}
+  .btn{display:inline-block;border:none;cursor:pointer;background:linear-gradient(180deg,var(--gold-soft),var(--gold));color:#2a1e08;font:600 14px 'Segoe UI',system-ui,sans-serif;padding:10px 16px;border-radius:22px;text-align:center}
+  .btn.ghost{background:transparent;color:var(--gold-soft);border:1px solid rgba(217,185,106,.45)}
+  .btn:hover{filter:brightness(1.06)}
+  .yorum-kart{display:flex;flex-direction:column;justify-content:space-between;background:radial-gradient(ellipse at 90% 0%,rgba(108,148,240,.22),transparent 60%),linear-gradient(180deg,rgba(14,22,48,.8),rgba(11,16,32,.8))}
+  .yorum-kart .btn{margin-top:14px;align-self:flex-start}
+  /* bölümler */
+  .bolum{margin-top:26px}
+  .bolum-b{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+  .bolum-b h2{font-family:Georgia,serif;font-weight:600;font-size:22px;color:var(--gold-soft);margin:0}
+  .bolum-b span{font-size:13px;color:var(--muted)}
+  .acilar{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:760px){.acilar{grid-template-columns:1fr}}
+  .aci{background:rgba(11,16,32,.7);border:1px solid var(--line);border-radius:16px;padding:14px 16px;border-left:3px solid var(--mor)}
+  .aci.uyum{border-left-color:var(--yesil)}.aci.zor{border-left-color:var(--pembe)}.aci.kav{border-left-color:var(--gold)}
+  .aci .ab{display:flex;align-items:center;gap:8px;font-weight:600;font-size:14.5px}
+  .aci .ab .sym{color:var(--gold-soft);font-size:17px}
+  .aci .ab em{font-style:normal;font-size:11.5px;color:var(--muted);font-weight:400;margin-left:auto;white-space:nowrap}
+  .aci p{margin:6px 0 0;font-size:14px;color:#e9e1f2}
+  .aci .ip{margin-top:6px;font-size:13px;color:var(--gold-soft)}
+  .bos{color:var(--muted);font-size:14px;background:rgba(11,16,32,.5);border:1px dashed var(--line);border-radius:14px;padding:16px}
+  /* çark */
+  .cark-kutu{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:18px;align-items:center}
+  @media(max-width:820px){.cark-kutu{grid-template-columns:1fr}}
+  .cark-kutu svg{width:100%;max-width:470px;height:auto;display:block;margin:0 auto}
+  .cark-kutu svg text{font-family:'Segoe UI Symbol','Noto Sans Symbols 2','DejaVu Sans',sans-serif;text-anchor:middle;dominant-baseline:central}
+  .ucbuyuk{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+  .ucbuyuk div{background:rgba(4,6,13,.55);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+  .ucbuyuk b{display:block;font-family:Georgia,serif;font-size:17px}
+  .ucbuyuk span{font-size:11.5px;color:var(--muted)}
+  .tablo{width:100%;border-collapse:collapse;font-size:13px}
+  .tablo td,.tablo th{border-bottom:1px solid var(--line);padding:6px 6px;text-align:left}
+  .tablo th{color:var(--gold-soft);font-weight:600;font-size:12px}
+  .lejant{display:flex;gap:14px;justify-content:center;font-size:12px;color:var(--muted);margin-top:8px}
+  .lejant i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+  /* takvim */
+  .zaman{list-style:none;margin:0;padding:0;position:relative}
+  .zaman::before{content:"";position:absolute;left:62px;top:6px;bottom:6px;width:1px;background:var(--line)}
+  .zaman li{display:grid;grid-template-columns:52px 20px 1fr;gap:10px;padding:8px 0;align-items:start}
+  .zaman time{text-align:right;font-size:12.5px;color:var(--gold-soft);line-height:1.2;padding-top:2px}
+  .zaman time small{display:block;color:var(--muted);font-size:11px}
+  .zaman .nk{width:11px;height:11px;border-radius:50%;background:var(--mor);margin:4px auto 0;box-shadow:0 0 0 3px rgba(4,6,13,1)}
+  .zaman .nk.ay{background:#cdd6ff}.zaman .nk.gecis{background:var(--gold)}.zaman .nk.retro{background:var(--pembe)}.zaman .nk.tut{background:#fff1c8;box-shadow:0 0 0 3px #04060d,0 0 10px #f3d27a}.zaman .nk.nk-aci{background:var(--yesil)}
+  .zaman b{display:block;font-size:14.5px}
+  .zaman span{font-size:13.5px;color:#e2d9ee}
+  .filtre{display:flex;gap:6px;flex-wrap:wrap}
+  .filtre button{appearance:none;border:1px solid var(--line);background:var(--panel);color:var(--cream);border-radius:16px;padding:5px 12px;font:12.5px 'Segoe UI',system-ui,sans-serif;cursor:pointer}
+  .filtre button.on{background:linear-gradient(180deg,var(--gold-soft),var(--gold));color:#2a1e08;border-color:var(--gold)}
+  /* bu hafta */
+  .hafta{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+  @media(max-width:760px){.hafta{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;-webkit-overflow-scrolling:touch}.hafta button{flex:0 0 31%;scroll-snap-align:start}}
+  .hafta button{appearance:none;cursor:pointer;text-align:left;background:rgba(11,16,32,.75);border:1px solid var(--line);border-radius:16px;padding:11px 10px 10px;color:var(--cream);font:inherit;position:relative;transition:border-color .15s,transform .15s}
+  .hafta button:hover{border-color:rgba(217,185,106,.6)}
+  .hafta button.on{border-color:var(--gold);background:linear-gradient(180deg,rgba(217,185,106,.16),rgba(11,16,32,.85))}
+  .hafta .hg{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold)}
+  .hafta .ht{font-family:Georgia,serif;font-size:19px;line-height:1.1;margin:2px 0 6px}
+  .hafta .hb{font-size:12.5px;color:#e2d9ee;display:block}
+  .hafta .he{display:block;font-size:12px;color:var(--gold-soft);margin-top:4px;line-height:1.3}
+  .hafta .hn{position:absolute;top:9px;right:10px;font-family:Georgia,serif;font-size:15px;color:var(--muted)}
+  .hafta .hd{position:absolute;bottom:9px;right:10px;width:7px;height:7px;border-radius:50%;background:var(--pembe);box-shadow:0 0 8px var(--pembe)}
+  .enler{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+  .enler span{font-size:13px;background:rgba(217,185,106,.08);border:1px solid rgba(217,185,106,.3);border-radius:20px;padding:5px 12px;color:var(--cream)}
+  .enler b{color:var(--gold-soft);font-weight:600}
+  .gun-detay{margin-top:12px;background:rgba(11,16,32,.7);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:16px;padding:14px 16px}
+  .gun-detay h3{margin:0 0 4px;font-family:Georgia,serif;font-weight:600;font-size:19px;color:var(--gold-soft)}
+  .gun-detay p{margin:6px 0 0;font-size:14.5px;color:#e9e1f2}
+  .gun-detay .olay{margin-top:8px;font-size:13.5px;color:#f3d0da}
+  /* aşk haritam */
+  .ask-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+  @media(max-width:860px){.ask-g{grid-template-columns:1fr 1fr}}
+  @media(max-width:480px){.ask-g{grid-template-columns:1fr}}
+  .ask-k{background:radial-gradient(ellipse at 100% 0%,rgba(233,142,162,.12),transparent 60%),rgba(11,16,32,.75);border:1px solid var(--line);border-radius:16px;padding:14px 15px}
+  .ask-k small{display:block;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold)}
+  .ask-k b{display:block;font-family:Georgia,serif;font-weight:600;font-size:17px;line-height:1.3;margin:5px 0 4px;color:var(--cream)}
+  .ask-k span{display:block;font-size:12px;color:var(--mor)}
+  .ask-oz{margin:0 0 12px;font-size:14px;color:var(--cream);background:rgba(217,185,106,.08);border:1px solid rgba(217,185,106,.3);border-radius:14px;padding:10px 14px}
+  /* kısayollar */
+  .kisayol{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  @media(max-width:760px){.kisayol{grid-template-columns:repeat(2,1fr)}}
+  .kisayol a{background:rgba(11,16,32,.7);border:1px solid var(--line);border-radius:14px;padding:13px 14px;color:var(--cream);font-size:14px;transition:border-color .15s,transform .15s}
+  .kisayol a:hover{border-color:var(--gold);transform:translateY(-2px)}
+  .kisayol small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+  /* durum ekranları */
+  .durum{max-width:620px;margin:40px auto;text-align:center;background:linear-gradient(180deg,rgba(14,22,48,.8),rgba(11,16,32,.8));border:1px solid var(--line);border-radius:22px;padding:30px 24px}
+  .durum h1{font-family:Georgia,serif;font-weight:600;font-size:30px;margin:6px 0 8px;color:var(--gold-soft)}
+  .durum p{color:#e2d9ee;font-size:15px}
+  .durum img{width:120px;height:auto;filter:drop-shadow(0 14px 30px rgba(0,0,0,.6))}
+  .ozellik{display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:left;margin:18px 0}
+  @media(max-width:560px){.ozellik{grid-template-columns:1fr}}
+  .ozellik div{background:rgba(4,6,13,.5);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:13.5px}
+  .ozellik b{display:block;color:var(--gold-soft);font-size:14px}
+  .form{display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:left;margin-top:14px}
+  .form .tam{grid-column:1/-1}
+  .form label{font-size:12.5px;color:var(--muted);display:flex;flex-direction:column;gap:5px}
+  .form input{background:#060912;color:var(--cream);border:1px solid rgba(217,185,106,.45);border-radius:10px;padding:11px 12px;font:15px 'Segoe UI',system-ui,sans-serif;color-scheme:dark}
+  .yukle{color:var(--muted);text-align:center;padding:60px 0}
+  .yukle i{display:inline-block;width:34px;height:34px;border-radius:50%;border:2px solid var(--line);border-top-color:var(--gold);animation:dn 1s linear infinite;margin-bottom:10px}
+  @keyframes dn{to{transform:rotate(360deg)}}
+  .not{font-size:12.5px;color:var(--muted);margin-top:10px}
+  .uyari{background:rgba(229,155,176,.08);border:1px solid rgba(229,155,176,.35);border-radius:12px;padding:10px 14px;font-size:13.5px;color:#f3d0da;margin-bottom:14px}
+  @media (prefers-reduced-motion:reduce){.yukle i{animation:none}}
+  .cark-kutu > div{min-width:0}
+  .tablo-kap{overflow-x:auto}
+  @media(max-width:560px){.aci .ab{flex-wrap:wrap}.aci .ab em{margin-left:0;width:100%}.tablo{font-size:12px}.ust h1{font-size:27px}}
+</style>
+<style id="am-kritik">.am-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:820px;margin:0 auto;padding:18px 20px;font-family:"Segoe UI",system-ui,sans-serif}.am-brand{font-family:Georgia,"Times New Roman",serif;font-size:18px;letter-spacing:2px;color:#d9b96a;font-weight:bold;white-space:nowrap;text-decoration:none}.am-links{display:flex;gap:18px;font-size:14px;align-items:center;white-space:nowrap}.am-links>a{color:#f0e6d2;opacity:.82;text-decoration:none;transition:color .2s,opacity .2s}.am-links>a:hover{opacity:1;color:#e7cf95}.am-dropdown{position:relative;display:inline-block}.am-drop-btn{background:none;border:none;color:#f0e6d2;opacity:.82;font:inherit;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:0;transition:color .2s,opacity .2s}.am-drop-btn:hover,.am-drop-btn[aria-expanded="true"]{opacity:1;color:#e7cf95}.am-caret{font-size:11px;transition:transform .2s}.am-drop-btn[aria-expanded="true"] .am-caret{transform:rotate(180deg)}.am-drop-menu{position:absolute;top:calc(100% + 12px);right:0;min-width:262px;background:#0e1630;border:1px solid #1f2942;border-radius:12px;padding:8px;box-shadow:0 16px 40px rgba(0,0,0,.5);opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .18s,transform .18s,visibility .18s;z-index:60;text-align:left}.am-dropdown.open .am-drop-menu{opacity:1;visibility:visible;transform:translateY(0)}.am-cat + .am-cat{border-top:1px solid #19213a;margin-top:2px}.am-cat-btn{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;background:none;border:none;cursor:pointer;font:inherit;color:#d9b96a;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;opacity:.9;padding:12px 12px;text-align:left;border-radius:8px;transition:background .15s,color .15s,opacity .15s}.am-cat-btn:hover{opacity:1;color:#e7cf95;background:rgba(217,185,106,.06)}.am-cat-caret{font-size:10px;opacity:.75;transition:transform .22s}.am-cat.open>.am-cat-btn{color:#e7cf95;opacity:1}.am-cat.open>.am-cat-btn .am-cat-caret{transform:rotate(180deg)}.am-cat-items{display:grid;grid-template-rows:0fr;transition:grid-template-rows .22s ease}.am-cat.open>.am-cat-items{grid-template-rows:1fr}.am-cat-inner{overflow:hidden;min-height:0}.am-drop-menu a{display:block;padding:10px 12px;border-radius:8px;color:#f0e6d2;font-size:14.5px;text-decoration:none;transition:background .15s}.am-drop-menu a:hover{background:rgba(217,185,106,.10);color:#e7cf95}.am-drop-menu a[aria-current="page"]{color:#e7cf95;background:rgba(217,185,106,.08)}.am-sub{display:block;font-size:12px;color:#a39db6;margin-top:2px}.am-cta{color:#d9b96a !important;opacity:1 !important;font-weight:bold;border:1px solid #1f2942;padding:7px 16px;border-radius:20px;transition:background .2s,border-color .2s}.am-cta:hover{background:rgba(217,185,106,.12);border-color:#d9b96a}@media (max-width:600px){.am-nav{flex-wrap:wrap;justify-content:center}.am-links{flex-wrap:wrap;justify-content:center;position:relative}.am-dropdown{position:static}.am-drop-menu{left:50%;right:auto;transform:translate(-50%,-6px);width:min(88vw,320px);min-width:0}.am-dropdown.open .am-drop-menu{transform:translate(-50%,0)}}@media (prefers-reduced-motion:reduce){.am-drop-menu,.am-caret,.am-cat-caret,.am-cat-items,.am-links>a,.am-cta{transition:none !important}}.am-nav{padding:20px}.am-links{gap:24px;font-size:14.5px}.am-links>a,.am-drop-btn{color:#f0e6d2;opacity:.8;font-size:14.5px;min-height:40px;display:inline-flex;align-items:center}.am-links>a:hover,.am-drop-btn:hover,.am-drop-btn[aria-expanded="true"]{opacity:1;color:#e7cf95}.am-cta{border:1px solid rgba(217,185,106,.55);padding:0 22px;border-radius:999px;font-weight:650;letter-spacing:.02em;transition:background .25s,color .25s,border-color .25s}.am-cta:hover{background:#e7cf95;border-color:#e7cf95;color:#17120a !important}.am-drop-menu{background:rgba(7,10,20,.97);border:1px solid rgba(217,185,106,.24);border-radius:18px;padding:10px;min-width:290px;box-shadow:0 30px 80px rgba(0,0,0,.65);top:calc(100% + 10px)}.am-cat + .am-cat{border-top:1px solid rgba(240,230,210,.1)}.am-cat-btn{font-size:11.5px;letter-spacing:.22em;padding:14px 12px;border-radius:10px}.am-drop-menu a{border-radius:10px;padding:10px 12px;font-size:15px;color:#f0e6d2}.am-drop-menu a:hover{background:rgba(217,185,106,.09);color:#e7cf95}.am-sub{color:#aaa5ba;font-size:12.5px;margin-top:3px}@media (max-width:600px){.am-nav{position:relative;display:block;padding:12px 20px 0}.am-brand{display:block;line-height:42px}.am-links{position:static;flex-wrap:nowrap;justify-content:space-between;gap:8px;margin-top:8px;border-top:1px solid rgba(240,230,210,.1);padding:4px 0}.am-links>a,.am-drop-btn{font-size:13.5px;min-height:44px}.am-cta{position:absolute;top:12px;right:20px;min-height:42px;padding:0 20px}.am-drop-menu{top:calc(100% + 6px);width:min(92vw,340px)}}@media (max-width:370px){.am-links>a,.am-drop-btn{font-size:12.5px}}/*ay-menu-2*/.am-tema{flex:none;width:40px;height:40px;padding:0;border-radius:50%;border:1px solid rgba(217,185,106,.35);background:none;color:#e7cf95;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s,border-color .2s}.am-tema:hover{background:rgba(217,185,106,.1);border-color:#d9b96a}.am-tema:focus-visible{outline:2px solid #e7cf95;outline-offset:2px}.am-tema-a{display:none}html[data-tema="acik"] .am-tema-g{display:none}html[data-tema="acik"] .am-tema-a{display:inline}@media (max-width:600px){.am-tema{position:absolute;top:16px;right:120px;width:36px;height:36px}.am-cta{width:92px;padding:0 !important;justify-content:center}}@media (max-width:374px){.am-brand{font-size:16px;letter-spacing:1.5px}.am-tema{right:114px}.am-cta{width:88px}}/*ay-tema-1*/</style>
+<style id="ay-cerez-kritik">#ay-cerez{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#0a0e1c;border-top:1px solid #1f2942;box-shadow:0 -12px 34px rgba(0,0,0,.45);transform:translateY(100%);transition:transform .32s ease;font-family:"Segoe UI",system-ui,sans-serif}#ay-cerez.ac-in{transform:translateY(0)}.ay-cerez-in{max-width:980px;margin:0 auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.ay-cerez-tx{margin:0;color:#f0e6d2;opacity:.9;font-size:13.5px;line-height:1.55;flex:1;min-width:230px}.ay-cerez-tx a{color:#e7cf95;text-decoration:underline}.ay-cerez-bt{display:flex;gap:10px;flex-shrink:0}.ay-cerez-kabul{background:linear-gradient(180deg,#e7cf95,#d9b96a);border:none;color:#090d1a;font:inherit;font-weight:bold;font-size:13.5px;padding:9px 26px;border-radius:20px;cursor:pointer;transition:filter .2s}.ay-cerez-kabul:hover{filter:brightness(1.06)}@media (max-width:600px){.ay-cerez-in{padding:12px 16px}.ay-cerez-bt{width:100%}.ay-cerez-kabul{flex:1}}@media (prefers-reduced-motion:reduce){#ay-cerez{transition:none}}@media (prefers-reduced-motion:reduce){.am-drop-menu,.am-caret,.am-cat-caret,.am-cat-items,.am-links>a,.am-cta{transition:none !important}}#ay-cerez.ac-in{animation:ayCerezGir .32s ease}@keyframes ayCerezGir{from{transform:translateY(100%)}}@media (prefers-reduced-motion:reduce){#ay-cerez.ac-in{animation:none}}#ay-cerez{background:rgba(6,9,18,.97);border-top:1px solid rgba(217,185,106,.24);box-shadow:0 -18px 50px rgba(0,0,0,.5)}#ay-cerez .ay-cerez-tx{color:#d5cfde}#ay-cerez .ay-cerez-kabul{border-radius:999px;min-height:44px}@media (max-width:700px){#ay-cerez .ay-cerez-in{padding:10px 14px;gap:12px;flex-wrap:nowrap;align-items:center}#ay-cerez .ay-cerez-tx{font-size:12px;line-height:1.45;min-width:0}#ay-cerez .ay-cerez-bt{width:auto}#ay-cerez .ay-cerez-kabul{flex:none;padding:0 18px}}/*ay-cerez-2*/</style>
+<link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#04060d"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Astro Yuvam"><meta name="apple-mobile-web-app-status-bar-style" content="black">
+<script src="/en/js/dogum-giris.js" defer></script>
+<meta property="og:title" content="My Cosmic Panel | Astro Yuvam">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://astroyuvam.com/en/my-cosmic-panel.html">
+<meta property="og:site_name" content="Astro Yuvam">
+<meta property="og:locale" content="en_US">
+<meta property="og:description" content="Astro Yuvam’s members-only Cosmic Panel: the house the Moon is in today, your personal day number, aspects to your chart and a 30-day personal sky calendar.">
+<meta property="og:image" content="https://astroyuvam.com/logo-512.png">
+<link rel="preload" as="font" type="font/woff2" href="/ay-fraunces-b.woff2" crossorigin>
+<link rel="stylesheet" href="/ay-uye.css?v=3">
+</head>
+<body class="u u-panel">
+<div id="astro-menu"><nav class="am-nav"><a class="am-brand" href="/en/">✦ ASTRO YUVAM</a><div class="am-links"><div class="am-dropdown"><button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">Explore <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div><div class="am-dropdown"><button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">Horoscopes <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div><a href="/en/blog.html">Star Journal</a><a href="/en/login.html">Log in</a><a href="/en/#cards" class="am-cta">Reports</a><button type="button" class="am-tema" aria-label="Switch between light and dark theme" title="Light / dark theme"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><g class="am-tema-g" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.1M12 19.3v2.1M2.6 12h2.1M19.3 12h2.1M5.4 5.4l1.5 1.5M17.1 17.1l1.5 1.5M5.4 18.6l1.5-1.5M17.1 6.9l1.5-1.5"/></g><path class="am-tema-a" d="M20.2 14.6A8.4 8.4 0 0 1 9.4 3.8a8.4 8.4 0 1 0 10.8 10.8z" fill="currentColor"/></svg></button></div></nav></div>
+<script>(function(){try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&/^sb-.*-auth-token$/.test(k)){var o=JSON.parse(localStorage.getItem(k)||"{}"),t=o.access_token||(o.currentSession&&o.currentSession.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href="/en/login.html"]');if(g)g.outerHTML='<div class="am-dropdown"><button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">My Account <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div>';}break;}}}catch(x){}})();</script>
+<main class="wrap">
+  <div class="yukle" id="yukleniyor"><i></i><div>Getting your sky ready…</div></div>
+
+  <!-- ÜYE DEĞİLSE -->
+  <section class="durum gizli" id="girisGerek">
+    <img src="/asterna-selam-web.webp" alt="Asterna" width="120" height="219" decoding="async">
+    <h1>The Cosmic Panel is for members</h1>
+    <p id="genelGok">A personal screen that reads the sky against your chart every morning. Sign up free; it’s ready in 30 seconds.</p>
+    <div class="ozellik">
+      <div><b>Which house is the Moon in today?</b>It shows your emotional weather and the theme of the day.</div>
+      <div><b>Your week, day by day</b>Which days suit love, work or rest, based on your chart.</div>
+      <div><b>Your personal day number</b>Today’s energy and a tip, from numerology.</div>
+      <div><b>Aspects to your chart</b>The points where today’s sky affects you most.</div>
+      <div><b>A 30-day personal calendar</b>Your own key dates, sent to your phone in one tap.</div>
+    </div>
+    <a class="btn" href="/en/login.html?mod=uye&amp;geri=%2Fpanelim.html">✦ Sign up free</a>
+    <div class="not">Already a member? <a href="/en/login.html?mod=giris&amp;geri=%2Fpanelim.html">Log in</a></div>
+  </section>
+
+  <!-- DOĞUM BİLGİSİ EKSİKSE -->
+  <section class="durum gizli" id="dogumGerek">
+    <h1>Let’s set up your chart</h1>
+    <p>To make your panel personal, we need your birth details. Enter them once and use them every day. Only you can see your details.</p>
+    <form class="form" id="dogumForm">
+      <label>Birth date<input type="date" id="dTarih" data-dg min="1900-01-01" max="2030-12-31" required></label>
+      <label>Birth time (if you know it)<input type="time" id="dSaat" data-dg></label>
+      <label class="tam">Birthplace<input type="text" id="dYer" data-yer placeholder="e.g. London" required></label>
+      <button class="btn tam" type="submit" id="dKaydet">Save and open my panel</button>
+    </form>
+    <div class="not" id="dMsg"></div>
+  </section>
+
+  <!-- PANEL -->
+  <div class="gizli" id="panel">
+    <header class="pn-hero">
+      <div>
+        <div class="k">My Cosmic Panel</div>
+        <h1 id="selam">Hello</h1>
+        <div class="t" id="tarih"></div>
+        <div class="pn-uc" id="pnUc" aria-label="Your Sun, Moon and rising sign"></div>
+      </div>
+      <div class="pn-yan">
+        <div class="pn-akis" id="pnAkis" aria-live="polite"></div>
+        <div class="seri" id="seri" title="How many days in a row you’ve visited your panel"><b id="seriN">1</b><span id="seriT">day<br>with us</span></div>
+      </div>
+    </header>
+    <nav class="pn-nav" id="pnNav" role="tablist" aria-label="Panel sections">
+      <button type="button" role="tab" data-v="bugun" class="on" aria-selected="true">Today</button>
+      <button type="button" role="tab" data-v="hafta" aria-selected="false">My week and calendar</button>
+      <button type="button" role="tab" data-v="harita" aria-selected="false">My chart</button>
+      <button type="button" role="tab" data-v="iliski" aria-selected="false">Relationships</button>
+      <button type="button" role="tab" data-v="defter" aria-selected="false">My Journal</button>
+      <button type="button" role="tab" data-v="yol" aria-selected="false">My journey</button>
+    </nav>
+
+    <div class="pn-view on" data-v="bugun">
+      <div class="uyari gizli" id="saatUyari">Your birth time isn’t saved, so your houses were estimated from your Sun sign. For an exact result, <a href="/en/profile.html">add your birth time in your profile</a>.</div>
+      <section class="gizli" id="peDgBolum" aria-label="Birthday"></section>
+      <div class="grid3">
+      <section class="kart ay-kart" aria-label="The Moon today">
+        <div id="ayCiz"></div>
+        <div><h2>The Moon today</h2><p class="buyuk" id="ayBurc">…</p><div class="kucuk" id="ayFaz"></div><span class="ev-rozet" id="ayEv"></span></div>
+        <p style="grid-column:1/-1" id="ayYorum"></p>
+      </section>
+      <section class="kart" aria-label="Your personal day number">
+        <h2>Your personal day number</h2>
+        <div class="sayi"><div class="n" id="gunN">·</div><div><p class="buyuk" style="font-size:20px" id="gunBaslik"></p><div class="kucuk" id="gunYorum"></div></div></div>
+        <div class="sayi"><div class="alt"><span id="aySayi"></span><span id="yilSayi"></span></div></div>
+      </section>
+      <section class="kart yorum-kart" aria-label="Daily reading">
+        <div><h2>Your personal daily reading</h2><p class="buyuk" style="font-size:21px">What is the sky saying to you today?</p><p class="kucuk">Written just for you, from your birth chart and today’s transits.</p></div>
+        <a class="btn" href="/en/my-daily-horoscope.html">Read today’s reading →</a>
+      </section>
+    </div>
+
+    <section class="bolum">
+      <div class="bolum-b"><h2>Today’s sky, touching your chart</h2><span>The strongest aspects between today’s planets and your birth chart</span></div>
+      <div class="acilar" id="acilar"></div>
+    </section>
+      <section class="bolum gizli" id="pnRetroBolum" aria-label="Retrograde planets">
+        <div class="bolum-b"><h2>Retrograde planets</h2><span>The planets retrograde right now and the area of your chart they touch</span></div>
+        <div id="pnRetro"></div>
+      </section>
+    </div>
+
+    <div class="pn-view" data-v="hafta">
+      <section class="bolum" aria-label="Your week, day by day">
+      <div class="bolum-b"><h2>Your week, day by day</h2><span>The Moon changes house every 2–3 days; see which day is better for what</span></div>
+      <div class="enler" id="enler"></div>
+      <div class="hafta" id="hafta" role="tablist"></div>
+      <div class="gun-detay" id="gunDetay" aria-live="polite"></div>
+      <div class="gizli" id="peMail"></div>
+    </section><section class="bolum">
+      <div class="bolum-b"><h2>The next 30 days</h2>
+        <div class="filtre" id="filtre"><button class="on" data-f="hepsi">All</button><button data-f="ay">Moon</button><button data-f="gecis">Ingresses</button><button data-f="aci">Aspects</button><button data-f="retro">Retrogrades</button></div></div>
+      <ol class="zaman" id="takvim"></ol>
+      <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="icsBtn" type="button">Add all to my calendar</button><span class="not" style="margin:0;align-self:center">Each date gets a reminder one day before.</span></div>
+    </section>
+    </div>
+
+    <div class="pn-view" data-v="harita">
+      <section class="bolum">
+      <div class="bolum-b"><h2>Your chart and today’s sky</h2><span>Inner ring: your birth chart. Outer ring: today’s planets</span></div>
+      <div class="cark-kutu"><div id="cark"></div><div><div class="ucbuyuk" id="ucbuyuk"></div><div class="tablo-kap"><table class="tablo" id="gTablo"></table></div></div></div>
+      <div class="lejant"><span><i style="background:#f0e6d2"></i>Your birth chart</span><span><i style="background:#d9b96a"></i>Today’s sky</span></div>
+    </section>
+      <section class="bolum gizli" id="pnElemBolum" aria-label="Your element balance">
+        <div class="bolum-b"><h2>Your element balance</h2><span>The Sun, Moon and rising sign count two points each; the other planets count one</span></div>
+        <div class="pn-iki" id="pnElem"></div>
+      </section>
+      <section class="bolum gizli" id="peAynaBolum" aria-label="How your chart describes you"></section>
+    </div>
+
+    <div class="pn-view" data-v="iliski">
+      <section class="bolum gizli" id="peOrtakBolum" aria-label="You and your loved one this week"></section><section class="bolum gizli" id="askBolum" aria-label="My love chart">
+      <div class="bolum-b"><h2>My love chart</h2><span>Serendip, the 7th house, Vertex and Groom: your signs for meeting the person you’ll marry</span></div>
+      <div class="ask-oz gizli" id="askOz"></div>
+      <div class="ask-g" id="askG"></div>
+      <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;align-items:center"><a class="btn ghost" href="/en/where-will-i-meet-my-future-spouse.html">Read it all and share →</a><span class="not" style="margin:0">Your chart doesn’t change, so this result always stays the same.</span></div>
+    </section>
+      <div class="pn-ipucu">When you add someone you love on your <a href="/en/profile.html#peopleCard">My Account</a> page, your weeks show up here side by side, day by day.</div>
+    </div>
+
+    <div class="pn-view" data-v="defter">
+      <section class="bolum gizli" id="adBolum" aria-label="Moon Journal"></section><section class="bolum gizli" id="zkBolum" aria-label="Cosmic Time Capsule"></section><section class="bolum gizli" id="aaBolum" aria-label="My Arcana Album"></section>
+    </div>
+
+    <div class="pn-view" data-v="yol">
+      <section class="bolum gizli" id="peDonumBolum" aria-label="The turning-point years of your life"></section><section class="bolum">
+      <div class="bolum-b"><h2>For you</h2></div>
+      <div class="kisayol">
+        <a href="/en/my-daily-horoscope.html">My daily reading<small>Just for today</small></a>
+        <a href="/en/profile.html">My account and settings<small>My details and people</small></a>
+        <a href="/en/birth-chart-calculator.html">My birth chart<small>With asteroids and extra points</small></a>
+        <a href="/en/2027-horoscope.html" id="k2027">My 2027 horoscope<small>A guide for the whole year</small></a>
+        <a href="/en/where-will-i-meet-my-future-spouse.html">Where will you meet?<small>The person you’ll marry</small></a>
+        <a href="/en/will-my-ex-come-back.html">Will my ex come back?<small>The code of comebacks</small></a>
+        <a href="/en/who-is-coming-into-my-life.html">Who’s coming into your life?<small>Their planets in your houses</small></a>
+        <a href="/en/#cards">Personal reports<small>In-depth readings</small></a>
+      </div>
+    </section>
+    </div>
+  </div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/astronomy.browser.min.js"></script>
+<script>/* Hız: ortak menü betiği ilk içerik çizildikten sonra (ya da ilk dokunuşta) yüklenir */(function(){var o=false,E=["pointerdown","keydown","touchstart"];function y(){if(o)return;o=true;E.forEach(function(e){removeEventListener(e,y,true)});var m=document.createElement("script");m.src="/en/js/menu.js";document.body.appendChild(m);}E.forEach(function(e){addEventListener(e,y,{capture:true,passive:true})});try{var p=new PerformanceObserver(function(l){l.getEntries().forEach(function(x){if(x.name==="first-contentful-paint"){p.disconnect();setTimeout(y,0)}})});p.observe({type:"paint",buffered:true})}catch(e){}setTimeout(y,1500)})();</script>
+<script>
+(function(){
+  "use strict";
+  var SUPABASE_URL = "https://htyywgmgbmzhrqtgihqd.supabase.co", SUPABASE_KEY = "sb_publishable_S1Bm79ihKGNyjY7R7yIwfQ_U4K6JJYM";
+  var API = "https://astro-rapor.onrender.com/api/harita";
+  var sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY), A = window.Astronomy;
+  var VS = "\uFE0E";
+  var BN = ["Koç","Boğa","İkizler","Yengeç","Aslan","Başak","Terazi","Akrep","Yay","Oğlak","Kova","Balık"];
+  var GL = ["♈","♉","♊","♋","♌","♍","♎","♏","♐","♑","♒","♓"];
+  var SL = ["koc","boga","ikizler","yengec","aslan","basak","terazi","akrep","yay","oglak","kova","balik"];
+  var AYL = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var GUN = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  var EV = ["","You and your look","Money and shopping","Messages and your close circle","Home and family","Love and fun","Daily routine and health","Relationships and marriage","Trust and intimacy","Travel and learning","Goals and effort","Friends","Rest and your inner world"];
+  var EVK = ["","kimlik","money and self-worth","communication and learning","home and family","love and creativity","work routine and health","relationships","shared resources","travel and education","kariyer","friendship and community","your inner world"];
+  var AY_EV = ["",
+    "Your feelings show on your face today. Taking care of yourself, wearing something you love or doing your hair feels good.",
+    "Your mind may be on money and comfort today. A quick look at your spending or a small touch at home puts you at ease.",
+    "Your phone may ring a lot and messages pile up. Chatting with a sibling or a friend, or a short trip somewhere, is the mood of the day.",
+    "A day you’ll want to be at home. Talking to your mom or someone in your family, tidying up the house or heading home early does you good.",
+    "A day for fun and flirting. A date, a show you love, a hobby or playing with kids lightens your heart.",
+    "Work and daily routine come first. Finishing small tasks you’ve put off, a short walk or a proper meal does you good.",
+    "The day is about the people across from you. Talking with your partner or spouse and making decisions together is easier today.",
+    "Your feelings run deeper; small talk may not be enough for you today. Opening up to someone you trust does you good.",
+    "You feel like breaking out of your routine. Seeing a new place, learning something or calling someone who lives far away does you good.",
+    "Your effort and responsibilities come first; whatever you do, the work you put in gets noticed. Setting your feelings aside and finishing what needs doing feels good.",
+    "A day for friends. Lively group chats, meeting up with a friend or sharing one of your dreams does you good.",
+    "A day to pull back a little. Resting, going to bed early and having some time alone without explaining yourself to anyone does you good."];
+  // Evlerin gündelik karşılığı (takvim ve haftalık şerit için)
+  var EVS = ["","your look, your style and time for yourself","your money, spending and shopping","your messages, calls, siblings and neighbors","your home and family","your love life, fun and hobbies","your daily routine, pace and health","your partner or spouse and close relationships","trust, intimacy and shared money","your travels, school and the things you’re learning","your goals, responsibilities and getting your work seen","your friends, your friend group and your dreams for the future","your inner world, sleep and need for rest"];
+  var GUNET = ["","self-care","money and shopping","messages, chats","home and family","love and fun","daily routine","relationship, togetherness","deep talks","new places, learning","goals and effort","friends","dinlenme"];
+  var GS = [null,["Day of beginnings","Take the first step on something new and take the initiative. What you start today gains momentum."],["Cooperation and patience","Listen, meet halfway and don’t rush. Small kindnesses make a big difference in relationships."],["Expression and joy","Write, talk, share and get social. An ideal day to create something."],["Order and effort","Plan, lay solid foundations and mind the details. Today’s discipline makes tomorrow easier."],["Change and movement","Open up to something new and stay flexible. A small adventure or a change of route does you good."],["Love and responsibility","Make time for the people you love and make your home lovely. Kindness comes back to you today."],["Reflection and depth","Research, rest and listen to your intuition. The answers come in the quiet."],["Power and results","Focus on money and goals, and make decisions. Don’t hesitate to ask for what your work is worth."],["Completion and release","Close what’s finished, forgive and make room. A day for clearing space for a new cycle."]];
+  var YS = [null,"a year of new beginnings","a year of relationships and patience","a year of expression and socializing","a year of effort and foundations","a year of change and freedom","a year of family and responsibility","a year of reflection and wisdom","a year of power and gain","a year of completion"];
+  var PL = [["Güneş","Sun","☉"],["Ay","Moon","☽"],["Merkür","Mercury","☿"],["Venüs","Venus","♀"],["Mars","Mars","♂"],["Jüpiter","Jupiter","♃"],["Satürn","Saturn","♄"],["Uranüs","Uranus","♅"],["Neptün","Neptune","♆"],["Plüton","Pluto","♇"]];
+  var TP = {"Güneş":"Attention and the spotlight","Merkür":"Messages, calls and conversations","Venüs":"Sweet words, pleasure and the urge to shop","Mars":"Speed, impatience and high energy","Jüpiter":"Opportunity and the chance of good news","Satürn":"Responsibility, seriousness and a little delay","Uranüs":"Sudden changes and surprises","Neptün":"Dreams, emotion and a little haze","Plüton":"Intense, deep feelings"};
+  var NP = {"Güneş":"reach your sense of self and confidence","Ay":"reach your feelings, home and family","Merkür":"reach your conversations, studies and messages","Venüs":"reach your love life, relationship and money","Mars":"reach your desires and energy","Jüpiter":"reach your luck and plans","Satürn":"reach your responsibilities","Yükselen":"reach your appearance and how people see you","MC":"reach your goals and hard work"};
+  var ASP = [[0,"Conjunction","☌","kav","directly."],[60,"Sextile","⚹","uyum","and make things a little easier."],[90,"Square","□","zor","and add a little tension."],[120,"Trine","△","uyum","and flow easily."],[180,"Opposition","☍","zor","through someone else."]];
+  var IPUCU = {
+    uyum:{"Güneş":"A good day to be noticed; you can put forward something you’ve been holding back.","Merkür":"A message or call you’ve been waiting for may come; the conversation you’ve put off gets easier.","Venüs":"Meeting someone you love, buying yourself a little something or a good meal does you good.","Mars":"Your energy is high; a good day to finish a task you’ve put off or go for a walk.","Jüpiter":"An offer or good news may come; be open to saying yes.","Satürn":"You can take a concrete step on something you’ve been working on for a long time.","Uranüs":"An unplanned turn may become a nice surprise; try breaking your routine.","Neptün":"A lovely moment for music, films or daydreaming; your intuition is strong.","Plüton":"Letting go of something that wears you out may be easier today."},
+    zor:{"Güneş":"A day prone to stubbornness; look at the outcome rather than being right.","Merkür":"A day prone to misunderstandings; read that important message once more before you send it.","Venüs":"Hurt feelings may build up; saying clearly what you expect helps. Watch out for unnecessary spending.","Mars":"You may get irritated quickly; try to stay calm in traffic and in arguments.","Jüpiter":"A day prone to overpromising and overspending; don’t overdo it.","Satürn":"Things may move slowly; don’t carry everything on your own.","Uranüs":"Sleep on sudden decisions; your plans may change at the last minute.","Neptün":"Your mind may be a little scattered; make the important decision once things are clear.","Plüton":"Something you’re trying to control may wear you out; try letting go a little."}};
+  function $(id){ return document.getElementById(id); }
+  function norm(d){ return ((d % 360) + 360) % 360; }
+  function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
+  function iso(d){ return d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0"); }
+  function goster(id){ ["yukleniyor","girisGerek","dogumGerek","panel"].forEach(function(x){ $(x).classList.toggle("gizli", x !== id); }); }
+  function lon(body, d){ if(body === "Sun") return A.SunPosition(d).elon; if(body === "Moon") return A.EclipticGeoMoon(d).lon; return A.Ecliptic(A.GeoVector(A.Body[body], d, true)).elon; }
+  function indir(v){ while (v > 9) v = String(v).split("").reduce(function(a,b){ return a + +b; }, 0); return v; }
+
+  /* ---------- seri (üst üste gün) ---------- */
+  function seri(){
+    var bugun = iso(new Date()), s = { son:"", n:0 };
+    try { s = JSON.parse(localStorage.getItem("ay_seri") || '{"son":"","n":0}'); } catch(e){}
+    if (s.son !== bugun) { var dun = new Date(); dun.setDate(dun.getDate() - 1); s.n = (s.son === iso(dun)) ? s.n + 1 : 1; s.son = bugun; try { localStorage.setItem("ay_seri", JSON.stringify(s)); } catch(e){} }
+    $("seriN").textContent = s.n; $("seriT").innerHTML = s.n > 1 ? "days in a row<br>with us" : "your first day,<br>welcome";
+  }
+
+  /* ---------- Ay evresi çizimi ---------- */
+  function ayCiz(faz){
+    var r = 38, c = 43, k = Math.cos(faz * Math.PI / 180), buyur = faz <= 180, sag = [], sol = [];
+    for (var i = 0; i <= 40; i++) { var y = -r + 2 * r * i / 40, w = Math.sqrt(Math.max(0, r * r - y * y));
+      var x1 = buyur ? k * w : -w, x2 = buyur ? w : -k * w; sag.push((c + x2).toFixed(2) + "," + (c + y).toFixed(2)); sol.unshift((c + x1).toFixed(2) + "," + (c + y).toFixed(2)); }
+    return '<svg viewBox="0 0 86 86" aria-hidden="true"><defs><radialGradient id="ayG" cx="40%" cy="35%"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#e7dcc0"/></radialGradient></defs><circle cx="43" cy="43" r="38" fill="#131928" stroke="rgba(217,185,106,.3)"/><polygon points="' + sag.concat(sol).join(" ") + '" fill="url(#ayG)"/><circle cx="43" cy="43" r="41" fill="none" stroke="rgba(217,185,106,.18)"/></svg>';
+  }
+
+  /* ---------- natal harita (sunucudan bir kez, sonra tarayıcıda saklı) ---------- */
+  function natalGetir(p){
+    var anahtar = [p.birthDate, p.birthTime, p.birthPlace].join("|");
+    try { var c = JSON.parse(localStorage.getItem("ay_natal_v1") || "null"); if (c && c.k === anahtar && c.v && c.v.ok) return Promise.resolve(c.v); } catch(e){}
+    var body = { name: p.name || "", birthDate: p.birthDate, birthPlace: p.birthPlace }; if (p.birthTime) body.birthTime = p.birthTime.slice(0,5);
+    return fetch(API, { method:"POST", headers:{ "Content-Type":"application/json" }, body: JSON.stringify(body) })
+      .then(function(r){ return r.json(); })
+      .then(function(j){ if (j && j.ok) { delete j.cark; try { localStorage.setItem("ay_natal_v1", JSON.stringify({ k: anahtar, v: j })); } catch(e){} } return j; });
+  }
+  function hazirla(j){
+    var N = { noktalar: {}, cusp: null, saat: !!(j.evler && j.evler.length), gunes: 0 };
+    (j.gezegenler || []).forEach(function(g){ var i = BN.indexOf(g.burc); if (i < 0) return; N.noktalar[g.ad] = { lon: i * 30 + (+g.derece || 0), retro: !!g.retro, ev: g.ev }; });
+    if (j.yukselen) N.noktalar["Yükselen"] = { lon: BN.indexOf(j.yukselen.burc) * 30 + (+j.yukselen.derece || 0) };
+    if (j.mc) N.noktalar["MC"] = { lon: BN.indexOf(j.mc.burc) * 30 + (+j.mc.derece || 0) };
+    if (N.saat) { N.cusp = j.evler.slice().sort(function(a,b){ return a.ev - b.ev; }).map(function(e){ return BN.indexOf(e.burc) * 30 + (+e.derece || 0); }); }
+    N.gunes = N.noktalar["Güneş"] ? Math.floor(N.noktalar["Güneş"].lon / 30) : 0;
+    return N;
+  }
+  function evBul(N, l){
+    if (N.cusp) { for (var i = 0; i < 12; i++) { var a = N.cusp[i], b = N.cusp[(i + 1) % 12], s = norm(b - a); if (norm(l - a) < s) return i + 1; } return 1; }
+    return norm(Math.floor(l / 30) - N.gunes) + 1;
+  }
+
+  /* ---------- bugün ---------- */
+  function bugun(N, prof){
+    var d = new Date(), saat = d.getHours();
+    var ad = (prof.name || "").split(" ")[0];
+    $("selam").textContent = (saat < 5 ? "Good night" : saat < 12 ? "Good morning" : saat < 18 ? "Good afternoon" : "Good evening") + (ad ? ", " + ad : "") + " ✦";
+    $("tarih").textContent = d.getDate() + " " + AYL[d.getMonth()] + " " + d.getFullYear() + ", " + GUN[d.getDay()];
+    var ml = lon("Moon", d), faz = A.MoonPhase(d), yuzde = Math.round((1 - Math.cos(faz * Math.PI / 180)) / 2 * 100), ev = evBul(N, ml);
+    var evre = faz < 10 || faz > 350 ? "New Moon" : faz < 80 ? "Waxing crescent" : faz < 100 ? "First quarter" : faz < 170 ? "Waxing gibbous" : faz <= 190 ? "Full Moon" : faz < 260 ? "Waning gibbous" : faz < 280 ? "Last quarter" : "Waning crescent";
+    $("ayCiz").innerHTML = ayCiz(faz);
+    $("ayBurc").innerHTML = '<span class="sym">' + GL[Math.floor(ml / 30)] + VS + "</span> " + BN[Math.floor(ml / 30)] + " burcunda";
+    $("ayFaz").textContent = evre + " · %" + yuzde + " illuminated";
+    $("ayEv").textContent = "Your house " + ev + " · " + EV[ev];
+    $("ayYorum").textContent = AY_EV[ev];
+    // numeroloji
+    var bd = prof.birthDate.split("-"), y = d.getFullYear();
+    var py = indir(indir(+bd[2]) + indir(+bd[1]) + indir(y)), pm = indir(py + d.getMonth() + 1), pd = indir(pm + d.getDate());
+    $("gunN").textContent = pd; $("gunBaslik").textContent = GS[pd][0]; $("gunYorum").textContent = GS[pd][1];
+    $("aySayi").textContent = "Your month number " + pm; $("yilSayi").textContent = y + ": " + py + " · " + YS[py];
+    $("k2027").setAttribute("href", "/en/2027-horoscope.html#" + SL[N.gunes]);
+  }
+
+  /* ---------- bu hafta gün gün ---------- */
+  function kisiselGun(prof, d){ var bd = prof.birthDate.split("-"), py = indir(indir(+bd[2]) + indir(+bd[1]) + indir(d.getFullYear())), pm = indir(py + d.getMonth() + 1); return indir(pm + d.getDate()); }
+  var ENLER = [["💘","For love and dates",[5,7]],["💼","For goals and money",[10,2,6]],["👯","For friends and chats",[11,3]],["🌙","For rest",[12,4]]];
+  function hafta(N, prof){
+    var gunler = [], bugunD = new Date();
+    for (var i = 0; i < 7; i++) { var d = new Date(bugunD.getFullYear(), bugunD.getMonth(), bugunD.getDate() + i, 12), ml = lon("Moon", d), ev = evBul(N, ml);
+      var olay = OLAYLAR.filter(function(e){ return iso(e.d) === iso(d); });
+      gunler.push({ d: d, ml: ml, ev: ev, n: kisiselGun(prof, d), olay: olay }); }
+    $("enler").innerHTML = ENLER.map(function(e){ var g = null; e[2].some(function(h){ g = gunler.filter(function(x){ return x.ev === h; })[0]; return !!g; });
+      return g ? '<span>' + e[0] + ' ' + e[1] + ': <b>' + (iso(g.d) === iso(bugunD) ? "today" : GUN[g.d.getDay()]) + '</b></span>' : ""; }).join("");
+    $("hafta").innerHTML = gunler.map(function(g, i){
+      return '<button type="button" role="tab" data-i="' + i + '"' + (i === 0 ? ' class="on" aria-selected="true"' : ' aria-selected="false"') + '><span class="hg">' + (i === 0 ? "Today" : i === 1 ? "Tomorrow" : ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"][g.d.getDay()]) + '</span><span class="hn">' + g.n + '</span><div class="ht">' + g.d.getDate() + " " + AYL[g.d.getMonth()].slice(0,3) + '</div><span class="hb"><span class="sym">' + GL[Math.floor(g.ml / 30)] + VS + '</span> Moon in house ' + g.ev + '</span><span class="he">' + GUNET[g.ev] + '</span>' + (g.olay.length ? '<i class="hd" title="' + esc(g.olay.map(function(o){ return o.b; }).join(" · ")) + '"></i>' : "") + '</button>';
+    }).join("");
+    function detay(i){ var g = gunler[i];
+      $("gunDetay").innerHTML = '<h3>' + (i === 0 ? "Today" : i === 1 ? "Tomorrow" : GUN[g.d.getDay()]) + ', ' + g.d.getDate() + " " + AYL[g.d.getMonth()] + '</h3><div class="kucuk">Moon in ' + BN[Math.floor(g.ml / 30)] + ', your house ' + g.ev + ' · personal day number ' + g.n + ' (' + GS[g.n][0].toLocaleLowerCase("tr") + ')</div><p>' + AY_EV[g.ev] + '</p>' + g.olay.map(function(o){ return '<div class="olay">✦ ' + esc(o.b) + ': ' + esc(o.a) + '</div>'; }).join("");
+    }
+    $("hafta").onclick = function(ev){ var b = ev.target.closest("button"); if (!b) return; this.querySelectorAll("button").forEach(function(x){ x.classList.toggle("on", x === b); x.setAttribute("aria-selected", x === b ? "true" : "false"); }); detay(+b.dataset.i); if (window.gtag) gtag("event", "panel_hafta_gun"); };
+    detay(0);
+  }
+
+  /* ---------- aşk haritam (yapay zekâ yok; sonuç cihazda saklanır) ---------- */
+  function askHaritam(prof){
+    var anahtar = [prof.birthDate, prof.birthTime, prof.birthPlace].join("|");
+    function ciz(j){
+      if (!j || !j.ok || !j.kartlar || !j.kartlar.length) return;
+      var ilk = function(t){ t = String(t || ""); var i = t.search(/[.!?]\s/); return i > 0 ? t.slice(0, i + 1) : t; };
+      $("askG").innerHTML = j.kartlar.map(function(k){ var ana = k.yer || ilk(k.metin);
+        return '<div class="ask-k"><small>' + k.ikon + ' ' + esc(k.baslik) + '</small><b>' + esc(ana) + '</b><span>' + esc(k.alt) + '</span></div>'; }).join("");
+      if (j.ozet) { $("askOz").innerHTML = j.ozet.ikon + " " + esc(j.ozet.metin); $("askOz").classList.remove("gizli"); }
+      $("askBolum").classList.remove("gizli");
+    }
+    try { var c = JSON.parse(localStorage.getItem("ay_ask_v1") || "null"); if (c && c.k === anahtar && c.v && c.v.ok) return ciz(c.v); } catch(e){}
+    var body = { name: prof.name || "", birthDate: prof.birthDate, birthPlace: prof.birthPlace }; if (prof.birthTime) body.birthTime = prof.birthTime.slice(0,5);
+    fetch(API.replace("/api/harita", "/api/nerede-tanisirsin"), { method:"POST", headers:{ "Content-Type":"application/json" }, body: JSON.stringify(body) })
+      .then(function(r){ return r.json(); })
+      .then(function(j){ if (j && j.ok && !(j.eksik && j.eksik.length)) { try { localStorage.setItem("ay_ask_v1", JSON.stringify({ k: anahtar, v: j })); } catch(e){} } ciz(j); })
+      .catch(function(){});
+  }
+
+  /* ---------- açılar ---------- */
+  function aciBul(tl, nl){
+    var fark = norm(tl - nl); if (fark > 180) fark = 360 - fark;
+    for (var i = 0; i < ASP.length; i++) { var o = Math.abs(fark - ASP[i][0]); if (o <= 3) return { a: ASP[i], orb: o }; }
+    return null;
+  }
+  function acilar(N){
+    var d = new Date(), yarin = new Date(d.getTime() + 864e5), l = [];
+    var hedefler = ["Güneş","Ay","Merkür","Venüs","Mars","Jüpiter","Satürn","Yükselen","MC"].filter(function(k){ return N.noktalar[k]; });
+    PL.forEach(function(p){
+      if (p[0] === "Ay") return;
+      var t0 = lon(p[1], d), t1 = lon(p[1], yarin), sinir = ["Uranüs","Neptün","Plüton"].indexOf(p[0]) >= 0 ? 1.5 : ["Jüpiter","Satürn"].indexOf(p[0]) >= 0 ? 2.5 : 3;
+      hedefler.forEach(function(h){
+        var x = aciBul(t0, N.noktalar[h].lon); if (!x || x.orb > sinir) return;
+        var y = aciBul(t1, N.noktalar[h].lon), yaklasiyor = y && y.a === x.a && y.orb < x.orb;
+        l.push({ tp: p, np: h, a: x.a, orb: x.orb, yak: yaklasiyor, agirlik: x.orb - (["Güneş","Ay","Yükselen"].indexOf(h) >= 0 ? .6 : 0) - (["Jüpiter","Satürn","Uranüs","Neptün","Plüton"].indexOf(p[0]) >= 0 ? .4 : 0) });
+      });
+    });
+    l.sort(function(a,b){ return a.agirlik - b.agirlik; });
+    SON_ACI = l;
+    var k = $("acilar");
+    if (!l.length) { k.innerHTML = '<div class="bos">No planet is making a tight aspect to your chart today; a calm day at your own pace. Checking which house the Moon is in is enough.</div>'; return; }
+    k.innerHTML = l.slice(0, 6).map(function(x){
+      var tur = x.a[3], ipTur = tur === "kav" ? (["Güneş","Merkür","Venüs","Jüpiter"].indexOf(x.tp[0]) >= 0 ? "uyum" : "zor") : tur;
+      var npAd = x.np === "Yükselen" || x.np === "MC" ? x.np : "natal " + x.np;
+      return '<div class="aci ' + tur + '"><div class="ab"><span class="sym">' + x.tp[2] + VS + '</span>' + x.tp[0] + ' <span class="sym">' + x.a[2] + VS + '</span> ' + npAd + '<em>' + x.a[1] + ' · ' + x.orb.toFixed(1) + '° · ' + (x.yak ? "getting stronger" : "fading") + '</em></div>' +
+        '<p>' + TP[x.tp[0]] + ' ' + NP[x.np] + ' ' + x.a[4] + '</p><div class="ip">✦ ' + IPUCU[ipTur][x.tp[0]] + '</div></div>';
+    }).join("");
+  }
+
+  /* ---------- 30 günlük takvim ---------- */
+  var OLAYLAR = [];
+  function takvim(N){
+    var bas = new Date(); bas.setHours(12, 0, 0, 0); var E = [];
+    var GECIS = {"Güneş":"This may be what keeps you busiest over the coming month: {k}.","Merkür":"For a few weeks, the topic you’ll talk and text about most: {k}.","Venüs":"The part of life getting sweeter: {k}. A lovely date or a nice surprise may come from here.","Mars":"Where your energy and impatience flow: {k}. Taking action is easy, and so is arguing.","Jüpiter":"Where your opportunities grow over the coming months: {k}.","Satürn":"The area that will ask for long effort and patience: {k}."};
+    var RETRO = {"Merkür":["For about three weeks, the past may come back and plans may stall: {k}. Old messages, old acquaintances and unfinished business may resurface.","Stalled messages and plans get back on track: {k}."],"Venüs":["For about six weeks, the past may resurface in love and money: {k}. It could be an ex, an unfinished matter or a purchase you’re rethinking.","Pending matters in love and money become clearer: {k}."],"Mars":["Your energy turns inward and things slow down: {k}. Time to finish what’s half done, not start new fights.","Things that slowed down pick up speed again: {k}."],"Jüpiter":["A long-term plan is up for review: {k}.","A stalled opportunity starts moving again: {k}."],"Satürn":["A responsibility comes back to you: {k}. Time to shore up the foundations you skipped.","Something that felt heavy starts to lighten: {k}."]};
+    var hedef = ["Güneş","Ay","Venüs","Yükselen"].filter(function(k){ return N.noktalar[k]; });
+    // f(t) işaret değiştirdiği anı saat hassasiyetinde bul
+    function kes(f, t0, t1){ var a = t0, b = t1, fa = f(a); for (var i = 0; i < 14; i++) { var m = new Date((a.getTime() + b.getTime()) / 2), fm = f(m); if ((fm < 0) === (fa < 0)) { a = m; fa = fm; } else b = m; } return new Date((a.getTime() + b.getTime()) / 2); }
+    function hiz(body, t){ var x = norm(lon(body, new Date(t.getTime() + 6 * 3600e3)) - lon(body, new Date(t.getTime() - 6 * 3600e3))); return x > 180 ? x - 360 : x; }
+    PL.forEach(function(p){
+      if (p[0] === "Ay") return;
+      var b = p[1];
+      for (var g = 0; g < 30; g++) {
+        var t0 = new Date(bas.getTime() + g * 864e5), t1 = new Date(t0.getTime() + 864e5), l0 = lon(b, t0), l1 = lon(b, t1);
+        // burç geçişi
+        if (GECIS[p[0]] && Math.floor(l0 / 30) !== Math.floor(l1 / 30)) {
+          var sinir = (hiz(b, t0) >= 0 ? Math.floor(l1 / 30) : Math.floor(l0 / 30)) * 30;
+          var tg = kes(function(t){ var x = norm(lon(b, t) - sinir); return x > 180 ? x - 360 : x; }, t0, t1), sn = Math.floor(lon(b, new Date(tg.getTime() + 3600e3)) / 30), ev = evBul(N, sn * 30 + 1);
+          E.push({ d: tg, tip: "gecis", b: p[0] + " " + BN[sn] + " ingress", a: "Your house " + ev + ". " + GECIS[p[0]].replace("{k}", EVS[ev]) });
+        }
+        // retro istasyonu
+        if (["Merkür","Venüs","Mars","Jüpiter","Satürn"].indexOf(p[0]) >= 0) {
+          var h0 = hiz(b, t0), h1 = hiz(b, t1);
+          if ((h0 >= 0) !== (h1 >= 0)) {
+            var ts = kes(function(t){ return hiz(b, t); }, t0, t1), ls = lon(b, ts), e2 = evBul(N, ls);
+            E.push({ d: ts, tip: "retro", b: p[0] + (h1 < 0 ? " stations retrograde" : " stations direct"), a: BN[Math.floor(ls / 30)] + ", in your house " + e2 + ". " + RETRO[p[0]][h1 < 0 ? 0 : 1].replace("{k}", EVS[e2]) });
+          }
+        }
+        // natal noktalara tam açılar
+        if (["Güneş","Venüs","Mars","Jüpiter","Satürn"].indexOf(p[0]) >= 0) {
+          hedef.forEach(function(hn){
+            if (p[0] === "Güneş" && hn === "Güneş") return;
+            var nl = N.noktalar[hn].lon;
+            [0, 90, 120, 180].forEach(function(asp){
+              (asp === 0 || asp === 180 ? [asp] : [asp, 360 - asp]).forEach(function(tt){
+                var f = function(t){ return norm(lon(b, t) - nl - tt + 180) - 180; }, a0 = f(t0), a1 = f(t1);
+                if ((a0 < 0) !== (a1 < 0) && Math.abs(a0 - a1) < 20) {
+                  var A_ = ASP.filter(function(z){ return z[0] === asp; })[0];
+                  E.push({ d: kes(f, t0, t1), tip: "aci", b: p[0] + " " + A_[2] + VS + " " + (hn === "Yükselen" ? "Yükselen" : "natal " + hn) + " · " + A_[1], a: TP[p[0]] + " " + NP[hn] + " " + A_[4] });
+                }
+              });
+            });
+          });
+        }
+      }
+    });
+    // Ay evreleri
+    [[0,"New Moon"],[180,"Full Moon"]].forEach(function(z){
+      var t = A.SearchMoonPhase(z[0], new Date(bas.getTime() - 12 * 3600e3), 32);
+      while (t && t.date - bas < 30.5 * 864e5) {
+        var ml = lon("Moon", t.date), ev = evBul(N, ml);
+        E.push({ d: t.date, tip: "ay", b: z[1] + " · " + BN[Math.floor(ml / 30)] + " burcunda", a: "In your house " + ev + ": " + EVS[ev] + ". " + (z[0] === 0 ? "A good day to start something new here or set an intention." : "Something here may come to a head and feelings may run high; time to let go of what needs to end.") });
+        t = A.SearchMoonPhase(z[0], new Date(t.date.getTime() + 5 * 864e5), 32);
+      }
+    });
+    // tutulmalar
+    try {
+      var gs = A.SearchGlobalSolarEclipse(bas); if (gs.peak.date - bas < 31 * 864e5) { var sl = lon("Sun", gs.peak.date), e1 = evBul(N, sl); E.push({ d: gs.peak.date, tip: "tut", b: "Solar eclipse · " + BN[Math.floor(sl / 30)] + " burcunda", a: "In your house " + e1 + ": " + EVS[e1] + ". A new page is turning here; hold off on big decisions for a few days." }); }
+      var ls = A.SearchLunarEclipse(bas); if (ls.peak.date - bas < 31 * 864e5) { var l2 = lon("Moon", ls.peak.date), e2 = evBul(N, l2); E.push({ d: ls.peak.date, tip: "tut", b: "Lunar eclipse · " + BN[Math.floor(l2 / 30)] + " burcunda", a: "In your house " + e2 + ": " + EVS[e2] + ". A chapter is closing here; emotions may run high." }); }
+    } catch(e){}
+    E.sort(function(a,b){ return a.d - b.d; });
+    OLAYLAR = E; takvimCiz("hepsi");
+  }
+  function takvimCiz(f){
+    var l = OLAYLAR.filter(function(e){ return f === "hepsi" || e.tip === f || (f === "retro" && e.tip === "tut"); });
+    $("takvim").innerHTML = l.length ? l.map(function(e){ return '<li><time datetime="' + iso(e.d) + '">' + e.d.getDate() + " " + AYL[e.d.getMonth()].slice(0,3) + "<small>" + ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"][e.d.getDay()] + '</small></time><i class="nk ' + (e.tip === "aci" ? "nk-aci" : e.tip) + '"></i><div><b>' + esc(e.b) + "</b><span>" + esc(e.a) + "</span></div></li>"; }).join("") : '<li><span></span><span></span><div class="bos">Nothing for this filter in the next 30 days.</div></li>';
+  }
+  $("filtre").addEventListener("click", function(ev){ var b = ev.target.closest("button"); if (!b) return; this.querySelectorAll("button").forEach(function(x){ x.classList.toggle("on", x === b); }); takvimCiz(b.dataset.f); });
+  $("icsBtn").onclick = function(){
+    takvimAc({ ad: "Astro Yuvam · My personal sky", olaylar: OLAYLAR.map(function(e){ return [iso(e.d), e.b.replace(/\uFE0E/g, ""), e.a]; }), dosya: "astroyuvam-30-gun.ics", url: "https://astroyuvam.com/en/my-cosmic-panel.html" });
+    if (window.gtag) gtag("event", "panel_ics");
+  };
+  function takvimAc(opt) { if (window.AYTakvim) return window.AYTakvim.ac(opt); var s = document.createElement("script"); s.src = "/en/js/takvim-ekle.js"; s.onload = function () { window.AYTakvim.ac(opt); }; document.head.appendChild(s); }
+
+  /* ---------- natal + bugün çift halkalı çark ---------- */
+  function cark(N){
+    var S = 460, C = S / 2, R0 = 222, R1 = 190, R2 = 158, R3 = 64, off = N.noktalar["Yükselen"] ? N.noktalar["Yükselen"].lon : N.gunes * 30;
+    function P(l, r){ var a = (180 + l - off) * Math.PI / 180; return [C + r * Math.cos(a), C - r * Math.sin(a)]; }
+    var h = '<svg viewBox="-18 -18 ' + (S + 36) + ' ' + (S + 36) + '" role="img" aria-label="Your birth chart and today’s sky">';
+    h += '<circle cx="' + C + '" cy="' + C + '" r="' + R0 + '" fill="rgba(4,6,13,.7)" stroke="rgba(217,185,106,.55)"/><circle cx="' + C + '" cy="' + C + '" r="' + R1 + '" fill="none" stroke="rgba(217,185,106,.35)"/><circle cx="' + C + '" cy="' + C + '" r="' + R2 + '" fill="none" stroke="rgba(217,185,106,.22)"/><circle cx="' + C + '" cy="' + C + '" r="' + R3 + '" fill="rgba(217,185,106,.05)" stroke="rgba(217,185,106,.22)"/>';
+    for (var s = 0; s < 12; s++) { var a = P(s * 30, R0), b = P(s * 30, R1), m = P(s * 30 + 15, (R0 + R1) / 2); h += '<line x1="' + a[0].toFixed(1) + '" y1="' + a[1].toFixed(1) + '" x2="' + b[0].toFixed(1) + '" y2="' + b[1].toFixed(1) + '" stroke="rgba(217,185,106,.35)"/><text x="' + m[0].toFixed(1) + '" y="' + m[1].toFixed(1) + '" fill="rgba(231,207,149,.85)" font-size="16">' + GL[s] + VS + '</text>'; }
+    var cusp = N.cusp || Array.apply(null, Array(12)).map(function(_, i){ return (N.gunes + i) * 30; });
+    cusp.forEach(function(cl, i){ var a = P(cl, R1), b = P(cl, R3), n = P(cl + norm(cusp[(i + 1) % 12] - cl) / 2, R3 + 12); var ana = i % 3 === 0 && N.cusp;
+      h += '<line x1="' + a[0].toFixed(1) + '" y1="' + a[1].toFixed(1) + '" x2="' + b[0].toFixed(1) + '" y2="' + b[1].toFixed(1) + '" stroke="' + (ana ? "rgba(231,207,149,.6)" : "rgba(143,155,184,.25)") + '" stroke-width="' + (ana ? 1.4 : 1) + '"/><text x="' + n[0].toFixed(1) + '" y="' + n[1].toFixed(1) + '" fill="#a39db6" font-size="10" font-family="Segoe UI,sans-serif">' + (i + 1) + '</text>'; });
+    function yerlestir(list, rYazi, adim, rT1, rT2, renk, boyut){
+      list.sort(function(a,b){ return a.l - b.l; }); var son = -99, kat = 0;
+      list.forEach(function(p){ kat = (p.l - son < 8) ? (kat + 1) % 3 : 0; son = p.l; var q = P(p.l, rYazi - kat * adim), t1 = P(p.l, rT1), t2 = P(p.l, rT2);
+        h += '<line x1="' + t1[0].toFixed(1) + '" y1="' + t1[1].toFixed(1) + '" x2="' + t2[0].toFixed(1) + '" y2="' + t2[1].toFixed(1) + '" stroke="' + renk + '" stroke-opacity=".7"/><text x="' + q[0].toFixed(1) + '" y="' + q[1].toFixed(1) + '" fill="' + renk + '" font-size="' + boyut + '">' + p.g + VS + '</text>'; });
+    }
+    var natal = PL.filter(function(p){ return N.noktalar[p[0]]; }).map(function(p){ return { l: N.noktalar[p[0]].lon, g: p[2] }; });
+    var d = new Date(), trans = PL.map(function(p){ return { l: norm(lon(p[1], d)), g: p[2] }; });
+    yerlestir(natal, R2 - 18, 18, R2, R2 - 7, "#f0e6d2", 15);
+    yerlestir(trans, (R1 + R2) / 2, 0, R1, R1 - 5, "#e7cf95", 14);
+    if (N.noktalar["Yükselen"]) { var ac = P(N.noktalar["Yükselen"].lon, R0 + 12); h += '<text x="' + ac[0].toFixed(1) + '" y="' + ac[1].toFixed(1) + '" fill="#e7cf95" font-size="11" font-family="Segoe UI,sans-serif" font-weight="700">AC</text>'; }
+    h += '<text x="' + C + '" y="' + (C - 6) + '" fill="#e7cf95" font-size="12" font-family="Segoe UI,sans-serif">today</text><text x="' + C + '" y="' + (C + 12) + '" fill="#a39db6" font-size="11" font-family="Segoe UI,sans-serif">' + d.getDate() + " " + AYL[d.getMonth()] + '</text></svg>';
+    $("cark").innerHTML = h;
+    var uc = [["Güneş","Sun"],["Ay","Moon"],["Yükselen","Rising"]];
+    $("ucbuyuk").innerHTML = uc.map(function(u){ var p = N.noktalar[u[0]]; return '<div><b><span class="sym">' + (p ? GL[Math.floor(p.lon / 30)] + VS : "?") + '</span> ' + (p ? BN[Math.floor(p.lon / 30)] : "Birth time needed") + '</b><span>' + u[1] + '</span></div>'; }).join("");
+    $("gTablo").innerHTML = "<tr><th>Planet</th><th>At birth</th><th>Today</th></tr>" + PL.map(function(p){ var n = N.noktalar[p[0]], t = norm(lon(p[1], d));
+      return "<tr><td><span class='sym'>" + p[2] + VS + "</span> " + p[0] + "</td><td>" + (n ? BN[Math.floor(n.lon / 30)] + " " + Math.floor(n.lon % 30) + "°" + (n.ev ? " · " + n.ev + "H" : "") : "–") + "</td><td>" + BN[Math.floor(t / 30)] + " · " + evBul(N, t) + "H</td></tr>"; }).join("");
+  }
+
+  /* ---------- akış ---------- */
+
+  /* ---------- panel 2: üst özet, element dengesi, geri giden gezegenler, sekmeler ---------- */
+  var SON_ACI = [];
+  function trh(t){ var y = new Date().getFullYear(); return t.getDate() + " " + AYL[t.getMonth()] + (t.getFullYear() !== y ? " " + t.getFullYear() : ""); }
+  function ucBuyuk(N){
+    var k = $("pnUc"); if (!k) return;
+    k.innerHTML = ["Güneş","Ay","Yükselen"].filter(function(a){ return N.noktalar[a] && (a !== "Yükselen" || N.saat); }).map(function(a){
+      var b = Math.floor(N.noktalar[a].lon / 30); return '<span><i class="sym">' + GL[b] + VS + '</i><b>' + BN[b] + '</b><small>' + a + '</small></span>'; }).join("");
+  }
+  function akis(){
+    var k = $("pnAkis"); if (!k) return; var u = 0, z = 0, o = 0;
+    SON_ACI.slice(0, 6).forEach(function(x){ var t = x.a[3]; if (t === "uyum") u++; else if (t === "zor") z++; else o++; });
+    var b, a;
+    if (!(u + z + o)) { b = "A calm sky"; a = "No planet is making a tight aspect to your chart today. The house the Moon is in sets the tone of the day."; }
+    else if (u > z) { b = "An easy-flowing day"; a = "Most of the aspects touching your chart are supportive. A good time to move up something you’ve been putting off."; }
+    else if (z > u) { b = "A day that takes effort"; a = "Most of the aspects touching your chart are challenging. Taking things one at a time works better than rushing decisions."; }
+    else { b = "A day that cuts both ways"; a = "Supportive and challenging aspects are in balance. The aspects below show where you can relax and where to be careful."; }
+    k.innerHTML = '<div class="k">Today’s flow</div><b>' + b + '</b><p>' + a + '</p>' + ((u + z + o) ? '<div class="cub"><i class="u" style="flex:' + u + '"></i><i class="o" style="flex:' + o + '"></i><i class="z" style="flex:' + z + '"></i></div><div class="lej"><span>' + u + ' destekleyen</span><span>' + o + ' conjunctions</span><span>' + z + ' zorlayan</span></div>' : '');
+  }
+  var ELM = [
+    ["Fire","You can’t settle until you’re moving. When you believe in something, you start fast and pull the people around you along.","Instead of waiting for the urge to start something, setting a small first step works well for you."],
+    ["Earth","You want results you can hold. You’re patient and you keep your word; for you, trust is built on solid things.","Putting plans into action and keeping a routine may not come naturally to you; a calendar and a list make it easier."],
+    ["Air","You think by talking, asking and connecting. You get bored quickly where there’s no exchange of ideas.","Putting feelings into words and seeing things from the outside may take you time; writing or talking to someone helps you balance."],
+    ["Su","You sense the mood of a room before anyone else. You don’t easily let go of the people and places you bond with.","Noticing and showing your feelings may take you time; making a quiet space for yourself helps you balance."]];
+  var NIT = [["Cardinal","you’re often the one who starts things"],["Fixed","you’re the one who sees things through to the end"],["Mutable","changing direction as things change comes easily to you"]];
+  function element(N){
+    var k = $("pnElem"); if (!k) return; var ad = ["Güneş","Ay","Merkür","Venüs","Mars","Jüpiter","Satürn"]; if (N.saat) ad.push("Yükselen");
+    var E = [0,0,0,0], M = [0,0,0], kim = [[],[],[],[]], top = 0;
+    ad.forEach(function(a){ var n = N.noktalar[a]; if (!n) return; var b = Math.floor(n.lon / 30), w = (a === "Güneş" || a === "Ay" || a === "Yükselen") ? 2 : 1; E[b % 4] += w; M[b % 3] += w; kim[b % 4].push(a); top += w; });
+    if (!top) return;
+    var enb = 0, enk = 0, mb = 0; for (var i = 1; i < 4; i++) { if (E[i] > E[enb]) enb = i; if (E[i] < E[enk]) enk = i; } for (i = 1; i < 3; i++) if (M[i] > M[mb]) mb = i;
+    var mx = Math.max.apply(null, E), tekEnk = E.filter(function(x){ return x === E[enk]; }).length === 1;
+    $("pnElemBolum").classList.remove("gizli");
+    k.innerHTML = '<div class="kart"><div class="pn-el">' + ELM.map(function(e, j){
+        return '<div class="sat"><b>' + e[0] + '</b><i><u style="width:' + Math.round(E[j] / mx * 100) + '%"></u></i><em>' + E[j] + '</em>' + (kim[j].length ? '<div class="kim">' + kim[j].join(" · ") + '</div>' : '') + '</div>'; }).join("") + '</div></div>' +
+      '<div class="kart pn-ely"><b>Your strongest element: ' + ELM[enb][0] + '</b><p>' + ELM[enb][1] + '</p>' + (tekEnk && enk !== enb ? '<b>Your weakest element: ' + ELM[enk][0] + '</b><p>' + ELM[enk][2] + '</p>' : '') +
+      '<div class="pn-mod">' + NIT.map(function(m, j){ return '<span' + (j === mb ? ' class="on"' : '') + '>' + m[0] + ' ' + M[j] + '</span>'; }).join("") + '</div><small style="margin-top:12px">Your modalities lean toward ' + NIT[mb][0].toLowerCase() + ' signs: ' + NIT[mb][1] + '.</small></div>';
+  }
+  var RTM = {"Merkür":"It pays to double-check messages, plans and contracts.","Venüs":"Old issues may come back up in relationships and spending.","Mars":"Finishing what’s half done goes more smoothly than starting something new.","Jüpiter":"A time to review your plan in the area where you want to grow.","Satürn":"A time to strengthen the foundations where you’ve taken on responsibility.","Uranüs":"Your wish for change is ripening inside; a time to prepare rather than make sudden moves.","Neptün":"Telling dreams from reality gets easier; a time to weigh your expectations again.","Plüton":"A time to absorb a change that’s been running deep."};
+  function retro(N){
+    var k = $("pnRetro"); if (!k) return; var d = new Date(), G = 864e5, geri = [], sira = [];
+    function hz(body, t){ var x = norm(lon(body, new Date(t.getTime() + G / 4)) - lon(body, new Date(t.getTime() - G / 4))); return x > 180 ? x - 360 : x; }
+    PL.forEach(function(p){
+      if (p[0] === "Güneş" || p[0] === "Ay") return; var simdi = hz(p[1], d) < 0, t = null;
+      for (var i = 1; i <= 200; i++) { var g = new Date(d.getTime() + i * G); if ((hz(p[1], g) < 0) !== simdi) { var x0 = new Date(g.getTime() - G), x1 = g; for (var j = 0; j < 12; j++) { var xm = new Date((x0.getTime() + x1.getTime()) / 2); if ((hz(p[1], xm) < 0) === simdi) x0 = xm; else x1 = xm; } t = x1; break; } }
+      if (simdi) geri.push({ p: p, t: t, ev: evBul(N, lon(p[1], d)) });
+      else if (t && ["Merkür","Venüs","Mars"].indexOf(p[0]) >= 0) sira.push({ p: p, t: t });
+    });
+    $("pnRetroBolum").classList.remove("gizli");
+    k.innerHTML = (geri.length ? '<div class="pn-rt">' + geri.map(function(x){
+        return '<div class="r"><div class="ad"><i class="sym">' + x.p[2] + VS + '</i>' + x.p[0] + '</div><div class="ne">Retrograde' + (x.t ? ' · ends ' + trh(x.t) : '') + '</div><p>' + RTM[x.p[0]] + ' In your chart: <b>house ' + x.ev + '</b>: ' + EVK[x.ev] + '.</p></div>'; }).join("") + '</div>'
+      : '<div class="bos">No planets are retrograde right now; they’re all moving forward.</div>') +
+      (sira.length ? '<div class="pn-sira">' + sira.sort(function(a, b){ return a.t - b.t; }).map(function(x){ return '<span>Next ' + x.p[0] + ' retrograde: <b>' + trh(x.t) + '</b></span>'; }).join("") + '</div>' : '');
+  }
+  function pn2(N){ try { ucBuyuk(N); akis(); element(N); } catch(e){} setTimeout(function(){ try { retro(N); } catch(e){} }, 300); }
+  (function(){
+    var nav = $("pnNav"); if (!nav) return;
+    var bs = [].slice.call(nav.querySelectorAll("button")), vs = [].slice.call(document.querySelectorAll(".pn-view"));
+    function sec(v, kaydir){
+      if (!bs.some(function(b){ return b.getAttribute("data-v") === v; })) v = "bugun";
+      bs.forEach(function(b){ var o = b.getAttribute("data-v") === v; b.classList.toggle("on", o); b.setAttribute("aria-selected", o ? "true" : "false"); if (o) nav.scrollLeft = b.offsetLeft - nav.clientWidth / 2 + b.clientWidth / 2; });
+      vs.forEach(function(x){ x.classList.toggle("on", x.getAttribute("data-v") === v); });
+      try { history.replaceState(null, "", "#" + v); } catch(e){}
+      if (kaydir) { var y = nav.getBoundingClientRect().top + window.pageYOffset; if (window.pageYOffset > y) window.scrollTo(0, y); if (window.gtag) gtag("event", "panel_sekme", { sekme: v }); }
+    }
+    nav.addEventListener("click", function(e){ var b = e.target.closest ? e.target.closest("button[data-v]") : null; if (b) sec(b.getAttribute("data-v"), 1); });
+    sec((location.hash || "").slice(1), 0);
+  })();
+  function paneliAc(prof){
+    goster("yukleniyor");
+    natalGetir(prof).then(function(j){
+      if (!j || !j.ok) throw new Error((j && j.mesaj) || "harita");
+      var N = hazirla(j);
+      $("saatUyari").classList.toggle("gizli", N.saat);
+      seri(); bugun(N, prof); acilar(N); takvim(N); hafta(N, prof); cark(N); askHaritam(prof); pn2(N);
+      var ctx = { N: N, prof: prof, A: A, lon: lon, evBul: evBul, hazirla: hazirla, EVS: EVS, GUNET: GUNET, sb: sb, kullanici: kullanici, api: API.replace("/api/harita", "") };
+      [["AYDefter", "/en/js/ay-defteri.js?v=4"], ["AYKapsul", "/en/js/zaman-kapsulu.js?v=2"], ["AYAlbum", "/en/js/arkana-albumu.js?v=2"]].forEach(function(m){
+        if (window[m[0]]) window[m[0]].baslat(ctx); else { var sc = document.createElement("script"); sc.src = m[1]; sc.onload = function(){ window[m[0]] && window[m[0]].baslat(ctx); }; document.head.appendChild(sc); } });
+      if (window.AYPanelEk) window.AYPanelEk.baslat(ctx); else { var pe = document.createElement("script"); pe.src = "/en/js/panel-ek.js?v=3"; pe.onload = function(){ window.AYPanelEk && window.AYPanelEk.baslat(ctx); }; document.head.appendChild(pe); }
+      goster("panel");
+      if (window.gtag) gtag("event", "panel_acildi");
+    }).catch(function(e){
+      goster("dogumGerek");
+      $("dMsg").textContent = e.message === "harita" ? "We couldn’t calculate your chart right now. Could you check your details and try again in a moment?" : "We couldn’t calculate your chart right now (" + e.message + "). Could you check your details and try again?";
+      $("dTarih").value = prof.birthDate || ""; $("dSaat").value = prof.birthTime || ""; $("dYer").value = prof.birthPlace || "";
+    });
+  }
+  var kullanici = null;
+  $("dogumForm").addEventListener("submit", async function(e){
+    e.preventDefault(); var t = $("dTarih").value, s = $("dSaat").value, y = $("dYer").value.trim();
+    if (!t || !y) { $("dMsg").textContent = "Birth date and place are required."; return; }
+    $("dKaydet").disabled = true; $("dMsg").textContent = "Kaydediliyor…";
+    var m = (kullanici && kullanici.user_metadata) || {};
+    var r = await sb.auth.updateUser({ data: { full_name: m.full_name || "", birth_date: t, birth_time: s || "", birth_place: y } });
+    $("dKaydet").disabled = false;
+    if (r.error) { $("dMsg").textContent = "Couldn’t save. Could you try again?"; return; }
+    paneliAc({ name: m.full_name || "", birthDate: t, birthTime: s || "", birthPlace: y });
+  });
+  function genelGok(){
+    try { var d = new Date(), ml = lon("Moon", d), faz = A.MoonPhase(d), yuzde = Math.round((1 - Math.cos(faz * Math.PI / 180)) / 2 * 100);
+      var ug = indir(String(d.getDate()) .split("").concat(String(d.getMonth()+1).split(""), String(d.getFullYear()).split("")).reduce(function(a,b){ return a + +b; }, 0));
+      $("genelGok").innerHTML = "Right now the Moon is in <b>" + BN[Math.floor(ml / 30)] + "</b>, " + yuzde + "% illuminated; today’s universal number is <b>" + ug + "</b>. But which of your houses is the Moon in, and what’s your personal day number? The Cosmic Panel reads that against your chart every morning. Sign up free; it’s ready in 30 seconds."; } catch(e){}
+  }
+  (async function init(){
+    try {
+      var s = await sb.auth.getSession(), sess = s && s.data && s.data.session;
+      if (!sess) { genelGok(); goster("girisGerek"); return; }
+      kullanici = sess.user; var m = kullanici.user_metadata || {};
+      var prof = { name: m.full_name || m.name || "", birthDate: m.birth_date || "", birthTime: m.birth_time || "", birthPlace: m.birth_place || "" };
+      if (!prof.birthDate || !prof.birthPlace) { goster("dogumGerek"); $("dTarih").value = prof.birthDate; $("dSaat").value = prof.birthTime; $("dYer").value = prof.birthPlace; return; }
+      paneliAc(prof);
+    } catch(e) { genelGok(); goster("girisGerek"); }
+  })();
+})();
+</script>
+<div id="ay-cerez" class="ac-in" role="note" aria-label="Cookie notice"><div class="ay-cerez-in"><p class="ay-cerez-tx">We use cookies to improve your experience and to measure site visits. For details, see our <a href="/en/privacy-policy.html">Privacy Policy</a>.</p><div class="ay-cerez-bt"><button type="button" class="ay-cerez-kabul">Got it</button></div></div></div>
+<script>try{if(localStorage.getItem("ay_cerez_bilgi_v1")==="1"){var c=document.getElementById("ay-cerez");c.parentNode.removeChild(c);}}catch(e){}</script>
+</body>
+</html>

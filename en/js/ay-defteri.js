@@ -278,9 +278,9 @@
       rg.addColorStop(0, "rgba(255,246,216,.9)"); rg.addColorStop(1, "rgba(217,185,106,0)"); x.fillStyle = rg; x.beginPath(); x.arc(px, py, p.r * 14, 0, 7); x.fill();
       x.fillStyle = "#fff4cf"; x.beginPath(); x.arc(px, py, p.r * 2.4, 0, 7); x.fill(); });
     x.fillStyle = "#d9b96a"; x.font = "600 36px 'Segoe UI',sans-serif"; x.fillText("Light your own constellation → astroyuvam.com", W / 2, 1250);
-    c.toBlob(function (blob) { if (!blob) return; var f = null; try { f = new File([blob], "/takimyildizim.png", { type: "image/png" }); } catch (e) {}
+    c.toBlob(function (blob) { if (!blob) return; var f = null; try { f = new File([blob], "takimyildizim.png", { type: "image/png" }); } catch (e) {}
       if (f && navigator.canShare && navigator.canShare({ files: [f] })) navigator.share({ files: [f], title: ad }).catch(function () {});
-      else { var a = document.createElement("a"), u = (window.URL || window.webkitURL).createObjectURL(blob); a.href = u; a.download = "/takimyildizim.png"; document.body.appendChild(a); a.click(); setTimeout(function () { a.remove(); }, 1500); }
+      else { var a = document.createElement("a"), u = (window.URL || window.webkitURL).createObjectURL(blob); a.href = u; a.download = "takimyildizim.png"; document.body.appendChild(a); a.click(); setTimeout(function () { a.remove(); }, 1500); }
       if (window.gtag) gtag("event", "takimyildiz_kart"); }, "image/png");
   }
   var secGun = null; // bugün mü dün mü kaydediliyor

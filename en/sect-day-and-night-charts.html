@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>(function(){var d=document.documentElement,h=location.hostname.slice(-11)==="githack.com"?location.pathname.split("/").slice(0,4).join("/")+"/":"/",p=location.pathname.slice(h.length).replace(/\.html$/,"").split("/"),q=p[0]==="en"?(p.shift(),"en__"):"",k=q+(p.length>1?p[0]+"__x":(p[0]||"index")),u=[h+"/tema-acik.css"].concat(/index$/.test(k)?[]:[h+"tema/"+k+".css"]);function y(){if(!document.getElementById("ay-tema-css"))u.forEach(function(f,i){var l=document.createElement("link");if(!i)l.id="ay-tema-css";l.rel="stylesheet";l.href=f;document.head.appendChild(l)})}try{if(localStorage.getItem("ay-tema")==="acik"){d.setAttribute("data-tema","acik");document.write(u.map(function(f,i){return'<link '+(i?"":'id="ay-tema-css" ')+'rel="stylesheet" href="'+f+'">'}).join(""))}}catch(e){}document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".am-tema");if(!b)return;var a=d.getAttribute("data-tema")!=="acik";if(a){y();d.setAttribute("data-tema","acik")}else d.removeAttribute("data-tema");try{localStorage.setItem("ay-tema",a?"acik":"koyu")}catch(x){}})})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<title>Sect in Astrology: Day Chart or Night Chart Calculator | Astro Yuvam</title>
+<meta name="description" content="Is your birth chart a day or night chart? Learn what sect is, how the Sun's place above or below the horizon shows it and how it changes Mars and Saturn.">
+<link rel="canonical" href="https://astroyuvam.com/en/sect-day-and-night-charts.html">
+<link rel="alternate" hreflang="tr" href="https://astroyuvam.com/sekt-gunduz-gece-haritasi.html">
+<link rel="alternate" hreflang="en" href="https://astroyuvam.com/en/sect-day-and-night-charts.html">
+<link rel="alternate" hreflang="x-default" href="https://astroyuvam.com/en/sect-day-and-night-charts.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Astro Yuvam"><meta property="og:locale" content="en_US">
+<meta property="og:title" content="Sect in Astrology: Day Chart or Night Chart Calculator"><meta property="og:description" content="Is your birth chart a day or night chart? Learn what sect is, how the Sun's place above or below the horizon shows it and how it changes Mars and Saturn."><meta property="og:url" content="https://astroyuvam.com/en/sect-day-and-night-charts.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon-32x32.png" sizes="32x32"><link rel="icon" href="/favicon-16x16.png" sizes="16x16">
+<style>
+  :root{--bg-1:#03050b;--bg-2:#04060d;--panel:#0b1020;--panel-2:#0e1630;--gold:#d9b96a;--gold-soft:#e7cf95;--cream:#f0e6d2;--muted:#a39db6;--line:#1f2942}
+  *{box-sizing:border-box}html,body{margin:0}
+  body{background:radial-gradient(ellipse at 50% -10%, #0e1630 0%, var(--bg-2) 55%, var(--bg-1) 100%) fixed;color:var(--cream);font-family:Georgia,'Times New Roman',serif;min-height:100vh;-webkit-font-smoothing:antialiased;line-height:1.8}
+  a{color:var(--gold);text-decoration:none}
+  .wrap{max-width:760px;margin:0 auto;padding:0 20px 60px}
+  .kicker{font-family:'Segoe UI',system-ui,sans-serif;font-size:11.5px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);opacity:.85;text-align:center;margin:22px 0 0}
+  h1{font-size:32px;line-height:1.25;margin:10px 0 8px;font-weight:600;text-align:center}
+  .yazi-meta{font-family:'Segoe UI',system-ui,sans-serif;font-size:13px;color:var(--muted);text-align:center}
+  .etiketler{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:12px 0 4px}
+  .etiketler span{background:rgba(217,185,106,.08);border:1px solid var(--line);border-radius:20px;padding:4px 12px;font-family:'Segoe UI',system-ui,sans-serif;font-size:12px;color:var(--cream)}
+  .ozet{font-size:18px;color:#efe7f6;font-style:italic;text-align:center;max-width:620px;margin:16px auto 0}
+  hr.ayrac{border:none;border-top:1px solid var(--line);max-width:80px;margin:26px auto}
+  h2{font-size:22px;color:var(--gold-soft);margin:34px 0 10px;font-weight:600}
+  h3{font-size:19px;margin:0}
+  p{font-size:16.5px;color:#efe7f6}
+  .soru{font-weight:bold;color:var(--cream);margin:20px 0 4px}
+  .tablo{width:100%;border-collapse:collapse;margin:18px 0;font-family:'Segoe UI',system-ui,sans-serif;font-size:13.5px}
+  .tablo th,.tablo td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+  .tablo th{background:rgba(217,185,106,.10);color:var(--gold-soft);font-weight:600}
+  .tablo td{color:#efe7f6}
+  .tablo tr:nth-child(even) td{background:rgba(217,185,106,.03)}
+  .tablo-kap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .kapanis{font-size:16.5px;color:#efe7f6;background:rgba(217,185,106,.05);border-left:3px solid var(--gold);padding:14px 18px;border-radius:0 10px 10px 0;margin:28px 0}
+  .cta-kutu{text-align:center;margin:32px 0 0;background:linear-gradient(180deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:24px 22px}
+  .cta-kutu h3{margin:0 0 8px;font-size:18px}
+  .cta-kutu p{font-family:'Segoe UI',system-ui,sans-serif;font-size:14px;color:var(--muted);margin:0 0 14px}
+  .cta{display:inline-block;background:linear-gradient(180deg,var(--gold-soft),var(--gold));color:#2a1e08;font-weight:bold;padding:12px 24px;border-radius:30px;font-size:15px;font-family:'Segoe UI',system-ui,sans-serif}
+  .ilgili{margin-top:26px}
+  .ilgili .b{font-family:'Segoe UI',system-ui,sans-serif;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);opacity:.85;margin-bottom:10px;text-align:center}
+  .ilgili .satir{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+  .ilgili a{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 16px;color:var(--cream);font-family:'Segoe UI',system-ui,sans-serif;font-size:14px;transition:background .15s,border-color .15s}
+  .ilgili a:hover{background:rgba(217,185,106,.10);border-color:var(--gold)}
+  .disclaimer{font-family:'Segoe UI',system-ui,sans-serif;font-size:12.5px;color:var(--muted);max-width:580px;margin:26px auto 0;line-height:1.6;text-align:center}
+  .geri{display:block;text-align:center;margin-top:28px;font-family:'Segoe UI',system-ui,sans-serif;font-size:14px}
+  /* burç kısayolları */
+  .kisayol{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:22px 0 6px}
+  @media(max-width:560px){.kisayol{grid-template-columns:repeat(4,1fr)}}
+  .kisayol a{display:flex;flex-direction:column;align-items:center;gap:2px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:9px 4px;font-family:'Segoe UI',system-ui,sans-serif;font-size:12px;color:var(--cream)}
+  .kisayol a:hover{border-color:var(--gold)}
+  .kisayol b{font-family:'Segoe UI Symbol',serif;font-size:20px;color:var(--gold);font-weight:normal;line-height:1.1}
+  /* burç kartı */
+  .burc-kart{background:linear-gradient(180deg,rgba(14,22,48,.55),rgba(11,16,32,.55));border:1px solid var(--line);border-radius:16px;padding:18px 20px 6px;margin:18px 0;scroll-margin-top:80px}
+  .burc-bas{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+  .burc-bas .gl{font-family:'Segoe UI Symbol',serif;font-size:30px;color:var(--gold);line-height:1;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;flex:none;background:rgba(217,185,106,.06)}
+  .burc-bas a.ozel{margin-left:auto;font-family:'Segoe UI',system-ui,sans-serif;font-size:12.5px}
+  .cipler{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}
+  .cip{font-family:'Segoe UI',system-ui,sans-serif;font-size:12px;border-radius:20px;padding:4px 10px;border:1px solid var(--line);background:rgba(217,185,106,.06);color:var(--cream)}
+  .cip i{font-style:normal;color:var(--gold-soft)}
+  .cip.sat{background:rgba(108,148,240,.10)}
+  .cip.tut{background:rgba(229,155,176,.08)}
+  /* zaman şeridi */
+  .serit{background:rgba(11,16,32,.6);border:1px solid var(--line);border-radius:16px;padding:16px 16px 12px;margin:20px 0;font-family:'Segoe UI',system-ui,sans-serif}
+  .serit .aylar{display:grid;grid-template-columns:92px 1fr;gap:8px;align-items:end}
+  .serit .ay-dizi{display:grid;grid-template-columns:repeat(12,1fr);font-size:10.5px;color:var(--muted);text-align:center}
+  .serit .iz{display:grid;grid-template-columns:92px 1fr;gap:8px;align-items:center;margin-top:9px}
+  .serit .ad{font-size:12px;color:var(--cream);text-align:right;line-height:1.2}
+  .serit .ray{position:relative;height:22px;background:rgba(255,255,255,.03);border-radius:6px}
+  .serit .par{position:absolute;top:3px;bottom:3px;border-radius:5px;font-size:10.5px;line-height:16px;padding:0 6px;color:#1b1406;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .serit .par.j{background:linear-gradient(90deg,#e7cf95,#d9b96a)}
+  .serit .par.s{background:#a99cf0}
+  .serit .par.r{background:repeating-linear-gradient(135deg,rgba(229,155,176,.85) 0 5px,rgba(229,155,176,.55) 5px 10px)}
+  .serit .nok{position:absolute;top:2px;width:18px;height:18px;margin-left:-9px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px}
+  .serit .nok.gunes{background:#e7cf95;color:#1b1406}
+  .serit .nok.ay{background:transparent;border:1.5px solid #cdd6ff;color:#cdd6ff}
+  .serit .lejant{display:flex;flex-wrap:wrap;gap:12px;font-size:11.5px;color:var(--muted);margin-top:12px;justify-content:center}
+  .serit .lejant span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+  .serit .lejant .lj::before{background:#d9b96a}.serit .lejant .ls::before{background:#a99cf0}
+  .serit .lejant .lr::before{background:rgba(229,155,176,.85)}.serit .lejant .lt::before{background:#e7cf95;border-radius:50%}
+  @media(max-width:560px){.serit .aylar,.serit .iz{grid-template-columns:62px 1fr}.serit .ad{font-size:10.5px}.serit .par{font-size:0;padding:0}}
+  /* sıralama kartı */
+  .sira{display:flex;gap:14px;background:linear-gradient(180deg,rgba(14,22,48,.55),rgba(11,16,32,.55));border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:16px 0}
+  .sira .no{flex:none;width:40px;height:40px;border-radius:50%;background:linear-gradient(180deg,var(--gold-soft),var(--gold));color:#2a1e08;font-family:'Segoe UI',system-ui,sans-serif;font-weight:bold;font-size:17px;display:flex;align-items:center;justify-content:center}
+  .sira .ic{flex:1;min-width:0}
+  .sira .ic h3 span{font-family:'Segoe UI Symbol',serif;color:var(--gold);margin-right:6px}
+  .sira .ic p{margin:6px 0 0}
+  .zaman{display:inline-block;font-family:'Segoe UI',system-ui,sans-serif;font-size:11.5px;letter-spacing:.3px;color:var(--gold-soft);border:1px solid rgba(217,185,106,.35);border-radius:20px;padding:2px 10px;margin-top:6px}
+  .ipucu{list-style:none;padding:0;margin:14px 0}
+  .ipucu li{position:relative;padding:8px 0 8px 26px;border-bottom:1px solid rgba(34,43,63,.6);font-size:16px;color:#efe7f6}
+  .ipucu li::before{content:"✦";position:absolute;left:4px;top:8px;color:var(--gold)}
+  /* ===== 2027 v2 ekleri ===== */
+  h2{scroll-margin-top:80px}
+  .burc-kart h2{font-size:23px;margin:0;color:var(--cream)}
+  .burc-kart h3{font-size:17.5px;color:var(--gold-soft);margin:18px 0 4px}
+  .burc-kart.secili{border-color:var(--gold);box-shadow:0 0 0 1px rgba(217,185,106,.35),0 10px 40px -18px rgba(217,185,106,.5)}
+  .sira.secili{border-color:var(--gold);box-shadow:0 0 0 1px rgba(217,185,106,.35)}
+  .sira h3{font-size:19px}
+  .kaynak{font-family:'Segoe UI',system-ui,sans-serif;font-size:11.5px;color:var(--muted);text-align:center;opacity:.8;margin:10px auto 0;max-width:560px;line-height:1.5}
+  .soru-blok h3.soru{font-size:16.5px;font-weight:bold;color:var(--cream);margin:22px 0 4px}
+  .soru-blok p{margin-top:4px}
+  /* okuma ilerleme çubuğu (JS'siz) */
+  .y-ilerleme{position:fixed;top:0;left:0;right:0;height:3px;z-index:60;background:linear-gradient(90deg,var(--gold),#f3dca0);transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
+  @supports (animation-timeline: scroll()){.y-ilerleme{animation:y-bar linear both;animation-timeline:scroll(root)}}
+  @keyframes y-bar{to{transform:scaleX(1)}}
+  @supports not (animation-timeline: scroll()){.y-ilerleme{display:none}}
+  /* kartlar kaydırınca belirir */
+  @supports (animation-timeline: view()){@media (prefers-reduced-motion:no-preference){.burc-kart,.sira,.y-fig,.y-kutu{animation:y-in linear both;animation-timeline:view();animation-range:entry 0% entry 40%}}}
+  @keyframes y-in{from{opacity:.001;transform:translateY(22px)}}
+  /* içindekiler */
+  .toc{background:rgba(11,16,32,.55);border:1px solid var(--line);border-radius:14px;padding:12px 18px;margin:22px 0;font-family:'Segoe UI',system-ui,sans-serif}
+  .toc summary{cursor:pointer;color:var(--gold-soft);font-size:13px;letter-spacing:2px;text-transform:uppercase;list-style:none}
+  .toc summary::-webkit-details-marker{display:none}
+  .toc summary::after{content:" ▾";opacity:.7}
+  .toc ol{margin:10px 0 2px;padding-left:22px;columns:2;column-gap:28px;font-size:14px;line-height:1.55}
+  .toc li{break-inside:avoid;margin:3px 0;color:var(--muted)}
+  .toc a{color:var(--cream)}.toc a:hover{color:var(--gold)}
+  @media(max-width:560px){.toc ol{columns:1}}
+  /* genel kutu */
+  .y-kutu{background:linear-gradient(180deg,rgba(14,22,48,.6),rgba(11,16,32,.6));border:1px solid var(--line);border-radius:18px;padding:18px 18px 16px;margin:20px 0;font-family:'Segoe UI',system-ui,sans-serif}
+  .y-kutu-b{font-size:11.5px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-bottom:10px;text-align:center}
+  .y-kucuk{font-family:'Segoe UI',system-ui,sans-serif;font-size:12.5px;color:var(--muted);line-height:1.55;margin:8px 0 0}
+  /* burç seçici */
+  .y-sec{margin:22px 0 0;font-family:'Segoe UI',system-ui,sans-serif}
+  .y-sec-b{text-align:center;font-size:12px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+  .y-sec-g{display:grid;grid-template-columns:repeat(6,1fr);gap:7px}
+  @media(max-width:560px){.y-sec-g{grid-template-columns:repeat(4,1fr)}}
+  .y-bb{appearance:none;border:1px solid var(--line);background:var(--panel);color:var(--cream);border-radius:12px;padding:8px 2px 7px;display:flex;flex-direction:column;align-items:center;gap:1px;font:12px 'Segoe UI',system-ui,sans-serif;cursor:pointer;transition:border-color .15s,background .15s,transform .15s}
+  .y-bb b{font-family:'Segoe UI Symbol','Noto Sans Symbols 2','DejaVu Sans',serif;font-weight:normal;font-size:21px;color:var(--gold);line-height:1.15}
+  .y-bb:hover{border-color:var(--gold)}
+  .y-bb.on{background:linear-gradient(180deg,var(--gold-soft),var(--gold));color:#2a1e08;border-color:var(--gold);transform:translateY(-1px)}
+  .y-bb.on b{color:#2a1e08}
+  /* kişisel özet */
+  .y-ozet{background:radial-gradient(ellipse at 20% 0%,rgba(217,185,106,.13),transparent 60%),linear-gradient(180deg,#161e30,#0b1020);border:1px solid rgba(217,185,106,.45);border-radius:20px;padding:20px 20px 16px;margin:14px 0 6px;font-family:'Segoe UI',system-ui,sans-serif;scroll-margin-top:80px}
+  .y-ozet h3{font-family:Georgia,serif;font-size:22px;margin:0}
+  .y-oz-bas{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+  .y-oz-bas .gl{font-family:'Segoe UI Symbol','Noto Sans Symbols 2',serif;font-size:30px;color:var(--gold);width:52px;height:52px;border-radius:50%;border:1px solid rgba(217,185,106,.5);display:flex;align-items:center;justify-content:center;background:rgba(217,185,106,.08);flex:none}
+  .y-oz-k{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold)}
+  .y-oz-t{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold-soft);margin:16px 0 6px}
+  .y-oz-iki{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:600px){.y-oz-iki{grid-template-columns:1fr}}
+  .y-l{list-style:none;padding:0;margin:0;font-size:14px;line-height:1.5;color:#efe7f6}
+  .y-l li{padding:6px 0 6px 20px;position:relative;border-bottom:1px solid rgba(34,43,63,.55)}
+  .y-l.iyi li::before{content:"✦";position:absolute;left:0;color:var(--gold)}
+  .y-l.dik li::before{content:"◆";position:absolute;left:1px;color:#e59bb0;font-size:11px;top:9px}
+  .y-l b{color:var(--cream)}
+  .y-not{font-family:Georgia,serif;font-size:15.5px;color:#efe7f6;margin:10px 0 0;line-height:1.7}
+  .y-tk{list-style:none;padding:0;margin:0;font-size:14px;counter-reset:none}
+  .y-tk li{display:grid;grid-template-columns:118px 1fr;gap:10px;padding:7px 0;border-bottom:1px solid rgba(34,43,63,.55);line-height:1.45;color:#efe7f6}
+  .y-tk time{color:var(--gold-soft);font-variant-numeric:tabular-nums}
+  .y-tk b{color:var(--cream);display:block}
+  .y-gizli{display:none!important}
+  .y-link{background:none;border:none;color:var(--gold);font:13.5px 'Segoe UI',system-ui,sans-serif;cursor:pointer;padding:8px 0}
+  .y-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .y-btn{appearance:none;border:none;cursor:pointer;background:linear-gradient(180deg,var(--gold-soft),var(--gold));color:#2a1e08;font:600 14px 'Segoe UI',system-ui,sans-serif;padding:10px 16px;border-radius:24px;display:inline-block}
+  .y-btn.y-ghost{background:transparent;color:var(--gold-soft);border:1px solid rgba(217,185,106,.45)}
+  .y-btn:hover{filter:brightness(1.06)}
+  .y-onizle img{display:block;width:180px;max-width:60%;border-radius:14px;border:1px solid var(--line);margin:14px 0 0;box-shadow:0 18px 40px -20px #000}
+  /* şans grafiği */
+  .y-graf-b{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold-soft);margin:16px 0 4px}
+  .y-graf svg{width:100%;height:auto;display:block}
+  .y-graf .gz{stroke:rgba(143,155,184,.18);stroke-width:1}
+  .y-graf rect{fill:rgba(217,185,106,.55);transition:fill .2s;transform-origin:center bottom;transform-box:fill-box}
+  @media (prefers-reduced-motion:no-preference){.y-graf rect{animation:y-grow .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*45ms)}}
+  @keyframes y-grow{from{transform:scaleY(.02)}}
+  .y-graf .bar{cursor:pointer;outline:none}
+  .y-graf .bar:hover rect,.y-graf .bar.on rect,.y-graf .bar:focus rect{fill:#f0d890}
+  .y-graf .ay{fill:var(--muted);font:12px 'Segoe UI',system-ui,sans-serif;text-anchor:middle}
+  .y-graf-not{font-size:14px;color:#efe7f6;min-height:22px;margin-top:4px}
+  .y-graf-not b{color:var(--gold-soft)}
+  /* gezegen çarkı */
+  .y-cark{font-family:'Segoe UI',system-ui,sans-serif}
+  .y-ck-ust{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+  .y-ck-tarih{font-family:Georgia,serif;font-size:19px;color:var(--cream)}
+  .y-ck-olay{display:flex;flex-wrap:wrap;gap:6px;min-height:24px}
+  .y-ck-ic{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:14px;align-items:center}
+  @media(max-width:620px){.y-ck-ic{grid-template-columns:1fr}}
+  .y-ck-svg{width:100%;height:auto;display:block;max-width:420px;margin:0 auto}
+  .y-ck-svg .c0{fill:rgba(4,6,13,.6);stroke:rgba(217,185,106,.55);stroke-width:1.2}
+  .y-ck-svg .c1{fill:none;stroke:rgba(217,185,106,.28);stroke-width:1}
+  .y-ck-svg .merkez{fill:rgba(217,185,106,.06);stroke:rgba(217,185,106,.3)}
+  .y-ck-svg text{text-anchor:middle;dominant-baseline:central;font-family:'Segoe UI Symbol','Noto Sans Symbols 2','DejaVu Sans',sans-serif}
+  .y-ck-svg .gl{fill:rgba(231,207,149,.85);font-size:17px}
+  .y-ck-svg .gl.sec{fill:#fff1c8;font-size:20px}
+  .y-ck-svg .evno{fill:var(--muted);font:10px 'Segoe UI',system-ui,sans-serif}
+  .y-ck-svg .tik{stroke:rgba(240,230,210,.45);stroke-width:1}
+  .y-ck-svg .pl circle{fill:#121827;stroke:rgba(217,185,106,.55);stroke-width:1}
+  .y-ck-svg .pl text{fill:#f0e6d2;font-size:13px}
+  .y-ck-svg .p0 circle{fill:#3a2d10;stroke:#f3d27a}.y-ck-svg .p0 text{fill:#f7dc8c}
+  .y-ck-svg .p1 circle{stroke:#cdd6ff}.y-ck-svg .p5 circle{stroke:#f3d27a;stroke-width:1.6}.y-ck-svg .p6 circle{stroke:#a99cf0;stroke-width:1.6}
+  .y-ck-svg .rx{fill:#e59bb0;font:bold 9px 'Segoe UI',system-ui,sans-serif}
+  .y-ck-liste{list-style:none;margin:0;padding:0;font-size:13.5px}
+  .y-ck-liste li{display:grid;grid-template-columns:22px 62px 1fr auto;gap:6px;align-items:center;padding:4px 0;border-bottom:1px solid rgba(34,43,63,.5);color:#efe7f6}
+  .y-ck-liste .pg{font-family:'Segoe UI Symbol','Noto Sans Symbols 2',serif;color:var(--gold);font-weight:normal;text-align:center}
+  .y-ck-liste .br{font-variant-numeric:tabular-nums}
+  .y-ck-liste .ev{font-size:11.5px;color:var(--gold-soft);border:1px solid rgba(217,185,106,.3);border-radius:10px;padding:0 7px}
+  .y-ck-liste i.rx{font-style:normal;color:#e59bb0;font-weight:bold;font-size:11px}
+  .y-ck-kontrol{display:grid;grid-template-columns:44px 1fr;gap:10px;align-items:center;margin-top:12px}
+  .y-ck-kontrol input{width:100%;accent-color:#d9b96a}
+  .y-ck-aylar{grid-column:2;display:grid;grid-template-columns:repeat(12,1fr);font-size:10px;color:var(--muted);text-align:center;margin-top:-4px}
+  .y-oynat{width:44px;height:44px;border-radius:50%;border:1px solid rgba(217,185,106,.5);background:rgba(217,185,106,.12);color:var(--gold-soft);font-size:15px;cursor:pointer}
+  /* tutulma figürleri */
+  .y-fig{margin:18px 0}
+  .y-fig svg{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line)}
+  .y-fig figcaption{font-family:'Segoe UI',system-ui,sans-serif;font-size:12.5px;color:var(--muted);text-align:center;margin-top:8px;line-height:1.5}
+  .y-iki{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:620px){.y-iki{grid-template-columns:1fr}}
+  .y-dg-l{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:14px;color:var(--cream);justify-content:center}
+  .y-dg-l input,.y-dg-l select{background:#060912;color:var(--cream);border:1px solid rgba(217,185,106,.45);border-radius:10px;padding:9px 12px;font:15px 'Segoe UI',system-ui,sans-serif;color-scheme:dark}
+  .y-tt{display:grid;grid-template-columns:200px 1fr;gap:18px;align-items:center;margin-top:14px}
+  @media(max-width:520px){.y-tt{grid-template-columns:1fr;justify-items:center;text-align:center}}
+  .y-tt-svg{width:200px;height:200px;border-radius:50%;box-shadow:0 0 0 1px var(--line),0 20px 50px -25px rgba(243,210,122,.5)}
+  .y-tt-yuz{font-family:Georgia,serif;font-size:44px;color:var(--gold-soft);line-height:1}
+  .y-tt-bilgi dl{display:grid;grid-template-columns:auto auto;gap:4px 14px;margin:12px 0 0;font-size:14px;justify-content:start}
+  @media(max-width:520px){.y-tt-bilgi dl{justify-content:center}}
+  .y-tt-bilgi dt{color:var(--muted)}.y-tt-bilgi dd{margin:0;color:var(--cream);font-variant-numeric:tabular-nums}
+  /* düğün kontrolü */
+  .y-dg-sonuc{margin-top:14px}
+  .y-dg-kart{border-radius:16px;padding:14px 16px;text-align:center;border:1px solid var(--line)}
+  .y-dg-kart.cok{background:linear-gradient(180deg,rgba(217,185,106,.28),rgba(217,185,106,.08));border-color:rgba(217,185,106,.7)}
+  .y-dg-kart.uygun{background:linear-gradient(180deg,rgba(120,200,160,.20),rgba(120,200,160,.05));border-color:rgba(120,200,160,.55)}
+  .y-dg-kart.notr{background:rgba(143,155,184,.10)}
+  .y-dg-kart.kacin{background:linear-gradient(180deg,rgba(229,120,140,.20),rgba(229,120,140,.05));border-color:rgba(229,120,140,.5)}
+  .y-dg-rozet{display:inline-block;font-weight:700;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:var(--cream)}
+  .y-dg-t{font-family:Georgia,serif;font-size:22px;color:var(--cream);margin-top:2px}
+  .y-dg-mini{font-size:12.5px;color:var(--muted)}
+  .y-dg-n{list-style:none;padding:0;margin:12px 0 0;font-size:14px;line-height:1.5}
+  .y-dg-n li{padding:6px 0 6px 24px;position:relative;border-bottom:1px solid rgba(34,43,63,.55);color:#efe7f6}
+  .y-dg-n li::before{position:absolute;left:2px;top:6px;font-weight:bold}
+  .y-dg-n .na::before{content:"✓";color:#8fd8b0}.y-dg-n .ne::before{content:"✕";color:#e98ea2}.y-dg-n .nn::before{content:"◌";color:var(--muted)}
+  .y-dg-ay{margin-top:12px;font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+  .y-dg-ay button.cip{cursor:pointer;font:12px 'Segoe UI',system-ui,sans-serif;color:var(--cream)}
+  /* yıl takvimi */
+  .y-tv{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  @media(max-width:760px){.y-tv{grid-template-columns:repeat(3,1fr)}}
+  @media(max-width:520px){.y-tv{grid-template-columns:repeat(2,1fr)}}
+  .y-tv .ay-ad{font-size:12.5px;color:var(--gold-soft);text-align:center;margin-bottom:4px;letter-spacing:.5px}
+  .y-tv .hg{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}
+  .y-tv .hg i{font-style:normal;font-size:8.5px;color:var(--muted);text-align:center}
+  .y-tv .gn{appearance:none;border:none;border-radius:4px;font:10.5px 'Segoe UI',system-ui,sans-serif;padding:3px 0;cursor:pointer;color:#efe7f6;background:rgba(143,155,184,.10);font-variant-numeric:tabular-nums}
+  .y-tv .gn.cok{background:#d9b96a;color:#2a1e08;font-weight:700}
+  .y-tv .gn.uygun{background:rgba(120,200,160,.42)}
+  .y-tv .gn.kacin{background:rgba(229,120,140,.22);color:rgba(231,236,246,.6)}
+  .y-tv .gn.on{outline:2px solid #fff;outline-offset:1px}
+  .y-tv-lej{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;font-size:12px;color:var(--muted);margin-top:12px}
+  .y-tv-lej span::before{content:"";display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+  .y-tv-lej .cok::before{background:#d9b96a}.y-tv-lej .uygun::before{background:rgba(120,200,160,.6)}.y-tv-lej .notr::before{background:rgba(143,155,184,.25)}.y-tv-lej .kacin::before{background:rgba(229,120,140,.4)}
+  /* statik tablo detayları */
+  details.y-det{margin:14px 0 8px;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:rgba(4,6,13,.35);font-family:'Segoe UI',system-ui,sans-serif}
+  details.y-det summary{cursor:pointer;color:var(--gold-soft);font-size:14px}
+  details.y-det .tablo{font-size:13px}
+  .etiket-ic{display:inline-block;font-family:'Segoe UI',system-ui,sans-serif;font-size:11px;color:#2a1e08;background:var(--gold-soft);border-radius:8px;padding:0 6px;margin-left:4px;vertical-align:2px}
+  .gl-i{font-family:'Segoe UI Symbol','Noto Sans Symbols 2',serif;color:var(--gold)}
+  .noscript-uyari{font-size:13px;color:var(--muted)}
+  .ipucu-no{padding-left:22px;margin:14px 0}
+  .ipucu-no li{padding:7px 0;border-bottom:1px solid rgba(34,43,63,.6);font-size:16px;color:#efe7f6}
+  .ipucu-no li::marker{color:var(--gold);font-family:'Segoe UI',system-ui,sans-serif;font-weight:bold}
+  /* tembel yüklenen araçlar için yer ayır (sayfa kaymasın) */
+  [data-y27="cark"]:not(.y27-on){min-height:560px}
+  [data-y27="tutulma"]:not(.y27-on){min-height:260px}
+  [data-y27="dugun"]:not(.y27-on){min-height:330px}
+  [data-y27="takvim"]:not(.y27-on){min-height:640px}
+  @media(max-width:620px){[data-y27="cark"]:not(.y27-on){min-height:900px}[data-y27="tutulma"]:not(.y27-on){min-height:520px}[data-y27="takvim"]:not(.y27-on){min-height:1450px}}
+
+/* Hız: burç kartları görünür olana kadar çizilmez (görünüm değişmez) */
+.burc-kart{content-visibility:auto;contain-intrinsic-size:auto 1700px}
+@media(max-width:700px){.burc-kart{contain-intrinsic-size:auto 2300px}}
+@media(max-width:520px){.burc-kart{contain-intrinsic-size:auto 3050px}}
+@media(max-width:400px){.burc-kart{contain-intrinsic-size:auto 3500px}}
+
+  .ev-kutu{background:radial-gradient(ellipse at 10% 0%,rgba(108,148,240,.16),transparent 55%),linear-gradient(180deg,rgba(14,22,48,.8),rgba(11,16,32,.8));border:1px solid rgba(217,185,106,.45);border-radius:22px;padding:20px 18px;margin:22px 0;font-family:'Segoe UI',system-ui,sans-serif}
+  .ev-kutu-b{text-align:center;font-size:12px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+  .ev-form{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px}
+  @media(max-width:560px){.ev-form{grid-template-columns:1fr}}
+  .ev-form .tam{grid-column:1/-1}
+  .ev-form label{display:flex;flex-direction:column;gap:5px;font-size:12.5px;color:var(--muted)}
+  .ev-form input[type=text],.ev-form input[type=date],.ev-form input[type=time],.ev-form select,.ev-form input.dg-in{background:#060912;color:var(--cream);border:1px solid rgba(217,185,106,.45);border-radius:10px;padding:11px 12px;font:15px 'Segoe UI',system-ui,sans-serif;color-scheme:dark;width:100%}
+  .ev-cb{display:flex;align-items:center;gap:6px;font-size:12px;margin-top:2px}
+  .ev-btn{appearance:none;border:none;cursor:pointer;background:linear-gradient(180deg,var(--gold-soft),var(--gold));color:#2a1e08;font:600 15px 'Segoe UI',system-ui,sans-serif;padding:13px 18px;border-radius:24px;text-align:center;display:inline-block}
+  .ev-btn:disabled{opacity:.6}
+  .ev-btn.ev-ghost{background:transparent;color:var(--gold-soft);border:1px solid rgba(217,185,106,.45)}
+  .ev-msg{font-size:13px;color:var(--gold-soft);text-align:center;min-height:18px}
+  .ev-sonuc{margin-top:18px;border-top:1px solid var(--line);padding-top:18px;scroll-margin-top:80px}
+  .ev-ust{display:grid;grid-template-columns:300px 1fr;gap:16px;align-items:start}
+  @media(max-width:700px){.ev-ust{grid-template-columns:1fr}}
+  .ev-cark svg{width:100%;max-width:300px;height:auto;display:block;margin:0 auto}
+  .ev-cark svg text{text-anchor:middle;dominant-baseline:central;font-family:'Segoe UI Symbol','Noto Sans Symbols 2','DejaVu Sans',sans-serif}
+  .ev-lej{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;font-size:11.5px;margin-top:6px}
+  .ev-kartlar{display:grid;gap:10px}
+  .ev-kartlar.ev-iki{grid-template-columns:1fr 1fr;margin-top:10px}
+  @media(max-width:700px){.ev-kartlar.ev-iki{grid-template-columns:1fr}}
+  .ev-kart{background:rgba(4,6,13,.55);border:1px solid var(--line);border-radius:14px;padding:13px 14px}
+  .ev-kb{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}
+  .ev-deg{font-family:Georgia,serif;font-size:18px;color:var(--cream);margin:3px 0 4px}
+  .ev-kart p{font-size:14px;color:#e9e1f2;margin:4px 0 0;line-height:1.55}
+  .ev-kucuk{font-size:12.5px!important;color:var(--muted)!important}
+  .ev-uyari{background:rgba(229,155,176,.08);border:1px solid rgba(229,155,176,.35);border-radius:12px;padding:10px 14px;font-size:13.5px;color:#f3d0da;margin-bottom:12px}
+  .ev-partner-sonuc{margin-top:12px;background:rgba(217,185,106,.08);border:1px solid rgba(217,185,106,.35);border-radius:12px;padding:12px 14px;font-size:14px;color:var(--cream)}
+  .ev-zaman-b{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold-soft);margin:20px 0 8px}
+  .ev-zaman{list-style:none;padding:0;margin:0}
+  .ev-zaman li{display:grid;grid-template-columns:120px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid rgba(34,43,63,.6);font-size:14px}
+  @media(max-width:520px){.ev-zaman li{grid-template-columns:1fr;gap:2px}}
+  .ev-zaman time{color:var(--gold-soft);font-variant-numeric:tabular-nums}
+  .ev-zaman b{display:block;color:var(--cream)}
+  .ev-zaman span{color:#e2d9ee}
+  .ev-zaman li.dsc b::before,.ev-zaman li.ven b::before{content:"✦ ";color:var(--gold)}
+  .ev-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  details.y-det p{font-size:14.5px}
+  .h3-ic{font-size:17px;color:var(--gold-soft);margin:18px 0 4px}
+
+h1{font-weight:400;font-size:clamp(30px,5vw,44px);line-height:1.16;letter-spacing:-.01em}
+.ozet{font-style:normal;color:#cfc8d8}
+.etiketler span{background:none;border-color:rgba(240,230,210,.14)}
+.cta-kutu{border-radius:22px;border-color:rgba(217,185,106,.26)}
+.ilgili a{border-radius:999px}
+/*ay-yazi-2*/
+</style>
+<style id="am-kritik">.am-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:820px;margin:0 auto;padding:18px 20px;font-family:"Segoe UI",system-ui,sans-serif}.am-brand{font-family:Georgia,"Times New Roman",serif;font-size:18px;letter-spacing:2px;color:#d9b96a;font-weight:bold;white-space:nowrap;text-decoration:none}.am-links{display:flex;gap:18px;font-size:14px;align-items:center;white-space:nowrap}.am-links>a{color:#f0e6d2;opacity:.82;text-decoration:none;transition:color .2s,opacity .2s}.am-links>a:hover{opacity:1;color:#e7cf95}.am-dropdown{position:relative;display:inline-block}.am-drop-btn{background:none;border:none;color:#f0e6d2;opacity:.82;font:inherit;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:0;transition:color .2s,opacity .2s}.am-drop-btn:hover,.am-drop-btn[aria-expanded="true"]{opacity:1;color:#e7cf95}.am-caret{font-size:11px;transition:transform .2s}.am-drop-btn[aria-expanded="true"] .am-caret{transform:rotate(180deg)}.am-drop-menu{position:absolute;top:calc(100% + 12px);right:0;min-width:262px;background:#0e1630;border:1px solid #1f2942;border-radius:12px;padding:8px;box-shadow:0 16px 40px rgba(0,0,0,.5);opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .18s,transform .18s,visibility .18s;z-index:60;text-align:left}.am-dropdown.open .am-drop-menu{opacity:1;visibility:visible;transform:translateY(0)}.am-cat + .am-cat{border-top:1px solid #19213a;margin-top:2px}.am-cat-btn{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;background:none;border:none;cursor:pointer;font:inherit;color:#d9b96a;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;opacity:.9;padding:12px 12px;text-align:left;border-radius:8px;transition:background .15s,color .15s,opacity .15s}.am-cat-btn:hover{opacity:1;color:#e7cf95;background:rgba(217,185,106,.06)}.am-cat-caret{font-size:10px;opacity:.75;transition:transform .22s}.am-cat.open>.am-cat-btn{color:#e7cf95;opacity:1}.am-cat.open>.am-cat-btn .am-cat-caret{transform:rotate(180deg)}.am-cat-items{display:grid;grid-template-rows:0fr;transition:grid-template-rows .22s ease}.am-cat.open>.am-cat-items{grid-template-rows:1fr}.am-cat-inner{overflow:hidden;min-height:0}.am-drop-menu a{display:block;padding:10px 12px;border-radius:8px;color:#f0e6d2;font-size:14.5px;text-decoration:none;transition:background .15s}.am-drop-menu a:hover{background:rgba(217,185,106,.10);color:#e7cf95}.am-drop-menu a[aria-current="page"]{color:#e7cf95;background:rgba(217,185,106,.08)}.am-sub{display:block;font-size:12px;color:#a39db6;margin-top:2px}.am-cta{color:#d9b96a !important;opacity:1 !important;font-weight:bold;border:1px solid #1f2942;padding:7px 16px;border-radius:20px;transition:background .2s,border-color .2s}.am-cta:hover{background:rgba(217,185,106,.12);border-color:#d9b96a}@media (max-width:600px){.am-nav{flex-wrap:wrap;justify-content:center}.am-links{flex-wrap:wrap;justify-content:center;position:relative}.am-dropdown{position:static}.am-drop-menu{left:50%;right:auto;transform:translate(-50%,-6px);width:min(88vw,320px);min-width:0}.am-dropdown.open .am-drop-menu{transform:translate(-50%,0)}}@media (prefers-reduced-motion:reduce){.am-drop-menu,.am-caret,.am-cat-caret,.am-cat-items,.am-links>a,.am-cta{transition:none !important}}.am-nav{padding:20px}.am-links{gap:24px;font-size:14.5px}.am-links>a,.am-drop-btn{color:#f0e6d2;opacity:.8;font-size:14.5px;min-height:40px;display:inline-flex;align-items:center}.am-links>a:hover,.am-drop-btn:hover,.am-drop-btn[aria-expanded="true"]{opacity:1;color:#e7cf95}.am-cta{border:1px solid rgba(217,185,106,.55);padding:0 22px;border-radius:999px;font-weight:650;letter-spacing:.02em;transition:background .25s,color .25s,border-color .25s}.am-cta:hover{background:#e7cf95;border-color:#e7cf95;color:#17120a !important}.am-drop-menu{background:rgba(7,10,20,.97);border:1px solid rgba(217,185,106,.24);border-radius:18px;padding:10px;min-width:290px;box-shadow:0 30px 80px rgba(0,0,0,.65);top:calc(100% + 10px)}.am-cat + .am-cat{border-top:1px solid rgba(240,230,210,.1)}.am-cat-btn{font-size:11.5px;letter-spacing:.22em;padding:14px 12px;border-radius:10px}.am-drop-menu a{border-radius:10px;padding:10px 12px;font-size:15px;color:#f0e6d2}.am-drop-menu a:hover{background:rgba(217,185,106,.09);color:#e7cf95}.am-sub{color:#aaa5ba;font-size:12.5px;margin-top:3px}@media (max-width:600px){.am-nav{position:relative;display:block;padding:12px 20px 0}.am-brand{display:block;line-height:42px}.am-links{position:static;flex-wrap:nowrap;justify-content:space-between;gap:8px;margin-top:8px;border-top:1px solid rgba(240,230,210,.1);padding:4px 0}.am-links>a,.am-drop-btn{font-size:13.5px;min-height:44px}.am-cta{position:absolute;top:12px;right:20px;min-height:42px;padding:0 20px}.am-drop-menu{top:calc(100% + 6px);width:min(92vw,340px)}}@media (max-width:370px){.am-links>a,.am-drop-btn{font-size:12.5px}}/*ay-menu-2*/.am-tema{flex:none;width:40px;height:40px;padding:0;border-radius:50%;border:1px solid rgba(217,185,106,.35);background:none;color:#e7cf95;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s,border-color .2s}.am-tema:hover{background:rgba(217,185,106,.1);border-color:#d9b96a}.am-tema:focus-visible{outline:2px solid #e7cf95;outline-offset:2px}.am-tema-a{display:none}html[data-tema="acik"] .am-tema-g{display:none}html[data-tema="acik"] .am-tema-a{display:inline}@media (max-width:600px){.am-tema{position:absolute;top:16px;right:120px;width:36px;height:36px}.am-cta{width:92px;padding:0 !important;justify-content:center}}@media (max-width:374px){.am-brand{font-size:16px;letter-spacing:1.5px}.am-tema{right:114px}.am-cta{width:88px}}/*ay-tema-1*/</style>
+<style id="ay-cerez-kritik">#ay-cerez{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#0a0e1c;border-top:1px solid #1f2942;box-shadow:0 -12px 34px rgba(0,0,0,.45);transform:translateY(100%);transition:transform .32s ease;font-family:"Segoe UI",system-ui,sans-serif}#ay-cerez.ac-in{transform:translateY(0)}.ay-cerez-in{max-width:980px;margin:0 auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.ay-cerez-tx{margin:0;color:#f0e6d2;opacity:.9;font-size:13.5px;line-height:1.55;flex:1;min-width:230px}.ay-cerez-tx a{color:#e7cf95;text-decoration:underline}.ay-cerez-bt{display:flex;gap:10px;flex-shrink:0}.ay-cerez-kabul{background:linear-gradient(180deg,#e7cf95,#d9b96a);border:none;color:#090d1a;font:inherit;font-weight:bold;font-size:13.5px;padding:9px 26px;border-radius:20px;cursor:pointer;transition:filter .2s}.ay-cerez-kabul:hover{filter:brightness(1.06)}@media (max-width:600px){.ay-cerez-in{padding:12px 16px}.ay-cerez-bt{width:100%}.ay-cerez-kabul{flex:1}}@media (prefers-reduced-motion:reduce){#ay-cerez{transition:none}}@media (prefers-reduced-motion:reduce){.am-drop-menu,.am-caret,.am-cat-caret,.am-cat-items,.am-links>a,.am-cta{transition:none !important}}#ay-cerez.ac-in{animation:ayCerezGir .32s ease}@keyframes ayCerezGir{from{transform:translateY(100%)}}@media (prefers-reduced-motion:reduce){#ay-cerez.ac-in{animation:none}}#ay-cerez{background:rgba(6,9,18,.97);border-top:1px solid rgba(217,185,106,.24);box-shadow:0 -18px 50px rgba(0,0,0,.5)}#ay-cerez .ay-cerez-tx{color:#d5cfde}#ay-cerez .ay-cerez-kabul{border-radius:999px;min-height:44px}@media (max-width:700px){#ay-cerez .ay-cerez-in{padding:10px 14px;gap:12px;flex-wrap:nowrap;align-items:center}#ay-cerez .ay-cerez-tx{font-size:12px;line-height:1.45;min-width:0}#ay-cerez .ay-cerez-bt{width:auto}#ay-cerez .ay-cerez-kabul{flex:none;padding:0 18px}}/*ay-cerez-2*/</style>
+<link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#04060d"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Astro Yuvam"><meta name="apple-mobile-web-app-status-bar-style" content="black"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+
+
+
+<style id="ay-bag-css">
+.ay-ro{max-width:720px;margin:30px auto 8px;padding:18px 18px 14px;border:1px solid #283454;border-radius:18px;background:linear-gradient(180deg,#0e1630,#0a0e1c);font-family:'Segoe UI',system-ui,sans-serif;text-align:left}
+.ay-ro-b{font-size:11.5px;letter-spacing:2.5px;text-transform:uppercase;color:#d9b96a;margin:0 0 4px}
+.ay-ro-h{font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.35;color:#f0e6d2;margin:0 0 12px;font-weight:600}
+.ay-ro-g{display:grid;grid-template-columns:1fr;gap:10px}
+@media (min-width:620px){.ay-ro-g{grid-template-columns:1fr 1fr}}
+.ay-ro-k{display:flex;gap:12px;align-items:flex-start;padding:12px;border:1px solid #283454;border-radius:14px;background:rgba(255,255,255,.02);color:#f0e6d2;text-decoration:none;transition:border-color .15s,background .15s}
+.ay-ro-k:hover{border-color:#d9b96a;background:rgba(217,185,106,.07)}
+.ay-ro-i{flex:0 0 48px;width:48px;height:48px}.ay-ro-i svg{width:48px;height:48px;display:block}
+.ay-ro-x b{display:block;font-size:15px;line-height:1.35;color:#e7cf95;margin-bottom:3px}
+.ay-ro-x span{display:block;font-size:13px;line-height:1.5;color:#cfc5e0}
+.ay-ro-x em{display:block;font-style:normal;font-size:12.5px;color:#d9b96a;margin-top:5px}
+.ay-ro-t{display:inline-block;margin-top:12px;font-size:13.5px;color:#d9b96a;text-decoration:none;padding:4px 0}
+.ay-kt-l{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 0 26px}
+.ay-kt-l a{display:inline-block;padding:10px 16px;border:1px solid #283454;border-radius:22px;background:#0b1020;color:#f0e6d2;text-decoration:none;font-size:14.5px;transition:border-color .15s}
+.ay-kt-l a:hover{border-color:#d9b96a}
+.ay-kt .ay-ro{margin-top:0}
+</style>
+<script src="/en/js/dogum-giris.js" defer></script>
+<meta property="og:image" content="https://astroyuvam.com/sekt-gunduz-gece-haritasi.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<style id="yol-css">.yol{font-family:"Segoe UI",system-ui,sans-serif;font-size:12.5px;color:#a39db6;margin:14px 0 0;line-height:1.6}.yol a{color:#a39db6;text-decoration:none;border-bottom:1px dotted rgba(143,155,184,.5)}.yol a:hover{color:#e7cf95;border-color:#e7cf95}.yol .ay{margin:0 6px;opacity:.6}.yol [aria-current]{color:#f0e6d2;opacity:.85}</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "What Is Sect in Astrology? How to Tell If You Have a Day Chart or a Night Chart",
+ "description": "Is your birth chart a day or night chart? Learn what sect is, how the Sun's place above or below the horizon shows it and how it changes Mars and Saturn.",
+ "image": [
+  "https://astroyuvam.com/sekt-gunduz-gece-haritasi.jpg",
+  "https://astroyuvam.com/sekt-gunduz-haritasi-ornek.webp",
+  "https://astroyuvam.com/sekt-gece-haritasi-ornek.webp"
+ ],
+ "datePublished": "2026-11-24",
+ "dateModified": "2026-11-24",
+ "inLanguage": "en",
+ "mainEntityOfPage": "https://astroyuvam.com/en/sect-day-and-night-charts.html",
+ "author": {
+  "@type": "Organization",
+  "name": "Astro Yuvam",
+  "url": "https://astroyuvam.com/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Astro Yuvam",
+  "url": "https://astroyuvam.com/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://astroyuvam.com/logo-512.png"
+  }
+ },
+ "about": [
+  {
+   "@type": "Thing",
+   "name": "Sect (astrology)"
+  },
+  {
+   "@type": "Thing",
+   "name": "Day chart"
+  },
+  {
+   "@type": "Thing",
+   "name": "Night chart"
+  }
+ ],
+ "keywords": "sect, sect in astrology, day chart, night chart, is my birth chart day or night, sect calculator"
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What does sect mean in astrology?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sect is an ancient astrological concept that tells you whether a birth chart is a day chart or a night chart. The English word “sect” comes from the Latin “secta,” meaning “side” or “group.” Which side your chart falls on changes whether the planets work more smoothly or more challengingly for you."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I know if my birth chart is a day or night chart?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The horizontal line across the middle of your chart (the axis between the Ascendant and the Descendant) is the horizon at the moment you were born. If the Sun symbol (a small circle with a dot in the middle) is above this line, in the 7th–12th houses, you have a day chart; if it's below, in the 1st–6th houses, you have a night chart. The tool at the top of this page calculates it for you automatically."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "I was born in the evening. Do I definitely have a night chart?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. In the summer months in Turkey the Sun can set after 8 p.m., so someone born at 8 in the evening may have a day chart. In winter the Sun sets before 6 p.m., so most people born at 6 in the evening have a night chart. The season, the city and the clock time in use that year all change the result."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the most challenging planet in a day chart?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "In a day chart the most challenging planet is Mars, because it's the challenger of the night team and is out of its element in a day chart. Haste, anger, impatience and friction tend to show up most in the matters of the house Mars is in. Saturn, while still challenging in a day chart, works more constructively."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the most challenging planet in a night chart?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "In a night chart the most challenging planet is Saturn. Weight, delay, feeling alone and the sense that “everything falls on me” may be felt most in the matters of the house Saturn is in. Mars, on the other hand, is more constructive in a night chart and makes it easier to draw boundaries."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why do people born at night relate more to their Moon sign?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "In a night chart the sect light is the Moon. That's why many people born at night recognize themselves more in the emotional world their Moon sign describes than in their Sun sign. In a day chart, the Sun takes the lead."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I find out my sect if I don't know my birth time?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Not for certain, because sect depends on where the Sun was at the moment you were born. But if you know roughly whether you were born in the morning, around noon or around midnight, the result is very likely clear. If it was close to sunrise or sunset, don't decide without finding out your birth time."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is sect used in modern astrology too?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It was largely forgotten in 20th-century astrology. It came back into wide use in the 1990s with new translations of Hellenistic texts, and today it's one of the core tools of many astrologers who use traditional techniques. Used alongside modern interpretation, it allows a more nuanced reading of the chart."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does sect affect zodiac compatibility?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sect isn't a compatibility technique, but it helps you understand what two people need. Someone born during the day may relax with order and planning, while their partner born at night may experience the same order as a burden. We explain how two charts are read together in our article What Is Synastry?"
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "HowTo",
+ "name": "How do you tell if a birth chart is a day chart or a night chart?",
+ "step": [
+  {
+   "@type": "HowToStep",
+   "name": "Draw up your birth chart",
+   "text": "Calculate your birth chart with your birth date, time and place. Sect needs a birth time."
+  },
+  {
+   "@type": "HowToStep",
+   "name": "Find the horizon line",
+   "text": "The horizontal line across the middle of the chart, with the rising sign (AC) on its left and the Descendant (DC) on its right, is the horizon at the moment you were born."
+  },
+  {
+   "@type": "HowToStep",
+   "name": "Find the Sun",
+   "text": "The Sun's symbol is a small circle with a dot in the middle. Find where this symbol sits in the chart."
+  },
+  {
+   "@type": "HowToStep",
+   "name": "Check its position",
+   "text": "If the Sun is above the line, in the 7th–12th houses, it's a day chart; if it's below, in the 1st–6th houses, it's a night chart."
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Astro Yuvam",
+   "item": "https://astroyuvam.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Star Journal",
+   "item": "https://astroyuvam.com/en/blog.html"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Sect: Day and Night Charts",
+   "item": "https://astroyuvam.com/en/sect-day-and-night-charts.html"
+  }
+ ]
+}
+</script>
+<style id="sekt-css">
+  .sk-hukum{display:flex;align-items:center;gap:14px;border-radius:18px;padding:14px 16px;margin:0 0 14px;border:1px solid rgba(217,185,106,.5)}
+  .sk-hukum.gun{background:linear-gradient(135deg,rgba(246,194,154,.28),rgba(217,185,106,.10))}
+  .sk-hukum.gece{background:linear-gradient(135deg,rgba(35,52,106,.75),rgba(11,16,32,.6));border-color:rgba(157,176,232,.55)}
+  .sk-ikon{font-family:'Segoe UI Symbol','Noto Sans Symbols 2','DejaVu Sans',serif;font-size:34px;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none;background:rgba(4,6,13,.45);color:#f3d27a}
+  .sk-hukum.gece .sk-ikon{color:#dce3ef}
+  .sk-hk{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold)}
+  .sk-ht{font-family:Georgia,serif;font-size:25px;color:var(--cream);line-height:1.2}
+  .sk-ha{font-size:13.5px;color:#e9e1f2;margin-top:2px}
+  .ev-kart.sk-zor{border-color:rgba(229,98,78,.55);background:linear-gradient(180deg,rgba(229,98,78,.10),rgba(4,6,13,.55))}
+  .ev-uyari a,.sk-sim-s a{color:var(--gold-soft)}
+  .sk-sim-f{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .sk-sim-f label,.sk-saat-l{display:flex;flex-direction:column;gap:5px;font-size:12.5px;color:var(--muted)}
+  .sk-sim-f select{background:#060912;color:var(--cream);border:1px solid rgba(217,185,106,.45);border-radius:10px;padding:10px 12px;font:15px 'Segoe UI',system-ui,sans-serif;color-scheme:dark}
+  .sk-saat-l{margin-top:12px}.sk-saat-l b{color:var(--gold-soft);font-size:16px;font-variant-numeric:tabular-nums}
+  .sk-saat{width:100%;accent-color:#d9b96a}
+  .sk-bar{position:relative;height:16px;border-radius:8px;background:linear-gradient(90deg,#1b2650,#23346a);margin-top:12px;overflow:hidden}
+  .sk-gun{position:absolute;top:0;bottom:0;left:30%;width:40%;background:linear-gradient(90deg,#f0a274,#fbe3cc 30%,#fbe3cc 70%,#f0a274)}
+  .sk-imlec{position:absolute;top:-2px;bottom:-2px;width:3px;margin-left:-1px;background:#fff;box-shadow:0 0 8px #fff;left:83%}
+  .sk-bar-e{display:flex;justify-content:space-between;font-size:10.5px;color:var(--muted);margin-top:4px;font-variant-numeric:tabular-nums}
+  .sk-sim-s{margin-top:12px;font-size:14.5px;color:#efe7f6;line-height:1.55;min-height:46px}
+  .sk-r{display:inline-block;border-radius:14px;padding:2px 10px;font-weight:600;margin-right:4px}
+  .sk-r.gun{background:rgba(246,194,154,.3);color:#fbe3cc}.sk-r.gece{background:rgba(35,52,106,.9);color:#dce3ef}
+  [data-sekt-sim]{min-height:190px}
+</style>
+</head>
+<body>
+<div class="y-ilerleme" aria-hidden="true"></div>
+<div id="astro-menu"><nav class="am-nav"><a class="am-brand" href="/en/">✦ ASTRO YUVAM</a><div class="am-links"><div class="am-dropdown"><button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">Explore <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div><div class="am-dropdown"><button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">Horoscopes <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div><a href="/en/blog.html">Star Journal</a><a href="/en/login.html">Log in</a><a href="/en/#cards" class="am-cta">Reports</a><button type="button" class="am-tema" aria-label="Switch between light and dark theme" title="Light / dark theme"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><g class="am-tema-g" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.1M12 19.3v2.1M2.6 12h2.1M19.3 12h2.1M5.4 5.4l1.5 1.5M17.1 17.1l1.5 1.5M5.4 18.6l1.5-1.5M17.1 6.9l1.5-1.5"/></g><path class="am-tema-a" d="M20.2 14.6A8.4 8.4 0 0 1 9.4 3.8a8.4 8.4 0 1 0 10.8 10.8z" fill="currentColor"/></svg></button></div></nav></div>
+<script>(function(){try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&/^sb-.*-auth-token$/.test(k)){var o=JSON.parse(localStorage.getItem(k)||"{}"),t=o.access_token||(o.currentSession&&o.currentSession.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href="/en/login.html"]');if(g)g.outerHTML='<div class="am-dropdown"><button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">My Account <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div>';}break;}}}catch(x){}})();</script>
+<script>/* Hız: ortak menü betiği ilk içerik çizildikten sonra (ya da ilk dokunuşta) yüklenir */(function(){var o=false,E=["pointerdown","keydown","touchstart"];function y(){if(o)return;o=true;E.forEach(function(e){removeEventListener(e,y,true)});var m=document.createElement("script");m.src="/en/js/menu.js";document.body.appendChild(m);}E.forEach(function(e){addEventListener(e,y,{capture:true,passive:true})});try{var p=new PerformanceObserver(function(l){l.getEntries().forEach(function(x){if(x.name==="first-contentful-paint"){p.disconnect();setTimeout(y,0)}})});p.observe({type:"paint",buffered:true})}catch(e){}setTimeout(y,1500)})();</script>
+<article class="wrap">
+  <nav class="yol" aria-label="Breadcrumb"><a href="/en/">Home</a><span class="ay">›</span><a href="/en/blog.html">Star Journal</a><span class="ay">›</span><a href="/en/blog.html#burclar">Signs &amp; Birth Chart</a><span class="ay">›</span><span aria-current="page">Sect: Day and Night Charts</span></nav>
+  <p class="kicker">Star Journal · Birth Chart</p>
+  <h1>What Is Sect in Astrology? How to Tell If You Have a Day Chart or a Night Chart</h1>
+  <div class="yazi-meta">November 24, 2026 · 18 min read · Astro Yuvam</div>
+  <div class="etiketler"><span>Sect</span><span>Day Chart</span><span>Night Chart</span><span>Mars</span><span>Saturn</span><span>Calculator</span></div>
+  <p class="ozet">Why does advice that supposedly works for everyone feel heavy to you? Sect, one of the most important ideas in ancient astrology, looks at whether the Sun was above or below the horizon when you were born, and it changes how the planets in your chart work for you. Calculate your own chart first, then read step by step what it means.</p>
+
+  <section class="ev-kutu" id="hesapla"><div class="ev-kutu-b">Free sect calculator: Is your chart a day or night chart?</div><div data-sekt><noscript><p class="noscript-uyari">The calculator needs JavaScript. The guide below explains step by step how to check it yourself.</p></noscript></div>
+    <p class="y-kucuk" style="text-align:center">Whether your chart is a day or night chart, your sect light, and the houses of your helpful planet and your most challenging planet, all in one go. Your birth chart is calculated with the Placidus house system. Your details aren't saved.</p></section>
+
+  <div class="kapanis"><b>In short:</b> Sect shows whether a birth chart is a <b>day chart</b> or a <b>night chart</b>. If the Sun was above the horizon when you were born, meaning in the 7th–12th houses above the horizontal line across the middle of the chart, you have a day chart; if it's in the 1st–6th houses below the line, you have a night chart. In a day chart the most challenging planet is Mars; in a night chart it's Saturn. The same planet in the same sign and the same house works differently in two people depending on sect.</div>
+
+  <details class="toc" open><summary>In this article</summary><ol>
+    <li><a href="#sekt-nedir">What is sect?</a></li>
+    <li><a href="#nasil-anlasilir">Day or night: how to tell</a></li>
+    <li><a href="#saat-yaniltir">Look at the Sun, not the clock</a></li>
+    <li><a href="#takimlar">The day team and the night team</a></li>
+    <li><a href="#neden">Why are these planets on these teams?</a></li>
+    <li><a href="#isik">The sect light: Sun or Moon?</a></li>
+    <li><a href="#zorlayan">The most challenging planet: Mars or Saturn?</a></li>
+    <li><a href="#evler">Which house is the challenging planet in?</a></li>
+    <li><a href="#gunluk-hayat">What sect changes in everyday life</a></li>
+    <li><a href="#merkur">Which team is Mercury on?</a></li>
+    <li><a href="#teknikler">Other calculations sect changes</a></li>
+    <li><a href="#hatalar">Common mistakes</a></li>
+    <li><a href="#sss">Frequently asked questions</a></li>
+  </ol></details>
+
+  <h2 id="sekt-nedir">What Is Sect in Astrology?</h2>
+  <p>Sect divides birth charts into two types: the <b>day chart</b> and the <b>night chart</b>. The English word <i>sect</i> comes from the Latin <i>secta</i>, meaning “side” or “group.” Ancient Greek astrologers used the word <i>hairesis</i> for the same idea: the chosen side. In Turkish astrology sources the concept is called <b>sekt</b>, and sometimes simply “the day and night chart.”</p>
+  <p>The idea is very simple, but its effects run deep: in the sky, the Sun rules by day and the Moon by night. Ancient astrologers divided the planets into two teams around these two lights. The moment you were born determines which light was on stage; the planets on that light's team work more smoothly in your chart, and those on the opposing team work in a more challenging way.</p>
+  <p>Sect is one of the core concepts of the Hellenistic astrologers who wrote in the 1st and 2nd centuries CE, such as Dorotheus of Sidon, Vettius Valens and Ptolemy. It stayed in use throughout the Middle Ages but was almost forgotten in the modern era. It resurfaced in the 1990s, when the ancient texts were translated anew, and today it's one of the first steps many astrologers who work with traditional astrology take when they look at a chart.</p>
+  <p>Why does it matter so much? Because sect explains why one-size-fits-all readings like “Mars is bad” or “Saturn means bad luck” don't hold true for everyone. The same Saturn can describe patient mastery in one chart and a weight resting on your shoulders in another. More often than not, sect is what makes the difference.</p>
+
+  <h2 id="nasil-anlasilir">Is Your Chart a Day or Night Chart? How to Tell</h2>
+  <p>When you look at your birth chart, you'll see a horizontal line running across the middle. It usually has <b>AC</b> (Ascendant, the rising sign) on its left and <b>DC</b> (Descendant) on its right. This line is the <b>horizon</b> of the place you were born, at the moment you were born. Above the line is the visible half of the sky; below it is the half that was under the horizon.</p>
+  <p>Now find the Sun in your chart. The Sun's symbol is <b>a small circle with a dot in the middle: ☉&#xFE0E;</b></p>
+  <ol class="ipucu-no">
+    <li><b>If the Sun is above the line</b> (in the 7th, 8th, 9th, 10th, 11th or 12th house), the Sun was in the sky when you were born: you have a <b>day chart</b>.</li>
+    <li><b>If the Sun is below the line</b> (in the 1st, 2nd, 3rd, 4th, 5th or 6th house), the Sun was below the horizon: you have a <b>night chart</b>.</li>
+    <li>If the Sun sits just above or just below the line, you were born very close to sunrise or sunset, and a difference of a few minutes in your birth time can change the result. In that case, double-check your birth time.</li>
+  </ol>
+  <div class="y-iki">
+    <figure class="y-fig"><img src="/sekt-gunduz-haritasi-ornek.webp" width="800" height="800" loading="lazy" decoding="async" alt="Day chart example: the Sun symbol is above the horizon line, in the 7th house"><figcaption>Example day chart: July 14, 8:05 p.m., Istanbul. It's evening, but the Sun hasn't set yet; it's above the line.</figcaption></figure>
+    <figure class="y-fig"><img src="/sekt-gece-haritasi-ornek.webp" width="800" height="800" loading="lazy" decoding="async" alt="Night chart example: the Sun symbol is below the horizon line, in the 6th house"><figcaption>Example night chart: January 18, 7:20 p.m. In winter the Sun has long since set by this time; it's below the line.</figcaption></figure>
+  </div>
+  <p class="y-kucuk" style="text-align:center">The example charts were drawn with made-up birth details in Astro Yuvam's <a href="/en/birth-chart-calculator.html">free birth chart calculator</a>.</p>
+  <p>It also helps to know which half each house is in: in Placidus and similar house systems, the cusps of the 1st and 7th houses lie on the horizon line itself. So the 1st–6th houses are always below the horizon and the 7th–12th houses are always above it. You'll find the meanings of the houses in our article <a href="/en/astrology-houses.html">The Houses in Astrology</a>, and how to read a chart as a whole in <a href="/en/birth-chart-wheel.html">How to Read a Birth Chart Wheel</a>.</p>
+
+  <h2 id="saat-yaniltir">Don't Be Fooled by the Clock: It Can Be Day Even at 8 p.m.</h2>
+  <p>Sect doesn't look at what time it was; it looks at where the Sun was. Saying “I was born in the evening, so I have a night chart” or “I was born in the morning, so it must be a day chart” is right most of the time, but not always. Three things change the result: <b>the season</b>, <b>the city you were born in</b> and <b>the clock time in use that year</b>.</p>
+  <p>The table below shows what time the Sun rose and set in the middle of each month in six cities in Turkey. The times are calculated with astronomy-engine in today's Turkey time (UTC+3).</p>
+  <div class="tablo-kap"><table class="tablo">
+    <thead><tr><th>Month</th><th>Istanbul</th><th>Ankara</th><th>Izmir</th><th>Antalya</th><th>Diyarbakır</th><th>Trabzon</th></tr></thead>
+    <tbody>
+      <tr><td>January</td><td>08:26–18:00</td><td>08:08–17:47</td><td>08:27–18:14</td><td>08:09–18:04</td><td>07:33–17:23</td><td>07:43–17:17</td></tr>
+      <tr><td>February</td><td>07:58–18:38</td><td>07:41–18:24</td><td>08:02–18:49</td><td>07:45–18:37</td><td>07:09–17:57</td><td>07:15–17:55</td></tr>
+      <tr><td>March</td><td>07:16–19:10</td><td>07:00–18:55</td><td>07:22–19:18</td><td>07:08–19:04</td><td>06:30–18:25</td><td>06:33–18:27</td></tr>
+      <tr><td>April</td><td>06:25–19:43</td><td>06:11–19:26</td><td>06:35–19:47</td><td>06:23–19:31</td><td>05:44–18:54</td><td>05:42–19:00</td></tr>
+      <tr><td>May</td><td>05:46–20:14</td><td>05:33–19:56</td><td>06:00–20:15</td><td>05:49–19:57</td><td>05:09–19:22</td><td>05:03–19:31</td></tr>
+      <tr><td>June</td><td>05:31–20:37</td><td>05:19–20:18</td><td>05:47–20:36</td><td>05:37–20:18</td><td>04:56–19:42</td><td>04:48–19:54</td></tr>
+      <tr><td>July</td><td>05:44–20:34</td><td>05:32–20:16</td><td>05:59–20:34</td><td>05:49–20:16</td><td>05:08–19:41</td><td>05:01–19:52</td></tr>
+      <tr><td>August</td><td>06:13–20:02</td><td>06:00–19:45</td><td>06:25–20:05</td><td>06:14–19:48</td><td>05:34–19:12</td><td>05:30–19:19</td></tr>
+      <tr><td>September</td><td>06:44–19:13</td><td>06:29–18:57</td><td>06:52–19:19</td><td>06:39–19:05</td><td>06:00–18:27</td><td>06:01–18:30</td></tr>
+      <tr><td>October</td><td>07:15–18:23</td><td>06:58–18:09</td><td>07:20–18:33</td><td>07:04–18:20</td><td>06:27–17:41</td><td>06:32–17:40</td></tr>
+      <tr><td>November</td><td>07:51–17:45</td><td>07:33–17:32</td><td>07:52–17:58</td><td>07:35–17:47</td><td>06:59–17:07</td><td>07:08–17:02</td></tr>
+      <tr><td>December</td><td>08:21–17:36</td><td>08:02–17:24</td><td>08:21–17:51</td><td>08:02–17:41</td><td>07:27–17:00</td><td>07:38–16:53</td></tr>
+    </tbody></table></div>
+  <p>Three takeaways from the table may surprise you:</p>
+  <ul class="ipucu">
+    <li><b>Most people born at 8 p.m. in summer have a day chart.</b> In June and July the Sun sets after 8:15 p.m. in Istanbul, Izmir and Ankara.</li>
+    <li><b>Almost everyone born at 6 p.m. in winter has a night chart.</b> In December the Sun sets before 6 p.m. everywhere in Turkey.</li>
+    <li><b>Two people born on the same day at the same time can have different sects.</b> For someone born in Izmir at 8 p.m. on July 15, the Sun is still in the sky, so they have a day chart. For someone born at the same moment in Diyarbakır, the Sun set at 7:41 p.m., so they have a night chart.</li>
+  </ul>
+  <p>Then there's the question of clock time. Since fall 2016, Turkey has used the same time all year round (UTC+3); before that, the clocks went back an hour in the winter months. So if you were born in winter before 2016, the Sun appears to set an hour earlier than the table shows. In earlier years, the start and end dates of daylight saving time changed from year to year. You can check which time was in effect on the day you were born with our <a href="/en/daylight-saving-time-and-birth-time.html">daylight saving time tool</a>. A good birth chart calculator takes this into account automatically, and Astro Yuvam's does.</p>
+
+  <section class="y-kutu" id="simulator"><div class="y-kutu-b">Sky simulator: Where was the Sun at the time you were born?</div>
+    <div data-sekt-sim><noscript><p class="noscript-uyari">The simulator needs JavaScript; the table above gives the same information.</p></noscript></div>
+    <p class="y-kucuk">Pick a city, a month and a time, and see how many degrees above or below the horizon the Sun was at that moment. The calculation happens in your browser and uses today's Turkey time (UTC+3). For an exact result, enter your birth details in the calculator above.</p></section>
+
+  <h2 id="takimlar">The Day Team and the Night Team: Which Planet Is on Which Side?</h2>
+  <p>In ancient astrology, the seven bodies visible to the naked eye (the Sun, Moon, Mercury, Venus, Mars, Jupiter and Saturn) are split into two teams. Each team has a light, a helper and a challenger:</p>
+  <div class="tablo-kap"><table class="tablo">
+    <thead><tr><th></th><th>Day team</th><th>Night team</th></tr></thead>
+    <tbody>
+      <tr><td><b>Light</b></td><td>☉&#xFE0E; Sun</td><td>☽&#xFE0E; Moon</td></tr>
+      <tr><td><b>Helpful planet</b></td><td>♃&#xFE0E; Jupiter</td><td>♀&#xFE0E; Venus</td></tr>
+      <tr><td><b>Challenging but constructive</b></td><td>♄&#xFE0E; Saturn</td><td>♂&#xFE0E; Mars</td></tr>
+      <tr><td><b>Variable</b></td><td colspan="2">☿&#xFE0E; Mercury: on the day team if it rises before the Sun, on the night team if it sets after it</td></tr>
+    </tbody></table></div>
+  <p>This table gives your chart four roles. In a day chart:</p>
+  <ul class="ipucu">
+    <li><b>The sect light is the Sun.</b> The Sun stands at the center of your chart.</li>
+    <li><b>The most helpful planet is Jupiter.</b> Opportunities and support mostly come from its area.</li>
+    <li><b>Saturn challenges you, but constructively.</b> It asks for effort, but it pays you back.</li>
+    <li><b>The most challenging planet is Mars.</b> It's the challenger of the opposing team; haste, anger and friction show up most in its area.</li>
+  </ul>
+  <p>In a night chart the roles flip completely: the light is the Moon, the helper is Venus, Mars challenges you but constructively, and <b>the most challenging planet is Saturn</b>.</p>
+  <p>Venus and Jupiter are known as the “good” planets, and Mars and Saturn as the “difficult” ones. Sect refines this split: one of the two good planets is on your team, so it's even more supportive, and one of the two difficult planets is on your team, so it's milder. The one to really watch is the challenger on the opposing team.</p>
+
+  <h2 id="neden">Why Are These Planets on These Teams?</h2>
+  <p>In the <i>Tetrabiblos</i>, written in the 2nd century, Ptolemy explains this split through the traditional qualities of the planets. Saturn is considered cold and dry; the warmth of the day softens it, so it's placed on the day team. Mars is considered hot and dry; the coolness and moisture of the night balance it, so it's on the night team. Jupiter, being temperate and warm, is placed beside the Sun, and Venus, being moist and gentle, beside the Moon.</p>
+  <p>Behind this explanation lies a lovely idea: <b>each challenging planet works better in the setting that balances its own nature.</b> Saturn matures in the Sun's light for someone born by day; Mars calms down in the coolness of the night for someone born at night. The challenger that's far from its own setting, meaning Mars in a day chart and Saturn in a night chart, is more prone to going too far.</p>
+
+  <h2 id="isik">The Sect Light: Is the Sun or the Moon in the Spotlight?</h2>
+  <p>In a day chart the Sun is the chart's “light”; in a night chart, the Moon is. In practice, this means:</p>
+  <p><b>If you were born during the day</b>, your Sun sign usually describes you well. Your goals, your visible side and the way people know you are in the foreground. You're more likely to recognize yourself in horoscopes.</p>
+  <p><b>If you were born at night</b>, your Moon sign and the house your Moon is in may describe you better than your Sun sign. Many of the people who say “I don't really see my Sun sign's traits in myself” have a night chart. Your emotional needs, where you feel safe and your inner voice are what define you. If you don't know your Moon sign, you can calculate it in our article <a href="/en/moon-sign.html">What Is a Moon Sign?</a> We also explain how the Sun, Moon and rising sign are read together in <a href="/en/sun-moon-rising.html">Sun, Moon and Rising Sign</a>.</p>
+
+  <h2 id="zorlayan">The Most Challenging Planet in Your Chart: Mars by Day, Saturn by Night</h2>
+  <p>The most practical result of sect is its answer to this question: <b>Which planet challenges you most in life?</b></p>
+  <h3 class="h3-ic">Mars in a day chart</h3>
+  <p>Mars is speed, anger and courage. In a day chart it's on the opposing team, so this energy easily boils over. A fight can break out in the rush to get the kids to school; you might fire back at a comment in the family group chat without thinking. Snap decisions, impatience, the pressure of “right now” and small accidents can be typical signs of Mars in a day chart.</p>
+  <p>The good news: in a day chart, Saturn is on your team. When you put your tasks in order, make a list or build a routine for yourself, Mars's frenzy settles down. Asking someone you trust for advice when you're confused opens Jupiter's door too. One of the most effective habits for someone born during the day is simple: <b>give yourself five minutes before sending a message you wrote while angry.</b></p>
+  <h3 class="h3-ic">Saturn in a night chart</h3>
+  <p>Saturn is weight, delay and responsibility. In a night chart it's on the opposing team, so it can feel heavier for you. You get home from work, dinner needs making, the kids are waiting for help with homework, and on top of that, things you've been working on for months still haven't come through. If you catch yourself thinking “Why does everything fall on me?”, that fits this picture exactly. Feeling alone, trying to carry everything by yourself and being very hard on yourself can be typical signs of Saturn in a night chart.</p>
+  <p>The good news: in a night chart, Mars is on your team. Here Mars's anger can turn into strength; finally using that anger to tell your partner “You cook tonight,” to draw a boundary, is Mars's constructive side. Feeling yourself again after a cup of tea and a chat with someone you love is the work of your helpful planet, Venus. The two most effective habits for someone born at night: <b>don't hesitate to ask for help</b> and <b>don't expect everything to be perfect</b>.</p>
+  <p>These readings describe a tendency, not a fate. The sign and aspects of Mars or Saturn and the rest of the chart can strengthen or soften the picture. But knowing which planet tests you more means knowing where to pay attention. To get to know Saturn in detail, see <a href="/en/saturn-in-astrology.html">What Does Saturn Mean in Astrology?</a>, and to look at Mars in relationships, see <a href="/en/venus-and-mars-sign-calculator.html">Venus and Mars Signs</a>.</p>
+
+  <h2 id="evler">Which House Is Your Most Challenging Planet In? Which Area of Your Life?</h2>
+  <p>Once you've found which planet challenges you most, the next step is to look at which <b>slice, or house</b>, it's in. The house tells you which area of your life the challenge will show up in. Look at the house of Mars in a day chart, or Saturn in a night chart:</p>
+  <div class="tablo-kap"><table class="tablo">
+    <thead><tr><th>House</th><th>Area of life</th><th>How the challenge may show up</th><th>What helps</th></tr></thead>
+    <tbody>
+      <tr><td>1st house</td><td>Yourself, your body, your first impression</td><td>Pushing yourself too hard, fatigue or a rushed state</td><td>Putting rest in your calendar, stopping at your body's first warning</td></tr>
+      <tr><td>2nd house</td><td>Money, income, self-worth</td><td>Impulse spending or a feeling that money never stretches far enough</td><td>Sleeping on big decisions, keeping your budget in writing</td></tr>
+      <tr><td>3rd house</td><td>Talking, messaging, siblings</td><td>Misunderstandings over text, tension with siblings</td><td>Discussing important things face to face, rereading a message before you send it</td></tr>
+      <tr><td>4th house</td><td>Home, family, parents</td><td>Household responsibilities landing on one person, old family hurts</td><td>Dividing up tasks clearly, having the conversation you've been putting off</td></tr>
+      <tr><td>5th house</td><td>Love, children, enjoyment</td><td>Always postponing fun, tension with children or in love</td><td>Not leaving fun for “when the work is done,” saying clearly what you expect</td></tr>
+      <tr><td>6th house</td><td>Work routine, daily schedule, health</td><td>Taking on everything at work, irregular sleep and meals</td><td>A realistic daily routine, protecting your sleep, sharing the workload</td></tr>
+      <tr><td>7th house</td><td>Partner, marriage, partnerships</td><td>A power struggle in the relationship, or the load staying on one side</td><td>Agreeing up front on who does what, not letting resentment build up</td></tr>
+      <tr><td>8th house</td><td>Shared money, debt, deep bonds</td><td>Wear and tear around debt, inheritance or trust</td><td>Putting shared money matters in writing, talking once you've calmed down</td></tr>
+      <tr><td>9th house</td><td>Education, travel, beliefs</td><td>Heated debates, setbacks in education or travel plans</td><td>Asking questions instead of insisting, allowing realistic time for plans</td></tr>
+      <tr><td>10th house</td><td>Career, status</td><td>Pressure at work, a delayed promotion or friction with managers</td><td>Drawing boundaries early, scheduling breaks</td></tr>
+      <tr><td>11th house</td><td>Friends, social circle, plans for the future</td><td>Trying to keep up with everyone, hurt feelings in your friend group</td><td>Making time for the few people who give you energy</td></tr>
+      <tr><td>12th house</td><td>Inner world, solitude, invisible burdens</td><td>Bottled-up worries, sleeplessness, quiet exhaustion</td><td>Letting it out by writing or by talking to someone you trust</td></tr>
+    </tbody></table></div>
+  <p>The calculator above finds your most challenging planet and its house for you automatically. You can apply the same method to your helpful planet: the house of Jupiter in a day chart, or Venus in a night chart, is the area where support and ease come to you most.</p>
+
+  <h2 id="gunluk-hayat">What Does Sect Change in Everyday Life?</h2>
+  <p>The biggest benefit of knowing your sect is this: <b>you start to understand why advice that works for everyone doesn't work for you.</b></p>
+  <p>Take this piece of advice: “Be a bit more organized.” For someone born during the day, it can be worth its weight in gold; planning activates the Saturn on their team and calms Mars's frenzy. For someone born at night, though, the same advice just means one more thing to do. Suggesting more lists, more calendars and more responsibility to someone already carrying Saturn's weight may be the worst advice they could get. What usually helps someone born at night more is asking for help, sharing the work and letting go of the need for perfection.</p>
+  <p>The same goes for life at home. The order that calms you can overwhelm your partner or your child. While you, born during the day, relax once everything is in order, your partner born at night may experience the same order as a weight piled on top of them. Or the other way round: your need to “have a cup of tea and talk” may feel like a waste of time to a partner born during the day. Just knowing about this difference can cut down on needless fights between you.</p>
+  <div class="y-iki">
+    <div class="y-kutu"><div class="y-kutu-b">☉&#xFE0E; What helps people born during the day</div><ul class="y-l iyi"><li><b>Plans and lists:</b> Saturn is on your team; order puts you at ease.</li><li><b>Brakes on snap decisions:</b> Mars's speed causes the most trouble in knee-jerk reactions.</li><li><b>Asking for advice:</b> Jupiter is your supporter; a mentor, a teacher or an experienced friend clears your path.</li><li><b>Movement:</b> Channeling Mars's energy into sports and physical work eases anger.</li></ul></div>
+    <div class="y-kutu"><div class="y-kutu-b">☽&#xFE0E; What helps people born at night</div><ul class="y-l iyi"><li><b>Asking for help:</b> Saturn's weight gets lighter when it's shared.</li><li><b>Saying “good enough”:</b> The need for perfection makes Saturn heavier.</li><li><b>Closeness and pleasure:</b> Venus is your supporter; conversation, beauty and time with loved ones put you back together.</li><li><b>Drawing boundaries:</b> Mars is on your team; saying “no” gives you strength.</li></ul></div>
+  </div>
+
+  <h2 id="merkur">Which Team Is Mercury On? Morning Star and Evening Star</h2>
+  <p>Mercury is the only planet that stands between the two teams. According to ancient astrologers, its position relative to the Sun decides its side: if Mercury rises before the Sun, as a <b>morning star</b>, it joins the day team; if it sets after the Sun, as an <b>evening star</b>, it joins the night team. You can see this in your chart by looking at Mercury's zodiac degree: if Mercury is behind the Sun in the zodiac (at a lower degree), it's a morning star. The calculator shows you this too.</p>
+
+  <h2 id="teknikler">Other Calculations That Sect Changes</h2>
+  <p>Sect doesn't only change the interpretation; it changes some of the calculations themselves. That's why “day or night?” is one of the first questions asked when looking at a chart in traditional astrology.</p>
+  <h3 class="h3-ic">The Lot of Fortune and the Lot of Spirit</h3>
+  <p>The Lot of Fortune (Pars Fortuna) is calculated with the formula <b>Ascendant + Moon − Sun</b> in a day chart and <b>Ascendant + Sun − Moon</b> in a night chart. For the Lot of Spirit, the formula is reversed. If you get the sect wrong, you'll put these points in the wrong place too.</p>
+  <h3 class="h3-ic">Element rulers (triplicities)</h3>
+  <p>In ancient astrology, each element has a separate ruler for the day and for the night. In the system Dorotheus used, they're distributed like this:</p>
+  <div class="tablo-kap"><table class="tablo">
+    <thead><tr><th>Element</th><th>Day ruler</th><th>Night ruler</th><th>Participating ruler</th></tr></thead>
+    <tbody>
+      <tr><td>Fire (Aries, Leo, Sagittarius)</td><td>Sun</td><td>Jupiter</td><td>Saturn</td></tr>
+      <tr><td>Earth (Taurus, Virgo, Capricorn)</td><td>Venus</td><td>Moon</td><td>Mars</td></tr>
+      <tr><td>Air (Gemini, Libra, Aquarius)</td><td>Saturn</td><td>Mercury</td><td>Jupiter</td></tr>
+      <tr><td>Water (Cancer, Scorpio, Pisces)</td><td>Venus</td><td>Mars</td><td>Moon</td></tr>
+    </tbody></table></div>
+  <h3 class="h3-ic">Firdaria: periods of life</h3>
+  <p>The firdaria technique, used by medieval astrologers, divides life into periods ruled by the planets. For people born during the day the first period begins with the Sun, and for people born at night with the Moon; the rest of the sequence changes accordingly.</p>
+
+  <h2 id="hatalar">Common Mistakes About Sect</h2>
+  <ul class="ipucu">
+    <li><b>Confusing sect with the clock:</b> Saying “It was 7 p.m., evening, so it's night” will mislead you in the summer months. Look at the Sun in the chart.</li>
+    <li><b>Forgetting daylight saving time:</b> If the clock time in use was different in the year you were born, rough calculations done by hand can be off by an hour.</li>
+    <li><b>Being certain near sunrise and sunset:</b> If the Sun is within a few degrees of the line, don't decide without double-checking your birth time. We explain ways to find out your birth time in our article <a href="/en/how-to-find-your-birth-time.html">How Can I Find Out My Birth Time?</a></li>
+    <li><b>Saying “Saturn is bad, Jupiter is good”:</b> In a day chart Saturn can be a teacher who helps you grow through effort; in a night chart Jupiter's generosity can tip into excess.</li>
+    <li><b>Reading sect on its own:</b> Sect is a starting point. It needs to be weighed together with the planet's sign, house and aspects and the rest of the chart. We do this whole-chart reading in our <a href="/en/birth-chart-reading.html">personal birth chart report</a>.</li>
+  </ul>
+
+  <h2 id="sss">Frequently Asked Questions About Sect and Day/Night Charts</h2>
+  <div class="soru-blok"><h3 class="soru">What does sect mean in astrology?</h3>
+  <p>Sect is an ancient astrological concept that tells you whether a birth chart is a day chart or a night chart. The English word “sect” comes from the Latin “secta,” meaning “side” or “group.” Which side your chart falls on changes whether the planets work more smoothly or more challengingly for you.</p></div>
+  <div class="soru-blok"><h3 class="soru">How do I know if my birth chart is a day or night chart?</h3>
+  <p>The horizontal line across the middle of your chart (the axis between the Ascendant and the Descendant) is the horizon at the moment you were born. If the Sun symbol (a small circle with a dot in the middle) is above this line, in the 7th–12th houses, you have a day chart; if it's below, in the 1st–6th houses, you have a night chart. The tool at the top of this page calculates it for you automatically.</p></div>
+  <div class="soru-blok"><h3 class="soru">I was born in the evening. Do I definitely have a night chart?</h3>
+  <p>No. In the summer months in Turkey the Sun can set after 8 p.m., so someone born at 8 in the evening may have a day chart. In winter the Sun sets before 6 p.m., so most people born at 6 in the evening have a night chart. The season, the city and the clock time in use that year all change the result.</p></div>
+  <div class="soru-blok"><h3 class="soru">What is the most challenging planet in a day chart?</h3>
+  <p>In a day chart the most challenging planet is Mars, because it's the challenger of the night team and is out of its element in a day chart. Haste, anger, impatience and friction tend to show up most in the matters of the house Mars is in. Saturn, while still challenging in a day chart, works more constructively.</p></div>
+  <div class="soru-blok"><h3 class="soru">What is the most challenging planet in a night chart?</h3>
+  <p>In a night chart the most challenging planet is Saturn. Weight, delay, feeling alone and the sense that “everything falls on me” may be felt most in the matters of the house Saturn is in. Mars, on the other hand, is more constructive in a night chart and makes it easier to draw boundaries.</p></div>
+  <div class="soru-blok"><h3 class="soru">Why do people born at night relate more to their Moon sign?</h3>
+  <p>In a night chart the sect light is the Moon. That's why many people born at night recognize themselves more in the emotional world their Moon sign describes than in their Sun sign. In a day chart, the Sun takes the lead.</p></div>
+  <div class="soru-blok"><h3 class="soru">Can I find out my sect if I don't know my birth time?</h3>
+  <p>Not for certain, because sect depends on where the Sun was at the moment you were born. But if you know roughly whether you were born in the morning, around noon or around midnight, the result is very likely clear. If it was close to sunrise or sunset, don't decide without finding out your birth time.</p></div>
+  <div class="soru-blok"><h3 class="soru">Is sect used in modern astrology too?</h3>
+  <p>It was largely forgotten in 20th-century astrology. It came back into wide use in the 1990s with new translations of Hellenistic texts, and today it's one of the core tools of many astrologers who use traditional techniques. Used alongside modern interpretation, it allows a more nuanced reading of the chart.</p></div>
+  <div class="soru-blok"><h3 class="soru">Does sect affect zodiac compatibility?</h3>
+  <p>Sect isn't a compatibility technique, but it helps you understand what two people need. Someone born during the day may relax with order and planning, while their partner born at night may experience the same order as a burden. We explain how two charts are read together in our article <a href="/en/synastry.html">What Is Synastry?</a></p></div>
+
+  <div class="kapanis">Maybe until now you've been trying to live by the rules that are right for someone else. Knowing whether your chart is a day or night chart is the first step toward choosing the advice that truly suits you.</div>
+
+  <div class="cta-kutu">
+    <h3>What does your whole chart say to you?</h3>
+    <p>Your sect, your light, your helpful and challenging planets, read personally for you together with your houses, your aspects and the periods of your life.</p>
+    <a class="cta" href="/en/birth-chart-reading.html">Explore the personal birth chart report →</a>
+  </div>
+
+  <div class="ilgili"><div class="b">Related Reading</div><div class="satir"><a href="/en/birth-chart-calculator.html">Free birth chart calculator</a><a href="/en/astrology-houses.html">The houses in astrology</a><a href="/en/moon-sign.html">What is a Moon sign?</a><a href="/en/saturn-in-astrology.html">Saturn in astrology</a><a href="/en/jupiter-in-astrology.html">Jupiter in astrology</a><a href="/en/venus-and-mars-sign-calculator.html">Venus and Mars signs</a><a href="/en/daylight-saving-time-and-birth-time.html">Daylight saving time and birth time</a><a href="/en/how-to-find-your-birth-time.html">How can I find out my birth time?</a><a href="/en/rising-sign.html">What is a rising sign?</a></div></div>
+  <p class="disclaimer">Astro Yuvam content is meant for self-awareness and guidance; it is not a definitive prediction. The decisions are always yours.</p>
+  <p class="kaynak">The birth chart is calculated on the Astro Yuvam server with the Placidus house system; sunrise and sunset times and the Sun's altitude in the simulator are calculated with astronomy-engine.</p>
+  <a class="geri" href="/en/blog.html">← All articles: Star Journal</a>
+</article>
+
+<script src="/en/js/sekt-hesap.js" defer></script>
+<div id="ay-cerez" class="ac-in" role="note" aria-label="Cookie notice"><div class="ay-cerez-in"><p class="ay-cerez-tx">We use cookies to improve your experience and to measure site visits. For details, see our <a href="/en/privacy-policy.html">Privacy Policy</a>.</p><div class="ay-cerez-bt"><button type="button" class="ay-cerez-kabul">Got it</button></div></div></div>
+<script>try{if(localStorage.getItem("ay_cerez_bilgi_v1")==="1"){var c=document.getElementById("ay-cerez");c.parentNode.removeChild(c);}}catch(e){}</script>
+</body>
+</html>

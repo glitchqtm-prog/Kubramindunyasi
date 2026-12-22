@@ -5,8 +5,6 @@
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 
-const YOL = "sitemap.xml";
-const xml = readFileSync(YOL, "utf-8");
 
 function dosyaYolu(loc){
   const p = loc.replace(/^https:\/\/astroyuvam\.com\//, "");
@@ -23,6 +21,9 @@ function sonDegisiklik(dosya){
   return d.toISOString().slice(0, 10);
 }
 
+for (const YOL of ["sitemap.xml", "sitemap-en.xml"]) {
+if (!existsSync(YOL)) continue;
+const xml = readFileSync(YOL, "utf-8");
 let degisen = 0, atlanan = [];
 const yeni = xml.replace(/(<url>\s*<loc>)([^<]+)(<\/loc>\s*<lastmod>)([^<]*)(<\/lastmod>)/g, (tum, a, loc, b, eski, c) => {
   const t = sonDegisiklik(dosyaYolu(loc));
@@ -33,4 +34,5 @@ const yeni = xml.replace(/(<url>\s*<loc>)([^<]+)(<\/loc>\s*<lastmod>)([^<]*)(<\/
 
 if (atlanan.length) console.log("Dosyası bulunamayan adresler (dokunulmadı):", atlanan.join(", "));
 if (yeni !== xml) { writeFileSync(YOL, yeni, "utf-8"); }
-console.log(`sitemap.xml: ${degisen} tarih düzeltildi.`);
+console.log(`${YOL}: ${degisen} tarih düzeltildi.`);
+}

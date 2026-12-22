@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<script>(function(){var d=document.documentElement,h=location.hostname.slice(-11)==="githack.com"?location.pathname.split("/").slice(0,4).join("/")+"/":"/",p=location.pathname.slice(h.length).replace(/\.html$/,"").split("/"),q=p[0]==="en"?(p.shift(),"en__"):"",k=q+(p.length>1?p[0]+"__x":(p[0]||"index")),u=[h+"/tema-acik.css"].concat(/index$/.test(k)?[]:[h+"tema/"+k+".css"]);function y(){if(!document.getElementById("ay-tema-css"))u.forEach(function(f,i){var l=document.createElement("link");if(!i)l.id="ay-tema-css";l.rel="stylesheet";l.href=f;document.head.appendChild(l)})}try{if(localStorage.getItem("ay-tema")==="acik"){d.setAttribute("data-tema","acik");document.write(u.map(function(f,i){return'<link '+(i?"":'id="ay-tema-css" ')+'rel="stylesheet" href="'+f+'">'}).join(""))}}catch(e){}document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".am-tema");if(!b)return;var a=d.getAttribute("data-tema")!=="acik";if(a){y();d.setAttribute("data-tema","acik")}else d.removeAttribute("data-tema");try{localStorage.setItem("ay-tema",a?"acik":"koyu")}catch(x){}})})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, follow">
+<title>Sky Time Machine: What Did the Sky Look Like That Day? | Astro Yuvam</title>
+<meta name="description" content="Explore the sky of your first date, wedding, birthday or any special day: the real positions of the Sun, the Moon phase and the planets, read symbolically." />
+<link rel="canonical" href="https://astroyuvam.com/en/sky-time-machine.html" />
+<link rel="alternate" hreflang="tr" href="https://astroyuvam.com/zaman-makinesi.html">
+<link rel="alternate" hreflang="en" href="https://astroyuvam.com/en/sky-time-machine.html">
+<link rel="alternate" hreflang="x-default" href="https://astroyuvam.com/en/sky-time-machine.html">
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Sky Time Machine: What Did the Sky Look Like That Day?" />
+<meta property="og:description" content="Explore the sky of a special day: the real positions of the Sun, the Moon phase and the planets." />
+<meta property="og:url" content="https://astroyuvam.com/en/sky-time-machine.html" />
+<style>
+  :root{
+    --gold:#d9b96a; --gold-soft:#e7cf95; --cream:#f0e6d2; --bg:#04060d;
+    --panel:rgba(255,255,255,.045); --panel-line:rgba(217,185,106,.22);
+    --muted:#b6acc4;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:
+      radial-gradient(1200px 700px at 20% -10%, rgba(217,185,106,.10), transparent 60%),
+      radial-gradient(900px 600px at 100% 0%, rgba(90,123,200,.14), transparent 55%),
+      var(--bg);
+    color:var(--cream);
+    font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6; min-height:100vh;
+  }
+  a{color:var(--gold-soft)}
+  .wrap{max-width:820px; margin:0 auto; padding:0 18px 80px}
+  h1,h2,h3{font-family:Georgia,"Times New Roman",serif; color:var(--gold-soft); font-weight:600; letter-spacing:.3px}
+
+  /* HERO */
+  .hero{text-align:center; padding:46px 8px 8px}
+  .hero .eyebrow{color:var(--gold); letter-spacing:3px; font-size:12px; text-transform:uppercase; opacity:.9}
+  .hero h1{font-size:clamp(28px,6vw,44px); margin:10px 0 6px}
+  .hero p{color:var(--muted); max-width:560px; margin:0 auto; font-size:16px}
+
+  /* CARD */
+  .card{
+    background:var(--panel); border:1px solid var(--panel-line);
+    border-radius:18px; padding:22px; margin-top:22px;
+    box-shadow:0 10px 40px rgba(0,0,0,.25);
+  }
+
+  /* PRESET CHIPS */
+  .chips{display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin:6px 0 18px}
+  .chip{
+    cursor:pointer; border:1px solid var(--panel-line); background:rgba(255,255,255,.03);
+    color:var(--cream); padding:9px 15px; border-radius:999px; font-size:14px; transition:.15s;
+  }
+  .chip:hover{border-color:var(--gold); color:var(--gold-soft)}
+  .chip.active{background:linear-gradient(180deg,rgba(217,185,106,.28),rgba(217,185,106,.12)); border-color:var(--gold); color:#fff}
+
+  /* FORM */
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}}
+  label{display:block; font-size:13px; color:var(--muted); margin:0 0 6px}
+  input[type=date],input[type=time],input[type=text],
+  input.dg-in{
+    width:100%; padding:12px 13px; border-radius:12px; font-size:15px;
+    background:rgba(0,0,0,.28); border:1px solid var(--panel-line); color:var(--cream);
+    font-family:inherit; color-scheme:dark;
+  }
+  input:focus{outline:none; border-color:var(--gold)}
+  .hint{font-size:12px; color:var(--muted); margin-top:5px; opacity:.8}
+  .btn{
+    display:block; width:100%; margin-top:18px; cursor:pointer;
+    padding:15px; border:none; border-radius:14px; font-size:17px; font-weight:600;
+    color:#241a06; background:linear-gradient(180deg,var(--gold-soft),var(--gold));
+    box-shadow:0 8px 24px rgba(217,185,106,.28); transition:.15s;
+  }
+  .btn:hover{filter:brightness(1.06)} .btn:active{transform:translateY(1px)}
+  .btn[disabled]{opacity:.6; cursor:wait}
+
+  /* RESULT */
+  #result{display:none; margin-top:26px}
+  .moment-title{text-align:center; font-size:22px; margin:0 0 4px}
+  .moment-date{text-align:center; color:var(--gold); letter-spacing:1px; font-size:14px; margin-bottom:20px}
+
+  .headline{display:flex; gap:20px; align-items:center; flex-wrap:wrap; justify-content:center}
+  .moon-wrap{text-align:center; min-width:150px}
+  .moon-name{margin-top:8px; color:var(--gold-soft); font-size:15px}
+  .moon-sub{color:var(--muted); font-size:12px}
+  .lumi{display:flex; gap:14px; flex:1; min-width:220px; justify-content:center}
+  .lumi .big{
+    flex:1; text-align:center; background:rgba(0,0,0,.2); border:1px solid var(--panel-line);
+    border-radius:14px; padding:14px 8px;
+  }
+  .lumi .glyph{font-size:26px; color:var(--gold-soft)}
+  .lumi .who{font-size:12px; color:var(--muted); letter-spacing:1px}
+  .lumi .sign{font-size:18px; color:var(--cream); font-weight:600; margin-top:2px}
+  .lumi .deg{font-size:12px; color:var(--muted)}
+
+  .reading{margin:22px 0 8px; font-size:16px; color:var(--cream)}
+  .reading .lead{color:var(--gold-soft); font-style:italic}
+
+  h3.sec{font-size:15px; letter-spacing:1px; text-transform:uppercase; color:var(--gold); margin:24px 0 12px; opacity:.9}
+
+  .planets{display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:10px}
+  .pl{background:rgba(0,0,0,.2); border:1px solid var(--panel-line); border-radius:12px; padding:11px 13px; display:flex; align-items:center; gap:11px}
+  .pl .g{font-size:22px; color:var(--gold-soft); width:26px; text-align:center}
+  .pl .n{font-size:12px; color:var(--muted)}
+  .pl .s{font-size:15px; color:var(--cream)}
+  .retro{display:inline-block; margin-left:6px; font-size:10px; color:#f0b8b8; border:1px solid rgba(240,160,160,.4); border-radius:6px; padding:1px 5px; vertical-align:middle}
+  .pl .g{font-family:"Segoe UI Symbol","Noto Sans Symbols2","Apple Symbols",serif}
+  .pl .desc{font-size:11px; color:var(--muted); opacity:.85; margin-top:3px; line-height:1.35}
+  .pl.point .g{color:var(--gold)}
+  .pt-note{font-size:12.5px; color:var(--muted); margin:-4px 0 12px; opacity:.9; line-height:1.6}
+
+  .elements{display:grid; gap:9px}
+  .el-row{display:grid; grid-template-columns:78px 1fr 34px; align-items:center; gap:10px; font-size:13px}
+  .el-bar{height:10px; border-radius:999px; background:rgba(255,255,255,.08); overflow:hidden}
+  .el-fill{height:100%; border-radius:999px}
+
+  .actions{display:flex; gap:12px; flex-wrap:wrap; margin-top:24px}
+  .actions .btn2{
+    flex:1; min-width:180px; text-align:center; cursor:pointer; text-decoration:none;
+    padding:13px; border-radius:13px; font-size:15px; font-weight:600;
+    border:1px solid var(--gold); color:var(--gold-soft); background:rgba(217,185,106,.08); transition:.15s;
+  }
+  .actions .btn2:hover{background:rgba(217,185,106,.18); color:#fff}
+
+  .cta{margin-top:26px; text-align:center; background:linear-gradient(180deg,rgba(217,185,106,.12),rgba(217,185,106,.04));
+       border:1px solid var(--panel-line); border-radius:16px; padding:20px}
+  .cta h3{margin:0 0 6px} .cta p{color:var(--muted); margin:0 0 14px; font-size:15px}
+  .cta a{display:inline-block; margin:5px; padding:12px 20px; border-radius:12px; font-weight:600; text-decoration:none;
+         color:#241a06; background:linear-gradient(180deg,var(--gold-soft),var(--gold))}
+  .cta a.ghost{color:var(--gold-soft); background:transparent; border:1px solid var(--gold)}
+
+  .disc{margin-top:24px; font-size:12.5px; color:var(--muted); text-align:center; line-height:1.7; opacity:.85}
+  .err{color:#f0b8b8; text-align:center; margin-top:10px; font-size:14px; display:none}
+  footer{text-align:center; color:var(--muted); font-size:12px; padding:30px 0 0; opacity:.7}
+</style>
+<style id="am-kritik">.am-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:820px;margin:0 auto;padding:18px 20px;font-family:"Segoe UI",system-ui,sans-serif}.am-brand{font-family:Georgia,"Times New Roman",serif;font-size:18px;letter-spacing:2px;color:#d9b96a;font-weight:bold;white-space:nowrap;text-decoration:none}.am-links{display:flex;gap:18px;font-size:14px;align-items:center;white-space:nowrap}.am-links>a{color:#f0e6d2;opacity:.82;text-decoration:none;transition:color .2s,opacity .2s}.am-links>a:hover{opacity:1;color:#e7cf95}.am-dropdown{position:relative;display:inline-block}.am-drop-btn{background:none;border:none;color:#f0e6d2;opacity:.82;font:inherit;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:0;transition:color .2s,opacity .2s}.am-drop-btn:hover,.am-drop-btn[aria-expanded="true"]{opacity:1;color:#e7cf95}.am-caret{font-size:11px;transition:transform .2s}.am-drop-btn[aria-expanded="true"] .am-caret{transform:rotate(180deg)}.am-drop-menu{position:absolute;top:calc(100% + 12px);right:0;min-width:262px;background:#0e1630;border:1px solid #1f2942;border-radius:12px;padding:8px;box-shadow:0 16px 40px rgba(0,0,0,.5);opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .18s,transform .18s,visibility .18s;z-index:60;text-align:left}.am-dropdown.open .am-drop-menu{opacity:1;visibility:visible;transform:translateY(0)}.am-cat + .am-cat{border-top:1px solid #19213a;margin-top:2px}.am-cat-btn{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;background:none;border:none;cursor:pointer;font:inherit;color:#d9b96a;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;opacity:.9;padding:12px 12px;text-align:left;border-radius:8px;transition:background .15s,color .15s,opacity .15s}.am-cat-btn:hover{opacity:1;color:#e7cf95;background:rgba(217,185,106,.06)}.am-cat-caret{font-size:10px;opacity:.75;transition:transform .22s}.am-cat.open>.am-cat-btn{color:#e7cf95;opacity:1}.am-cat.open>.am-cat-btn .am-cat-caret{transform:rotate(180deg)}.am-cat-items{display:grid;grid-template-rows:0fr;transition:grid-template-rows .22s ease}.am-cat.open>.am-cat-items{grid-template-rows:1fr}.am-cat-inner{overflow:hidden;min-height:0}.am-drop-menu a{display:block;padding:10px 12px;border-radius:8px;color:#f0e6d2;font-size:14.5px;text-decoration:none;transition:background .15s}.am-drop-menu a:hover{background:rgba(217,185,106,.10);color:#e7cf95}.am-drop-menu a[aria-current="page"]{color:#e7cf95;background:rgba(217,185,106,.08)}.am-sub{display:block;font-size:12px;color:#a39db6;margin-top:2px}.am-cta{color:#d9b96a !important;opacity:1 !important;font-weight:bold;border:1px solid #1f2942;padding:7px 16px;border-radius:20px;transition:background .2s,border-color .2s}.am-cta:hover{background:rgba(217,185,106,.12);border-color:#d9b96a}@media (max-width:600px){.am-nav{flex-wrap:wrap;justify-content:center}.am-links{flex-wrap:wrap;justify-content:center;position:relative}.am-dropdown{position:static}.am-drop-menu{left:50%;right:auto;transform:translate(-50%,-6px);width:min(88vw,320px);min-width:0}.am-dropdown.open .am-drop-menu{transform:translate(-50%,0)}}@media (prefers-reduced-motion:reduce){.am-drop-menu,.am-caret,.am-cat-caret,.am-cat-items,.am-links>a,.am-cta{transition:none !important}}.am-nav{padding:20px}.am-links{gap:24px;font-size:14.5px}.am-links>a,.am-drop-btn{color:#f0e6d2;opacity:.8;font-size:14.5px;min-height:40px;display:inline-flex;align-items:center}.am-links>a:hover,.am-drop-btn:hover,.am-drop-btn[aria-expanded="true"]{opacity:1;color:#e7cf95}.am-cta{border:1px solid rgba(217,185,106,.55);padding:0 22px;border-radius:999px;font-weight:650;letter-spacing:.02em;transition:background .25s,color .25s,border-color .25s}.am-cta:hover{background:#e7cf95;border-color:#e7cf95;color:#17120a !important}.am-drop-menu{background:rgba(7,10,20,.97);border:1px solid rgba(217,185,106,.24);border-radius:18px;padding:10px;min-width:290px;box-shadow:0 30px 80px rgba(0,0,0,.65);top:calc(100% + 10px)}.am-cat + .am-cat{border-top:1px solid rgba(240,230,210,.1)}.am-cat-btn{font-size:11.5px;letter-spacing:.22em;padding:14px 12px;border-radius:10px}.am-drop-menu a{border-radius:10px;padding:10px 12px;font-size:15px;color:#f0e6d2}.am-drop-menu a:hover{background:rgba(217,185,106,.09);color:#e7cf95}.am-sub{color:#aaa5ba;font-size:12.5px;margin-top:3px}@media (max-width:600px){.am-nav{position:relative;display:block;padding:12px 20px 0}.am-brand{display:block;line-height:42px}.am-links{position:static;flex-wrap:nowrap;justify-content:space-between;gap:8px;margin-top:8px;border-top:1px solid rgba(240,230,210,.1);padding:4px 0}.am-links>a,.am-drop-btn{font-size:13.5px;min-height:44px}.am-cta{position:absolute;top:12px;right:20px;min-height:42px;padding:0 20px}.am-drop-menu{top:calc(100% + 6px);width:min(92vw,340px)}}@media (max-width:370px){.am-links>a,.am-drop-btn{font-size:12.5px}}/*ay-menu-2*/.am-tema{flex:none;width:40px;height:40px;padding:0;border-radius:50%;border:1px solid rgba(217,185,106,.35);background:none;color:#e7cf95;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s,border-color .2s}.am-tema:hover{background:rgba(217,185,106,.1);border-color:#d9b96a}.am-tema:focus-visible{outline:2px solid #e7cf95;outline-offset:2px}.am-tema-a{display:none}html[data-tema="acik"] .am-tema-g{display:none}html[data-tema="acik"] .am-tema-a{display:inline}@media (max-width:600px){.am-tema{position:absolute;top:16px;right:120px;width:36px;height:36px}.am-cta{width:92px;padding:0 !important;justify-content:center}}@media (max-width:374px){.am-brand{font-size:16px;letter-spacing:1.5px}.am-tema{right:114px}.am-cta{width:88px}}/*ay-tema-1*/</style>
+<style id="ay-cerez-kritik">#ay-cerez{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#0a0e1c;border-top:1px solid #1f2942;box-shadow:0 -12px 34px rgba(0,0,0,.45);transform:translateY(100%);transition:transform .32s ease;font-family:"Segoe UI",system-ui,sans-serif}#ay-cerez.ac-in{transform:translateY(0)}.ay-cerez-in{max-width:980px;margin:0 auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.ay-cerez-tx{margin:0;color:#f0e6d2;opacity:.9;font-size:13.5px;line-height:1.55;flex:1;min-width:230px}.ay-cerez-tx a{color:#e7cf95;text-decoration:underline}.ay-cerez-bt{display:flex;gap:10px;flex-shrink:0}.ay-cerez-kabul{background:linear-gradient(180deg,#e7cf95,#d9b96a);border:none;color:#090d1a;font:inherit;font-weight:bold;font-size:13.5px;padding:9px 26px;border-radius:20px;cursor:pointer;transition:filter .2s}.ay-cerez-kabul:hover{filter:brightness(1.06)}@media (max-width:600px){.ay-cerez-in{padding:12px 16px}.ay-cerez-bt{width:100%}.ay-cerez-kabul{flex:1}}@media (prefers-reduced-motion:reduce){#ay-cerez{transition:none}}@media (prefers-reduced-motion:reduce){.am-drop-menu,.am-caret,.am-cat-caret,.am-cat-items,.am-links>a,.am-cta{transition:none !important}}#ay-cerez.ac-in{animation:ayCerezGir .32s ease}@keyframes ayCerezGir{from{transform:translateY(100%)}}@media (prefers-reduced-motion:reduce){#ay-cerez.ac-in{animation:none}}#ay-cerez{background:rgba(6,9,18,.97);border-top:1px solid rgba(217,185,106,.24);box-shadow:0 -18px 50px rgba(0,0,0,.5)}#ay-cerez .ay-cerez-tx{color:#d5cfde}#ay-cerez .ay-cerez-kabul{border-radius:999px;min-height:44px}@media (max-width:700px){#ay-cerez .ay-cerez-in{padding:10px 14px;gap:12px;flex-wrap:nowrap;align-items:center}#ay-cerez .ay-cerez-tx{font-size:12px;line-height:1.45;min-width:0}#ay-cerez .ay-cerez-bt{width:auto}#ay-cerez .ay-cerez-kabul{flex:none;padding:0 18px}}/*ay-cerez-2*/</style>
+<link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#04060d"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Astro Yuvam"><meta name="apple-mobile-web-app-status-bar-style" content="black"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+
+
+
+<style id="ay-bag-css">
+.ay-ro{max-width:720px;margin:30px auto 8px;padding:18px 18px 14px;border:1px solid #283454;border-radius:18px;background:linear-gradient(180deg,#0e1630,#0a0e1c);font-family:'Segoe UI',system-ui,sans-serif;text-align:left}
+.ay-ro-b{font-size:11.5px;letter-spacing:2.5px;text-transform:uppercase;color:#d9b96a;margin:0 0 4px}
+.ay-ro-h{font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.35;color:#f0e6d2;margin:0 0 12px;font-weight:600}
+.ay-ro-g{display:grid;grid-template-columns:1fr;gap:10px}
+@media (min-width:620px){.ay-ro-g{grid-template-columns:1fr 1fr}}
+.ay-ro-k{display:flex;gap:12px;align-items:flex-start;padding:12px;border:1px solid #283454;border-radius:14px;background:rgba(255,255,255,.02);color:#f0e6d2;text-decoration:none;transition:border-color .15s,background .15s}
+.ay-ro-k:hover{border-color:#d9b96a;background:rgba(217,185,106,.07)}
+.ay-ro-i{flex:0 0 48px;width:48px;height:48px}.ay-ro-i svg{width:48px;height:48px;display:block}
+.ay-ro-x b{display:block;font-size:15px;line-height:1.35;color:#e7cf95;margin-bottom:3px}
+.ay-ro-x span{display:block;font-size:13px;line-height:1.5;color:#cfc5e0}
+.ay-ro-x em{display:block;font-style:normal;font-size:12.5px;color:#d9b96a;margin-top:5px}
+.ay-ro-t{display:inline-block;margin-top:12px;font-size:13.5px;color:#d9b96a;text-decoration:none;padding:4px 0}
+.ay-kt-l{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 0 26px}
+.ay-kt-l a{display:inline-block;padding:10px 16px;border:1px solid #283454;border-radius:22px;background:#0b1020;color:#f0e6d2;text-decoration:none;font-size:14.5px;transition:border-color .15s}
+.ay-kt-l a:hover{border-color:#d9b96a}
+.ay-kt .ay-ro{margin-top:0}
+</style>
+<script src="/en/js/dogum-giris.js" defer></script>
+<meta property="og:image" content="https://astroyuvam.com/logo-512.png">
+</head>
+<body>
+
+<div id="astro-menu"><nav class="am-nav"><a class="am-brand" href="/en/">✦ ASTRO YUVAM</a><div class="am-links"><div class="am-dropdown"><button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">Explore <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div><div class="am-dropdown"><button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">Horoscopes <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div><a href="/en/blog.html">Star Journal</a><a href="/en/login.html">Log in</a><a href="/en/#cards" class="am-cta">Reports</a><button type="button" class="am-tema" aria-label="Switch between light and dark theme" title="Light / dark theme"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><g class="am-tema-g" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.1M12 19.3v2.1M2.6 12h2.1M19.3 12h2.1M5.4 5.4l1.5 1.5M17.1 17.1l1.5 1.5M5.4 18.6l1.5-1.5M17.1 6.9l1.5-1.5"/></g><path class="am-tema-a" d="M20.2 14.6A8.4 8.4 0 0 1 9.4 3.8a8.4 8.4 0 1 0 10.8 10.8z" fill="currentColor"/></svg></button></div></nav></div>
+<script>(function(){try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&/^sb-.*-auth-token$/.test(k)){var o=JSON.parse(localStorage.getItem(k)||"{}"),t=o.access_token||(o.currentSession&&o.currentSession.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href="/en/login.html"]');if(g)g.outerHTML='<div class="am-dropdown"><button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">My Account <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div>';}break;}}}catch(x){}})();</script>
+
+<div class="wrap" role="main">
+  <div class="hero">
+    <div class="eyebrow">Sky Time Machine</div>
+    <h1>What did the sky look like that day?</h1>
+    <p>Your first date, your wedding, your birthday or any special moment in your life… Bring back the real sky of the day you choose: the positions of the Sun, the Moon and the planets.</p>
+  </div>
+
+  <div class="card">
+    <div class="chips" id="chips">
+      <div class="chip" data-label="İlk buluşmamız">💞 Our first date</div>
+      <div class="chip" data-label="Düğünümüz">💍 Our wedding</div>
+      <div class="chip" data-label="Doğduğum gün">🎂 The day I was born</div>
+      <div class="chip" data-label="Özel bir gün">✨ A special day</div>
+    </div>
+
+    <div class="grid">
+      <div>
+        <label for="d">Date</label>
+        <input type="date" data-dg id="d" min="1920-01-01" max="2035-12-31" />
+      </div>
+      <div>
+        <label for="t">Time <span style="opacity:.6">(optional)</span></label>
+        <input type="time" data-dg id="t" />
+        <div class="hint">If you don't know it, leave it blank and noon will be used.</div>
+      </div>
+    </div>
+
+    <button class="btn" id="go">🌌 Show Me the Sky</button>
+    <div class="err" id="err"></div>
+  </div>
+
+  <div id="result"></div>
+
+  <footer>Astro Yuvam · astroyuvam.com</footer>
+</div>
+
+<!-- Gökyüzü motoru: sitede barındırılıyor (dış kaynak yok) -->
+<script src="/astronomy.browser.min.js" defer></script>
+<!-- Gizli Harita noktaları efemeris tablosu (Chiron, asteroitler, Lilith) -->
+<script src="/en/js/gizli-noktalar.js" defer></script>
+<script>/* Hız: ortak menü betiği ilk içerik çizildikten sonra (ya da ilk dokunuşta) yüklenir */(function(){var o=false,E=["pointerdown","keydown","touchstart"];function y(){if(o)return;o=true;E.forEach(function(e){removeEventListener(e,y,true)});var m=document.createElement("script");m.src="/en/js/menu.js";document.body.appendChild(m);}E.forEach(function(e){addEventListener(e,y,{capture:true,passive:true})});try{var p=new PerformanceObserver(function(l){l.getEntries().forEach(function(x){if(x.name==="first-contentful-paint"){p.disconnect();setTimeout(y,0)}})});p.observe({type:"paint",buffered:true})}catch(e){}setTimeout(y,1500)})();</script>
+<script>
+/* Hız: gökyüzü motoru "defer" ile yüklenir; uygulama o hazır olunca (DOMContentLoaded) başlar */
+document.addEventListener("DOMContentLoaded", function(){
+(function(){
+  "use strict";
+
+  var SIGNS = ["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"];
+  var SIGN_GLYPH = ["♈","♉","♊","♋","♌","♍","♎","♏","♐","♑","♒","♓"];
+  var ELEMENT = { // burç → element
+    "Aries":"ates","Leo":"ates","Sagittarius":"ates",
+    "Taurus":"toprak","Virgo":"toprak","Capricorn":"toprak",
+    "Gemini":"hava","Libra":"hava","Aquarius":"hava",
+    "Cancer":"su","Scorpio":"su","Pisces":"su"
+  };
+  var EL_META = {
+    ates:  {ad:"Fire",  renk:"#e08a5a", ifade:"full of passion and movement"},
+    toprak:{ad:"Earth",renk:"#8caf7a", ifade:"grounded and realistic"},
+    hava:  {ad:"Air",  renk:"#8fb8d8", ifade:"full of ideas and conversation"},
+    su:    {ad:"Su",    renk:"#7f8fd0", ifade:"full of feeling and intuition"}
+  };
+
+  var SUN_TEMA = {
+    "Aries":"courage and fresh starts","Taurus":"stability and pleasure","Gemini":"curiosity and communication",
+    "Cancer":"tenderness and the warmth of home","Leo":"radiant warmth","Virgo":"care and attention to detail",
+    "Libra":"balance and grace","Scorpio":"depth and passion","Sagittarius":"freedom and hope",
+    "Capricorn":"determination and hard work","Aquarius":"originality and friendship","Pisces":"dreams and compassion"
+  };
+  var MOON_TON = {
+    "Aries":"a fiery, direct","Taurus":"a calm, peaceful","Gemini":"a lively, chatty",
+    "Cancer":"an emotional, protective","Leo":"a proud, generous","Virgo":"a quiet, thoughtful",
+    "Libra":"a harmonious, romantic","Scorpio":"an intense, deep","Sagittarius":"a cheerful, adventurous",
+    "Capricorn":"a serious, loyal","Aquarius":"a free, unconventional","Pisces":"a dreamy, sensitive"
+  };
+
+  // Ay evresi (0=yeni,90=ilk dördün,180=dolunay,270=son dördün) → ad + cümle
+  var PHASES = [
+    {ad:"New Moon",              cumle:"the sky was whispering of a new seed, a fresh intention"},
+    {ad:"Waxing Crescent",        cumle:"there was a budding hope, the first small steps"},
+    {ad:"First Quarter",           cumle:"it carried the energy of deciding and taking action"},
+    {ad:"Waxing Gibbous",    cumle:"there was a ripening feeling, close to fullness"},
+    {ad:"Full Moon",              cumle:"everything seemed lit up, at its peak"},
+    {ad:"Waning Gibbous",    cumle:"it was a time for gratitude and sharing"},
+    {ad:"Last Quarter",           cumle:"themes of letting go and clearing out stood out"},
+    {ad:"Waning Crescent",        cumle:"there was a calm, surrendered, resting energy"}
+  ];
+  function phaseInfo(deg){
+    var i = Math.floor(((deg % 360) + 22.5) / 45) % 8;
+    return PHASES[i];
+  }
+
+  var PLANETS = [
+    {b:"Sun",   ad:"Sun", g:"☉"}, {b:"Moon",  ad:"Moon",    g:"☽"},
+    {b:"Mercury",ad:"Mercury",g:"☿"},{b:"Venus", ad:"Venus", g:"♀"},
+    {b:"Mars",  ad:"Mars",  g:"♂"}, {b:"Jupiter",ad:"Jupiter",g:"♃"},
+    {b:"Saturn",ad:"Saturn",g:"♄"}, {b:"Uranus",ad:"Uranus",g:"♅"},
+    {b:"Neptune",ad:"Neptune",g:"♆"},{b:"Pluto", ad:"Pluto",g:"♇"}
+  ];
+
+  // Gizli Harita noktaları — 6'sı tablodan (/gizli-noktalar.js), 2 düğüm canlı hesaptan
+  var EKSTRA = [
+    {key:"chiron", ad:"Chiron",          g:"⚷", src:"ephe", desc:"the wound that never quite closes, and the gift for healing"},
+    {key:"lilith", ad:"Lilith",          g:"⚸", src:"ephe", desc:"the repressed side that refuses to be tamed"},
+    {key:"juno",   ad:"Juno",            g:"⚵", src:"ephe", desc:"what you look for in commitment and in a partner"},
+    {key:"ceres",  ad:"Ceres",           g:"⚳", src:"ephe", desc:"nurturing, belonging, loss and reunion"},
+    {key:"vesta",  ad:"Vesta",           g:"⚶", src:"ephe", desc:"devotion and the sacred fire within"},
+    {key:"pallas", ad:"Pallas",          g:"⚴", src:"ephe", desc:"intelligence, strategy, seeing patterns"},
+    {key:"node_n", ad:"North Node", g:"☊", src:"node", desc:"this life's direction of growth and development"},
+    {key:"node_s", ad:"South Node", g:"☋", src:"node", desc:"what you bring from the past, a familiar comfort"}
+  ];
+
+  function signOf(lon){
+    lon = ((lon % 360) + 360) % 360;
+    var idx = Math.floor(lon / 30);
+    return { idx: idx, sign: SIGNS[idx], glyph: SIGN_GLYPH[idx], deg: lon % 30 };
+  }
+
+  // JEOSENTRİK ekliptik boylam (Dünya'dan görünen — astroloji bunu ister),
+  // aberasyon düzeltmeli. Backend ile aynı astronomy-engine mantığı.
+  function geoLon(body, d){
+    var gv = Astronomy.GeoVector(Astronomy.Body[body], d, true);
+    return ((Astronomy.Ecliptic(gv).elon % 360) + 360) % 360;
+  }
+
+  // Gerçek Ay Düğümü (osküle): Ay'ın anlık yörünge düzleminin ekliptiği kestiği yön.
+  // Yalnızca aracın zaten kullandığı EclipticGeoMoon'a dayanır. Swiss Ephemeris "True Node" ile ~0.01° uyumlu.
+  function moonEclVec(d){
+    var m = Astronomy.EclipticGeoMoon(d); // of-date ekliptik: {lat, lon, dist}
+    var la = m.lat*Math.PI/180, lo = m.lon*Math.PI/180, r = m.dist;
+    return { x:r*Math.cos(la)*Math.cos(lo), y:r*Math.cos(la)*Math.sin(lo), z:r*Math.sin(la) };
+  }
+  function trueNodeLon(d){
+    var MS=86400000, dt=0.02;
+    var a=moonEclVec(new Date(d.getTime()-dt*MS)), b=moonEclVec(new Date(d.getTime()+dt*MS));
+    var x=(a.x+b.x)/2, y=(a.y+b.y)/2, z=(a.z+b.z)/2;
+    var vx=b.x-a.x, vy=b.y-a.y, vz=b.z-a.z;
+    var hx=y*vz-z*vy, hy=z*vx-x*vz;                 // yörünge açısal momentumu
+    var Om=Math.atan2(hx, -hy)*180/Math.PI;         // çıkış düğümü boylamı
+    return ((Om%360)+360)%360;
+  }
+
+  // Ay evresi SVG — gerçek terminatör (clipPath + elips). illum:0..1, waxing:bool
+  function moonSVG(illum, waxing){
+    var R=45, cx=50, cy=50, rx = R * Math.abs(1 - 2*illum);
+    var gibbous = illum > 0.5;
+    var litFill = "#e7cf95", darkFill = "#111621";
+    // aydınlık yarım (büyüyen → sağ, küçülen → sol)
+    var litRectX = waxing ? cx : (cx - R);
+    var ellipseFill = gibbous ? litFill : darkFill;
+    return ''
+      + '<svg viewBox="0 0 100 100" width="132" height="132" role="img" aria-label="Moon phase">'
+      +   '<defs><clipPath id="mc"><circle cx="50" cy="50" r="45"/></clipPath></defs>'
+      +   '<circle cx="50" cy="50" r="46" fill="none" stroke="rgba(217,185,106,.35)" stroke-width="1.2"/>'
+      +   '<g clip-path="url(#mc)">'
+      +     '<rect x="5" y="5" width="90" height="90" fill="'+darkFill+'"/>'
+      +     '<rect x="'+litRectX+'" y="5" width="'+R+'" height="90" fill="'+litFill+'"/>'
+      +     '<ellipse cx="50" cy="50" rx="'+rx.toFixed(2)+'" ry="45" fill="'+ellipseFill+'"/>'
+      +   '</g>'
+      + '</svg>';
+  }
+
+  function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+
+  function fmtDateTR(dt, hasTime){
+    var aylar=["January","February","March","April","May","June","July","August","September","October","November","December"];
+    var s = dt.getUTCDate()+" "+aylar[dt.getUTCMonth()]+" "+dt.getUTCFullYear();
+    return s;
+  }
+
+  var currentLabel = "Özel bir gün";
+
+  // preset chips
+  var chips = document.getElementById("chips");
+  chips.addEventListener("click", function(e){
+    var chip = e.target.closest(".chip"); if(!chip) return;
+    [].forEach.call(chips.children, function(c){ c.classList.remove("active"); });
+    chip.classList.add("active");
+    currentLabel = chip.getAttribute("data-label");
+  });
+
+  document.getElementById("go").addEventListener("click", run);
+  document.getElementById("d").addEventListener("keydown", function(e){ if(e.key==="Enter") run(); });
+
+  function run(){
+    var errEl = document.getElementById("err"); errEl.style.display="none";
+    if(typeof Astronomy === "undefined"){
+      errEl.textContent = "The sky engine couldn't load. Could you refresh the page and try again?";
+      errEl.style.display="block"; return;
+    }
+    var dv = document.getElementById("d").value;
+    if(!dv){ errEl.textContent="Please choose a date."; errEl.style.display="block"; return; }
+    var tv = document.getElementById("t").value; // "HH:MM" ya da ""
+    var parts = dv.split("-"); // yyyy-mm-dd
+    var y=+parts[0], mo=+parts[1], da=+parts[2];
+    var hh=12, mi=0, hasTime=false;
+    if(tv){ var tp=tv.split(":"); hh=+tp[0]; mi=+tp[1]; hasTime=true; }
+
+    // Girilen an Türkiye saati (UTC+3) kabul edilir → UTC'ye çevir
+    var dt = new Date(Date.UTC(y, mo-1, da, hh-3, mi, 0));
+
+    var btn=document.getElementById("go"); btn.disabled=true; btn.textContent="Reading the sky…";
+    // hafif gecikme = motor ağır tarayıcıda bloklamasın + hoş his
+    setTimeout(function(){
+      try{ render(dt, hasTime); }
+      catch(ex){ errEl.textContent="We couldn't calculate the sky for this date. Try a different date."; errEl.style.display="block"; }
+      btn.disabled=false; btn.textContent="🌌 Show Me the Sky";
+    }, 240);
+  }
+
+  function render(dt, hasTime){
+    // gezegen konumları (of-date ekliptik boylam)
+    var pos = {};
+    pos.Sun  = signOf(Astronomy.SunPosition(dt).elon);
+    pos.Moon = signOf(Astronomy.EclipticGeoMoon(dt).lon);
+    var retro = {};
+    var nextDay = new Date(dt.getTime() + 86400000);
+    ["Mercury","Venus","Mars","Jupiter","Saturn","Uranus","Neptune","Pluto"].forEach(function(b){
+      var lon = geoLon(b, dt);
+      pos[b] = signOf(lon);
+      var lon2 = geoLon(b, nextDay);
+      var diff = ((lon2 - lon + 540) % 360) - 180; // bir günde boylam azalıyorsa retro
+      retro[b] = diff < 0;
+    });
+
+    var phaseDeg = Astronomy.MoonPhase(dt);
+    var illum = Astronomy.Illumination(Astronomy.Body.Moon, dt).phase_fraction;
+    var waxing = phaseDeg < 180;
+    var ph = phaseInfo(phaseDeg);
+
+    // element dengesi (10 gök cismi)
+    var counts={ates:0,toprak:0,hava:0,su:0};
+    PLANETS.forEach(function(p){ counts[ELEMENT[pos[p.b].sign]]++; });
+    var total=10;
+    var dominant = Object.keys(counts).reduce(function(a,b){ return counts[b]>counts[a]?b:a; }, "ates");
+
+    // --- yorum (belirlenimci, sembolik) ---
+    var lead;
+    if(currentLabel==="İlk buluşmamız") lead="On the day you first met, this is the picture the sky was painting:";
+    else if(currentLabel==="Düğünümüz") lead="On the day you said \"yes,\" this is the picture the sky was painting:";
+    else if(currentLabel==="Doğduğum gün") lead="On the day you took your first breath, this is the picture the sky was painting:";
+    else lead="On that day, this is the picture the sky was painting:";
+
+    var retroList = [];
+    PLANETS.forEach(function(p){ if(retro[p.b]) retroList.push(p.ad); });
+
+    var body =
+      "The Sun was in <b>"+pos.Sun.sign+"</b>, and the energy of "+SUN_TEMA[pos.Sun.sign]+" set the tone. "+
+      "The Moon was moving through <b>"+pos.Moon.sign+"</b>, giving the moment "+MOON_TON[pos.Moon.sign]+" emotional climate. "+
+      "At that moment the Moon was in its <b>"+ph.ad+"</b> phase: "+ph.cumle+". "+
+      "The overall tone of the sky was "+EL_META[dominant].ifade+".";
+    if(retroList.length){
+      var rl = retroList.length===1 ? retroList[0] : retroList.slice(0,-1).join(", ")+" and "+retroList[retroList.length-1];
+      body += " Around that time, retrograde motion was under way for "+rl+": a period that put going back and reviewing in focus.";
+    }
+
+    // --- HTML ---
+    var moonPct = Math.round(illum*100);
+    var html = "";
+    html += '<div class="card">';
+    html += '<div class="moment-title">'+esc(currentLabel)+'</div>';
+    html += '<div class="moment-date">'+fmtDateTR(dt, hasTime)+'</div>';
+
+    // headline: ay grafiği + güneş/ay
+    html += '<div class="headline">';
+    html +=   '<div class="moon-wrap">'+moonSVG(illum, waxing)
+           +   '<div class="moon-name">'+ph.ad+'</div>'
+           +   '<div class="moon-sub">'+moonPct+'% lit · '+(waxing?"waxing":"waning")+'</div>'
+           + '</div>';
+    html +=   '<div class="lumi">';
+    html +=     '<div class="big"><div class="glyph">☉</div><div class="who">SUN</div><div class="sign">'+pos.Sun.glyph+' '+pos.Sun.sign+'</div><div class="deg">'+Math.floor(pos.Sun.deg)+'°</div></div>';
+    html +=     '<div class="big"><div class="glyph">☽</div><div class="who">MOON</div><div class="sign">'+pos.Moon.glyph+' '+pos.Moon.sign+'</div><div class="deg">'+Math.floor(pos.Moon.deg)+'°</div></div>';
+    html +=   '</div>';
+    html += '</div>';
+
+    // yorum
+    html += '<div class="reading"><div class="lead">'+esc(lead)+'</div><p>'+body+'</p></div>';
+
+    // gezegenler
+    html += '<h3 class="sec">The sky that day</h3><div class="planets">';
+    PLANETS.forEach(function(p){
+      var s=pos[p.b];
+      var badge = retro[p.b] ? '<span class="retro">℞ retro</span>' : '';
+      html += '<div class="pl"><div class="g">'+p.g+'</div><div><div class="n">'+p.ad+'</div><div class="s">'+s.glyph+' '+s.sign+' '+Math.floor(s.deg)+'°'+badge+'</div></div></div>';
+    });
+    html += '</div>';
+
+    // --- Gizli Harita noktaları (Chiron, asteroitler, Lilith, Ay düğümleri) ---
+    var lilithShare = "";
+    try {
+      if (window.GizliEphe && window.GizliEphe.pos && typeof Astronomy.EclipticGeoMoon === "function") {
+        var nodeLon = trueNodeLon(dt);
+        html += '<h3 class="sec">Hidden Chart Points</h3>';
+        html += '<p class="pt-note">Everyone knows their Sun and rising sign. These are the less-explored side of the chart: the real positions that day of Chiron, the asteroids, Lilith and the lunar nodes:</p>';
+        html += '<div class="planets">';
+        EKSTRA.forEach(function(p){
+          var lon, isRetro=false;
+          if (p.src === "node") {
+            lon = (p.key === "node_n") ? nodeLon : ((nodeLon+180)%360);
+          } else {
+            var r = window.GizliEphe.pos(p.key, dt);
+            lon = r.lon; isRetro = r.retro;
+          }
+          var s = signOf(lon);
+          if (p.key === "lilith") lilithShare = ", Lilith in "+s.sign;
+          var badge = isRetro ? '<span class="retro">℞ retro</span>' : '';
+          html += '<div class="pl point"><div class="g">'+p.g+'</div><div>'
+                + '<div class="n">'+p.ad+'</div>'
+                + '<div class="s">'+s.glyph+' '+s.sign+' '+Math.floor(s.deg)+'°'+badge+'</div>'
+                + '<div class="desc">'+p.desc+'</div></div></div>';
+        });
+        html += '</div>';
+      }
+    } catch(exx){ /* ekstra noktalar hesaplanamazsa aracın geri kalanı normal çalışmaya devam eder */ }
+
+    // element dengesi
+    html += '<h3 class="sec">Element balance</h3><div class="elements">';
+    ["ates","toprak","hava","su"].forEach(function(k){
+      var pct = Math.round(counts[k]/total*100);
+      var m=EL_META[k];
+      html += '<div class="el-row"><span>'+m.ad+'</span>'
+            + '<div class="el-bar"><div class="el-fill" style="width:'+pct+'%;background:'+m.renk+'"></div></div>'
+            + '<span style="text-align:right;color:var(--muted)">%'+pct+'</span></div>';
+    });
+    html += '</div>';
+
+    // paylaş
+    var shareText = "🌌 "+currentLabel+" ("+fmtDateTR(dt,hasTime)+") sky: Sun in "+pos.Sun.sign+", Moon in "+pos.Moon.sign+lilithShare+" — "+ph.ad+". Discover the sky of your own moment:";
+    html += '<div class="actions">';
+    html +=   '<a class="btn2" id="shareBtn">📤 Share</a>';
+    html +=   '<a class="btn2" id="againBtn">🔄 Another day</a>';
+    html += '</div>';
+
+    // CTA → raporlar
+    html += '<div class="cta"><h3>How did this moment affect your chart?</h3>'
+          + '<p>The Time Machine shows the sky of that day. But how does this sky affect <b>your</b> birth chart? For your rising sign, your houses and a personal reading:</p>'
+          + '<a href="/en/#cards">🔭 Transit Report</a>'
+          + '<a class="ghost" href="/en/#cards">🌟 Birth Chart Report</a></div>';
+
+    // feragat
+    html += '<div class="disc">The planet and Moon positions here are <b>astronomically real</b> values for the date you chose (calculated with the same engine as our reports). Chiron, Ceres, Pallas, Juno, Vesta and Lilith are real ephemeris values too; Lilith is calculated as the “Mean Black Moon” and the lunar nodes with the “True Node” method (the most common methods in astrology software). The readings are symbolic; they’re for inspiration and fun, not a fixed reading of fate. Rising sign and house calculations need a birth time and place, and that’s what our full reports are for.</div>';
+
+    html += '</div>'; // card
+
+    var res=document.getElementById("result");
+    res.innerHTML=html; res.style.display="block";
+
+    // paylaş / tekrar
+    document.getElementById("shareBtn").addEventListener("click", function(){
+      var url="https://astroyuvam.com/en/sky-time-machine.html";
+      if(navigator.share){ navigator.share({title:"Sky Time Machine", text:shareText, url:url}).catch(function(){}); }
+      else {
+        var t=shareText+" "+url;
+        if(navigator.clipboard){ navigator.clipboard.writeText(t); this.textContent="✅ Copied!"; }
+        var self=this; setTimeout(function(){ self.textContent="📤 Share"; },1800);
+      }
+    });
+    document.getElementById("againBtn").addEventListener("click", function(){
+      res.style.display="none"; res.innerHTML="";
+      document.getElementById("d").focus();
+      window.scrollTo({top:0, behavior:"smooth"});
+    });
+
+    if(res.scrollIntoView) res.scrollIntoView({behavior:"smooth", block:"start"});
+  }
+})();
+});
+</script>
+
+
+
+
+<!--AYBAG:oneri--><aside class="ay-ro" aria-label="Personal reports on this topic"><div class="ay-ro-b">Made for you</div><div class="ay-ro-h">See your relationship's own chart</div><div class="ay-ro-g"><a class="ay-ro-k" href="/en/relationship-chart-reading.html"><span class="ay-ro-i"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><radialGradient id="mgkiliskiharitasi" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#24336c"/><stop offset=".6" stop-color="#0c1226"/><stop offset="1" stop-color="#070a14"/></radialGradient><linearGradient id="mrkiliskiharitasi" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3dfa6"/><stop offset=".5" stop-color="#c9a24e"/><stop offset="1" stop-color="#f0d99a"/></linearGradient></defs><circle cx="60" cy="60" r="57" fill="url(#mgkiliskiharitasi)"/><circle cx="60" cy="60" r="57" fill="none" stroke="url(#mrkiliskiharitasi)" stroke-width="1.6"/><circle cx="60" cy="60" r="50.5" fill="none" stroke="#e7cf95" stroke-opacity=".28" stroke-width=".8" stroke-dasharray="1.5 3.2"/><circle cx="60" cy="60" r="34" fill="#e7cf95" fill-opacity=".06"/><g fill="none" stroke="#e7cf95" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="45" cy="66" r="16" /><circle cx="75" cy="66" r="16" /><circle cx="60" cy="42" r="14" stroke="#a99cff" fill="#a99cff" fill-opacity=".12"/><line x1="45" y1="66" x2="60" y2="42" stroke-width="1.2" stroke-opacity=".6"/><line x1="75" y1="66" x2="60" y2="42" stroke-width="1.2" stroke-opacity=".6"/><polygon points="60.0,36.0 61.2,40.8 66.0,42.0 61.2,43.2 60.0,48.0 58.8,43.2 54.0,42.0 58.8,40.8" fill="#e7cf95" stroke="none"/></g></svg></span><span class="ay-ro-x"><b>Relationship Chart — Composite &amp; Davison</b><span>The relationship’s own chart: its essence, its greatest strength, its biggest test and the next 15 months.</span><em>14+ page PDF · $9.99</em></span></a><a class="ay-ro-k" href="/en/electional-astrology-reading.html"><span class="ay-ro-i"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><radialGradient id="mgksecim" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#24336c"/><stop offset=".6" stop-color="#0c1226"/><stop offset="1" stop-color="#070a14"/></radialGradient><linearGradient id="mrksecim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3dfa6"/><stop offset=".5" stop-color="#c9a24e"/><stop offset="1" stop-color="#f0d99a"/></linearGradient></defs><circle cx="60" cy="60" r="57" fill="url(#mgksecim)"/><circle cx="60" cy="60" r="57" fill="none" stroke="url(#mrksecim)" stroke-width="1.6"/><circle cx="60" cy="60" r="50.5" fill="none" stroke="#e7cf95" stroke-opacity=".28" stroke-width=".8" stroke-dasharray="1.5 3.2"/><circle cx="60" cy="60" r="34" fill="#e7cf95" fill-opacity=".06"/><g fill="none" stroke="#e7cf95" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="34" y="38" width="52" height="46" rx="7"/><line x1="34" y1="51" x2="86" y2="51"/><line x1="46" y1="32" x2="46" y2="43"/><line x1="74" y1="32" x2="74" y2="43"/><circle cx="44" cy="61" r="1.8" fill="#e7cf95" fill-opacity=".55" stroke="none"/><circle cx="44" cy="73" r="1.8" fill="#e7cf95" fill-opacity=".55" stroke="none"/><circle cx="54" cy="61" r="1.8" fill="#e7cf95" fill-opacity=".55" stroke="none"/><circle cx="54" cy="73" r="1.8" fill="#e7cf95" fill-opacity=".55" stroke="none"/><circle cx="64" cy="61" r="1.8" fill="#e7cf95" fill-opacity=".55" stroke="none"/><circle cx="64" cy="73" r="1.8" fill="#e7cf95" fill-opacity=".55" stroke="none"/><polygon points="73.0,59.0 74.8,66.2 82.0,68.0 74.8,69.8 73.0,77.0 71.2,69.8 64.0,68.0 71.2,66.2" fill="#a99cff" stroke="none"/></g></svg></span><span class="ay-ro-x"><b>Electional Astrology — The Best Date and Time</b><span>For a wedding, an opening, a contract or a move, it scans every day in your range in 10-minute steps and gives you the best window.</span><em>9+ page PDF · $11.99</em></span></a></div><a class="ay-ro-t" href="/en/pricing.html">All reports and prices →</a></aside><!--/AYBAG:oneri-->
+<div id="ay-cerez" class="ac-in" role="note" aria-label="Cookie notice"><div class="ay-cerez-in"><p class="ay-cerez-tx">We use cookies to improve your experience and to measure site visits. For details, see our <a href="/en/privacy-policy.html">Privacy Policy</a>.</p><div class="ay-cerez-bt"><button type="button" class="ay-cerez-kabul">Got it</button></div></div></div>
+<script>try{if(localStorage.getItem("ay_cerez_bilgi_v1")==="1"){var c=document.getElementById("ay-cerez");c.parentNode.removeChild(c);}}catch(e){}</script>
+</body>
+</html>

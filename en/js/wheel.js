@@ -1,4 +1,4 @@
-// /lib/wheel.js — Dairesel harita çarkı (SVG)
+// lib/wheel.js — Dairesel harita çarkı (SVG)
 // Tek harita: zodyak halkası + Placidus ev dilimleri + gezegenler + merkezde açı çizgileri
 // Çift halka (bi-wheel): sinastri (A içte, B dışta) ve transit (natal içte, gökyüzü dışta)
 

@@ -1,6 +1,6 @@
 /* /zaman-kapsulu.js — Kozmik Panel: "Kozmik Zaman Kapsülü" (yalnızca üyeler).
  * Ay büyürken (Yeni Ay → Dolunay) üye bu döngü için bir niyet yazar ve mühürler; kapsül Dolunay günü açılır.
- * İstenirse Dolunay sabahı e-postayla hatırlatılır (sunucu: /lib/ozel-epostalar.js). Açılınca üye niyetini işaretler.
+ * İstenirse Dolunay sabahı e-postayla hatırlatılır (sunucu: lib/ozel-epostalar.js). Açılınca üye niyetini işaretler.
  * Tarihler Türkiye saatiyle; Ay evreleri cihazda gerçek gökyüzünden (astronomy-engine) hesaplanır.
  * /en/my-cosmic-panel.html, panel açılınca window.AYKapsul.baslat(ctx) çağırır. */
 (function () {

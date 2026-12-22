@@ -283,10 +283,10 @@
       $("peKartBtn").disabled = false; $("peKartBtn").textContent = "📤 Create my story card";
       if (!b) return;
       var url = URL.createObjectURL(b), dosya = null;
-      try { dosya = new File([b], "/haritam-astroyuvam.png", { type: "image/png" }); } catch(e){}
+      try { dosya = new File([b], "haritam-astroyuvam.png", { type: "image/png" }); } catch(e){}
       $("peImg").src = url; $("peOnizle").classList.add("acik");
       var paylasabilir = dosya && navigator.canShare && navigator.canShare({ files: [dosya] });
-      $("peNot").innerHTML = paylasabilir ? 'Your card is ready. <button class="btn" type="button" id="pePaylas">Share to your story</button> <a class="btn ghost" id="peIndir" download="/haritam-astroyuvam.png" href="' + url + '">Download</a>' : 'Your card is ready. <a class="btn" id="peIndir" download="/haritam-astroyuvam.png" href="' + url + '">Download card</a><br><span style="font-size:12.5px">Once it’s downloaded, you can share it to your Instagram story or send it to someone.</span>';
+      $("peNot").innerHTML = paylasabilir ? 'Your card is ready. <button class="btn" type="button" id="pePaylas">Share to your story</button> <a class="btn ghost" id="peIndir" download="haritam-astroyuvam.png" href="' + url + '">Download</a>' : 'Your card is ready. <a class="btn" id="peIndir" download="haritam-astroyuvam.png" href="' + url + '">Download card</a><br><span style="font-size:12.5px">Once it’s downloaded, you can share it to your Instagram story or send it to someone.</span>';
       if (paylasabilir) $("pePaylas").onclick = function(){ navigator.share({ files: [dosya], text: "this is me, according to my birth chart 👀 what’s yours?" }).catch(function(){}); };
       if (window.gtag) gtag("event", "panel_kart", { adet: S.length });
     }, "image/png");

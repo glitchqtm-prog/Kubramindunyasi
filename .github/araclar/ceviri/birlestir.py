@@ -45,7 +45,7 @@ def baglantilar(s, dil, slugs, jsler):
     # göreli dosya yolları kök yola (sayfa artık /<dil>/ altında)
     UZ = r"(?:js|css|png|webp|jpe?g|gif|svg|json|woff2?|mp4|webm|pdf|ico|webmanifest|xml|txt|avif|mp3)"
     s = re.sub(r"(?<=[\"'(=,\s])(?!https?:|//|/|#|data:|mailto:|tel:|javascript:)((?:[\w-]+/)*[\w.-]+\.%s)(?=[?#\"')\s,])" % UZ,
-               lambda m: "/" + m.group(1), s)
+               lambda m: "/" + m.group(1) if os.path.exists(os.path.join(KOK, m.group(1).split("?")[0])) else m.group(0), s)
     # çevrilmiş ortak betikler
     for j in jsler:
         s = re.sub(r"(?<![\w/.-])/%s(?=[?\"'])" % re.escape(j), "/%s/js/%s" % (dil, j), s)
@@ -133,6 +133,10 @@ def main(yol, dil="en"):
         yeni = baglantilar(yeni, dil, slugs, cevrilmis_jsler(dil))
         yeni, _, _ = sabitler(yeni, yol, dil, slugs)
         hedef = os.path.join(KOK, dil, slugs[yol])
+    fy = os.path.join(CEV, "fiyatlar-usd.json")
+    if os.path.exists(fy):
+        F = json.load(open(fy, encoding="utf-8"))
+        yeni = re.sub(r"\{\{PRICE:(\w+)\}\}", lambda m: "$%.2f" % F[m.group(1)] if m.group(1) in F else m.group(0), yeni)
     os.makedirs(os.path.dirname(hedef), exist_ok=True)
     open(hedef, "w", encoding="utf-8").write(yeni)
     # Türkçe artığı kontrolü (görünen metin)

@@ -237,9 +237,9 @@
     if (E.length) E.forEach(function (e, j) { x.fillText((j ? "" : (dun ? "Yesterday’s " : "Today’s ")) + e.h.en + " sign: " + BN[e.b.i], W / 2, 1600 + j * 60); });
     x.fillStyle = "#d9b96a"; x.font = "600 40px 'Segoe UI',sans-serif"; x.fillText("Add your vote → astroyuvam.com", W / 2, 1790);
     c.toBlob(function (blob) {
-      if (!blob) return; var f = null; try { f = new File([blob], "/burclarin-nabzi.png", { type: "image/png" }); } catch (e) {}
+      if (!blob) return; var f = null; try { f = new File([blob], "burclarin-nabzi.png", { type: "image/png" }); } catch (e) {}
       if (f && navigator.canShare && navigator.canShare({ files: [f] })) { navigator.share({ files: [f], title: "Zodiac Pulse", text: "How are the signs feeling today? astroyuvam.com" }).catch(function () {}); }
-      else { var a = document.createElement("a"); a.href = URL_.createObjectURL(blob); a.download = "/burclarin-nabzi.png"; document.body.appendChild(a); a.click(); setTimeout(function () { URL_.revokeObjectURL(a.href); a.remove(); }, 1500); }
+      else { var a = document.createElement("a"); a.href = URL_.createObjectURL(blob); a.download = "burclarin-nabzi.png"; document.body.appendChild(a); a.click(); setTimeout(function () { URL_.revokeObjectURL(a.href); a.remove(); }, 1500); }
       if (window.gtag) gtag("event", "burc_nabzi_kart");
     }, "image/png");
   }

@@ -1,4 +1,4 @@
-/* /ay-takvimi.js — Astro Yuvam: "Doğduğun gün Ay takviminde kaçıncı gündü?" aracı ve "Rûznâme" yazısının etkileşimleri.
+/* ay-takvimi.js — Astro Yuvam: "Doğduğun gün Ay takviminde kaçıncı gündü?" aracı ve "Rûznâme" yazısının etkileşimleri.
  * Hicri tarih: tarayıcının Ümmü'l-Kurâ takvimi (Intl, islamic-umalqura); desteklenmezse aritmetik (tablolu) hicri takvim.
  * Gün batımı, Ay evresi ve Ay'ın boylamı: astronomy-engine (tarayıcıda). Konum: şehir adından koordinat (open-meteo geocoding).
  * Hiçbir doğum bilgisi sunucuya gönderilmez ve kaydedilmez. */
@@ -342,7 +342,7 @@
     }
     ciz();
     alan.hidden = false;
-    alan.innerHTML = '<div class="at-bb">Your share card (1080×1920)</div><img class="at-kart-img" alt="Share card of your birthday on the lunar calendar"><label class="li-cb at-cb"><input type="checkbox" data-at-tg> Show the Hijri year on the card too</label><p class="at-k">For your privacy, the card doesn’t show your date or time of birth, only your day on the lunar calendar.</p><div class="li-btns"><a class="li-btn" download="/ay-takviminde-dogum-gunum.png">Download card</a><button type="button" class="li-btn li-ghost" data-at-pay>Share</button></div>';
+    alan.innerHTML = '<div class="at-bb">Your share card (1080×1920)</div><img class="at-kart-img" alt="Share card of your birthday on the lunar calendar"><label class="li-cb at-cb"><input type="checkbox" data-at-tg> Show the Hijri year on the card too</label><p class="at-k">For your privacy, the card doesn’t show your date or time of birth, only your day on the lunar calendar.</p><div class="li-btns"><a class="li-btn" download="ay-takviminde-dogum-gunum.png">Download card</a><button type="button" class="li-btn li-ghost" data-at-pay>Share</button></div>';
     var img = $("img", alan), a = $("a[download]", alan);
     function guncelle() { var u = c.toDataURL("image/png"); img.src = u; a.href = u; }
     guncelle();
@@ -351,7 +351,7 @@
     pb.addEventListener("click", function () {
       if (!c.toBlob) return;
       c.toBlob(function (b) {
-        var f = new File([b], "/ay-takviminde-dogum-gunum.png", { type: "image/png" });
+        var f = new File([b], "ay-takviminde-dogum-gunum.png", { type: "image/png" });
         if (navigator.canShare && navigator.canShare({ files: [f] })) navigator.share({ files: [f], title: "I was born on lunar day " + n + "" }).catch(function () {});
         else { pb.textContent = "Sharing isn’t supported here — you can download the card"; }
       });
