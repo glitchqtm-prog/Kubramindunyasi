@@ -66,7 +66,8 @@ def yazi(c):
         if l > 0.6 and not altin(h, s, l): return yaz(250, 0.15, 0.32, min(1, a * 1.1))
         if altin(h, s, l): return yaz(38, 0.33, 0.6, min(1, a + 0.15))
         return None
-    if l < 0.55: return None
+    if l < 0.55 and not (s > 0.35 and l >= 0.42): return None
+    if l < 0.55: return yaz(h, 0.32, min(s, 0.7), a)
     if altin(h, s, l): return yaz(38, 0.33 if l < 0.74 else 0.28, min(s, 0.62), a)
     if s < 0.35 or l > 0.86: return yaz(250, 0.12 + (1 - l) * 0.85, min(s, 0.3) if not (20 <= h <= 70) else 0.3, a)
     return yaz(h, 0.40, min(s, 0.75), a)
@@ -159,14 +160,31 @@ def kurallar(dugumler, sar=None):
             if not yeni_sec: continue
             beyan = tinycss2.parse_blocks_contents(n.content, skip_whitespace=True, skip_comments=True)
             satir = []
+            beyan = [b for b in beyan if b.type == "declaration"]
+            # Dolu renkli düğme / rozet: zemini canlı bir renkse (mor, altın, gül...) üstündeki yazı rengi değişmez
+            dolu = False
             for b in beyan:
-                if b.type != "declaration": continue
+                if b.lower_name in ("background", "background-color", "background-image"):
+                    ham_z = re.sub(r"var\((--[A-Za-z0-9_-]+)\)", lambda m: VURGU.get(m.group(1), "#d9b96a" if "gold" in m.group(1) else m.group(0)), tinycss2.serialize(b.value))
+                    for m in RENK.finditer(ham_z):
+                        c = coz(m.group(0))
+                        if c and c[3] > 0.5:
+                            h_, l_, s_, a_ = hls(c)
+                            if s_ > 0.3 and 0.3 < l_ < 0.8: dolu = True
+            for b in beyan:
                 fn = ozellik_fn(b.lower_name)
                 if not fn: continue
+                if dolu and fn is yazi: continue
                 ham = tinycss2.serialize(b.value).strip()
                 v = donustur(ham, fn)
                 if fn is zemin and ALTIN_VAR.search(v or ham):
                     v = ALTIN_VAR.sub(lambda m: "#e7cf95" if re.search(r"soft|2|acik", m.group(1)) else "#d9b96a", v or ham)
+                if fn is zemin and VURGU:
+                    def _v(m):
+                        o = VURGU.get(m.group(1))
+                        return o if o else m.group(0)
+                    v2 = re.sub(r"var\((--[A-Za-z0-9_-]+)\)", _v, v or ham)
+                    if v2 != (v or ham): v = v2
                 if v is None: continue
                 satir.append("%s:%s%s" % (b.name, v, " !important" if b.important else ""))
             if satir:
@@ -183,7 +201,21 @@ STIL = re.compile(r"<style([^>]*)>(.*?)</style>", re.S | re.I)
 ICSTIL = re.compile(r'\sstyle="([^"]*)"')
 SVGATTR = re.compile(r'\s(fill|stroke|stop-color)="([^"]+)"')
 
+VURGU = {}
+def vurgu_topla(src):
+    """Sayfanın kendi :root değişkenlerinden canlı vurgu renkleri (mor, gül, turkuaz...).
+    Bunlar zemin olarak kullanıldığında (düğmeler) özgün rengi korunur."""
+    VURGU.clear()
+    for css in [c for a, c in STIL.findall(src)]:
+        for m in re.finditer(r"(--[A-Za-z0-9_-]+)\s*:\s*([^;}]+)", css):
+            c = coz(m.group(2).strip())
+            if not c: continue
+            h, l, s_, a = hls(c)
+            if s_ > 0.3 and l > 0.45 and a > 0.9 and not altin(h, s_, l):
+                VURGU[m.group(1)] = m.group(2).strip()
+
 def sayfa_css(src):
+    vurgu_topla(src)
     parcalar = []
     for attr, css in STIL.findall(src):
         if re.search(r'id="(am-kritik|ay-cerez-kritik)"', attr): continue
