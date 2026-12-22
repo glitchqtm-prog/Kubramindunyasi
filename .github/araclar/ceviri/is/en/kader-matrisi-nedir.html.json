@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Kader Matrisi Nedir? Doğum Tarihinden Kişilik ve Kader Haritası | Astro Yuvam"
+   "tr": "Kader Matrisi Nedir? Doğum Tarihinden Kişilik ve Kader Haritası | Astro Yuvam",
+   "hazir": "What Is the Destiny Matrix? A Life Map from Your Birth Date | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Kader Matrisi (Matrix of Destiny) nedir, nasıl hesaplanır ve ne anlatır? Doğum tarihinden 22 arkana ile çıkarılan sembolik yaşam haritasını adım adım açıklıyoruz.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "What is the Destiny Matrix, how is it calculated and what does it reveal? A step-by-step guide to the 22-arcana life map drawn from your date of birth."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Kader Matrisi Nedir? Doğum Tarihinden Kişilik ve Kader Haritası",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "What Is the Destiny Matrix? A Life Map from Your Birth Date"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Kader Matrisi (Matrix of Destiny) nedir, nasıl hesaplanır ve ne anlatır? Doğum tarihinden 22 arkana ile çıkarılan sembolik yaşam haritasını adım adım açıklıyoruz.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "What is the Destiny Matrix, how is it calculated and what does it reveal? A step-by-step guide to the 22-arcana life map drawn from your date of birth."
   },
   {
    "id": 9,
@@ -60,6 +65,12 @@
    "tr": [
     "Kader Matrisi Nedir? Doğum Tarihinden Kişilik ve Kader Haritası",
     "Kader Matrisi (Matrix of Destiny) nedir, nasıl hesaplanır ve ne anlatır? Doğum tarihinden 22 arkana ile çıkarılan sembolik yaşam haritasını adım adım açıklıyoruz.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "What Is the Destiny Matrix? A Life Map from Your Birth Date",
+    "What is the Destiny Matrix, how is it calculated and what does it reveal? A step-by-step guide to the 22-arcana life map drawn from your date of birth.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -78,6 +89,11 @@
     "Astro Yuvam",
     "Yıldız Günlüğü",
     "Kader Matrisi Nedir?"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Star Journal",
+    "What Is the Destiny Matrix?"
    ]
   },
   {
@@ -133,194 +149,206 @@
   {
    "id": 20,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 21,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 22,
+   "id": 21,
    "tur": "attr",
    "tr": "Sayfa yolu",
    "ad": "aria-label",
    "hazir": "Breadcrumb"
   },
   {
-   "id": 23,
+   "id": 22,
    "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#numeroloji\">Numeroloji &amp; Arkana</a><span class=\"ay\">›</span><span aria-current=\"page\">Kader Matrisi Nedir?</span>"
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#numeroloji\">Numeroloji &amp; Arkana</a><span class=\"ay\">›</span><span aria-current=\"page\">Kader Matrisi Nedir?</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Star Journal</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#numeroloji\">Numerology &amp; Arcana</a><span class=\"ay\">›</span><span aria-current=\"page\">What Is the Destiny Matrix?</span>"
   },
   {
-   "id": 24,
+   "id": 23,
    "tur": "html",
    "tr": "Yıldız Günlüğü",
    "hazir": "Star Journal"
   },
   {
+   "id": 24,
+   "tur": "html",
+   "tr": "Kader Matrisi Nedir? Doğum Tarihinden Kişilik ve Kader Haritası",
+   "hazir": "What Is the Destiny Matrix? A Life Map from Your Birth Date"
+  },
+  {
    "id": 25,
    "tur": "html",
-   "tr": "Kader Matrisi Nedir? Doğum Tarihinden Kişilik ve Kader Haritası"
+   "tr": "9 Ağustos 2026 · 6 dk okuma",
+   "hazir": "August 9, 2026 · 6 min read"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "9 Ağustos 2026 · 6 dk okuma"
+   "tr": "<span>Kader Matrisi</span><span>Numeroloji</span>",
+   "hazir": "<span>Destiny Matrix</span><span>Numerology</span>"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "<span>Kader Matrisi</span><span>Numeroloji</span>"
+   "tr": "Kader Matrisi (Matrix of Destiny), doğum tarihinden 22 arkana enerjisiyle çıkarılan sembolik bir kişilik ve yaşam haritasıdır. Nasıl çalışır, ne anlatır?",
+   "hazir": "The Destiny Matrix (Matrix of Destiny) is a symbolic map of personality and life drawn from your birth date with the energies of the 22 arcana. How does it work, and what does it describe?"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "Kader Matrisi (Matrix of Destiny), doğum tarihinden 22 arkana enerjisiyle çıkarılan sembolik bir kişilik ve yaşam haritasıdır. Nasıl çalışır, ne anlatır?"
+   "tr": "Son yıllarda popülerleşen Kader Matrisi (Matrix of Destiny), doğum tarihini bir sembolik haritaya dönüştüren bir sistemdir. Astroloji ile tarot arketiplerini numerolojik bir çerçevede birleştirir. Peki tam olarak nedir, nasıl çalışır ve ondan nasıl yararlanabilirsin? Birlikte keşfedelim.",
+   "hazir": "The Destiny Matrix (Matrix of Destiny) has grown popular in recent years. It's a system that turns your date of birth into a symbolic map, bringing astrology and tarot archetypes together inside a numerological framework. So what exactly is it, how does it work, and how can you make use of it? Let's find out together."
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Son yıllarda popülerleşen Kader Matrisi (Matrix of Destiny), doğum tarihini bir sembolik haritaya dönüştüren bir sistemdir. Astroloji ile tarot arketiplerini numerolojik bir çerçevede birleştirir. Peki tam olarak nedir, nasıl çalışır ve ondan nasıl yararlanabilirsin? Birlikte keşfedelim."
+   "tr": "Kader Matrisi Nedir?",
+   "hazir": "What Is the Destiny Matrix?"
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Kader Matrisi Nedir?"
+   "tr": "Kader Matrisi, doğum gününü, ayını ve yılını belirli kurallarla toplayıp indirgeyerek bir sekizgen (oktagram) üzerine yerleştiren bir sistemdir. Bu noktaların her biri, tarotun 22 Majör Arkana'sından bir arketiple eşleşir. Sonuçta ortaya, kişinin karakterini, yeteneklerini, ilişki ve para temalarını sembolik olarak anlatan bir harita çıkar.",
+   "hazir": "The Destiny Matrix takes the day, month and year you were born, adds and reduces them according to set rules, and places the results on an eight-pointed star (an octagram). Each of these points is matched with an archetype from the 22 Major Arcana of tarot. What you end up with is a map that describes, in symbolic terms, a person's character, talents, and their themes around relationships and money."
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Kader Matrisi, doğum gününü, ayını ve yılını belirli kurallarla toplayıp indirgeyerek bir sekizgen (oktagram) üzerine yerleştiren bir sistemdir. Bu noktaların her biri, tarotun 22 Majör Arkana'sından bir arketiple eşleşir. Sonuçta ortaya, kişinin karakterini, yeteneklerini, ilişki ve para temalarını sembolik olarak anlatan bir harita çıkar."
+   "tr": "22 Arkana ile Nasıl Çalışır?",
+   "hazir": "How Does It Work with the 22 Arcana?"
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "22 Arkana ile Nasıl Çalışır?"
+   "tr": "Sistemin kalbinde 22 arketip vardır: Büyücü'den (1) Aptal'a (22) kadar her sayı bir yaşam temasını temsil eder. Doğum tarihinden hesaplanan sayılar, haritanın farklı köşelerine (kişilik, yetenek, ilişki, karma gibi) yerleşir. Böylece \"hangi enerjinin hayatının neresinde çalıştığı\" sembolik bir dille okunur.",
+   "hazir": "At the heart of the system are 22 archetypes: from The Magician (1) to The Fool (22), each number stands for a life theme. The numbers calculated from your birth date settle into different corners of the chart (personality, talents, relationships, karma and so on). That way you can read, in a symbolic language, \"which energy is at work in which part of your life.\""
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "Sistemin kalbinde 22 arketip vardır: Büyücü'den (1) Aptal'a (22) kadar her sayı bir yaşam temasını temsil eder. Doğum tarihinden hesaplanan sayılar, haritanın farklı köşelerine (kişilik, yetenek, ilişki, karma gibi) yerleşir. Böylece \"hangi enerjinin hayatının neresinde çalıştığı\" sembolik bir dille okunur."
+   "tr": "Astrolojiden Farkı Ne?",
+   "hazir": "How Is It Different from Astrology?"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Astrolojiden Farkı Ne?"
+   "tr": "Astroloji gökyüzündeki gerçek gezegen konumlarını kullanır ve doğum saati ile yeri önemlidir. Kader Matrisi ise yalnızca doğum tarihine dayanır ve tarot arketiplerini numerolojik bir yapıyla düzenler. İkisi birbirinin yerine geçmez; farklı sembolik diller sunarlar. Birçok kişi ikisini birbirini tamamlayan aynalar olarak kullanır.",
+   "hazir": "Astrology uses the real positions of the planets in the sky, and your birth time and place matter. The Destiny Matrix relies on your birth date alone and organizes tarot archetypes within a numerological structure. One doesn't replace the other; they offer different symbolic languages. Many people use the two as mirrors that complete each other."
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "Astroloji gökyüzündeki gerçek gezegen konumlarını kullanır ve doğum saati ile yeri önemlidir. Kader Matrisi ise yalnızca doğum tarihine dayanır ve tarot arketiplerini numerolojik bir yapıyla düzenler. İkisi birbirinin yerine geçmez; farklı sembolik diller sunarlar. Birçok kişi ikisini birbirini tamamlayan aynalar olarak kullanır."
+   "tr": "Kader Matrisinden Nasıl Yararlanılır?",
+   "hazir": "How to Use the Destiny Matrix"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "Kader Matrisinden Nasıl Yararlanılır?"
+   "tr": "Kader Matrisi, numeroloji ile Tarot'un 22 Büyük Arkana arketipini birleştiren modern bir öz-tanıma sistemidir. Adında \"kader\" geçse de sana değişmez bir hüküm vermez; doğum tarihindeki sayıların hangi arketipleri öne çıkardığını, güçlü yanlarını ve üzerinde çalışabileceğin temaları gösterir. En büyük değeri, kendini farklı bir açıdan görmeni sağlayan zengin bir dil sunmasıdır.",
+   "hazir": "The Destiny Matrix is a modern self-discovery system that combines numerology with the 22 Major Arcana archetypes of tarot. Even with \"destiny\" in its name, it doesn't hand you a fixed verdict. It shows which archetypes the numbers in your birth date bring to the fore, where your strengths lie and which themes you can work on. Its greatest value is the rich language it gives you for seeing yourself from a new angle."
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Kader Matrisi, numeroloji ile Tarot'un 22 Büyük Arkana arketipini birleştiren modern bir öz-tanıma sistemidir. Adında \"kader\" geçse de sana değişmez bir hüküm vermez; doğum tarihindeki sayıların hangi arketipleri öne çıkardığını, güçlü yanlarını ve üzerinde çalışabileceğin temaları gösterir. En büyük değeri, kendini farklı bir açıdan görmeni sağlayan zengin bir dil sunmasıdır."
+   "tr": "Kendi Kader Matrisini Nasıl Çıkarırsın?",
+   "hazir": "How to Calculate Your Own Destiny Matrix"
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "Kendi Kader Matrisini Nasıl Çıkarırsın?"
+   "tr": "Kader Matrisi haritanı çıkarmak için yalnızca doğum tarihin yeterlidir. Astro Yuvam'ın Kader Matrisi raporu, 22 arkanayı senin haritana yerleştirir; kişilik, yetenek, ilişki, para ve karmik temaları sembolik olarak, detaylı bir şekilde açıklar. Merak ediyorsan, önce ücretsiz Arkana Profilleri sayfamızdan arketipleri tanıyabilirsin.",
+   "hazir": "All you need to draw up your Destiny Matrix is your date of birth. Astro Yuvam's Destiny Matrix Report places the 22 arcana on your own chart and explains your personality, talents, relationships, money and karmic themes in symbolic detail. If you're curious, you can start by getting to know the archetypes on our free Arcana Profiles page."
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "Kader Matrisi haritanı çıkarmak için yalnızca doğum tarihin yeterlidir. Astro Yuvam'ın Kader Matrisi raporu, 22 arkanayı senin haritana yerleştirir; kişilik, yetenek, ilişki, para ve karmik temaları sembolik olarak, detaylı bir şekilde açıklar. Merak ediyorsan, önce ücretsiz Arkana Profilleri sayfamızdan arketipleri tanıyabilirsin."
+   "tr": "Kader Matrisi, doğum tarihini zengin bir sembolik dile çeviren ilham verici bir araçtır. Ona merakla ama ayakları yere basan bir gözle yaklaşmak, ondan en çok faydayı almanı sağlar.",
+   "hazir": "The Destiny Matrix is an inspiring tool that translates your birth date into a rich symbolic language. Approach it with curiosity and with your feet on the ground, and you'll get the most out of it."
   },
   {
    "id": 40,
-   "tur": "html",
-   "tr": "Kader Matrisi, doğum tarihini zengin bir sembolik dile çeviren ilham verici bir araçtır. Ona merakla ama ayakları yere basan bir gözle yaklaşmak, ondan en çok faydayı almanı sağlar."
-  },
-  {
-   "id": 41,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 42,
+   "id": 41,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 43,
+   "id": 42,
    "tur": "html",
    "tr": "Kader Matrisi'ni doğum tarihinle çöz",
    "hazir": "Decode your Destiny Matrix with your birth date"
   },
   {
-   "id": 44,
+   "id": 43,
    "tur": "html",
    "tr": "<b>Kader Matrisi</b><span>22 Büyük Arkana oktagramı: karmik kuyruk, aşk-para-yetenek hatları, çakralar, blokajlar ve yaş dönemleri.</span><em>24+ sayfa PDF · ₺300</em>",
    "hazir": "<b>Destiny Matrix</b><span>The 22 Major Arcana octagram: karmic tail, love, money and talent lines, chakras, blocks and age periods.</span><em>24+ page PDF · {{PRICE:matrix}}</em>"
   },
   {
-   "id": 45,
+   "id": 44,
    "tur": "html",
    "tr": "<b>Kader Matrisi Uyum</b><span>İki oktagramın birleşimi: ortak enerjiler, ilişki-para-karmik bağ blokajları ve kriz-çözüm rehberi.</span><em>30+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Destiny Matrix Compatibility</b><span>Two octagrams combined: shared energies, blocks in love, money and karmic ties, and a guide to crises and solutions.</span><em>30+ page PDF · {{PRICE:matrix_uyum}}</em>"
   },
   {
-   "id": 46,
+   "id": 45,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 47,
+   "id": 46,
    "tur": "html",
    "tr": "İlgili İçerikler",
    "hazir": "Related Reading"
   },
   {
-   "id": 48,
+   "id": 47,
    "tur": "html",
-   "tr": "<a href=\"/numeroloji-nedir.html\">Numeroloji nedir?</a><a href=\"/numerolojide-sayilarin-anlami.html\">Sayıların anlamı</a><a href=\"/#cards\">Kişiye özel Kader Matrisi raporunu al</a><a href=\"/arkanalar.html\">22 Arkana'yı ücretsiz keşfet</a><!--AYBAG:ilgili--><a href=\"/kader-matrisi-analizi.html\">Kader Matrisi</a><a href=\"/kader-matrisi-uyum-analizi.html\">Kader Matrisi Uyum</a><a href=\"/gunun-kartin.html\">Günün kartın</a><!--/AYBAG:ilgili-->"
+   "tr": "<a href=\"/numeroloji-nedir.html\">Numeroloji nedir?</a><a href=\"/numerolojide-sayilarin-anlami.html\">Sayıların anlamı</a><a href=\"/#cards\">Kişiye özel Kader Matrisi raporunu al</a><a href=\"/arkanalar.html\">22 Arkana'yı ücretsiz keşfet</a><!--AYBAG:ilgili--><a href=\"/kader-matrisi-analizi.html\">Kader Matrisi</a><a href=\"/kader-matrisi-uyum-analizi.html\">Kader Matrisi Uyum</a><a href=\"/gunun-kartin.html\">Günün kartın</a><!--/AYBAG:ilgili-->",
+   "hazir": "<a href=\"/numeroloji-nedir.html\">What is numerology?</a><a href=\"/numerolojide-sayilarin-anlami.html\">Number meanings</a><a href=\"/#cards\">Get your personal Destiny Matrix Report</a><a href=\"/arkanalar.html\">Explore the 22 Arcana for free</a><!--AYBAG:ilgili--><a href=\"/kader-matrisi-analizi.html\">Destiny Matrix</a><a href=\"/kader-matrisi-uyum-analizi.html\">Destiny Matrix Compatibility</a><a href=\"/gunun-kartin.html\">Your card of the day</a><!--/AYBAG:ilgili-->"
   },
   {
-   "id": 49,
+   "id": 48,
    "tur": "html",
    "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz. Kararlar her zaman senindir.",
    "hazir": "Astro Yuvam content is meant for self-awareness and guidance; it is not a definitive prediction. The decisions are always yours."
   },
   {
-   "id": 50,
+   "id": 49,
    "tur": "html",
    "tr": "← Tüm yazılar: Yıldız Günlüğü",
    "hazir": "← All articles: Star Journal"
   },
   {
-   "id": 51,
+   "id": 50,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 52,
+   "id": 51,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 53,
+   "id": 52,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 54,
+   "id": 53,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

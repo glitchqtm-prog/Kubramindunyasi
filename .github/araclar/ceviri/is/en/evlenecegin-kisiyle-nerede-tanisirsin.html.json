@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,37 +35,43 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Evleneceğin Kişiyle Nerede Tanışırsın? Doğum Haritası Hesaplama | Astro Yuvam"
+   "tr": "Evleneceğin Kişiyle Nerede Tanışırsın? Doğum Haritası Hesaplama | Astro Yuvam",
+   "hazir": "Where Will I Meet My Future Spouse? Free Birth Chart Tool | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Evleneceğin kişiyle nerede tanışacaksın: işte mi, yolculukta mı, bir arkadaşın düğününde mi? Serendip ve Groom asteroitleri, 7. ev ve Vertex ile ücretsiz hesapla.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Where will you meet the person you marry: at work, while traveling, at a friend’s wedding? Find out free with Serendip, Groom, your 7th house and the Vertex."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Evleneceğin Kişiyle Nerede Tanışırsın? | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Where Will I Meet My Future Spouse? | Astro Yuvam"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "İşte mi, yolculukta mı, bir düğünde mi? Haritan evleneceğin kişiyle tanışma sahneni gösteriyor. Ücretsiz hesapla.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "At work, on a trip, at a wedding? Your chart shows the scene where you’ll meet the person you marry. Calculate it free."
   },
   {
    "id": 9,
    "tur": "attr",
    "tr": "Evleneceğin Kişiyle Nerede Tanışırsın? | Astro Yuvam",
-   "ad": "meta:twitter:title"
+   "ad": "meta:twitter:title",
+   "hazir": "Where Will I Meet My Future Spouse? | Astro Yuvam"
   },
   {
    "id": 10,
    "tur": "attr",
    "tr": "Haritan evleneceğin kişiyle tanışma sahneni gösteriyor. Ücretsiz hesapla.",
-   "ad": "meta:twitter:description"
+   "ad": "meta:twitter:description",
+   "hazir": "Your chart shows the scene where you’ll meet the person you marry. Calculate it free."
   },
   {
    "id": 11,
@@ -82,6 +89,20 @@
     "7. ev ciddi ilişki ve evlilik evidir. Bu evin başladığı burcu yöneten gezegen, 7. evin yöneticisidir. Bu gezegen haritanda hangi evde duruyorsa, eşinle hayatının o alanında yollarının kesişmesi beklenir. Örneğin 9. evdeyse yolculuk ya da yurt dışında, 6. evdeyse işte ya da günlük rutininde.",
     "Sonuçlar nasıl hesaplanıyor?",
     "Gezegenler ve evler Swiss Ephemeris ve Placidus sistemiyle, Serendip ve Groom da NASA/JPL'in yörünge verileriyle gezegen çekimleri hesaba katılarak doğum anına kadar adım adım hesaplanır. Yapay zekâ tahmini yoktur; her sonuç gerçek konum hesabıdır."
+   ],
+   "hazir": [
+    "How can I tell from my chart where I’ll meet the person I marry?",
+    "This tool looks at four indicators in your chart: the asteroid Serendip shows the kind of setting for the meeting and the area of life it happens in; the house where your 7th house ruler (the house of marriage) sits shows where you’ll find your spouse; the Vertex describes how that moment will feel; and the asteroid Groom describes the type of person you’ll marry. If two indicators point to the same area of life, that area is your strongest sign of where you’ll meet.",
+    "What is the asteroid Serendip?",
+    "Serendip is minor planet number 6568. Its name comes from the word serendipity, “finding something good by chance, without looking for it.” In astrology, asteroids are read through the meaning of their names; wherever Serendip sits in your chart is the stage for your happiest coincidences and unexpected encounters.",
+    "What does the asteroid Groom mean?",
+    "Groom is asteroid number 5129, and its name means exactly what it says. Its sign in your chart gives clues about the type of person you’ll marry, their character and the way they love you.",
+    "Does it work without my birth time?",
+    "Even without a time, we calculate the signs of Serendip and Groom, so you’ll see the kind of setting for your meeting and the type of person you’ll marry. Houses depend on your birth time, so the 7th house ruler, the Vertex and the “which area of life” part need it. If you don’t know your time, take a look at our guide How to Find Your Birth Time.",
+    "What is the 7th house ruler?",
+    "The 7th house is the house of committed relationships and marriage. The planet that rules the sign on the cusp of this house is the 7th house ruler. Whichever house this planet occupies in your chart is the area of life where your path is expected to cross your spouse’s. For example, in the 9th house it points to travel or abroad; in the 6th house, to work or your daily routine.",
+    "How are the results calculated?",
+    "Planets and houses are calculated with the Swiss Ephemeris and the Placidus house system, and Serendip and Groom with NASA/JPL orbital data, stepping forward to the moment of birth with planetary gravity taken into account. There’s no AI guesswork; every result is a real position calculation."
    ]
   },
   {
@@ -89,6 +110,11 @@
    "tur": "jsonld",
    "tr": [
     "Evleneceğin Kişiyle Nerede Tanışırsın? — Doğum Haritası Hesaplama",
+    "LifestyleApplication",
+    "Web"
+   ],
+   "hazir": [
+    "Where Will I Meet My Future Spouse? Birth Chart Calculator",
     "LifestyleApplication",
     "Web"
    ]
@@ -153,398 +179,439 @@
   {
    "id": 22,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 23,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 23,
+   "tur": "html",
+   "tr": "Evleneceğin Kişiyle Nerede Tanışırsın?",
+   "hazir": "Where Will I Meet My Future Spouse?"
+  },
+  {
    "id": 24,
    "tur": "html",
-   "tr": "Evleneceğin Kişiyle Nerede Tanışırsın?"
+   "tr": "İşte mi, yolculukta mı, bir arkadaşının düğününde mi? Haritandaki tesadüf asteroidi Serendip, evlilik evin, Vertex ve “damat” asteroidi Groom tanışma sahneni anlatıyor.",
+   "hazir": "At work, on a trip, at a friend’s wedding? Serendip, the asteroid of happy accidents, your house of marriage, the Vertex and Groom, the “groom” asteroid, describe the scene where you’ll meet."
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "İşte mi, yolculukta mı, bir arkadaşının düğününde mi? Haritandaki tesadüf asteroidi Serendip, evlilik evin, Vertex ve “damat” asteroidi Groom tanışma sahneni anlatıyor."
+   "tr": "✓ Bilgilerin üye panelinden dolduruldu; istersen değiştirebilirsin.",
+   "hazir": "✓ Your details were filled in from your member panel; you can change them if you like."
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "✓ Bilgilerin üye panelinden dolduruldu; istersen değiştirebilirsin."
+   "tr": "İsim (isteğe bağlı)",
+   "hazir": "Name (optional)"
   },
   {
    "id": 27,
-   "tur": "html",
-   "tr": "İsim (isteğe bağlı)"
+   "tur": "attr",
+   "tr": "Adın",
+   "ad": "placeholder",
+   "hazir": "Your name"
   },
   {
    "id": 28,
-   "tur": "attr",
-   "tr": "Adın",
-   "ad": "placeholder"
+   "tur": "html",
+   "tr": "Doğum tarihi",
+   "hazir": "Birth date"
   },
   {
    "id": 29,
-   "tur": "html",
-   "tr": "Doğum tarihi"
+   "tur": "attr",
+   "tr": "Doğum tarihi (gün.ay.yıl)",
+   "ad": "aria-label",
+   "hazir": "Birth date (day.month.year)"
   },
   {
    "id": 30,
-   "tur": "attr",
-   "tr": "Doğum tarihi (gün.ay.yıl)",
-   "ad": "aria-label"
+   "tur": "html",
+   "tr": "Doğum saati",
+   "hazir": "Birth time"
   },
   {
    "id": 31,
-   "tur": "html",
-   "tr": "Doğum saati"
+   "tur": "attr",
+   "tr": "Doğum saati (saat:dakika)",
+   "ad": "aria-label",
+   "hazir": "Birth time (hours:minutes)"
   },
   {
    "id": 32,
-   "tur": "attr",
-   "tr": "Doğum saati (saat:dakika)",
-   "ad": "aria-label"
+   "tur": "html",
+   "tr": "<input type=\"checkbox\" id=\"asaatyok\"> Saatimi bilmiyorum",
+   "hazir": "<input type=\"checkbox\" id=\"asaatyok\"> I don’t know my birth time"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "<input type=\"checkbox\" id=\"asaatyok\"> Saatimi bilmiyorum"
+   "tr": "Doğum yeri",
+   "hazir": "Birthplace"
   },
   {
    "id": 34,
-   "tur": "html",
-   "tr": "Doğum yeri"
+   "tur": "attr",
+   "tr": "Şehir, Ülke — örn. İzmir, Türkiye",
+   "ad": "placeholder",
+   "hazir": "City, Country — e.g. London, United Kingdom"
   },
   {
    "id": 35,
-   "tur": "attr",
-   "tr": "Şehir, Ülke — örn. İzmir, Türkiye",
-   "ad": "placeholder"
+   "tur": "html",
+   "tr": "Doğum saatin varsa dört göstergenin hepsini görürsün. Saat olmadan tanışma sahnen ve evleneceğin kişinin tipi yine hesaplanır.",
+   "hazir": "With your birth time, you’ll see all four indicators. Without it, we still calculate the scene of your meeting and the type of person you’ll marry."
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "Doğum saatin varsa dört göstergenin hepsini görürsün. Saat olmadan tanışma sahnen ve evleneceğin kişinin tipi yine hesaplanır."
+   "tr": "💍 Nerede Tanışacağız?",
+   "hazir": "💍 Where Will We Meet?"
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "💍 Nerede Tanışacağız?"
+   "tr": "📤 Arkadaşına gönder",
+   "hazir": "📤 Send to a friend"
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "📤 Arkadaşına gönder"
+   "tr": "Metni kopyala",
+   "hazir": "Copy text"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "Metni kopyala"
+   "tr": "Başka biri için dene",
+   "hazir": "Try for someone else"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "Başka biri için dene"
+   "tr": "\n    <a class=\"cta\" href=\"/ask-haritasi-analizi.html\">Aşk hayatının tamamı ve tarihleri için Aşk Haritası Raporu →</a>\n  ",
+   "hazir": "\n    <a class=\"cta\" href=\"/ask-haritasi-analizi.html\">For your whole love life and its key dates, get the Love Chart Report →</a>\n  "
   },
   {
    "id": 41,
-   "tur": "html",
-   "tr": "\n    <a class=\"cta\" href=\"/ask-haritasi-analizi.html\">Aşk hayatının tamamı ve tarihleri için Aşk Haritası Raporu →</a>\n  "
-  },
-  {
-   "id": 42,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 43,
+   "id": 42,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 44,
+   "id": 43,
    "tur": "html",
-   "tr": "Aşkta seni neyin beklediğini merak ediyor musun?"
+   "tr": "Aşkta seni neyin beklediğini merak ediyor musun?",
+   "hazir": "Curious what's waiting for you in love?"
   },
   {
-   "id": 45,
+   "id": 44,
    "tur": "html",
    "tr": "<b>Aşk Haritası</b><span>Aşk dilin, partner profilin, tanışma ortamları ve önümüzdeki 24 ayın aşk dönemleri.</span><em>11+ sayfa PDF · ₺350</em>",
    "hazir": "<b>Love Chart</b><span>Your love language, your partner profile, where you’re likely to meet, and your love periods over the next 24 months.</span><em>11+ page PDF · {{PRICE:ask}}</em>"
   },
   {
-   "id": 46,
+   "id": 45,
    "tur": "html",
-   "tr": "<b>İlişki Haritası — Kompozit ve Davison</b><span>İlişkinin kendi haritası: özü, en güçlü yanı, en büyük sınavı ve önümüzdeki 15 ay.</span><em>14+ sayfa PDF · ₺400</em>"
+   "tr": "<b>İlişki Haritası — Kompozit ve Davison</b><span>İlişkinin kendi haritası: özü, en güçlü yanı, en büyük sınavı ve önümüzdeki 15 ay.</span><em>14+ sayfa PDF · ₺400</em>",
+   "hazir": "<b>Relationship Chart — Composite &amp; Davison</b><span>The relationship’s own chart: its essence, its greatest strength, its biggest test and the next 15 months.</span><em>14+ page PDF · {{PRICE:iliski_haritasi}}</em>"
   },
   {
-   "id": 47,
+   "id": 46,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 47,
+   "tur": "html",
+   "tr": "Haritan tanışma yerini nasıl gösterir?",
+   "hazir": "How does your chart show where you’ll meet?"
+  },
+  {
    "id": 48,
    "tur": "html",
-   "tr": "Haritan tanışma yerini nasıl gösterir?"
+   "tr": "Doğum haritası yalnızca “kiminle” değil, “nerede ve nasıl” sorusuna da ipucu verir. Bu araç dört göstergeyi bir araya getirir. <b>Serendip</b> asteroidinin burcu tanışma sahnesinin türünü (spor salonu mu, bir kafe mi, bir düğün mü), evi ise hayatının hangi alanında olacağını söyler. <b>7. ev yöneticisi</b> klasik astrolojinin eş bulma tekniğidir: evlilik evini yöneten gezegen hangi evdeyse eşin o alandan gelir. <b>Vertex</b> kader kapısıdır, o anın havasını anlatır. <b>Groom</b> asteroidi ise evleneceğin kişinin tipine bakar.",
+   "hazir": "A birth chart hints not only at “who” but also at “where and how.” This tool brings four indicators together. The sign of the asteroid <b>Serendip</b> tells you the kind of setting for the meeting (a gym, a café, a wedding?), and its house tells you which area of your life it happens in. The <b>7th house ruler</b> is the classic technique traditional astrology uses to find a spouse: whichever house the ruler of your house of marriage sits in, that’s the area your spouse comes from. The <b>Vertex</b> is the door of fate and describes the mood of the moment. The asteroid <b>Groom</b> looks at the type of person you’ll marry."
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "Doğum haritası yalnızca “kiminle” değil, “nerede ve nasıl” sorusuna da ipucu verir. Bu araç dört göstergeyi bir araya getirir. <b>Serendip</b> asteroidinin burcu tanışma sahnesinin türünü (spor salonu mu, bir kafe mi, bir düğün mü), evi ise hayatının hangi alanında olacağını söyler. <b>7. ev yöneticisi</b> klasik astrolojinin eş bulma tekniğidir: evlilik evini yöneten gezegen hangi evdeyse eşin o alandan gelir. <b>Vertex</b> kader kapısıdır, o anın havasını anlatır. <b>Groom</b> asteroidi ise evleneceğin kişinin tipine bakar."
+   "tr": "Serendip: tesadüflerin asteroidi",
+   "hazir": "Serendip: the asteroid of happy accidents"
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Serendip: tesadüflerin asteroidi"
+   "tr": "Asteroitlere keşfedenler isim verir ve astrolojide bu isimler anlamlarıyla okunur. Serendip adını, İngilizcede “aramadan, tesadüfen güzel bir şey bulmak” demek olan serendipity kelimesinden alır. Haritanda Serendip hangi burçtaysa en güzel tesadüflerin o burcun sahnesinde yaşanır: Koç'ta hareketin olduğu yerlerde, Boğa'da yemek ve kahve eşliğinde, İkizler'de bir mesajla, Yengeç'te aile ortamında, Aslan'da bir kutlamada, Başak'ta işte, Terazi'de bir arkadaşın tanıştırmasıyla, Akrep'te derin ve beklenmedik bir anda, Yay'da yolculukta, Oğlak'ta iş hayatında, Kova'da arkadaş grubunda, Balık'ta ise rüya gibi bir tesadüfler zinciriyle.",
+   "hazir": "Asteroids are named by the people who discover them, and astrology reads them through the meaning of those names. Serendip takes its name from serendipity: finding something good by chance, without looking for it. Whatever sign Serendip is in for you, your happiest coincidences play out on that sign’s stage: in Aries, wherever there’s movement; in Taurus, over food and coffee; in Gemini, through a message; in Cancer, around family; in Leo, at a celebration; in Virgo, at work; in Libra, through a friend’s introduction; in Scorpio, in a deep and unexpected moment; in Sagittarius, on a trip; in Capricorn, through your career; in Aquarius, in a group of friends; and in Pisces, through a dreamlike chain of coincidences."
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "Asteroitlere keşfedenler isim verir ve astrolojide bu isimler anlamlarıyla okunur. Serendip adını, İngilizcede “aramadan, tesadüfen güzel bir şey bulmak” demek olan serendipity kelimesinden alır. Haritanda Serendip hangi burçtaysa en güzel tesadüflerin o burcun sahnesinde yaşanır: Koç'ta hareketin olduğu yerlerde, Boğa'da yemek ve kahve eşliğinde, İkizler'de bir mesajla, Yengeç'te aile ortamında, Aslan'da bir kutlamada, Başak'ta işte, Terazi'de bir arkadaşın tanıştırmasıyla, Akrep'te derin ve beklenmedik bir anda, Yay'da yolculukta, Oğlak'ta iş hayatında, Kova'da arkadaş grubunda, Balık'ta ise rüya gibi bir tesadüfler zinciriyle."
+   "tr": "7. ev yöneticisi: eşini bulacağın alan",
+   "hazir": "The 7th house ruler: where you’ll find your spouse"
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "7. ev yöneticisi: eşini bulacağın alan"
+   "tr": "7. evin başladığı burcu yöneten gezegene bakılır. Bu gezegen 1. evdeyse eşin seni bulur, 3. evdeyse çok yakınındadır (mahalle, okul, kardeşinin çevresi), 6. evdeyse işte ya da günlük rutininde, 9. evdeyse yolculukta ya da yurt dışında, 10. evdeyse kariyer ortamında, 11. evdeyse arkadaş çevrende tanışırsın. Bu hesap için doğum saati gerekir, çünkü evler saate bağlıdır.",
+   "hazir": "We look at the planet that rules the sign on your 7th house cusp. If this planet is in the 1st house, your spouse finds you; in the 3rd, they’re very close by (your neighborhood, your school, your sibling’s circle); in the 6th, you meet at work or in your daily routine; in the 9th, while traveling or abroad; in the 10th, through your career; in the 11th, in your circle of friends. This calculation needs your birth time, because the houses depend on it."
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "7. evin başladığı burcu yöneten gezegene bakılır. Bu gezegen 1. evdeyse eşin seni bulur, 3. evdeyse çok yakınındadır (mahalle, okul, kardeşinin çevresi), 6. evdeyse işte ya da günlük rutininde, 9. evdeyse yolculukta ya da yurt dışında, 10. evdeyse kariyer ortamında, 11. evdeyse arkadaş çevrende tanışırsın. Bu hesap için doğum saati gerekir, çünkü evler saate bağlıdır."
+   "tr": "İki gösterge aynı yeri gösterirse",
+   "hazir": "When two indicators point to the same place"
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "İki gösterge aynı yeri gösterirse"
+   "tr": "Serendip'in evi, 7. ev yöneticisinin evi, Vertex ve Groom'un evleri aynı hayat alanında buluşuyorsa, sonuç ekranında bunu ayrıca gösteririz. Haritada birden fazla işaretin aynı yere bakması, o alanın senin için en güçlü tanışma sahnesi olduğunu gösterir.",
+   "hazir": "If the houses of Serendip, the 7th house ruler, the Vertex and Groom meet in the same area of life, we highlight this separately on the results screen. When more than one sign in the chart points to the same place, that area is your strongest stage for meeting."
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "Serendip'in evi, 7. ev yöneticisinin evi, Vertex ve Groom'un evleri aynı hayat alanında buluşuyorsa, sonuç ekranında bunu ayrıca gösteririz. Haritada birden fazla işaretin aynı yere bakması, o alanın senin için en güçlü tanışma sahnesi olduğunu gösterir."
+   "tr": "Sık sorulanlar",
+   "hazir": "Frequently Asked Questions"
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "Sık sorulanlar"
+   "tr": "Evleneceğim kişiyle nerede tanışacağımı haritadan nasıl anlarım?",
+   "hazir": "How can I tell from my chart where I’ll meet the person I marry?"
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "Evleneceğim kişiyle nerede tanışacağımı haritadan nasıl anlarım?"
+   "tr": "Bu araç haritanda dört göstergeye bakar: Serendip asteroidi tanışma sahnesinin türünü ve hayatının hangi alanında olacağını, 7. ev (evlilik evi) yöneticisinin durduğu ev eşini hangi alanda bulacağını, Vertex o anın nasıl hissettireceğini, Groom asteroidi de evleneceğin kişinin tipini anlatır. İki gösterge aynı hayat alanını işaret ediyorsa o alan en güçlü tanışma işaretidir.",
+   "hazir": "This tool looks at four indicators in your chart: the asteroid Serendip shows the kind of setting for the meeting and the area of life it happens in; the house where your 7th house ruler (the house of marriage) sits shows where you’ll find your spouse; the Vertex describes how that moment will feel; and the asteroid Groom describes the type of person you’ll marry. If two indicators point to the same area of life, that area is your strongest sign of where you’ll meet."
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "Bu araç haritanda dört göstergeye bakar: Serendip asteroidi tanışma sahnesinin türünü ve hayatının hangi alanında olacağını, 7. ev (evlilik evi) yöneticisinin durduğu ev eşini hangi alanda bulacağını, Vertex o anın nasıl hissettireceğini, Groom asteroidi de evleneceğin kişinin tipini anlatır. İki gösterge aynı hayat alanını işaret ediyorsa o alan en güçlü tanışma işaretidir."
+   "tr": "Serendip asteroidi nedir?",
+   "hazir": "What is the asteroid Serendip?"
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "Serendip asteroidi nedir?"
+   "tr": "Serendip, 6568 numaralı küçük gezegendir. Adı “aramadan, tesadüfen güzel bir şey bulmak” anlamına gelen serendipity kelimesinden gelir. Astrolojide asteroitler adlarının anlamıyla okunur; Serendip haritanda nerede duruyorsa hayatındaki en güzel tesadüflerin, beklenmedik karşılaşmaların sahnesi orasıdır.",
+   "hazir": "Serendip is minor planet number 6568. Its name comes from the word serendipity, “finding something good by chance, without looking for it.” In astrology, asteroids are read through the meaning of their names; wherever Serendip sits in your chart is the stage for your happiest coincidences and unexpected encounters."
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "Serendip, 6568 numaralı küçük gezegendir. Adı “aramadan, tesadüfen güzel bir şey bulmak” anlamına gelen serendipity kelimesinden gelir. Astrolojide asteroitler adlarının anlamıyla okunur; Serendip haritanda nerede duruyorsa hayatındaki en güzel tesadüflerin, beklenmedik karşılaşmaların sahnesi orasıdır."
+   "tr": "Groom asteroidi ne anlatır?",
+   "hazir": "What does the asteroid Groom mean?"
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "Groom asteroidi ne anlatır?"
+   "tr": "Groom, 5129 numaralı asteroittir ve adı İngilizcede “damat” demektir. Haritandaki burcu, evleneceğin kişinin tipine, karakterine ve seni nasıl sevdiğine dair ipucu verir.",
+   "hazir": "Groom is asteroid number 5129, and its name means exactly what it says. Its sign in your chart gives clues about the type of person you’ll marry, their character and the way they love you."
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "Groom, 5129 numaralı asteroittir ve adı İngilizcede “damat” demektir. Haritandaki burcu, evleneceğin kişinin tipine, karakterine ve seni nasıl sevdiğine dair ipucu verir."
+   "tr": "Doğum saatim olmadan çalışır mı?",
+   "hazir": "Does it work without my birth time?"
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "Doğum saatim olmadan çalışır mı?"
+   "tr": "Saat olmadan da Serendip ve Groom'un burcunu hesaplarız: tanışma sahnenin türünü ve evleneceğin kişinin tipini görürsün. Evler doğum saatine bağlı olduğu için 7. ev yöneticisi, Vertex ve “hangi hayat alanında” kısmı için doğum saati gerekir. Saatini bilmiyorsan Doğum Saati Nasıl Öğrenilir rehberimize bakabilirsin.",
+   "hazir": "Even without a time, we calculate the signs of Serendip and Groom, so you’ll see the kind of setting for your meeting and the type of person you’ll marry. Houses depend on your birth time, so the 7th house ruler, the Vertex and the “which area of life” part need it. If you don’t know your time, take a look at our guide How to Find Your Birth Time."
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "Saat olmadan da Serendip ve Groom'un burcunu hesaplarız: tanışma sahnenin türünü ve evleneceğin kişinin tipini görürsün. Evler doğum saatine bağlı olduğu için 7. ev yöneticisi, Vertex ve “hangi hayat alanında” kısmı için doğum saati gerekir. Saatini bilmiyorsan Doğum Saati Nasıl Öğrenilir rehberimize bakabilirsin."
+   "tr": "7. ev yöneticisi nedir?",
+   "hazir": "What is the 7th house ruler?"
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "7. ev yöneticisi nedir?"
+   "tr": "7. ev ciddi ilişki ve evlilik evidir. Bu evin başladığı burcu yöneten gezegen, 7. evin yöneticisidir. Bu gezegen haritanda hangi evde duruyorsa, eşinle hayatının o alanında yollarının kesişmesi beklenir. Örneğin 9. evdeyse yolculuk ya da yurt dışında, 6. evdeyse işte ya da günlük rutininde.",
+   "hazir": "The 7th house is the house of committed relationships and marriage. The planet that rules the sign on the cusp of this house is the 7th house ruler. Whichever house this planet occupies in your chart is the area of life where your path is expected to cross your spouse’s. For example, in the 9th house it points to travel or abroad; in the 6th house, to work or your daily routine."
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "7. ev ciddi ilişki ve evlilik evidir. Bu evin başladığı burcu yöneten gezegen, 7. evin yöneticisidir. Bu gezegen haritanda hangi evde duruyorsa, eşinle hayatının o alanında yollarının kesişmesi beklenir. Örneğin 9. evdeyse yolculuk ya da yurt dışında, 6. evdeyse işte ya da günlük rutininde."
+   "tr": "Sonuçlar nasıl hesaplanıyor?",
+   "hazir": "How are the results calculated?"
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "Sonuçlar nasıl hesaplanıyor?"
+   "tr": "Gezegenler ve evler Swiss Ephemeris ve Placidus sistemiyle, Serendip ve Groom da NASA/JPL'in yörünge verileriyle gezegen çekimleri hesaba katılarak doğum anına kadar adım adım hesaplanır. Yapay zekâ tahmini yoktur; her sonuç gerçek konum hesabıdır.",
+   "hazir": "Planets and houses are calculated with the Swiss Ephemeris and the Placidus house system, and Serendip and Groom with NASA/JPL orbital data, stepping forward to the moment of birth with planetary gravity taken into account. There’s no AI guesswork; every result is a real position calculation."
   },
   {
    "id": 68,
-   "tur": "html",
-   "tr": "Gezegenler ve evler Swiss Ephemeris ve Placidus sistemiyle, Serendip ve Groom da NASA/JPL'in yörünge verileriyle gezegen çekimleri hesaba katılarak doğum anına kadar adım adım hesaplanır. Yapay zekâ tahmini yoktur; her sonuç gerçek konum hesabıdır."
-  },
-  {
-   "id": 69,
-   "tur": "js",
-   "tr": "\"use strict\"",
-   "baglam": "  \"use strict\";"
-  },
-  {
-   "id": 70,
-   "tur": "js",
-   "tr": "\"]/g,function(c){ return {\"",
-   "baglam": "  function esc(s){ return String(s==null?\"\":s).replace(/[&<>\"]/g,function(c){ return {\"&\":\"&amp;\",\"<\":\"&lt;\",\">\":\"&gt;\",'\"':\"&quot;\"}[c]; }); }"
-  },
-  {
-   "id": 71,
    "tur": "js",
    "tr": "\"💍 Nerede Tanışacağız?\"",
    "baglam": "  var VERI=null, ETIKET=\"💍 Nerede Tanışacağız?\";"
   },
   {
-   "id": 72,
+   "id": 69,
+   "tur": "js",
+   "tr": "\"hata\"",
+   "baglam": "  function hata(m){ $(\"hata\").innerHTML=m; }"
+  },
+  {
+   "id": 70,
    "tur": "js",
    "tr": "\"haritan evleneceğin kişiyle tanışma sahneni böyle anlatıyor\"",
    "baglam": "    $(\"ozet\").textContent=(d.isim?d.isim+\", \":\"\")+\"haritan evleneceğin kişiyle tanışma sahneni böyle anlatıyor\"+(d.yer?\" (\"+d.yer+\")\":\"\")+\".\";"
   },
   {
-   "id": 73,
+   "id": 71,
    "tur": "js",
    "tr": "'<div class=\"ozetk\"><span class=\"rozet\">En güçlü işaret</span><p>'",
    "baglam": "    $(\"ozetk\").innerHTML = d.ozet ? '<div class=\"ozetk\"><span class=\"rozet\">En güçlü işaret</span><p>'+d.ozet.ikon+' '+esc(d.ozet.metin)+'</p></div>' : \"\";"
   },
   {
-   "id": 74,
+   "id": 72,
    "tur": "js",
    "tr": "'<p class=\"saatnot\">Doğum saatin olmadığı için yalnızca burç göstergeleri hesaplandı. Saatini eklersen 7. ev yöneticisi, Vertex ve tanışmanın hangi hayat alanında olacağı da çıkar.</p>'",
    "baglam": "    if(!d.saatVar) h+='<p class=\"saatnot\">Doğum saatin olmadığı için yalnızca burç göstergeleri hesaplandı. Saatini eklersen 7. ev yöneticisi, Vertex ve tanışmanın hangi hayat alanında olacağı da çıkar.</p>';"
   },
   {
-   "id": 75,
+   "id": 73,
    "tur": "js",
-   "tr": "'<div class=\"kart'",
-   "baglam": "      h+='<div class=\"kart'+(i===0?' ilk':'')+'\">'+'<h3>'+k.ikon+' '+esc(k.baslik)+'</h3><div class=\"alt\">'"
+   "tr": "' ilk'",
+   "baglam": "      h+='<div class=\"kart'+(i===0?' ilk':'')+'\">'+'<h3>'+k.ikon+' '+esc(k.baslik)+'</h3><div class=\"alt\">'+esc(k.alt)+'<"
   },
   {
-   "id": 76,
-   "tur": "js",
-   "tr": "'</h3><div class=\"alt\">'",
-   "baglam": "      h+='<div class=\"kart'+(i===0?' ilk':'')+'\">'+'<h3>'+k.ikon+' '+esc(k.baslik)+'</h3><div class=\"alt\">'+esc(k.alt)+'</div>'+(k.yer?'<div class=\"yer\">'+esc(k.yer)+'</div>':'')+'<p>'+es"
-  },
-  {
-   "id": 77,
-   "tur": "js",
-   "tr": "'<div class=\"yer\">'",
-   "baglam": "      h+='<div class=\"kart'+(i===0?' ilk':'')+'\">'+'<h3>'+k.ikon+' '+esc(k.baslik)+'</h3><div class=\"alt\">'+esc(k.alt)+'</div>'+(k.yer?'<div class=\"yer\">'+esc(k.yer)+'</div>':'')+'<p>'+esc(k.metin)+'</p>'+(k.evMetni?'<p class=\"evm\"><b"
-  },
-  {
-   "id": 78,
+   "id": 74,
    "tur": "js",
    "tr": "'<p class=\"evm\"><b>Hangi alanda: </b>'",
    "baglam": "aslik)+'</h3><div class=\"alt\">'+esc(k.alt)+'</div>'+(k.yer?'<div class=\"yer\">'+esc(k.yer)+'</div>':'')+'<p>'+esc(k.metin)+'</p>'+(k.evMetni?'<p class=\"evm\"><b>Hangi alanda: </b>'+esc(k.evMetni)+'</p>':'')+'<details><summary>Bu gösterge nedir?</summary><p>'+e"
   },
   {
-   "id": 79,
+   "id": 75,
    "tur": "js",
    "tr": "'<details><summary>Bu gösterge nedir?</summary><p>'",
    "baglam": "class=\"yer\">'+esc(k.yer)+'</div>':'')+'<p>'+esc(k.metin)+'</p>'+(k.evMetni?'<p class=\"evm\"><b>Hangi alanda: </b>'+esc(k.evMetni)+'</p>':'')+'<details><summary>Bu gösterge nedir?</summary><p>'+esc(k.aciklama)+'</p></details></div>';"
   },
   {
-   "id": 80,
+   "id": 76,
+   "tur": "js",
+   "tr": "\"kartlar\"",
+   "baglam": "    $(\"kartlar\").innerHTML=h;"
+  },
+  {
+   "id": 77,
    "tur": "js",
    "tr": "\"📍 tanışma sahnem: \"",
    "baglam": "    if(by.serendip) s.push(\"📍 tanışma sahnem: \"+kucuk(by.serendip.yer));"
   },
   {
-   "id": 81,
+   "id": 78,
    "tur": "js",
    "tr": "\"💍 eşimi bulacağım alan: \"",
    "baglam": "    if(by.yedinci) s.push(\"💍 eşimi bulacağım alan: \"+kucuk(by.yedinci.yer));"
   },
   {
-   "id": 82,
+   "id": 79,
    "tur": "js",
    "tr": "\"✨ o anın havası: \"",
    "baglam": "    if(by.vertex) s.push(\"✨ o anın havası: \"+kucuk(by.vertex.metin.split(\".\")[0]));"
   },
   {
-   "id": 83,
+   "id": 80,
    "tur": "js",
    "tr": "\"🤵 evleneceğim kişi: \"",
    "baglam": "    if(by.groom) s.push(\"🤵 evleneceğim kişi: \"+kucuk(by.groom.metin.split(\".\")[0]));"
   },
   {
-   "id": 84,
+   "id": 81,
    "tur": "js",
    "tr": "\"evleneceğim kişiyle nerede tanışacağımı buldum 😳\\n\"",
    "baglam": "    return \"evleneceğim kişiyle nerede tanışacağımı buldum 😳\\n\"+s.join(\"\\n\")+\"\\n\\nsen de bak nerede tanışacaksın 👉 \"+URL_S;"
   },
   {
-   "id": 85,
+   "id": 82,
    "tur": "js",
    "tr": "\"\\n\\nsen de bak nerede tanışacaksın 👉 \"",
    "baglam": "    return \"evleneceğim kişiyle nerede tanışacağımı buldum 😳\\n\"+s.join(\"\\n\")+\"\\n\\nsen de bak nerede tanışacaksın 👉 \"+URL_S;"
   },
   {
-   "id": 86,
+   "id": 83,
+   "tur": "js",
+   "tr": "\"kopyala\"",
+   "baglam": "  $(\"kopyala\").onclick=function(){ var t=metin(); if(navigator.clipboard&&navigator.clipboard"
+  },
+  {
+   "id": 84,
    "tur": "js",
    "tr": "\"✓ Kopyalandı\"",
    "baglam": "k=function(){ var t=metin(); if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function(){ toast(\"✓ Kopyalandı\"); },function(){ toast(\"Kopyalanamadı\"); }); else toast(\"Kopyalanamadı\"); };"
   },
   {
-   "id": 87,
+   "id": 85,
    "tur": "js",
    "tr": "\"Kopyalanamadı\"",
    "baglam": "ator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function(){ toast(\"✓ Kopyalandı\"); },function(){ toast(\"Kopyalanamadı\"); }); else toast(\"Kopyalanamadı\"); };"
   },
   {
-   "id": 88,
+   "id": 86,
    "tur": "js",
    "tr": "\"Kopyalanamadı\"",
    "baglam": "rd.writeText) navigator.clipboard.writeText(t).then(function(){ toast(\"✓ Kopyalandı\"); },function(){ toast(\"Kopyalanamadı\"); }); else toast(\"Kopyalanamadı\"); };"
   },
   {
-   "id": 89,
+   "id": 87,
+   "tur": "js",
+   "tr": "\"tekrar\"",
+   "baglam": "  $(\"tekrar\").onclick=function(){ [\"aad\",\"atarih\",\"asaat\",\"ayer\"].forEach(function(id){ var "
+  },
+  {
+   "id": 88,
    "tur": "js",
    "tr": "\"hesapla\"",
    "baglam": "  $(\"hesapla\").addEventListener(\"click\",function(){"
   },
   {
-   "id": 90,
+   "id": 89,
    "tur": "js",
    "tr": "\"Doğum tarihini gün.ay.yıl şeklinde yaz (örn. 14.03.1992).\"",
    "baglam": "    if(!/^\\d{4}-\\d{2}-\\d{2}$/.test(A.birthDate)) er.push(\"Doğum tarihini gün.ay.yıl şeklinde yaz (örn. 14.03.1992).\");"
   },
   {
-   "id": 91,
+   "id": 90,
    "tur": "js",
    "tr": "\"Doğum yerini yaz.\"",
    "baglam": "    if(!A.birthPlace) er.push(\"Doğum yerini yaz.\");"
   },
   {
-   "id": 92,
+   "id": 91,
    "tur": "js",
    "tr": "\"hesapla\"",
    "baglam": "    var btn=$(\"hesapla\"); btn.disabled=true; btn.textContent=\"Gökyüzü hesaplanıyor…\";"
   },
   {
-   "id": 93,
+   "id": 92,
    "tur": "js",
    "tr": "\"Gökyüzü hesaplanıyor…\"",
    "baglam": "    var btn=$(\"hesapla\"); btn.disabled=true; btn.textContent=\"Gökyüzü hesaplanıyor…\";"
+  },
+  {
+   "id": 93,
+   "tur": "js",
+   "tr": "\"application/json\"",
+   "baglam": "    fetch(API,{ method:\"POST\", headers:{\"Content-Type\":\"application/json\"}, body:JSON.stringify(A) })"
   },
   {
    "id": 94,

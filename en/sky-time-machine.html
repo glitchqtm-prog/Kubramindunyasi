@@ -410,7 +410,7 @@ document.addEventListener("DOMContentLoaded", function(){
     if(currentLabel==="İlk buluşmamız") lead="On the day you first met, this is the picture the sky was painting:";
     else if(currentLabel==="Düğünümüz") lead="On the day you said \"yes,\" this is the picture the sky was painting:";
     else if(currentLabel==="Doğduğum gün") lead="On the day you took your first breath, this is the picture the sky was painting:";
-    else lead="On that day, this is the picture the sky was painting:";
+    else lead="This is the picture the sky was painting that day:";
 
     var retroList = [];
     PLANETS.forEach(function(p){ if(retro[p.b]) retroList.push(p.ad); });
@@ -418,11 +418,11 @@ document.addEventListener("DOMContentLoaded", function(){
     var body =
       "The Sun was in <b>"+pos.Sun.sign+"</b>, and the energy of "+SUN_TEMA[pos.Sun.sign]+" set the tone. "+
       "The Moon was moving through <b>"+pos.Moon.sign+"</b>, giving the moment "+MOON_TON[pos.Moon.sign]+" emotional climate. "+
-      "At that moment the Moon was in its <b>"+ph.ad+"</b> phase: "+ph.cumle+". "+
+      "At that moment the Moon was in its <b>"+ph.ad+"</b> evresindeydi: "+ph.cumle+". "+
       "The overall tone of the sky was "+EL_META[dominant].ifade+".";
     if(retroList.length){
       var rl = retroList.length===1 ? retroList[0] : retroList.slice(0,-1).join(", ")+" and "+retroList[retroList.length-1];
-      body += " Around that time, retrograde motion was under way for "+rl+": a period that put going back and reviewing in focus.";
+      body += " Around that time, retrograde motion was under way for "+rl+" — a time for looking back and reviewing things.";
     }
 
     // --- HTML ---
@@ -436,7 +436,7 @@ document.addEventListener("DOMContentLoaded", function(){
     html += '<div class="headline">';
     html +=   '<div class="moon-wrap">'+moonSVG(illum, waxing)
            +   '<div class="moon-name">'+ph.ad+'</div>'
-           +   '<div class="moon-sub">'+moonPct+'% lit · '+(waxing?"waxing":"waning")+'</div>'
+           +   '<div class="moon-sub">%'+moonPct+' lit · '+(waxing?"waxing":"waning")+'</div>'
            + '</div>';
     html +=   '<div class="lumi">';
     html +=     '<div class="big"><div class="glyph">☉</div><div class="who">SUN</div><div class="sign">'+pos.Sun.glyph+' '+pos.Sun.sign+'</div><div class="deg">'+Math.floor(pos.Sun.deg)+'°</div></div>';
@@ -448,7 +448,7 @@ document.addEventListener("DOMContentLoaded", function(){
     html += '<div class="reading"><div class="lead">'+esc(lead)+'</div><p>'+body+'</p></div>';
 
     // gezegenler
-    html += '<h3 class="sec">The sky that day</h3><div class="planets">';
+    html += '<h3 class="sec">The Sky That Day</h3><div class="planets">';
     PLANETS.forEach(function(p){
       var s=pos[p.b];
       var badge = retro[p.b] ? '<span class="retro">℞ retro</span>' : '';
@@ -462,7 +462,7 @@ document.addEventListener("DOMContentLoaded", function(){
       if (window.GizliEphe && window.GizliEphe.pos && typeof Astronomy.EclipticGeoMoon === "function") {
         var nodeLon = trueNodeLon(dt);
         html += '<h3 class="sec">Hidden Chart Points</h3>';
-        html += '<p class="pt-note">Everyone knows their Sun and rising sign. These are the less-explored side of the chart: the real positions that day of Chiron, the asteroids, Lilith and the lunar nodes:</p>';
+        html += '<p class="pt-note">Everyone knows their Sun and rising sign. These are the less-explored side of the chart — the actual positions of Chiron, the asteroids, Lilith and the lunar nodes on that day:</p>';
         html += '<div class="planets">';
         EKSTRA.forEach(function(p){
           var lon, isRetro=false;
@@ -473,7 +473,7 @@ document.addEventListener("DOMContentLoaded", function(){
             lon = r.lon; isRetro = r.retro;
           }
           var s = signOf(lon);
-          if (p.key === "lilith") lilithShare = ", Lilith in "+s.sign;
+          if (p.key === "lilith") lilithShare = ", Lilith "+s.sign;
           var badge = isRetro ? '<span class="retro">℞ retro</span>' : '';
           html += '<div class="pl point"><div class="g">'+p.g+'</div><div>'
                 + '<div class="n">'+p.ad+'</div>'
@@ -485,7 +485,7 @@ document.addEventListener("DOMContentLoaded", function(){
     } catch(exx){ /* ekstra noktalar hesaplanamazsa aracın geri kalanı normal çalışmaya devam eder */ }
 
     // element dengesi
-    html += '<h3 class="sec">Element balance</h3><div class="elements">';
+    html += '<h3 class="sec">Element Balance</h3><div class="elements">';
     ["ates","toprak","hava","su"].forEach(function(k){
       var pct = Math.round(counts[k]/total*100);
       var m=EL_META[k];
@@ -503,13 +503,13 @@ document.addEventListener("DOMContentLoaded", function(){
     html += '</div>';
 
     // CTA → raporlar
-    html += '<div class="cta"><h3>How did this moment affect your chart?</h3>'
-          + '<p>The Time Machine shows the sky of that day. But how does this sky affect <b>your</b> birth chart? For your rising sign, your houses and a personal reading:</p>'
+    html += '<div class="cta"><h3>How did this moment shape your chart?</h3>'
+          + '<p>The Time Machine shows you the sky of that day. But how does that sky affect <b>your</b> birth chart? For your rising sign, your houses and a personal reading:</p>'
           + '<a href="/en/#cards">🔭 Transit Report</a>'
           + '<a class="ghost" href="/en/#cards">🌟 Birth Chart Report</a></div>';
 
     // feragat
-    html += '<div class="disc">The planet and Moon positions here are <b>astronomically real</b> values for the date you chose (calculated with the same engine as our reports). Chiron, Ceres, Pallas, Juno, Vesta and Lilith are real ephemeris values too; Lilith is calculated as the “Mean Black Moon” and the lunar nodes with the “True Node” method (the most common methods in astrology software). The readings are symbolic; they’re for inspiration and fun, not a fixed reading of fate. Rising sign and house calculations need a birth time and place, and that’s what our full reports are for.</div>';
+    html += '<div class="disc">The planet and Moon positions shown here are the <b>astronomically accurate</b> values for the date you chose (calculated with the same engine as our reports). Chiron, Ceres, Pallas, Juno, Vesta and Lilith are real ephemeris values too; Lilith is calculated as the “Mean Black Moon” and the lunar nodes with the “True Node” method (the most widely used methods in astrology software). The interpretations are symbolic; they are meant for inspiration and fun, not as a fixed reading of fate. Your rising sign and houses need a birth time and place — we work those out in our full reports.</div>';
 
     html += '</div>'; // card
 

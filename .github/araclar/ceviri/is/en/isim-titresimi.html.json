@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,13 +35,15 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "✦ İsminin Titreşimi — Astro Yuvam"
+   "tr": "✦ İsminin Titreşimi — Astro Yuvam",
+   "hazir": "✦ Name Numerology Calculator: Your Name's Vibration | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Bir ismin sayısal titreşimini anında öğren. Kendi adın, bebek adayı ya da sevdiğin biri — numerolojiye göre hangi enerjiyi taşıyor? Ücretsiz ve anında.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Find the numerology vibration of any name instantly. Your own name, a baby name you love or someone dear to you: what energy does it carry? Free and instant."
   },
   {
    "id": 7,
@@ -53,13 +56,15 @@
    "id": 8,
    "tur": "attr",
    "tr": "✦ İsminin Titreşimi — Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "✦ Name Numerology Calculator: Your Name's Vibration — Astro Yuvam"
   },
   {
    "id": 9,
    "tur": "attr",
    "tr": "Bir ismin sayısal titreşimini anında öğren. Kendi adın, bebek adayı ya da sevdiğin biri — numerolojiye göre hangi enerjiyi taşıyor? Ücretsiz ve anında.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Find the numerology vibration of any name instantly. Your own name, a baby name you love or someone dear to you: what energy does it carry? Free and instant."
   },
   {
    "id": 10,
@@ -114,400 +119,404 @@
   {
    "id": 18,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 19,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 19,
+   "tur": "html",
+   "tr": "İsminin Titreşimi",
+   "hazir": "Your Name's Vibration"
+  },
+  {
    "id": 20,
    "tur": "html",
-   "tr": "İsminin Titreşimi"
+   "tr": "Bir ismin taşıdığı sayısal enerji — numerolojinin gizli diliyle.",
+   "hazir": "The numerical energy a name carries, in the hidden language of numerology."
   },
   {
    "id": 21,
    "tur": "html",
-   "tr": "Bir ismin taşıdığı sayısal enerji — numerolojinin gizli diliyle."
+   "tr": "Bir İsim Yaz",
+   "hazir": "Enter a Name"
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "Bir İsim Yaz"
+   "tr": "Kendi adın, bebek adayı ya da merak ettiğin biri — fark etmez.",
+   "hazir": "Your own name, a baby name you're considering or someone you're curious about: any name works."
   },
   {
    "id": 23,
-   "tur": "html",
-   "tr": "Kendi adın, bebek adayı ya da merak ettiğin biri — fark etmez."
+   "tur": "attr",
+   "tr": "Örn. Zeynep",
+   "ad": "placeholder",
+   "hazir": "e.g. Olivia"
   },
   {
    "id": 24,
-   "tur": "attr",
-   "tr": "Örn. Zeynep",
-   "ad": "placeholder"
+   "tur": "html",
+   "tr": "Titreşimi Gör ✦",
+   "hazir": "See the Vibration ✦"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "Titreşimi Gör ✦"
+   "tr": "İsimdeki her harf bir sayıya karşılık gelir; toplamı ismin “titreşim”ini verir.",
+   "hazir": "Every letter in a name corresponds to a number; their total gives the name its “vibration.”"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "İsimdeki her harf bir sayıya karşılık gelir; toplamı ismin “titreşim”ini verir."
+   "tr": "—<span class=\"usta\" id=\"usta\" hidden>Usta Sayı</span>",
+   "hazir": "—<span class=\"usta\" id=\"usta\" hidden>Master Number</span>"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "—<span class=\"usta\" id=\"usta\" hidden>Usta Sayı</span>"
+   "tr": "Nasıl hesaplandı?",
+   "hazir": "How was it calculated?"
   },
   {
    "id": 28,
-   "tur": "html",
-   "tr": "Nasıl hesaplandı?"
-  },
-  {
-   "id": 29,
    "tur": "html",
    "tr": "Kendine özel derinlemesine bir okuma al →",
    "hazir": "Get an in-depth reading made just for you →"
   },
   {
-   "id": 30,
+   "id": 29,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 31,
+   "id": 30,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 32,
+   "id": 31,
    "tur": "html",
    "tr": "Tüm sayılarını tek raporda gör",
    "hazir": "See all your numbers in one report"
   },
   {
-   "id": 33,
+   "id": 32,
    "tur": "html",
    "tr": "<b>Kişisel Numeroloji</b><span>Yaşam Yolu, İfade, Ruh Güdüsü, karmik borçlar, 4 zirve ve bu yılın kişisel sayıları (Pisagor).</span><em>13+ sayfa PDF · ₺250</em>",
    "hazir": "<b>Personal Numerology</b><span>Life Path, Expression, Soul Urge, karmic debts, the 4 pinnacles and this year’s personal numbers (Pythagorean).</span><em>13+ page PDF · {{PRICE:numeroloji}}</em>"
   },
   {
-   "id": 34,
+   "id": 33,
    "tur": "html",
    "tr": "<b>Kader Matrisi</b><span>22 Büyük Arkana oktagramı: karmik kuyruk, aşk-para-yetenek hatları, çakralar, blokajlar ve yaş dönemleri.</span><em>24+ sayfa PDF · ₺300</em>",
    "hazir": "<b>Destiny Matrix</b><span>The 22 Major Arcana octagram: karmic tail, love, money and talent lines, chakras, blocks and age periods.</span><em>24+ page PDF · {{PRICE:matrix}}</em>"
   },
   {
-   "id": 35,
+   "id": 34,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 36,
+   "id": 35,
    "tur": "html",
-   "tr": "\n      İsim titreşimi, numerolojinin <strong>genel ve sembolik</strong> bir göstergesidir; kesin bir kader iddiası değildir.\n      Eğlenceli bir keşif olarak düşün. Kararlar her zaman senindir. ✦\n    "
+   "tr": "\n      İsim titreşimi, numerolojinin <strong>genel ve sembolik</strong> bir göstergesidir; kesin bir kader iddiası değildir.\n      Eğlenceli bir keşif olarak düşün. Kararlar her zaman senindir. ✦\n    ",
+   "hazir": "\n      A name's vibration is a <strong>general, symbolic</strong> indicator in numerology, not a claim about fate.\n      Think of it as a fun discovery. The decisions are always yours. ✦\n    "
   },
   {
-   "id": 37,
+   "id": 36,
    "tur": "js",
    "tr": "\"Öncü İfade\"",
    "baglam": "  1:{tema:\"Öncü İfade\", anahtar:\"Bağımsız · Lider · Girişken\","
   },
   {
-   "id": 38,
+   "id": 37,
    "tur": "js",
    "tr": "\"Bağımsız · Lider · Girişken\"",
    "baglam": "  1:{tema:\"Öncü İfade\", anahtar:\"Bağımsız · Lider · Girişken\","
   },
   {
-   "id": 39,
+   "id": 38,
    "tur": "js",
    "tr": "\"Bu isim, kendi yolunu açan bir titreşim taşır. Numerolojide 1; öncülük, cesaret ve özgün irade ile ilişkilendirilir — “ilk adımı atan” bir enerji.\"",
    "baglam": "     yorum:\"Bu isim, kendi yolunu açan bir titreşim taşır. Numerolojide 1; öncülük, cesaret ve özgün irade ile ilişkilendirilir — “ilk adımı atan” bir enerji.\"},"
   },
   {
-   "id": 40,
+   "id": 39,
    "tur": "js",
    "tr": "\"Uyumlu İfade\"",
    "baglam": "  2:{tema:\"Uyumlu İfade\", anahtar:\"Nazik · İşbirlikçi · Sezgisel\","
   },
   {
-   "id": 41,
+   "id": 40,
    "tur": "js",
    "tr": "\"Nazik · İşbirlikçi · Sezgisel\"",
    "baglam": "  2:{tema:\"Uyumlu İfade\", anahtar:\"Nazik · İşbirlikçi · Sezgisel\","
   },
   {
-   "id": 42,
+   "id": 41,
    "tur": "js",
    "tr": "\"Bu isim, köprü kuran yumuşak bir titreşim taşır. Numerolojide 2; uyum, incelik ve ortaklık ile ilişkilendirilir — insanları birbirine bağlayan bir enerji.\"",
    "baglam": "     yorum:\"Bu isim, köprü kuran yumuşak bir titreşim taşır. Numerolojide 2; uyum, incelik ve ortaklık ile ilişkilendirilir — insanları birbirine bağlayan bir enerji.\"},"
   },
   {
-   "id": 43,
+   "id": 42,
    "tur": "js",
    "tr": "\"Yaratıcı İfade\"",
    "baglam": "  3:{tema:\"Yaratıcı İfade\", anahtar:\"İfadeli · Neşeli · Sosyal\","
   },
   {
-   "id": 44,
+   "id": 43,
    "tur": "js",
    "tr": "\"İfadeli · Neşeli · Sosyal\"",
    "baglam": "  3:{tema:\"Yaratıcı İfade\", anahtar:\"İfadeli · Neşeli · Sosyal\","
   },
   {
-   "id": 45,
+   "id": 44,
    "tur": "js",
    "tr": "\"Bu isim, ışıltılı ve ilham veren bir titreşim taşır. Numerolojide 3; yaratıcılık, iletişim ve neşe ile ilişkilendirilir — ortama renk katan bir enerji.\"",
    "baglam": "     yorum:\"Bu isim, ışıltılı ve ilham veren bir titreşim taşır. Numerolojide 3; yaratıcılık, iletişim ve neşe ile ilişkilendirilir — ortama renk katan bir enerji.\"},"
   },
   {
-   "id": 46,
+   "id": 45,
    "tur": "js",
    "tr": "\"Kurucu İfade\"",
    "baglam": "  4:{tema:\"Kurucu İfade\", anahtar:\"Güvenilir · Düzenli · Çalışkan\","
   },
   {
-   "id": 47,
+   "id": 46,
    "tur": "js",
    "tr": "\"Güvenilir · Düzenli · Çalışkan\"",
    "baglam": "  4:{tema:\"Kurucu İfade\", anahtar:\"Güvenilir · Düzenli · Çalışkan\","
   },
   {
-   "id": 48,
+   "id": 47,
    "tur": "js",
    "tr": "\"Bu isim, sağlam ve istikrarlı bir titreşim taşır. Numerolojide 4; disiplin, emek ve güvenilirlik ile ilişkilendirilir — temelleri sağlam kuran bir enerji.\"",
    "baglam": "     yorum:\"Bu isim, sağlam ve istikrarlı bir titreşim taşır. Numerolojide 4; disiplin, emek ve güvenilirlik ile ilişkilendirilir — temelleri sağlam kuran bir enerji.\"},"
   },
   {
-   "id": 49,
+   "id": 48,
    "tur": "js",
    "tr": "\"Özgür İfade\"",
    "baglam": "  5:{tema:\"Özgür İfade\", anahtar:\"Dinamik · Meraklı · Değişimci\","
   },
   {
-   "id": 50,
+   "id": 49,
    "tur": "js",
    "tr": "\"Dinamik · Meraklı · Değişimci\"",
    "baglam": "  5:{tema:\"Özgür İfade\", anahtar:\"Dinamik · Meraklı · Değişimci\","
   },
   {
-   "id": 51,
+   "id": 50,
    "tur": "js",
    "tr": "\"Bu isim, hareketli ve maceracı bir titreşim taşır. Numerolojide 5; özgürlük, çeşitlilik ve merak ile ilişkilendirilir — sürekli keşfeden bir enerji.\"",
    "baglam": "     yorum:\"Bu isim, hareketli ve maceracı bir titreşim taşır. Numerolojide 5; özgürlük, çeşitlilik ve merak ile ilişkilendirilir — sürekli keşfeden bir enerji.\"},"
   },
   {
-   "id": 52,
+   "id": 51,
    "tur": "js",
    "tr": "\"Şefkatli İfade\"",
    "baglam": "  6:{tema:\"Şefkatli İfade\", anahtar:\"Sıcak · Sorumlu · Sevgi Dolu\","
   },
   {
-   "id": 53,
+   "id": 52,
    "tur": "js",
    "tr": "\"Sıcak · Sorumlu · Sevgi Dolu\"",
    "baglam": "  6:{tema:\"Şefkatli İfade\", anahtar:\"Sıcak · Sorumlu · Sevgi Dolu\","
   },
   {
-   "id": 54,
+   "id": 53,
    "tur": "js",
    "tr": "\"Bu isim, koruyan ve kucaklayan bir titreşim taşır. Numerolojide 6; sevgi, sorumluluk ve uyum ile ilişkilendirilir — yuvayı ve sevdiklerini önemseyen bir enerji.\"",
    "baglam": "     yorum:\"Bu isim, koruyan ve kucaklayan bir titreşim taşır. Numerolojide 6; sevgi, sorumluluk ve uyum ile ilişkilendirilir — yuvayı ve sevdiklerini önemseyen bir enerji.\"},"
   },
   {
-   "id": 55,
+   "id": 54,
    "tur": "js",
    "tr": "\"Bilge İfade\"",
    "baglam": "  7:{tema:\"Bilge İfade\", anahtar:\"Derin · Sezgisel · Araştırıcı\","
   },
   {
-   "id": 56,
+   "id": 55,
    "tur": "js",
    "tr": "\"Derin · Sezgisel · Araştırıcı\"",
    "baglam": "  7:{tema:\"Bilge İfade\", anahtar:\"Derin · Sezgisel · Araştırıcı\","
   },
   {
-   "id": 57,
+   "id": 56,
    "tur": "js",
    "tr": "\"Bu isim, düşünceli ve gizemli bir titreşim taşır. Numerolojide 7; bilgelik, iç dünya ve arayış ile ilişkilendirilir — görünenin ardını merak eden bir enerji.\"",
    "baglam": "     yorum:\"Bu isim, düşünceli ve gizemli bir titreşim taşır. Numerolojide 7; bilgelik, iç dünya ve arayış ile ilişkilendirilir — görünenin ardını merak eden bir enerji.\"},"
   },
   {
-   "id": 58,
+   "id": 57,
    "tur": "js",
    "tr": "\"Güçlü İfade\"",
    "baglam": "  8:{tema:\"Güçlü İfade\", anahtar:\"Hedefli · Organize · Etkileyici\","
   },
   {
-   "id": 59,
+   "id": 58,
    "tur": "js",
    "tr": "\"Hedefli · Organize · Etkileyici\"",
    "baglam": "  8:{tema:\"Güçlü İfade\", anahtar:\"Hedefli · Organize · Etkileyici\","
   },
   {
-   "id": 60,
+   "id": 59,
    "tur": "js",
    "tr": "\"Bu isim, iddialı ve bereketli bir titreşim taşır. Numerolojide 8; güç, başarı ve maddi dünyada ustalık ile ilişkilendirilir — hedefe yürüyen bir enerji.\"",
    "baglam": "     yorum:\"Bu isim, iddialı ve bereketli bir titreşim taşır. Numerolojide 8; güç, başarı ve maddi dünyada ustalık ile ilişkilendirilir — hedefe yürüyen bir enerji.\"},"
   },
   {
-   "id": 61,
+   "id": 60,
    "tur": "js",
    "tr": "\"İnsancıl İfade\"",
    "baglam": "  9:{tema:\"İnsancıl İfade\", anahtar:\"Cömert · İdealist · Şefkatli\","
   },
   {
-   "id": 62,
+   "id": 61,
    "tur": "js",
    "tr": "\"Cömert · İdealist · Şefkatli\"",
    "baglam": "  9:{tema:\"İnsancıl İfade\", anahtar:\"Cömert · İdealist · Şefkatli\","
   },
   {
-   "id": 63,
+   "id": 62,
    "tur": "js",
    "tr": "\"Bu isim, geniş yürekli bir titreşim taşır. Numerolojide 9; evrensel sevgi, idealizm ve olgunluk ile ilişkilendirilir — vermeyi seven bir enerji.\"",
    "baglam": "     yorum:\"Bu isim, geniş yürekli bir titreşim taşır. Numerolojide 9; evrensel sevgi, idealizm ve olgunluk ile ilişkilendirilir — vermeyi seven bir enerji.\"},"
   },
   {
-   "id": 64,
+   "id": 63,
    "tur": "js",
    "tr": "\"Usta Sezgi\"",
    "baglam": "  11:{tema:\"Usta Sezgi\", usta:true, anahtar:\"İlham · Vizyon · Hassasiyet\","
   },
   {
-   "id": 65,
+   "id": 64,
    "tur": "js",
    "tr": "\"İlham · Vizyon · Hassasiyet\"",
    "baglam": "  11:{tema:\"Usta Sezgi\", usta:true, anahtar:\"İlham · Vizyon · Hassasiyet\","
   },
   {
-   "id": 66,
+   "id": 65,
    "tur": "js",
    "tr": "\"Bu isim, 11 usta sayısının yüksek titreşimini taşır. İlham, sezgi ve farkındalık ile ilişkilendirilir — başkalarına ışık olabilen, aynı zamanda hassas bir enerji.\"",
    "baglam": "     yorum:\"Bu isim, 11 usta sayısının yüksek titreşimini taşır. İlham, sezgi ve farkındalık ile ilişkilendirilir — başkalarına ışık olabilen, aynı zamanda hassas bir enerji.\"},"
   },
   {
-   "id": 67,
+   "id": 66,
    "tur": "js",
    "tr": "\"Usta Kurucu\"",
    "baglam": "  22:{tema:\"Usta Kurucu\", usta:true, anahtar:\"Büyük Vizyon · Somuta Dökme\","
   },
   {
-   "id": 68,
+   "id": 67,
    "tur": "js",
    "tr": "\"Büyük Vizyon · Somuta Dökme\"",
    "baglam": "  22:{tema:\"Usta Kurucu\", usta:true, anahtar:\"Büyük Vizyon · Somuta Dökme\","
   },
   {
-   "id": 69,
+   "id": 68,
    "tur": "js",
    "tr": "\"Bu isim, 22 usta sayısının güçlü titreşimini taşır. Büyük hayalleri gerçeğe dönüştürme; vizyon ile pratiği birleştirme potansiyeliyle ilişkilendirilir.\"",
    "baglam": "     yorum:\"Bu isim, 22 usta sayısının güçlü titreşimini taşır. Büyük hayalleri gerçeğe dönüştürme; vizyon ile pratiği birleştirme potansiyeliyle ilişkilendirilir.\"},"
   },
   {
-   "id": 70,
+   "id": 69,
    "tur": "js",
    "tr": "\"Usta Öğretmen\"",
    "baglam": "  33:{tema:\"Usta Öğretmen\", usta:true, anahtar:\"Şefkatli Rehberlik · Hizmet\","
   },
   {
-   "id": 71,
+   "id": 70,
    "tur": "js",
    "tr": "\"Şefkatli Rehberlik · Hizmet\"",
    "baglam": "  33:{tema:\"Usta Öğretmen\", usta:true, anahtar:\"Şefkatli Rehberlik · Hizmet\","
   },
   {
-   "id": 72,
+   "id": 71,
    "tur": "js",
    "tr": "\"Bu isim, nadir 33 usta sayısının titreşimini taşır. Sevgiyle yol gösterme ve iyileştirme; şefkatli bir rehberlik potansiyeliyle ilişkilendirilir.\"",
    "baglam": "     yorum:\"Bu isim, nadir 33 usta sayısının titreşimini taşır. Sevgiyle yol gösterme ve iyileştirme; şefkatli bir rehberlik potansiyeliyle ilişkilendirilir.\"}"
   },
   {
-   "id": 73,
+   "id": 72,
    "tur": "js",
    "tr": "\" ✦ İsim Titreşimi\"",
    "baglam": "  $(\"#s-isim\").textContent = isim.trim() + \" ✦ İsim Titreşimi\";"
   },
   {
-   "id": 74,
+   "id": 73,
    "tur": "js",
    "tr": "`<b>Kalp Sayın: ${r.kalp}${k.usta?\" (usta)\":\"\"} — ${k.tema.replace(\" İfade\",\"\").replace(\"Usta \",\"\")}.</b> `",
    "baglam": "  $(\"#kalp\").innerHTML = `<b>Kalp Sayın: ${r.kalp}${k.usta?\" (usta)\":\"\"} — ${k.tema.replace(\" İfade\",\"\").replace(\"Usta \",\"\")}.</b> ` +"
   },
   {
-   "id": 75,
+   "id": 74,
    "tur": "js",
    "tr": "`İsimdeki sesli harflerin taşıdığı iç motivasyon; seni içten neyin beslediğini sembolize eder.`",
    "baglam": "    `İsimdeki sesli harflerin taşıdığı iç motivasyon; seni içten neyin beslediğini sembolize eder.`;"
   },
   {
-   "id": 76,
+   "id": 75,
    "tur": "js",
    "tr": "`<br>Toplam: ${r.tumToplam} → <strong style=\"color:var(--gold)\">${r.ifade}</strong>`",
    "baglam": "    r.adim.join(\" &nbsp;\") + `<br>Toplam: ${r.tumToplam} → <strong style=\"color:var(--gold)\">${r.ifade}</strong>` +"
   },
   {
-   "id": 77,
+   "id": 76,
    "tur": "js",
    "tr": "\" (usta sayı — tek haneye indirgenmez)\"",
    "baglam": "    (a.usta ? \" (usta sayı — tek haneye indirgenmez)\" : \"\") +"
   },
   {
-   "id": 78,
+   "id": 77,
    "tur": "js",
    "tr": "`<br><span style=\"opacity:.8\">Sesliler toplamı: ${r.sesliToplam} → Kalp ${r.kalp}</span>`",
    "baglam": "    `<br><span style=\"opacity:.8\">Sesliler toplamı: ${r.sesliToplam} → Kalp ${r.kalp}</span>`;"
   },
   {
-   "id": 79,
+   "id": 78,
    "tur": "js",
    "tr": "\"Lütfen harflerden oluşan bir isim yaz.\"",
    "baglam": "  if(!isim.trim() || r.harfSayisi === 0){ err.textContent = \"Lütfen harflerden oluşan bir isim yaz.\"; return; }"
   },
   {
-   "id": 80,
+   "id": 79,
    "tur": "js",
    "tr": "\"Enter\"",
    "baglam": "$(\"#isim\").addEventListener(\"keydown\", e=>{ if(e.key===\"Enter\") calis(); });"
   },
   {
-   "id": 81,
+   "id": 80,
    "tur": "js",
    "tr": "\"Escape\"",
    "baglam": "document.addEventListener(\"keydown\", e=>{ if(e.key===\"Escape\") document.querySelectorAll(\".dropdown.open\").forEach(dd=>{ dd.classList.remove("
   },
   {
-   "id": 82,
+   "id": 81,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 83,
+   "id": 82,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 84,
+   "id": 83,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 85,
+   "id": 84,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

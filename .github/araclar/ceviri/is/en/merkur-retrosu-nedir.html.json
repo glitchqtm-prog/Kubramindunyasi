@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Merkür Retrosu Nedir ve Gerçekten Ne Anlama Gelir? | Astro Yuvam"
+   "tr": "Merkür Retrosu Nedir ve Gerçekten Ne Anlama Gelir? | Astro Yuvam",
+   "hazir": "Mercury Retrograde: What It Is and What It Really Means | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Merkür retrosu nedir, ne sıklıkla olur, astrolojide ne anlatılır? Gezegenlerin gerçekte geri gitmediği astronomik gerçek ve dürüst, panik yaptırmayan bir yorum.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "What is Mercury retrograde, how often does it happen and what does astrology say about it? The astronomy behind it and a calm, honest take on what it means."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Merkür Retrosu Nedir ve Gerçekten Ne Anlama Gelir?",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Mercury Retrograde: What It Is and What It Really Means"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Merkür retrosu nedir, ne sıklıkla olur, astrolojide ne anlatılır? Gezegenlerin gerçekte geri gitmediği astronomik gerçek ve dürüst, panik yaptırmayan bir yorum.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "What is Mercury retrograde, how often does it happen and what does astrology say about it? The astronomy behind it and a calm, honest take on what it means."
   },
   {
    "id": 9,
@@ -60,6 +65,12 @@
    "tr": [
     "Merkür Retrosu Nedir ve Gerçekten Ne Anlama Gelir?",
     "Merkür retrosu nedir, ne sıklıkla olur, astrolojide ne anlatılır? Gezegenlerin gerçekte geri gitmediği astronomik gerçek ve dürüst, panik yaptırmayan bir yorum.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Mercury Retrograde: What It Is and What It Really Means",
+    "What is Mercury retrograde, how often does it happen and what does astrology say about it? The astronomy behind it and a calm, honest take on what it means.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -78,6 +89,11 @@
     "Astro Yuvam",
     "Yıldız Günlüğü",
     "Merkür Retrosu Nedir ve Gerçekten Ne Anlama Gelir?"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Star Journal",
+    "Mercury Retrograde: What It Is and What It Really Means"
    ]
   },
   {
@@ -133,187 +149,206 @@
   {
    "id": 20,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 21,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 22,
+   "id": 21,
    "tur": "attr",
    "tr": "Sayfa yolu",
-   "ad": "aria-label"
+   "ad": "aria-label",
+   "hazir": "Breadcrumb"
+  },
+  {
+   "id": 22,
+   "tur": "html",
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#gezegenler\">Gezegenler &amp; Ay</a><span class=\"ay\">›</span><span aria-current=\"page\">Merkür Retrosu Nedir ve Gerçekten Ne Anlama Gelir?</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Star Journal</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#gezegenler\">Planets &amp; Moon</a><span class=\"ay\">›</span><span aria-current=\"page\">Mercury Retrograde: What It Is and What It Really Means</span>"
   },
   {
    "id": 23,
-   "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#gezegenler\">Gezegenler &amp; Ay</a><span class=\"ay\">›</span><span aria-current=\"page\">Merkür Retrosu Nedir ve Gerçekten Ne Anlama Gelir?</span>"
-  },
-  {
-   "id": 24,
    "tur": "html",
    "tr": "Yıldız Günlüğü",
    "hazir": "Star Journal"
   },
   {
+   "id": 24,
+   "tur": "html",
+   "tr": "Merkür Retrosu Nedir ve Gerçekten Ne Anlama Gelir?",
+   "hazir": "Mercury Retrograde: What It Is and What It Really Means"
+  },
+  {
    "id": 25,
    "tur": "html",
-   "tr": "Merkür Retrosu Nedir ve Gerçekten Ne Anlama Gelir?"
+   "tr": "8 Ağustos 2026 · 4 dk okuma",
+   "hazir": "August 8, 2026 · 4 min read"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "8 Ağustos 2026 · 4 dk okuma"
+   "tr": "<span>Gezegenler</span><span>Retro</span>",
+   "hazir": "<span>Planets</span><span>Retrograde</span>"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "<span>Gezegenler</span><span>Retro</span>"
+   "tr": "Merkür retrosu panik yapmayı gerektirir mi? Astronomik gerçeği, astrolojik geleneği ve dürüst bir bakışı bir arada ele alıyoruz.",
+   "hazir": "Is Mercury retrograde really something to panic about? Here we bring together the astronomy, the astrological tradition and an honest point of view."
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "Merkür retrosu panik yapmayı gerektirir mi? Astronomik gerçeği, astrolojik geleneği ve dürüst bir bakışı bir arada ele alıyoruz."
+   "tr": "\"Merkür retroya girdi!\" cümlesini duyunca kimileri gülümser, kimileri endişelenir. Peki retro gerçekte nedir, gökyüzünde ne olur ve astrolojide bu dönem neyi anlatır? Gelin, hem astronomik tarafını hem de astrolojik anlamını birlikte konuşalım.",
+   "hazir": "When people hear “Mercury is in retrograde!”, some smile and some start to worry. So what is a retrograde, really? What happens in the sky, and what does this period mean in astrology? Let’s look at both the astronomy and the astrological meaning."
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "\"Merkür retroya girdi!\" cümlesini duyunca kimileri gülümser, kimileri endişelenir. Peki retro gerçekte nedir, gökyüzünde ne olur ve astrolojide bu dönem neyi anlatır? Gelin, hem astronomik tarafını hem de astrolojik anlamını birlikte konuşalım."
+   "tr": "Retro Aslında Nedir?",
+   "hazir": "What Is Mercury Retrograde, Exactly?"
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Retro Aslında Nedir?"
+   "tr": "Önce en önemli gerçek: Gezegenler gökyüzünde gerçekten geriye gitmez. \"Retrograd\" (retro), bir gezegenin Dünya'dan bakıldığında bir süreliğine geriye doğru hareket ediyormuş gibi görünmesidir. Bu, tıpkı hızlı giden bir trenden yavaş bir treni geçerken onun geriye gidiyormuş gibi görünmesine benzer; bir yanılsama, bir bakış açısı meselesidir. Merkür de Güneş çevresindeki yörüngesinde Dünya'yı \"geçtiğinde\" bu görünüm ortaya çıkar.",
+   "hazir": "First, the most important fact: planets never actually move backward in the sky. A retrograde is when a planet, seen from Earth, appears to move backward for a while. It’s like looking out from a fast train as it passes a slower one: the slower train seems to roll backward. It’s an illusion, a matter of viewpoint. Mercury creates this effect when it “overtakes” Earth on its orbit around the Sun."
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Önce en önemli gerçek: Gezegenler gökyüzünde gerçekten geriye gitmez. \"Retrograd\" (retro), bir gezegenin Dünya'dan bakıldığında bir süreliğine geriye doğru hareket ediyormuş gibi görünmesidir. Bu, tıpkı hızlı giden bir trenden yavaş bir treni geçerken onun geriye gidiyormuş gibi görünmesine benzer; bir yanılsama, bir bakış açısı meselesidir. Merkür de Güneş çevresindeki yörüngesinde Dünya'yı \"geçtiğinde\" bu görünüm ortaya çıkar."
+   "tr": "Ne Sıklıkla ve Ne Kadar Sürer?",
+   "hazir": "How Often Does Mercury Go Retrograde, and How Long Does It Last?"
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Ne Sıklıkla ve Ne Kadar Sürer?"
+   "tr": "Merkür retrosu nadir bir olay değildir; yılda genellikle üç ila dört kez olur ve her biri yaklaşık üç hafta sürer. Yani takvimin önemli bir bölümü aslında Merkür retrosundadır. Bu bile, ona atfedilen \"olağanüstü kötü şans\" algısını biraz yumuşatmalı.",
+   "hazir": "Mercury retrograde is not a rare event. It usually happens three to four times a year, and each one lasts about three weeks. That means a good part of the calendar is actually spent in Mercury retrograde. That alone should soften the idea that it brings “extraordinary bad luck.”"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "Merkür retrosu nadir bir olay değildir; yılda genellikle üç ila dört kez olur ve her biri yaklaşık üç hafta sürer. Yani takvimin önemli bir bölümü aslında Merkür retrosundadır. Bu bile, ona atfedilen \"olağanüstü kötü şans\" algısını biraz yumuşatmalı."
+   "tr": "Astrolojik Gelenekte Ne Anlatılır?",
+   "hazir": "What Does Mercury Retrograde Mean in Astrology?"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Astrolojik Gelenekte Ne Anlatılır?"
+   "tr": "Merkür geleneksel olarak iletişim, düşünce, teknoloji, ulaşım ve anlaşmalarla ilişkilendirilir. Bu yüzden retro dönemi, sembolik olarak bu alanlarda \"yavaşla ve gözden geçir\" temasıyla anılır: yarım kalmış işlere dönmek, sözleşmeleri iki kez okumak, iletişimde daha dikkatli olmak gibi. Retronun \"yeniden\" (re-) ön ekiyle başlayan işlere iyi geldiği söylenir: gözden geçirmek, düzeltmek, yeniden bağlanmak.",
+   "hazir": "Traditionally, Mercury is linked with communication, thinking, technology, travel and agreements. So the retrograde period is symbolically associated with a “slow down and review” theme in these areas: going back to unfinished work, reading contracts twice, being more careful in how you communicate. Retrogrades are said to favor the “re-” words: reviewing, revising, reconnecting."
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "Merkür geleneksel olarak iletişim, düşünce, teknoloji, ulaşım ve anlaşmalarla ilişkilendirilir. Bu yüzden retro dönemi, sembolik olarak bu alanlarda \"yavaşla ve gözden geçir\" temasıyla anılır: yarım kalmış işlere dönmek, sözleşmeleri iki kez okumak, iletişimde daha dikkatli olmak gibi. Retronun \"yeniden\" (re-) ön ekiyle başlayan işlere iyi geldiği söylenir: gözden geçirmek, düzeltmek, yeniden bağlanmak."
+   "tr": "Peki Panik Yapmalı mı?",
+   "hazir": "Should You Panic About Mercury Retrograde?"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "Peki Panik Yapmalı mı?"
+   "tr": "Hayır. Merkür retrosu bir felaket dönemi değildir; cihazlarının bozulacağı, ilişkilerinin biteceği ya da şansının kötüye döneceği anlamına gelmez. Retro, iletişim ve planlar konusunda biraz daha özenli olmayı, yarım kalan işlere dönmeyi ve gözden geçirmeyi öne çıkaran bir dönemdir. Onu bir kader hükmü değil, hayatı biraz yavaşlatıp gözden geçirmek için nazik bir davet olarak görmek en verimlisidir.",
+   "hazir": "No. Mercury retrograde is not a disaster period. It doesn’t mean your devices will break, your relationships will end or your luck will turn. It’s a time that puts a little more care into communication and plans, and brings unfinished business and second looks to the front. The most useful way to see it is not as a verdict of fate, but as a gentle invitation to slow down and take stock."
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Hayır. Merkür retrosu bir felaket dönemi değildir; cihazlarının bozulacağı, ilişkilerinin biteceği ya da şansının kötüye döneceği anlamına gelmez. Retro, iletişim ve planlar konusunda biraz daha özenli olmayı, yarım kalan işlere dönmeyi ve gözden geçirmeyi öne çıkaran bir dönemdir. Onu bir kader hükmü değil, hayatı biraz yavaşlatıp gözden geçirmek için nazik bir davet olarak görmek en verimlisidir."
+   "tr": "Retro Dönemini Nasıl Değerlendirebilirsin?",
+   "hazir": "How to Make the Most of Mercury Retrograde"
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "Retro Dönemini Nasıl Değerlendirebilirsin?"
+   "tr": "Sembolik bir çerçeve olarak şunları deneyebilirsin: Önemli belgeleri yedekle, aceleci kararları biraz beklet, yarım bıraktığın işleri tamamla, eski bir dostla yeniden bağ kur. Bunlar zaten her zaman iyi fikirlerdir; retro sadece onları hatırlamak için güzel bir bahane olabilir.",
+   "hazir": "As a symbolic framework, you can try these: back up important documents, let rushed decisions wait a little, finish what you’ve left half done, and reconnect with an old friend. These are good ideas at any time; a retrograde can simply be a nice excuse to remember them."
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "Sembolik bir çerçeve olarak şunları deneyebilirsin: Önemli belgeleri yedekle, aceleci kararları biraz beklet, yarım bıraktığın işleri tamamla, eski bir dostla yeniden bağ kur. Bunlar zaten her zaman iyi fikirlerdir; retro sadece onları hatırlamak için güzel bir bahane olabilir."
+   "tr": "Merkür retrosu, gökyüzünün doğal bir görsel ritmidir; bir felaket değil, olsa olsa \"biraz yavaşla, geriye bir bak\" diyen sembolik bir fısıltıdır. Panikle değil, merakla karşılamak en güzeli.",
+   "hazir": "Mercury retrograde is a natural visual rhythm of the sky. It isn’t a catastrophe; at most, it’s a symbolic whisper saying “slow down a little, look back.” It’s best met with curiosity, not panic."
   },
   {
    "id": 40,
-   "tur": "html",
-   "tr": "Merkür retrosu, gökyüzünün doğal bir görsel ritmidir; bir felaket değil, olsa olsa \"biraz yavaşla, geriye bir bak\" diyen sembolik bir fısıltıdır. Panikle değil, merakla karşılamak en güzeli."
-  },
-  {
-   "id": 41,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 42,
+   "id": 41,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
+   "id": 42,
+   "tur": "html",
+   "tr": "Önemli günün için en doğru tarihi seç",
+   "hazir": "Choose the best date for your big day"
+  },
+  {
    "id": 43,
    "tur": "html",
-   "tr": "Önemli günün için en doğru tarihi seç"
+   "tr": "<b>Seçim Astrolojisi — En Uygun Gün ve Saat</b><span>Nikâh, açılış, sözleşme, taşınma için aralıktaki her günü 10 dakikalık adımlarla tarayıp en uygun pencereyi verir.</span><em>9+ sayfa PDF · ₺450</em>",
+   "hazir": "<b>Electional Astrology — The Best Date and Time</b><span>For a wedding, an opening, a contract or a move, it scans every day in your range in 10-minute steps and gives you the best window.</span><em>9+ page PDF · {{PRICE:secim}}</em>"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "<b>Seçim Astrolojisi — En Uygun Gün ve Saat</b><span>Nikâh, açılış, sözleşme, taşınma için aralıktaki her günü 10 dakikalık adımlarla tarayıp en uygun pencereyi verir.</span><em>9+ sayfa PDF · ₺450</em>"
+   "tr": "<b>Transit Raporu (12 Aylık Öngörü)</b><span>Önümüzdeki 12 ayı ev geçişleri ve açılarla tarih tarih anlatan öngörü raporu.</span><em>11+ sayfa PDF · ₺250</em>",
+   "hazir": "<b>Transit Report (12-Month Forecast)</b><span>A forecast report that walks you through the next 12 months date by date, with house transits and aspects.</span><em>11+ page PDF · {{PRICE:transit}}</em>"
   },
   {
    "id": 45,
-   "tur": "html",
-   "tr": "<b>Transit Raporu (12 Aylık Öngörü)</b><span>Önümüzdeki 12 ayı ev geçişleri ve açılarla tarih tarih anlatan öngörü raporu.</span><em>11+ sayfa PDF · ₺250</em>"
-  },
-  {
-   "id": 46,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 46,
+   "tur": "html",
+   "tr": "İlgili İçerikler",
+   "hazir": "Related Reading"
+  },
+  {
    "id": 47,
    "tur": "html",
-   "tr": "İlgili İçerikler"
+   "tr": "<a href=\"/retrograd-nedir.html\">Tüm gezegenlerin retro rehberi</a><a href=\"/gokyuzu.html\">Şu An Gökyüzü'nde retroları canlı gör</a><a href=\"/yildizlara-sor.html\">Yıldızlara Sor'a retro sor</a><!--AYBAG:ilgili--><a href=\"/secim-astrolojisi-analizi.html\">Seçim Astrolojisi — En Uygun Gün ve Saat</a><a href=\"/transit-analizi.html\">Transit Raporu (12 Aylık Öngörü)</a><a href=\"/bugun-gokyuzu.html\">Bugün gökyüzü (günlük veri)</a><a href=\"/dugun-tarihi-hesaplama.html\">Düğün tarihi hesaplama</a><a href=\"/nikah-tarihi-nasil-secilir.html\">Nikâh tarihi nasıl seçilir?</a><!--/AYBAG:ilgili-->",
+   "hazir": "<a href=\"/retrograd-nedir.html\">Retrograde guide for every planet</a><a href=\"/gokyuzu.html\">See retrogrades live in The Sky Right Now</a><a href=\"/yildizlara-sor.html\">Ask the Stars about a retrograde</a><!--AYBAG:ilgili--><a href=\"/secim-astrolojisi-analizi.html\">Electional Astrology — The Best Date and Time</a><a href=\"/transit-analizi.html\">Transit Report (12-Month Forecast)</a><a href=\"/bugun-gokyuzu.html\">Today’s sky (daily data)</a><a href=\"/dugun-tarihi-hesaplama.html\">Wedding date calculator</a><a href=\"/nikah-tarihi-nasil-secilir.html\">How to choose a wedding date</a><!--/AYBAG:ilgili-->"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "<a href=\"/retrograd-nedir.html\">Tüm gezegenlerin retro rehberi</a><a href=\"/gokyuzu.html\">Şu An Gökyüzü'nde retroları canlı gör</a><a href=\"/yildizlara-sor.html\">Yıldızlara Sor'a retro sor</a><!--AYBAG:ilgili--><a href=\"/secim-astrolojisi-analizi.html\">Seçim Astrolojisi — En Uygun Gün ve Saat</a><a href=\"/transit-analizi.html\">Transit Raporu (12 Aylık Öngörü)</a><a href=\"/bugun-gokyuzu.html\">Bugün gökyüzü (günlük veri)</a><a href=\"/dugun-tarihi-hesaplama.html\">Düğün tarihi hesaplama</a><a href=\"/nikah-tarihi-nasil-secilir.html\">Nikâh tarihi nasıl seçilir?</a><!--/AYBAG:ilgili-->"
+   "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz. Kararlar her zaman senindir.",
+   "hazir": "Astro Yuvam content is meant for self-awareness and guidance; it is not a definitive prediction. The decisions are always yours."
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz. Kararlar her zaman senindir."
+   "tr": "← Tüm yazılar: Yıldız Günlüğü",
+   "hazir": "← All articles: Star Journal"
   },
   {
    "id": 50,
-   "tur": "html",
-   "tr": "← Tüm yazılar: Yıldız Günlüğü"
-  },
-  {
-   "id": 51,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 52,
+   "id": 51,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 53,
+   "id": 52,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 54,
+   "id": 53,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

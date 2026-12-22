@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,13 +35,15 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "✦ Gökyüzü — Astro Yuvam"
+   "tr": "✦ Gökyüzü — Astro Yuvam",
+   "hazir": "The Sky Right Now: Where Are the Planets Today? | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Şu an gökyüzünde gezegenler nerede? Bugün gökyüzü ne fısıldıyor? Gerçek gök verilerine dayalı, her gün tazelenen bir kozmik durak.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Where are the planets right now, and what is today's sky whispering? A cosmic stop built on real sky data, refreshed every day for you to check in."
   },
   {
    "id": 7,
@@ -53,13 +56,15 @@
    "id": 8,
    "tur": "attr",
    "tr": "✦ Gökyüzü — Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "The Sky Right Now: Where Are the Planets Today?"
   },
   {
    "id": 9,
    "tur": "attr",
    "tr": "Şu an gökyüzünde gezegenler nerede? Bugün gökyüzü ne fısıldıyor? Gerçek gök verilerine dayalı, her gün tazelenen bir kozmik durak.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Where are the planets right now, and what is today's sky whispering? A cosmic stop built on real sky data, refreshed every day for you to check in."
   },
   {
    "id": 10,
@@ -114,206 +119,199 @@
   {
    "id": 18,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 19,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 19,
+   "tur": "html",
+   "tr": "Gökyüzü",
+   "hazir": "The Sky"
+  },
+  {
    "id": 20,
    "tur": "html",
-   "tr": "Gökyüzü"
+   "tr": "Şu an başının üstünde gerçekten olan şey — her gün tazelenir.",
+   "hazir": "What's really overhead right now, refreshed every day."
   },
   {
    "id": 21,
    "tur": "html",
-   "tr": "Şu an başının üstünde gerçekten olan şey — her gün tazelenir."
+   "tr": "Bugünün Göğü",
+   "hazir": "Today's Sky"
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "Bugünün Göğü"
+   "tr": "Gökyüzü Bugün Ne Fısıldıyor?",
+   "hazir": "What Is the Sky Whispering Today?"
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "Gökyüzü Bugün Ne Fısıldıyor?"
+   "tr": "Şu An Gökyüzü",
+   "hazir": "The Sky Right Now"
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "Şu An Gökyüzü"
+   "tr": "Gökyüzü hazırlanıyor… (ilk açılışta birkaç saniye sürebilir)",
+   "hazir": "Preparing the sky… (the first load can take a few seconds)"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "Gökyüzü hazırlanıyor… (ilk açılışta birkaç saniye sürebilir)"
+   "tr": "Gezegenler Şu An Nerede?",
+   "hazir": "Where Are the Planets Right Now?"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "Gezegenler Şu An Nerede?"
+   "tr": "Günün tüm gezegen dereceleri, retro tarihleri ve 12 aylık Yeni Ay–Dolunay takvimi için <a href=\"/bugun-gokyuzu.html\">Bugün Gökyüzü</a> sayfasına bak.",
+   "hazir": "For every planet's degree today, retrograde dates and a 12-month new moon–full moon calendar, see the <a href=\"/bugun-gokyuzu.html\">Today's Sky</a> page."
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "Günün tüm gezegen dereceleri, retro tarihleri ve 12 aylık Yeni Ay–Dolunay takvimi için <a href=\"/bugun-gokyuzu.html\">Bugün Gökyüzü</a> sayfasına bak."
+   "tr": "Bir gezegene dokun, o an ne anlattığını gör.",
+   "hazir": "Tap a planet to see what it's saying right now."
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "Bir gezegene dokun, o an ne anlattığını gör."
+   "tr": "Bugünün Element Dengesi",
+   "hazir": "Today's Element Balance"
   },
   {
    "id": 29,
-   "tur": "html",
-   "tr": "Bugünün Element Dengesi"
-  },
-  {
-   "id": 30,
    "tur": "html",
    "tr": "Kendine özel derinlemesine bir okuma al →",
    "hazir": "Get an in-depth reading made just for you →"
   },
   {
-   "id": 31,
+   "id": 30,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 32,
+   "id": 31,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 33,
+   "id": 32,
    "tur": "html",
    "tr": "Önündeki 12 ayı tarih tarih gör",
    "hazir": "See the next 12 months, date by date"
   },
   {
-   "id": 34,
+   "id": 33,
    "tur": "html",
    "tr": "<b>Transit Raporu (12 Aylık Öngörü)</b><span>Önümüzdeki 12 ayı ev geçişleri ve açılarla tarih tarih anlatan öngörü raporu.</span><em>11+ sayfa PDF · ₺250</em>",
    "hazir": "<b>Transit Report (12-Month Forecast)</b><span>A forecast report that walks you through the next 12 months date by date, with house transits and aspects.</span><em>11+ page PDF · {{PRICE:transit}}</em>"
   },
   {
-   "id": 35,
+   "id": 34,
    "tur": "html",
    "tr": "<b>Lunar Return (Aylık Duygusal Harita)</b><span>Ay&#x27;ın her ay doğum derecene döndüğü an: bu ayın duygusal döngüsü.</span><em>12+ sayfa PDF · ₺120</em>",
    "hazir": "<b>Lunar Return Report</b><span>The moment the Moon returns to your birth degree each month: your emotional cycle for the month ahead.</span><em>12+ page PDF · {{PRICE:lunar_return}}</em>"
   },
   {
-   "id": 36,
+   "id": 35,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 37,
+   "id": 36,
    "tur": "html",
-   "tr": "\n      Bu içerik <strong>genel gökyüzü durumudur</strong>, herkes için aynıdır; kişiye özel bir kehanet değildir.\n      Yıldızlar yol gösterir, kararlar her zaman senindir.\n    "
+   "tr": "\n      Bu içerik <strong>genel gökyüzü durumudur</strong>, herkes için aynıdır; kişiye özel bir kehanet değildir.\n      Yıldızlar yol gösterir, kararlar her zaman senindir.\n    ",
+   "hazir": "\n      This is a <strong>general reading of the sky</strong>, the same for everyone; it isn't a personal prophecy.\n      The stars show the way; the choices are always yours.\n    "
   },
   {
-   "id": 38,
+   "id": 37,
    "tur": "js",
    "tr": "\"Ateş\"",
    "baglam": "const ELEMENT_RENK = { \"Ateş\":\"var(--fire)\", \"Toprak\":\"var(--earth)\", \"Hava\":\"var(--air)\", \"Su\":\"var(--water)"
   },
   {
-   "id": 39,
+   "id": 38,
    "tur": "js",
    "tr": "\"Toprak\"",
    "baglam": "const ELEMENT_RENK = { \"Ateş\":\"var(--fire)\", \"Toprak\":\"var(--earth)\", \"Hava\":\"var(--air)\", \"Su\":\"var(--water)\" };"
   },
   {
-   "id": 40,
+   "id": 39,
    "tur": "js",
    "tr": "\"Hava\"",
    "baglam": "const ELEMENT_RENK = { \"Ateş\":\"var(--fire)\", \"Toprak\":\"var(--earth)\", \"Hava\":\"var(--air)\", \"Su\":\"var(--water)\" };"
   },
   {
-   "id": 41,
+   "id": 40,
    "tur": "js",
    "tr": "\"Gökyüzü Bugün Ne Fısıldıyor?\"",
    "baglam": "    $(\"#w-title\").textContent = d.baslik || \"Gökyüzü Bugün Ne Fısıldıyor?\";"
   },
   {
+   "id": 41,
+   "tur": "js",
+   "tr": "`<p class=\"error\">Bugünün göğü şu an okunamadı.<br><button onclick=\"fisilti()\">Tekrar dene</button></p>`",
+   "baglam": "    $(\"#w-text\").innerHTML = `<p class=\"error\">Bugünün göğü şu an okunamadı.<br><button onclick=\"fisilti()\">Tekrar dene</button></p>`;"
+  },
+  {
    "id": 42,
    "tur": "js",
-   "tr": "`/g, \"\")                     // ` işaretleri\n      .trim();\n    const paras = temiz.split(/\\n{2,}|\\n/).map(s => s.trim()).filter(Boolean);\n    $(\"#w-text\").innerHTML = paras.map(p => `",
-   "baglam": "      .replace(/`/g, \"\")                     // ` işaretleri\n      .trim();\n    const paras = temiz.split(/\\n{2,}|\\n/).map(s => s.trim()).filter(Boolean);\n    $(\"#w-text\").innerHTML = paras.map(p => `<p>${escapeHtml(p)}</p>`).join(\"\") || \"<p>—</p>\";"
+   "tr": "\"Güncellenme: \"",
+   "baglam": "    $(\"#wheel-cap\").textContent = \"Güncellenme: \" + (d.guncellenme||\"\");"
   },
   {
    "id": 43,
    "tur": "js",
-   "tr": "`).join(\"\") || \"<p>—</p>\";\n  }catch(e){\n    $(\"#w-text\").innerHTML = `",
-   "baglam": "    $(\"#w-text\").innerHTML = paras.map(p => `<p>${escapeHtml(p)}</p>`).join(\"\") || \"<p>—</p>\";\n  }catch(e){\n    $(\"#w-text\").innerHTML = `<p class=\"error\">Bugünün göğü şu an okunamadı.<br><button onclick=\"fisilti()\">Te"
+   "tr": "\"Ay evresi: \"",
+   "baglam": "      $(\"#moon-name\").textContent = \"Ay evresi: \" + (d.ayEvresi.ad || \"\");"
   },
   {
    "id": 44,
    "tur": "js",
-   "tr": "`;\n  }\n}\n\n// --- Şu an gökyüzü (çark + gezegenler + ay + element) ---\nasync function gokyuzu(){\n  try{\n    const r = await fetch(API + \"/api/gokyuzu\");\n    const d = await r.json();\n    if(!d.ok) throw new Error();\n\n    // Çark\n    $(\"#wheel\").innerHTML = d.svg || \"\";\n    $(\"#wheel-cap\").textContent = \"Güncellenme: \" + (d.guncellenme||\"\");\n\n    // Ay evresi\n    if(d.ayEvresi){\n      $(\"#moon-emoji\").textContent = d.ayEvresi.emoji || \"🌙\";\n      $(\"#moon-name\").textContent = \"Ay evresi: \" + (d.ayEvresi.ad || \"\");\n      $(\"#moon-sug\").textContent = \"Bu evre şuna elverişli: \" + (d.ayEvresi.oneri || \"\");\n      $(\"#moon\").hidden = false;\n    }\n\n    // Gezegen kartları\n    const box = $(\"#planets\"); box.innerHTML = \"\";\n    (d.gezegenler||[]).forEach((p, i) => {\n      const b = document.createElement(\"button\");\n      b.className = \"pcard\"; b.type = \"button\";\n      b.setAttribute(\"aria-expanded\",\"false\");\n      b.innerHTML = `",
-   "baglam": "    $(\"#w-text\").innerHTML = `<p class=\"error\">Bugünün göğü şu an okunamadı.<br><button onclick=\"fisilti()\">Tekrar dene</button></p>`;\n  }\n}\n\n// --- Şu an gökyüzü (çark + gezegenler + ay + element) ---\nasync function gokyuzu(){\n  try{\n    const r = await fetch(API + \"/api/gokyuzu\");\n    const d = await r.json();\n    if(!d.ok) throw new Error();\n\n    // Çark\n    $(\"#wheel\").innerHTML = d.svg || \"\";\n    $(\"#wheel-cap\").textContent = \"Güncellenme: \" + (d.guncellenme||\"\");\n\n    // Ay evresi\n    if(d.ayEvresi){\n      $(\"#moon-emoji\").textContent = d.ayEvresi.emoji || \"🌙\";\n      $(\"#moon-name\").textContent = \"Ay evresi: \" + (d.ayEvresi.ad || \"\");\n      $(\"#moon-sug\").textContent = \"Bu evre şuna elverişli: \" + (d.ayEvresi.oneri || \"\");\n      $(\"#moon\").hidden = false;\n    }\n\n    // Gezegen kartları\n    const box = $(\"#planets\"); box.innerHTML = \"\";\n    (d.gezegenler||[]).forEach((p, i) => {\n      const b = document.createElement(\"button\");\n      b.className = \"pcard\"; b.type = \"button\";\n      b.setAttribute(\"aria-expanded\",\"false\");\n      b.innerHTML = `"
+   "tr": "\"Bu evre şuna elverişli: \"",
+   "baglam": "      $(\"#moon-sug\").textContent = \"Bu evre şuna elverişli: \" + (d.ayEvresi.oneri || \"\");"
   },
   {
    "id": 45,
    "tur": "js",
-   "tr": "'<span class=\"retro\">RETRO</span>'",
-   "baglam": "          ${p.retro ? '<span class=\"retro\">RETRO</span>' : ''}"
+   "tr": "`<p class=\"error\">Gökyüzü şu an hesaplanamadı.<br><button onclick=\"gokyuzu()\">Tekrar dene</button></p>`",
+   "baglam": "    $(\"#wheel\").innerHTML = `<p class=\"error\">Gökyüzü şu an hesaplanamadı.<br><button onclick=\"gokyuzu()\">Tekrar dene</button></p>`;"
   },
   {
    "id": 46,
-   "tur": "js",
-   "tr": "`;\n      b.addEventListener(\"click\", () => {\n        const open = b.classList.toggle(\"open\");\n        b.setAttribute(\"aria-expanded\", open ? \"true\" : \"false\");\n      });\n      box.appendChild(b);\n    });\n\n    // Element dengesi\n    if(d.element){\n      const el = $(\"#elements\"); el.innerHTML = \"\";\n      Object.entries(d.element).forEach(([ad,say]) => {\n        const chip = document.createElement(\"div\");\n        chip.className = \"el\";\n        chip.innerHTML = `",
-   "baglam": "        <div class=\"note\">${escapeHtml(p.not||\"\")}</div>`;\n      b.addEventListener(\"click\", () => {\n        const open = b.classList.toggle(\"open\");\n        b.setAttribute(\"aria-expanded\", open ? \"true\" : \"false\");\n      });\n      box.appendChild(b);\n    });\n\n    // Element dengesi\n    if(d.element){\n      const el = $(\"#elements\"); el.innerHTML = \"\";\n      Object.entries(d.element).forEach(([ad,say]) => {\n        const chip = document.createElement(\"div\");\n        chip.className = \"el\";\n        chip.innerHTML = `<span class=\"dot\" style=\"background:${ELEMENT_RENK[ad]||'#888'}\"></span>${ad}: $"
-  },
-  {
-   "id": 47,
-   "tur": "js",
-   "tr": "`;\n        el.appendChild(chip);\n      });\n      $(\"#el-panel\").hidden = false;\n    }\n  }catch(e){\n    $(\"#wheel\").innerHTML = `",
-   "baglam": "        chip.innerHTML = `<span class=\"dot\" style=\"background:${ELEMENT_RENK[ad]||'#888'}\"></span>${ad}: ${say}`;\n        el.appendChild(chip);\n      });\n      $(\"#el-panel\").hidden = false;\n    }\n  }catch(e){\n    $(\"#wheel\").innerHTML = `<p class=\"error\">Gökyüzü şu an hesaplanamadı.<br><button onclick=\"gokyuzu()\">Tek"
-  },
-  {
-   "id": 48,
-   "tur": "js",
-   "tr": "\"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','\"",
-   "baglam": "  return String(s).replace(/[&<>\"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',\"'\":'&#39;'}[c]));"
-  },
-  {
-   "id": 49,
    "tur": "js",
    "tr": "\"Escape\"",
    "baglam": "  if(e.key === \"Escape\") document.querySelectorAll(\".dropdown.open\").forEach(dd => {"
   },
   {
-   "id": 50,
+   "id": 47,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 51,
+   "id": 48,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 52,
+   "id": 49,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 53,
+   "id": 50,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

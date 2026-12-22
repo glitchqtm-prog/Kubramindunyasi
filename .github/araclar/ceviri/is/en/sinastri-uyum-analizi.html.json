@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Sinastri (İlişki Uyumu) Analizi – 18+ Sayfa PDF Rapor | Astro Yuvam"
+   "tr": "Sinastri (İlişki Uyumu) Analizi – 18+ Sayfa PDF Rapor | Astro Yuvam",
+   "hazir": "Synastry Report: Relationship Compatibility Reading | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "İki doğum haritasının gerçek gezegen konumlarıyla karşılaştırıldığı, 18+ sayfalık kişiye özel ilişki uyumu (sinastri) raporu. Duygusal, fiziksel ve zihinsel uyum, Davison &amp; Kompozit harita, 12 ay tarihli öngörü. Gün içinde e-postanda PDF.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "An 18+ page synastry report comparing two birth charts: emotional, physical and mental compatibility, Davison &amp; composite charts and a 12-month forecast."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Sinastri – İlişki Uyumu Analizi | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Synastry Report: Relationship Compatibility Reading | Astro Yuvam"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "İki doğum haritasının gerçek gökyüzü verisiyle karşılaştırıldığı 18+ sayfalık ilişki uyumu raporu. Duygusal, fiziksel ve zihinsel uyum, Davison &amp; Kompozit harita, geleceğe dair öngörüler.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "An 18+ page relationship compatibility report comparing two birth charts with real sky data: emotional, physical and mental compatibility, Davison &amp; composite charts and forecasts."
   },
   {
    "id": 9,
@@ -60,6 +65,11 @@
    "tr": [
     "Sinastri (İlişki Uyumu) Analizi Raporu",
     "İki doğum haritasının gerçek gezegen konumlarıyla (Placidus + Swiss Ephemeris) karşılaştırıldığı, 18+ sayfalık kişiye özel ilişki uyumu (sinastri) raporu. Duygusal, fiziksel ve zihinsel uyum; Davison ve Kompozit harita; 12 ay tarihli öngörü.",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Synastry (Relationship Compatibility) Report",
+    "An 18+ page personalized relationship compatibility (synastry) report comparing two birth charts with real planetary positions (Placidus + Swiss Ephemeris). Emotional, physical and mental compatibility; Davison and composite charts; a dated 12-month forecast.",
     "Astro Yuvam"
    ]
   },
@@ -123,940 +133,1064 @@
   {
    "id": 19,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 20,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 20,
+   "tur": "html",
+   "tr": "Sinastri &middot; İlişki Uyumu &middot; PDF Rapor",
+   "hazir": "Synastry &middot; Relationship Compatibility &middot; PDF Report"
+  },
+  {
    "id": 21,
    "tur": "html",
-   "tr": "Sinastri &middot; İlişki Uyumu &middot; PDF Rapor"
+   "tr": "İkinizin haritası <em>birbirine ne söylüyor?</em>",
+   "hazir": "What are your two charts <em>saying to each other?</em>"
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "İkinizin haritası <em>birbirine ne söylüyor?</em>"
+   "tr": "İki doğum haritasını, doğduğunuz andaki <b style=\"color:var(--dh-ink)\">gerçek gezegen konumlarıyla</b> yan yana getiriyoruz. Aranızdaki çekimi, çatışmayı, duygusal uyumu ve önünüzdeki dönemi; her birini kendi başlığı altında, açık ve dürüst biçimde okur.",
+   "hazir": "We set your two birth charts side by side, using the <b style=\"color:var(--dh-ink)\">real planetary positions</b> at the moments you were born. The report reads the attraction between you, the friction, your emotional compatibility and the period ahead, each under its own heading, clearly and honestly."
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "İki doğum haritasını, doğduğunuz andaki <b style=\"color:var(--dh-ink)\">gerçek gezegen konumlarıyla</b> yan yana getiriyoruz. Aranızdaki çekimi, çatışmayı, duygusal uyumu ve önünüzdeki dönemi; her birini kendi başlığı altında, açık ve dürüst biçimde okur."
+   "tr": "\n    <span><b>18+</b> sayfa</span>\n    <span><b>12</b> bölüm</span>\n    <span><b>Davison &amp; Kompozit</b> harita</span>\n    <span><b>12 ay</b> tarihli öngörü</span>\n    <span>E-postana <b>PDF</b></span>\n    <span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  ",
+   "hazir": "\n    <span><b>18+</b> pages</span>\n    <span><b>12</b> sections</span>\n    <span><b>Davison &amp; composite</b> charts</span>\n    <span>Dated <b>12-month</b> forecast</span>\n    <span><b>PDF</b> to your inbox</span>\n    <span>📄 <b>3</b>-page sample version</span>\n  "
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "\n    <span><b>18+</b> sayfa</span>\n    <span><b>12</b> bölüm</span>\n    <span><b>Davison &amp; Kompozit</b> harita</span>\n    <span><b>12 ay</b> tarihli öngörü</span>\n    <span>E-postana <b>PDF</b></span>\n    <span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  "
+   "tr": "<b>&#8378;400</b> &middot; tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:sinastri}}</b> &middot; one-time payment"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "<b>&#8378;400</b> &middot; tek seferlik ödeme"
+   "tr": "✦ Raporumuzu Hazırlat",
+   "hazir": "✦ Get Our Report"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "✦ Raporumuzu Hazırlat"
+   "tr": "Gün içinde e-postanda &middot; PDF olarak ömür boyu senin",
+   "hazir": "In your inbox the same day &middot; yours to keep for life as a PDF"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "Gün içinde e-postanda &middot; PDF olarak ömür boyu senin"
+   "tr": "İki harita, tek analiz",
+   "hazir": "Two charts, one reading"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "İki harita, tek analiz"
+   "tr": "Her iki doğum haritanız gerçek verilerle karşılaştırılır",
+   "hazir": "Both of your birth charts are compared using real data"
   },
   {
    "id": 29,
-   "tur": "html",
-   "tr": "Her iki doğum haritanız gerçek verilerle karşılaştırılır"
-  },
-  {
-   "id": 30,
    "tur": "html",
    "tr": "E-postana PDF",
    "hazir": "PDF to your inbox"
   },
   {
-   "id": 31,
+   "id": 30,
    "tur": "html",
    "tr": "Hazır olduğunda e-postana gönderilir",
    "hazir": "Sent to your inbox as soon as it’s ready"
   },
   {
-   "id": 32,
+   "id": 31,
    "tur": "html",
    "tr": "Güvenli ödeme",
    "hazir": "Secure checkout"
   },
   {
-   "id": 33,
+   "id": 32,
    "tur": "html",
-   "tr": "SSL şifreli &middot; kart bilgisi saklanmaz"
+   "tr": "SSL şifreli &middot; kart bilgisi saklanmaz",
+   "hazir": "SSL encrypted &middot; card details never stored"
   },
   {
-   "id": 34,
+   "id": 33,
    "tur": "html",
    "tr": "Ömür boyu erişim",
    "hazir": "Lifetime access"
   },
   {
-   "id": 35,
+   "id": 34,
    "tur": "html",
    "tr": "PDF senin — istediğin zaman tekrar oku",
    "hazir": "The PDF is yours — reread it any time"
   },
   {
+   "id": 35,
+   "tur": "html",
+   "tr": "Tam olarak ne alıyorsunuz?",
+   "hazir": "What Exactly Do You Get?"
+  },
+  {
    "id": 36,
    "tur": "html",
-   "tr": "Tam olarak ne alıyorsunuz?"
+   "tr": "Belirsizlik yok. Raporun içindeki her bölümü satın almadan önce burada görüyorsunuz. İkinizin mizacından haritalarınızın karşılaştırmasına, duygusal uyumdan geleceğe kadar; ilişkinizin her katmanı kendi başlığı altında ele alınıyor.",
+   "hazir": "No guesswork. You can see every section of the report here before you buy. From each of your temperaments to a comparison of your charts, from emotional compatibility to the future, every layer of your relationship gets its own heading."
   },
   {
    "id": 37,
-   "tur": "html",
-   "tr": "Belirsizlik yok. Raporun içindeki her bölümü satın almadan önce burada görüyorsunuz. İkinizin mizacından haritalarınızın karşılaştırmasına, duygusal uyumdan geleceğe kadar; ilişkinizin her katmanı kendi başlığı altında ele alınıyor."
-  },
-  {
-   "id": 38,
    "tur": "html",
    "tr": "sayfa",
    "hazir": "pages"
   },
   {
-   "id": 39,
+   "id": 38,
    "tur": "html",
    "tr": "ana bölüm",
    "hazir": "main sections"
   },
   {
-   "id": 40,
+   "id": 39,
    "tur": "html",
-   "tr": "harita (Sinastri, Davison, Kompozit)"
+   "tr": "harita (Sinastri, Davison, Kompozit)",
+   "hazir": "charts (synastry, Davison, composite)"
   },
   {
-   "id": 41,
+   "id": 40,
    "tur": "html",
    "tr": "12 ay",
    "hazir": "12 months"
   },
   {
-   "id": 42,
+   "id": 41,
    "tur": "html",
-   "tr": "öngörü"
+   "tr": "öngörü",
+   "hazir": "forecast"
   },
   {
-   "id": 43,
+   "id": 42,
    "tur": "html",
    "tr": "I",
    "hazir": "I"
   },
   {
+   "id": 43,
+   "tur": "html",
+   "tr": "Her İkinizin İlişki Mizacı",
+   "hazir": "Each of Your Relationship Temperaments"
+  },
+  {
    "id": 44,
    "tur": "html",
-   "tr": "Her İkinizin İlişki Mizacı"
+   "tr": "Önce ikinizi ayrı ayrı tanıyoruz: ilişkilerde nasıl davrandığınızı, neye ihtiyaç duyduğunuzu belirleyen temel yerleşimler.",
+   "hazir": "First we get to know each of you separately: the key placements that shape how you behave in relationships and what you need."
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Önce ikinizi ayrı ayrı tanıyoruz: ilişkilerde nasıl davrandığınızı, neye ihtiyaç duyduğunuzu belirleyen temel yerleşimler."
+   "tr": "Element ve nitelik dengeniz (her biriniz için ayrı)",
+   "hazir": "Your element and modality balance (separately for each of you)"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "Element ve nitelik dengeniz (her biriniz için ayrı)"
+   "tr": "Yükselen–Güneş–Ay üçlünüz ve ilişkiye yansıması",
+   "hazir": "Your rising sign–Sun–Moon trio and how it shows up in the relationship"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Yükselen–Güneş–Ay üçlünüz ve ilişkiye yansıması"
+   "tr": "Venüs'ünüz: nasıl sever, nasıl sevilmek istersiniz",
+   "hazir": "Your Venus: how you love and how you want to be loved"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Venüs'ünüz: nasıl sever, nasıl sevilmek istersiniz"
+   "tr": "7. eviniz ve aradığınız partner profili",
+   "hazir": "Your 7th house and the partner profile you're looking for"
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "7. eviniz ve aradığınız partner profili"
+   "tr": "Her biriniz için \"olası senaryolar\"",
+   "hazir": "\"Possible scenarios\" for each of you"
   },
   {
    "id": 50,
-   "tur": "html",
-   "tr": "Her biriniz için \"olası senaryolar\""
-  },
-  {
-   "id": 51,
    "tur": "html",
    "tr": "II",
    "hazir": "II"
   },
   {
+   "id": 51,
+   "tur": "html",
+   "tr": "Haritalarınızın Karşılaştırması",
+   "hazir": "Comparing Your Charts"
+  },
+  {
    "id": 52,
    "tur": "html",
-   "tr": "Haritalarınızın Karşılaştırması"
+   "tr": "İki haritanın gezegen gezegen buluştuğu yer. Nerede benziyor, nerede birbirinizi tamamlıyor, nerede geriliyorsunuz.",
+   "hazir": "Where your two charts meet, planet by planet. Where you're alike, where you complete each other and where you clash."
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "İki haritanın gezegen gezegen buluştuğu yer. Nerede benziyor, nerede birbirinizi tamamlıyor, nerede geriliyorsunuz."
+   "tr": "Güneş–Güneş: temel kimlik uyumunuz",
+   "hazir": "Sun–Sun: your core identity match"
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "Güneş–Güneş: temel kimlik uyumunuz"
+   "tr": "Ay–Ay: duygusal ihtiyaçlarınızın buluşması",
+   "hazir": "Moon–Moon: how your emotional needs meet"
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "Ay–Ay: duygusal ihtiyaçlarınızın buluşması"
+   "tr": "Yükselen–Yükselen: ilk temas ve ortak zemin",
+   "hazir": "Rising–Rising: first contact and common ground"
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "Yükselen–Yükselen: ilk temas ve ortak zemin"
+   "tr": "Venüs–Venüs: sevgi dillerinizin uyumu",
+   "hazir": "Venus–Venus: how your love languages match"
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "Venüs–Venüs: sevgi dillerinizin uyumu"
+   "tr": "Merkür–Merkür: iletişim ve düşünme biçiminiz",
+   "hazir": "Mercury–Mercury: how you communicate and think"
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "Merkür–Merkür: iletişim ve düşünme biçiminiz"
+   "tr": "Mars–Mars: enerji ve tutku uyumu",
+   "hazir": "Mars–Mars: energy and passion compatibility"
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "Mars–Mars: enerji ve tutku uyumu"
+   "tr": "Karşılıklı ev yerleşimleri: birbirinizin hangi alanına dokunuyorsunuz",
+   "hazir": "Mutual house placements: which area of each other's lives you touch"
   },
   {
    "id": 60,
-   "tur": "html",
-   "tr": "Karşılıklı ev yerleşimleri: birbirinizin hangi alanına dokunuyorsunuz"
-  },
-  {
-   "id": 61,
    "tur": "html",
    "tr": "III",
    "hazir": "III"
   },
   {
+   "id": 61,
+   "tur": "html",
+   "tr": "İlişkinin Önemli Temasları",
+   "hazir": "The Key Contacts in Your Relationship"
+  },
+  {
    "id": 62,
    "tur": "html",
-   "tr": "İlişkinin Önemli Temasları"
+   "tr": "Haritalarınız arasındaki en dar açılı, en belirleyici temaslar tek tek okunur — her biri \"şu yaşanabilir / sorun ne olabilir / çözüm ne olabilir\" başlığıyla.",
+   "hazir": "The tightest, most defining contacts between your charts are read one by one, each under the headings \"what could happen / what the problem might be / what the solution might be.\""
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "Haritalarınız arasındaki en dar açılı, en belirleyici temaslar tek tek okunur — her biri \"şu yaşanabilir / sorun ne olabilir / çözüm ne olabilir\" başlığıyla."
+   "tr": "Sizi çeken temel dinamik",
+   "hazir": "The core dynamic that draws you together"
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "Sizi çeken temel dinamik"
+   "tr": "Uzun vadeli bağın zemini",
+   "hazir": "The foundation of a long-term bond"
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "Uzun vadeli bağın zemini"
+   "tr": "İlişkinin duygusal kalbi",
+   "hazir": "The emotional heart of the relationship"
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "İlişkinin duygusal kalbi"
+   "tr": "Zihinsel gerilim ve çekim",
+   "hazir": "Mental tension and attraction"
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "Zihinsel gerilim ve çekim"
+   "tr": "İdealizasyon ve hayal kırıklığı riskleri",
+   "hazir": "Risks of idealization and disappointment"
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "İdealizasyon ve hayal kırıklığı riskleri"
+   "tr": "Karşılıklı şifa ve hassas noktalar",
+   "hazir": "Mutual healing and sensitive spots"
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "Karşılıklı şifa ve hassas noktalar"
+   "tr": "Evlilik ve bağlılık işaretleri",
+   "hazir": "Signs of marriage and commitment"
   },
   {
    "id": 70,
-   "tur": "html",
-   "tr": "Evlilik ve bağlılık işaretleri"
-  },
-  {
-   "id": 71,
    "tur": "html",
    "tr": "IV",
    "hazir": "IV"
   },
   {
+   "id": 71,
+   "tur": "html",
+   "tr": "Kadersel Temaslar",
+   "hazir": "Fated Contacts"
+  },
+  {
    "id": 72,
    "tur": "html",
-   "tr": "Kadersel Temaslar"
+   "tr": "\"Bu insanla tanışmak zorundaydım\" hissini açıklayan derin bağlar. İlişkinizin ruhsal ve dönüştürücü katmanı.",
+   "hazir": "The deep ties behind the feeling \"I was meant to meet this person.\" The spiritual, transformative layer of your relationship."
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "\"Bu insanla tanışmak zorundaydım\" hissini açıklayan derin bağlar. İlişkinizin ruhsal ve dönüştürücü katmanı."
+   "tr": "Kadersel bağ göstergeleri (Ay Düğümü temasları)",
+   "hazir": "Signs of a fated bond (lunar node contacts)"
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "Kadersel bağ göstergeleri (Ay Düğümü temasları)"
+   "tr": "Karşılıklı dönüşüm (Plüton temasları)",
+   "hazir": "Mutual transformation (Pluto contacts)"
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "Karşılıklı dönüşüm (Plüton temasları)"
+   "tr": "Yapı, sorumluluk ve kalıcılık (Satürn)",
+   "hazir": "Structure, responsibility and permanence (Saturn)"
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "Yapı, sorumluluk ve kalıcılık (Satürn)"
+   "tr": "Ortak yaralar ve şifa (Chiron)",
+   "hazir": "Shared wounds and healing (Chiron)"
   },
   {
    "id": 77,
-   "tur": "html",
-   "tr": "Ortak yaralar ve şifa (Chiron)"
-  },
-  {
-   "id": 78,
    "tur": "html",
    "tr": "V",
    "hazir": "V"
   },
   {
+   "id": 78,
+   "tur": "html",
+   "tr": "İlişkinin Ruhu — Davison &amp; Kompozit",
+   "hazir": "The Soul of the Relationship — Davison &amp; Composite"
+  },
+  {
    "id": 79,
    "tur": "html",
-   "tr": "İlişkinin Ruhu — Davison &amp; Kompozit"
+   "tr": "İlişkinin kendisini ayrı bir varlık gibi okuyan iki özel harita. Sanki ilişkinizin kendi doğum haritası varmış gibi.",
+   "hazir": "Two special charts that read the relationship as a being in its own right, as if your relationship had its own birth chart."
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "İlişkinin kendisini ayrı bir varlık gibi okuyan iki özel harita. Sanki ilişkinizin kendi doğum haritası varmış gibi."
+   "tr": "Davison haritası — ilişkinin kendi gökyüzü",
+   "hazir": "Davison chart: the relationship's own sky"
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "Davison haritası — ilişkinin kendi gökyüzü"
+   "tr": "Kompozit harita — ikinizin ortak kimliği",
+   "hazir": "Composite chart: your shared identity"
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "Kompozit harita — ikinizin ortak kimliği"
+   "tr": "İlişkinizin yükseleni, Güneşi ve Ayı",
+   "hazir": "Your relationship's rising sign, Sun and Moon"
   },
   {
    "id": 83,
    "tur": "html",
-   "tr": "İlişkinizin yükseleni, Güneşi ve Ayı"
+   "tr": "İlişkinin karakteri, gölgesi ve armağanları",
+   "hazir": "The relationship's character, shadow and gifts"
   },
   {
    "id": 84,
-   "tur": "html",
-   "tr": "İlişkinin karakteri, gölgesi ve armağanları"
-  },
-  {
-   "id": 85,
    "tur": "html",
    "tr": "VI",
    "hazir": "VI"
   },
   {
+   "id": 85,
+   "tur": "html",
+   "tr": "Üç Boyutta Uyum",
+   "hazir": "Compatibility in Three Dimensions"
+  },
+  {
    "id": 86,
    "tur": "html",
-   "tr": "Üç Boyutta Uyum"
+   "tr": "İlişkinin üç ayrı katmanını, görsel gösterge ve somut örneklerle ayrı ayrı ölçüyoruz.",
+   "hazir": "We measure three separate layers of the relationship, each with a visual indicator and concrete examples."
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "İlişkinin üç ayrı katmanını, görsel gösterge ve somut örneklerle ayrı ayrı ölçüyoruz."
+   "tr": "Duygusal uyum: hangi açılar besliyor, hangileri zorluyor",
+   "hazir": "Emotional compatibility: which aspects nourish you and which ones strain you"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "Duygusal uyum: hangi açılar besliyor, hangileri zorluyor"
+   "tr": "Fiziksel uyum: çekim ve enerji ritmi",
+   "hazir": "Physical compatibility: attraction and energy rhythm"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "Fiziksel uyum: çekim ve enerji ritmi"
+   "tr": "Zihinsel uyum: konuşma, anlaşma, birbirini büyütme",
+   "hazir": "Mental compatibility: talking, understanding and helping each other grow"
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "Zihinsel uyum: konuşma, anlaşma, birbirini büyütme"
+   "tr": "Her boyut için somut \"yaşanabilir / çözüm\" senaryoları",
+   "hazir": "Concrete \"what could happen / solution\" scenarios for each dimension"
   },
   {
    "id": 91,
-   "tur": "html",
-   "tr": "Her boyut için somut \"yaşanabilir / çözüm\" senaryoları"
-  },
-  {
-   "id": 92,
    "tur": "html",
    "tr": "VII",
    "hazir": "VII"
   },
   {
+   "id": 92,
+   "tur": "html",
+   "tr": "Önümüzdeki 12 Ay — Tarihli Öngörüler",
+   "hazir": "The Next 12 Months — Dated Forecasts"
+  },
+  {
    "id": 93,
    "tur": "html",
-   "tr": "Önümüzdeki 12 Ay — Tarihli Öngörüler"
+   "tr": "İlişkiniz yalnızca \"bugün nasılsınız\" demez. Önümüzdeki bir yılı, ilişkinize dokunan gerçek tarih aralıklarıyla dönem dönem yorumluyoruz.",
+   "hazir": "Your relationship isn't only about \"how are you two today.\" We interpret the year ahead period by period, with the real date ranges that touch your relationship."
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "İlişkiniz yalnızca \"bugün nasılsınız\" demez. Önümüzdeki bir yılı, ilişkinize dokunan gerçek tarih aralıklarıyla dönem dönem yorumluyoruz."
+   "tr": "Dönem dönem transit yorumu",
+   "hazir": "Transit readings, period by period"
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "Dönem dönem transit yorumu"
+   "tr": "İlişkiye dokunan gerçek tarih aralıkları",
+   "hazir": "Real date ranges that touch the relationship"
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "İlişkiye dokunan gerçek tarih aralıkları"
+   "tr": "Büyüme kapıları ve fırsat dönemleri",
+   "hazir": "Doors to growth and periods of opportunity"
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "Büyüme kapıları ve fırsat dönemleri"
+   "tr": "Dikkat edilmesi gereken gergin dönemler",
+   "hazir": "Tense periods to watch for"
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "Dikkat edilmesi gereken gergin dönemler"
+   "tr": "Her dönem için \"yaşanabilir / sorun / çözüm\"",
+   "hazir": "\"What could happen / problem / solution\" for each period"
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "Her dönem için \"yaşanabilir / sorun / çözüm\""
+   "tr": "Öngörüler \"olabilir / yaşanabilir\" diliyle, hedge'li",
+   "hazir": "Forecasts in hedged \"might / could happen\" language"
   },
   {
    "id": 100,
-   "tur": "html",
-   "tr": "Öngörüler \"olabilir / yaşanabilir\" diliyle, hedge'li"
-  },
-  {
-   "id": 101,
    "tur": "html",
    "tr": "VIII",
    "hazir": "VIII"
   },
   {
+   "id": 101,
+   "tur": "html",
+   "tr": "Genel Değerlendirme, Altın Tavsiyeler ve Teknik Ek",
+   "hazir": "Overall Assessment, Golden Advice and Technical Appendix"
+  },
+  {
    "id": 102,
    "tur": "html",
-   "tr": "Genel Değerlendirme, Altın Tavsiyeler ve Teknik Ek"
+   "tr": "Raporu bütünleştiren kapanış — ve ilişkinize özel, uygulanabilir bir yol haritası.",
+   "hazir": "A closing section that brings the report together, with a practical roadmap made just for your relationship."
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Raporu bütünleştiren kapanış — ve ilişkinize özel, uygulanabilir bir yol haritası."
+   "tr": "İlişkinizin ana melodisi",
+   "hazir": "The main melody of your relationship"
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "İlişkinizin ana melodisi"
+   "tr": "En büyük hediyeleriniz (güçlü yönler)",
+   "hazir": "Your greatest gifts (strengths)"
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "En büyük hediyeleriniz (güçlü yönler)"
+   "tr": "Gelişim alanlarınız (dikkat edilecekler)",
+   "hazir": "Your areas for growth (things to watch)"
   },
   {
    "id": 106,
    "tur": "html",
-   "tr": "Gelişim alanlarınız (dikkat edilecekler)"
+   "tr": "Size özel altın tavsiyeler ve rehber cümle",
+   "hazir": "Golden advice just for you, and a guiding sentence"
   },
   {
    "id": 107,
-   "tur": "html",
-   "tr": "Size özel altın tavsiyeler ve rehber cümle"
-  },
-  {
-   "id": 108,
    "tur": "html",
    "tr": "Kişisel potansiyel metrikleri (görsel göstergeler)",
    "hazir": "Personal potential metrics (visual indicators)"
   },
   {
+   "id": 108,
+   "tur": "html",
+   "tr": "Teknik ek: her ikinizin konumları, ev çizgileri ve sinastri açı tablosu",
+   "hazir": "Technical appendix: both of your positions, house cusps and synastry aspect table"
+  },
+  {
    "id": 109,
    "tur": "html",
-   "tr": "Teknik ek: her ikinizin konumları, ev çizgileri ve sinastri açı tablosu"
+   "tr": "Her raporun başında, ikinizin haritasını iç içe gösteren <b style=\"color:var(--dh-ink)\">sinastri çarkınız</b> ve ilişkinin ruhunu temsil eden <b style=\"color:var(--dh-ink)\">Davison haritanız</b> da yer alır.",
+   "hazir": "Every report opens with your <b style=\"color:var(--dh-ink)\">synastry wheel</b>, showing your two charts one inside the other, and your <b style=\"color:var(--dh-ink)\">Davison chart</b>, which represents the soul of the relationship."
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "Her raporun başında, ikinizin haritasını iç içe gösteren <b style=\"color:var(--dh-ink)\">sinastri çarkınız</b> ve ilişkinin ruhunu temsil eden <b style=\"color:var(--dh-ink)\">Davison haritanız</b> da yer alır."
+   "tr": "Satın almadan önce görün",
+   "hazir": "See It Before You Buy"
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "Satın almadan önce görün"
+   "tr": "Ne aldığınızı merak etmenize gerek yok. İşte raporun dilinden gerçek bir bölüm — ilişkinin duygusal kalbini anlatan bir açı.",
+   "hazir": "No need to wonder what you're getting. Here's a real section in the report's own voice: an aspect describing the emotional heart of the relationship."
   },
   {
    "id": 112,
-   "tur": "html",
-   "tr": "Ne aldığınızı merak etmenize gerek yok. İşte raporun dilinden gerçek bir bölüm — ilişkinin duygusal kalbini anlatan bir açı."
-  },
-  {
-   "id": 113,
    "tur": "html",
    "tr": "Rapordan bir bölüm",
    "hazir": "An excerpt from the report"
   },
   {
+   "id": 113,
+   "tur": "html",
+   "tr": "İlişkinin Duygusal Kalbi (Ay–Venüs Üçgeni)",
+   "hazir": "The Emotional Heart of the Relationship (Moon–Venus Trine)"
+  },
+  {
    "id": 114,
    "tur": "html",
-   "tr": "İlişkinin Duygusal Kalbi (Ay–Venüs Üçgeni)"
+   "tr": "Bu sinastri açısı, ikinizin arasındaki duygusal uyumun özüdür. Birinin duygusal dünyası (Ay) ile diğerinin sevgi dili (Venüs) birbirini besler. Bu, \"eve gelmiş gibi hissetmek\" enerjisidir; birbirinizin yanında rahat, kabul görmüş ve sevilmiş hissedersiniz. Ancak bu doğal akış bazen \"zaten anlıyoruz birbirimizi\" varsayımını yaratıp gerçek duygusal konuşmaların ertelenmesine yol açabilir…",
+   "hazir": "This synastry aspect is the essence of the emotional harmony between you. One person's emotional world (Moon) and the other's love language (Venus) nourish each other. It's the energy of \"feeling like you've come home\": with each other you feel at ease, accepted and loved. But this natural flow can sometimes create the assumption that \"we already understand each other,\" which can lead to real emotional conversations being put off…"
   },
   {
    "id": 115,
    "tur": "html",
-   "tr": "Bu sinastri açısı, ikinizin arasındaki duygusal uyumun özüdür. Birinin duygusal dünyası (Ay) ile diğerinin sevgi dili (Venüs) birbirini besler. Bu, \"eve gelmiş gibi hissetmek\" enerjisidir; birbirinizin yanında rahat, kabul görmüş ve sevilmiş hissedersiniz. Ancak bu doğal akış bazen \"zaten anlıyoruz birbirimizi\" varsayımını yaratıp gerçek duygusal konuşmaların ertelenmesine yol açabilir…"
+   "tr": "\n      <span class=\"pill\">🔮 Şu olaylar yaşanabilir…</span>\n      <span class=\"pill\">⚠️ Sorun ne olabilir…</span>\n      <span class=\"pill\">🌱 Bu size ne öğretiyor…</span>\n      <span class=\"pill\">✅ Çözüm ne olabilir…</span>\n    ",
+   "hazir": "\n      <span class=\"pill\">🔮 What could happen…</span>\n      <span class=\"pill\">⚠️ What the problem might be…</span>\n      <span class=\"pill\">🌱 What this teaches you…</span>\n      <span class=\"pill\">✅ What the solution might be…</span>\n    "
   },
   {
    "id": 116,
-   "tur": "html",
-   "tr": "\n      <span class=\"pill\">🔮 Şu olaylar yaşanabilir…</span>\n      <span class=\"pill\">⚠️ Sorun ne olabilir…</span>\n      <span class=\"pill\">🌱 Bu size ne öğretiyor…</span>\n      <span class=\"pill\">✅ Çözüm ne olabilir…</span>\n    "
-  },
-  {
-   "id": 117,
    "tur": "html",
    "tr": "📄 3 sayfalık örnek raporu incele",
    "hazir": "📄 See the 3-page sample report"
   },
   {
-   "id": 118,
+   "id": 117,
    "tur": "html",
    "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle",
    "hazir": "A 3-page sample version · taken from a real report, using “Sample Person” details"
   },
   {
-   "id": 119,
+   "id": 118,
    "tur": "html",
    "tr": "Peki bu rapor neye dayanıyor?",
    "hazir": "So what is this report based on?"
   },
   {
-   "id": 120,
+   "id": 119,
    "tur": "html",
-   "tr": "Yorumun güvenilir olması için, önce hesabın doğru olması gerekir. İki haritanız da tahmini ya da hazır kalıplarla değil; doğduğunuz andaki gerçek gökyüzüyle kurulur."
+   "tr": "Yorumun güvenilir olması için, önce hesabın doğru olması gerekir. İki haritanız da tahmini ya da hazır kalıplarla değil; doğduğunuz andaki gerçek gökyüzüyle kurulur.",
+   "hazir": "For a reading to be reliable, the calculation has to be right first. Neither of your charts is built from estimates or ready-made templates; both are built from the real sky at the moment you were born."
   },
   {
-   "id": 121,
+   "id": 120,
    "tur": "html",
    "tr": "Gerçek astronomik veri",
    "hazir": "Real astronomical data"
   },
   {
+   "id": 121,
+   "tur": "html",
+   "tr": "Her iki haritanın gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile yüksek hassasiyetle hesaplanır.",
+   "hazir": "The planetary positions in both charts are calculated with high precision using the <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b>, the standard behind professional astrology software."
+  },
+  {
    "id": 122,
    "tur": "html",
-   "tr": "Her iki haritanın gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile yüksek hassasiyetle hesaplanır."
+   "tr": "İki harita, üç bakış",
+   "hazir": "Two charts, three perspectives"
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "İki harita, üç bakış"
+   "tr": "İlişki, profesyonel astrologların kullandığı üç klasik yöntemle birlikte okunur: <b style=\"color:var(--dh-ink)\">Sinastri</b> (bire bir açı karşılaştırması), <b style=\"color:var(--dh-ink)\">Davison</b> (ilişkinin gerçek orta-nokta haritası) ve <b style=\"color:var(--dh-ink)\">Kompozit</b> (ortak kimlik).",
+   "hazir": "The relationship is read through three classic methods used by professional astrologers: <b style=\"color:var(--dh-ink)\">synastry</b> (a one-to-one comparison of aspects), <b style=\"color:var(--dh-ink)\">Davison</b> (the relationship's true midpoint chart) and <b style=\"color:var(--dh-ink)\">composite</b> (your shared identity)."
   },
   {
    "id": 124,
-   "tur": "html",
-   "tr": "İlişki, profesyonel astrologların kullandığı üç klasik yöntemle birlikte okunur: <b style=\"color:var(--dh-ink)\">Sinastri</b> (bire bir açı karşılaştırması), <b style=\"color:var(--dh-ink)\">Davison</b> (ilişkinin gerçek orta-nokta haritası) ve <b style=\"color:var(--dh-ink)\">Kompozit</b> (ortak kimlik)."
-  },
-  {
-   "id": 125,
    "tur": "html",
    "tr": "En yaygın kullanılan yöntem",
    "hazir": "The most widely used method"
   },
   {
-   "id": 126,
+   "id": 125,
    "tur": "html",
-   "tr": "Haritalar, dünya genelinde astrologların en çok tercih ettiği <b style=\"color:var(--dh-ink)\">Placidus ev sistemi</b> ve tropikal zodyak ile kurulur — en yaygın kabul gören çerçeve."
+   "tr": "Haritalar, dünya genelinde astrologların en çok tercih ettiği <b style=\"color:var(--dh-ink)\">Placidus ev sistemi</b> ve tropikal zodyak ile kurulur — en yaygın kabul gören çerçeve.",
+   "hazir": "The charts are built with the <b style=\"color:var(--dh-ink)\">Placidus house system</b>, the one astrologers around the world use most, and the tropical zodiac: the most widely accepted framework."
   },
   {
-   "id": 127,
+   "id": 126,
    "tur": "html",
    "tr": "Saat dilimi doğru işlenir",
    "hazir": "Time zones handled correctly"
   },
   {
+   "id": 127,
+   "tur": "html",
+   "tr": "Her ikinizin doğum yeri ve tarihine göre tarihsel saat dilimi ve yaz saati farkları ayrı ayrı hesaba katılır; yükselen ve ev konumlarınız bu yüzden isabetli çıkar.",
+   "hazir": "Historical time zones and daylight saving time are taken into account separately for each of you, based on your birthplace and birth date, which is why your rising signs and house positions come out accurate."
+  },
+  {
    "id": 128,
    "tur": "html",
-   "tr": "Her ikinizin doğum yeri ve tarihine göre tarihsel saat dilimi ve yaz saati farkları ayrı ayrı hesaba katılır; yükselen ve ev konumlarınız bu yüzden isabetli çıkar."
+   "tr": "\n    Yorumları, bu gerçek verilere dayanarak ikiniz için hazırlarız. Her rapor hazır bir kalıp değil, sizin gerçek haritalarınızdaki yerleşimlere ve açılara göre baştan yazılır.\n  ",
+   "hazir": "\n    We write the readings for the two of you based on this real data. No report is a ready-made template; each one is written from scratch around the placements and aspects in your actual charts.\n  "
   },
   {
    "id": 129,
-   "tur": "html",
-   "tr": "\n    Yorumları, bu gerçek verilere dayanarak ikiniz için hazırlarız. Her rapor hazır bir kalıp değil, sizin gerçek haritalarınızdaki yerleşimlere ve açılara göre baştan yazılır.\n  "
-  },
-  {
-   "id": 130,
    "tur": "html",
    "tr": "Sadece metin değil — görsel bir bütün",
    "hazir": "Not just text — a visual whole"
   },
   {
+   "id": 130,
+   "tur": "html",
+   "tr": "Raporun içinde, ilişkinizin uyumunu farklı boyutlarda gösteren potansiyel göstergeleri yer alır. (Aşağıdaki değerler örnektir; sizinkiler haritalarınıza göre hesaplanır.)",
+   "hazir": "Inside the report you'll find indicators that show your relationship's compatibility across different dimensions. (The values below are examples; yours are calculated from your charts.)"
+  },
+  {
    "id": 131,
    "tur": "html",
-   "tr": "Raporun içinde, ilişkinizin uyumunu farklı boyutlarda gösteren potansiyel göstergeleri yer alır. (Aşağıdaki değerler örnektir; sizinkiler haritalarınıza göre hesaplanır.)"
+   "tr": "Duygusal Uyum<small>Ay–Venüs &amp; Güneş–Venüs açıları</small>",
+   "hazir": "Emotional Compatibility<small>Moon–Venus &amp; Sun–Venus aspects</small>"
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "Duygusal Uyum<small>Ay–Venüs &amp; Güneş–Venüs açıları</small>"
+   "tr": "Dönüşüm ve Büyüme<small>Plüton &amp; düğüm temasları</small>",
+   "hazir": "Transformation and Growth<small>Pluto &amp; node contacts</small>"
   },
   {
    "id": 133,
    "tur": "html",
-   "tr": "Dönüşüm ve Büyüme<small>Plüton &amp; düğüm temasları</small>"
+   "tr": "Zihinsel Uyum<small>Merkür &amp; Jüpiter açıları</small>",
+   "hazir": "Mental Compatibility<small>Mercury &amp; Jupiter aspects</small>"
   },
   {
    "id": 134,
    "tur": "html",
-   "tr": "Zihinsel Uyum<small>Merkür &amp; Jüpiter açıları</small>"
+   "tr": "Fiziksel Uyum<small>Mars–Mars &amp; Venüs–Mars</small>",
+   "hazir": "Physical Compatibility<small>Mars–Mars &amp; Venus–Mars</small>"
   },
   {
    "id": 135,
    "tur": "html",
-   "tr": "Fiziksel Uyum<small>Mars–Mars &amp; Venüs–Mars</small>"
+   "tr": "Bu oranlar bir ölçüm değil; ilişkinizdeki vurguları görselleştiren sembolik göstergelerdir. Düşük bir oran \"kötü uyum\" değil, \"üzerine bilinçle çalışılacak alan\" demektir.",
+   "hazir": "These percentages aren't a measurement; they're symbolic indicators that visualize where your relationship's emphasis lies. A low percentage doesn't mean \"poor compatibility\"; it means \"an area to work on consciously.\""
   },
   {
    "id": 136,
-   "tur": "html",
-   "tr": "Bu oranlar bir ölçüm değil; ilişkinizdeki vurguları görselleştiren sembolik göstergelerdir. Düşük bir oran \"kötü uyum\" değil, \"üzerine bilinçle çalışılacak alan\" demektir."
-  },
-  {
-   "id": 137,
    "tur": "html",
    "tr": "Geleceğe dair de konuşur",
    "hazir": "It speaks to the future too"
   },
   {
+   "id": 137,
+   "tur": "html",
+   "tr": "İlişkiniz yalnızca \"şu an nasılsınız\" demez; \"önünüzde ne olabilir\" sorusuna da yanıt arar.",
+   "hazir": "Your relationship isn't only about \"how are you two right now\"; it also looks for an answer to \"what might lie ahead of you.\""
+  },
+  {
    "id": 138,
    "tur": "html",
-   "tr": "İlişkiniz yalnızca \"şu an nasılsınız\" demez; \"önünüzde ne olabilir\" sorusuna da yanıt arar."
+   "tr": "Rapor, önümüzdeki 12 ayı dönem dönem, <b style=\"color:var(--dh-ink)\">tarih aralıklarıyla</b> yorumlar. Her dönemde ilişkinize dokunan transitleri \"şu yaşanabilir…\", \"sorun ne olabilir…\" ve \"çözüm ne olabilir…\" başlıklarıyla ele alır.",
+   "hazir": "The report interprets the next 12 months period by period, <b style=\"color:var(--dh-ink)\">with date ranges</b>. For each period, it covers the transits touching your relationship under the headings \"what could happen…,\" \"what the problem might be…\" and \"what the solution might be….\""
   },
   {
    "id": 139,
    "tur": "html",
-   "tr": "Rapor, önümüzdeki 12 ayı dönem dönem, <b style=\"color:var(--dh-ink)\">tarih aralıklarıyla</b> yorumlar. Her dönemde ilişkinize dokunan transitleri \"şu yaşanabilir…\", \"sorun ne olabilir…\" ve \"çözüm ne olabilir…\" başlıklarıyla ele alır."
+   "tr": "\"Bu dönemde büyüme fırsatları hazır olmadığınız bir anda kapıya gelebilir; birlikte attığınız her adımı konuşarak atmak, aceleci kararlardan kaçınmak bu dönemin ana teması olabilir…\"",
+   "hazir": "\"During this period, opportunities for growth may knock at a moment when you don't feel ready. Talking through every step you take together and avoiding hasty decisions could be the main theme of this period…\""
   },
   {
    "id": 140,
    "tur": "html",
-   "tr": "\"Bu dönemde büyüme fırsatları hazır olmadığınız bir anda kapıya gelebilir; birlikte attığınız her adımı konuşarak atmak, aceleci kararlardan kaçınmak bu dönemin ana teması olabilir…\""
+   "tr": "Öngörülerimizi her zaman gerekçesiyle ve <b style=\"color:var(--dh-ink)\">\"olabilir / yaşanabilir / denk gelebilir\"</b> diliyle veririz — çünkü haritalarınız bir eğilim gösterir, kesin bir kader dayatmaz. İlişki kararları her zaman sizindir.",
+   "hazir": "We always explain the reasoning behind our forecasts and phrase them as <b style=\"color:var(--dh-ink)\">\"might / could happen / may coincide\"</b>, because your charts show tendencies; they don't impose a fixed fate. Relationship decisions are always yours."
   },
   {
    "id": 141,
-   "tur": "html",
-   "tr": "Öngörülerimizi her zaman gerekçesiyle ve <b style=\"color:var(--dh-ink)\">\"olabilir / yaşanabilir / denk gelebilir\"</b> diliyle veririz — çünkü haritalarınız bir eğilim gösterir, kesin bir kader dayatmaz. İlişki kararları her zaman sizindir."
-  },
-  {
-   "id": 142,
    "tur": "html",
    "tr": "Kimler için?",
    "hazir": "Who is it for?"
   },
   {
+   "id": 142,
+   "tur": "html",
+   "tr": "İlişkisini derinleştirmek isteyen",
+   "hazir": "Couples who want to go deeper"
+  },
+  {
    "id": 143,
    "tur": "html",
-   "tr": "İlişkisini derinleştirmek isteyen"
+   "tr": "Neden bazı konularda anlaşıp bazılarında çatıştığınızı merak eden çiftler için bir ayna.",
+   "hazir": "A mirror for couples who wonder why they agree on some things and clash on others."
   },
   {
    "id": 144,
    "tur": "html",
-   "tr": "Neden bazı konularda anlaşıp bazılarında çatıştığınızı merak eden çiftler için bir ayna."
+   "tr": "Evlilik yolundaki çiftler",
+   "hazir": "Couples heading toward marriage"
   },
   {
    "id": 145,
    "tur": "html",
-   "tr": "Evlilik yolundaki çiftler"
+   "tr": "Ciddi bir adım öncesi, uyumunuzu ve büyüme alanlarınızı net görmek isteyenlere.",
+   "hazir": "For those who want a clear view of their compatibility and growth areas before a big step."
   },
   {
    "id": 146,
    "tur": "html",
-   "tr": "Ciddi bir adım öncesi, uyumunuzu ve büyüme alanlarınızı net görmek isteyenlere."
+   "tr": "Yeni tanışanlar",
+   "hazir": "People who've just met"
   },
   {
    "id": 147,
    "tur": "html",
-   "tr": "Yeni tanışanlar"
+   "tr": "Bu bağın potansiyelini, en başından dürüst bir aynada görmek isteyenlere.",
+   "hazir": "For those who want to see the potential of this bond in an honest mirror, right from the start."
   },
   {
    "id": 148,
-   "tur": "html",
-   "tr": "Bu bağın potansiyelini, en başından dürüst bir aynada görmek isteyenlere."
-  },
-  {
-   "id": 149,
    "tur": "html",
    "tr": "Nasıl çalışır?",
    "hazir": "How does it work?"
   },
   {
+   "id": 149,
+   "tur": "html",
+   "tr": "Üç adımda raporunuz e-postanızda.",
+   "hazir": "Your report in your inbox in three steps."
+  },
+  {
    "id": 150,
    "tur": "html",
-   "tr": "Üç adımda raporunuz e-postanızda."
+   "tr": "İkinizin bilgisini girin",
+   "hazir": "Enter both of your details"
   },
   {
    "id": 151,
    "tur": "html",
-   "tr": "İkinizin bilgisini girin"
+   "tr": "Her ikinizin doğum tarihi, saati ve yeri ile ilişki durumunuz — birkaç dakika sürer.",
+   "hazir": "Birth date, time and place for each of you, plus your relationship status. It takes a few minutes."
   },
   {
    "id": 152,
    "tur": "html",
-   "tr": "Her ikinizin doğum tarihi, saati ve yeri ile ilişki durumunuz — birkaç dakika sürer."
+   "tr": "Güvenle ödeyin",
+   "hazir": "Pay securely"
   },
   {
    "id": 153,
    "tur": "html",
-   "tr": "Güvenle ödeyin"
+   "tr": "Güvenli ödeme altyapısıyla kartınızdan ödemenizi tamamlayın. Kart bilginiz saklanmaz.",
+   "hazir": "Complete your card payment through our secure checkout. Your card details are never stored."
   },
   {
    "id": 154,
    "tur": "html",
-   "tr": "Güvenli ödeme altyapısıyla kartınızdan ödemenizi tamamlayın. Kart bilginiz saklanmaz."
+   "tr": "Hazır olunca e-postanızda",
+   "hazir": "In your inbox when it's ready"
   },
   {
    "id": 155,
    "tur": "html",
-   "tr": "Hazır olunca e-postanızda"
+   "tr": "Raporunuz size özel hazırlanır; hazır olduğunda PDF olarak e-postanıza gönderilir. Ömür boyu sizin.",
+   "hazir": "Your report is prepared just for you, and when it's ready it's emailed to you as a PDF. Yours for life."
   },
   {
    "id": 156,
    "tur": "html",
-   "tr": "Raporunuz size özel hazırlanır; hazır olduğunda PDF olarak e-postanıza gönderilir. Ömür boyu sizin."
+   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=sinastri\">✦ Raporumuzu Hazırlat — &#8378;400</a>\n  ",
+   "hazir": "\n    <a class=\"dh-btn\" href=\"order.html?type=sinastri\">✦ Get Our Report — {{PRICE:sinastri}}</a>\n  "
   },
   {
    "id": 157,
-   "tur": "html",
-   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=sinastri\">✦ Raporumuzu Hazırlat — &#8378;400</a>\n  "
-  },
-  {
-   "id": 158,
    "tur": "html",
    "tr": "Sıkça sorulan sorular",
    "hazir": "Frequently asked questions"
   },
   {
-   "id": 159,
+   "id": 158,
    "tur": "html",
-   "tr": "Aklınıza takılanların cevabı burada."
+   "tr": "Aklınıza takılanların cevabı burada.",
+   "hazir": "Answers to the questions on your mind."
   },
   {
-   "id": 160,
+   "id": 159,
    "tur": "html",
    "tr": "Satın almadan önce örnek rapor görebilir miyim?",
    "hazir": "Can I see a sample report before I buy?"
   },
   {
-   "id": 161,
+   "id": 160,
    "tur": "html",
    "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır.",
    "hazir": "Yes. Use the “See the 3-page sample report” button on this page to open a 3-page sample version taken from a real report, using “Sample Person” details. The sample shows you 3 pages of the report; yours is fully personalized and prepared at full length."
   },
   {
+   "id": 161,
+   "tur": "html",
+   "tr": "Partnerimin doğum saatini bilmiyorum, yine de alabilir miyim?",
+   "hazir": "I don't know my partner's birth time. Can I still order it?"
+  },
+  {
    "id": 162,
    "tur": "html",
-   "tr": "Partnerimin doğum saatini bilmiyorum, yine de alabilir miyim?"
+   "tr": "Alabilirsiniz. Saati bilinmeyen kişide yalnızca yükselen ve ev konumları sınırlı yorumlanır; ancak gezegen açıları ve uyum analizi yine hesaplanır. İkinizin de doğum saatini bilmek, raporu belirgin şekilde daha isabetli kılar.",
+   "hazir": "Yes. For the person whose birth time is unknown, only the rising sign and house positions are interpreted in a limited way; the planetary aspects and the compatibility analysis are still calculated. Knowing both of your birth times makes the report noticeably more accurate."
   },
   {
    "id": 163,
    "tur": "html",
-   "tr": "Alabilirsiniz. Saati bilinmeyen kişide yalnızca yükselen ve ev konumları sınırlı yorumlanır; ancak gezegen açıları ve uyum analizi yine hesaplanır. İkinizin de doğum saatini bilmek, raporu belirgin şekilde daha isabetli kılar."
+   "tr": "Rapor gerçekten iki kişiye özel mi?",
+   "hazir": "Is the report really personal to the two of us?"
   },
   {
    "id": 164,
    "tur": "html",
-   "tr": "Rapor gerçekten iki kişiye özel mi?"
+   "tr": "Evet. İki ayrı doğum haritası gerçek gezegen konumlarına göre kurulup birbiriyle karşılaştırılır. Hazır bir metin değil; sizin haritalarınızdaki yerleşimlere, açılara ve karşılıklı ev yerleşimlerine göre baştan yazılır.",
+   "hazir": "Yes. Two separate birth charts are built from real planetary positions and compared with each other. It isn't a ready-made text; it's written from scratch around the placements, aspects and mutual house placements in your charts."
   },
   {
    "id": 165,
    "tur": "html",
-   "tr": "Evet. İki ayrı doğum haritası gerçek gezegen konumlarına göre kurulup birbiriyle karşılaştırılır. Hazır bir metin değil; sizin haritalarınızdaki yerleşimlere, açılara ve karşılıklı ev yerleşimlerine göre baştan yazılır."
+   "tr": "İlişkimiz iyi gidiyor, yine de işime yarar mı?",
+   "hazir": "Our relationship is going well. Will it still be useful?"
   },
   {
    "id": 166,
    "tur": "html",
-   "tr": "İlişkimiz iyi gidiyor, yine de işime yarar mı?"
+   "tr": "Sinastri yalnızca \"uyumlu musunuz\" demez; güçlü yönlerinizi ve büyüme alanlarınızı birlikte gösterir. İyi giden ilişkiler de bu farkındalıkla derinleşir — neyin işe yaradığını bilmek, onu korumayı kolaylaştırır.",
+   "hazir": "Synastry doesn't just ask \"are you compatible?\"; it shows your strengths and your growth areas together. Relationships that are going well deepen with this awareness too: knowing what works makes it easier to protect."
   },
   {
    "id": 167,
    "tur": "html",
-   "tr": "Sinastri yalnızca \"uyumlu musunuz\" demez; güçlü yönlerinizi ve büyüme alanlarınızı birlikte gösterir. İyi giden ilişkiler de bu farkındalıkla derinleşir — neyin işe yaradığını bilmek, onu korumayı kolaylaştırır."
+   "tr": "Hangi ilişki türleri için uygun?",
+   "hazir": "What kinds of relationships is it for?"
   },
   {
    "id": 168,
    "tur": "html",
-   "tr": "Hangi ilişki türleri için uygun?"
+   "tr": "Yeni tanışan, flört eden, nişanlı ya da evli çiftler için. Sipariş formunda ilişki durumunuzu sorarız ve rapor tam olarak ona göre — bulunduğunuz aşamaya uygun bir dille — yazılır.",
+   "hazir": "Couples who have just met, are dating, are engaged or are married. The order form asks about your relationship status, and the report is written exactly for it, in language that suits the stage you're at."
   },
   {
    "id": 169,
    "tur": "html",
-   "tr": "Yeni tanışan, flört eden, nişanlı ya da evli çiftler için. Sipariş formunda ilişki durumunuzu sorarız ve rapor tam olarak ona göre — bulunduğunuz aşamaya uygun bir dille — yazılır."
+   "tr": "Raporumuz ne kadar sürede gelir?",
+   "hazir": "How soon will our report arrive?"
   },
   {
    "id": 170,
    "tur": "html",
-   "tr": "Raporumuz ne kadar sürede gelir?"
+   "tr": "Ödemeniz onaylandıktan sonra raporunuz size özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postanıza gönderilir. Gelen kutunuzda göremezseniz spam / gereksiz klasörünü kontrol etmeyi unutmayın.",
+   "hazir": "Once your payment is confirmed, your report is prepared just for you and emailed to you as a PDF when it's ready. If you don't see it in your inbox, don't forget to check your spam or junk folder."
   },
   {
    "id": 171,
-   "tur": "html",
-   "tr": "Ödemeniz onaylandıktan sonra raporunuz size özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postanıza gönderilir. Gelen kutunuzda göremezseniz spam / gereksiz klasörünü kontrol etmeyi unutmayın."
-  },
-  {
-   "id": 172,
    "tur": "html",
    "tr": "Rapor hangi formatta ve ne kadar uzunlukta geliyor?",
    "hazir": "What format is the report, and how long is it?"
   },
   {
-   "id": 173,
+   "id": 172,
    "tur": "html",
-   "tr": "Rapor, e-postanıza PDF olarak gelir ve 18+ sayfadır (haritalarınızın yoğunluğuna göre biraz daha uzun olabilir). İçinde sinastri çarkınız, Davison haritanız ve tam teknik ek de yer alır. Ömür boyu saklayabilirsiniz."
+   "tr": "Rapor, e-postanıza PDF olarak gelir ve 18+ sayfadır (haritalarınızın yoğunluğuna göre biraz daha uzun olabilir). İçinde sinastri çarkınız, Davison haritanız ve tam teknik ek de yer alır. Ömür boyu saklayabilirsiniz.",
+   "hazir": "The report is delivered to your inbox as a PDF and runs to 18+ pages (it may be a little longer depending on how much is going on in your charts). It also includes your synastry wheel, your Davison chart and a full technical appendix. You can keep it for life."
   },
   {
-   "id": 174,
+   "id": 173,
    "tur": "html",
    "tr": "İade veya iptal mümkün mü?",
    "hazir": "Can I get a refund or cancel?"
   },
   {
-   "id": 175,
+   "id": 174,
    "tur": "html",
-   "tr": "Raporlar size özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporunuz üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>."
+   "tr": "Raporlar size özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporunuz üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>.",
+   "hazir": "Reports are personalized digital products created on demand, so they can't be refunded once they've been produced. But if a technical error means your report isn't produced or doesn't reach you, we'll produce it again or refund you. Details are in our <a href=\"mesafeli-satis.html\">Distance Sales Agreement</a>."
   },
   {
-   "id": 176,
+   "id": 175,
    "tur": "attr",
    "tr": "Konuyu yakından tanı",
    "ad": "aria-label",
    "hazir": "Get to know the topic"
   },
   {
-   "id": 177,
+   "id": 176,
    "tur": "html",
    "tr": "Konuyu yakından tanı",
    "hazir": "Get to know the topic"
   },
   {
-   "id": 178,
+   "id": 177,
    "tur": "html",
    "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır.",
    "hazir": "Before you get your report, or while you read it, these guides and free tools explain the basics in plain language."
   },
   {
-   "id": 179,
+   "id": 178,
    "tur": "html",
-   "tr": "<a href=\"/sinastri-nedir.html\">Sinastri nedir?</a><a href=\"/venus-mars-burcu.html\">Venüs ve Mars burcu</a><a href=\"/haritada-evlilik-gostergeleri.html\">Evlilik göstergeleri hesaplama</a><a href=\"/uyum-testi.html\">Burç uyum testi</a>"
+   "tr": "<a href=\"/sinastri-nedir.html\">Sinastri nedir?</a><a href=\"/venus-mars-burcu.html\">Venüs ve Mars burcu</a><a href=\"/haritada-evlilik-gostergeleri.html\">Evlilik göstergeleri hesaplama</a><a href=\"/uyum-testi.html\">Burç uyum testi</a>",
+   "hazir": "<a href=\"/sinastri-nedir.html\">What is synastry?</a><a href=\"/venus-mars-burcu.html\">Venus and Mars signs</a><a href=\"/haritada-evlilik-gostergeleri.html\">Marriage indicators calculator</a><a href=\"/uyum-testi.html\">Zodiac compatibility test</a>"
   },
   {
-   "id": 180,
+   "id": 179,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 181,
+   "id": 180,
    "tur": "html",
    "tr": "Tamamlayıcı raporlar",
    "hazir": "Complementary reports"
   },
   {
-   "id": 182,
+   "id": 181,
    "tur": "html",
    "tr": "Bu raporla birlikte iyi gider",
    "hazir": "Pairs well with this report"
   },
   {
-   "id": 183,
+   "id": 182,
    "tur": "html",
    "tr": "<b>İlişki Haritası — Kompozit ve Davison</b><span>İlişkinin kendi haritası: özü, en güçlü yanı, en büyük sınavı ve önümüzdeki 15 ay.</span><em>14+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Relationship Chart — Composite &amp; Davison</b><span>The relationship’s own chart: its essence, its greatest strength, its biggest test and the next 15 months.</span><em>14+ page PDF · {{PRICE:iliski_haritasi}}</em>"
   },
   {
-   "id": 184,
+   "id": 183,
    "tur": "html",
    "tr": "<b>Aşk Haritası</b><span>Aşk dilin, partner profilin, tanışma ortamları ve önümüzdeki 24 ayın aşk dönemleri.</span><em>11+ sayfa PDF · ₺350</em>",
    "hazir": "<b>Love Chart</b><span>Your love language, your partner profile, where you’re likely to meet, and your love periods over the next 24 months.</span><em>11+ page PDF · {{PRICE:ask}}</em>"
   },
   {
-   "id": 185,
+   "id": 184,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 185,
+   "tur": "html",
+   "tr": "İki kalp arasındaki dili okuyalım",
+   "hazir": "Let's read the language between two hearts"
+  },
+  {
    "id": 186,
    "tur": "html",
-   "tr": "İki kalp arasındaki dili okuyalım"
+   "tr": "İki haritanın buluştuğu yerde, ilişkinizin hem gücü hem de büyüme alanı yazılı. Gel, birlikte okuyalım.",
+   "hazir": "Where two charts meet, both the strength of your relationship and its room to grow are written. Come, let's read it together."
   },
   {
    "id": 187,
    "tur": "html",
-   "tr": "İki haritanın buluştuğu yerde, ilişkinizin hem gücü hem de büyüme alanı yazılı. Gel, birlikte okuyalım."
+   "tr": "<b>&#8378;400</b> &middot; tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:sinastri}}</b> &middot; one-time payment"
   },
   {
    "id": 188,
    "tur": "html",
-   "tr": "<b>&#8378;400</b> &middot; tek seferlik ödeme"
+   "tr": "✦ Raporumuzu Hazırlat",
+   "hazir": "✦ Get Our Report"
   },
   {
    "id": 189,
    "tur": "html",
-   "tr": "✦ Raporumuzu Hazırlat"
+   "tr": "Gün içinde e-postanda &middot; PDF olarak ömür boyu senin",
+   "hazir": "In your inbox the same day &middot; yours to keep for life as a PDF"
   },
   {
    "id": 190,
    "tur": "html",
-   "tr": "Gün içinde e-postanda &middot; PDF olarak ömür boyu senin"
+   "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. İlişki kararlarınız her zaman size aittir.\n  ",
+   "hazir": "\n    Astro Yuvam reports are meant for self-awareness and guidance. They are not definitive predictions and are not a substitute for medical, psychological, legal or financial advice. Your relationship decisions are always your own.\n  "
   },
   {
    "id": 191,
    "tur": "html",
-   "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. İlişki kararlarınız her zaman size aittir.\n  "
+   "tr": "\n  &copy; 2026 Astro Yuvam &mdash; T&uuml;m haklar&#305; sakl&#305;d&#305;r.<br>\n  <a href=\"/hakkimizda.html\">Hakk&#305;m&#305;zda</a> &middot; <a href=\"/fiyatlar.html\">Fiyatlar</a> &middot; <a href=\"/ucretsiz-astroloji-araclari.html\">&Uuml;cretsiz Ara&ccedil;lar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Ayd&#305;nlatma Metni</a> &middot;\n  <a href=\"mesafeli-satis.html\">Mesafeli Sat&#305;&#351; S&ouml;zle&#351;mesi</a>\n",
+   "hazir": "\n  &copy; 2026 Astro Yuvam &mdash; All rights reserved.<br>\n  <a href=\"/hakkimizda.html\">About Us</a> &middot; <a href=\"/fiyatlar.html\">Prices</a> &middot; <a href=\"/ucretsiz-astroloji-araclari.html\">Free Tools</a><br>\n  <a href=\"gizlilik-kvkk.html\">Privacy Policy</a> &middot;\n  <a href=\"mesafeli-satis.html\">Distance Sales Agreement</a>\n"
   },
   {
    "id": 192,
-   "tur": "html",
-   "tr": "\n  &copy; 2026 Astro Yuvam &mdash; T&uuml;m haklar&#305; sakl&#305;d&#305;r.<br>\n  <a href=\"/hakkimizda.html\">Hakk&#305;m&#305;zda</a> &middot; <a href=\"/fiyatlar.html\">Fiyatlar</a> &middot; <a href=\"/ucretsiz-astroloji-araclari.html\">&Uuml;cretsiz Ara&ccedil;lar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Ayd&#305;nlatma Metni</a> &middot;\n  <a href=\"mesafeli-satis.html\">Mesafeli Sat&#305;&#351; S&ouml;zle&#351;mesi</a>\n"
-  },
-  {
-   "id": 193,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 194,
+   "id": 193,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 195,
+   "id": 194,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 196,
+   "id": 195,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

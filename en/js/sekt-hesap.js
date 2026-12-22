@@ -111,7 +111,7 @@
     var dsc = norm(N.asc + 180), yakin = Math.min(Math.abs(norm(gs.lon - N.asc + 180) - 180), Math.abs(norm(gs.lon - dsc + 180) - 180));
     var me = N.p["Merkür"], meSabah = me ? norm(gs.lon - me.lon) < 180 && norm(gs.lon - me.lon) > 0 : null;
     var ad = v.name ? esc(v.name) + ", " : "";
-    var h = '<div class="sk-hukum ' + (gunduz ? "gun" : "gece") + '"><span class="sk-ikon">' + (gunduz ? "☉" : "☽") + VS + '</span><div><div class="sk-hk">' + ad + "haritan</div>" +
+    var h = '<div class="sk-hukum ' + (gunduz ? "gun" : "gece") + '"><span class="sk-ikon">' + (gunduz ? "☉" : "☽") + VS + '</span><div><div class="sk-hk">' + ad + "your chart</div>" +
       '<div class="sk-ht">' + (gunduz ? "Day chart" : "Night chart") + "</div>" +
       '<div class="sk-ha">Sun ' + konum(gs) + " · " + (gunduz ? "above the horizon" : "below the horizon") + "</div></div></div>";
     if (yakin < 5) h += '<div class="ev-uyari">The Sun is very close to the horizon (about ' + Math.max(1, Math.round(yakin)) + '°). If your birth time is off by a few minutes, the result could change; if you\'re not sure of your time, also run the <a href="/en/daylight-saving-time-and-birth-time.html">daylight saving time check</a>.</div>';

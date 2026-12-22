@@ -29,7 +29,7 @@
     K.innerHTML = '<div class="uk-uye"><span><b>✦ This horoscope is a general reading for your Sun sign.</b> Your day-by-day week, based on your own chart, is ready in My Cosmic Panel.</span><a class="uk-btn" href="/en/my-cosmic-panel.html">Go to my panel →</a></div>';
     return;
   }
-  var GUN = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], ET = ["love & fun", "dinlenme", "hedefler", "friends", "home & family", "para", "deep talks"], h = "";
+  var GUN = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], ET = ["love & fun", "rest", "goals", "friends", "home & family", "money", "deep talks"], h = "";
   for (var j = 0; j < 7; j++) { var d = new Date(); d.setDate(d.getDate() + j); h += '<div><b>' + (j ? GUN[d.getDay()] : "TODAY") + ' · ' + d.getDate() + '</b><i>' + ET[(d.getDate() + j) % 7] + '</i><span>Moon in house ' + ((d.getDate() % 12) + 1) + '</span></div>'; }
   K.innerHTML = '<div class="uk-kutu"><div class="uk-on" aria-hidden="true">' + h + '</div><div class="uk-ust"><div class="uk-kart">' +
     '<div class="k">Members only · Free</div><h3>So what does this week look like for your chart?</h3>' +

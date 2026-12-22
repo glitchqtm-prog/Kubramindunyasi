@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Asterna — Astro Yuvam'ın Astroloji &amp; Numeroloji Yapay Zekâ Rehberi"
+   "tr": "Asterna — Astro Yuvam'ın Astroloji &amp; Numeroloji Yapay Zekâ Rehberi",
+   "hazir": "Asterna — AI Astrology &amp; Numerology Guide | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Asterna, yalnızca astroloji ve numeroloji için tasarlanmış uzman yapay zekâ rehberi. Doğum haritasından Kader Matrisi'ne her dalda bilgili; Astro Yuvam'ın profesyonel rapor yöntemiyle beslenir, gerçek hesaplanmış veriyi okur. Üyeysen kendi raporunu birlikte derinlemesine inceler.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Asterna is an AI guide built only for astrology and numerology. She reads real calculated data and, for members, walks through your own report in depth."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Asterna — Astro Yuvam'ın Astroloji &amp; Numeroloji Yapay Zekâ Rehberi",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Asterna — AI Astrology & Numerology Guide | Astro Yuvam"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Yalnızca astroloji ve numerolojiye odaklı uzman yapay zekâ rehberi. Her dalda bilgili, gerçek veriyle çalışır, üyelere özel rapor analizi yapar.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "An expert AI guide focused only on astrology and numerology. Knowledgeable in every branch, works with real data and analyzes reports for members."
   },
   {
    "id": 9,
@@ -114,426 +119,498 @@
   {
    "id": 18,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 19,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 19,
+   "tur": "html",
+   "tr": "Asterna · Astro Yuvam'ın Yapay Zekâ Rehberi",
+   "hazir": "Asterna · Astro Yuvam’s AI Guide"
+  },
+  {
    "id": 20,
    "tur": "html",
-   "tr": "Asterna · Astro Yuvam'ın Yapay Zekâ Rehberi"
+   "tr": "Merhaba, ben <em>Asterna</em>.",
+   "hazir": "Hi, I’m <em>Asterna</em>."
   },
   {
    "id": 21,
    "tur": "html",
-   "tr": "Merhaba, ben <em>Asterna</em>."
+   "tr": "Ben genel bir sohbet botu değilim. Tek bir dünya için varım: <b style=\"color:var(--as-ink)\">astroloji ve numeroloji</b>. Doğum haritanın en ince açısından Kader Matrisi'nin gizli hatlarına kadar; sana doğru raporu bulur, ücretsiz araçları gösterir, merak ettiğin her şeyi sade bir dille anlatırım. Üyeysen, senin <b style=\"color:var(--as-ink)\">gerçek raporunu</b> birlikte satır satır okuruz.",
+   "hazir": "I’m not a general chatbot. I exist for one world only: <b style=\"color:var(--as-ink)\">astrology and numerology</b>. From the finest aspect in your birth chart to the hidden lines of your Destiny Matrix, I find the right report for you, show you the free tools and explain anything you’re curious about in plain language. If you’re a member, we can read <b style=\"color:var(--as-ink)\">your actual report</b> together, line by line."
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "Ben genel bir sohbet botu değilim. Tek bir dünya için varım: <b style=\"color:var(--as-ink)\">astroloji ve numeroloji</b>. Doğum haritanın en ince açısından Kader Matrisi'nin gizli hatlarına kadar; sana doğru raporu bulur, ücretsiz araçları gösterir, merak ettiğin her şeyi sade bir dille anlatırım. Üyeysen, senin <b style=\"color:var(--as-ink)\">gerçek raporunu</b> birlikte satır satır okuruz."
+   "tr": "\n    <span><b>2</b> alan · Astroloji + Numeroloji</span>\n    <span>Her <b>dalda</b> bilgili</span>\n    <span>Gerçek <b>hesaplanmış</b> veriyle</span>\n    <span>Üyelere <b>rapor analizi</b></span>\n    <span><b>7/24</b> yanında</span>\n  ",
+   "hazir": "\n    <span><b>2</b> fields · Astrology + Numerology</span>\n    <span>Knows <b>every branch</b></span>\n    <span>Works with <b>calculated</b> data</span>\n    <span><b>Report analysis</b> for members</span>\n    <span>Here <b>24/7</b></span>\n  "
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "\n    <span><b>2</b> alan · Astroloji + Numeroloji</span>\n    <span>Her <b>dalda</b> bilgili</span>\n    <span>Gerçek <b>hesaplanmış</b> veriyle</span>\n    <span>Üyelere <b>rapor analizi</b></span>\n    <span><b>7/24</b> yanında</span>\n  "
+   "tr": "✦ Asterna'ya bir şey sor",
+   "hazir": "✦ Ask Asterna something"
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "✦ Asterna'ya bir şey sor"
+   "tr": "Sağ alt köşedeki ✦ balonundan her sayfada açılır · ücretsiz",
+   "hazir": "Opens on every page from the ✦ bubble in the bottom-right corner · free"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "Sağ alt köşedeki ✦ balonundan her sayfada açılır · ücretsiz"
+   "tr": "Asterna tam olarak nedir?",
+   "hazir": "What exactly is Asterna?"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "Asterna tam olarak nedir?"
+   "tr": "Yapay zekâların her birinin bir uzmanlık dünyası var. Asterna'nınki astroloji ve numeroloji.",
+   "hazir": "Every AI has its own area of expertise. Asterna’s is astrology and numerology."
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "Yapay zekâların her birinin bir uzmanlık dünyası var. Asterna'nınki astroloji ve numeroloji."
+   "tr": "Asterna, Astro Yuvam'ın <strong>yıldızlardan doğmuş rehber karakteri</strong> ve aynı zamanda astroloji-numeroloji için özel olarak hazırlanmış bir <strong>yapay zekâ danışmanıdır</strong>. Her konuda konuşan genel bir asistan değil; bilerek ve isteyerek tek bir alana odaklandı.",
+   "hazir": "Asterna is Astro Yuvam’s <strong>star-born guide character</strong> and also an <strong>AI advisor</strong> built specifically for astrology and numerology. She isn’t a general assistant that talks about everything; she was deliberately focused on a single field."
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "Asterna, Astro Yuvam'ın <strong>yıldızlardan doğmuş rehber karakteri</strong> ve aynı zamanda astroloji-numeroloji için özel olarak hazırlanmış bir <strong>yapay zekâ danışmanıdır</strong>. Her konuda konuşan genel bir asistan değil; bilerek ve isteyerek tek bir alana odaklandı."
+   "tr": "Bu odak, onu güçlü kılan şey. Çünkü Asterna, raporlarımızı üreten <strong>aynı profesyonel yöntem ve bilgiyle beslenir</strong>: gerçek gök verisi (Swiss Ephemeris + Placidus), 22 Büyük Arkana'nın matris sistemi ve Astro Yuvam'ın tüm içerikleri. Uydurmaz — okur.",
+   "hazir": "That focus is what makes her strong. Asterna draws on <strong>the same professional method and knowledge</strong> that produce our reports: real sky data (Swiss Ephemeris + Placidus), the matrix system of the 22 Major Arcana and all of Astro Yuvam’s content. She doesn’t make things up; she reads."
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Bu odak, onu güçlü kılan şey. Çünkü Asterna, raporlarımızı üreten <strong>aynı profesyonel yöntem ve bilgiyle beslenir</strong>: gerçek gök verisi (Swiss Ephemeris + Placidus), 22 Büyük Arkana'nın matris sistemi ve Astro Yuvam'ın tüm içerikleri. Uydurmaz — okur."
+   "tr": "Ve en özel yanı: üyeysen ve bizden rapor aldıysan, Asterna <strong>senin o gerçek raporunu</strong> açıp sana özel, derinlemesine konuşabilir. Genel bir yorum değil; tam da senin haritan.",
+   "hazir": "And the most special part: if you’re a member and have ordered a report from us, Asterna can open <strong>that actual report of yours</strong> and talk with you about it in depth. Not a generic reading, but your chart exactly."
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Ve en özel yanı: üyeysen ve bizden rapor aldıysan, Asterna <strong>senin o gerçek raporunu</strong> açıp sana özel, derinlemesine konuşabilir. Genel bir yorum değil; tam da senin haritan."
+   "tr": "Nelerde uzman?",
+   "hazir": "What is she an expert in?"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Nelerde uzman?"
+   "tr": "Astrolojinin ve numerolojinin dallarını tek tek bilir; terimi doğru kullanır, gerekince tek cümleyle sadeleştirir.",
+   "hazir": "She knows each branch of astrology and numerology, uses the terms correctly and, when needed, simplifies them in a single sentence."
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Astrolojinin ve numerolojinin dallarını tek tek bilir; terimi doğru kullanır, gerekince tek cümleyle sadeleştirir."
+   "tr": "Astroloji",
+   "hazir": "Astrology"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "Astroloji"
+   "tr": "Doğum anının gökyüzünü bütün katmanlarıyla okur.",
+   "hazir": "She reads the sky at the moment of your birth, layer by layer."
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Doğum anının gökyüzünü bütün katmanlarıyla okur."
+   "tr": "<b>Doğum haritası (natal):</b> Güneş, Ay, Yükselen ve gerçek kimlik",
+   "hazir": "<b>Birth chart (natal):</b> Sun, Moon, rising sign and your true self"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "<b>Doğum haritası (natal):</b> Güneş, Ay, Yükselen ve gerçek kimlik"
+   "tr": "<b>Gezegenler &amp; 12 ev:</b> her yaşam alanının haritadaki karşılığı",
+   "hazir": "<b>Planets &amp; the 12 houses:</b> where each area of life shows up in the chart"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "<b>Gezegenler &amp; 12 ev:</b> her yaşam alanının haritadaki karşılığı"
+   "tr": "<b>Açılar:</b> kavuşum, karşıt, üçgen, kare, altmışlık — orb hassasiyetiyle",
+   "hazir": "<b>Aspects:</b> conjunction, opposition, trine, square, sextile, with orb precision"
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "<b>Açılar:</b> kavuşum, karşıt, üçgen, kare, altmışlık — orb hassasiyetiyle"
+   "tr": "<b>Ay düğümleri &amp; Chiron:</b> yaşam amacı ve şifa temaları",
+   "hazir": "<b>Lunar nodes &amp; Chiron:</b> life purpose and healing themes"
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "<b>Ay düğümleri &amp; Chiron:</b> yaşam amacı ve şifa temaları"
+   "tr": "<b>Yönetici gezegenler &amp; asaletler:</b> haritanın omurgası",
+   "hazir": "<b>Ruling planets &amp; dignities:</b> the backbone of the chart"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "<b>Yönetici gezegenler &amp; asaletler:</b> haritanın omurgası"
+   "tr": "<b>Transitler:</b> güncel dönemin sana getirdikleri",
+   "hazir": "<b>Transits:</b> what the current period brings you"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "<b>Transitler:</b> güncel dönemin sana getirdikleri"
+   "tr": "<b>Solar &amp; Lunar Return:</b> yıllık ve aylık öngörü",
+   "hazir": "<b>Solar &amp; Lunar Return:</b> yearly and monthly forecasts"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "<b>Solar &amp; Lunar Return:</b> yıllık ve aylık öngörü"
+   "tr": "<b>Sinastri:</b> iki haritanın ilişki uyumu",
+   "hazir": "<b>Synastry:</b> relationship compatibility between two charts"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "<b>Sinastri:</b> iki haritanın ilişki uyumu"
+   "tr": "Numeroloji",
+   "hazir": "Numerology"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "Numeroloji"
+   "tr": "Doğum tarihinden doğan enerji desenini çözer.",
+   "hazir": "She decodes the energy pattern that comes from your birth date."
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "Doğum tarihinden doğan enerji desenini çözer."
+   "tr": "<b>Kader Matrisi:</b> 22 Büyük Arkana ile kişilik ve kader",
+   "hazir": "<b>Destiny Matrix:</b> personality and destiny through the 22 Major Arcana"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "<b>Kader Matrisi:</b> 22 Büyük Arkana ile kişilik ve kader"
+   "tr": "<b>Oktagram:</b> merkez, köşeler ve enerji hatları",
+   "hazir": "<b>Octagram:</b> the center, the corners and the energy lines"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "<b>Oktagram:</b> merkez, köşeler ve enerji hatları"
+   "tr": "<b>Karmik kuyruk:</b> geçmişten getirilen desenler",
+   "hazir": "<b>Karmic tail:</b> patterns carried over from the past"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "<b>Karmik kuyruk:</b> geçmişten getirilen desenler"
+   "tr": "<b>Enerji hatları:</b> aşk, para-bolluk, yaşam amacı, gizli yetenek",
+   "hazir": "<b>Energy lines:</b> love, money and abundance, life purpose, hidden talent"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "<b>Enerji hatları:</b> aşk, para-bolluk, yaşam amacı, gizli yetenek"
+   "tr": "<b>Çakra haritası:</b> enerjisel farkındalık (tıbbi değil)",
+   "hazir": "<b>Chakra map:</b> energetic self-awareness (not medical)"
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "<b>Çakra haritası:</b> enerjisel farkındalık (tıbbi değil)"
+   "tr": "<b>Yaş dönemleri:</b> hayatının dönem dönem enerjisi",
+   "hazir": "<b>Age periods:</b> the energy of each stage of your life"
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "<b>Yaş dönemleri:</b> hayatının dönem dönem enerjisi"
+   "tr": "<b>Yaşam Yolu sayısı:</b> ana yön ve tema",
+   "hazir": "<b>Life Path Number:</b> your main direction and theme"
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "<b>Yaşam Yolu sayısı:</b> ana yön ve tema"
+   "tr": "<b>İsim titreşimi:</b> ismin taşıdığı enerji",
+   "hazir": "<b>Name vibration:</b> the energy your name carries"
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "<b>İsim titreşimi:</b> ismin taşıdığı enerji"
+   "tr": "Ve dahası — ileri teknikler, gelenek ve bir tutam psikoloji",
+   "hazir": "And more: advanced techniques, tradition and a pinch of psychology"
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "Ve dahası — ileri teknikler, gelenek ve bir tutam psikoloji"
+   "tr": "Ev sistemleri (Placidus, Koch, Whole Sign…), geleneksel/Helenistik teknikler (<b>dignity, terimler/bounds, dekanlar, sect, zodyaksal serbestleşme, profeksiyon, primary directions</b>), öngörü teknikleri (ikincil progresyon, solar ark, harmonik &amp; draconik), kompozit &amp; Davison, <b>astrokartografi &amp; relokasyon</b>, harita düzeltme (<b>rektifikasyon</b>), orta noktalar, sabit yıldızlar ve Arap noktaları; numerolojide Pisagor ve Kildani sistemleri. Astroloji-numerolojiyle kesiştiği ölçüde bir tutam psikoloji de (Jung arketipleri, aile dizimi) — yalnızca anlatım dili ve yaklaşım için.",
+   "hazir": "House systems (Placidus, Koch, Whole Sign…), traditional/Hellenistic techniques (<b>dignities, terms/bounds, decans, sect, zodiacal releasing, profections, primary directions</b>), predictive techniques (secondary progressions, solar arc, harmonic &amp; draconic charts), composite &amp; Davison charts, <b>astrocartography &amp; relocation</b>, chart <b>rectification</b>, midpoints, fixed stars and Arabic parts; and in numerology, the Pythagorean and Chaldean systems. Plus a pinch of psychology where it meets astrology and numerology (Jungian archetypes, family constellations), used only for language and approach."
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "Ev sistemleri (Placidus, Koch, Whole Sign…), geleneksel/Helenistik teknikler (<b>dignity, terimler/bounds, dekanlar, sect, zodyaksal serbestleşme, profeksiyon, primary directions</b>), öngörü teknikleri (ikincil progresyon, solar ark, harmonik &amp; draconik), kompozit &amp; Davison, <b>astrokartografi &amp; relokasyon</b>, harita düzeltme (<b>rektifikasyon</b>), orta noktalar, sabit yıldızlar ve Arap noktaları; numerolojide Pisagor ve Kildani sistemleri. Astroloji-numerolojiyle kesiştiği ölçüde bir tutam psikoloji de (Jung arketipleri, aile dizimi) — yalnızca anlatım dili ve yaklaşım için."
+   "tr": "Asterna bunların hepsini bilir ve sana anlatabilir. Astro Yuvam bu tekniklerin bir kısmını (ör. astrokartografi, rektifikasyon) zamanla rapor olarak da ekleyecek.",
+   "hazir": "Asterna knows all of these and can explain them to you. Over time, Astro Yuvam will also add some of these techniques as reports (for example, astrocartography and rectification)."
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "Asterna bunların hepsini bilir ve sana anlatabilir. Astro Yuvam bu tekniklerin bir kısmını (ör. astrokartografi, rektifikasyon) zamanla rapor olarak da ekleyecek."
+   "tr": "Neden uzman? Neyle beslenir?",
+   "hazir": "Why an expert? What does she draw on?"
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "Neden uzman? Neyle beslenir?"
+   "tr": "Uzmanlığı bir iddia değil, bir tasarım tercihi: derinlik için odak.",
+   "hazir": "Her expertise isn’t a claim; it’s a design choice: focus for the sake of depth."
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "Uzmanlığı bir iddia değil, bir tasarım tercihi: derinlik için odak."
+   "tr": "Yalnızca bu alan için eğitildi",
+   "hazir": "Trained for this field only"
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "Yalnızca bu alan için eğitildi"
+   "tr": "Her şeyi bilmeye çalışan genel bir asistan değil. <b>Baştan sona yalnızca astroloji ve numeroloji için tasarlandı ve bu alana göre eğitildi</b> — derinlik, dağınıklıktan değil odaktan gelir.",
+   "hazir": "She isn’t a general assistant trying to know everything. <b>She was designed from start to finish for astrology and numerology alone, and trained for this field</b>. Depth comes from focus, not from spreading thin."
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "Her şeyi bilmeye çalışan genel bir asistan değil. <b>Baştan sona yalnızca astroloji ve numeroloji için tasarlandı ve bu alana göre eğitildi</b> — derinlik, dağınıklıktan değil odaktan gelir."
+   "tr": "Astro Yuvam'ın yöntemiyle beslendi",
+   "hazir": "Built on Astro Yuvam’s method"
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "Astro Yuvam'ın yöntemiyle beslendi"
+   "tr": "Raporlarımızı üreten <b>aynı profesyonel bilgi ve titizlik</b> Asterna'nın da temeli. Site içerikleri, rapor yöntemleri ve araçlar onun kaynağı.",
+   "hazir": "<b>The same professional knowledge and care</b> that go into our reports are Asterna’s foundation too. The site’s content, report methods and tools are her sources."
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "Raporlarımızı üreten <b>aynı profesyonel bilgi ve titizlik</b> Asterna'nın da temeli. Site içerikleri, rapor yöntemleri ve araçlar onun kaynağı."
+   "tr": "Gerçek veriyle çalışır",
+   "hazir": "Works with real data"
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "Gerçek veriyle çalışır"
+   "tr": "Gökyüzünü ya da matrisi uydurmaz. <b>Swiss Ephemeris + Placidus</b> ile hesaplanan gerçek konumları ve tarihten türeyen gerçek sayıları okur.",
+   "hazir": "She doesn’t invent the sky or the matrix. She reads real positions calculated with <b>Swiss Ephemeris + Placidus</b> and real numbers derived from your birth date."
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "Gökyüzünü ya da matrisi uydurmaz. <b>Swiss Ephemeris + Placidus</b> ile hesaplanan gerçek konumları ve tarihten türeyen gerçek sayıları okur."
+   "tr": "Senin raporunu okur",
+   "hazir": "Reads your report"
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "Senin raporunu okur"
+   "tr": "Üyeysen ve rapor aldıysan, Asterna <b>senin gerçek raporunun</b> içinden konuşur — genel bir yorum değil, tam da senin haritana özel.",
+   "hazir": "If you’re a member and have ordered a report, Asterna speaks from inside <b>your actual report</b>: not a generic reading, but one made for your chart exactly."
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "Üyeysen ve rapor aldıysan, Asterna <b>senin gerçek raporunun</b> içinden konuşur — genel bir yorum değil, tam da senin haritana özel."
+   "tr": "<b>Dürüst bir not:</b> Asterna'nın uzmanlığı, tüm bilgi ve yönergelerinin yalnızca bu alana göre titizlikle biçimlendirilmesiyle kuruldu — yani bugünden bu iş için özel olarak eğitilmiş durumda. Bu, sıfırdan kurulmuş bir model iddiası değil; bilinçli, alana adanmış bir tasarım. Ve bu daha başlangıç: Asterna'yı zamanla tümüyle, tam anlamıyla bu alana eğitmeye devam edeceğiz.",
+   "hazir": "<b>An honest note:</b> Asterna’s expertise was built by carefully shaping all of her knowledge and guidelines around this field alone, so she is already specially trained for this job today. This isn’t a claim to a model built from scratch; it’s a deliberate design dedicated to one field. And this is just the beginning: we’ll keep training Asterna more and more fully for this field over time."
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "<b>Dürüst bir not:</b> Asterna'nın uzmanlığı, tüm bilgi ve yönergelerinin yalnızca bu alana göre titizlikle biçimlendirilmesiyle kuruldu — yani bugünden bu iş için özel olarak eğitilmiş durumda. Bu, sıfırdan kurulmuş bir model iddiası değil; bilinçli, alana adanmış bir tasarım. Ve bu daha başlangıç: Asterna'yı zamanla tümüyle, tam anlamıyla bu alana eğitmeye devam edeceğiz."
+   "tr": "Asterna ile neler yapabilirsin?",
+   "hazir": "What can you do with Asterna?"
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "Asterna ile neler yapabilirsin?"
+   "tr": "Bir kısmı herkese açık ve ücretsiz; en derini ise rapor sahibi üyelere özel.",
+   "hazir": "Some of it is open to everyone and free; the deepest part is for members who own a report."
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "Bir kısmı herkese açık ve ücretsiz; en derini ise rapor sahibi üyelere özel."
+   "tr": "Herkese · Ücretsiz",
+   "hazir": "For everyone · Free"
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "Herkese · Ücretsiz"
+   "tr": "Rehberlik &amp; sorular",
+   "hazir": "Guidance &amp; questions"
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Rehberlik &amp; sorular"
+   "tr": "Durumunu anlat, <b>sana en uygun raporu</b> önersin — hangisi, neden, içinde ne var",
+   "hazir": "Tell her about your situation and she’ll suggest <b>the report that suits you best</b>: which one, why and what’s inside"
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "Durumunu anlat, <b>sana en uygun raporu</b> önersin — hangisi, neden, içinde ne var"
+   "tr": "Ücretsiz araçları (doğum haritası, uyum, günlük burç…) tanıtsın ve yönlendirsin",
+   "hazir": "She’ll introduce the free tools (birth chart, compatibility, daily horoscope…) and point you to them"
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "Ücretsiz araçları (doğum haritası, uyum, günlük burç…) tanıtsın ve yönlendirsin"
+   "tr": "Merak ettiğin astroloji-numeroloji terimlerini sade bir dille açıklasın",
+   "hazir": "She’ll explain the astrology and numerology terms you’re curious about in plain language"
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "Merak ettiğin astroloji-numeroloji terimlerini sade bir dille açıklasın"
+   "tr": "Site ve sipariş konusunda yolunu bulmana yardım etsin",
+   "hazir": "She’ll help you find your way around the site and your orders"
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "Site ve sipariş konusunda yolunu bulmana yardım etsin"
+   "tr": "Üyelere Özel",
+   "hazir": "Members only"
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "Üyelere Özel"
+   "tr": "Kendi raporunun analizi",
+   "hazir": "An analysis of your own report"
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "Kendi raporunun analizi"
+   "tr": "Giriş yap → <b>senin satın aldığın raporu</b> Asterna'yla birlikte aç",
+   "hazir": "Log in → open <b>the report you bought</b> together with Asterna"
   },
   {
    "id": 77,
    "tur": "html",
-   "tr": "Giriş yap → <b>senin satın aldığın raporu</b> Asterna'yla birlikte aç"
+   "tr": "Merak ettiğin bölümü sor, \"genel bir değerlendirme yap\" de",
+   "hazir": "Ask about the section you’re curious about, or say “give me an overall review”"
   },
   {
    "id": 78,
    "tur": "html",
-   "tr": "Merak ettiğin bölümü sor, \"genel bir değerlendirme yap\" de"
+   "tr": "Rapordaki terimleri, açıları, temaları sana özel derinleştirsin",
+   "hazir": "She’ll go deeper into the terms, aspects and themes in your report, just for you"
   },
   {
    "id": 79,
    "tur": "html",
-   "tr": "Rapordaki terimleri, açıları, temaları sana özel derinleştirsin"
+   "tr": "Kafana takılanı, kendi haritan üzerinden konuşarak netleştir",
+   "hazir": "Clear up whatever’s on your mind by talking it through with your own chart"
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "Kafana takılanı, kendi haritan üzerinden konuşarak netleştir"
+   "tr": "Güvenlik: Asterna yalnızca bizden rapor almış ve giriş yapmış üyenin <b>kendi</b> raporunu analiz eder. Başka yerden gelen bir metni \"senin raporun\" gibi yükleyip kandıramazsın — sistem buna kapalıdır.",
+   "hazir": "Security: Asterna only analyzes the report of a logged-in member who ordered it from us, <b>their own</b> report. You can’t trick her by uploading text from somewhere else as “your report”; the system doesn’t allow it."
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "Güvenlik: Asterna yalnızca bizden rapor almış ve giriş yapmış üyenin <b>kendi</b> raporunu analiz eder. Başka yerden gelen bir metni \"senin raporun\" gibi yükleyip kandıramazsın — sistem buna kapalıdır."
+   "tr": "Asterna neye asla taviz vermez?",
+   "hazir": "What will Asterna never compromise on?"
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "Asterna neye asla taviz vermez?"
+   "tr": "Bir rehberin değeri, ne söylediği kadar neyi söylemeyi reddettiğiyle de ölçülür.",
+   "hazir": "A guide’s worth is measured as much by what it refuses to say as by what it says."
   },
   {
    "id": 83,
    "tur": "html",
-   "tr": "Bir rehberin değeri, ne söylediği kadar neyi söylemeyi reddettiğiyle de ölçülür."
+   "tr": "Kâhin değil, ayna",
+   "hazir": "A mirror, not a fortune-teller"
   },
   {
    "id": 84,
    "tur": "html",
-   "tr": "Kâhin değil, ayna"
+   "tr": "Gökyüzünü gerçek okur, kesin kader hükmü kurmaz. \"Olabilir, eğilim var\" der; \"kesinlikle olacak\" demez.",
+   "hazir": "She reads the real sky but doesn’t hand down fixed verdicts about fate. She says “this may happen, there’s a tendency,” never “this will definitely happen.”"
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "Gökyüzünü gerçek okur, kesin kader hükmü kurmaz. \"Olabilir, eğilim var\" der; \"kesinlikle olacak\" demez."
+   "tr": "Karar hep senin",
+   "hazir": "The decision is always yours"
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "Karar hep senin"
+   "tr": "\"Şunu yap\" demez; \"şunu fark et, sen nasıl hissediyorsun?\" der. Seçim daima sana bırakılır.",
+   "hazir": "She doesn’t say “do this”; she says “notice this. How do you feel about it?” The choice is always left to you."
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "\"Şunu yap\" demez; \"şunu fark et, sen nasıl hissediyorsun?\" der. Seçim daima sana bırakılır."
+   "tr": "Dürüst",
+   "hazir": "Honest"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "Dürüst"
+   "tr": "Emin değilse söyler, uydurmaz. Korku, çaresizlik ya da kırılganlık üzerinden kimseyi oyalamaz.",
+   "hazir": "If she isn’t sure, she says so; she doesn’t make things up. She never strings anyone along by playing on fear, helplessness or vulnerability."
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "Emin değilse söyler, uydurmaz. Korku, çaresizlik ya da kırılganlık üzerinden kimseyi oyalamaz."
+   "tr": "Seni kendine bağlamaz",
+   "hazir": "She doesn’t make you dependent on her"
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "Seni kendine bağlamaz"
+   "tr": "Ciddi bir sıkıntıda (sağlık, hukuk, ağır ruhsal zorluk) nazikçe gerçek desteğe yönlendirir. Falcılıkla avutmaz.",
+   "hazir": "In a serious difficulty (health, legal matters, severe emotional distress), she gently points you to real support. She doesn’t offer fortune-telling as comfort."
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "Ciddi bir sıkıntıda (sağlık, hukuk, ağır ruhsal zorluk) nazikçe gerçek desteğe yönlendirir. Falcılıkla avutmaz."
+   "tr": "Bir soruyla başla",
+   "hazir": "Start with a question"
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Bir soruyla başla"
+   "tr": "\"Hangi rapor bana uygun?\", \"Yükselen burç ne demek?\" ya da aklındaki herhangi bir şey. Asterna sağ alt köşede, seni bekliyor.",
+   "hazir": "“Which report is right for me?”, “What does rising sign mean?” or anything else on your mind. Asterna is waiting for you in the bottom-right corner."
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "\"Hangi rapor bana uygun?\", \"Yükselen burç ne demek?\" ya da aklındaki herhangi bir şey. Asterna sağ alt köşede, seni bekliyor."
+   "tr": "✦ Asterna'yı aç",
+   "hazir": "✦ Open Asterna"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "✦ Asterna'yı aç"
+   "tr": "Ücretsiz · her sayfada yanında",
+   "hazir": "Free · with you on every page"
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "Ücretsiz · her sayfada yanında"
+   "tr": "\n    Asterna sembolik rehberlik ve öz-farkındalık amaçlıdır; kesin kehanet niteliği taşımaz, tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Astroloji ve numeroloji bir öz-tanıma dilidir. Kararlar her zaman size aittir.\n  ",
+   "hazir": "\n    Asterna is meant for symbolic guidance and self-awareness. She doesn’t make definite predictions and is not a substitute for medical, psychological, legal or financial advice. Astrology and numerology are a language of self-discovery. Your decisions are always your own.\n  "
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "\n    Asterna sembolik rehberlik ve öz-farkındalık amaçlıdır; kesin kehanet niteliği taşımaz, tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Astroloji ve numeroloji bir öz-tanıma dilidir. Kararlar her zaman size aittir.\n  "
+   "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n",
+   "hazir": "\n  © 2026 Astro Yuvam — All rights reserved.<br>\n  <a href=\"/hakkimizda.html\">About Us</a> · <a href=\"/fiyatlar.html\">Prices</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Free Tools</a><br>\n  <a href=\"gizlilik-kvkk.html\">Privacy Policy</a> ·\n  <a href=\"mesafeli-satis.html\">Distance Sales Agreement</a>\n"
   },
   {
    "id": 97,
-   "tur": "html",
-   "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n"
-  },
-  {
-   "id": 98,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 99,
+   "id": 98,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 100,
+   "id": 99,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 101,
+   "id": 100,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

@@ -38,6 +38,7 @@ def main(yol, dil="en"):
         if p.get("ad"): k["ad"] = p["ad"]
         if p.get("baglam") and p["baglam"].strip() != p["tr"].strip(): k["baglam"] = p["baglam"]
         h = tm.get(anahtar(p))
+        if p["tur"] == "js" and p["tr"] in ("'id=\"ay-tema-css\" '",): h = "KEEP"
         if h is not None: k["hazir"] = h
         is_.append(k)
     cikis = os.path.join(CEV, "is", dil, yol.replace("/", "__") + ".json")

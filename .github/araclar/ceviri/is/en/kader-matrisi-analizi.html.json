@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Kader Matrisi Raporu – Doğum Tarihinden 24+ Sayfa Numeroloji Analizi | Astro Yuvam"
+   "tr": "Kader Matrisi Raporu – Doğum Tarihinden 24+ Sayfa Numeroloji Analizi | Astro Yuvam",
+   "hazir": "Destiny Matrix Report: 24+ Page Reading from Your Birth Date | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Doğum tarihinden hesaplanan sekiz köşeli oktagramla, 22 Büyük Arkana'nın diliyle hazırlanan 24+ sayfalık kişiye özel Kader Matrisi raporu. Karakterin, aşk ve para hatların, karmik kuyruğun, çakraların ve 0–80 yaş dönemlerin. Gün içinde e-postanda PDF olarak.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "A 24+ page Destiny Matrix Report from your birth date and the 22 Major Arcana: character, love and money lines, karmic tail, chakras and life stages to age 80."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Kader Matrisi Raporu – Numeroloji Analizi | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Destiny Matrix Report – Numerology Reading | Astro Yuvam"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Doğum tarihinden hesaplanan oktagramla, 22 Büyük Arkana'nın diliyle hazırlanan 24+ sayfalık kişiye özel Kader Matrisi raporu. Karakter, aşk & para hatları, karmik kuyruk, çakralar ve yaş dönemleri.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "A 24+ page personal Destiny Matrix Report built from your birth-date octagram: character, love & money lines, karmic tail, chakras and age periods."
   },
   {
    "id": 9,
@@ -60,6 +65,11 @@
    "tr": [
     "Kişiye Özel Kader Matrisi Raporu",
     "Doğum tarihinden hesaplanan sekiz köşeli oktagramla, 22 Büyük Arkana (Ladini yöntemi) sistemiyle hazırlanan 24+ sayfalık kişiye özel numeroloji raporu. 17 bölüm; karakter portresi, aşk & para hatları, ruhsal-sosyal görev, gizli yetenekler, karmik kuyruk, çakra haritası ve 0–80 yaş dönemleri.",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Personal Destiny Matrix Report",
+    "A 24+ page personal numerology report built on the eight-pointed octagram calculated from your birth date, using the 22 Major Arcana system (Ladini method). 17 sections: character portrait, love & money lines, spiritual and social purpose, hidden talents, karmic tail, chakra map and life periods from age 0 to 80.",
     "Astro Yuvam"
    ]
   },
@@ -123,941 +133,1058 @@
   {
    "id": 19,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 20,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 20,
+   "tur": "html",
+   "tr": "Kader Matrisi · Numeroloji Raporu",
+   "hazir": "Destiny Matrix · Numerology Report"
+  },
+  {
    "id": 21,
    "tur": "html",
-   "tr": "Kader Matrisi · Numeroloji Raporu"
+   "tr": "Doğum tarihin, <em>seni nasıl kodluyor?</em>",
+   "hazir": "How does your birth date <em>code you?</em>"
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "Doğum tarihin, <em>seni nasıl kodluyor?</em>"
+   "tr": "Doğum tarihinden hesaplanan <b style=\"color:var(--dh-ink)\">sekiz köşeli yıldızın — oktagramın —</b> 22 Büyük Arkana'nın diliyle çözülür. Karakterini, aşk ve para hatlarını, karmik kuyruğunu, çakralarını ve <b style=\"color:var(--dh-ink)\">0–80 yaş arası her dönemini</b> tek tek okur. Gökyüzü değil; ruhunun sayıları.",
+   "hazir": "The <b style=\"color:var(--dh-ink)\">eight-pointed star, the octagram,</b> calculated from your birth date is decoded in the language of the 22 Major Arcana. It reads your character, your love and money lines, your karmic tail, your chakras and <b style=\"color:var(--dh-ink)\">every period of your life from age 0 to 80</b>, one by one. Not the sky; the numbers of your soul."
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "Doğum tarihinden hesaplanan <b style=\"color:var(--dh-ink)\">sekiz köşeli yıldızın — oktagramın —</b> 22 Büyük Arkana'nın diliyle çözülür. Karakterini, aşk ve para hatlarını, karmik kuyruğunu, çakralarını ve <b style=\"color:var(--dh-ink)\">0–80 yaş arası her dönemini</b> tek tek okur. Gökyüzü değil; ruhunun sayıları."
+   "tr": "\n    <span><b>24+</b> sayfa</span>\n    <span><b>17</b> ana bölüm</span>\n    <span><b>22</b> Büyük Arkana</span>\n    <span><b>8</b> enerji köşesi</span>\n    <span>E-postana <b>PDF</b></span>\n    <span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  ",
+   "hazir": "\n    <span><b>24+</b> pages</span>\n    <span><b>17</b> main sections</span>\n    <span><b>22</b> Major Arcana</span>\n    <span><b>8</b> energy points</span>\n    <span><b>PDF</b> to your inbox</span>\n    <span>📄 <b>3</b>-page sample version</span>\n  "
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "\n    <span><b>24+</b> sayfa</span>\n    <span><b>17</b> ana bölüm</span>\n    <span><b>22</b> Büyük Arkana</span>\n    <span><b>8</b> enerji köşesi</span>\n    <span>E-postana <b>PDF</b></span>\n    <span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  "
+   "tr": "<b>₺300</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:progresyon}}</b> · one-time payment"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "<b>₺300</b> · tek seferlik ödeme"
+   "tr": "✦ Matrisimi Hazırlat",
+   "hazir": "✦ Get My Matrix"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "✦ Matrisimi Hazırlat"
+   "tr": "Yalnızca doğum tarihi yeterli · Gün içinde e-postanda PDF",
+   "hazir": "Just your birth date · PDF in your inbox when it's ready"
   },
   {
    "id": 27,
-   "tur": "html",
-   "tr": "Yalnızca doğum tarihi yeterli · Gün içinde e-postanda PDF"
-  },
-  {
-   "id": 28,
    "tur": "html",
    "tr": "Tamamen kişiye özel",
    "hazir": "Fully personalized"
   },
   {
+   "id": 28,
+   "tur": "html",
+   "tr": "Doğum tarihinden çıkan matrise göre baştan yazılır",
+   "hazir": "Written from scratch around the matrix drawn from your birth date"
+  },
+  {
    "id": 29,
    "tur": "html",
-   "tr": "Doğum tarihinden çıkan matrise göre baştan yazılır"
+   "tr": "Yalnızca tarih yeterli",
+   "hazir": "Just your birth date"
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Yalnızca tarih yeterli"
+   "tr": "Doğum saati ya da yeri gerekmez",
+   "hazir": "No birth time or place required"
   },
   {
    "id": 31,
-   "tur": "html",
-   "tr": "Doğum saati ya da yeri gerekmez"
-  },
-  {
-   "id": 32,
    "tur": "html",
    "tr": "Güvenli ödeme",
    "hazir": "Secure checkout"
   },
   {
-   "id": 33,
+   "id": 32,
    "tur": "html",
    "tr": "SSL şifreli · kart bilgisi saklanmaz",
    "hazir": "SSL encrypted · card details never stored"
   },
   {
-   "id": 34,
+   "id": 33,
    "tur": "html",
    "tr": "Ömür boyu erişim",
    "hazir": "Lifetime access"
   },
   {
-   "id": 35,
+   "id": 34,
    "tur": "html",
    "tr": "PDF senin — istediğin zaman tekrar oku",
    "hazir": "The PDF is yours — reread it any time"
   },
   {
-   "id": 36,
+   "id": 35,
    "tur": "html",
    "tr": "Tam olarak ne alıyorsun?",
    "hazir": "What exactly do you get?"
   },
   {
-   "id": 37,
+   "id": 36,
    "tur": "html",
-   "tr": "Belirsizlik yok. Raporun içindeki her bölümü ve her başlığı satın almadan önce burada görüyorsun. Oktagramının her köşesinden çakralarına, karmik kuyruğundan 0–80 yaş çizelgene kadar; hayatının her katmanı kendi başlığı altında derinlemesine ele alınıyor."
+   "tr": "Belirsizlik yok. Raporun içindeki her bölümü ve her başlığı satın almadan önce burada görüyorsun. Oktagramının her köşesinden çakralarına, karmik kuyruğundan 0–80 yaş çizelgene kadar; hayatının her katmanı kendi başlığı altında derinlemesine ele alınıyor.",
+   "hazir": "No guesswork. You can see every section and every heading in the report here, before you buy. From each point of your octagram to your chakras, from your karmic tail to your age 0–80 timeline, every layer of your life is covered in depth under its own heading."
   },
   {
-   "id": 38,
+   "id": 37,
    "tur": "html",
    "tr": "sayfa",
    "hazir": "pages"
   },
   {
-   "id": 39,
+   "id": 38,
    "tur": "html",
    "tr": "ana bölüm",
    "hazir": "main sections"
   },
   {
+   "id": 39,
+   "tur": "html",
+   "tr": "Büyük Arkana",
+   "hazir": "Major Arcana"
+  },
+  {
    "id": 40,
    "tur": "html",
-   "tr": "Büyük Arkana"
+   "tr": "çakra tek tek",
+   "hazir": "chakras, one by one"
   },
   {
    "id": 41,
-   "tur": "html",
-   "tr": "çakra tek tek"
-  },
-  {
-   "id": 42,
    "tur": "html",
    "tr": "I",
    "hazir": "I"
   },
   {
+   "id": 42,
+   "tur": "html",
+   "tr": "Oktagramına Bütünsel Bakış",
+   "hazir": "An Overview of Your Octagram"
+  },
+  {
    "id": 43,
    "tur": "html",
-   "tr": "Oktagramına Bütünsel Bakış"
+   "tr": "Sekiz köşeli yıldızının tümüne birden bakış: matrisin genel dokusu, baskın ve eksik enerjilerin ilk okuması.",
+   "hazir": "A look at your whole eight-pointed star at once: the overall texture of your matrix and a first reading of your dominant and missing energies."
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "Sekiz köşeli yıldızının tümüne birden bakış: matrisin genel dokusu, baskın ve eksik enerjilerin ilk okuması."
+   "tr": "Matrisinin genel karakteri ve enerji dokusu",
+   "hazir": "The overall character and energy texture of your matrix"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Matrisinin genel karakteri ve enerji dokusu"
+   "tr": "Merkezin ve dört köşenin ilk okuması",
+   "hazir": "A first reading of your center and four corners"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "Merkezin ve dört köşenin ilk okuması"
+   "tr": "En çok tekrar eden enerjiler — baskın temaların",
+   "hazir": "Your most repeated energies: your dominant themes"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "En çok tekrar eden enerjiler — baskın temaların"
+   "tr": "Hiç belirmeyen eksik enerjiler — örtük derslerin",
+   "hazir": "Missing energies that never appear: your hidden lessons"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Hiç belirmeyen eksik enerjiler — örtük derslerin"
+   "tr": "Diyagonal hatların ilk bakışta ne söylediği",
+   "hazir": "What the diagonal lines say at first glance"
   },
   {
    "id": 49,
-   "tur": "html",
-   "tr": "Diyagonal hatların ilk bakışta ne söylediği"
-  },
-  {
-   "id": 50,
    "tur": "html",
    "tr": "II",
    "hazir": "II"
   },
   {
+   "id": 50,
+   "tur": "html",
+   "tr": "Merkez Enerjin ve Dört Köşen",
+   "hazir": "Your Center Energy and Four Corners"
+  },
+  {
    "id": 51,
    "tur": "html",
-   "tr": "Merkez Enerjin ve Dört Köşen"
+   "tr": "Özünü tanımlayan merkez ve seni dört yönden kuran köşeler — her biri ışık ve gölge yüzü, iç düğümleriyle tek tek.",
+   "hazir": "The center that defines your essence and the corners that shape you from four directions, each with its light side, shadow side and inner nodes."
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "Özünü tanımlayan merkez ve seni dört yönden kuran köşeler — her biri ışık ve gölge yüzü, iç düğümleriyle tek tek."
+   "tr": "Merkez enerjin: varoluşunun çekim merkezi (öz / konfor alanı)",
+   "hazir": "Your center energy: the gravitational center of your existence (essence / comfort zone)"
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "Merkez enerjin: varoluşunun çekim merkezi (öz / konfor alanı)"
+   "tr": "A Köşesi — Kişilik: dışa yansıttığın maske",
+   "hazir": "Point A — Personality: the mask you show the world"
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "A Köşesi — Kişilik: dışa yansıttığın maske"
+   "tr": "B Köşesi — Ruhsal Görev: bu hayattaki misyonun",
+   "hazir": "Point B — Spiritual Purpose: your mission in this life"
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "B Köşesi — Ruhsal Görev: bu hayattaki misyonun"
+   "tr": "C Köşesi — Genetik / Soy: soy hattından gelen kalıplar",
+   "hazir": "Point C — Ancestry / Lineage: patterns passed down your family line"
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "C Köşesi — Genetik / Soy: soy hattından gelen kalıplar"
+   "tr": "D Köşesi — Maddi Görev: para ve pratik hayattaki rolün",
+   "hazir": "Point D — Material Purpose: your role in money and practical life"
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "D Köşesi — Maddi Görev: para ve pratik hayattaki rolün"
+   "tr": "Her köşenin iç düğümleri (yakın köşe · orta · yakın merkez)",
+   "hazir": "Each point's inner nodes (near the corner · middle · near the center)"
   },
   {
    "id": 58,
-   "tur": "html",
-   "tr": "Her köşenin iç düğümleri (yakın köşe · orta · yakın merkez)"
-  },
-  {
-   "id": 59,
    "tur": "html",
    "tr": "III",
    "hazir": "III"
   },
   {
+   "id": 59,
+   "tur": "html",
+   "tr": "Geçiş Enerjilerin — Diyagonaller",
+   "hazir": "Your Transition Energies — The Diagonals"
+  },
+  {
    "id": 60,
    "tur": "html",
-   "tr": "Geçiş Enerjilerin — Diyagonaller"
+   "tr": "Köşeler arası köprüler: bir enerjiden diğerine nasıl geçtiğin, hangi dönüşüm kanallarından aktığın.",
+   "hazir": "The bridges between the corners: how you move from one energy to another and which channels of transformation you flow through."
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "Köşeler arası köprüler: bir enerjiden diğerine nasıl geçtiğin, hangi dönüşüm kanallarından aktığın."
+   "tr": "Kişilikten ruhsal göreve geçiş (AB hattı)",
+   "hazir": "From personality to spiritual purpose (AB line)"
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "Kişilikten ruhsal göreve geçiş (AB hattı)"
+   "tr": "Ruhsal görevden soy enerjisine geçiş (BC hattı)",
+   "hazir": "From spiritual purpose to ancestral energy (BC line)"
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "Ruhsal görevden soy enerjisine geçiş (BC hattı)"
+   "tr": "Soy enerjisinden maddi göreve geçiş (CD hattı)",
+   "hazir": "From ancestral energy to material purpose (CD line)"
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "Soy enerjisinden maddi göreve geçiş (CD hattı)"
+   "tr": "Maddi görevden kişiliğe geçiş (DA hattı)",
+   "hazir": "From material purpose back to personality (DA line)"
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "Maddi görevden kişiliğe geçiş (DA hattı)"
+   "tr": "Her geçişin orta düğümü ve dönüşüm dersi",
+   "hazir": "The middle node of each transition and its lesson of transformation"
   },
   {
    "id": 66,
-   "tur": "html",
-   "tr": "Her geçişin orta düğümü ve dönüşüm dersi"
-  },
-  {
-   "id": 67,
    "tur": "html",
    "tr": "IV",
    "hazir": "IV"
   },
   {
+   "id": 67,
+   "tur": "html",
+   "tr": "Karmik Kuyruğun — Geçmiş Yaşam Kombinasyonu",
+   "hazir": "Your Karmic Tail — The Past-Life Combination"
+  },
+  {
    "id": 68,
    "tur": "html",
-   "tr": "Karmik Kuyruğun — Geçmiş Yaşam Kombinasyonu"
+   "tr": "Ruhunun geçmişten taşıdığı üçlü arkana kodu — hediyesi, tuzağı ve bu hayatta yönelmen gereken yön.",
+   "hazir": "The three-arcana code your soul carries from the past: its gift, its trap and the direction you're meant to turn toward in this life."
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "Ruhunun geçmişten taşıdığı üçlü arkana kodu — hediyesi, tuzağı ve bu hayatta yönelmen gereken yön."
+   "tr": "Karmik üçlünün arkanaları ve ortak teması",
+   "hazir": "The arcana of your karmic triad and their shared theme"
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Karmik üçlünün arkanaları ve ortak teması"
+   "tr": "Geçmişten getirdiğin hediyeler",
+   "hazir": "The gifts you bring from the past"
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "Geçmişten getirdiğin hediyeler"
+   "tr": "En hassas karmik tuzağın",
+   "hazir": "Your most sensitive karmic trap"
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "En hassas karmik tuzağın"
+   "tr": "Dikkat etmen gereken noktalar",
+   "hazir": "Points to watch out for"
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "Dikkat etmen gereken noktalar"
+   "tr": "Bu hayatta yönelmen gereken yön",
+   "hazir": "The direction to turn toward in this life"
   },
   {
    "id": 74,
-   "tur": "html",
-   "tr": "Bu hayatta yönelmen gereken yön"
-  },
-  {
-   "id": 75,
    "tur": "html",
    "tr": "V",
    "hazir": "V"
   },
   {
+   "id": 75,
+   "tur": "html",
+   "tr": "Hayat Hatların — Aşk, Para, Görev ve Gizli Yetenek",
+   "hazir": "Your Life Lines — Love, Money, Purpose and Hidden Talent"
+  },
+  {
    "id": 76,
    "tur": "html",
-   "tr": "Hayat Hatların — Aşk, Para, Görev ve Gizli Yetenek"
+   "tr": "Hayatının dört büyük alanı, her biri kendi üçlü arkana kombinasyonuyla derinlemesine ele alınır: her hattın hediyesi, tuzağı ve yönelmen gereken yön.",
+   "hazir": "The four big areas of your life, each explored in depth through its own three-arcana combination: the gift of each line, its trap and the direction to turn toward."
   },
   {
    "id": 77,
    "tur": "html",
-   "tr": "Hayatının dört büyük alanı, her biri kendi üçlü arkana kombinasyonuyla derinlemesine ele alınır: her hattın hediyesi, tuzağı ve yönelmen gereken yön."
+   "tr": "Aşk & İlişki Hattın — nasıl sevip sevilmek istediğin",
+   "hazir": "Your Love & Relationship Line: how you want to love and be loved"
   },
   {
    "id": 78,
    "tur": "html",
-   "tr": "Aşk & İlişki Hattın — nasıl sevip sevilmek istediğin"
+   "tr": "Para & Bolluk Hattın — bereketin önündeki kilit ve akış",
+   "hazir": "Your Money & Abundance Line: the lock and the flow in front of your prosperity"
   },
   {
    "id": 79,
    "tur": "html",
-   "tr": "Para & Bolluk Hattın — bereketin önündeki kilit ve akış"
+   "tr": "Ruhsal & Sosyal Görev Hattın — bu hayattaki amacın",
+   "hazir": "Your Spiritual & Social Purpose Line: your purpose in this life"
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "Ruhsal & Sosyal Görev Hattın — bu hayattaki amacın"
+   "tr": "Gizli Yeteneklerin — henüz açmadığın potansiyelin",
+   "hazir": "Your Hidden Talents: the potential you haven't unlocked yet"
   },
   {
    "id": 81,
-   "tur": "html",
-   "tr": "Gizli Yeteneklerin — henüz açmadığın potansiyelin"
-  },
-  {
-   "id": 82,
    "tur": "html",
    "tr": "VI",
    "hazir": "VI"
   },
   {
+   "id": 82,
+   "tur": "html",
+   "tr": "Blokajların — Nerede Tıkanıyorsun?",
+   "hazir": "Your Blocks — Where Do You Get Stuck?"
+  },
+  {
    "id": 83,
    "tur": "html",
-   "tr": "Blokajların — Nerede Tıkanıyorsun?"
+   "tr": "Hayatının her alanındaki görünmez tıkanıklıklar, kök sebepleriyle birlikte — ve her biri için somut bir \"açma reçetesi\".",
+   "hazir": "The invisible blockages in every area of your life, with their root causes, and a concrete \"release prescription\" for each one."
   },
   {
    "id": 84,
    "tur": "html",
-   "tr": "Hayatının her alanındaki görünmez tıkanıklıklar, kök sebepleriyle birlikte — ve her biri için somut bir \"açma reçetesi\"."
+   "tr": "Aşk ve ilişki blokajların",
+   "hazir": "Your love and relationship blocks"
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "Aşk ve ilişki blokajların"
+   "tr": "Para, bolluk ve öz-değer blokajların",
+   "hazir": "Your money, abundance and self-worth blocks"
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "Para, bolluk ve öz-değer blokajların"
+   "tr": "Yetenek, kariyer ve ifade blokajların",
+   "hazir": "Your talent, career and self-expression blocks"
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "Yetenek, kariyer ve ifade blokajların"
+   "tr": "Karmik ve soy blokajların (anne & baba soy hattı)",
+   "hazir": "Your karmic and ancestral blocks (mother's and father's lines)"
   },
   {
    "id": 88,
-   "tur": "html",
-   "tr": "Karmik ve soy blokajların (anne & baba soy hattı)"
-  },
-  {
-   "id": 89,
    "tur": "html",
    "tr": "VII",
    "hazir": "VII"
   },
   {
+   "id": 89,
+   "tur": "html",
+   "tr": "Çakra Enerji Haritan — 7 Merkez Tek Tek",
+   "hazir": "Your Chakra Energy Map — All 7 Centers, One by One"
+  },
+  {
    "id": 90,
    "tur": "html",
-   "tr": "Çakra Enerji Haritan — 7 Merkez Tek Tek"
+   "tr": "Yedi enerji merkezinin her biri, üzerine düşen arkanalarla okunur: hangi çakran açık, hangisi tıkalı ve nasıl beslenir. (Enerjisel farkındalık amaçlıdır; tıbbi teşhis değildir.)",
+   "hazir": "Each of the seven energy centers is read through the arcana that fall on it: which of your chakras are open, which are blocked and how to nourish them. (This is for energetic awareness; it is not a medical diagnosis.)"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "Yedi enerji merkezinin her biri, üzerine düşen arkanalarla okunur: hangi çakran açık, hangisi tıkalı ve nasıl beslenir. (Enerjisel farkındalık amaçlıdır; tıbbi teşhis değildir.)"
+   "tr": "Taç Çakra — maneviyat ve anlam",
+   "hazir": "Crown Chakra — spirituality and meaning"
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Taç Çakra — maneviyat ve anlam"
+   "tr": "Üçüncü Göz — sezgi ve vizyon",
+   "hazir": "Third Eye — intuition and vision"
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "Üçüncü Göz — sezgi ve vizyon"
+   "tr": "Boğaz Çakra — ifade ve ses",
+   "hazir": "Throat Chakra — expression and voice"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "Boğaz Çakra — ifade ve ses"
+   "tr": "Kalp Çakra — sevgi ve bağ",
+   "hazir": "Heart Chakra — love and connection"
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "Kalp Çakra — sevgi ve bağ"
+   "tr": "Solar Pleksus — irade ve öz saygı",
+   "hazir": "Solar Plexus — willpower and self-esteem"
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "Solar Pleksus — irade ve öz saygı"
+   "tr": "Sakral Çakra — yaratıcılık ve tutku",
+   "hazir": "Sacral Chakra — creativity and passion"
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "Sakral Çakra — yaratıcılık ve tutku"
+   "tr": "Kök Çakra — güvenlik ve topraklama",
+   "hazir": "Root Chakra — security and grounding"
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "Kök Çakra — güvenlik ve topraklama"
+   "tr": "Her çakra için enerjisel farkındalık önerisi",
+   "hazir": "An energetic awareness suggestion for each chakra"
   },
   {
    "id": 99,
-   "tur": "html",
-   "tr": "Her çakra için enerjisel farkındalık önerisi"
-  },
-  {
-   "id": 100,
    "tur": "html",
    "tr": "VIII",
    "hazir": "VIII"
   },
   {
+   "id": 100,
+   "tur": "html",
+   "tr": "Karakter Portren, Metrikler ve Yaş Çizelgen",
+   "hazir": "Your Character Portrait, Metrics and Age Timeline"
+  },
+  {
    "id": 101,
    "tur": "html",
-   "tr": "Karakter Portren, Metrikler ve Yaş Çizelgen"
+   "tr": "Raporu bütünleştiren kapanış — kim olduğunun özeti, görsel potansiyel göstergelerin ve 0–80 yaş arası her dönemin.",
+   "hazir": "The closing section that ties the report together: a summary of who you are, visual indicators of your potential and every period of your life from age 0 to 80."
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "Raporu bütünleştiren kapanış — kim olduğunun özeti, görsel potansiyel göstergelerin ve 0–80 yaş arası her dönemin."
+   "tr": "Bütüncül karakter portren",
+   "hazir": "Your complete character portrait"
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Bütüncül karakter portren"
+   "tr": "Güçlü yönlerin ve bilinçli çaba isteyen yönlerin",
+   "hazir": "Your strengths and the areas that call for conscious effort"
   },
   {
    "id": 104,
-   "tur": "html",
-   "tr": "Güçlü yönlerin ve bilinçli çaba isteyen yönlerin"
-  },
-  {
-   "id": 105,
    "tur": "html",
    "tr": "Kişisel potansiyel metrikleri (görsel göstergeler)",
    "hazir": "Personal potential metrics (visual indicators)"
   },
   {
+   "id": 105,
+   "tur": "html",
+   "tr": "0–80 yaş çizelgen: her dönem tek tek",
+   "hazir": "Your age 0–80 timeline: every period, one by one"
+  },
+  {
    "id": 106,
    "tur": "html",
-   "tr": "0–80 yaş çizelgen: her dönem tek tek"
+   "tr": "Yakın gelecekte aktifleşecek yaş kapıların",
+   "hazir": "The age gateways that will open in the near future"
   },
   {
    "id": 107,
    "tur": "html",
-   "tr": "Yakın gelecekte aktifleşecek yaş kapıların"
+   "tr": "Dört ana temanın ve sana özel rehber cümlen",
+   "hazir": "Your four main themes and a guiding sentence just for you"
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "Dört ana temanın ve sana özel rehber cümlen"
+   "tr": "Her raporun başında, sana özel çizilmiş <b style=\"color:var(--dh-ink)\">sekiz köşeli oktagramın</b> — yaş halkası, köşe enerjileri ve iç düğümleriyle — görsel olarak da yer alır.",
+   "hazir": "At the start of every report, your <b style=\"color:var(--dh-ink)\">eight-pointed octagram</b>, drawn just for you, appears as a visual too, with its age ring, corner energies and inner nodes."
   },
   {
    "id": 109,
-   "tur": "html",
-   "tr": "Her raporun başında, sana özel çizilmiş <b style=\"color:var(--dh-ink)\">sekiz köşeli oktagramın</b> — yaş halkası, köşe enerjileri ve iç düğümleriyle — görsel olarak da yer alır."
-  },
-  {
-   "id": 110,
    "tur": "html",
    "tr": "Satın almadan önce gör",
    "hazir": "See it before you buy"
   },
   {
-   "id": 111,
+   "id": 110,
    "tur": "html",
-   "tr": "Ne aldığını merak etmene gerek yok. İşte raporun dilinden gerçek bir bölüm — her enerji, sana ne söylediği; ışığı, gölgesi ve ne yapabileceğinle birlikte anlatılıyor."
+   "tr": "Ne aldığını merak etmene gerek yok. İşte raporun dilinden gerçek bir bölüm — her enerji, sana ne söylediği; ışığı, gölgesi ve ne yapabileceğinle birlikte anlatılıyor.",
+   "hazir": "No need to wonder what you're getting. Here's a real section written in the report's own voice: each energy, what it's telling you, its light, its shadow and what you can do with it."
   },
   {
-   "id": 112,
+   "id": 111,
    "tur": "html",
    "tr": "Rapordan bir bölüm",
    "hazir": "An excerpt from the report"
   },
   {
+   "id": 112,
+   "tur": "html",
+   "tr": "Merkez Enerjin — Özün ve Konfor Alanın",
+   "hazir": "Your Center Energy — Your Essence and Comfort Zone"
+  },
+  {
    "id": 113,
    "tur": "html",
-   "tr": "Merkez Enerjin — Özün ve Konfor Alanın"
+   "tr": "Oktagramın tam ortasında, tüm enerji hatlarının kesiştiği noktada seni en derinden tanımlayan sayı oturur: konfor alanının özü, varoluşunun merkez tonu. Bu enerji merkezinde olduğu için, hayatının neredeyse her alanında onun izini görmek mümkün. \"Neden hep aynı ikilemlerde kalıyorum?\" diye kendine kızdığın anlar bir karakter zayıflığı değil; merkezinin sana sürekli \"dur, gerçekten ne istiyorsun?\" diye sormasıdır.",
+   "hazir": "Right in the middle of your octagram, where all the energy lines cross, sits the number that defines you most deeply: the essence of your comfort zone, the central tone of your existence. Because this energy sits at your center, you can see its trace in almost every area of your life. Those moments when you get angry with yourself, asking \"Why do I keep ending up in the same dilemmas?\", aren't a character flaw; they're your center constantly asking you, \"Wait, what do you really want?\""
   },
   {
    "id": 114,
    "tur": "html",
-   "tr": "Oktagramın tam ortasında, tüm enerji hatlarının kesiştiği noktada seni en derinden tanımlayan sayı oturur: konfor alanının özü, varoluşunun merkez tonu. Bu enerji merkezinde olduğu için, hayatının neredeyse her alanında onun izini görmek mümkün. \"Neden hep aynı ikilemlerde kalıyorum?\" diye kendine kızdığın anlar bir karakter zayıflığı değil; merkezinin sana sürekli \"dur, gerçekten ne istiyorsun?\" diye sormasıdır."
+   "tr": "\n      <span class=\"pill\">☀️ Işık yüzü…</span>\n      <span class=\"pill\">🌑 Gölge yüzü…</span>\n      <span class=\"pill\">⚠️ Dikkat etmen gereken…</span>\n      <span class=\"pill\">🧭 Yönelmen gereken yön…</span>\n    ",
+   "hazir": "\n      <span class=\"pill\">☀️ Light side…</span>\n      <span class=\"pill\">🌑 Shadow side…</span>\n      <span class=\"pill\">⚠️ What to watch out for…</span>\n      <span class=\"pill\">🧭 The direction to turn toward…</span>\n    "
   },
   {
    "id": 115,
-   "tur": "html",
-   "tr": "\n      <span class=\"pill\">☀️ Işık yüzü…</span>\n      <span class=\"pill\">🌑 Gölge yüzü…</span>\n      <span class=\"pill\">⚠️ Dikkat etmen gereken…</span>\n      <span class=\"pill\">🧭 Yönelmen gereken yön…</span>\n    "
-  },
-  {
-   "id": 116,
    "tur": "html",
    "tr": "📄 3 sayfalık örnek raporu incele",
    "hazir": "📄 See the 3-page sample report"
   },
   {
-   "id": 117,
+   "id": 116,
    "tur": "html",
    "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle",
    "hazir": "A 3-page sample version · taken from a real report, using “Sample Person” details"
   },
   {
-   "id": 118,
+   "id": 117,
    "tur": "html",
    "tr": "Peki bu rapor neye dayanıyor?",
    "hazir": "So what is this report based on?"
   },
   {
+   "id": 118,
+   "tur": "html",
+   "tr": "Kader Matrisi bir tahmin ya da hazır kalıp değildir. Doğum tarihinin sayıları, sabit kurallarla 22 Büyük Arkana'ya indirgenir ve oktagramın her noktası buradan kurulur.",
+   "hazir": "The Destiny Matrix isn't a guess or a ready-made template. The numbers of your birth date are reduced to the 22 Major Arcana by fixed rules, and every point of the octagram is built from there."
+  },
+  {
    "id": 119,
    "tur": "html",
-   "tr": "Kader Matrisi bir tahmin ya da hazır kalıp değildir. Doğum tarihinin sayıları, sabit kurallarla 22 Büyük Arkana'ya indirgenir ve oktagramın her noktası buradan kurulur."
+   "tr": "Doğum tarihinden hesaplanır",
+   "hazir": "Calculated from your birth date"
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "Doğum tarihinden hesaplanır"
+   "tr": "Gün, ay ve yıl sayıların; oktagramın sekiz köşesini ve iç düğümlerini oluşturacak şekilde toplanıp indirgenir. Tahmin yok — matrisin doğrudan tarihinden çıkar.",
+   "hazir": "The numbers of your day, month and year are added and reduced to form the eight points and inner nodes of the octagram. No guesswork: your matrix comes straight from your date."
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "Gün, ay ve yıl sayıların; oktagramın sekiz köşesini ve iç düğümlerini oluşturacak şekilde toplanıp indirgenir. Tahmin yok — matrisin doğrudan tarihinden çıkar."
+   "tr": "22 Büyük Arkana dili",
+   "hazir": "The language of the 22 Major Arcana"
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "22 Büyük Arkana dili"
+   "tr": "Kader Matrisi gökyüzünü değil, sayıların ve arketiplerin dilini kullanır. Her köşe, hat ve düğüm <b style=\"color:var(--dh-ink)\">22 Büyük Arkana</b>'dan biriyle (Ladini yöntemi) eşleşir.",
+   "hazir": "The Destiny Matrix doesn't use the sky; it uses the language of numbers and archetypes. Every point, line and node is matched with one of the <b style=\"color:var(--dh-ink)\">22 Major Arcana</b> (Ladini method)."
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "Kader Matrisi gökyüzünü değil, sayıların ve arketiplerin dilini kullanır. Her köşe, hat ve düğüm <b style=\"color:var(--dh-ink)\">22 Büyük Arkana</b>'dan biriyle (Ladini yöntemi) eşleşir."
+   "tr": "Sabit ve tutarlı matris",
+   "hazir": "A fixed, consistent matrix"
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "Sabit ve tutarlı matris"
+   "tr": "Köşelerden merkeze inen hatlar ve geçiş düğümleri sabit toplama–indirgeme kurallarıyla bulunur. Aynı doğum tarihi <b style=\"color:var(--dh-ink)\">her zaman aynı matrisi</b> verir; uydurma değil, tekrar üretilebilir.",
+   "hazir": "The lines running from the corners to the center and the transition nodes are found with fixed addition and reduction rules. The same birth date <b style=\"color:var(--dh-ink)\">always gives the same matrix</b>; nothing is made up, and the result can be reproduced."
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "Köşelerden merkeze inen hatlar ve geçiş düğümleri sabit toplama–indirgeme kurallarıyla bulunur. Aynı doğum tarihi <b style=\"color:var(--dh-ink)\">her zaman aynı matrisi</b> verir; uydurma değil, tekrar üretilebilir."
+   "tr": "Dürüst çerçeve",
+   "hazir": "An honest framework"
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "Dürüst çerçeve"
+   "tr": "Kader Matrisi sembolik bir öz-tanıma sistemidir; kesin kehanet değildir. Sana bir eğilim ve iç harita gösterir — kararlar her zaman senindir.",
+   "hazir": "The Destiny Matrix is a symbolic system of self-discovery, not a definitive prophecy. It shows you a tendency and an inner map; the choices are always yours."
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "Kader Matrisi sembolik bir öz-tanıma sistemidir; kesin kehanet değildir. Sana bir eğilim ve iç harita gösterir — kararlar her zaman senindir."
+   "tr": "\n    Yorumları, bu matematiksel matrise dayanarak senin için hazırlarız. Her rapor hazır bir kalıp değil, senin oktagramındaki gerçek arkanalara göre baştan yazılır — ve bunu ileri teknolojiyle, tutarlı bir kalitede yapabiliyoruz.\n  ",
+   "hazir": "\n    We prepare the interpretations for you on the basis of this mathematical matrix. No report is a ready-made template; each one is written from scratch around the real arcana in your octagram, and advanced technology lets us do this with consistent quality.\n  "
   },
   {
    "id": 128,
-   "tur": "html",
-   "tr": "\n    Yorumları, bu matematiksel matrise dayanarak senin için hazırlarız. Her rapor hazır bir kalıp değil, senin oktagramındaki gerçek arkanalara göre baştan yazılır — ve bunu ileri teknolojiyle, tutarlı bir kalitede yapabiliyoruz.\n  "
-  },
-  {
-   "id": 129,
    "tur": "html",
    "tr": "Sadece metin değil — görsel bir bütün",
    "hazir": "Not just text — a visual whole"
   },
   {
+   "id": 129,
+   "tur": "html",
+   "tr": "Raporun sonunda, matrisindeki vurguları tek bakışta gösteren kişisel potansiyel göstergelerin yer alır. (Aşağıdaki değerler örnektir; seninkiler kendi matrisine göre belirlenir.)",
+   "hazir": "At the end of the report you'll find your personal potential indicators, which show the emphases in your matrix at a glance. (The values below are examples; yours are set by your own matrix.)"
+  },
+  {
    "id": 130,
    "tur": "html",
-   "tr": "Raporun sonunda, matrisindeki vurguları tek bakışta gösteren kişisel potansiyel göstergelerin yer alır. (Aşağıdaki değerler örnektir; seninkiler kendi matrisine göre belirlenir.)"
+   "tr": "İçsel Bilgelik Derinliği<small>Ermiş & Adalet vurgusu</small>",
+   "hazir": "Depth of Inner Wisdom<small>Hermit &amp; Justice emphasis</small>"
   },
   {
    "id": 131,
    "tur": "html",
-   "tr": "İçsel Bilgelik Derinliği<small>Ermiş & Adalet vurgusu</small>"
+   "tr": "Yön ve İrade Kapasitesi<small>Savaş Arabası tekrarı</small>",
+   "hazir": "Drive and Willpower<small>Chariot repeated</small>"
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "Yön ve İrade Kapasitesi<small>Savaş Arabası tekrarı</small>"
+   "tr": "Dönüşüm ve Yenilenme Esnekliği<small>Karmik kuyruğun işlenişi</small>",
+   "hazir": "Flexibility for Transformation and Renewal<small>How your karmic tail plays out</small>"
   },
   {
    "id": 133,
    "tur": "html",
-   "tr": "Dönüşüm ve Yenilenme Esnekliği<small>Karmik kuyruğun işlenişi</small>"
+   "tr": "İlişkisel Bağ Derinliği<small>Merkez arkanenin katmanları</small>",
+   "hazir": "Depth of Emotional Bonds<small>Layers of your central arcana</small>"
   },
   {
    "id": 134,
    "tur": "html",
-   "tr": "İlişkisel Bağ Derinliği<small>Merkez arkanenin katmanları</small>"
+   "tr": "Bu oranlar bir ölçüm değil; matrisindeki vurguları görselleştiren sembolik göstergelerdir.",
+   "hazir": "These percentages aren't a measurement; they're symbolic indicators that visualize the emphases in your matrix."
   },
   {
    "id": 135,
    "tur": "html",
-   "tr": "Bu oranlar bir ölçüm değil; matrisindeki vurguları görselleştiren sembolik göstergelerdir."
+   "tr": "Yaşadığın döneme de dokunur",
+   "hazir": "It speaks to the period you're living in, too"
   },
   {
    "id": 136,
    "tur": "html",
-   "tr": "Yaşadığın döneme de dokunur"
+   "tr": "Kader Matrisi yalnızca \"kimsin\" demez; hayatının hangi kapısında olduğunu ve önündeki dönemi de okur.",
+   "hazir": "The Destiny Matrix doesn't just say \"who you are\"; it also reads which doorway of your life you're standing at and the period ahead of you."
   },
   {
    "id": 137,
    "tur": "html",
-   "tr": "Kader Matrisi yalnızca \"kimsin\" demez; hayatının hangi kapısında olduğunu ve önündeki dönemi de okur."
+   "tr": "Rapor, matrisinin <b style=\"color:var(--dh-ink)\">0'dan 80 yaşa kadar</b> her dönemini hangi Arkana'nın enerjisiyle taşıdığını tek tek anlatır. Şu an içinde olduğun dönemi ve <b style=\"color:var(--dh-ink)\">yakın gelecekte aktifleşecek yaş kapılarını</b> gösterir; her birinde \"şu tema öne çıkabilir, bu fırsat denk gelebilir\" diliyle günlük hayatına dokunan senaryolar verir.",
+   "hazir": "The report explains, one by one, which Arcana energy your matrix carries through each period of your life <b style=\"color:var(--dh-ink)\">from age 0 to 80</b>. It shows the period you're in right now and <b style=\"color:var(--dh-ink)\">the age gateways that will open in the near future</b>, and for each one it offers scenarios that touch your daily life, in the language of \"this theme may come forward, this opportunity may come your way.\""
   },
   {
    "id": 138,
    "tur": "html",
-   "tr": "Rapor, matrisinin <b style=\"color:var(--dh-ink)\">0'dan 80 yaşa kadar</b> her dönemini hangi Arkana'nın enerjisiyle taşıdığını tek tek anlatır. Şu an içinde olduğun dönemi ve <b style=\"color:var(--dh-ink)\">yakın gelecekte aktifleşecek yaş kapılarını</b> gösterir; her birinde \"şu tema öne çıkabilir, bu fırsat denk gelebilir\" diliyle günlük hayatına dokunan senaryolar verir."
+   "tr": "\"Bu dönemde dışarının gürültüsünden çekilip gerçek anlamda kim olduğunu anlama isteği güçlenebilir; yüzeysel bağlar eskisi kadar doyurmuyorsa bunun bir nedeni olabilir…\"",
+   "hazir": "\"In this period, the wish to step back from the noise around you and understand who you really are may grow stronger; if shallow connections don't satisfy you the way they used to, there may be a reason for that…\""
   },
   {
    "id": 139,
    "tur": "html",
-   "tr": "\"Bu dönemde dışarının gürültüsünden çekilip gerçek anlamda kim olduğunu anlama isteği güçlenebilir; yüzeysel bağlar eskisi kadar doyurmuyorsa bunun bir nedeni olabilir…\""
+   "tr": "Öngörülerimizi her zaman gerekçesiyle ve <b style=\"color:var(--dh-ink)\">\"olabilir / yaşanabilir / denk gelebilir\"</b> diliyle veririz — çünkü matrisin bir eğilim gösterir, kesin bir kader dayatmaz. Kararlar her zaman senindir.",
+   "hazir": "We always give our insights with the reasoning behind them and in the language of <b style=\"color:var(--dh-ink)\">\"may / could / might come your way\"</b>, because your matrix shows a tendency; it doesn't impose a fixed fate. The choices are always yours."
   },
   {
    "id": 140,
-   "tur": "html",
-   "tr": "Öngörülerimizi her zaman gerekçesiyle ve <b style=\"color:var(--dh-ink)\">\"olabilir / yaşanabilir / denk gelebilir\"</b> diliyle veririz — çünkü matrisin bir eğilim gösterir, kesin bir kader dayatmaz. Kararlar her zaman senindir."
-  },
-  {
-   "id": 141,
    "tur": "html",
    "tr": "Kimler için?",
    "hazir": "Who is it for?"
   },
   {
+   "id": 141,
+   "tur": "html",
+   "tr": "Kendini derinden tanımak isteyen",
+   "hazir": "For anyone who wants to know themselves deeply"
+  },
+  {
    "id": 142,
    "tur": "html",
-   "tr": "Kendini derinden tanımak isteyen"
+   "tr": "Neden hep aynı ikilemlerde kaldığını, hangi kalıpları tekrarladığını merak edenler için bir iç harita.",
+   "hazir": "An inner map for anyone who wonders why they keep ending up in the same dilemmas and which patterns they keep repeating."
   },
   {
    "id": 143,
    "tur": "html",
-   "tr": "Neden hep aynı ikilemlerde kaldığını, hangi kalıpları tekrarladığını merak edenler için bir iç harita."
+   "tr": "Sayılara ve arketiplere ilgi duyan",
+   "hazir": "For anyone drawn to numbers and archetypes"
   },
   {
    "id": 144,
    "tur": "html",
-   "tr": "Sayılara ve arketiplere ilgi duyan"
+   "tr": "Burç-gezegen dünyasının ötesinde, sayıların ve 22 Büyük Arkana'nın diliyle kendini okumak isteyenlere.",
+   "hazir": "For those who want to read themselves through the language of numbers and the 22 Major Arcana, beyond the world of signs and planets."
   },
   {
    "id": 145,
-   "tur": "html",
-   "tr": "Burç-gezegen dünyasının ötesinde, sayıların ve 22 Büyük Arkana'nın diliyle kendini okumak isteyenlere."
-  },
-  {
-   "id": 146,
    "tur": "html",
    "tr": "Anlamlı bir hediye arayan",
    "hazir": "Looking for a meaningful gift"
   },
   {
-   "id": 147,
+   "id": 146,
    "tur": "html",
-   "tr": "Sevdiğin biri için: sadece doğum tarihi yeterli — saat ya da yer gerekmez, gerisini biz hazırlarız."
+   "tr": "Sevdiğin biri için: sadece doğum tarihi yeterli — saat ya da yer gerekmez, gerisini biz hazırlarız.",
+   "hazir": "For someone you love: just their birth date is enough. No time or place needed; we prepare the rest."
   },
   {
-   "id": 148,
+   "id": 147,
    "tur": "html",
    "tr": "Nasıl çalışır?",
    "hazir": "How does it work?"
   },
   {
+   "id": 148,
+   "tur": "html",
+   "tr": "Üç adımda matrisin e-postanda.",
+   "hazir": "Your matrix in your inbox in three steps."
+  },
+  {
    "id": 149,
    "tur": "html",
-   "tr": "Üç adımda matrisin e-postanda."
+   "tr": "Doğum tarihini gir",
+   "hazir": "Enter your birth date"
   },
   {
    "id": 150,
    "tur": "html",
-   "tr": "Doğum tarihini gir"
+   "tr": "Yalnızca gün, ay ve yıl — 30 saniye sürer. Doğum saati ya da yeri gerekmez.",
+   "hazir": "Just the day, month and year; it takes 30 seconds. No birth time or place needed."
   },
   {
    "id": 151,
-   "tur": "html",
-   "tr": "Yalnızca gün, ay ve yıl — 30 saniye sürer. Doğum saati ya da yeri gerekmez."
-  },
-  {
-   "id": 152,
    "tur": "html",
    "tr": "Güvenle öde",
    "hazir": "Pay securely"
   },
   {
-   "id": 153,
+   "id": 152,
    "tur": "html",
    "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz.",
    "hazir": "Complete your payment by card through our secure checkout. Your card details are never stored."
   },
   {
-   "id": 154,
+   "id": 153,
    "tur": "html",
    "tr": "Hazır olunca e-postanda",
    "hazir": "In your inbox when it’s ready"
   },
   {
+   "id": 154,
+   "tur": "html",
+   "tr": "Matrisin sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin.",
+   "hazir": "Your matrix is prepared just for you and sent to your inbox as a PDF when it's ready. It's yours to keep."
+  },
+  {
    "id": 155,
    "tur": "html",
-   "tr": "Matrisin sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin."
+   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=matrix\">✦ Matrisimi Hazırlat — ₺300</a>\n  ",
+   "hazir": "\n    <a class=\"dh-btn\" href=\"order.html?type=matrix\">✦ Get My Matrix — {{PRICE:matrix}}</a>\n  "
   },
   {
    "id": 156,
-   "tur": "html",
-   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=matrix\">✦ Matrisimi Hazırlat — ₺300</a>\n  "
-  },
-  {
-   "id": 157,
    "tur": "html",
    "tr": "Sıkça sorulan sorular",
    "hazir": "Frequently asked questions"
   },
   {
-   "id": 158,
+   "id": 157,
    "tur": "html",
    "tr": "Aklına takılanların cevabı burada.",
    "hazir": "Answers to the questions on your mind."
   },
   {
-   "id": 159,
+   "id": 158,
    "tur": "html",
    "tr": "Satın almadan önce örnek rapor görebilir miyim?",
    "hazir": "Can I see a sample report before I buy?"
   },
   {
-   "id": 160,
+   "id": 159,
    "tur": "html",
    "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır.",
    "hazir": "Yes. Use the “See the 3-page sample report” button on this page to open a 3-page sample version taken from a real report, using “Sample Person” details. The sample shows you 3 pages of the report; yours is fully personalized and prepared at full length."
   },
   {
+   "id": 160,
+   "tur": "html",
+   "tr": "Kader Matrisi astroloji mi?",
+   "hazir": "Is the Destiny Matrix astrology?"
+  },
+  {
    "id": 161,
    "tur": "html",
-   "tr": "Kader Matrisi astroloji mi?"
+   "tr": "Hayır. Kader Matrisi bir numeroloji sistemidir; gökyüzünü, gezegenleri ya da burçları kullanmaz. Yalnızca doğum tarihindeki sayıları, 22 Büyük Arkana'ya (Ladini yöntemi) indirgeyerek sekiz köşeli bir oktagram kurar ve bu oktagramı okur. Astroloji raporlarımızdan bağımsız, kendine has bir dildir.",
+   "hazir": "No. The Destiny Matrix is a numerology system; it doesn't use the sky, planets or zodiac signs. It takes only the numbers in your birth date, reduces them to the 22 Major Arcana (Ladini method), builds an eight-pointed octagram and reads that octagram. It's a language of its own, separate from our astrology reports."
   },
   {
    "id": 162,
    "tur": "html",
-   "tr": "Hayır. Kader Matrisi bir numeroloji sistemidir; gökyüzünü, gezegenleri ya da burçları kullanmaz. Yalnızca doğum tarihindeki sayıları, 22 Büyük Arkana'ya (Ladini yöntemi) indirgeyerek sekiz köşeli bir oktagram kurar ve bu oktagramı okur. Astroloji raporlarımızdan bağımsız, kendine has bir dildir."
+   "tr": "Doğum saatimi veya yerimi bilmiyorum, yine de alabilir miyim?",
+   "hazir": "I don't know my birth time or place. Can I still get it?"
   },
   {
    "id": 163,
    "tur": "html",
-   "tr": "Doğum saatimi veya yerimi bilmiyorum, yine de alabilir miyim?"
+   "tr": "Evet — hem de rahatça. Kader Matrisi yalnızca doğum <b>tarihini</b> (gün, ay, yıl) kullanır. Doğum saati ya da doğum yeri gerekmez; bu yüzden bu bilgileri bilmesen de matrisin eksiksiz hesaplanır.",
+   "hazir": "Yes, easily. The Destiny Matrix uses only your birth <b>date</b> (day, month, year). No birth time or place is needed, so your matrix is calculated in full even if you don't know them."
   },
   {
    "id": 164,
-   "tur": "html",
-   "tr": "Evet — hem de rahatça. Kader Matrisi yalnızca doğum <b>tarihini</b> (gün, ay, yıl) kullanır. Doğum saati ya da doğum yeri gerekmez; bu yüzden bu bilgileri bilmesen de matrisin eksiksiz hesaplanır."
-  },
-  {
-   "id": 165,
    "tur": "html",
    "tr": "Rapor gerçekten kişiye özel mi?",
    "hazir": "Is the report really personalized?"
   },
   {
+   "id": 165,
+   "tur": "html",
+   "tr": "Evet. Doğum tarihinden hesaplanan oktagramına göre her rapor sıfırdan hazırlanır. Hazır bir metin değildir; senin köşelerine, hatlarına, düğümlerine ve tekrar eden–eksik enerjilerine göre baştan yazılır. Aynı doğum tarihi her zaman aynı matrisi verir; sonuç uydurma değil, sabit kurallarla tekrar üretilebilir.",
+   "hazir": "Yes. Every report is prepared from scratch around the octagram calculated from your birth date. It isn't a stock text; it's written fresh around your points, lines, nodes and your repeated and missing energies. The same birth date always gives the same matrix; the result isn't made up and can be reproduced with fixed rules."
+  },
+  {
    "id": 166,
    "tur": "html",
-   "tr": "Evet. Doğum tarihinden hesaplanan oktagramına göre her rapor sıfırdan hazırlanır. Hazır bir metin değildir; senin köşelerine, hatlarına, düğümlerine ve tekrar eden–eksik enerjilerine göre baştan yazılır. Aynı doğum tarihi her zaman aynı matrisi verir; sonuç uydurma değil, sabit kurallarla tekrar üretilebilir."
+   "tr": "Numerolojiye inanmıyorum ama merak ediyorum — bana uygun mu?",
+   "hazir": "I don't believe in numerology, but I'm curious. Is it right for me?"
   },
   {
    "id": 167,
    "tur": "html",
-   "tr": "Numerolojiye inanmıyorum ama merak ediyorum — bana uygun mu?"
+   "tr": "Sorun değil, çoğu okuyucu öyle başlıyor. Raporu bir kader okuması gibi değil, kendini tanıman için düşündürücü bir kişilik aynası olarak da okuyabilirsin. Hesaplama kısmı sabit ve tutarlıdır; yorumları ise sana kalmış bir rehberlik çerçevesidir.",
+   "hazir": "That's fine; that's how most readers start. You can read the report not as a reading of fate but as a thought-provoking mirror of your personality that helps you get to know yourself. The calculation is fixed and consistent; the interpretations are a framework for guidance, and what you do with them is up to you."
   },
   {
    "id": 168,
-   "tur": "html",
-   "tr": "Sorun değil, çoğu okuyucu öyle başlıyor. Raporu bir kader okuması gibi değil, kendini tanıman için düşündürücü bir kişilik aynası olarak da okuyabilirsin. Hesaplama kısmı sabit ve tutarlıdır; yorumları ise sana kalmış bir rehberlik çerçevesidir."
-  },
-  {
-   "id": 169,
    "tur": "html",
    "tr": "Rapor hangi formatta ve ne kadar uzunlukta geliyor?",
    "hazir": "What format is the report, and how long is it?"
   },
   {
-   "id": 170,
+   "id": 169,
    "tur": "html",
-   "tr": "Rapor, e-postana PDF olarak gelir ve 24+ sayfadır (17 bölüm; matrisinin yoğunluğuna göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsin."
+   "tr": "Rapor, e-postana PDF olarak gelir ve 24+ sayfadır (17 bölüm; matrisinin yoğunluğuna göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsin.",
+   "hazir": "Your report is delivered to your inbox as a PDF and runs 24+ pages (17 sections; it may be a little longer depending on how rich your matrix is). You can read it comfortably on a computer, on your phone or in print, and keep it forever."
   },
   {
-   "id": 171,
+   "id": 170,
    "tur": "html",
    "tr": "Ödeme güvenli mi?",
    "hazir": "Is payment secure?"
   },
   {
-   "id": 172,
+   "id": 171,
    "tur": "html",
-   "tr": "Evet. Ödemen güvenli ödeme altyapısı üzerinden, SSL şifrelemeyle alınır; kart bilgilerin tarafımızca saklanmaz. Doğum tarihin yalnızca raporunu hazırlamak için kullanılır, üçüncü kişilerle paylaşılmaz."
+   "tr": "Evet. Ödemen güvenli ödeme altyapısı üzerinden, SSL şifrelemeyle alınır; kart bilgilerin tarafımızca saklanmaz. Doğum tarihin yalnızca raporunu hazırlamak için kullanılır, üçüncü kişilerle paylaşılmaz.",
+   "hazir": "Yes. Your payment is taken through a secure checkout with SSL encryption; we never store your card details. Your birth date is used only to prepare your report and is never shared with third parties."
   },
   {
-   "id": 173,
+   "id": 172,
    "tur": "html",
    "tr": "İade veya iptal mümkün mü?",
    "hazir": "Can I get a refund or cancel?"
   },
   {
-   "id": 174,
+   "id": 173,
    "tur": "html",
-   "tr": "Raporlar sana özel, üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>."
+   "tr": "Raporlar sana özel, üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>.",
+   "hazir": "Reports are personalized digital products made just for you, so they can't be refunded once they've been produced. But if a technical error means your report isn't produced or doesn't reach you, we'll produce it again or refund you. Details are in our <a href=\"mesafeli-satis.html\">Distance Sales Agreement</a>."
   },
   {
-   "id": 175,
+   "id": 174,
    "tur": "attr",
    "tr": "Konuyu yakından tanı",
    "ad": "aria-label",
    "hazir": "Get to know the topic"
   },
   {
-   "id": 176,
+   "id": 175,
    "tur": "html",
    "tr": "Konuyu yakından tanı",
    "hazir": "Get to know the topic"
   },
   {
-   "id": 177,
+   "id": 176,
    "tur": "html",
    "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır.",
    "hazir": "Before you get your report, or while you read it, these guides and free tools explain the basics in plain language."
   },
   {
-   "id": 178,
+   "id": 177,
    "tur": "html",
-   "tr": "<a href=\"/kader-matrisi-nedir.html\">Kader Matrisi nedir?</a><a href=\"/arkanalar.html\">22 Majör Arkana</a><a href=\"/major-minor-arkana-nedir.html\">Majör ve Minör Arkana</a><a href=\"/gunun-kartin.html\">Günün kartın</a>"
+   "tr": "<a href=\"/kader-matrisi-nedir.html\">Kader Matrisi nedir?</a><a href=\"/arkanalar.html\">22 Majör Arkana</a><a href=\"/major-minor-arkana-nedir.html\">Majör ve Minör Arkana</a><a href=\"/gunun-kartin.html\">Günün kartın</a>",
+   "hazir": "<a href=\"/kader-matrisi-nedir.html\">What is the Destiny Matrix?</a><a href=\"/arkanalar.html\">The 22 Major Arcana</a><a href=\"/major-minor-arkana-nedir.html\">Major and Minor Arcana</a><a href=\"/gunun-kartin.html\">Your card of the day</a>"
   },
   {
-   "id": 179,
+   "id": 178,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 180,
+   "id": 179,
    "tur": "html",
    "tr": "Tamamlayıcı raporlar",
    "hazir": "Complementary reports"
   },
   {
-   "id": 181,
+   "id": 180,
    "tur": "html",
    "tr": "Bu raporla birlikte iyi gider",
    "hazir": "Pairs well with this report"
   },
   {
-   "id": 182,
+   "id": 181,
    "tur": "html",
    "tr": "<b>Kişisel Numeroloji</b><span>Yaşam Yolu, İfade, Ruh Güdüsü, karmik borçlar, 4 zirve ve bu yılın kişisel sayıları (Pisagor).</span><em>13+ sayfa PDF · ₺250</em>",
    "hazir": "<b>Personal Numerology</b><span>Life Path, Expression, Soul Urge, karmic debts, the 4 pinnacles and this year’s personal numbers (Pythagorean).</span><em>13+ page PDF · {{PRICE:numeroloji}}</em>"
   },
   {
-   "id": 183,
+   "id": 182,
    "tur": "html",
    "tr": "<b>Kader Matrisi Uyum</b><span>İki oktagramın birleşimi: ortak enerjiler, ilişki-para-karmik bağ blokajları ve kriz-çözüm rehberi.</span><em>30+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Destiny Matrix Compatibility</b><span>Two octagrams combined: shared energies, blocks in love, money and karmic ties, and a guide to crises and solutions.</span><em>30+ page PDF · {{PRICE:matrix_uyum}}</em>"
   },
   {
-   "id": 184,
+   "id": 183,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 184,
+   "tur": "html",
+   "tr": "Doğduğun günün saklı haritası",
+   "hazir": "The hidden map of the day you were born"
+  },
+  {
    "id": 185,
    "tur": "html",
-   "tr": "Doğduğun günün saklı haritası"
+   "tr": "Doğum tarihinin sayıları, senin hakkında düşündüğünden fazlasını söylüyor. Gel, oktagramını birlikte okuyalım.",
+   "hazir": "The numbers in your birth date say more about you than you think. Come on, let's read your octagram together."
   },
   {
    "id": 186,
    "tur": "html",
-   "tr": "Doğum tarihinin sayıları, senin hakkında düşündüğünden fazlasını söylüyor. Gel, oktagramını birlikte okuyalım."
+   "tr": "<b>₺300</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:progresyon}}</b> · one-time payment"
   },
   {
    "id": 187,
    "tur": "html",
-   "tr": "<b>₺300</b> · tek seferlik ödeme"
+   "tr": "✦ Matrisimi Hazırlat",
+   "hazir": "✦ Get My Matrix"
   },
   {
    "id": 188,
    "tur": "html",
-   "tr": "✦ Matrisimi Hazırlat"
+   "tr": "Yalnızca doğum tarihi yeterli · Hazır olunca e-postanda · PDF olarak ömür boyu senin",
+   "hazir": "Just your birth date · In your inbox when it's ready · A PDF that's yours to keep"
   },
   {
    "id": 189,
-   "tur": "html",
-   "tr": "Yalnızca doğum tarihi yeterli · Hazır olunca e-postanda · PDF olarak ömür boyu senin"
-  },
-  {
-   "id": 190,
    "tur": "html",
    "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  ",
    "hazir": "\n    Astro Yuvam reports are meant for self-awareness and guidance. They don't make definite predictions and are not a substitute for medical, psychological, legal or financial advice. Your decisions are always your own.\n  "
   },
   {
-   "id": 191,
+   "id": 190,
    "tur": "html",
    "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n",
    "hazir": "\n  © 2026 Astro Yuvam — All rights reserved.<br>\n  <a href=\"/hakkimizda.html\">About Us</a> · <a href=\"/fiyatlar.html\">Prices</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Free Tools</a><br>\n  <a href=\"gizlilik-kvkk.html\">Privacy Policy</a> ·\n  <a href=\"mesafeli-satis.html\">Distance Sales Agreement</a>\n"
   },
   {
-   "id": 192,
+   "id": 191,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 193,
+   "id": 192,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 194,
+   "id": 193,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 195,
+   "id": 194,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

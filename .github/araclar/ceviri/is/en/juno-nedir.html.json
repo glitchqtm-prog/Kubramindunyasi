@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Juno Nedir? Astrolojide Evlilik ve Bağlılık | Astro Yuvam"
+   "tr": "Juno Nedir? Astrolojide Evlilik ve Bağlılık | Astro Yuvam",
+   "hazir": "Juno in Astrology: Marriage, Commitment & Your Juno Sign | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Juno astrolojide ne anlatır? Evliliği, bağlılığı ve eşte aradığın nitelikleri temsil eden Juno asteroidini sade ve dürüst bir dille açıklıyoruz.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "What does Juno mean in astrology? A clear, honest guide to the asteroid that stands for marriage, commitment and the qualities you look for in a partner."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Juno Nedir? Astrolojide Evlilik ve Bağlılık",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "What Is Juno? Marriage and Commitment in Astrology"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Juno astrolojide ne anlatır? Evliliği, bağlılığı ve eşte aradığın nitelikleri temsil eden Juno asteroidini sade ve dürüst bir dille açıklıyoruz.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "What does Juno mean in astrology? A clear, honest guide to the asteroid that stands for marriage, commitment and the qualities you look for in a partner."
   },
   {
    "id": 9,
@@ -60,6 +65,12 @@
    "tr": [
     "Juno Nedir? Astrolojide Evlilik ve Bağlılık",
     "Juno astrolojide ne anlatır? Evliliği, bağlılığı ve eşte aradığın nitelikleri temsil eden Juno asteroidini sade ve dürüst bir dille açıklıyoruz.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "What Is Juno? Marriage and Commitment in Astrology",
+    "What does Juno mean in astrology? A clear, honest guide to the asteroid that stands for marriage, commitment and the qualities you look for in a partner.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -74,6 +85,14 @@
     "Juno'nun bulunduğu burç, bir partnerde seni en çok çeken nitelikleri ve bağlılığı nasıl yaşadığını sembolik olarak anlatır.",
     "Juno ile Venüs arasındaki fark nedir?",
     "Venüs çekimi ve hoşlanmayı anlatır; Juno ise kalıcı bağı, sadakati ve evliliği temsil eder."
+   ],
+   "hazir": [
+    "What does Juno mean in astrology?",
+    "Juno is an asteroid that stands for marriage, long-term commitment and the qualities you look for in a spouse.",
+    "What does my Juno sign show?",
+    "The sign Juno is in symbolically describes the qualities that draw you most in a partner and how you experience commitment.",
+    "What is the difference between Juno and Venus?",
+    "Venus describes attraction and liking someone; Juno stands for the lasting bond, loyalty and marriage."
    ]
   },
   {
@@ -90,6 +109,11 @@
     "Astro Yuvam",
     "Yıldız Günlüğü",
     "Juno Nedir?"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Star Journal",
+    "What Is Juno?"
    ]
   },
   {
@@ -145,240 +169,260 @@
   {
    "id": 21,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 22,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 23,
+   "id": 22,
    "tur": "attr",
    "tr": "Sayfa yolu",
    "ad": "aria-label",
    "hazir": "Breadcrumb"
   },
   {
-   "id": 24,
+   "id": 23,
    "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#ask-iliski\">Aşk &amp; İlişki</a><span class=\"ay\">›</span><span aria-current=\"page\">Juno Nedir?</span>"
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#ask-iliski\">Aşk &amp; İlişki</a><span class=\"ay\">›</span><span aria-current=\"page\">Juno Nedir?</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Star Journal</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#ask-iliski\">Love &amp; Relationships</a><span class=\"ay\">›</span><span aria-current=\"page\">What Is Juno?</span>"
   },
   {
-   "id": 25,
+   "id": 24,
    "tur": "html",
    "tr": "Yıldız Günlüğü",
    "hazir": "Star Journal"
   },
   {
+   "id": 25,
+   "tur": "html",
+   "tr": "Juno Nedir? Astrolojide Evlilik ve Bağlılık",
+   "hazir": "What Is Juno? Marriage and Commitment in Astrology"
+  },
+  {
    "id": 26,
    "tur": "html",
-   "tr": "Juno Nedir? Astrolojide Evlilik ve Bağlılık"
+   "tr": "15 Ağustos 2026 · 5 dk okuma",
+   "hazir": "August 15, 2026 · 5 min read"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "15 Ağustos 2026 · 5 dk okuma"
+   "tr": "<span>İlişkiler</span><span>Asteroitler</span>",
+   "hazir": "<span>Relationships</span><span>Asteroids</span>"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "<span>İlişkiler</span><span>Asteroitler</span>"
+   "tr": "Venüs neyi sevdiğini anlatır; Juno ise kime bağlanıp kalmak istediğini. Astrolojide uzun soluklu birlikteliğin ve sadakatin sembolüdür.",
+   "hazir": "Venus describes what you love; Juno describes whom you want to commit to and stay with. In astrology it is the symbol of long-term partnership and loyalty."
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Venüs neyi sevdiğini anlatır; Juno ise kime bağlanıp kalmak istediğini. Astrolojide uzun soluklu birlikteliğin ve sadakatin sembolüdür."
+   "tr": "Astrolojide gezegenlerin yanı sıra bazı asteroitler de anlam taşır ve bunların en çok ilişkilerle anılanı Juno'dur. Juno, kime bağlandığını, uzun vadeli ortaklıkta neye ihtiyaç duyduğunu ve sadakati nasıl yaşadığını anlatan sembolik bir noktadır. Kısacası Venüs çekimden söz ederken, Juno kalıcı bağdan söz eder.",
+   "hazir": "Besides the planets, some asteroids carry meaning in astrology too, and the one most associated with relationships is Juno. Juno is a symbolic point that describes who you commit to, what you need in a long-term partnership and how you experience loyalty. In short, while Venus speaks of attraction, Juno speaks of the bond that lasts."
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Astrolojide gezegenlerin yanı sıra bazı asteroitler de anlam taşır ve bunların en çok ilişkilerle anılanı Juno'dur. Juno, kime bağlandığını, uzun vadeli ortaklıkta neye ihtiyaç duyduğunu ve sadakati nasıl yaşadığını anlatan sembolik bir noktadır. Kısacası Venüs çekimden söz ederken, Juno kalıcı bağdan söz eder."
+   "tr": "Juno Kimdir?",
+   "hazir": "Who Is Juno?"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Juno Kimdir?"
+   "tr": "Juno adını Roma mitolojisindeki evlilik tanrıçasından alır; Yunan mitolojisindeki karşılığı Hera'dır. O, evliliğin, sadakatin ve eşler arasındaki adaletin koruyucusu olarak bilinir. Gökyüzündeki Juno asteroidi ise 1804 yılında keşfedilmiştir ve astrologlar onu bu mitolojik anlamıyla yorumlar.",
+   "hazir": "Juno takes her name from the Roman goddess of marriage; her Greek counterpart is Hera. She’s known as the protector of marriage, loyalty and fairness between spouses. The asteroid Juno was discovered in 1804, and astrologers interpret it through this mythological meaning."
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Juno adını Roma mitolojisindeki evlilik tanrıçasından alır; Yunan mitolojisindeki karşılığı Hera'dır. O, evliliğin, sadakatin ve eşler arasındaki adaletin koruyucusu olarak bilinir. Gökyüzündeki Juno asteroidi ise 1804 yılında keşfedilmiştir ve astrologlar onu bu mitolojik anlamıyla yorumlar."
+   "tr": "Astrolojide Juno Ne Anlatır?",
+   "hazir": "What Does Juno Mean in Astrology?"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "Astrolojide Juno Ne Anlatır?"
+   "tr": "Juno, doğum haritanda uzun vadeli birliktelik ve bağlılık temasını temsil eder. Eşte aradığın nitelikleri, ilişkide neye değer verdiğini ve sadakati nasıl anladığını sembolik olarak anlatır. Bu yüzden özellikle evlilik ve ciddi ortaklık konularında dikkatle bakılan bir noktadır.",
+   "hazir": "In your birth chart, Juno represents the theme of long-term partnership and commitment. It symbolically describes the qualities you look for in a spouse, what you value in a relationship and how you understand loyalty. That’s why it’s a point astrologers look at closely, especially when it comes to marriage and serious partnerships."
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Juno, doğum haritanda uzun vadeli birliktelik ve bağlılık temasını temsil eder. Eşte aradığın nitelikleri, ilişkide neye değer verdiğini ve sadakati nasıl anladığını sembolik olarak anlatır. Bu yüzden özellikle evlilik ve ciddi ortaklık konularında dikkatle bakılan bir noktadır."
+   "tr": "Juno Burcun ve Evin",
+   "hazir": "Your Juno Sign and House"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "Juno Burcun ve Evin"
+   "tr": "Juno'nun bulunduğu burç, bir eşte seni en çok çeken nitelikleri; bulunduğu ev ise bağlılığının hayatının hangi alanında öne çıktığını gösterebilir. Örneğin bir burçta özgürlük ve heyecan ararken, bir başkasında güven ve istikrar öne çıkabilir.",
+   "hazir": "The sign Juno is in can show the qualities that draw you most in a spouse, and its house can show the area of life where your commitment comes to the fore. In one sign, for example, you might look for freedom and excitement, while in another, trust and stability come first."
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "Juno'nun bulunduğu burç, bir eşte seni en çok çeken nitelikleri; bulunduğu ev ise bağlılığının hayatının hangi alanında öne çıktığını gösterebilir. Örneğin bir burçta özgürlük ve heyecan ararken, bir başkasında güven ve istikrar öne çıkabilir."
+   "tr": "Sinastride Juno",
+   "hazir": "Juno in Synastry"
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Sinastride Juno"
+   "tr": "İki kişinin haritasını karşılaştıran sinastride Juno önemli bir aktördür. Bir kişinin Juno'sunun diğerinin kişisel gezegenleriyle kurduğu bağlantılar, aradaki birlikteliğin kalıcılık potansiyeli hakkında düşündürücü ipuçları verir.",
+   "hazir": "In synastry, which compares two people’s charts, Juno is an important player. The connections one person’s Juno makes with the other’s personal planets offer thought-provoking clues about how lasting the union could be."
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "İki kişinin haritasını karşılaştıran sinastride Juno önemli bir aktördür. Bir kişinin Juno'sunun diğerinin kişisel gezegenleriyle kurduğu bağlantılar, aradaki birlikteliğin kalıcılık potansiyeli hakkında düşündürücü ipuçları verir."
+   "tr": "Juno ile Venüs'ün Farkı",
+   "hazir": "How Juno Differs from Venus"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "Juno ile Venüs'ün Farkı"
+   "tr": "Bu ikisi kolayca karıştırılır ama farklıdır. Venüs neyden hoşlandığını, nasıl sevdiğini ve seni neyin çektiğini anlatır; Juno ise kiminle kalıcı bir yol yürümek istediğini, bağlılığın ve evliliğin sende nasıl bir biçim aldığını anlatır.",
+   "hazir": "These two are easy to mix up, but they’re different. Venus describes what you like, how you love and what attracts you; Juno describes who you want to walk a lasting path with, and the shape commitment and marriage take for you."
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "Bu ikisi kolayca karıştırılır ama farklıdır. Venüs neyden hoşlandığını, nasıl sevdiğini ve seni neyin çektiğini anlatır; Juno ise kiminle kalıcı bir yol yürümek istediğini, bağlılığın ve evliliğin sende nasıl bir biçim aldığını anlatır."
+   "tr": "Juno Tek Başına Yeterli mi?",
+   "hazir": "Is Juno Enough on Its Own?"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Juno Tek Başına Yeterli mi?"
+   "tr": "Juno güçlü bir işarettir ama bir ilişkinin tamamını tek başına anlatmaz. Astrolojide hiçbir tek nokta bütün resmi vermez; Juno'yu Güneş, Ay, Venüs ve Mars gibi kişisel gezegenlerle birlikte okumak gerekir. Uyumu gerçekten anlamak için iki haritanın birçok noktasının nasıl etkileştiğine bakılır. Bu yüzden Juno'yu, ilişki tablosunun önemli ama tek olmayan bir parçası olarak düşünmek en doğrusudur.",
+   "hazir": "Juno is a powerful indicator, but it doesn’t tell the whole story of a relationship by itself. In astrology, no single point gives the full picture; Juno needs to be read alongside the personal planets, like the Sun, Moon, Venus and Mars. To really understand compatibility, astrologers look at how many points in two charts interact. That’s why it’s best to think of Juno as an important part of the relationship picture, but not the only one."
   },
   {
    "id": 42,
-   "tur": "html",
-   "tr": "Juno güçlü bir işarettir ama bir ilişkinin tamamını tek başına anlatmaz. Astrolojide hiçbir tek nokta bütün resmi vermez; Juno'yu Güneş, Ay, Venüs ve Mars gibi kişisel gezegenlerle birlikte okumak gerekir. Uyumu gerçekten anlamak için iki haritanın birçok noktasının nasıl etkileştiğine bakılır. Bu yüzden Juno'yu, ilişki tablosunun önemli ama tek olmayan bir parçası olarak düşünmek en doğrusudur."
-  },
-  {
-   "id": 43,
    "tur": "html",
    "tr": "Sıkça Sorulan Sorular",
    "hazir": "Frequently Asked Questions"
   },
   {
+   "id": 43,
+   "tur": "html",
+   "tr": "Juno astrolojide ne anlama gelir?",
+   "hazir": "What does Juno mean in astrology?"
+  },
+  {
    "id": 44,
    "tur": "html",
-   "tr": "Juno astrolojide ne anlama gelir?"
+   "tr": "Juno, evliliği, uzun vadeli bağlılığı ve eşte aradığın nitelikleri temsil eden bir asteroittir.",
+   "hazir": "Juno is an asteroid that stands for marriage, long-term commitment and the qualities you look for in a spouse."
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Juno, evliliği, uzun vadeli bağlılığı ve eşte aradığın nitelikleri temsil eden bir asteroittir."
+   "tr": "Juno burcum neyi gösterir?",
+   "hazir": "What does my Juno sign show?"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "Juno burcum neyi gösterir?"
+   "tr": "Juno'nun bulunduğu burç, bir partnerde seni en çok çeken nitelikleri ve bağlılığı nasıl yaşadığını sembolik olarak anlatır.",
+   "hazir": "The sign Juno is in symbolically describes the qualities that draw you most in a partner and how you experience commitment."
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Juno'nun bulunduğu burç, bir partnerde seni en çok çeken nitelikleri ve bağlılığı nasıl yaşadığını sembolik olarak anlatır."
+   "tr": "Juno ile Venüs arasındaki fark nedir?",
+   "hazir": "What is the difference between Juno and Venus?"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Juno ile Venüs arasındaki fark nedir?"
+   "tr": "Venüs çekimi ve hoşlanmayı anlatır; Juno ise kalıcı bağı, sadakati ve evliliği temsil eder.",
+   "hazir": "Venus describes attraction and liking someone; Juno stands for the lasting bond, loyalty and marriage."
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "Venüs çekimi ve hoşlanmayı anlatır; Juno ise kalıcı bağı, sadakati ve evliliği temsil eder."
+   "tr": "Juno, ilişkilerinde kalıcılığı ve bağlılığı nasıl aradığını gösteren zarif bir işarettir. İki haritanın nasıl örtüştüğünü gerçekten merak ediyorsan, ilişki uyumu raporun bu bağı çok daha derinden anlatır.",
+   "hazir": "Juno is a graceful indicator of how you look for permanence and commitment in your relationships. If you’re truly curious about how two charts overlap, a relationship compatibility report describes this bond in much more depth."
   },
   {
    "id": 50,
-   "tur": "html",
-   "tr": "Juno, ilişkilerinde kalıcılığı ve bağlılığı nasıl aradığını gösteren zarif bir işarettir. İki haritanın nasıl örtüştüğünü gerçekten merak ediyorsan, ilişki uyumu raporun bu bağı çok daha derinden anlatır."
-  },
-  {
-   "id": 51,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 52,
+   "id": 51,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 53,
+   "id": 52,
    "tur": "html",
    "tr": "Aşkta seni neyin beklediğini merak ediyor musun?",
    "hazir": "Curious what's waiting for you in love?"
   },
   {
-   "id": 54,
+   "id": 53,
    "tur": "html",
    "tr": "<b>Aşk Haritası</b><span>Aşk dilin, partner profilin, tanışma ortamları ve önümüzdeki 24 ayın aşk dönemleri.</span><em>11+ sayfa PDF · ₺350</em>",
    "hazir": "<b>Love Chart</b><span>Your love language, your partner profile, where you’re likely to meet, and your love periods over the next 24 months.</span><em>11+ page PDF · {{PRICE:ask}}</em>"
   },
   {
-   "id": 55,
+   "id": 54,
    "tur": "html",
    "tr": "<b>İlişki Haritası — Kompozit ve Davison</b><span>İlişkinin kendi haritası: özü, en güçlü yanı, en büyük sınavı ve önümüzdeki 15 ay.</span><em>14+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Relationship Chart — Composite &amp; Davison</b><span>The relationship’s own chart: its essence, its greatest strength, its biggest test and the next 15 months.</span><em>14+ page PDF · {{PRICE:iliski_haritasi}}</em>"
   },
   {
-   "id": 56,
+   "id": 55,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 57,
+   "id": 56,
    "tur": "html",
    "tr": "İlgili İçerikler",
    "hazir": "Related Reading"
   },
   {
-   "id": 58,
+   "id": 57,
    "tur": "html",
-   "tr": "<a href=\"/sinastri-nedir.html\">Sinastri: iki kişinin uyumu</a><a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir?</a><a href=\"/#cards\">Sinastri & uyum raporlarını keşfet</a><!--AYBAG:ilgili--><a href=\"/ask-haritasi-analizi.html\">Aşk Haritası</a><a href=\"/iliski-haritasi-analizi.html\">İlişki Haritası — Kompozit ve Davison</a><a href=\"/haritada-evlilik-gostergeleri.html\">Evlilik göstergeleri hesaplama</a><a href=\"/neden-hep-ayni-tip-insana-asik-oluyorum.html\">Neden hep aynı tip insana âşık oluyorum?</a><!--/AYBAG:ilgili-->"
+   "tr": "<a href=\"/sinastri-nedir.html\">Sinastri: iki kişinin uyumu</a><a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir?</a><a href=\"/#cards\">Sinastri & uyum raporlarını keşfet</a><!--AYBAG:ilgili--><a href=\"/ask-haritasi-analizi.html\">Aşk Haritası</a><a href=\"/iliski-haritasi-analizi.html\">İlişki Haritası — Kompozit ve Davison</a><a href=\"/haritada-evlilik-gostergeleri.html\">Evlilik göstergeleri hesaplama</a><a href=\"/neden-hep-ayni-tip-insana-asik-oluyorum.html\">Neden hep aynı tip insana âşık oluyorum?</a><!--/AYBAG:ilgili-->",
+   "hazir": "<a href=\"/sinastri-nedir.html\">Synastry: the compatibility of two people</a><a href=\"/dogum-haritasi-nedir.html\">What is a birth chart?</a><a href=\"/#cards\">Explore synastry &amp; compatibility reports</a><!--AYBAG:ilgili--><a href=\"/ask-haritasi-analizi.html\">Love Chart</a><a href=\"/iliski-haritasi-analizi.html\">Relationship Chart — Composite &amp; Davison</a><a href=\"/haritada-evlilik-gostergeleri.html\">Marriage indicators calculator</a><a href=\"/neden-hep-ayni-tip-insana-asik-oluyorum.html\">Why do I keep falling for the same type?</a><!--/AYBAG:ilgili-->"
   },
   {
-   "id": 59,
+   "id": 58,
    "tur": "html",
    "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz. Kararlar her zaman senindir.",
    "hazir": "Astro Yuvam content is meant for self-awareness and guidance; it is not a definitive prediction. The decisions are always yours."
   },
   {
-   "id": 60,
+   "id": 59,
    "tur": "html",
    "tr": "← Tüm yazılar: Yıldız Günlüğü",
    "hazir": "← All articles: Star Journal"
   },
   {
-   "id": 61,
+   "id": 60,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 62,
+   "id": 61,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 63,
+   "id": 62,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 64,
+   "id": 63,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,13 +35,15 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "22 Arkana ve Anlamları: Kader Matrisi Arkana Hesaplama | Astro Yuvam"
+   "tr": "22 Arkana ve Anlamları: Kader Matrisi Arkana Hesaplama | Astro Yuvam",
+   "hazir": "The 22 Major Arcana: Meanings & Destiny Matrix Calculator | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "22 arkananın anlamı, ışık ve gölge yanı, aşkta ve işte nasıl çalıştığı. Doğum tarihinle kendi arkanalarını hesapla: Büyücü'den Aptal'a tam rehber.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "The meaning of each of the 22 Major Arcana, its light and shadow side, and how it shows up in love and work. Calculate your own arcana from your date of birth."
   },
   {
    "id": 7,
@@ -53,13 +56,15 @@
    "id": 8,
    "tur": "attr",
    "tr": "22 Arkana ve Anlamları: Kader Matrisi Arkana Hesaplama",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "The 22 Major Arcana: Meanings & Destiny Matrix Calculator"
   },
   {
    "id": 9,
    "tur": "attr",
    "tr": "22 arkananın anlamı, ışık ve gölge yanı, aşkta ve işte nasıl çalıştığı. Doğum tarihinle kendi arkanalarını hesapla: Büyücü'den Aptal'a tam rehber.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "The meaning of each of the 22 Major Arcana, its light and shadow side, and how it shows up in love and work. Calculate your own arcana from your date of birth."
   },
   {
    "id": 10,
@@ -86,6 +91,29 @@
     "Ana Sayfa",
     "Yıldız Günlüğü",
     "22 Arkana"
+   ],
+   "hazir": [
+    "The 22 Major Arcana: Meanings & Destiny Matrix Calculator",
+    "The meaning of each of the 22 Major Arcana, its light and shadow side, and how it shows up in love and work. Calculate your own arcana from your date of birth.",
+    "Astro Yuvam",
+    "Astro Yuvam",
+    "What is an arcana?",
+    "The arcana are 22 symbols that describe life's big themes. Each one is matched with a number and a human state: 1, The Magician, is about beginning; 13, Death, about endings and renewal; 22, The Fool, about a free new start. The Destiny Matrix places these 22 symbols in a person's chart based on their date of birth.",
+    "How do I calculate my arcana?",
+    "Look at the day you were born. If it's 22 or less, that number is your arcana. If it's more than 22, add its digits: for someone born on the 27th, 2 + 7 = 9, The Hermit. The same goes for the month and the year: add the digits of the year, and if the result is more than 22, add them again.",
+    "How many arcana are in the Destiny Matrix?",
+    "There are 22 arcana, and all of them are used. Some of them stand out in each person's chart: the three numbers from the birth day, month and year, their sum and the center number form the five main points of the chart.",
+    "Why is the 22nd arcana The Fool? Some places show it as 0.",
+    "In the tarot deck this card is numbered 0. Because the Destiny Matrix calculation never produces zero, the same symbol is used with the number 22. Its meaning is the same: a new beginning, freedom, not being boxed in.",
+    "Are Death, The Devil and The Tower bad arcana?",
+    "No. Their names may sound harsh, but their meanings aren't frightening. Death describes something ending so something new can begin, The Devil the bonds you can't let go of and a powerful pull, and The Tower a sudden change that brings clarity. Every arcana has a light side and a shadow side; none of them is simply good or bad.",
+    "What does an arcana's shadow side mean?",
+    "It's the same power used out of balance. For example, the light side of 4, The Emperor, is building order and protecting; its shadow side is trying to control everything. The shadow isn't a flaw; it's a sign of where that power is under strain.",
+    "Is an arcana the same as tarot?",
+    "Both use the same 22 symbols, but they work differently. In tarot you draw a card and look at the question of the moment. In the Destiny Matrix no cards are drawn; your arcana are calculated from your birth date and never change.",
+    "Home",
+    "Star Journal",
+    "The 22 Arcana"
    ]
   },
   {
@@ -141,2713 +169,3052 @@
   {
    "id": 19,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 20,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 21,
+   "id": 20,
    "tur": "attr",
    "tr": "Sayfa yolu",
    "ad": "aria-label",
    "hazir": "Breadcrumb"
   },
   {
+   "id": 21,
+   "tur": "html",
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#numeroloji\">Numeroloji &amp; Arkana</a><span class=\"ay\">›</span><span aria-current=\"page\">22 Arkana</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Star Journal</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#numeroloji\">Numerology &amp; Arcana</a><span class=\"ay\">›</span><span aria-current=\"page\">The 22 Arcana</span>"
+  },
+  {
    "id": 22,
    "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#numeroloji\">Numeroloji &amp; Arkana</a><span class=\"ay\">›</span><span aria-current=\"page\">22 Arkana</span>"
+   "tr": "22 Majör Arkana",
+   "hazir": "The 22 Major Arcana"
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "22 Majör Arkana"
+   "tr": "Kader Matrisi ve tarot geleneğinin temelini oluşturan 22 arketip. Her biri, insan yolculuğunun bir aşamasını ve bir yaşam enerjisini temsil eder. Aşağıdan bir arkana seç, ışık ve gölge yanlarını keşfet.",
+   "hazir": "The 22 archetypes at the heart of the Destiny Matrix and the tarot tradition. Each one represents a stage of the human journey and a life energy. Choose an arcana below and explore its light and shadow sides."
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "Kader Matrisi ve tarot geleneğinin temelini oluşturan 22 arketip. Her biri, insan yolculuğunun bir aşamasını ve bir yaşam enerjisini temsil eder. Aşağıdan bir arkana seç, ışık ve gölge yanlarını keşfet."
+   "tr": "Güncelleme: 12 Kasım 2026 · Astro Yuvam",
+   "hazir": "Updated: November 12, 2026 · Astro Yuvam"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "Güncelleme: 12 Kasım 2026 · Astro Yuvam"
+   "tr": "<strong>Arkana</strong>, hayatın büyük temalarını anlatan 22 semboldür. Kader Matrisi'nde bu semboller kart çekilerek değil, <strong>doğum tarihinden hesaplanarak</strong> bulunur: doğum günün 22 ya da daha küçükse arkanan o sayıdır; büyükse rakamları toplanır (27 → 2 + 7 = 9, Ermiş). Aşağıda kendi arkanalarını hesaplayabilir, 22 arkananın her birinin anlamını, ışık ve gölge yanını, aşkta ve işte nasıl çalıştığını okuyabilirsin.",
+   "hazir": "The <strong>arcana</strong> are 22 symbols that describe life's big themes. In the Destiny Matrix, these symbols aren't found by drawing cards but <strong>calculated from your date of birth</strong>: if the day you were born is 22 or less, that number is your arcana; if it's higher, its digits are added (27 → 2 + 7 = 9, The Hermit). Below you can calculate your own arcana and read what each of the 22 means, its light and shadow side, and how it works in love and at work."
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "<strong>Arkana</strong>, hayatın büyük temalarını anlatan 22 semboldür. Kader Matrisi'nde bu semboller kart çekilerek değil, <strong>doğum tarihinden hesaplanarak</strong> bulunur: doğum günün 22 ya da daha küçükse arkanan o sayıdır; büyükse rakamları toplanır (27 → 2 + 7 = 9, Ermiş). Aşağıda kendi arkanalarını hesaplayabilir, 22 arkananın her birinin anlamını, ışık ve gölge yanını, aşkta ve işte nasıl çalıştığını okuyabilirsin."
+   "tr": "Doğum tarihini seç, beş ana arkananı gör",
+   "hazir": "Choose your date of birth and see your five main arcana"
   },
   {
    "id": 27,
-   "tur": "html",
-   "tr": "Doğum tarihini seç, beş ana arkananı gör"
+   "tur": "attr",
+   "tr": "Gün",
+   "ad": "aria-label",
+   "hazir": "Day"
   },
   {
    "id": 28,
-   "tur": "attr",
+   "tur": "html",
    "tr": "Gün",
-   "ad": "aria-label"
+   "hazir": "Day"
   },
   {
    "id": 29,
-   "tur": "html",
-   "tr": "Gün"
+   "tur": "attr",
+   "tr": "Ay",
+   "ad": "aria-label",
+   "hazir": "Month"
   },
   {
    "id": 30,
-   "tur": "attr",
-   "tr": "Ay",
-   "ad": "aria-label"
-  },
-  {
-   "id": 31,
    "tur": "html",
    "tr": "Ay",
    "hazir": "The Moon"
   },
   {
+   "id": 31,
+   "tur": "html",
+   "tr": "Ocak",
+   "hazir": "January"
+  },
+  {
    "id": 32,
    "tur": "html",
-   "tr": "Ocak"
+   "tr": "Şubat",
+   "hazir": "February"
   },
   {
    "id": 33,
-   "tur": "html",
-   "tr": "Şubat"
-  },
-  {
-   "id": 34,
    "tur": "html",
    "tr": "Mart",
    "hazir": "March"
   },
   {
-   "id": 35,
+   "id": 34,
    "tur": "html",
    "tr": "Nisan",
    "hazir": "April"
   },
   {
-   "id": 36,
+   "id": 35,
    "tur": "html",
    "tr": "Mayıs",
    "hazir": "May"
   },
   {
-   "id": 37,
+   "id": 36,
    "tur": "html",
-   "tr": "Haziran"
+   "tr": "Haziran",
+   "hazir": "June"
   },
   {
-   "id": 38,
+   "id": 37,
    "tur": "html",
    "tr": "Temmuz",
    "hazir": "July"
   },
   {
-   "id": 39,
+   "id": 38,
    "tur": "html",
    "tr": "Ağustos",
    "hazir": "August"
   },
   {
-   "id": 40,
+   "id": 39,
    "tur": "html",
    "tr": "Eylül",
    "hazir": "September"
   },
   {
-   "id": 41,
+   "id": 40,
    "tur": "html",
-   "tr": "Ekim"
+   "tr": "Ekim",
+   "hazir": "October"
   },
   {
-   "id": 42,
+   "id": 41,
    "tur": "html",
    "tr": "Kasım",
    "hazir": "November"
   },
   {
-   "id": 43,
+   "id": 42,
    "tur": "html",
    "tr": "Aralık",
    "hazir": "December"
   },
   {
-   "id": 44,
+   "id": 43,
    "tur": "attr",
    "tr": "Yıl",
-   "ad": "aria-label"
+   "ad": "aria-label",
+   "hazir": "Year"
+  },
+  {
+   "id": 44,
+   "tur": "html",
+   "tr": "Yıl",
+   "hazir": "Year"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Yıl"
+   "tr": "Arkanalarımı Hesapla",
+   "hazir": "Calculate My Arcana"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "Arkanalarımı Hesapla"
+   "tr": "22 arkana listesi",
+   "hazir": "List of the 22 arcana"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "22 arkana listesi"
+   "tr": "\n    <a class=\"acard\" href=\"#arkana-1\"><span class=\"n2\">1</span><span><span class=\"ad\">Büyücü</span><br><span class=\"alt\">İrade ve Yaratım</span></span></a>\n    <a class=\"acard\" href=\"#arkana-2\"><span class=\"n2\">2</span><span><span class=\"ad\">Baş Rahibe</span><br><span class=\"alt\">Sezgi ve İç Bilgelik</span></span></a>\n    <a class=\"acard\" href=\"#arkana-3\"><span class=\"n2\">3</span><span><span class=\"ad\">İmparatoriçe</span><br><span class=\"alt\">Bolluk ve Yaratıcılık</span></span></a>\n    <a class=\"acard\" href=\"#arkana-4\"><span class=\"n2\">4</span><span><span class=\"ad\">İmparator</span><br><span class=\"alt\">Düzen ve Otorite</span></span></a>\n    <a class=\"acard\" href=\"#arkana-5\"><span class=\"n2\">5</span><span><span class=\"ad\">Aziz</span><br><span class=\"alt\">Gelenek ve Öğreti</span></span></a>\n    <a class=\"acard\" href=\"#arkana-6\"><span class=\"n2\">6</span><span><span class=\"ad\">Aşıklar</span><br><span class=\"alt\">Sevgi ve Seçim</span></span></a>\n    <a class=\"acard\" href=\"#arkana-7\"><span class=\"n2\">7</span><span><span class=\"ad\">Savaş Arabası</span><br><span class=\"alt\">İrade ve İlerleme</span></span></a>\n    <a class=\"acard\" href=\"#arkana-8\"><span class=\"n2\">8</span><span><span class=\"ad\">Adalet</span><br><span class=\"alt\">Denge ve Sorumluluk</span></span></a>\n    <a class=\"acard\" href=\"#arkana-9\"><span class=\"n2\">9</span><span><span class=\"ad\">Ermiş</span><br><span class=\"alt\">İçe Dönüş ve Arayış</span></span></a>\n    <a class=\"acard\" href=\"#arkana-10\"><span class=\"n2\">10</span><span><span class=\"ad\">Kader Çarkı</span><br><span class=\"alt\">Döngüler ve Değişim</span></span></a>\n    <a class=\"acard\" href=\"#arkana-11\"><span class=\"n2\">11</span><span><span class=\"ad\">Güç</span><br><span class=\"alt\">İç Güç ve Şefkatli Kuvvet</span></span></a>\n    <a class=\"acard\" href=\"#arkana-12\"><span class=\"n2\">12</span><span><span class=\"ad\">Asılan Adam</span><br><span class=\"alt\">Teslimiyet ve Yeni Bakış</span></span></a>\n    <a class=\"acard\" href=\"#arkana-13\"><span class=\"n2\">13</span><span><span class=\"ad\">Ölüm</span><br><span class=\"alt\">Dönüşüm ve Yenilenme</span></span></a>\n    <a class=\"acard\" href=\"#arkana-14\"><span class=\"n2\">14</span><span><span class=\"ad\">Denge</span><br><span class=\"alt\">Ölçülülük ve Uyum</span></span></a>\n    <a class=\"acard\" href=\"#arkana-15\"><span class=\"n2\">15</span><span><span class=\"ad\">Şeytan</span><br><span class=\"alt\">Bağlar ve Gölge</span></span></a>\n    <a class=\"acard\" href=\"#arkana-16\"><span class=\"n2\">16</span><span><span class=\"ad\">Kule</span><br><span class=\"alt\">Ani Değişim ve Gerçek</span></span></a>\n    <a class=\"acard\" href=\"#arkana-17\"><span class=\"n2\">17</span><span><span class=\"ad\">Yıldız</span><br><span class=\"alt\">Umut ve Şifa</span></span></a>\n    <a class=\"acard\" href=\"#arkana-18\"><span class=\"n2\">18</span><span><span class=\"ad\">Ay</span><br><span class=\"alt\">Bilinçdışı ve Sezgi</span></span></a>\n    <a class=\"acard\" href=\"#arkana-19\"><span class=\"n2\">19</span><span><span class=\"ad\">Güneş</span><br><span class=\"alt\">Neşe ve Aydınlanma</span></span></a>\n    <a class=\"acard\" href=\"#arkana-20\"><span class=\"n2\">20</span><span><span class=\"ad\">Mahkeme</span><br><span class=\"alt\">Uyanış ve Yeniden Doğuş</span></span></a>\n    <a class=\"acard\" href=\"#arkana-21\"><span class=\"n2\">21</span><span><span class=\"ad\">Dünya</span><br><span class=\"alt\">Tamamlanma ve Bütünlük</span></span></a>\n    <a class=\"acard\" href=\"#arkana-22\"><span class=\"n2\">22</span><span><span class=\"ad\">Aptal</span><br><span class=\"alt\">Yeni Başlangıç ve Özgürlük</span></span></a>\n  ",
+   "hazir": "\n    <a class=\"acard\" href=\"#arkana-1\"><span class=\"n2\">1</span><span><span class=\"ad\">The Magician</span><br><span class=\"alt\">Will and Creation</span></span></a>\n    <a class=\"acard\" href=\"#arkana-2\"><span class=\"n2\">2</span><span><span class=\"ad\">The High Priestess</span><br><span class=\"alt\">Intuition and Inner Wisdom</span></span></a>\n    <a class=\"acard\" href=\"#arkana-3\"><span class=\"n2\">3</span><span><span class=\"ad\">The Empress</span><br><span class=\"alt\">Abundance and Creativity</span></span></a>\n    <a class=\"acard\" href=\"#arkana-4\"><span class=\"n2\">4</span><span><span class=\"ad\">The Emperor</span><br><span class=\"alt\">Order and Authority</span></span></a>\n    <a class=\"acard\" href=\"#arkana-5\"><span class=\"n2\">5</span><span><span class=\"ad\">The Hierophant</span><br><span class=\"alt\">Tradition and Teaching</span></span></a>\n    <a class=\"acard\" href=\"#arkana-6\"><span class=\"n2\">6</span><span><span class=\"ad\">The Lovers</span><br><span class=\"alt\">Love and Choice</span></span></a>\n    <a class=\"acard\" href=\"#arkana-7\"><span class=\"n2\">7</span><span><span class=\"ad\">The Chariot</span><br><span class=\"alt\">Willpower and Progress</span></span></a>\n    <a class=\"acard\" href=\"#arkana-8\"><span class=\"n2\">8</span><span><span class=\"ad\">Justice</span><br><span class=\"alt\">Balance and Responsibility</span></span></a>\n    <a class=\"acard\" href=\"#arkana-9\"><span class=\"n2\">9</span><span><span class=\"ad\">The Hermit</span><br><span class=\"alt\">Introspection and Seeking</span></span></a>\n    <a class=\"acard\" href=\"#arkana-10\"><span class=\"n2\">10</span><span><span class=\"ad\">Wheel of Fortune</span><br><span class=\"alt\">Cycles and Change</span></span></a>\n    <a class=\"acard\" href=\"#arkana-11\"><span class=\"n2\">11</span><span><span class=\"ad\">Strength</span><br><span class=\"alt\">Inner Strength and Gentle Power</span></span></a>\n    <a class=\"acard\" href=\"#arkana-12\"><span class=\"n2\">12</span><span><span class=\"ad\">The Hanged Man</span><br><span class=\"alt\">Surrender and New Perspective</span></span></a>\n    <a class=\"acard\" href=\"#arkana-13\"><span class=\"n2\">13</span><span><span class=\"ad\">Death</span><br><span class=\"alt\">Transformation and Renewal</span></span></a>\n    <a class=\"acard\" href=\"#arkana-14\"><span class=\"n2\">14</span><span><span class=\"ad\">Temperance</span><br><span class=\"alt\">Moderation and Harmony</span></span></a>\n    <a class=\"acard\" href=\"#arkana-15\"><span class=\"n2\">15</span><span><span class=\"ad\">The Devil</span><br><span class=\"alt\">Attachment and Shadow</span></span></a>\n    <a class=\"acard\" href=\"#arkana-16\"><span class=\"n2\">16</span><span><span class=\"ad\">The Tower</span><br><span class=\"alt\">Sudden Change and Truth</span></span></a>\n    <a class=\"acard\" href=\"#arkana-17\"><span class=\"n2\">17</span><span><span class=\"ad\">The Star</span><br><span class=\"alt\">Hope and Healing</span></span></a>\n    <a class=\"acard\" href=\"#arkana-18\"><span class=\"n2\">18</span><span><span class=\"ad\">The Moon</span><br><span class=\"alt\">The Unconscious and Intuition</span></span></a>\n    <a class=\"acard\" href=\"#arkana-19\"><span class=\"n2\">19</span><span><span class=\"ad\">The Sun</span><br><span class=\"alt\">Joy and Illumination</span></span></a>\n    <a class=\"acard\" href=\"#arkana-20\"><span class=\"n2\">20</span><span><span class=\"ad\">Judgement</span><br><span class=\"alt\">Awakening and Rebirth</span></span></a>\n    <a class=\"acard\" href=\"#arkana-21\"><span class=\"n2\">21</span><span><span class=\"ad\">The World</span><br><span class=\"alt\">Completion and Wholeness</span></span></a>\n    <a class=\"acard\" href=\"#arkana-22\"><span class=\"n2\">22</span><span><span class=\"ad\">The Fool</span><br><span class=\"alt\">New Beginnings and Freedom</span></span></a>\n  "
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "\n    <a class=\"acard\" href=\"#arkana-1\"><span class=\"n2\">1</span><span><span class=\"ad\">Büyücü</span><br><span class=\"alt\">İrade ve Yaratım</span></span></a>\n    <a class=\"acard\" href=\"#arkana-2\"><span class=\"n2\">2</span><span><span class=\"ad\">Baş Rahibe</span><br><span class=\"alt\">Sezgi ve İç Bilgelik</span></span></a>\n    <a class=\"acard\" href=\"#arkana-3\"><span class=\"n2\">3</span><span><span class=\"ad\">İmparatoriçe</span><br><span class=\"alt\">Bolluk ve Yaratıcılık</span></span></a>\n    <a class=\"acard\" href=\"#arkana-4\"><span class=\"n2\">4</span><span><span class=\"ad\">İmparator</span><br><span class=\"alt\">Düzen ve Otorite</span></span></a>\n    <a class=\"acard\" href=\"#arkana-5\"><span class=\"n2\">5</span><span><span class=\"ad\">Aziz</span><br><span class=\"alt\">Gelenek ve Öğreti</span></span></a>\n    <a class=\"acard\" href=\"#arkana-6\"><span class=\"n2\">6</span><span><span class=\"ad\">Aşıklar</span><br><span class=\"alt\">Sevgi ve Seçim</span></span></a>\n    <a class=\"acard\" href=\"#arkana-7\"><span class=\"n2\">7</span><span><span class=\"ad\">Savaş Arabası</span><br><span class=\"alt\">İrade ve İlerleme</span></span></a>\n    <a class=\"acard\" href=\"#arkana-8\"><span class=\"n2\">8</span><span><span class=\"ad\">Adalet</span><br><span class=\"alt\">Denge ve Sorumluluk</span></span></a>\n    <a class=\"acard\" href=\"#arkana-9\"><span class=\"n2\">9</span><span><span class=\"ad\">Ermiş</span><br><span class=\"alt\">İçe Dönüş ve Arayış</span></span></a>\n    <a class=\"acard\" href=\"#arkana-10\"><span class=\"n2\">10</span><span><span class=\"ad\">Kader Çarkı</span><br><span class=\"alt\">Döngüler ve Değişim</span></span></a>\n    <a class=\"acard\" href=\"#arkana-11\"><span class=\"n2\">11</span><span><span class=\"ad\">Güç</span><br><span class=\"alt\">İç Güç ve Şefkatli Kuvvet</span></span></a>\n    <a class=\"acard\" href=\"#arkana-12\"><span class=\"n2\">12</span><span><span class=\"ad\">Asılan Adam</span><br><span class=\"alt\">Teslimiyet ve Yeni Bakış</span></span></a>\n    <a class=\"acard\" href=\"#arkana-13\"><span class=\"n2\">13</span><span><span class=\"ad\">Ölüm</span><br><span class=\"alt\">Dönüşüm ve Yenilenme</span></span></a>\n    <a class=\"acard\" href=\"#arkana-14\"><span class=\"n2\">14</span><span><span class=\"ad\">Denge</span><br><span class=\"alt\">Ölçülülük ve Uyum</span></span></a>\n    <a class=\"acard\" href=\"#arkana-15\"><span class=\"n2\">15</span><span><span class=\"ad\">Şeytan</span><br><span class=\"alt\">Bağlar ve Gölge</span></span></a>\n    <a class=\"acard\" href=\"#arkana-16\"><span class=\"n2\">16</span><span><span class=\"ad\">Kule</span><br><span class=\"alt\">Ani Değişim ve Gerçek</span></span></a>\n    <a class=\"acard\" href=\"#arkana-17\"><span class=\"n2\">17</span><span><span class=\"ad\">Yıldız</span><br><span class=\"alt\">Umut ve Şifa</span></span></a>\n    <a class=\"acard\" href=\"#arkana-18\"><span class=\"n2\">18</span><span><span class=\"ad\">Ay</span><br><span class=\"alt\">Bilinçdışı ve Sezgi</span></span></a>\n    <a class=\"acard\" href=\"#arkana-19\"><span class=\"n2\">19</span><span><span class=\"ad\">Güneş</span><br><span class=\"alt\">Neşe ve Aydınlanma</span></span></a>\n    <a class=\"acard\" href=\"#arkana-20\"><span class=\"n2\">20</span><span><span class=\"ad\">Mahkeme</span><br><span class=\"alt\">Uyanış ve Yeniden Doğuş</span></span></a>\n    <a class=\"acard\" href=\"#arkana-21\"><span class=\"n2\">21</span><span><span class=\"ad\">Dünya</span><br><span class=\"alt\">Tamamlanma ve Bütünlük</span></span></a>\n    <a class=\"acard\" href=\"#arkana-22\"><span class=\"n2\">22</span><span><span class=\"ad\">Aptal</span><br><span class=\"alt\">Yeni Başlangıç ve Özgürlük</span></span></a>\n  "
+   "tr": "Arkana nasıl hesaplanır?",
+   "hazir": "How Is Your Arcana Calculated?"
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "Arkana nasıl hesaplanır?"
+   "tr": "Hesap üç sayıyla başlar: doğum günün, doğum ayın ve doğum yılın. Kural tektir: <strong>sayı 22'den büyükse rakamları toplanır</strong>, 22 ya da daha küçük olana kadar.",
+   "hazir": "The calculation starts with three numbers: the day, month and year you were born. There's just one rule: <strong>if a number is greater than 22, add its digits</strong>, until it's 22 or less."
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Hesap üç sayıyla başlar: doğum günün, doğum ayın ve doğum yılın. Kural tektir: <strong>sayı 22'den büyükse rakamları toplanır</strong>, 22 ya da daha küçük olana kadar."
+   "tr": "<strong>Örnek: 27 Ağustos 1994.</strong> Gün 27 → 2 + 7 = <strong>9</strong> (Ermiş). Ay 8 → <strong>8</strong> (Adalet). Yıl 1 + 9 + 9 + 4 = 23 → 2 + 3 = <strong>5</strong> (Aziz). Bu üçünün toplamı 9 + 8 + 5 = <strong>22</strong> (Aptal) dördüncü sayıdır. Dördünün toplamı 44 → 4 + 4 = <strong>8</strong> (Adalet) haritanın merkezidir.",
+   "hazir": "<strong>Example: August 27, 1994.</strong> Day 27 → 2 + 7 = <strong>9</strong> (The Hermit). Month 8 → <strong>8</strong> (Justice). Year 1 + 9 + 9 + 4 = 23 → 2 + 3 = <strong>5</strong> (The Hierophant). The sum of these three, 9 + 8 + 5 = <strong>22</strong> (The Fool), is the fourth number. The sum of all four is 44 → 4 + 4 = <strong>8</strong> (Justice), the center of the chart."
   },
   {
    "id": 51,
-   "tur": "html",
-   "tr": "<strong>Örnek: 27 Ağustos 1994.</strong> Gün 27 → 2 + 7 = <strong>9</strong> (Ermiş). Ay 8 → <strong>8</strong> (Adalet). Yıl 1 + 9 + 9 + 4 = 23 → 2 + 3 = <strong>5</strong> (Aziz). Bu üçünün toplamı 9 + 8 + 5 = <strong>22</strong> (Aptal) dördüncü sayıdır. Dördünün toplamı 44 → 4 + 4 = <strong>8</strong> (Adalet) haritanın merkezidir."
-  },
-  {
-   "id": 52,
    "tur": "html",
    "tr": "Nokta",
    "hazir": "Point"
   },
   {
+   "id": 52,
+   "tur": "html",
+   "tr": "Nasıl bulunur",
+   "hazir": "How it's found"
+  },
+  {
    "id": 53,
    "tur": "html",
-   "tr": "Nasıl bulunur"
+   "tr": "Ne anlatır",
+   "hazir": "What it describes"
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "Ne anlatır"
+   "tr": "Gün arkanası",
+   "hazir": "Day arcana"
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "Gün arkanası"
+   "tr": "Doğum günü",
+   "hazir": "Day of birth"
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "Doğum günü"
+   "tr": "Dışarıdan nasıl göründüğün, doğal tavrın",
+   "hazir": "How you come across, your natural manner"
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "Dışarıdan nasıl göründüğün, doğal tavrın"
+   "tr": "Ay arkanası",
+   "hazir": "Month arcana"
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "Ay arkanası"
+   "tr": "Doğum ayı",
+   "hazir": "Month of birth"
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "Doğum ayı"
+   "tr": "Seni neyin beslediği, içindeki kaynak",
+   "hazir": "What nourishes you, your inner resource"
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "Seni neyin beslediği, içindeki kaynak"
+   "tr": "Yıl arkanası",
+   "hazir": "Year arcana"
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "Yıl arkanası"
+   "tr": "Yılın rakamları toplamı",
+   "hazir": "Sum of the year's digits"
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "Yılın rakamları toplamı"
+   "tr": "Yanında getirdiğin eski dersler",
+   "hazir": "Old lessons you bring with you"
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "Yanında getirdiğin eski dersler"
+   "tr": "Dördüncü arkana",
+   "hazir": "Fourth arcana"
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "Dördüncü arkana"
+   "tr": "Gün + ay + yıl",
+   "hazir": "Day + month + year"
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "Gün + ay + yıl"
+   "tr": "Hayatta en çok sınandığın yer",
+   "hazir": "Where life tests you most"
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "Hayatta en çok sınandığın yer"
+   "tr": "Merkez arkanası",
+   "hazir": "Center arcana"
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "Merkez arkanası"
+   "tr": "Dört sayının toplamı",
+   "hazir": "Sum of the four numbers"
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "Dört sayının toplamı"
+   "tr": "Kendini en rahat hissettiğin hâl, özün",
+   "hazir": "Where you feel most at ease, your core"
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "Kendini en rahat hissettiğin hâl, özün"
+   "tr": "Bu beş nokta haritanın iskeletidir. Tam Kader Matrisi'nde bunların arasındaki hatlar da hesaplanır: aşk hattı, para hattı, yetenekler, yaş dönemleri. Yöntemin ayrıntısı için <a href=\"/kader-matrisi-nedir.html\">Kader Matrisi nedir</a> yazısına, arkanaların tarot ve astrolojiyle bağı için <a href=\"/major-minor-arkana-nedir.html\">Majör ve Minör Arkana</a> yazısına bakabilirsin.",
+   "hazir": "These five points are the skeleton of the chart. The full Destiny Matrix also calculates the lines between them: the love line, the money line, talents and age periods. For the details of the method, see our <a href=\"/kader-matrisi-nedir.html\">What Is the Destiny Matrix?</a> guide, and for how the arcana connect with tarot and astrology, our <a href=\"/major-minor-arkana-nedir.html\">Major and Minor Arcana</a> guide."
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Bu beş nokta haritanın iskeletidir. Tam Kader Matrisi'nde bunların arasındaki hatlar da hesaplanır: aşk hattı, para hattı, yetenekler, yaş dönemleri. Yöntemin ayrıntısı için <a href=\"/kader-matrisi-nedir.html\">Kader Matrisi nedir</a> yazısına, arkanaların tarot ve astrolojiyle bağı için <a href=\"/major-minor-arkana-nedir.html\">Majör ve Minör Arkana</a> yazısına bakabilirsin."
+   "tr": "22 arkana tek tabloda",
+   "hazir": "The 22 arcana in one table"
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "22 arkana tek tabloda"
+   "tr": "No",
+   "hazir": "No."
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "No"
+   "tr": "Arkana",
+   "hazir": "Arcana"
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "Arkana"
+   "tr": "Teması",
+   "hazir": "Theme"
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "Teması"
+   "tr": "Işık yanı",
+   "hazir": "Light side"
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "Işık yanı"
+   "tr": "Gölge yanı",
+   "hazir": "Shadow side"
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "Gölge yanı"
+   "tr": "<a href=\"#arkana-1\">Büyücü</a>",
+   "hazir": "<a href=\"#arkana-1\">The Magician</a>"
   },
   {
    "id": 77,
    "tur": "html",
-   "tr": "<a href=\"#arkana-1\">Büyücü</a>"
+   "tr": "İrade ve Yaratım",
+   "hazir": "Will and Creation"
   },
   {
    "id": 78,
-   "tur": "html",
-   "tr": "İrade ve Yaratım"
-  },
-  {
-   "id": 79,
    "tur": "html",
    "tr": "Girişkenlik, ustalık, özgüven, tezahür gücü",
    "hazir": "Initiative, mastery, self-confidence, the power to manifest"
   },
   {
-   "id": 80,
+   "id": 79,
    "tur": "html",
    "tr": "Enerjiyi dağıtma, manipülasyon, potansiyeli boşa harcama",
    "hazir": "Scattering your energy, manipulation, wasting your potential"
   },
   {
+   "id": 80,
+   "tur": "html",
+   "tr": "<a href=\"#arkana-2\">Baş Rahibe</a>",
+   "hazir": "<a href=\"#arkana-2\">The High Priestess</a>"
+  },
+  {
    "id": 81,
    "tur": "html",
-   "tr": "<a href=\"#arkana-2\">Baş Rahibe</a>"
+   "tr": "Sezgi ve İç Bilgelik",
+   "hazir": "Intuition and Inner Wisdom"
   },
   {
    "id": 82,
-   "tur": "html",
-   "tr": "Sezgi ve İç Bilgelik"
-  },
-  {
-   "id": 83,
    "tur": "html",
    "tr": "Derin sezgi, sabır, iç bilgelik, farkındalık",
    "hazir": "Deep intuition, patience, inner wisdom, awareness"
   },
   {
-   "id": 84,
+   "id": 83,
    "tur": "html",
    "tr": "Aşırı içe kapanma, sırların yükü, duygulardan kopukluk",
    "hazir": "Withdrawing too far, the weight of secrets, being cut off from your feelings"
   },
   {
+   "id": 84,
+   "tur": "html",
+   "tr": "<a href=\"#arkana-3\">İmparatoriçe</a>",
+   "hazir": "<a href=\"#arkana-3\">The Empress</a>"
+  },
+  {
    "id": 85,
    "tur": "html",
-   "tr": "<a href=\"#arkana-3\">İmparatoriçe</a>"
+   "tr": "Bolluk ve Yaratıcılık",
+   "hazir": "Abundance and Creativity"
   },
   {
    "id": 86,
-   "tur": "html",
-   "tr": "Bolluk ve Yaratıcılık"
-  },
-  {
-   "id": 87,
    "tur": "html",
    "tr": "Yaratıcılık, besleyicilik, sıcaklık, bolluk",
    "hazir": "Creativity, nurturing, warmth, abundance"
   },
   {
-   "id": 88,
+   "id": 87,
    "tur": "html",
    "tr": "Aşırı sahiplenme, boğuculuk, tembellik, bağımlılık",
    "hazir": "Possessiveness, smothering, laziness, dependence"
   },
   {
+   "id": 88,
+   "tur": "html",
+   "tr": "<a href=\"#arkana-4\">İmparator</a>",
+   "hazir": "<a href=\"#arkana-4\">The Emperor</a>"
+  },
+  {
    "id": 89,
    "tur": "html",
-   "tr": "<a href=\"#arkana-4\">İmparator</a>"
+   "tr": "Düzen ve Otorite",
+   "hazir": "Order and Authority"
   },
   {
    "id": 90,
-   "tur": "html",
-   "tr": "Düzen ve Otorite"
-  },
-  {
-   "id": 91,
    "tur": "html",
    "tr": "Liderlik, disiplin, güvenilirlik, koruyuculuk",
    "hazir": "Leadership, discipline, reliability, protectiveness"
   },
   {
-   "id": 92,
+   "id": 91,
    "tur": "html",
    "tr": "Katılık, aşırı kontrol, baskı, esneksizlik",
    "hazir": "Rigidity, overcontrol, pressure, inflexibility"
   },
   {
+   "id": 92,
+   "tur": "html",
+   "tr": "<a href=\"#arkana-5\">Aziz</a>",
+   "hazir": "<a href=\"#arkana-5\">The Hierophant</a>"
+  },
+  {
    "id": 93,
    "tur": "html",
-   "tr": "<a href=\"#arkana-5\">Aziz</a>"
+   "tr": "Gelenek ve Öğreti",
+   "hazir": "Tradition and Teaching"
   },
   {
    "id": 94,
-   "tur": "html",
-   "tr": "Gelenek ve Öğreti"
-  },
-  {
-   "id": 95,
    "tur": "html",
    "tr": "Bilgelik aktarımı, değerler, aidiyet, rehberlik",
    "hazir": "Passing on wisdom, values, belonging, guidance"
   },
   {
-   "id": 96,
+   "id": 95,
    "tur": "html",
    "tr": "Dogmatizm, kalıplara körü körüne bağlılık, esneksizlik",
    "hazir": "Dogmatism, blindly following set patterns, inflexibility"
   },
   {
+   "id": 96,
+   "tur": "html",
+   "tr": "<a href=\"#arkana-6\">Aşıklar</a>",
+   "hazir": "<a href=\"#arkana-6\">The Lovers</a>"
+  },
+  {
    "id": 97,
    "tur": "html",
-   "tr": "<a href=\"#arkana-6\">Aşıklar</a>"
+   "tr": "Sevgi ve Seçim",
+   "hazir": "Love and Choice"
   },
   {
    "id": 98,
-   "tur": "html",
-   "tr": "Sevgi ve Seçim"
-  },
-  {
-   "id": 99,
    "tur": "html",
    "tr": "Derin bağ, uyum, kalpten seçim, samimiyet",
    "hazir": "Deep connection, harmony, choosing from the heart, sincerity"
   },
   {
-   "id": 100,
+   "id": 99,
    "tur": "html",
    "tr": "Kararsızlık, uyumsuzluk, bağımlılık, değerlerden sapma",
    "hazir": "Indecision, disharmony, dependence, straying from your values"
   },
   {
+   "id": 100,
+   "tur": "html",
+   "tr": "<a href=\"#arkana-7\">Savaş Arabası</a>",
+   "hazir": "<a href=\"#arkana-7\">The Chariot</a>"
+  },
+  {
    "id": 101,
    "tur": "html",
-   "tr": "<a href=\"#arkana-7\">Savaş Arabası</a>"
+   "tr": "İrade ve İlerleme",
+   "hazir": "Willpower and Progress"
   },
   {
    "id": 102,
-   "tur": "html",
-   "tr": "İrade ve İlerleme"
-  },
-  {
-   "id": 103,
    "tur": "html",
    "tr": "Kararlılık, öz disiplin, hedefe yürüme, irade",
    "hazir": "Determination, self-discipline, going after your goals, willpower"
   },
   {
-   "id": 104,
+   "id": 103,
    "tur": "html",
    "tr": "Aşırı kontrol, saldırganlık, yön kaybı, tükenme",
    "hazir": "Overcontrol, aggression, losing direction, burnout"
   },
   {
+   "id": 104,
+   "tur": "html",
+   "tr": "<a href=\"#arkana-8\">Adalet</a>",
+   "hazir": "<a href=\"#arkana-8\">Justice</a>"
+  },
+  {
    "id": 105,
    "tur": "html",
-   "tr": "<a href=\"#arkana-8\">Adalet</a>"
+   "tr": "Denge ve Sorumluluk",
+   "hazir": "Balance and Responsibility"
   },
   {
    "id": 106,
-   "tur": "html",
-   "tr": "Denge ve Sorumluluk"
-  },
-  {
-   "id": 107,
    "tur": "html",
    "tr": "Adillik, netlik, dürüstlük, hesap verebilirlik",
    "hazir": "Fairness, clarity, honesty, accountability"
   },
   {
-   "id": 108,
+   "id": 107,
    "tur": "html",
    "tr": "Katı yargı, dengesizlik, sorumluluktan kaçış, acımasızlık",
    "hazir": "Harsh judgment, imbalance, dodging responsibility, ruthlessness"
   },
   {
+   "id": 108,
+   "tur": "html",
+   "tr": "<a href=\"#arkana-9\">Ermiş</a>",
+   "hazir": "<a href=\"#arkana-9\">The Hermit</a>"
+  },
+  {
    "id": 109,
    "tur": "html",
-   "tr": "<a href=\"#arkana-9\">Ermiş</a>"
+   "tr": "İçe Dönüş ve Arayış",
+   "hazir": "Introspection and Seeking"
   },
   {
    "id": 110,
-   "tur": "html",
-   "tr": "İçe Dönüş ve Arayış"
-  },
-  {
-   "id": 111,
    "tur": "html",
    "tr": "İç bilgelik, olgunluk, kendini tanıma, sabır",
    "hazir": "Inner wisdom, maturity, self-knowledge, patience"
   },
   {
-   "id": 112,
+   "id": 111,
    "tur": "html",
    "tr": "Yalıtılma, aşırı içe kapanma, kopukluk, katı münzevilik",
    "hazir": "Isolation, withdrawing too far, disconnection, rigid solitude"
   },
   {
+   "id": 112,
+   "tur": "html",
+   "tr": "<a href=\"#arkana-10\">Kader Çarkı</a>",
+   "hazir": "<a href=\"#arkana-10\">Wheel of Fortune</a>"
+  },
+  {
    "id": 113,
    "tur": "html",
-   "tr": "<a href=\"#arkana-10\">Kader Çarkı</a>"
+   "tr": "Döngüler ve Değişim",
+   "hazir": "Cycles and Change"
   },
   {
    "id": 114,
-   "tur": "html",
-   "tr": "Döngüler ve Değişim"
-  },
-  {
-   "id": 115,
    "tur": "html",
    "tr": "Akışa güven, fırsat, yenilenme, uyum sağlama",
    "hazir": "Trusting the flow, opportunity, renewal, adaptability"
   },
   {
-   "id": 116,
+   "id": 115,
    "tur": "html",
    "tr": "Değişime direnç, kadere edilgen teslimiyet, kontrol kaybı korkusu",
    "hazir": "Resisting change, passive surrender to fate, fear of losing control"
   },
   {
+   "id": 116,
+   "tur": "html",
+   "tr": "<a href=\"#arkana-11\">Güç</a>",
+   "hazir": "<a href=\"#arkana-11\">Strength</a>"
+  },
+  {
    "id": 117,
    "tur": "html",
-   "tr": "<a href=\"#arkana-11\">Güç</a>"
+   "tr": "İç Güç ve Şefkatli Kuvvet",
+   "hazir": "Inner Strength and Gentle Power"
   },
   {
    "id": 118,
-   "tur": "html",
-   "tr": "İç Güç ve Şefkatli Kuvvet"
-  },
-  {
-   "id": 119,
    "tur": "html",
    "tr": "Sakin güç, sabır, cesaret, öz denetim",
    "hazir": "Quiet strength, patience, courage, self-control"
   },
   {
-   "id": 120,
+   "id": 119,
    "tur": "html",
    "tr": "Bastırılmış öfke, güçsüzlük hissi, aşırılık, kontrol kaybı",
    "hazir": "Suppressed anger, feeling powerless, excess, losing control"
   },
   {
+   "id": 120,
+   "tur": "html",
+   "tr": "<a href=\"#arkana-12\">Asılan Adam</a>",
+   "hazir": "<a href=\"#arkana-12\">The Hanged Man</a>"
+  },
+  {
    "id": 121,
    "tur": "html",
-   "tr": "<a href=\"#arkana-12\">Asılan Adam</a>"
+   "tr": "Teslimiyet ve Yeni Bakış",
+   "hazir": "Surrender and New Perspective"
   },
   {
    "id": 122,
-   "tur": "html",
-   "tr": "Teslimiyet ve Yeni Bakış"
-  },
-  {
-   "id": 123,
    "tur": "html",
    "tr": "Yeni perspektif, bırakabilme, kabulleniş, sabır",
    "hazir": "New perspective, letting go, acceptance, patience"
   },
   {
-   "id": 124,
+   "id": 123,
    "tur": "html",
    "tr": "Kurban rolü, atalet, boşuna fedakârlık, sıkışıp kalma",
    "hazir": "Playing the victim, inertia, pointless sacrifice, feeling stuck"
   },
   {
+   "id": 124,
+   "tur": "html",
+   "tr": "<a href=\"#arkana-13\">Ölüm</a>",
+   "hazir": "<a href=\"#arkana-13\">Death</a>"
+  },
+  {
    "id": 125,
    "tur": "html",
-   "tr": "<a href=\"#arkana-13\">Ölüm</a>"
+   "tr": "Dönüşüm ve Yenilenme",
+   "hazir": "Transformation and Renewal"
   },
   {
    "id": 126,
-   "tur": "html",
-   "tr": "Dönüşüm ve Yenilenme"
-  },
-  {
-   "id": 127,
    "tur": "html",
    "tr": "Derin dönüşüm, yenilenme, kabuk değiştirme, kapanış",
    "hazir": "Deep transformation, renewal, shedding an old skin, closure"
   },
   {
-   "id": 128,
+   "id": 127,
    "tur": "html",
    "tr": "Değişime direnç, geçmişe tutunma, kapanamayan kapılar",
    "hazir": "Resisting change, clinging to the past, doors that never close"
   },
   {
+   "id": 128,
+   "tur": "html",
+   "tr": "<a href=\"#arkana-14\">Denge</a>",
+   "hazir": "<a href=\"#arkana-14\">Temperance</a>"
+  },
+  {
    "id": 129,
    "tur": "html",
-   "tr": "<a href=\"#arkana-14\">Denge</a>"
+   "tr": "Ölçülülük ve Uyum",
+   "hazir": "Moderation and Harmony"
   },
   {
    "id": 130,
-   "tur": "html",
-   "tr": "Ölçülülük ve Uyum"
-  },
-  {
-   "id": 131,
    "tur": "html",
    "tr": "İç denge, sabır, uyumlama, ölçülülük",
    "hazir": "Inner balance, patience, harmonizing, moderation"
   },
   {
-   "id": 132,
+   "id": 131,
    "tur": "html",
    "tr": "Aşırılık, sabırsızlık, uyumsuzluk, denge kaybı",
    "hazir": "Excess, impatience, disharmony, losing your balance"
   },
   {
+   "id": 132,
+   "tur": "html",
+   "tr": "<a href=\"#arkana-15\">Şeytan</a>",
+   "hazir": "<a href=\"#arkana-15\">The Devil</a>"
+  },
+  {
    "id": 133,
    "tur": "html",
-   "tr": "<a href=\"#arkana-15\">Şeytan</a>"
+   "tr": "Bağlar ve Gölge",
+   "hazir": "Attachment and Shadow"
   },
   {
    "id": 134,
-   "tur": "html",
-   "tr": "Bağlar ve Gölge"
-  },
-  {
-   "id": 135,
    "tur": "html",
    "tr": "Gölgeyle yüzleşme, arzunun gücünü tanıma, özgürleşme",
    "hazir": "Facing your shadow, recognizing the power of desire, liberation"
   },
   {
-   "id": 136,
+   "id": 135,
    "tur": "html",
    "tr": "Bağımlılık, takıntı, kısıtlanma, korkuya teslimiyet",
    "hazir": "Dependence, obsession, feeling restricted, giving in to fear"
   },
   {
+   "id": 136,
+   "tur": "html",
+   "tr": "<a href=\"#arkana-16\">Kule</a>",
+   "hazir": "<a href=\"#arkana-16\">The Tower</a>"
+  },
+  {
    "id": 137,
    "tur": "html",
-   "tr": "<a href=\"#arkana-16\">Kule</a>"
+   "tr": "Ani Değişim ve Gerçek",
+   "hazir": "Sudden Change and Truth"
   },
   {
    "id": 138,
-   "tur": "html",
-   "tr": "Ani Değişim ve Gerçek"
-  },
-  {
-   "id": 139,
    "tur": "html",
    "tr": "Sahte yapıların yıkılıp gerçeğin ortaya çıkması, özgürleşme",
    "hazir": "False structures falling so the truth can come out, liberation"
   },
   {
-   "id": 140,
+   "id": 139,
    "tur": "html",
    "tr": "Kriz korkusu, kaos, yıkımdan ders çıkaramama",
    "hazir": "Fear of crisis, chaos, failing to learn from the collapse"
   },
   {
+   "id": 140,
+   "tur": "html",
+   "tr": "<a href=\"#arkana-17\">Yıldız</a>",
+   "hazir": "<a href=\"#arkana-17\">The Star</a>"
+  },
+  {
    "id": 141,
    "tur": "html",
-   "tr": "<a href=\"#arkana-17\">Yıldız</a>"
+   "tr": "Umut ve Şifa",
+   "hazir": "Hope and Healing"
   },
   {
    "id": 142,
-   "tur": "html",
-   "tr": "Umut ve Şifa"
-  },
-  {
-   "id": 143,
    "tur": "html",
    "tr": "Umut, huzur, ilham, iyileşme",
    "hazir": "Hope, peace, inspiration, healing"
   },
   {
-   "id": 144,
+   "id": 143,
    "tur": "html",
    "tr": "Umutsuzluk, kopukluk, hayal kırıklığı, inanç kaybı",
    "hazir": "Hopelessness, disconnection, disappointment, loss of faith"
   },
   {
+   "id": 144,
+   "tur": "html",
+   "tr": "<a href=\"#arkana-18\">Ay</a>",
+   "hazir": "<a href=\"#arkana-18\">The Moon</a>"
+  },
+  {
    "id": 145,
    "tur": "html",
-   "tr": "<a href=\"#arkana-18\">Ay</a>"
+   "tr": "Bilinçdışı ve Sezgi",
+   "hazir": "The Unconscious and Intuition"
   },
   {
    "id": 146,
-   "tur": "html",
-   "tr": "Bilinçdışı ve Sezgi"
-  },
-  {
-   "id": 147,
    "tur": "html",
    "tr": "Derin sezgi, hayal gücü, iç dünyaya yolculuk",
    "hazir": "Deep intuition, imagination, exploring your inner world"
   },
   {
-   "id": 148,
+   "id": 147,
    "tur": "html",
    "tr": "Yanılsama, korku, belirsizlik, aldanma",
    "hazir": "Illusion, fear, uncertainty, deception"
   },
   {
+   "id": 148,
+   "tur": "html",
+   "tr": "<a href=\"#arkana-19\">Güneş</a>",
+   "hazir": "<a href=\"#arkana-19\">The Sun</a>"
+  },
+  {
    "id": 149,
    "tur": "html",
-   "tr": "<a href=\"#arkana-19\">Güneş</a>"
+   "tr": "Neşe ve Aydınlanma",
+   "hazir": "Joy and Illumination"
   },
   {
    "id": 150,
-   "tur": "html",
-   "tr": "Neşe ve Aydınlanma"
-  },
-  {
-   "id": 151,
    "tur": "html",
    "tr": "Sevinç, başarı, sıcaklık, berraklık",
    "hazir": "Joy, success, warmth, clarity"
   },
   {
-   "id": 152,
+   "id": 151,
    "tur": "html",
    "tr": "Aşırı iyimserlik, ego şişmesi, tükenme, yüzeysellik",
    "hazir": "Overoptimism, an inflated ego, burnout, superficiality"
   },
   {
+   "id": 152,
+   "tur": "html",
+   "tr": "<a href=\"#arkana-20\">Mahkeme</a>",
+   "hazir": "<a href=\"#arkana-20\">Judgement</a>"
+  },
+  {
    "id": 153,
    "tur": "html",
-   "tr": "<a href=\"#arkana-20\">Mahkeme</a>"
+   "tr": "Uyanış ve Yeniden Doğuş",
+   "hazir": "Awakening and Rebirth"
   },
   {
    "id": 154,
-   "tur": "html",
-   "tr": "Uyanış ve Yeniden Doğuş"
-  },
-  {
-   "id": 155,
    "tur": "html",
    "tr": "Uyanış, yenilenme, geçmişle barışma, affediş",
    "hazir": "Awakening, renewal, making peace with the past, forgiveness"
   },
   {
-   "id": 156,
+   "id": 155,
    "tur": "html",
    "tr": "Özeleştiride sertlik, geçmişe takılma, çağrıyı duymama",
    "hazir": "Harsh self-criticism, getting stuck in the past, not hearing the call"
   },
   {
+   "id": 156,
+   "tur": "html",
+   "tr": "<a href=\"#arkana-21\">Dünya</a>",
+   "hazir": "<a href=\"#arkana-21\">The World</a>"
+  },
+  {
    "id": 157,
    "tur": "html",
-   "tr": "<a href=\"#arkana-21\">Dünya</a>"
+   "tr": "Tamamlanma ve Bütünlük",
+   "hazir": "Completion and Wholeness"
   },
   {
    "id": 158,
-   "tur": "html",
-   "tr": "Tamamlanma ve Bütünlük"
-  },
-  {
-   "id": 159,
    "tur": "html",
    "tr": "Tamamlanma, bütünleşme, başarı, tatmin",
    "hazir": "Completion, integration, success, fulfillment"
   },
   {
-   "id": 160,
+   "id": 159,
    "tur": "html",
    "tr": "Kapatamamak, eksiklik hissi, tamamlanmamışlık, tıkanma",
    "hazir": "Not being able to close a chapter, a sense of lack, unfinished business, feeling blocked"
   },
   {
+   "id": 160,
+   "tur": "html",
+   "tr": "<a href=\"#arkana-22\">Aptal</a>",
+   "hazir": "<a href=\"#arkana-22\">The Fool</a>"
+  },
+  {
    "id": 161,
    "tur": "html",
-   "tr": "<a href=\"#arkana-22\">Aptal</a>"
+   "tr": "Yeni Başlangıç ve Özgürlük",
+   "hazir": "New Beginnings and Freedom"
   },
   {
    "id": 162,
-   "tur": "html",
-   "tr": "Yeni Başlangıç ve Özgürlük"
-  },
-  {
-   "id": 163,
    "tur": "html",
    "tr": "Cesur başlangıç, özgürlük, spontanlık, güven",
    "hazir": "Bold beginnings, freedom, spontaneity, trust"
   },
   {
-   "id": 164,
+   "id": 163,
    "tur": "html",
    "tr": "Pervasızlık, naiflik, yönsüzlük, sorumsuzluk",
    "hazir": "Recklessness, naivety, aimlessness, irresponsibility"
   },
   {
+   "id": 164,
+   "tur": "html",
+   "tr": "22 arkananın anlamları",
+   "hazir": "What the 22 Arcana Mean"
+  },
+  {
    "id": 165,
    "tur": "html",
-   "tr": "22 arkananın anlamları"
+   "tr": "Her arkanayı okurken şunu aklında tut: ışık ve gölge iki ayrı insan değil, aynı gücün iki hâlidir. Gölge yanını okuduğunda kendini tanıdıysan bu kötü bir haber değil; nerede zorlandığını bilmek, işin yarısıdır.",
+   "hazir": "As you read each arcana, keep this in mind: light and shadow aren't two different people but two states of the same power. If you recognize yourself in the shadow side, that isn't bad news; knowing where you struggle is half the work."
   },
   {
    "id": 166,
    "tur": "html",
-   "tr": "Her arkanayı okurken şunu aklında tut: ışık ve gölge iki ayrı insan değil, aynı gücün iki hâlidir. Gölge yanını okuduğunda kendini tanıdıysan bu kötü bir haber değil; nerede zorlandığını bilmek, işin yarısıdır."
+   "tr": "1. Arkana: Büyücü",
+   "hazir": "Arcana 1: The Magician"
   },
   {
    "id": 167,
    "tur": "html",
-   "tr": "1. Arkana: Büyücü"
+   "tr": "İrade ve Yaratım",
+   "hazir": "Will and Creation"
   },
   {
    "id": 168,
-   "tur": "html",
-   "tr": "İrade ve Yaratım"
-  },
-  {
-   "id": 169,
    "tur": "html",
    "tr": "<span>İrade</span><span>Yaratım</span><span>Beceri</span><span>Potansiyel</span>",
    "hazir": "<span>Will</span><span>Creation</span><span>Skill</span><span>Potential</span>"
   },
   {
+   "id": 169,
+   "tur": "html",
+   "tr": "1. Arkana Büyücü, elindeki araçlarla gerçeği inşa etme gücünü temsil eder. İradenin, girişimin ve saf yaratıcı potansiyelin arketipidir. Büyücü, düşünceyi eyleme, niyeti sonuca dönüştürebilme enerjisiyle ilişkilendirilir. Kendine güven, ustalık ve başlatma gücü taşır; hayatın ham malzemesini bilinçli bir şekilde biçimlendirmeyi sembolize eder.",
+   "hazir": "Arcana 1, The Magician, stands for the power to build reality with the tools in your hands. It is the archetype of will, initiative and pure creative potential. The Magician is linked to the energy of turning thought into action and intention into results. It carries self-confidence, mastery and the power to begin, and it symbolizes shaping the raw material of life with intention."
+  },
+  {
    "id": 170,
    "tur": "html",
-   "tr": "1. Arkana Büyücü, elindeki araçlarla gerçeği inşa etme gücünü temsil eder. İradenin, girişimin ve saf yaratıcı potansiyelin arketipidir. Büyücü, düşünceyi eyleme, niyeti sonuca dönüştürebilme enerjisiyle ilişkilendirilir. Kendine güven, ustalık ve başlatma gücü taşır; hayatın ham malzemesini bilinçli bir şekilde biçimlendirmeyi sembolize eder."
+   "tr": "<b>IŞIK YANI</b>Girişkenlik, ustalık, özgüven, tezahür gücü",
+   "hazir": "<b>LIGHT SIDE</b>Initiative, mastery, self-confidence, the power to manifest"
   },
   {
    "id": 171,
    "tur": "html",
-   "tr": "<b>IŞIK YANI</b>Girişkenlik, ustalık, özgüven, tezahür gücü"
+   "tr": "<b>GÖLGE YANI</b>Enerjiyi dağıtma, manipülasyon, potansiyeli boşa harcama",
+   "hazir": "<b>SHADOW SIDE</b>Scattering your energy, manipulation, wasting your potential"
   },
   {
    "id": 172,
    "tur": "html",
-   "tr": "<b>GÖLGE YANI</b>Enerjiyi dağıtma, manipülasyon, potansiyeli boşa harcama"
+   "tr": "Büyücü arkanası aşkta",
+   "hazir": "The Magician in love"
   },
   {
    "id": 173,
    "tur": "html",
-   "tr": "Büyücü arkanası aşkta"
+   "tr": "İlişkide ilk adımı atan, ilgiyi canlı tutan taraftır. Zorlandığı yer, karşısındakini ikna etmeye çalışırken dinlemeyi unutmasıdır.",
+   "hazir": "In a relationship, they're the one who makes the first move and keeps the spark alive. Where they struggle: forgetting to listen while trying to win the other person over."
   },
   {
    "id": 174,
    "tur": "html",
-   "tr": "İlişkide ilk adımı atan, ilgiyi canlı tutan taraftır. Zorlandığı yer, karşısındakini ikna etmeye çalışırken dinlemeyi unutmasıdır."
+   "tr": "Büyücü arkanası işte ve parada",
+   "hazir": "The Magician at work and with money"
   },
   {
    "id": 175,
    "tur": "html",
-   "tr": "Büyücü arkanası işte ve parada"
+   "tr": "Kendi işini kurmaya, bir fikri sıfırdan ayağa kaldırmaya yatkındır. Para, başladığı işi bitirdiğinde gelir; yarım kalan beş iş bir bitmiş iş etmez.",
+   "hazir": "They're drawn to starting their own business and building an idea from scratch. Money comes when they finish what they start; five half-finished projects don't add up to one finished one."
   },
   {
    "id": 176,
    "tur": "html",
-   "tr": "Kendi işini kurmaya, bir fikri sıfırdan ayağa kaldırmaya yatkındır. Para, başladığı işi bitirdiğinde gelir; yarım kalan beş iş bir bitmiş iş etmez."
+   "tr": "Kader Matrisi'nde 1. arkana",
+   "hazir": "Arcana 1 in the Destiny Matrix"
   },
   {
    "id": 177,
-   "tur": "html",
-   "tr": "Kader Matrisi'nde 1. arkana"
-  },
-  {
-   "id": 178,
    "tur": "html",
    "tr": "Bir yaşam enerjisi olarak Büyücü, genellikle kişinin kendi gücünü tanıması ve fikirlerini somut sonuçlara dönüştürme yeteneğini geliştirmesiyle ilgili bir temayı işaret eder.",
    "hazir": "As a life energy, The Magician usually points to a theme of recognizing your own power and learning to turn your ideas into concrete results."
   },
   {
+   "id": 178,
+   "tur": "html",
+   "tr": "<strong>Bu hafta tek adım:</strong> Elindeki işlerden yalnızca birini seç ve bitene kadar yenisine başlama.",
+   "hazir": "<strong>One step this week:</strong> Pick just one of the things on your plate and don't start anything new until it's done."
+  },
+  {
    "id": 179,
    "tur": "html",
-   "tr": "<strong>Bu hafta tek adım:</strong> Elindeki işlerden yalnızca birini seç ve bitene kadar yenisine başlama."
+   "tr": "2. Arkana: Baş Rahibe",
+   "hazir": "Arcana 2: The High Priestess"
   },
   {
    "id": 180,
    "tur": "html",
-   "tr": "2. Arkana: Baş Rahibe"
+   "tr": "Sezgi ve İç Bilgelik",
+   "hazir": "Intuition and Inner Wisdom"
   },
   {
    "id": 181,
-   "tur": "html",
-   "tr": "Sezgi ve İç Bilgelik"
-  },
-  {
-   "id": 182,
    "tur": "html",
    "tr": "<span>Sezgi</span><span>Gizem</span><span>İç Ses</span><span>Bilgelik</span>",
    "hazir": "<span>Intuition</span><span>Mystery</span><span>Inner Voice</span><span>Wisdom</span>"
   },
   {
+   "id": 182,
+   "tur": "html",
+   "tr": "2. Arkana Baş Rahibe, sezginin, iç bilgeliğin ve bilinçdışının derin sularını temsil eder. Görünenin ardındaki sessiz bilgiyi bilen arketiptir. Baş Rahibe, mantığın ötesindeki içsel bilmeyle ilişkilendirilir. Sabrı, sezgiyi ve iç sese güvenmeyi sembolize eder; cevapların dışarıda değil, sessizliğin içinde bulunduğunu hatırlatır.",
+   "hazir": "Arcana 2, The High Priestess, stands for the deep waters of intuition, inner wisdom and the unconscious. She is the archetype who knows the quiet truth behind what can be seen. The High Priestess is linked to an inner knowing that goes beyond logic. She symbolizes patience, intuition and trust in your inner voice, and reminds you that the answers aren’t out there but inside the silence."
+  },
+  {
    "id": 183,
    "tur": "html",
-   "tr": "2. Arkana Baş Rahibe, sezginin, iç bilgeliğin ve bilinçdışının derin sularını temsil eder. Görünenin ardındaki sessiz bilgiyi bilen arketiptir. Baş Rahibe, mantığın ötesindeki içsel bilmeyle ilişkilendirilir. Sabrı, sezgiyi ve iç sese güvenmeyi sembolize eder; cevapların dışarıda değil, sessizliğin içinde bulunduğunu hatırlatır."
+   "tr": "<b>IŞIK YANI</b>Derin sezgi, sabır, iç bilgelik, farkındalık",
+   "hazir": "<b>LIGHT SIDE</b>Deep intuition, patience, inner wisdom, awareness"
   },
   {
    "id": 184,
    "tur": "html",
-   "tr": "<b>IŞIK YANI</b>Derin sezgi, sabır, iç bilgelik, farkındalık"
+   "tr": "<b>GÖLGE YANI</b>Aşırı içe kapanma, sırların yükü, duygulardan kopukluk",
+   "hazir": "<b>SHADOW SIDE</b>Withdrawing too far, the weight of secrets, being cut off from your feelings"
   },
   {
    "id": 185,
    "tur": "html",
-   "tr": "<b>GÖLGE YANI</b>Aşırı içe kapanma, sırların yükü, duygulardan kopukluk"
+   "tr": "Baş Rahibe arkanası aşkta",
+   "hazir": "The High Priestess in love"
   },
   {
    "id": 186,
    "tur": "html",
-   "tr": "Baş Rahibe arkanası aşkta"
+   "tr": "Az konuşur, çok hisseder; karşısındakinin söylemediğini de duyar. Zorlandığı yer, hissettiğini söylemeyip karşı tarafın anlamasını beklemesidir.",
+   "hazir": "They say little and feel a lot; they hear what the other person leaves unsaid too. Where they struggle: not saying what they feel and expecting the other person to understand anyway."
   },
   {
    "id": 187,
    "tur": "html",
-   "tr": "Az konuşur, çok hisseder; karşısındakinin söylemediğini de duyar. Zorlandığı yer, hissettiğini söylemeyip karşı tarafın anlamasını beklemesidir."
+   "tr": "Baş Rahibe arkanası işte ve parada",
+   "hazir": "The High Priestess at work and with money"
   },
   {
    "id": 188,
    "tur": "html",
-   "tr": "Baş Rahibe arkanası işte ve parada"
+   "tr": "Araştırma, danışmanlık, yazı, sağlık ve eğitim gibi dinlemeye dayanan işlerde güçlüdür. Parada sezgisi iyidir ama hakkını istemekte çekingen kalabilir.",
+   "hazir": "They're strong in work built on listening, such as research, consulting, writing, health care and education. Their instincts about money are good, but they can be shy about asking for what they're owed."
   },
   {
    "id": 189,
    "tur": "html",
-   "tr": "Araştırma, danışmanlık, yazı, sağlık ve eğitim gibi dinlemeye dayanan işlerde güçlüdür. Parada sezgisi iyidir ama hakkını istemekte çekingen kalabilir."
+   "tr": "Kader Matrisi'nde 2. arkana",
+   "hazir": "Arcana 2 in the Destiny Matrix"
   },
   {
    "id": 190,
-   "tur": "html",
-   "tr": "Kader Matrisi'nde 2. arkana"
-  },
-  {
-   "id": 191,
    "tur": "html",
    "tr": "Bir yaşam enerjisi olarak Baş Rahibe, genellikle kişinin sezgisiyle bağını güçlendirmesi ve iç bilgeliğine güvenmeyi öğrenmesiyle ilgili bir temayı işaret eder.",
    "hazir": "As a life energy, The High Priestess usually points to a theme of strengthening your bond with your intuition and learning to trust your inner wisdom."
   },
   {
+   "id": 191,
+   "tur": "html",
+   "tr": "<strong>Bu hafta tek adım:</strong> İçinden geçen ama söylemediğin bir cümleyi bu hafta ilgili kişiye açıkça söyle.",
+   "hazir": "<strong>One step this week:</strong> This week, say one sentence you've been holding back clearly to the person it's meant for."
+  },
+  {
    "id": 192,
    "tur": "html",
-   "tr": "<strong>Bu hafta tek adım:</strong> İçinden geçen ama söylemediğin bir cümleyi bu hafta ilgili kişiye açıkça söyle."
+   "tr": "3. Arkana: İmparatoriçe",
+   "hazir": "Arcana 3: The Empress"
   },
   {
    "id": 193,
    "tur": "html",
-   "tr": "3. Arkana: İmparatoriçe"
+   "tr": "Bolluk ve Yaratıcılık",
+   "hazir": "Abundance and Creativity"
   },
   {
    "id": 194,
-   "tur": "html",
-   "tr": "Bolluk ve Yaratıcılık"
-  },
-  {
-   "id": 195,
    "tur": "html",
    "tr": "<span>Bereket</span><span>Yaratıcılık</span><span>Şefkat</span><span>Besleyicilik</span>",
    "hazir": "<span>Abundance</span><span>Creativity</span><span>Compassion</span><span>Nurturing</span>"
   },
   {
+   "id": 195,
+   "tur": "html",
+   "tr": "3. Arkana İmparatoriçe, bolluğun, bereketin ve yaratıcı doğurganlığın arketipidir. Hayatı besleyen, büyüten ve güzelleştiren enerjiyi temsil eder. İmparatoriçe, üretkenlik, şefkat ve maddi-duygusal bolluk ile ilişkilendirilir. Bir fikri, ilişkiyi ya da projeyi sevgiyle büyütmeyi; hayatın verimli ve besleyici yanını sembolize eder.",
+   "hazir": "Arcana 3, The Empress, is the archetype of abundance, plenty and creative fertility. She stands for the energy that nourishes, grows and beautifies life. The Empress is linked to productivity, compassion and both material and emotional abundance. She symbolizes growing an idea, a relationship or a project with love, the fertile and nurturing side of life."
+  },
+  {
    "id": 196,
    "tur": "html",
-   "tr": "3. Arkana İmparatoriçe, bolluğun, bereketin ve yaratıcı doğurganlığın arketipidir. Hayatı besleyen, büyüten ve güzelleştiren enerjiyi temsil eder. İmparatoriçe, üretkenlik, şefkat ve maddi-duygusal bolluk ile ilişkilendirilir. Bir fikri, ilişkiyi ya da projeyi sevgiyle büyütmeyi; hayatın verimli ve besleyici yanını sembolize eder."
+   "tr": "<b>IŞIK YANI</b>Yaratıcılık, besleyicilik, sıcaklık, bolluk",
+   "hazir": "<b>LIGHT SIDE</b>Creativity, nurturing, warmth, abundance"
   },
   {
    "id": 197,
    "tur": "html",
-   "tr": "<b>IŞIK YANI</b>Yaratıcılık, besleyicilik, sıcaklık, bolluk"
+   "tr": "<b>GÖLGE YANI</b>Aşırı sahiplenme, boğuculuk, tembellik, bağımlılık",
+   "hazir": "<b>SHADOW SIDE</b>Possessiveness, smothering, laziness, dependence"
   },
   {
    "id": 198,
    "tur": "html",
-   "tr": "<b>GÖLGE YANI</b>Aşırı sahiplenme, boğuculuk, tembellik, bağımlılık"
+   "tr": "İmparatoriçe arkanası aşkta",
+   "hazir": "The Empress in love"
   },
   {
    "id": 199,
    "tur": "html",
-   "tr": "İmparatoriçe arkanası aşkta"
+   "tr": "Sevgisini bakarak, besleyerek, güzelleştirerek gösterir. Zorlandığı yer, verdiği kadarını göremeyince içten içe kırılmasıdır.",
+   "hazir": "They show love by caring, nurturing and making things beautiful. Where they struggle: quietly feeling hurt when they don't get back as much as they give."
   },
   {
    "id": 200,
    "tur": "html",
-   "tr": "Sevgisini bakarak, besleyerek, güzelleştirerek gösterir. Zorlandığı yer, verdiği kadarını göremeyince içten içe kırılmasıdır."
+   "tr": "İmparatoriçe arkanası işte ve parada",
+   "hazir": "The Empress at work and with money"
   },
   {
    "id": 201,
    "tur": "html",
-   "tr": "İmparatoriçe arkanası işte ve parada"
+   "tr": "Güzellik, yemek, tasarım, çocuk ve ev ile ilgili işlerde bereketi yüksektir. Para rahat gelir, rahat da gider; keyif harcamaları bütçeyi delebilir.",
+   "hazir": "They thrive in work connected to beauty, food, design, children and the home. Money comes easily and goes easily; spending on treats can blow the budget."
   },
   {
    "id": 202,
    "tur": "html",
-   "tr": "Güzellik, yemek, tasarım, çocuk ve ev ile ilgili işlerde bereketi yüksektir. Para rahat gelir, rahat da gider; keyif harcamaları bütçeyi delebilir."
+   "tr": "Kader Matrisi'nde 3. arkana",
+   "hazir": "Arcana 3 in the Destiny Matrix"
   },
   {
    "id": 203,
-   "tur": "html",
-   "tr": "Kader Matrisi'nde 3. arkana"
-  },
-  {
-   "id": 204,
    "tur": "html",
    "tr": "Bir yaşam enerjisi olarak İmparatoriçe, genellikle yaratıcılığı, bolluğu ve sevgiyle besleme kapasitesini hayata geçirmekle ilgili bir temayı işaret eder.",
    "hazir": "As a life energy, The Empress usually points to a theme of bringing creativity, abundance and your capacity to nurture with love into your life."
   },
   {
+   "id": 204,
+   "tur": "html",
+   "tr": "<strong>Bu hafta tek adım:</strong> Bu hafta başkası için yaptığın bir şeyi bir kez de yalnızca kendin için yap.",
+   "hazir": "<strong>One step this week:</strong> This week, do something you usually do for others once just for yourself."
+  },
+  {
    "id": 205,
    "tur": "html",
-   "tr": "<strong>Bu hafta tek adım:</strong> Bu hafta başkası için yaptığın bir şeyi bir kez de yalnızca kendin için yap."
+   "tr": "4. Arkana: İmparator",
+   "hazir": "Arcana 4: The Emperor"
   },
   {
    "id": 206,
    "tur": "html",
-   "tr": "4. Arkana: İmparator"
+   "tr": "Düzen ve Otorite",
+   "hazir": "Order and Authority"
   },
   {
    "id": 207,
-   "tur": "html",
-   "tr": "Düzen ve Otorite"
-  },
-  {
-   "id": 208,
    "tur": "html",
    "tr": "<span>Düzen</span><span>İstikrar</span><span>Liderlik</span><span>Yapı</span>",
    "hazir": "<span>Order</span><span>Stability</span><span>Leadership</span><span>Structure</span>"
   },
   {
+   "id": 208,
+   "tur": "html",
+   "tr": "4. Arkana İmparator, düzenin, otoritenin ve sağlam yapının arketipidir. Kaosa biçim veren, koruyan ve istikrar kuran enerjiyi temsil eder. İmparator, disiplin, sorumluluk ve yapı kurma gücüyle ilişkilendirilir. Sınırların, kuralların ve güvenilir bir temelin değerini; liderliği ve koruyuculuğu sembolize eder.",
+   "hazir": "Arcana 4, The Emperor, is the archetype of order, authority and solid structure. He stands for the energy that gives shape to chaos, protects and builds stability. The Emperor is linked to discipline, responsibility and the power to build structure. He symbolizes the value of boundaries, rules and a reliable foundation, along with leadership and protection."
+  },
+  {
    "id": 209,
    "tur": "html",
-   "tr": "4. Arkana İmparator, düzenin, otoritenin ve sağlam yapının arketipidir. Kaosa biçim veren, koruyan ve istikrar kuran enerjiyi temsil eder. İmparator, disiplin, sorumluluk ve yapı kurma gücüyle ilişkilendirilir. Sınırların, kuralların ve güvenilir bir temelin değerini; liderliği ve koruyuculuğu sembolize eder."
+   "tr": "<b>IŞIK YANI</b>Liderlik, disiplin, güvenilirlik, koruyuculuk",
+   "hazir": "<b>LIGHT SIDE</b>Leadership, discipline, reliability, protectiveness"
   },
   {
    "id": 210,
    "tur": "html",
-   "tr": "<b>IŞIK YANI</b>Liderlik, disiplin, güvenilirlik, koruyuculuk"
+   "tr": "<b>GÖLGE YANI</b>Katılık, aşırı kontrol, baskı, esneksizlik",
+   "hazir": "<b>SHADOW SIDE</b>Rigidity, overcontrol, pressure, inflexibility"
   },
   {
    "id": 211,
    "tur": "html",
-   "tr": "<b>GÖLGE YANI</b>Katılık, aşırı kontrol, baskı, esneksizlik"
+   "tr": "İmparator arkanası aşkta",
+   "hazir": "The Emperor in love"
   },
   {
    "id": 212,
    "tur": "html",
-   "tr": "İmparator arkanası aşkta"
+   "tr": "Güven veren, sözünde duran, koruyan taraftır. Zorlandığı yer, her şeyi kontrol etmek isterken yumuşak tarafını gizlemesidir.",
+   "hazir": "They're the reassuring, protective one who keeps their word. Where they struggle: hiding their softer side while trying to control everything."
   },
   {
    "id": 213,
    "tur": "html",
-   "tr": "Güven veren, sözünde duran, koruyan taraftır. Zorlandığı yer, her şeyi kontrol etmek isterken yumuşak tarafını gizlemesidir."
+   "tr": "İmparator arkanası işte ve parada",
+   "hazir": "The Emperor at work and with money"
   },
   {
    "id": 214,
    "tur": "html",
-   "tr": "İmparator arkanası işte ve parada"
+   "tr": "Yöneticilik, işletme, kamu ve düzen kurmayı gerektiren her işte iyidir. Parayı biriktirmeyi bilir; sorun, hiçbir işi başkasına bırakamamasıdır.",
+   "hazir": "They're good at management, running a business, public service and any work that means setting up order. They know how to save; the problem is that they can't hand any task over to someone else."
   },
   {
    "id": 215,
    "tur": "html",
-   "tr": "Yöneticilik, işletme, kamu ve düzen kurmayı gerektiren her işte iyidir. Parayı biriktirmeyi bilir; sorun, hiçbir işi başkasına bırakamamasıdır."
+   "tr": "Kader Matrisi'nde 4. arkana",
+   "hazir": "Arcana 4 in the Destiny Matrix"
   },
   {
    "id": 216,
-   "tur": "html",
-   "tr": "Kader Matrisi'nde 4. arkana"
-  },
-  {
-   "id": 217,
    "tur": "html",
    "tr": "Bir yaşam enerjisi olarak İmparator, genellikle sağlam yapılar kurmak, sorumluluk almak ve otoriteyle sağlıklı bir ilişki geliştirmekle ilgili bir temayı işaret eder.",
    "hazir": "As a life energy, The Emperor usually points to a theme of building solid structures, taking responsibility and developing a healthy relationship with authority."
   },
   {
+   "id": 217,
+   "tur": "html",
+   "tr": "<strong>Bu hafta tek adım:</strong> Bugün bir kararı tek başına vermek yerine yanındaki kişiye sor ve cevabını uygula.",
+   "hazir": "<strong>One step this week:</strong> Today, instead of making a decision on your own, ask the person next to you and act on their answer."
+  },
+  {
    "id": 218,
    "tur": "html",
-   "tr": "<strong>Bu hafta tek adım:</strong> Bugün bir kararı tek başına vermek yerine yanındaki kişiye sor ve cevabını uygula."
+   "tr": "5. Arkana: Aziz",
+   "hazir": "Arcana 5: The Hierophant"
   },
   {
    "id": 219,
    "tur": "html",
-   "tr": "5. Arkana: Aziz"
+   "tr": "Gelenek ve Öğreti",
+   "hazir": "Tradition and Teaching"
   },
   {
    "id": 220,
-   "tur": "html",
-   "tr": "Gelenek ve Öğreti"
-  },
-  {
-   "id": 221,
    "tur": "html",
    "tr": "<span>Bilgelik</span><span>Gelenek</span><span>Rehberlik</span><span>Değerler</span>",
    "hazir": "<span>Wisdom</span><span>Tradition</span><span>Guidance</span><span>Values</span>"
   },
   {
+   "id": 221,
+   "tur": "html",
+   "tr": "5. Arkana Aziz (Baş Rahip), geleneğin, öğretinin ve manevi rehberliğin arketipidir. Bilgeliği aktaran, değerleri ve aidiyeti taşıyan enerjiyi temsil eder. Aziz, öğrenme, öğretme ve ortak değerlere bağlanma ile ilişkilendirilir. Bir geleneğin ya da bilgeliğin köprüsü olmayı; anlam arayışını ve rehberliği sembolize eder.",
+   "hazir": "Arcana 5, The Hierophant (the High Priest), is the archetype of tradition, teaching and spiritual guidance. He stands for the energy that passes on wisdom and carries values and belonging. The Hierophant is linked to learning, teaching and connecting to shared values. He symbolizes being a bridge for a tradition or a body of wisdom, the search for meaning and guidance."
+  },
+  {
    "id": 222,
    "tur": "html",
-   "tr": "5. Arkana Aziz (Baş Rahip), geleneğin, öğretinin ve manevi rehberliğin arketipidir. Bilgeliği aktaran, değerleri ve aidiyeti taşıyan enerjiyi temsil eder. Aziz, öğrenme, öğretme ve ortak değerlere bağlanma ile ilişkilendirilir. Bir geleneğin ya da bilgeliğin köprüsü olmayı; anlam arayışını ve rehberliği sembolize eder."
+   "tr": "<b>IŞIK YANI</b>Bilgelik aktarımı, değerler, aidiyet, rehberlik",
+   "hazir": "<b>LIGHT SIDE</b>Passing on wisdom, values, belonging, guidance"
   },
   {
    "id": 223,
    "tur": "html",
-   "tr": "<b>IŞIK YANI</b>Bilgelik aktarımı, değerler, aidiyet, rehberlik"
+   "tr": "<b>GÖLGE YANI</b>Dogmatizm, kalıplara körü körüne bağlılık, esneksizlik",
+   "hazir": "<b>SHADOW SIDE</b>Dogmatism, blindly following set patterns, inflexibility"
   },
   {
    "id": 224,
    "tur": "html",
-   "tr": "<b>GÖLGE YANI</b>Dogmatizm, kalıplara körü körüne bağlılık, esneksizlik"
+   "tr": "Aziz arkanası aşkta",
+   "hazir": "The Hierophant in love"
   },
   {
    "id": 225,
    "tur": "html",
-   "tr": "Aziz arkanası aşkta"
+   "tr": "Bağlılığa, aileye ve ortak değerlere önem verir. Zorlandığı yer, kendi doğrusunu tek doğru sayıp karşısındakine öğüt vermesidir.",
+   "hazir": "They value commitment, family and shared values. Where they struggle: treating their own truth as the only truth and lecturing the other person."
   },
   {
    "id": 226,
    "tur": "html",
-   "tr": "Bağlılığa, aileye ve ortak değerlere önem verir. Zorlandığı yer, kendi doğrusunu tek doğru sayıp karşısındakine öğüt vermesidir."
+   "tr": "Aziz arkanası işte ve parada",
+   "hazir": "The Hierophant at work and with money"
   },
   {
    "id": 227,
    "tur": "html",
-   "tr": "Aziz arkanası işte ve parada"
+   "tr": "Öğretmenlik, eğitmenlik, rehberlik ve bilgi aktarmaya dayanan işlerde parlar. Para, bildiğini düzenli biçimde başkasına öğrettiğinde gelir.",
+   "hazir": "They shine in teaching, training, mentoring and any work built on passing on knowledge. Money comes when they regularly teach others what they know."
   },
   {
    "id": 228,
    "tur": "html",
-   "tr": "Öğretmenlik, eğitmenlik, rehberlik ve bilgi aktarmaya dayanan işlerde parlar. Para, bildiğini düzenli biçimde başkasına öğrettiğinde gelir."
+   "tr": "Kader Matrisi'nde 5. arkana",
+   "hazir": "Arcana 5 in the Destiny Matrix"
   },
   {
    "id": 229,
-   "tur": "html",
-   "tr": "Kader Matrisi'nde 5. arkana"
-  },
-  {
-   "id": 230,
    "tur": "html",
    "tr": "Bir yaşam enerjisi olarak Aziz, genellikle kişinin kendi değer sistemini bulması, öğrenmesi ve edindiği bilgeliği paylaşmasıyla ilgili bir temayı işaret eder.",
    "hazir": "As a life energy, The Hierophant usually points to a theme of finding your own value system, learning, and sharing the wisdom you’ve gained."
   },
   {
+   "id": 230,
+   "tur": "html",
+   "tr": "<strong>Bu hafta tek adım:</strong> Bu hafta birine öğüt vermek yerine yalnızca üç soru sor ve dinle.",
+   "hazir": "<strong>One step this week:</strong> This week, instead of giving someone advice, just ask three questions and listen."
+  },
+  {
    "id": 231,
    "tur": "html",
-   "tr": "<strong>Bu hafta tek adım:</strong> Bu hafta birine öğüt vermek yerine yalnızca üç soru sor ve dinle."
+   "tr": "6. Arkana: Aşıklar",
+   "hazir": "Arcana 6: The Lovers"
   },
   {
    "id": 232,
    "tur": "html",
-   "tr": "6. Arkana: Aşıklar"
+   "tr": "Sevgi ve Seçim",
+   "hazir": "Love and Choice"
   },
   {
    "id": 233,
-   "tur": "html",
-   "tr": "Sevgi ve Seçim"
-  },
-  {
-   "id": 234,
    "tur": "html",
    "tr": "<span>Sevgi</span><span>Seçim</span><span>Uyum</span><span>Bağ</span>",
    "hazir": "<span>Love</span><span>Choice</span><span>Harmony</span><span>Connection</span>"
   },
   {
+   "id": 234,
+   "tur": "html",
+   "tr": "6. Arkana Aşıklar, sevginin, uyumun ve kalpten yapılan seçimlerin arketipidir. İki şeyin birleşmesini ve değerlerimize göre seçim yapmayı temsil eder. Aşıklar, derin bağlanma, uyum ve önemli seçimlerle ilişkilendirilir. Sadece romantik aşkı değil, hayatın kavşaklarında kalbimizin sesine göre yön belirlemeyi sembolize eder.",
+   "hazir": "Arcana 6, The Lovers, is the archetype of love, harmony and choices made from the heart. It stands for two things coming together and for choosing according to your values. The Lovers is linked to deep connection, harmony and important choices. It symbolizes more than romantic love: it’s about letting your heart set the direction at life’s crossroads."
+  },
+  {
    "id": 235,
    "tur": "html",
-   "tr": "6. Arkana Aşıklar, sevginin, uyumun ve kalpten yapılan seçimlerin arketipidir. İki şeyin birleşmesini ve değerlerimize göre seçim yapmayı temsil eder. Aşıklar, derin bağlanma, uyum ve önemli seçimlerle ilişkilendirilir. Sadece romantik aşkı değil, hayatın kavşaklarında kalbimizin sesine göre yön belirlemeyi sembolize eder."
+   "tr": "<b>IŞIK YANI</b>Derin bağ, uyum, kalpten seçim, samimiyet",
+   "hazir": "<b>LIGHT SIDE</b>Deep connection, harmony, choosing from the heart, sincerity"
   },
   {
    "id": 236,
    "tur": "html",
-   "tr": "<b>IŞIK YANI</b>Derin bağ, uyum, kalpten seçim, samimiyet"
+   "tr": "<b>GÖLGE YANI</b>Kararsızlık, uyumsuzluk, bağımlılık, değerlerden sapma",
+   "hazir": "<b>SHADOW SIDE</b>Indecision, disharmony, dependence, straying from your values"
   },
   {
    "id": 237,
    "tur": "html",
-   "tr": "<b>GÖLGE YANI</b>Kararsızlık, uyumsuzluk, bağımlılık, değerlerden sapma"
+   "tr": "Aşıklar arkanası aşkta",
+   "hazir": "The Lovers in love"
   },
   {
    "id": 238,
    "tur": "html",
-   "tr": "Aşıklar arkanası aşkta"
+   "tr": "Aşk onun için hayatın merkezidir; sevildiğini hissetmek ister. Zorlandığı yer, iki seçenek arasında kalıp karar vermeyi ertelemesidir.",
+   "hazir": "Love is the center of life for them; they want to feel loved. Where they struggle: getting stuck between two options and putting off the decision."
   },
   {
    "id": 239,
    "tur": "html",
-   "tr": "Aşk onun için hayatın merkezidir; sevildiğini hissetmek ister. Zorlandığı yer, iki seçenek arasında kalıp karar vermeyi ertelemesidir."
+   "tr": "Aşıklar arkanası işte ve parada",
+   "hazir": "The Lovers at work and with money"
   },
   {
    "id": 240,
    "tur": "html",
-   "tr": "Aşıklar arkanası işte ve parada"
+   "tr": "İnsan ilişkisine, estetiğe ve ortaklığa dayanan işlerde başarılıdır. Parada asıl mesele seçim yapmaktır; herkesi memnun etmeye çalışmak pahalıya patlar.",
+   "hazir": "They do well in work built on relationships, aesthetics and partnership. With money, the real issue is making choices; trying to please everyone costs them dearly."
   },
   {
    "id": 241,
    "tur": "html",
-   "tr": "İnsan ilişkisine, estetiğe ve ortaklığa dayanan işlerde başarılıdır. Parada asıl mesele seçim yapmaktır; herkesi memnun etmeye çalışmak pahalıya patlar."
+   "tr": "Kader Matrisi'nde 6. arkana",
+   "hazir": "Arcana 6 in the Destiny Matrix"
   },
   {
    "id": 242,
-   "tur": "html",
-   "tr": "Kader Matrisi'nde 6. arkana"
-  },
-  {
-   "id": 243,
    "tur": "html",
    "tr": "Bir yaşam enerjisi olarak Aşıklar, genellikle ilişkiler, uyum ve kişinin kendi değerlerine göre seçim yapmayı öğrenmesiyle ilgili bir temayı işaret eder.",
    "hazir": "As a life energy, The Lovers usually points to a theme of relationships, harmony and learning to make choices that match your own values."
   },
   {
+   "id": 243,
+   "tur": "html",
+   "tr": "<strong>Bu hafta tek adım:</strong> Ertelediğin küçük bir kararı bugün ver ve verdiğin karardan geri dönme.",
+   "hazir": "<strong>One step this week:</strong> Make a small decision you've been putting off today, and don't go back on it."
+  },
+  {
    "id": 244,
    "tur": "html",
-   "tr": "<strong>Bu hafta tek adım:</strong> Ertelediğin küçük bir kararı bugün ver ve verdiğin karardan geri dönme."
+   "tr": "7. Arkana: Savaş Arabası",
+   "hazir": "Arcana 7: The Chariot"
   },
   {
    "id": 245,
    "tur": "html",
-   "tr": "7. Arkana: Savaş Arabası"
+   "tr": "İrade ve İlerleme",
+   "hazir": "Willpower and Progress"
   },
   {
    "id": 246,
-   "tur": "html",
-   "tr": "İrade ve İlerleme"
-  },
-  {
-   "id": 247,
    "tur": "html",
    "tr": "<span>Kararlılık</span><span>Zafer</span><span>Öz Disiplin</span><span>İlerleme</span>",
    "hazir": "<span>Determination</span><span>Victory</span><span>Self-Discipline</span><span>Progress</span>"
   },
   {
+   "id": 247,
+   "tur": "html",
+   "tr": "7. Arkana Savaş Arabası, iradenin, kararlılığın ve zaferin arketipidir. Karşıt güçleri tek bir yöne sürerek ilerlemeyi temsil eder. Savaş Arabası, odaklanma, öz disiplin ve hedefe doğru kararlı ilerleme ile ilişkilendirilir. İçsel çatışmaları dizginleyip bir amaç uğruna yönlendirmeyi sembolize eder.",
+   "hazir": "Arcana 7, The Chariot, is the archetype of willpower, determination and victory. It stands for moving forward by steering opposing forces in one direction. The Chariot is linked to focus, self-discipline and steady progress toward a goal. It symbolizes reining in inner conflict and directing it toward a purpose."
+  },
+  {
    "id": 248,
    "tur": "html",
-   "tr": "7. Arkana Savaş Arabası, iradenin, kararlılığın ve zaferin arketipidir. Karşıt güçleri tek bir yöne sürerek ilerlemeyi temsil eder. Savaş Arabası, odaklanma, öz disiplin ve hedefe doğru kararlı ilerleme ile ilişkilendirilir. İçsel çatışmaları dizginleyip bir amaç uğruna yönlendirmeyi sembolize eder."
+   "tr": "<b>IŞIK YANI</b>Kararlılık, öz disiplin, hedefe yürüme, irade",
+   "hazir": "<b>LIGHT SIDE</b>Determination, self-discipline, going after your goals, willpower"
   },
   {
    "id": 249,
    "tur": "html",
-   "tr": "<b>IŞIK YANI</b>Kararlılık, öz disiplin, hedefe yürüme, irade"
+   "tr": "<b>GÖLGE YANI</b>Aşırı kontrol, saldırganlık, yön kaybı, tükenme",
+   "hazir": "<b>SHADOW SIDE</b>Overcontrol, aggression, losing direction, burnout"
   },
   {
    "id": 250,
    "tur": "html",
-   "tr": "<b>GÖLGE YANI</b>Aşırı kontrol, saldırganlık, yön kaybı, tükenme"
+   "tr": "Savaş Arabası arkanası aşkta",
+   "hazir": "The Chariot in love"
   },
   {
    "id": 251,
    "tur": "html",
-   "tr": "Savaş Arabası arkanası aşkta"
+   "tr": "Hedefi olan, ilişkiyi ileri taşımak isteyen taraftır. Zorlandığı yer, işe ve koşturmaya dalıp ilişkiye vakit bırakmamasıdır.",
+   "hazir": "They're the one with a goal who wants to move the relationship forward. Where they struggle: getting so caught up in work and rushing around that there's no time left for the relationship."
   },
   {
    "id": 252,
    "tur": "html",
-   "tr": "Hedefi olan, ilişkiyi ileri taşımak isteyen taraftır. Zorlandığı yer, işe ve koşturmaya dalıp ilişkiye vakit bırakmamasıdır."
+   "tr": "Savaş Arabası arkanası işte ve parada",
+   "hazir": "The Chariot at work and with money"
   },
   {
    "id": 253,
    "tur": "html",
-   "tr": "Savaş Arabası arkanası işte ve parada"
+   "tr": "Satış, saha işleri, spor, lojistik ve rekabet olan her alanda güçlüdür. Para hareketle gelir; durduğunda hem keyfi hem kazancı düşer.",
+   "hazir": "They're strong in sales, fieldwork, sports, logistics and any competitive field. Money comes with movement; when they stand still, both their mood and their income drop."
   },
   {
    "id": 254,
    "tur": "html",
-   "tr": "Satış, saha işleri, spor, lojistik ve rekabet olan her alanda güçlüdür. Para hareketle gelir; durduğunda hem keyfi hem kazancı düşer."
+   "tr": "Kader Matrisi'nde 7. arkana",
+   "hazir": "Arcana 7 in the Destiny Matrix"
   },
   {
    "id": 255,
-   "tur": "html",
-   "tr": "Kader Matrisi'nde 7. arkana"
-  },
-  {
-   "id": 256,
    "tur": "html",
    "tr": "Bir yaşam enerjisi olarak Savaş Arabası, genellikle iradeyi yönlendirmek, hedeflere kararlılıkla ilerlemek ve iç dengeyi koruyarak zafere ulaşmakla ilgili bir temayı işaret eder.",
    "hazir": "As a life energy, The Chariot usually points to a theme of directing your will, moving toward your goals with determination and reaching victory while keeping your inner balance."
   },
   {
+   "id": 256,
+   "tur": "html",
+   "tr": "<strong>Bu hafta tek adım:</strong> Bu hafta takvimine iş koyar gibi, sevdiğin biriyle iki saatlik bir buluşma koy.",
+   "hazir": "<strong>One step this week:</strong> This week, put a two-hour date with someone you love in your calendar, the way you'd schedule work."
+  },
+  {
    "id": 257,
    "tur": "html",
-   "tr": "<strong>Bu hafta tek adım:</strong> Bu hafta takvimine iş koyar gibi, sevdiğin biriyle iki saatlik bir buluşma koy."
+   "tr": "8. Arkana: Adalet",
+   "hazir": "Arcana 8: Justice"
   },
   {
    "id": 258,
    "tur": "html",
-   "tr": "8. Arkana: Adalet"
+   "tr": "Denge ve Sorumluluk",
+   "hazir": "Balance and Responsibility"
   },
   {
    "id": 259,
-   "tur": "html",
-   "tr": "Denge ve Sorumluluk"
-  },
-  {
-   "id": 260,
    "tur": "html",
    "tr": "<span>Adalet</span><span>Denge</span><span>Dürüstlük</span><span>Sorumluluk</span>",
    "hazir": "<span>Justice</span><span>Balance</span><span>Honesty</span><span>Responsibility</span>"
   },
   {
+   "id": 260,
+   "tur": "html",
+   "tr": "8. Arkana Adalet, dengenin, dürüstlüğün ve sebep-sonuç yasasının arketipidir. Her eylemin bir karşılığı olduğunu hatırlatan enerjiyi temsil eder. Adalet, netlik, sorumluluk ve adil karar ile ilişkilendirilir. Dürüstlüğü, hesap verebilirliği ve seçimlerimizin sonuçlarını sahiplenmeyi sembolize eder.",
+   "hazir": "Arcana 8, Justice, is the archetype of balance, honesty and the law of cause and effect. It stands for the energy that reminds you every action has a consequence. Justice is linked to clarity, responsibility and fair decisions. It symbolizes honesty, accountability and owning the consequences of your choices."
+  },
+  {
    "id": 261,
    "tur": "html",
-   "tr": "8. Arkana Adalet, dengenin, dürüstlüğün ve sebep-sonuç yasasının arketipidir. Her eylemin bir karşılığı olduğunu hatırlatan enerjiyi temsil eder. Adalet, netlik, sorumluluk ve adil karar ile ilişkilendirilir. Dürüstlüğü, hesap verebilirliği ve seçimlerimizin sonuçlarını sahiplenmeyi sembolize eder."
+   "tr": "<b>IŞIK YANI</b>Adillik, netlik, dürüstlük, hesap verebilirlik",
+   "hazir": "<b>LIGHT SIDE</b>Fairness, clarity, honesty, accountability"
   },
   {
    "id": 262,
    "tur": "html",
-   "tr": "<b>IŞIK YANI</b>Adillik, netlik, dürüstlük, hesap verebilirlik"
+   "tr": "<b>GÖLGE YANI</b>Katı yargı, dengesizlik, sorumluluktan kaçış, acımasızlık",
+   "hazir": "<b>SHADOW SIDE</b>Harsh judgment, imbalance, dodging responsibility, ruthlessness"
   },
   {
    "id": 263,
    "tur": "html",
-   "tr": "<b>GÖLGE YANI</b>Katı yargı, dengesizlik, sorumluluktan kaçış, acımasızlık"
+   "tr": "Adalet arkanası aşkta",
+   "hazir": "Justice in love"
   },
   {
    "id": 264,
    "tur": "html",
-   "tr": "Adalet arkanası aşkta"
+   "tr": "Dürüstlük ve karşılıklılık ister; verdiği kadarını bekler. Zorlandığı yer, kimin ne kadar yaptığının hesabını tutmasıdır.",
+   "hazir": "They want honesty and give-and-take; they expect as much as they give. Where they struggle: keeping score of who did how much."
   },
   {
    "id": 265,
    "tur": "html",
-   "tr": "Dürüstlük ve karşılıklılık ister; verdiği kadarını bekler. Zorlandığı yer, kimin ne kadar yaptığının hesabını tutmasıdır."
+   "tr": "Adalet arkanası işte ve parada",
+   "hazir": "Justice at work and with money"
   },
   {
    "id": 266,
    "tur": "html",
-   "tr": "Adalet arkanası işte ve parada"
+   "tr": "Hukuk, muhasebe, denetim, insan kaynakları gibi ölçüp tartmayı gerektiren işlerde iyidir. Parada düzenlidir; borç ve alacak işlerinde titizdir.",
+   "hazir": "They're good at work that calls for weighing and measuring, such as law, accounting, auditing and HR. They're organized with money and careful about debts and what they're owed."
   },
   {
    "id": 267,
    "tur": "html",
-   "tr": "Hukuk, muhasebe, denetim, insan kaynakları gibi ölçüp tartmayı gerektiren işlerde iyidir. Parada düzenlidir; borç ve alacak işlerinde titizdir."
+   "tr": "Kader Matrisi'nde 8. arkana",
+   "hazir": "Arcana 8 in the Destiny Matrix"
   },
   {
    "id": 268,
-   "tur": "html",
-   "tr": "Kader Matrisi'nde 8. arkana"
-  },
-  {
-   "id": 269,
    "tur": "html",
    "tr": "Bir yaşam enerjisi olarak Adalet, genellikle denge kurmak, sorumluluk almak ve seçimlerin sonuçlarıyla dürüstçe yüzleşmekle ilgili bir temayı işaret eder.",
    "hazir": "As a life energy, Justice usually points to a theme of finding balance, taking responsibility and facing the consequences of your choices honestly."
   },
   {
+   "id": 269,
+   "tur": "html",
+   "tr": "<strong>Bu hafta tek adım:</strong> Bir kırgınlığında hesap sormak yerine, ne istediğini tek cümleyle söyle.",
+   "hazir": "<strong>One step this week:</strong> When something hurts, instead of demanding an explanation, say what you want in a single sentence."
+  },
+  {
    "id": 270,
    "tur": "html",
-   "tr": "<strong>Bu hafta tek adım:</strong> Bir kırgınlığında hesap sormak yerine, ne istediğini tek cümleyle söyle."
+   "tr": "9. Arkana: Ermiş",
+   "hazir": "Arcana 9: The Hermit"
   },
   {
    "id": 271,
    "tur": "html",
-   "tr": "9. Arkana: Ermiş"
+   "tr": "İçe Dönüş ve Arayış",
+   "hazir": "Introspection and Seeking"
   },
   {
    "id": 272,
-   "tur": "html",
-   "tr": "İçe Dönüş ve Arayış"
-  },
-  {
-   "id": 273,
    "tur": "html",
    "tr": "<span>Bilgelik</span><span>İçe Dönüş</span><span>Arayış</span><span>Olgunluk</span>",
    "hazir": "<span>Wisdom</span><span>Introspection</span><span>Seeking</span><span>Maturity</span>"
   },
   {
+   "id": 273,
+   "tur": "html",
+   "tr": "9. Arkana Ermiş, iç bilgeliğin, arayışın ve olgunluğun arketipidir. Işığını içeride arayan, kendi yolunu aydınlatan enerjiyi temsil eder. Ermiş, içe dönüş, kendini tanıma ve bilgece yalnızlık ile ilişkilendirilir. Kalabalıktan uzaklaşıp derin cevaplar aramayı; olgunlaşmayı ve rehber olmayı sembolize eder.",
+   "hazir": "Arcana 9, The Hermit, is the archetype of inner wisdom, seeking and maturity. He stands for the energy that looks for its light within and lights its own path. The Hermit is linked to introspection, self-knowledge and wise solitude. He symbolizes stepping away from the crowd to search for deeper answers, growing into maturity and becoming a guide."
+  },
+  {
    "id": 274,
    "tur": "html",
-   "tr": "9. Arkana Ermiş, iç bilgeliğin, arayışın ve olgunluğun arketipidir. Işığını içeride arayan, kendi yolunu aydınlatan enerjiyi temsil eder. Ermiş, içe dönüş, kendini tanıma ve bilgece yalnızlık ile ilişkilendirilir. Kalabalıktan uzaklaşıp derin cevaplar aramayı; olgunlaşmayı ve rehber olmayı sembolize eder."
+   "tr": "<b>IŞIK YANI</b>İç bilgelik, olgunluk, kendini tanıma, sabır",
+   "hazir": "<b>LIGHT SIDE</b>Inner wisdom, maturity, self-knowledge, patience"
   },
   {
    "id": 275,
    "tur": "html",
-   "tr": "<b>IŞIK YANI</b>İç bilgelik, olgunluk, kendini tanıma, sabır"
+   "tr": "<b>GÖLGE YANI</b>Yalıtılma, aşırı içe kapanma, kopukluk, katı münzevilik",
+   "hazir": "<b>SHADOW SIDE</b>Isolation, withdrawing too far, disconnection, rigid solitude"
   },
   {
    "id": 276,
    "tur": "html",
-   "tr": "<b>GÖLGE YANI</b>Yalıtılma, aşırı içe kapanma, kopukluk, katı münzevilik"
+   "tr": "Ermiş arkanası aşkta",
+   "hazir": "The Hermit in love"
   },
   {
    "id": 277,
    "tur": "html",
-   "tr": "Ermiş arkanası aşkta"
+   "tr": "Derin bağ kurar ama kendi alanına da ihtiyaç duyar. Zorlandığı yer, kırıldığında konuşmak yerine geri çekilmesidir.",
+   "hazir": "They form deep bonds but also need their own space. Where they struggle: pulling back instead of talking when they're hurt."
   },
   {
    "id": 278,
    "tur": "html",
-   "tr": "Derin bağ kurar ama kendi alanına da ihtiyaç duyar. Zorlandığı yer, kırıldığında konuşmak yerine geri çekilmesidir."
+   "tr": "Ermiş arkanası işte ve parada",
+   "hazir": "The Hermit at work and with money"
   },
   {
    "id": 279,
    "tur": "html",
-   "tr": "Ermiş arkanası işte ve parada"
+   "tr": "Uzmanlık isteyen, tek başına derinleşilen işlerde çok iyidir: araştırma, yazılım, zanaat, terapi. Para, bildiğini görünür kıldığında gelir.",
+   "hazir": "They're very good at specialist work they can go deep into on their own: research, software, crafts, therapy. Money comes when they make what they know visible."
   },
   {
    "id": 280,
    "tur": "html",
-   "tr": "Uzmanlık isteyen, tek başına derinleşilen işlerde çok iyidir: araştırma, yazılım, zanaat, terapi. Para, bildiğini görünür kıldığında gelir."
+   "tr": "Kader Matrisi'nde 9. arkana",
+   "hazir": "Arcana 9 in the Destiny Matrix"
   },
   {
    "id": 281,
-   "tur": "html",
-   "tr": "Kader Matrisi'nde 9. arkana"
-  },
-  {
-   "id": 282,
    "tur": "html",
    "tr": "Bir yaşam enerjisi olarak Ermiş, genellikle içe dönüş, kendini tanıma yolculuğu ve edinilen bilgeliği taşımakla ilgili bir temayı işaret eder.",
    "hazir": "As a life energy, The Hermit usually points to a theme of introspection, the path of self-knowledge and carrying the wisdom you’ve gained."
   },
   {
+   "id": 282,
+   "tur": "html",
+   "tr": "<strong>Bu hafta tek adım:</strong> Bildiğin bir şeyi bu hafta bir kişiye anlat ya da bir yerde paylaş.",
+   "hazir": "<strong>One step this week:</strong> This week, explain something you know to one person, or share it somewhere."
+  },
+  {
    "id": 283,
    "tur": "html",
-   "tr": "<strong>Bu hafta tek adım:</strong> Bildiğin bir şeyi bu hafta bir kişiye anlat ya da bir yerde paylaş."
+   "tr": "10. Arkana: Kader Çarkı",
+   "hazir": "Arcana 10: Wheel of Fortune"
   },
   {
    "id": 284,
    "tur": "html",
-   "tr": "10. Arkana: Kader Çarkı"
+   "tr": "Döngüler ve Değişim",
+   "hazir": "Cycles and Change"
   },
   {
    "id": 285,
-   "tur": "html",
-   "tr": "Döngüler ve Değişim"
-  },
-  {
-   "id": 286,
    "tur": "html",
    "tr": "<span>Döngüler</span><span>Değişim</span><span>Fırsat</span><span>Dönüm Noktası</span>",
    "hazir": "<span>Cycles</span><span>Change</span><span>Opportunity</span><span>Turning Point</span>"
   },
   {
+   "id": 286,
+   "tur": "html",
+   "tr": "10. Arkana Kader Çarkı, hayatın döngülerinin, değişimin ve dönüm noktalarının arketipidir. Yükselişleri ve inişleri, sürekli dönen tekerleği temsil eder. Kader Çarkı, değişimin kaçınılmazlığı, şans ve dönemsel dönüşümlerle ilişkilendirilir. Hiçbir şeyin sabit kalmadığını; her inişin bir çıkışı, her çıkışın bir dersi olduğunu sembolize eder.",
+   "hazir": "Arcana 10, the Wheel of Fortune, is the archetype of life’s cycles, change and turning points. It stands for the ups and downs, the wheel that never stops turning. The Wheel of Fortune is linked to the inevitability of change, luck and periodic transformation. It symbolizes that nothing stays the same: every fall has a rise, and every rise carries a lesson."
+  },
+  {
    "id": 287,
    "tur": "html",
-   "tr": "10. Arkana Kader Çarkı, hayatın döngülerinin, değişimin ve dönüm noktalarının arketipidir. Yükselişleri ve inişleri, sürekli dönen tekerleği temsil eder. Kader Çarkı, değişimin kaçınılmazlığı, şans ve dönemsel dönüşümlerle ilişkilendirilir. Hiçbir şeyin sabit kalmadığını; her inişin bir çıkışı, her çıkışın bir dersi olduğunu sembolize eder."
+   "tr": "<b>IŞIK YANI</b>Akışa güven, fırsat, yenilenme, uyum sağlama",
+   "hazir": "<b>LIGHT SIDE</b>Trusting the flow, opportunity, renewal, adaptability"
   },
   {
    "id": 288,
    "tur": "html",
-   "tr": "<b>IŞIK YANI</b>Akışa güven, fırsat, yenilenme, uyum sağlama"
+   "tr": "<b>GÖLGE YANI</b>Değişime direnç, kadere edilgen teslimiyet, kontrol kaybı korkusu",
+   "hazir": "<b>SHADOW SIDE</b>Resisting change, passive surrender to fate, fear of losing control"
   },
   {
    "id": 289,
    "tur": "html",
-   "tr": "<b>GÖLGE YANI</b>Değişime direnç, kadere edilgen teslimiyet, kontrol kaybı korkusu"
+   "tr": "Kader Çarkı arkanası aşkta",
+   "hazir": "Wheel of Fortune in love"
   },
   {
    "id": 290,
    "tur": "html",
-   "tr": "Kader Çarkı arkanası aşkta"
+   "tr": "İlişkileri inişli çıkışlı olabilir; değişim ona iyi gelir. Zorlandığı yer, işler yolundayken bile bir şeylerin bozulacağını beklemesidir.",
+   "hazir": "Their relationships can have ups and downs; change does them good. Where they struggle: expecting something to go wrong even when things are going well."
   },
   {
    "id": 291,
    "tur": "html",
-   "tr": "İlişkileri inişli çıkışlı olabilir; değişim ona iyi gelir. Zorlandığı yer, işler yolundayken bile bir şeylerin bozulacağını beklemesidir."
+   "tr": "Kader Çarkı arkanası işte ve parada",
+   "hazir": "Wheel of Fortune at work and with money"
   },
   {
    "id": 292,
    "tur": "html",
-   "tr": "Kader Çarkı arkanası işte ve parada"
+   "tr": "Değişken gelirli işler, ticaret, serbest çalışma ve fırsat kovalamak ona göredir. Para dalga dalga gelir; iyi dönemde kenara koymak şarttır.",
+   "hazir": "Work with variable income, trade, freelancing and chasing opportunities suits them. Money comes in waves; putting some aside in the good times is a must."
   },
   {
    "id": 293,
    "tur": "html",
-   "tr": "Değişken gelirli işler, ticaret, serbest çalışma ve fırsat kovalamak ona göredir. Para dalga dalga gelir; iyi dönemde kenara koymak şarttır."
+   "tr": "Kader Matrisi'nde 10. arkana",
+   "hazir": "Arcana 10 in the Destiny Matrix"
   },
   {
    "id": 294,
-   "tur": "html",
-   "tr": "Kader Matrisi'nde 10. arkana"
-  },
-  {
-   "id": 295,
    "tur": "html",
    "tr": "Bir yaşam enerjisi olarak Kader Çarkı, genellikle değişimin döngülerini kabul etmek, dönüm noktalarında esneyebilmek ve fırsatları fark etmekle ilgili bir temayı işaret eder.",
    "hazir": "As a life energy, the Wheel of Fortune usually points to a theme of accepting the cycles of change, staying flexible at turning points and noticing opportunities."
   },
   {
+   "id": 295,
+   "tur": "html",
+   "tr": "<strong>Bu hafta tek adım:</strong> Gelirin iyi olduğu ilk ayda, küçük de olsa sabit bir tutarı kenara ayır.",
+   "hazir": "<strong>One step this week:</strong> In the first month your income is good, set aside a fixed amount, however small."
+  },
+  {
    "id": 296,
    "tur": "html",
-   "tr": "<strong>Bu hafta tek adım:</strong> Gelirin iyi olduğu ilk ayda, küçük de olsa sabit bir tutarı kenara ayır."
+   "tr": "11. Arkana: Güç",
+   "hazir": "Arcana 11: Strength"
   },
   {
    "id": 297,
    "tur": "html",
-   "tr": "11. Arkana: Güç"
+   "tr": "İç Güç ve Şefkatli Kuvvet",
+   "hazir": "Inner Strength and Gentle Power"
   },
   {
    "id": 298,
-   "tur": "html",
-   "tr": "İç Güç ve Şefkatli Kuvvet"
-  },
-  {
-   "id": 299,
    "tur": "html",
    "tr": "<span>İç Güç</span><span>Cesaret</span><span>Sabır</span><span>Öz Denetim</span>",
    "hazir": "<span>Inner Strength</span><span>Courage</span><span>Patience</span><span>Self-Control</span>"
   },
   {
+   "id": 299,
+   "tur": "html",
+   "tr": "11. Arkana Güç, iç gücün, cesaretin ve şefkatli kuvvetin arketipidir. Kaba kuvveti değil, sabır ve sevgiyle evcilleştirilen içsel gücü temsil eder. Güç, sakin cesaret, öz denetim ve içsel tutkuları nazikçe yönetme ile ilişkilendirilir. Zorlamadan, sabır ve şefkatle üstesinden gelmeyi; yumuşaklıktaki gücü sembolize eder.",
+   "hazir": "Arcana 11, Strength, is the archetype of inner strength, courage and compassionate power. It stands not for brute force but for an inner power tamed with patience and love. Strength is linked to quiet courage, self-control and gently handling your inner passions. It symbolizes overcoming without forcing, through patience and compassion, the power found in softness."
+  },
+  {
    "id": 300,
    "tur": "html",
-   "tr": "11. Arkana Güç, iç gücün, cesaretin ve şefkatli kuvvetin arketipidir. Kaba kuvveti değil, sabır ve sevgiyle evcilleştirilen içsel gücü temsil eder. Güç, sakin cesaret, öz denetim ve içsel tutkuları nazikçe yönetme ile ilişkilendirilir. Zorlamadan, sabır ve şefkatle üstesinden gelmeyi; yumuşaklıktaki gücü sembolize eder."
+   "tr": "<b>IŞIK YANI</b>Sakin güç, sabır, cesaret, öz denetim",
+   "hazir": "<b>LIGHT SIDE</b>Quiet strength, patience, courage, self-control"
   },
   {
    "id": 301,
    "tur": "html",
-   "tr": "<b>IŞIK YANI</b>Sakin güç, sabır, cesaret, öz denetim"
+   "tr": "<b>GÖLGE YANI</b>Bastırılmış öfke, güçsüzlük hissi, aşırılık, kontrol kaybı",
+   "hazir": "<b>SHADOW SIDE</b>Suppressed anger, feeling powerless, excess, losing control"
   },
   {
    "id": 302,
    "tur": "html",
-   "tr": "<b>GÖLGE YANI</b>Bastırılmış öfke, güçsüzlük hissi, aşırılık, kontrol kaybı"
+   "tr": "Güç arkanası aşkta",
+   "hazir": "Strength in love"
   },
   {
    "id": 303,
    "tur": "html",
-   "tr": "Güç arkanası aşkta"
+   "tr": "Tutkulu, sadık ve dayanıklıdır; sevdiğini korur. Zorlandığı yer, gücünü yumuşaklıkla değil inatla göstermesidir.",
+   "hazir": "They're passionate, loyal and resilient; they protect the people they love. Where they struggle: showing their strength through stubbornness instead of gentleness."
   },
   {
    "id": 304,
    "tur": "html",
-   "tr": "Tutkulu, sadık ve dayanıklıdır; sevdiğini korur. Zorlandığı yer, gücünü yumuşaklıkla değil inatla göstermesidir."
+   "tr": "Güç arkanası işte ve parada",
+   "hazir": "Strength at work and with money"
   },
   {
    "id": 305,
    "tur": "html",
-   "tr": "Güç arkanası işte ve parada"
+   "tr": "Emek ve dayanıklılık isteyen işlerde herkesten uzun koşar: sağlık, spor, üretim, girişim. Para emeğinin karşılığıdır; tükenene kadar çalışmak en büyük tuzağıdır.",
+   "hazir": "In work that takes effort and stamina, they outlast everyone: health care, sports, manufacturing, entrepreneurship. Money is the reward for their effort; working until they burn out is their biggest trap."
   },
   {
    "id": 306,
    "tur": "html",
-   "tr": "Emek ve dayanıklılık isteyen işlerde herkesten uzun koşar: sağlık, spor, üretim, girişim. Para emeğinin karşılığıdır; tükenene kadar çalışmak en büyük tuzağıdır."
+   "tr": "Kader Matrisi'nde 11. arkana",
+   "hazir": "Arcana 11 in the Destiny Matrix"
   },
   {
    "id": 307,
-   "tur": "html",
-   "tr": "Kader Matrisi'nde 11. arkana"
-  },
-  {
-   "id": 308,
    "tur": "html",
    "tr": "Bir yaşam enerjisi olarak Güç, genellikle içsel gücü şefkatle sahiplenmek, sabrı geliştirmek ve tutkularla barışçıl bir ilişki kurmakla ilgili bir temayı işaret eder.",
    "hazir": "As a life energy, Strength usually points to a theme of owning your inner power with compassion, growing your patience and making peace with your passions."
   },
   {
+   "id": 308,
+   "tur": "html",
+   "tr": "<strong>Bu hafta tek adım:</strong> Bu hafta bir gün hiç iş yapma ve bunun için kendini suçlama.",
+   "hazir": "<strong>One step this week:</strong> This week, take one day off with no work at all, and don't feel guilty about it."
+  },
+  {
    "id": 309,
    "tur": "html",
-   "tr": "<strong>Bu hafta tek adım:</strong> Bu hafta bir gün hiç iş yapma ve bunun için kendini suçlama."
+   "tr": "12. Arkana: Asılan Adam",
+   "hazir": "Arcana 12: The Hanged Man"
   },
   {
    "id": 310,
    "tur": "html",
-   "tr": "12. Arkana: Asılan Adam"
+   "tr": "Teslimiyet ve Yeni Bakış",
+   "hazir": "Surrender and New Perspective"
   },
   {
    "id": 311,
-   "tur": "html",
-   "tr": "Teslimiyet ve Yeni Bakış"
-  },
-  {
-   "id": 312,
    "tur": "html",
    "tr": "<span>Teslimiyet</span><span>Bakış Açısı</span><span>Bekleyiş</span><span>Kabul</span>",
    "hazir": "<span>Surrender</span><span>Perspective</span><span>Waiting</span><span>Acceptance</span>"
   },
   {
+   "id": 312,
+   "tur": "html",
+   "tr": "12. Arkana Asılan Adam, teslimiyetin, bakış açısı değişiminin ve bilinçli bekleyişin arketipidir. Dünyayı baş aşağı, yeni bir gözle görmeyi temsil eder. Asılan Adam, bırakmak, sabretmek ve farklı bir perspektif kazanmak ile ilişkilendirilir. Bazen ilerlemenin yolunun durup teslim olmaktan geçtiğini; gönüllü bir duraklamayı sembolize eder.",
+   "hazir": "Arcana 12, The Hanged Man, is the archetype of surrender, a shift in perspective and conscious waiting. It stands for seeing the world upside down, with fresh eyes. The Hanged Man is linked to letting go, being patient and gaining a different perspective. It symbolizes a voluntary pause, the idea that sometimes the way forward is to stop and surrender."
+  },
+  {
    "id": 313,
    "tur": "html",
-   "tr": "12. Arkana Asılan Adam, teslimiyetin, bakış açısı değişiminin ve bilinçli bekleyişin arketipidir. Dünyayı baş aşağı, yeni bir gözle görmeyi temsil eder. Asılan Adam, bırakmak, sabretmek ve farklı bir perspektif kazanmak ile ilişkilendirilir. Bazen ilerlemenin yolunun durup teslim olmaktan geçtiğini; gönüllü bir duraklamayı sembolize eder."
+   "tr": "<b>IŞIK YANI</b>Yeni perspektif, bırakabilme, kabulleniş, sabır",
+   "hazir": "<b>LIGHT SIDE</b>New perspective, letting go, acceptance, patience"
   },
   {
    "id": 314,
    "tur": "html",
-   "tr": "<b>IŞIK YANI</b>Yeni perspektif, bırakabilme, kabulleniş, sabır"
+   "tr": "<b>GÖLGE YANI</b>Kurban rolü, atalet, boşuna fedakârlık, sıkışıp kalma",
+   "hazir": "<b>SHADOW SIDE</b>Playing the victim, inertia, pointless sacrifice, feeling stuck"
   },
   {
    "id": 315,
    "tur": "html",
-   "tr": "<b>GÖLGE YANI</b>Kurban rolü, atalet, boşuna fedakârlık, sıkışıp kalma"
+   "tr": "Asılan Adam arkanası aşkta",
+   "hazir": "The Hanged Man in love"
   },
   {
    "id": 316,
    "tur": "html",
-   "tr": "Asılan Adam arkanası aşkta"
+   "tr": "Sevdiği için çok şeyden vazgeçebilir. Zorlandığı yer, fedakârlığı sevgiyle karıştırıp kendini unutmasıdır.",
+   "hazir": "They can give up a lot for the person they love. Where they struggle: mistaking sacrifice for love and forgetting themselves."
   },
   {
    "id": 317,
    "tur": "html",
-   "tr": "Sevdiği için çok şeyden vazgeçebilir. Zorlandığı yer, fedakârlığı sevgiyle karıştırıp kendini unutmasıdır."
+   "tr": "Asılan Adam arkanası işte ve parada",
+   "hazir": "The Hanged Man at work and with money"
   },
   {
    "id": 318,
    "tur": "html",
-   "tr": "Asılan Adam arkanası işte ve parada"
+   "tr": "Sanat, tasarım, psikoloji ve farklı bakmayı gerektiren işlerde özgündür. Parada bekleme dönemleri olur; aceleyle verilen kararlar ona yaramaz.",
+   "hazir": "They're original in art, design, psychology and work that calls for seeing things differently. There are waiting periods with money; rushed decisions don't serve them."
   },
   {
    "id": 319,
    "tur": "html",
-   "tr": "Sanat, tasarım, psikoloji ve farklı bakmayı gerektiren işlerde özgündür. Parada bekleme dönemleri olur; aceleyle verilen kararlar ona yaramaz."
+   "tr": "Kader Matrisi'nde 12. arkana",
+   "hazir": "Arcana 12 in the Destiny Matrix"
   },
   {
    "id": 320,
-   "tur": "html",
-   "tr": "Kader Matrisi'nde 12. arkana"
-  },
-  {
-   "id": 321,
    "tur": "html",
    "tr": "Bir yaşam enerjisi olarak Asılan Adam, genellikle bırakmayı öğrenmek, olaylara farklı bir açıdan bakmak ve doğru zamanı beklemekle ilgili bir temayı işaret eder.",
    "hazir": "As a life energy, The Hanged Man usually points to a theme of learning to let go, looking at events from a different angle and waiting for the right moment."
   },
   {
+   "id": 321,
+   "tur": "html",
+   "tr": "<strong>Bu hafta tek adım:</strong> Kimse istemeden üstlendiğin bir yükü bu hafta sahibine geri ver.",
+   "hazir": "<strong>One step this week:</strong> This week, hand back to its owner a burden you took on without anyone asking."
+  },
+  {
    "id": 322,
    "tur": "html",
-   "tr": "<strong>Bu hafta tek adım:</strong> Kimse istemeden üstlendiğin bir yükü bu hafta sahibine geri ver."
+   "tr": "13. Arkana: Ölüm",
+   "hazir": "Arcana 13: Death"
   },
   {
    "id": 323,
    "tur": "html",
-   "tr": "13. Arkana: Ölüm"
+   "tr": "Dönüşüm ve Yenilenme",
+   "hazir": "Transformation and Renewal"
   },
   {
    "id": 324,
-   "tur": "html",
-   "tr": "Dönüşüm ve Yenilenme"
-  },
-  {
-   "id": 325,
    "tur": "html",
    "tr": "<span>Dönüşüm</span><span>Bitiş</span><span>Yenilenme</span><span>Bırakma</span>",
    "hazir": "<span>Transformation</span><span>Endings</span><span>Renewal</span><span>Letting Go</span>"
   },
   {
+   "id": 325,
+   "tur": "html",
+   "tr": "13. Arkana Ölüm, dönüşümün, bir şeyin bitişi ve yeninin doğuşunun arketipidir. Fiziksel ölümü değil, derin bir değişimi ve kabuk değiştirmeyi temsil eder. Ölüm, sonlanma, bırakma ve köklü yenilenme ile ilişkilendirilir. Eskinin bitmeden yeninin gelemeyeceğini; her sonun bir başlangıç taşıdığını sembolize eder. Korkulası değil, dönüştürücü bir arketiptir.",
+   "hazir": "Arcana 13, Death, is the archetype of transformation, endings and the birth of something new. It stands not for physical death but for deep change, like shedding an old skin. Death is linked to endings, letting go and deep renewal. It symbolizes that the new can’t arrive until the old is finished, and that every ending carries a beginning. It isn’t an archetype to fear but a transforming one."
+  },
+  {
    "id": 326,
    "tur": "html",
-   "tr": "13. Arkana Ölüm, dönüşümün, bir şeyin bitişi ve yeninin doğuşunun arketipidir. Fiziksel ölümü değil, derin bir değişimi ve kabuk değiştirmeyi temsil eder. Ölüm, sonlanma, bırakma ve köklü yenilenme ile ilişkilendirilir. Eskinin bitmeden yeninin gelemeyeceğini; her sonun bir başlangıç taşıdığını sembolize eder. Korkulası değil, dönüştürücü bir arketiptir."
+   "tr": "<b>IŞIK YANI</b>Derin dönüşüm, yenilenme, kabuk değiştirme, kapanış",
+   "hazir": "<b>LIGHT SIDE</b>Deep transformation, renewal, shedding an old skin, closure"
   },
   {
    "id": 327,
    "tur": "html",
-   "tr": "<b>IŞIK YANI</b>Derin dönüşüm, yenilenme, kabuk değiştirme, kapanış"
+   "tr": "<b>GÖLGE YANI</b>Değişime direnç, geçmişe tutunma, kapanamayan kapılar",
+   "hazir": "<b>SHADOW SIDE</b>Resisting change, clinging to the past, doors that never close"
   },
   {
    "id": 328,
    "tur": "html",
-   "tr": "<b>GÖLGE YANI</b>Değişime direnç, geçmişe tutunma, kapanamayan kapılar"
+   "tr": "Ölüm arkanası aşkta",
+   "hazir": "Death in love"
   },
   {
    "id": 329,
    "tur": "html",
-   "tr": "Ölüm arkanası aşkta"
+   "tr": "Yarım ilişkiyi sürdüremez; ya tam olur ya biter. Zorlandığı yer, bitmiş bir şeyi bırakamayıp içinde taşımasıdır.",
+   "hazir": "They can't keep up a half-hearted relationship; it's either all in or over. Where they struggle: not letting go of something that's already ended and carrying it around inside."
   },
   {
    "id": 330,
    "tur": "html",
-   "tr": "Yarım ilişkiyi sürdüremez; ya tam olur ya biter. Zorlandığı yer, bitmiş bir şeyi bırakamayıp içinde taşımasıdır."
+   "tr": "Ölüm arkanası işte ve parada",
+   "hazir": "Death at work and with money"
   },
   {
    "id": 331,
    "tur": "html",
-   "tr": "Ölüm arkanası işte ve parada"
+   "tr": "Kriz yönetimi, dönüşüm, onarım, sağlık ve yeniden yapılandırma işlerinde güçlüdür. Parada büyük kapanışlar ve yeni başlangıçlar yaşar.",
+   "hazir": "They're strong in crisis management, transformation, repair, health care and restructuring. With money, they go through big closings and new beginnings."
   },
   {
    "id": 332,
    "tur": "html",
-   "tr": "Kriz yönetimi, dönüşüm, onarım, sağlık ve yeniden yapılandırma işlerinde güçlüdür. Parada büyük kapanışlar ve yeni başlangıçlar yaşar."
+   "tr": "Kader Matrisi'nde 13. arkana",
+   "hazir": "Arcana 13 in the Destiny Matrix"
   },
   {
    "id": 333,
-   "tur": "html",
-   "tr": "Kader Matrisi'nde 13. arkana"
-  },
-  {
-   "id": 334,
    "tur": "html",
    "tr": "Bir yaşam enerjisi olarak Ölüm, genellikle köklü dönüşümleri kabul etmek, artık işe yaramayanı bırakmak ve yenilenmekle ilgili bir temayı işaret eder.",
    "hazir": "As a life energy, Death usually points to a theme of accepting deep transformation, letting go of what no longer works and renewing yourself."
   },
   {
+   "id": 334,
+   "tur": "html",
+   "tr": "<strong>Bu hafta tek adım:</strong> Artık kullanmadığın ya da seni geçmişe bağlayan bir şeyi bu hafta evden çıkar.",
+   "hazir": "<strong>One step this week:</strong> This week, get something out of your home that you no longer use or that ties you to the past."
+  },
+  {
    "id": 335,
    "tur": "html",
-   "tr": "<strong>Bu hafta tek adım:</strong> Artık kullanmadığın ya da seni geçmişe bağlayan bir şeyi bu hafta evden çıkar."
+   "tr": "14. Arkana: Denge",
+   "hazir": "Arcana 14: Temperance"
   },
   {
    "id": 336,
    "tur": "html",
-   "tr": "14. Arkana: Denge"
+   "tr": "Ölçülülük ve Uyum",
+   "hazir": "Moderation and Harmony"
   },
   {
    "id": 337,
-   "tur": "html",
-   "tr": "Ölçülülük ve Uyum"
-  },
-  {
-   "id": 338,
    "tur": "html",
    "tr": "<span>Denge</span><span>Ölçülülük</span><span>Sabır</span><span>Sentez</span>",
    "hazir": "<span>Balance</span><span>Moderation</span><span>Patience</span><span>Synthesis</span>"
   },
   {
+   "id": 338,
+   "tur": "html",
+   "tr": "14. Arkana Denge (Ölçülülük), dengenin, sabrın ve zıtlıkları uyumlamanın arketipidir. Farklı unsurları ölçülü biçimde harmanlamayı temsil eder. Denge, ılımlılık, sabır ve orta yolu bulma ile ilişkilendirilir. Aşırılıklardan kaçınıp uyumlu bir sentez yaratmayı; iç huzuru ve akışı sembolize eder.",
+   "hazir": "Arcana 14, Temperance, is the archetype of balance, patience and bringing opposites into harmony. It stands for blending different elements in the right measure. Temperance is linked to moderation, patience and finding the middle way. It symbolizes avoiding extremes and creating a harmonious synthesis, along with inner peace and flow."
+  },
+  {
    "id": 339,
    "tur": "html",
-   "tr": "14. Arkana Denge (Ölçülülük), dengenin, sabrın ve zıtlıkları uyumlamanın arketipidir. Farklı unsurları ölçülü biçimde harmanlamayı temsil eder. Denge, ılımlılık, sabır ve orta yolu bulma ile ilişkilendirilir. Aşırılıklardan kaçınıp uyumlu bir sentez yaratmayı; iç huzuru ve akışı sembolize eder."
+   "tr": "<b>IŞIK YANI</b>İç denge, sabır, uyumlama, ölçülülük",
+   "hazir": "<b>LIGHT SIDE</b>Inner balance, patience, harmonizing, moderation"
   },
   {
    "id": 340,
    "tur": "html",
-   "tr": "<b>IŞIK YANI</b>İç denge, sabır, uyumlama, ölçülülük"
+   "tr": "<b>GÖLGE YANI</b>Aşırılık, sabırsızlık, uyumsuzluk, denge kaybı",
+   "hazir": "<b>SHADOW SIDE</b>Excess, impatience, disharmony, losing your balance"
   },
   {
    "id": 341,
    "tur": "html",
-   "tr": "<b>GÖLGE YANI</b>Aşırılık, sabırsızlık, uyumsuzluk, denge kaybı"
+   "tr": "Denge arkanası aşkta",
+   "hazir": "Temperance in love"
   },
   {
    "id": 342,
    "tur": "html",
-   "tr": "Denge arkanası aşkta"
+   "tr": "Sakin, uyumlu ve arabulucu taraftır. Zorlandığı yer, huzur bozulmasın diye kendi isteğini söylememesidir.",
+   "hazir": "They're the calm, easygoing peacemaker. Where they struggle: not saying what they want so the peace isn't disturbed."
   },
   {
    "id": 343,
    "tur": "html",
-   "tr": "Sakin, uyumlu ve arabulucu taraftır. Zorlandığı yer, huzur bozulmasın diye kendi isteğini söylememesidir."
+   "tr": "Denge arkanası işte ve parada",
+   "hazir": "Temperance at work and with money"
   },
   {
    "id": 344,
    "tur": "html",
-   "tr": "Denge arkanası işte ve parada"
+   "tr": "Sağlık, şifa, sanat, aşçılık ve iki tarafı buluşturan işlerde iyidir. Parada ölçülüdür; yavaş ama sağlam ilerler.",
+   "hazir": "They're good at health care, healing, the arts, cooking and work that brings two sides together. They're moderate with money and move slowly but surely."
   },
   {
    "id": 345,
    "tur": "html",
-   "tr": "Sağlık, şifa, sanat, aşçılık ve iki tarafı buluşturan işlerde iyidir. Parada ölçülüdür; yavaş ama sağlam ilerler."
+   "tr": "Kader Matrisi'nde 14. arkana",
+   "hazir": "Arcana 14 in the Destiny Matrix"
   },
   {
    "id": 346,
-   "tur": "html",
-   "tr": "Kader Matrisi'nde 14. arkana"
-  },
-  {
-   "id": 347,
    "tur": "html",
    "tr": "Bir yaşam enerjisi olarak Denge, genellikle sabrı geliştirmek, aşırılıklar arasında orta yolu bulmak ve iç uyumu kurmakla ilgili bir temayı işaret eder.",
    "hazir": "As a life energy, Temperance usually points to a theme of growing your patience, finding the middle way between extremes and building inner harmony."
   },
   {
+   "id": 347,
+   "tur": "html",
+   "tr": "<strong>Bu hafta tek adım:</strong> Bugün \"fark etmez\" diyeceğin bir yerde gerçekten ne istediğini söyle.",
+   "hazir": "<strong>One step this week:</strong> Today, in a moment when you'd normally say \"I don't mind,\" say what you really want."
+  },
+  {
    "id": 348,
    "tur": "html",
-   "tr": "<strong>Bu hafta tek adım:</strong> Bugün \"fark etmez\" diyeceğin bir yerde gerçekten ne istediğini söyle."
+   "tr": "15. Arkana: Şeytan",
+   "hazir": "Arcana 15: The Devil"
   },
   {
    "id": 349,
    "tur": "html",
-   "tr": "15. Arkana: Şeytan"
+   "tr": "Bağlar ve Gölge",
+   "hazir": "Attachment and Shadow"
   },
   {
    "id": 350,
-   "tur": "html",
-   "tr": "Bağlar ve Gölge"
-  },
-  {
-   "id": 351,
    "tur": "html",
    "tr": "<span>Bağlar</span><span>Arzu</span><span>Gölge</span><span>Özgürleşme</span>",
    "hazir": "<span>Attachment</span><span>Desire</span><span>Shadow</span><span>Liberation</span>"
   },
   {
+   "id": 351,
+   "tur": "html",
+   "tr": "15. Arkana Şeytan, bağların, arzuların ve gölge yanımızın arketipidir. Bizi kısıtlayan takıntıları ve maddi dünyanın ayartılarını temsil eder. Şeytan, bağımlılık, takıntı ve gölgeyle yüzleşme ile ilişkilendirilir. Bizi tutsak eden şeylerin çoğu zaman kendi seçtiğimiz zincirler olduğunu; bunları görmenin özgürleşmenin ilk adımı olduğunu sembolize eder.",
+   "hazir": "Arcana 15, The Devil, is the archetype of attachment, desire and our shadow side. It stands for the obsessions that hold us back and the temptations of the material world. The Devil is linked to dependence, obsession and facing your shadow. It symbolizes that what keeps us captive is often a chain we chose ourselves, and that seeing it is the first step toward freedom."
+  },
+  {
    "id": 352,
    "tur": "html",
-   "tr": "15. Arkana Şeytan, bağların, arzuların ve gölge yanımızın arketipidir. Bizi kısıtlayan takıntıları ve maddi dünyanın ayartılarını temsil eder. Şeytan, bağımlılık, takıntı ve gölgeyle yüzleşme ile ilişkilendirilir. Bizi tutsak eden şeylerin çoğu zaman kendi seçtiğimiz zincirler olduğunu; bunları görmenin özgürleşmenin ilk adımı olduğunu sembolize eder."
+   "tr": "<b>IŞIK YANI</b>Gölgeyle yüzleşme, arzunun gücünü tanıma, özgürleşme",
+   "hazir": "<b>LIGHT SIDE</b>Facing your shadow, recognizing the power of desire, liberation"
   },
   {
    "id": 353,
    "tur": "html",
-   "tr": "<b>IŞIK YANI</b>Gölgeyle yüzleşme, arzunun gücünü tanıma, özgürleşme"
+   "tr": "<b>GÖLGE YANI</b>Bağımlılık, takıntı, kısıtlanma, korkuya teslimiyet",
+   "hazir": "<b>SHADOW SIDE</b>Dependence, obsession, feeling restricted, giving in to fear"
   },
   {
    "id": 354,
    "tur": "html",
-   "tr": "<b>GÖLGE YANI</b>Bağımlılık, takıntı, kısıtlanma, korkuya teslimiyet"
+   "tr": "Şeytan arkanası aşkta",
+   "hazir": "The Devil in love"
   },
   {
    "id": 355,
    "tur": "html",
-   "tr": "Şeytan arkanası aşkta"
+   "tr": "Çekim gücü yüksektir; yoğun, tutkulu bağlar kurar. Zorlandığı yer, kıskançlık ve bırakamadığı alışkanlıklardır.",
+   "hazir": "Their magnetism is strong; they form intense, passionate bonds. Where they struggle: jealousy and habits they can't let go of."
   },
   {
    "id": 356,
    "tur": "html",
-   "tr": "Çekim gücü yüksektir; yoğun, tutkulu bağlar kurar. Zorlandığı yer, kıskançlık ve bırakamadığı alışkanlıklardır."
+   "tr": "Şeytan arkanası işte ve parada",
+   "hazir": "The Devil at work and with money"
   },
   {
    "id": 357,
    "tur": "html",
-   "tr": "Şeytan arkanası işte ve parada"
+   "tr": "Finans, pazarlama, sahne ve büyük para dönen her işte yeteneklidir. Para kazanmayı bilir; sınav, harcama ve borçta ölçüyü tutmaktır.",
+   "hazir": "They're talented in finance, marketing, the stage and any field where big money moves. They know how to earn; the test is keeping spending and debt in check."
   },
   {
    "id": 358,
    "tur": "html",
-   "tr": "Finans, pazarlama, sahne ve büyük para dönen her işte yeteneklidir. Para kazanmayı bilir; sınav, harcama ve borçta ölçüyü tutmaktır."
+   "tr": "Kader Matrisi'nde 15. arkana",
+   "hazir": "Arcana 15 in the Destiny Matrix"
   },
   {
    "id": 359,
-   "tur": "html",
-   "tr": "Kader Matrisi'nde 15. arkana"
-  },
-  {
-   "id": 360,
    "tur": "html",
    "tr": "Bir yaşam enerjisi olarak Şeytan, genellikle gölge yanla yüzleşmek, kısıtlayıcı bağları fark etmek ve içsel özgürlüğü geri kazanmakla ilgili bir temayı işaret eder.",
    "hazir": "As a life energy, The Devil usually points to a theme of facing your shadow side, noticing the attachments that restrict you and reclaiming your inner freedom."
   },
   {
+   "id": 360,
+   "tur": "html",
+   "tr": "<strong>Bu hafta tek adım:</strong> Seni yoran tek bir alışkanlığı seç ve yedi gün boyunca yapma.",
+   "hazir": "<strong>One step this week:</strong> Pick one habit that wears you out and don't do it for seven days."
+  },
+  {
    "id": 361,
    "tur": "html",
-   "tr": "<strong>Bu hafta tek adım:</strong> Seni yoran tek bir alışkanlığı seç ve yedi gün boyunca yapma."
+   "tr": "16. Arkana: Kule",
+   "hazir": "Arcana 16: The Tower"
   },
   {
    "id": 362,
    "tur": "html",
-   "tr": "16. Arkana: Kule"
+   "tr": "Ani Değişim ve Gerçek",
+   "hazir": "Sudden Change and Truth"
   },
   {
    "id": 363,
-   "tur": "html",
-   "tr": "Ani Değişim ve Gerçek"
-  },
-  {
-   "id": 364,
    "tur": "html",
    "tr": "<span>Ani Değişim</span><span>Sarsıntı</span><span>Gerçek</span><span>Özgürleşme</span>",
    "hazir": "<span>Sudden Change</span><span>Upheaval</span><span>Truth</span><span>Liberation</span>"
   },
   {
+   "id": 364,
+   "tur": "html",
+   "tr": "16. Arkana Kule, ani değişimin, sarsıntının ve gerçeğin açığa çıkışının arketipidir. Sağlam sanılan sahte yapıların bir anda yıkılışını temsil eder. Kule, beklenmedik sarsıntılar, yıkım ve aydınlanma ile ilişkilendirilir. Çürük temeller üzerine kurulanın yıkılmasının, ne kadar sarsıcı olsa da, gerçeğe ve özgürlüğe alan açtığını sembolize eder.",
+   "hazir": "Arcana 16, The Tower, is the archetype of sudden change, upheaval and truth coming to light. It stands for false structures that seemed solid collapsing all at once. The Tower is linked to unexpected shake-ups, collapse and revelation. It symbolizes that when something built on rotten foundations falls, however shocking it is, it makes room for truth and freedom."
+  },
+  {
    "id": 365,
    "tur": "html",
-   "tr": "16. Arkana Kule, ani değişimin, sarsıntının ve gerçeğin açığa çıkışının arketipidir. Sağlam sanılan sahte yapıların bir anda yıkılışını temsil eder. Kule, beklenmedik sarsıntılar, yıkım ve aydınlanma ile ilişkilendirilir. Çürük temeller üzerine kurulanın yıkılmasının, ne kadar sarsıcı olsa da, gerçeğe ve özgürlüğe alan açtığını sembolize eder."
+   "tr": "<b>IŞIK YANI</b>Sahte yapıların yıkılıp gerçeğin ortaya çıkması, özgürleşme",
+   "hazir": "<b>LIGHT SIDE</b>False structures falling so the truth can come out, liberation"
   },
   {
    "id": 366,
    "tur": "html",
-   "tr": "<b>IŞIK YANI</b>Sahte yapıların yıkılıp gerçeğin ortaya çıkması, özgürleşme"
+   "tr": "<b>GÖLGE YANI</b>Kriz korkusu, kaos, yıkımdan ders çıkaramama",
+   "hazir": "<b>SHADOW SIDE</b>Fear of crisis, chaos, failing to learn from the collapse"
   },
   {
    "id": 367,
    "tur": "html",
-   "tr": "<b>GÖLGE YANI</b>Kriz korkusu, kaos, yıkımdan ders çıkaramama"
+   "tr": "Kule arkanası aşkta",
+   "hazir": "The Tower in love"
   },
   {
    "id": 368,
    "tur": "html",
-   "tr": "Kule arkanası aşkta"
+   "tr": "İlişkilerinde ani başlangıçlar ve ani kopuşlar görülür. Zorlandığı yer, sorun büyüyene kadar susup sonra bir anda patlamasıdır.",
+   "hazir": "Their relationships see sudden beginnings and sudden breakups. Where they struggle: staying quiet until a problem grows, then exploding all at once."
   },
   {
    "id": 369,
    "tur": "html",
-   "tr": "İlişkilerinde ani başlangıçlar ve ani kopuşlar görülür. Zorlandığı yer, sorun büyüyene kadar susup sonra bir anda patlamasıdır."
+   "tr": "Kule arkanası işte ve parada",
+   "hazir": "The Tower at work and with money"
   },
   {
    "id": 370,
    "tur": "html",
-   "tr": "Kule arkanası işte ve parada"
+   "tr": "İnşaat, mimarlık, teknoloji ve eskiyi yıkıp yenisini kuran işlerde güçlüdür. Parada ani değişimler olabilir; yedek akçe ona herkesten çok lazımdır.",
+   "hazir": "They're strong in construction, architecture, technology and work that tears down the old to build the new. Their finances can change suddenly; they need an emergency fund more than anyone."
   },
   {
    "id": 371,
    "tur": "html",
-   "tr": "İnşaat, mimarlık, teknoloji ve eskiyi yıkıp yenisini kuran işlerde güçlüdür. Parada ani değişimler olabilir; yedek akçe ona herkesten çok lazımdır."
+   "tr": "Kader Matrisi'nde 16. arkana",
+   "hazir": "Arcana 16 in the Destiny Matrix"
   },
   {
    "id": 372,
-   "tur": "html",
-   "tr": "Kader Matrisi'nde 16. arkana"
-  },
-  {
-   "id": 373,
    "tur": "html",
    "tr": "Bir yaşam enerjisi olarak Kule, genellikle sarsıcı değişimleri bir dönüşüm fırsatına çevirmek ve sağlam olmayanı bırakmakla ilgili bir temayı işaret eder.",
    "hazir": "As a life energy, The Tower usually points to a theme of turning shocking changes into a chance to transform and letting go of what isn’t solid."
   },
   {
+   "id": 373,
+   "tur": "html",
+   "tr": "<strong>Bu hafta tek adım:</strong> İçinde biriken küçük bir rahatsızlığı büyümeden, bugün sakin bir cümleyle dile getir.",
+   "hazir": "<strong>One step this week:</strong> Today, put a small irritation that's been building inside you into one calm sentence before it grows."
+  },
+  {
    "id": 374,
    "tur": "html",
-   "tr": "<strong>Bu hafta tek adım:</strong> İçinde biriken küçük bir rahatsızlığı büyümeden, bugün sakin bir cümleyle dile getir."
+   "tr": "17. Arkana: Yıldız",
+   "hazir": "Arcana 17: The Star"
   },
   {
    "id": 375,
    "tur": "html",
-   "tr": "17. Arkana: Yıldız"
+   "tr": "Umut ve Şifa",
+   "hazir": "Hope and Healing"
   },
   {
    "id": 376,
-   "tur": "html",
-   "tr": "Umut ve Şifa"
-  },
-  {
-   "id": 377,
    "tur": "html",
    "tr": "<span>Umut</span><span>İlham</span><span>Şifa</span><span>İnanç</span>",
    "hazir": "<span>Hope</span><span>Inspiration</span><span>Healing</span><span>Faith</span>"
   },
   {
+   "id": 377,
+   "tur": "html",
+   "tr": "17. Arkana Yıldız, umudun, ilhamın ve şifanın arketipidir. Karanlıktan sonra gökyüzünde parlayan, yol gösteren ışığı temsil eder. Yıldız, umut, huzur ve iyileşme ile ilişkilendirilir. Zorlu bir dönemin ardından gelen dinginliği, ilhamı ve geleceğe olan sakin inancı sembolize eder.",
+   "hazir": "Arcana 17, The Star, is the archetype of hope, inspiration and healing. It stands for the guiding light that shines in the sky after the dark. The Star is linked to hope, peace and recovery. It symbolizes the calm that follows a hard time, inspiration and a quiet faith in the future."
+  },
+  {
    "id": 378,
    "tur": "html",
-   "tr": "17. Arkana Yıldız, umudun, ilhamın ve şifanın arketipidir. Karanlıktan sonra gökyüzünde parlayan, yol gösteren ışığı temsil eder. Yıldız, umut, huzur ve iyileşme ile ilişkilendirilir. Zorlu bir dönemin ardından gelen dinginliği, ilhamı ve geleceğe olan sakin inancı sembolize eder."
+   "tr": "<b>IŞIK YANI</b>Umut, huzur, ilham, iyileşme",
+   "hazir": "<b>LIGHT SIDE</b>Hope, peace, inspiration, healing"
   },
   {
    "id": 379,
    "tur": "html",
-   "tr": "<b>IŞIK YANI</b>Umut, huzur, ilham, iyileşme"
+   "tr": "<b>GÖLGE YANI</b>Umutsuzluk, kopukluk, hayal kırıklığı, inanç kaybı",
+   "hazir": "<b>SHADOW SIDE</b>Hopelessness, disconnection, disappointment, loss of faith"
   },
   {
    "id": 380,
    "tur": "html",
-   "tr": "<b>GÖLGE YANI</b>Umutsuzluk, kopukluk, hayal kırıklığı, inanç kaybı"
+   "tr": "Yıldız arkanası aşkta",
+   "hazir": "The Star in love"
   },
   {
    "id": 381,
    "tur": "html",
-   "tr": "Yıldız arkanası aşkta"
+   "tr": "İlham veren, umut taşıyan, arkadaş gibi sevgilidir. Zorlandığı yer, gerçek kişiyi değil kafasındaki hayali sevmesidir.",
+   "hazir": "They're an inspiring, hopeful partner who's also a friend. Where they struggle: loving the picture in their head rather than the real person."
   },
   {
    "id": 382,
    "tur": "html",
-   "tr": "İlham veren, umut taşıyan, arkadaş gibi sevgilidir. Zorlandığı yer, gerçek kişiyi değil kafasındaki hayali sevmesidir."
+   "tr": "Yıldız arkanası işte ve parada",
+   "hazir": "The Star at work and with money"
   },
   {
    "id": 383,
    "tur": "html",
-   "tr": "Yıldız arkanası işte ve parada"
+   "tr": "Sanat, medya, müzik, yazı ve görünür olunan işlerde parlar. Para, yeteneğini saklamayıp gösterdiğinde gelir.",
+   "hazir": "They shine in art, media, music, writing and work where they're seen. Money comes when they stop hiding their talent and show it."
   },
   {
    "id": 384,
    "tur": "html",
-   "tr": "Sanat, medya, müzik, yazı ve görünür olunan işlerde parlar. Para, yeteneğini saklamayıp gösterdiğinde gelir."
+   "tr": "Kader Matrisi'nde 17. arkana",
+   "hazir": "Arcana 17 in the Destiny Matrix"
   },
   {
    "id": 385,
-   "tur": "html",
-   "tr": "Kader Matrisi'nde 17. arkana"
-  },
-  {
-   "id": 386,
    "tur": "html",
    "tr": "Bir yaşam enerjisi olarak Yıldız, genellikle umudu canlı tutmak, iyileşmeye alan açmak ve ilhamla yeniden bağ kurmakla ilgili bir temayı işaret eder.",
    "hazir": "As a life energy, The Star usually points to a theme of keeping hope alive, making room for healing and reconnecting with inspiration."
   },
   {
+   "id": 386,
+   "tur": "html",
+   "tr": "<strong>Bu hafta tek adım:</strong> Yaptığın ama kimseye göstermediğin bir işi bu hafta bir kişiye göster.",
+   "hazir": "<strong>One step this week:</strong> This week, show one person something you've made but never shown anyone."
+  },
+  {
    "id": 387,
    "tur": "html",
-   "tr": "<strong>Bu hafta tek adım:</strong> Yaptığın ama kimseye göstermediğin bir işi bu hafta bir kişiye göster."
+   "tr": "18. Arkana: Ay",
+   "hazir": "Arcana 18: The Moon"
   },
   {
    "id": 388,
    "tur": "html",
-   "tr": "18. Arkana: Ay"
+   "tr": "Bilinçdışı ve Sezgi",
+   "hazir": "The Unconscious and Intuition"
   },
   {
    "id": 389,
-   "tur": "html",
-   "tr": "Bilinçdışı ve Sezgi"
-  },
-  {
-   "id": 390,
    "tur": "html",
    "tr": "<span>Bilinçdışı</span><span>Rüyalar</span><span>Sezgi</span><span>Belirsizlik</span>",
    "hazir": "<span>The Unconscious</span><span>Dreams</span><span>Intuition</span><span>Uncertainty</span>"
   },
   {
+   "id": 390,
+   "tur": "html",
+   "tr": "18. Arkana Ay, bilinçdışının, rüyaların ve sezginin arketipidir. Gündüzün netliğiyle değil, gecenin gizemiyle görünen iç dünyayı temsil eder. Ay, sezgi, hayal gücü ve belirsizlikle ilişkilendirilir. Her şeyin göründüğü gibi olmadığı, korkuların ve illüzyonların da bilgi taşıdığı iç dünyaya yolculuğu sembolize eder.",
+   "hazir": "Arcana 18, The Moon, is the archetype of the unconscious, dreams and intuition. It stands for the inner world that shows itself not in the clarity of day but in the mystery of night. The Moon is linked to intuition, imagination and uncertainty. It symbolizes a trip into the inner world, where nothing is quite what it seems and even fears and illusions carry information."
+  },
+  {
    "id": 391,
    "tur": "html",
-   "tr": "18. Arkana Ay, bilinçdışının, rüyaların ve sezginin arketipidir. Gündüzün netliğiyle değil, gecenin gizemiyle görünen iç dünyayı temsil eder. Ay, sezgi, hayal gücü ve belirsizlikle ilişkilendirilir. Her şeyin göründüğü gibi olmadığı, korkuların ve illüzyonların da bilgi taşıdığı iç dünyaya yolculuğu sembolize eder."
+   "tr": "<b>IŞIK YANI</b>Derin sezgi, hayal gücü, iç dünyaya yolculuk",
+   "hazir": "<b>LIGHT SIDE</b>Deep intuition, imagination, exploring your inner world"
   },
   {
    "id": 392,
    "tur": "html",
-   "tr": "<b>IŞIK YANI</b>Derin sezgi, hayal gücü, iç dünyaya yolculuk"
+   "tr": "<b>GÖLGE YANI</b>Yanılsama, korku, belirsizlik, aldanma",
+   "hazir": "<b>SHADOW SIDE</b>Illusion, fear, uncertainty, deception"
   },
   {
    "id": 393,
    "tur": "html",
-   "tr": "<b>GÖLGE YANI</b>Yanılsama, korku, belirsizlik, aldanma"
+   "tr": "Ay arkanası aşkta",
+   "hazir": "The Moon in love"
   },
   {
    "id": 394,
    "tur": "html",
-   "tr": "Ay arkanası aşkta"
+   "tr": "Duygusal, sezgili ve hayal gücü geniştir. Zorlandığı yer, kafasında senaryo yazıp olmamış şeye üzülmesidir.",
+   "hazir": "They're emotional, intuitive and full of imagination. Where they struggle: writing scenarios in their head and getting upset over things that never happened."
   },
   {
    "id": 395,
    "tur": "html",
-   "tr": "Duygusal, sezgili ve hayal gücü geniştir. Zorlandığı yer, kafasında senaryo yazıp olmamış şeye üzülmesidir."
+   "tr": "Ay arkanası işte ve parada",
+   "hazir": "The Moon at work and with money"
   },
   {
    "id": 396,
    "tur": "html",
-   "tr": "Ay arkanası işte ve parada"
+   "tr": "Psikoloji, sanat, sinema, yazarlık ve çocuklarla ilgili işlerde derindir. Parada belirsizlikten korkar; net rakam görmek onu rahatlatır.",
+   "hazir": "They go deep in psychology, art, film, writing and work with children. With money, they fear uncertainty; seeing clear figures puts them at ease."
   },
   {
    "id": 397,
    "tur": "html",
-   "tr": "Psikoloji, sanat, sinema, yazarlık ve çocuklarla ilgili işlerde derindir. Parada belirsizlikten korkar; net rakam görmek onu rahatlatır."
+   "tr": "Kader Matrisi'nde 18. arkana",
+   "hazir": "Arcana 18 in the Destiny Matrix"
   },
   {
    "id": 398,
-   "tur": "html",
-   "tr": "Kader Matrisi'nde 18. arkana"
-  },
-  {
-   "id": 399,
    "tur": "html",
    "tr": "Bir yaşam enerjisi olarak Ay, genellikle sezgiyle bağ kurmak, korkuların ardındaki gerçeği görmek ve belirsizlikte sakin kalmakla ilgili bir temayı işaret eder.",
    "hazir": "As a life energy, The Moon usually points to a theme of connecting with your intuition, seeing the truth behind your fears and staying calm in uncertainty."
   },
   {
+   "id": 399,
+   "tur": "html",
+   "tr": "<strong>Bu hafta tek adım:</strong> Seni kaygılandıran konuyu kâğıda yaz: ne biliyorum, ne tahmin ediyorum diye iki sütuna ayır.",
+   "hazir": "<strong>One step this week:</strong> Write down the thing that's worrying you, split into two columns: what I know and what I'm guessing."
+  },
+  {
    "id": 400,
    "tur": "html",
-   "tr": "<strong>Bu hafta tek adım:</strong> Seni kaygılandıran konuyu kâğıda yaz: ne biliyorum, ne tahmin ediyorum diye iki sütuna ayır."
+   "tr": "19. Arkana: Güneş",
+   "hazir": "Arcana 19: The Sun"
   },
   {
    "id": 401,
    "tur": "html",
-   "tr": "19. Arkana: Güneş"
+   "tr": "Neşe ve Aydınlanma",
+   "hazir": "Joy and Illumination"
   },
   {
    "id": 402,
-   "tur": "html",
-   "tr": "Neşe ve Aydınlanma"
-  },
-  {
-   "id": 403,
    "tur": "html",
    "tr": "<span>Neşe</span><span>Başarı</span><span>Canlılık</span><span>Netlik</span>",
    "hazir": "<span>Joy</span><span>Success</span><span>Vitality</span><span>Clarity</span>"
   },
   {
+   "id": 403,
+   "tur": "html",
+   "tr": "19. Arkana Güneş, neşenin, başarının ve aydınlanmanın arketipidir. Her şeyi ısıtan ve aydınlatan, en olumlu arkanlardan biridir. Güneş, sevinç, canlılık, başarı ve berraklık ile ilişkilendirilir. Gölgelerin dağıldığı, hayatın sıcaklık ve netlikle aktığı bir enerjiyi; içten gelen mutluluğu sembolize eder.",
+   "hazir": "Arcana 19, The Sun, is the archetype of joy, success and illumination. Warming and lighting up everything it touches, it is one of the most positive arcana. The Sun is linked to happiness, vitality, success and clarity. It symbolizes an energy in which the shadows clear and life flows with warmth and clarity, a happiness that comes from within."
+  },
+  {
    "id": 404,
    "tur": "html",
-   "tr": "19. Arkana Güneş, neşenin, başarının ve aydınlanmanın arketipidir. Her şeyi ısıtan ve aydınlatan, en olumlu arkanlardan biridir. Güneş, sevinç, canlılık, başarı ve berraklık ile ilişkilendirilir. Gölgelerin dağıldığı, hayatın sıcaklık ve netlikle aktığı bir enerjiyi; içten gelen mutluluğu sembolize eder."
+   "tr": "<b>IŞIK YANI</b>Sevinç, başarı, sıcaklık, berraklık",
+   "hazir": "<b>LIGHT SIDE</b>Joy, success, warmth, clarity"
   },
   {
    "id": 405,
    "tur": "html",
-   "tr": "<b>IŞIK YANI</b>Sevinç, başarı, sıcaklık, berraklık"
+   "tr": "<b>GÖLGE YANI</b>Aşırı iyimserlik, ego şişmesi, tükenme, yüzeysellik",
+   "hazir": "<b>SHADOW SIDE</b>Overoptimism, an inflated ego, burnout, superficiality"
   },
   {
    "id": 406,
    "tur": "html",
-   "tr": "<b>GÖLGE YANI</b>Aşırı iyimserlik, ego şişmesi, tükenme, yüzeysellik"
+   "tr": "Güneş arkanası aşkta",
+   "hazir": "The Sun in love"
   },
   {
    "id": 407,
    "tur": "html",
-   "tr": "Güneş arkanası aşkta"
+   "tr": "Sıcak, cömert ve neşelidir; bulunduğu ortamı ısıtır. Zorlandığı yer, ilginin hep kendisinde olmasını beklemesidir.",
+   "hazir": "They're warm, generous and cheerful; they light up any room. Where they struggle: expecting the attention to always be on them."
   },
   {
    "id": 408,
    "tur": "html",
-   "tr": "Sıcak, cömert ve neşelidir; bulunduğu ortamı ısıtır. Zorlandığı yer, ilginin hep kendisinde olmasını beklemesidir."
+   "tr": "Güneş arkanası işte ve parada",
+   "hazir": "The Sun at work and with money"
   },
   {
    "id": 409,
    "tur": "html",
-   "tr": "Güneş arkanası işte ve parada"
+   "tr": "Çocuklarla, sahneyle, liderlikle ve insanları bir araya getirmekle ilgili işlerde başarılıdır. Para görünür olduğunda gelir; gösterişe harcamak tuzağıdır.",
+   "hazir": "They succeed in work involving children, the stage, leadership and bringing people together. Money comes when they're visible; spending to show off is their trap."
   },
   {
    "id": 410,
    "tur": "html",
-   "tr": "Çocuklarla, sahneyle, liderlikle ve insanları bir araya getirmekle ilgili işlerde başarılıdır. Para görünür olduğunda gelir; gösterişe harcamak tuzağıdır."
+   "tr": "Kader Matrisi'nde 19. arkana",
+   "hazir": "Arcana 19 in the Destiny Matrix"
   },
   {
    "id": 411,
-   "tur": "html",
-   "tr": "Kader Matrisi'nde 19. arkana"
-  },
-  {
-   "id": 412,
    "tur": "html",
    "tr": "Bir yaşam enerjisi olarak Güneş, genellikle içsel neşeyle bağ kurmak, kendini özgürce ifade etmek ve başarıyı sahiplenmekle ilgili bir temayı işaret eder.",
    "hazir": "As a life energy, The Sun usually points to a theme of connecting with your inner joy, expressing yourself freely and owning your success."
   },
   {
+   "id": 412,
+   "tur": "html",
+   "tr": "<strong>Bu hafta tek adım:</strong> Bugün bir sohbette kendinden söz etmeden karşındakini on dakika dinle.",
+   "hazir": "<strong>One step this week:</strong> Today, in a conversation, listen to the other person for ten minutes without talking about yourself."
+  },
+  {
    "id": 413,
    "tur": "html",
-   "tr": "<strong>Bu hafta tek adım:</strong> Bugün bir sohbette kendinden söz etmeden karşındakini on dakika dinle."
+   "tr": "20. Arkana: Mahkeme",
+   "hazir": "Arcana 20: Judgement"
   },
   {
    "id": 414,
    "tur": "html",
-   "tr": "20. Arkana: Mahkeme"
+   "tr": "Uyanış ve Yeniden Doğuş",
+   "hazir": "Awakening and Rebirth"
   },
   {
    "id": 415,
-   "tur": "html",
-   "tr": "Uyanış ve Yeniden Doğuş"
-  },
-  {
-   "id": 416,
    "tur": "html",
    "tr": "<span>Uyanış</span><span>Yeniden Doğuş</span><span>Çağrı</span><span>Barışma</span>",
    "hazir": "<span>Awakening</span><span>Rebirth</span><span>Calling</span><span>Reconciliation</span>"
   },
   {
+   "id": 416,
+   "tur": "html",
+   "tr": "20. Arkana Mahkeme, uyanışın, yeniden doğuşun ve içsel çağrının arketipidir. Geçmişle hesaplaşıp yeni bir bilinçle doğrulmayı temsil eder. Mahkeme, farkındalık, af ve derin bir dönüşüm ile ilişkilendirilir. Geçmişi onurla değerlendirip bırakmayı, içsel bir çağrıya cevap vermeyi ve yenilenmeyi sembolize eder.",
+   "hazir": "Arcana 20, Judgement, is the archetype of awakening, rebirth and an inner calling. It stands for settling accounts with the past and rising with a new awareness. Judgement is linked to awareness, forgiveness and deep transformation. It symbolizes weighing the past with dignity and letting it go, answering an inner calling and renewal."
+  },
+  {
    "id": 417,
    "tur": "html",
-   "tr": "20. Arkana Mahkeme, uyanışın, yeniden doğuşun ve içsel çağrının arketipidir. Geçmişle hesaplaşıp yeni bir bilinçle doğrulmayı temsil eder. Mahkeme, farkındalık, af ve derin bir dönüşüm ile ilişkilendirilir. Geçmişi onurla değerlendirip bırakmayı, içsel bir çağrıya cevap vermeyi ve yenilenmeyi sembolize eder."
+   "tr": "<b>IŞIK YANI</b>Uyanış, yenilenme, geçmişle barışma, affediş",
+   "hazir": "<b>LIGHT SIDE</b>Awakening, renewal, making peace with the past, forgiveness"
   },
   {
    "id": 418,
    "tur": "html",
-   "tr": "<b>IŞIK YANI</b>Uyanış, yenilenme, geçmişle barışma, affediş"
+   "tr": "<b>GÖLGE YANI</b>Özeleştiride sertlik, geçmişe takılma, çağrıyı duymama",
+   "hazir": "<b>SHADOW SIDE</b>Harsh self-criticism, getting stuck in the past, not hearing the call"
   },
   {
    "id": 419,
    "tur": "html",
-   "tr": "<b>GÖLGE YANI</b>Özeleştiride sertlik, geçmişe takılma, çağrıyı duymama"
+   "tr": "Mahkeme arkanası aşkta",
+   "hazir": "Judgement in love"
   },
   {
    "id": 420,
    "tur": "html",
-   "tr": "Mahkeme arkanası aşkta"
+   "tr": "Aile bağları güçlüdür; ilişkide köklü, uzun soluklu olanı arar. Zorlandığı yer, geçmişte olanları tekrar tekrar gündeme getirmesidir.",
+   "hazir": "Family ties are strong for them; in relationships they look for something rooted and long-lasting. Where they struggle: bringing up the past again and again."
   },
   {
    "id": 421,
    "tur": "html",
-   "tr": "Aile bağları güçlüdür; ilişkide köklü, uzun soluklu olanı arar. Zorlandığı yer, geçmişte olanları tekrar tekrar gündeme getirmesidir."
+   "tr": "Mahkeme arkanası işte ve parada",
+   "hazir": "Judgement at work and with money"
   },
   {
    "id": 422,
    "tur": "html",
-   "tr": "Mahkeme arkanası işte ve parada"
+   "tr": "Aile işi, eğitim, hukuk, tarih ve topluluklarla ilgili işlerde iyidir. Parada aileden gelen alışkanlıkları taşır; bunları fark etmek önünü açar.",
+   "hazir": "They're good at family businesses, education, law, history and work with communities. They carry money habits from their family; noticing them opens the way forward."
   },
   {
    "id": 423,
    "tur": "html",
-   "tr": "Aile işi, eğitim, hukuk, tarih ve topluluklarla ilgili işlerde iyidir. Parada aileden gelen alışkanlıkları taşır; bunları fark etmek önünü açar."
+   "tr": "Kader Matrisi'nde 20. arkana",
+   "hazir": "Arcana 20 in the Destiny Matrix"
   },
   {
    "id": 424,
-   "tur": "html",
-   "tr": "Kader Matrisi'nde 20. arkana"
-  },
-  {
-   "id": 425,
    "tur": "html",
    "tr": "Bir yaşam enerjisi olarak Mahkeme, genellikle geçmişle barışmak, içsel bir uyanışa cevap vermek ve daha yüksek bir farkındalıkla yenilenmekle ilgili bir temayı işaret eder.",
    "hazir": "As a life energy, Judgement usually points to a theme of making peace with the past, answering an inner awakening and renewing yourself with a higher awareness."
   },
   {
+   "id": 425,
+   "tur": "html",
+   "tr": "<strong>Bu hafta tek adım:</strong> Ailenden öğrendiğin para ya da ilişki kurallarından birini yaz ve bugün hâlâ doğru mu diye sor.",
+   "hazir": "<strong>One step this week:</strong> Write down one of the money or relationship rules you learned from your family, and ask whether it still holds true today."
+  },
+  {
    "id": 426,
    "tur": "html",
-   "tr": "<strong>Bu hafta tek adım:</strong> Ailenden öğrendiğin para ya da ilişki kurallarından birini yaz ve bugün hâlâ doğru mu diye sor."
+   "tr": "21. Arkana: Dünya",
+   "hazir": "Arcana 21: The World"
   },
   {
    "id": 427,
    "tur": "html",
-   "tr": "21. Arkana: Dünya"
+   "tr": "Tamamlanma ve Bütünlük",
+   "hazir": "Completion and Wholeness"
   },
   {
    "id": 428,
-   "tur": "html",
-   "tr": "Tamamlanma ve Bütünlük"
-  },
-  {
-   "id": 429,
    "tur": "html",
    "tr": "<span>Tamamlanma</span><span>Bütünlük</span><span>Başarı</span><span>Entegrasyon</span>",
    "hazir": "<span>Completion</span><span>Wholeness</span><span>Success</span><span>Integration</span>"
   },
   {
+   "id": 429,
+   "tur": "html",
+   "tr": "21. Arkana Dünya, tamamlanmanın, bütünlüğün ve bir döngünün başarıyla kapanışının arketipidir. Yolculuğun ustalıkla tamamlandığı noktayı temsil eder. Dünya, bütünleşme, başarı ve tatmin ile ilişkilendirilir. Parçaların bir araya gelip anlam kazandığı, bir sürecin olgunlukla tamamlandığı ve yeni bir döngüye hazır olunan enerjiyi sembolize eder.",
+   "hazir": "Arcana 21, The World, is the archetype of completion, wholeness and the successful close of a cycle. It stands for the point where the path has been walked with mastery. The World is linked to integration, success and fulfillment. It symbolizes the energy of pieces coming together and making sense, a process completed with maturity, and readiness for a new cycle."
+  },
+  {
    "id": 430,
    "tur": "html",
-   "tr": "21. Arkana Dünya, tamamlanmanın, bütünlüğün ve bir döngünün başarıyla kapanışının arketipidir. Yolculuğun ustalıkla tamamlandığı noktayı temsil eder. Dünya, bütünleşme, başarı ve tatmin ile ilişkilendirilir. Parçaların bir araya gelip anlam kazandığı, bir sürecin olgunlukla tamamlandığı ve yeni bir döngüye hazır olunan enerjiyi sembolize eder."
+   "tr": "<b>IŞIK YANI</b>Tamamlanma, bütünleşme, başarı, tatmin",
+   "hazir": "<b>LIGHT SIDE</b>Completion, integration, success, fulfillment"
   },
   {
    "id": 431,
    "tur": "html",
-   "tr": "<b>IŞIK YANI</b>Tamamlanma, bütünleşme, başarı, tatmin"
+   "tr": "<b>GÖLGE YANI</b>Kapatamamak, eksiklik hissi, tamamlanmamışlık, tıkanma",
+   "hazir": "<b>SHADOW SIDE</b>Not being able to close a chapter, a sense of lack, unfinished business, feeling blocked"
   },
   {
    "id": 432,
    "tur": "html",
-   "tr": "<b>GÖLGE YANI</b>Kapatamamak, eksiklik hissi, tamamlanmamışlık, tıkanma"
+   "tr": "Dünya arkanası aşkta",
+   "hazir": "The World in love"
   },
   {
    "id": 433,
    "tur": "html",
-   "tr": "Dünya arkanası aşkta"
+   "tr": "Farklı kültürlere, farklı insanlara açıktır; ilişkide özgürlük ister. Zorlandığı yer, bağlanınca dünyasının daralacağından korkmasıdır.",
+   "hazir": "They're open to different cultures and different people; in relationships they want freedom. Where they struggle: fearing their world will shrink once they commit."
   },
   {
    "id": 434,
    "tur": "html",
-   "tr": "Farklı kültürlere, farklı insanlara açıktır; ilişkide özgürlük ister. Zorlandığı yer, bağlanınca dünyasının daralacağından korkmasıdır."
+   "tr": "Dünya arkanası işte ve parada",
+   "hazir": "The World at work and with money"
   },
   {
    "id": 435,
    "tur": "html",
-   "tr": "Dünya arkanası işte ve parada"
+   "tr": "Yabancı dil, turizm, dış ticaret, internet üzerinden yapılan işler ona göredir. Para, sınırını genişlettiğinde gelir.",
+   "hazir": "Foreign languages, tourism, international trade and online work suit them. Money comes when they widen their horizons."
   },
   {
    "id": 436,
    "tur": "html",
-   "tr": "Yabancı dil, turizm, dış ticaret, internet üzerinden yapılan işler ona göredir. Para, sınırını genişlettiğinde gelir."
+   "tr": "Kader Matrisi'nde 21. arkana",
+   "hazir": "Arcana 21 in the Destiny Matrix"
   },
   {
    "id": 437,
-   "tur": "html",
-   "tr": "Kader Matrisi'nde 21. arkana"
-  },
-  {
-   "id": 438,
    "tur": "html",
    "tr": "Bir yaşam enerjisi olarak Dünya, genellikle bir döngüyü bütünlükle tamamlamak, parçaları entegre etmek ve başarıyı sahiplenmekle ilgili bir temayı işaret eder.",
    "hazir": "As a life energy, The World usually points to a theme of completing a cycle as a whole, integrating its pieces and owning your success."
   },
   {
+   "id": 438,
+   "tur": "html",
+   "tr": "<strong>Bu hafta tek adım:</strong> Bitirmeye çok yaklaştığın ama yarım bıraktığın bir işi bu hafta tamamla.",
+   "hazir": "<strong>One step this week:</strong> This week, finish a project you got very close to completing but left half done."
+  },
+  {
    "id": 439,
    "tur": "html",
-   "tr": "<strong>Bu hafta tek adım:</strong> Bitirmeye çok yaklaştığın ama yarım bıraktığın bir işi bu hafta tamamla."
+   "tr": "22. Arkana: Aptal",
+   "hazir": "Arcana 22: The Fool"
   },
   {
    "id": 440,
    "tur": "html",
-   "tr": "22. Arkana: Aptal"
+   "tr": "Yeni Başlangıç ve Özgürlük",
+   "hazir": "New Beginnings and Freedom"
   },
   {
    "id": 441,
-   "tur": "html",
-   "tr": "Yeni Başlangıç ve Özgürlük"
-  },
-  {
-   "id": 442,
    "tur": "html",
    "tr": "<span>Yeni Başlangıç</span><span>Masumiyet</span><span>Özgürlük</span><span>Potansiyel</span>",
    "hazir": "<span>New Beginnings</span><span>Innocence</span><span>Freedom</span><span>Potential</span>"
   },
   {
+   "id": 442,
+   "tur": "html",
+   "tr": "22. Arkana Aptal (Joker), yeni başlangıcın, masumiyetin ve sınırsız potansiyelin arketipidir. Bilinmeyene atılan cesur ve özgür adımı temsil eder. Aptal, saf potansiyel, özgürlük ve güven sıçrayışı ile ilişkilendirilir. Hesapsız bir cesaretle yeni bir yola çıkmayı, hayata çocuksu bir açıklıkla güvenmeyi sembolize eder. Hem her şeyin başı hem de sonudur.",
+   "hazir": "Arcana 22, The Fool (the Joker), is the archetype of new beginnings, innocence and limitless potential. It stands for the bold, free step into the unknown. The Fool is linked to pure potential, freedom and a leap of faith. It symbolizes setting out on a new path with unguarded courage and trusting life with a childlike openness. It is both the beginning and the end of everything."
+  },
+  {
    "id": 443,
    "tur": "html",
-   "tr": "22. Arkana Aptal (Joker), yeni başlangıcın, masumiyetin ve sınırsız potansiyelin arketipidir. Bilinmeyene atılan cesur ve özgür adımı temsil eder. Aptal, saf potansiyel, özgürlük ve güven sıçrayışı ile ilişkilendirilir. Hesapsız bir cesaretle yeni bir yola çıkmayı, hayata çocuksu bir açıklıkla güvenmeyi sembolize eder. Hem her şeyin başı hem de sonudur."
+   "tr": "<b>IŞIK YANI</b>Cesur başlangıç, özgürlük, spontanlık, güven",
+   "hazir": "<b>LIGHT SIDE</b>Bold beginnings, freedom, spontaneity, trust"
   },
   {
    "id": 444,
    "tur": "html",
-   "tr": "<b>IŞIK YANI</b>Cesur başlangıç, özgürlük, spontanlık, güven"
+   "tr": "<b>GÖLGE YANI</b>Pervasızlık, naiflik, yönsüzlük, sorumsuzluk",
+   "hazir": "<b>SHADOW SIDE</b>Recklessness, naivety, aimlessness, irresponsibility"
   },
   {
    "id": 445,
    "tur": "html",
-   "tr": "<b>GÖLGE YANI</b>Pervasızlık, naiflik, yönsüzlük, sorumsuzluk"
+   "tr": "Aptal arkanası aşkta",
+   "hazir": "The Fool in love"
   },
   {
    "id": 446,
    "tur": "html",
-   "tr": "Aptal arkanası aşkta"
+   "tr": "Hafif, eğlenceli, kalıba girmeyen bir sevgilidir. Zorlandığı yer, sorumluluk konuşulunca ortadan kaybolmasıdır.",
+   "hazir": "They're a light, fun partner who doesn't fit any mold. Where they struggle: disappearing when responsibility comes up."
   },
   {
    "id": 447,
    "tur": "html",
-   "tr": "Hafif, eğlenceli, kalıba girmeyen bir sevgilidir. Zorlandığı yer, sorumluluk konuşulunca ortadan kaybolmasıdır."
+   "tr": "Aptal arkanası işte ve parada",
+   "hazir": "The Fool at work and with money"
   },
   {
    "id": 448,
    "tur": "html",
-   "tr": "Aptal arkanası işte ve parada"
+   "tr": "Serbest çalışma, seyahat, çocuklarla ilgili işler ve alışılmamış yollar ona yarar. Parada plansızdır; küçük bir düzen ona büyük özgürlük verir.",
+   "hazir": "Freelancing, travel, work with children and unconventional paths serve them well. They're unplanned with money; a little structure gives them a lot of freedom."
   },
   {
    "id": 449,
    "tur": "html",
-   "tr": "Serbest çalışma, seyahat, çocuklarla ilgili işler ve alışılmamış yollar ona yarar. Parada plansızdır; küçük bir düzen ona büyük özgürlük verir."
+   "tr": "Kader Matrisi'nde 22. arkana",
+   "hazir": "Arcana 22 in the Destiny Matrix"
   },
   {
    "id": 450,
-   "tur": "html",
-   "tr": "Kader Matrisi'nde 22. arkana"
-  },
-  {
-   "id": 451,
    "tur": "html",
    "tr": "Bir yaşam enerjisi olarak Aptal, genellikle yeni başlangıçlara cesaretle açılmak, hayata güvenmek ve özgür ruhu dengeli bir bilinçle taşımakla ilgili bir temayı işaret eder.",
    "hazir": "As a life energy, The Fool usually points to a theme of opening up to new beginnings with courage, trusting life and carrying a free spirit with balanced awareness."
   },
   {
-   "id": 452,
+   "id": 451,
    "tur": "html",
-   "tr": "<strong>Bu hafta tek adım:</strong> Bu ay tek bir sabit ödeme günü belirle ve o gün yapılacakları otomatiğe bağla."
+   "tr": "<strong>Bu hafta tek adım:</strong> Bu ay tek bir sabit ödeme günü belirle ve o gün yapılacakları otomatiğe bağla.",
+   "hazir": "<strong>One step this week:</strong> This month, set one fixed payment day and put everything due that day on autopay."
   },
   {
-   "id": 453,
+   "id": 452,
    "tur": "html",
    "tr": "Sık sorulanlar",
    "hazir": "Frequently Asked Questions"
   },
   {
+   "id": 453,
+   "tur": "html",
+   "tr": "Arkana nedir?",
+   "hazir": "What is an arcana?"
+  },
+  {
    "id": 454,
    "tur": "html",
-   "tr": "Arkana nedir?"
+   "tr": "Arkana, hayatın büyük temalarını anlatan 22 semboldür. Her biri bir sayı ve bir insan hâliyle eşleşir: 1 Büyücü başlatmayı, 13 Ölüm kapanışı ve yenilenmeyi, 22 Aptal özgür başlangıcı anlatır. Kader Matrisi bu 22 sembolü doğum tarihine göre kişinin haritasına yerleştirir.",
+   "hazir": "The arcana are 22 symbols that describe life's big themes. Each one is matched with a number and a human state: 1, The Magician, is about beginning; 13, Death, about endings and renewal; 22, The Fool, about a free new start. The Destiny Matrix places these 22 symbols in a person's chart based on their date of birth."
   },
   {
    "id": 455,
    "tur": "html",
-   "tr": "Arkana, hayatın büyük temalarını anlatan 22 semboldür. Her biri bir sayı ve bir insan hâliyle eşleşir: 1 Büyücü başlatmayı, 13 Ölüm kapanışı ve yenilenmeyi, 22 Aptal özgür başlangıcı anlatır. Kader Matrisi bu 22 sembolü doğum tarihine göre kişinin haritasına yerleştirir."
+   "tr": "Arkanamı nasıl hesaplarım?",
+   "hazir": "How do I calculate my arcana?"
   },
   {
    "id": 456,
    "tur": "html",
-   "tr": "Arkanamı nasıl hesaplarım?"
+   "tr": "Doğum gününe bakılır. Gün 22 ya da daha küçükse arkanan o sayıdır. 22&#x27;den büyükse rakamları toplanır: 27&#x27;de doğan biri için 2 + 7 = 9, yani Ermiş. Ay ve yıl için de aynı yol izlenir; yılın rakamları toplanır, sonuç 22&#x27;den büyükse yeniden toplanır.",
+   "hazir": "Look at the day you were born. If it's 22 or less, that number is your arcana. If it's more than 22, add its digits: for someone born on the 27th, 2 + 7 = 9, The Hermit. The same goes for the month and the year: add the digits of the year, and if the result is more than 22, add them again."
   },
   {
    "id": 457,
    "tur": "html",
-   "tr": "Doğum gününe bakılır. Gün 22 ya da daha küçükse arkanan o sayıdır. 22&#x27;den büyükse rakamları toplanır: 27&#x27;de doğan biri için 2 + 7 = 9, yani Ermiş. Ay ve yıl için de aynı yol izlenir; yılın rakamları toplanır, sonuç 22&#x27;den büyükse yeniden toplanır."
+   "tr": "Kader Matrisi&#x27;nde kaç arkana var?",
+   "hazir": "How many arcana are in the Destiny Matrix?"
   },
   {
    "id": 458,
    "tur": "html",
-   "tr": "Kader Matrisi&#x27;nde kaç arkana var?"
+   "tr": "22 arkana vardır ve hepsi kullanılır. Kişinin haritasında bunlardan bir kısmı öne çıkar: doğum günü, ay ve yıldan gelen üç sayı, bunların toplamı ve merkez sayısı haritanın ana beş noktasını oluşturur.",
+   "hazir": "There are 22 arcana, and all of them are used. Some of them stand out in each person's chart: the three numbers from the birth day, month and year, their sum and the center number form the five main points of the chart."
   },
   {
    "id": 459,
    "tur": "html",
-   "tr": "22 arkana vardır ve hepsi kullanılır. Kişinin haritasında bunlardan bir kısmı öne çıkar: doğum günü, ay ve yıldan gelen üç sayı, bunların toplamı ve merkez sayısı haritanın ana beş noktasını oluşturur."
+   "tr": "22. arkana neden Aptal? Bazı yerlerde 0 yazıyor.",
+   "hazir": "Why is the 22nd arcana The Fool? Some places show it as 0."
   },
   {
    "id": 460,
    "tur": "html",
-   "tr": "22. arkana neden Aptal? Bazı yerlerde 0 yazıyor."
+   "tr": "Tarot destesinde bu kart 0 numarayla gösterilir. Kader Matrisi hesabında sıfır çıkmadığı için aynı sembol 22 sayısıyla kullanılır. Anlamı aynıdır: yeni başlangıç, özgürlük, kalıba girmeme.",
+   "hazir": "In the tarot deck this card is numbered 0. Because the Destiny Matrix calculation never produces zero, the same symbol is used with the number 22. Its meaning is the same: a new beginning, freedom, not being boxed in."
   },
   {
    "id": 461,
    "tur": "html",
-   "tr": "Tarot destesinde bu kart 0 numarayla gösterilir. Kader Matrisi hesabında sıfır çıkmadığı için aynı sembol 22 sayısıyla kullanılır. Anlamı aynıdır: yeni başlangıç, özgürlük, kalıba girmeme."
+   "tr": "Ölüm, Şeytan ve Kule kötü arkanalar mı?",
+   "hazir": "Are Death, The Devil and The Tower bad arcana?"
   },
   {
    "id": 462,
    "tur": "html",
-   "tr": "Ölüm, Şeytan ve Kule kötü arkanalar mı?"
+   "tr": "Hayır. İsimleri sert olsa da anlamları korkutucu değildir. Ölüm bir şeyin bitip yenisinin başlamasını, Şeytan bırakılamayan bağları ve güçlü çekimi, Kule ani ama açıklık getiren değişimi anlatır. Her arkananın bir ışık bir de gölge yanı vardır; hiçbiri iyi ya da kötü diye ayrılmaz.",
+   "hazir": "No. Their names may sound harsh, but their meanings aren't frightening. Death describes something ending so something new can begin, The Devil the bonds you can't let go of and a powerful pull, and The Tower a sudden change that brings clarity. Every arcana has a light side and a shadow side; none of them is simply good or bad."
   },
   {
    "id": 463,
    "tur": "html",
-   "tr": "Hayır. İsimleri sert olsa da anlamları korkutucu değildir. Ölüm bir şeyin bitip yenisinin başlamasını, Şeytan bırakılamayan bağları ve güçlü çekimi, Kule ani ama açıklık getiren değişimi anlatır. Her arkananın bir ışık bir de gölge yanı vardır; hiçbiri iyi ya da kötü diye ayrılmaz."
+   "tr": "Arkananın gölge yanı ne demek?",
+   "hazir": "What does an arcana's shadow side mean?"
   },
   {
    "id": 464,
    "tur": "html",
-   "tr": "Arkananın gölge yanı ne demek?"
+   "tr": "Aynı gücün dengesiz kullanılmış hâlidir. Örneğin 4 İmparator&#x27;un ışık yanı düzen kurmak ve korumaktır; gölge yanı her şeyi kontrol etmeye çalışmaktır. Gölge bir kusur değil, o gücün nerede zorlandığını gösteren işarettir.",
+   "hazir": "It's the same power used out of balance. For example, the light side of 4, The Emperor, is building order and protecting; its shadow side is trying to control everything. The shadow isn't a flaw; it's a sign of where that power is under strain."
   },
   {
    "id": 465,
    "tur": "html",
-   "tr": "Aynı gücün dengesiz kullanılmış hâlidir. Örneğin 4 İmparator&#x27;un ışık yanı düzen kurmak ve korumaktır; gölge yanı her şeyi kontrol etmeye çalışmaktır. Gölge bir kusur değil, o gücün nerede zorlandığını gösteren işarettir."
+   "tr": "Arkana ile tarot aynı şey mi?",
+   "hazir": "Is an arcana the same as tarot?"
   },
   {
    "id": 466,
    "tur": "html",
-   "tr": "Arkana ile tarot aynı şey mi?"
+   "tr": "İkisi aynı 22 sembolü kullanır ama farklı çalışır. Tarotta kart çekilir ve o anki soruya bakılır. Kader Matrisi&#x27;nde kart çekilmez; arkanalar doğum tarihinden hesaplanır ve değişmez.",
+   "hazir": "Both use the same 22 symbols, but they work differently. In tarot you draw a card and look at the question of the moment. In the Destiny Matrix no cards are drawn; your arcana are calculated from your birth date and never change."
   },
   {
    "id": 467,
    "tur": "html",
-   "tr": "İkisi aynı 22 sembolü kullanır ama farklı çalışır. Tarotta kart çekilir ve o anki soruya bakılır. Kader Matrisi&#x27;nde kart çekilmez; arkanalar doğum tarihinden hesaplanır ve değişmez."
+   "tr": "22 arkana senin haritanda",
+   "hazir": "The 22 arcana in your chart"
   },
   {
    "id": 468,
    "tur": "html",
-   "tr": "22 arkana senin haritanda"
+   "tr": "Kader Matrisi raporu bu 22 enerjiyi doğum tarihinden kişisel haritana yerleştirir — hangi arkananın hayatının neresinde çalıştığını gösterir.",
+   "hazir": "The Destiny Matrix Report places these 22 energies in your personal chart based on your date of birth, showing where in your life each arcana is at work."
   },
   {
    "id": 469,
    "tur": "html",
-   "tr": "Kader Matrisi raporu bu 22 enerjiyi doğum tarihinden kişisel haritana yerleştirir — hangi arkananın hayatının neresinde çalıştığını gösterir."
+   "tr": "Kader Matrisi raporunu al →",
+   "hazir": "Get your Destiny Matrix Report →"
   },
   {
    "id": 470,
    "tur": "html",
-   "tr": "Kader Matrisi raporunu al →"
+   "tr": "Arkana yorumu binlerce yıllık sembolik bir gelenektir; kesin kehanet değil, öz-farkındalık aracıdır. Kararlar her zaman senindir.",
+   "hazir": "Reading the arcana is an age-old symbolic tradition; it isn't a definite prediction but a tool for self-awareness. The decisions are always yours."
   },
   {
    "id": 471,
-   "tur": "html",
-   "tr": "Arkana yorumu binlerce yıllık sembolik bir gelenektir; kesin kehanet değil, öz-farkındalık aracıdır. Kararlar her zaman senindir."
-  },
-  {
-   "id": 472,
    "tur": "js",
    "tr": "\"Büyücü\"",
    "baglam": "(function(){var AD={\"1\": [\"Büyücü\", \"İrade ve Yaratım\"], \"2\": [\"Baş Rahibe\", \"Sezgi ve İç Bilgelik\"], \"3\": [\"İmpar"
   },
   {
-   "id": 473,
+   "id": 472,
    "tur": "js",
    "tr": "\"İrade ve Yaratım\"",
    "baglam": "(function(){var AD={\"1\": [\"Büyücü\", \"İrade ve Yaratım\"], \"2\": [\"Baş Rahibe\", \"Sezgi ve İç Bilgelik\"], \"3\": [\"İmparatoriçe\", \"Bolluk ve"
   },
   {
-   "id": 474,
+   "id": 473,
    "tur": "js",
    "tr": "\"Baş Rahibe\"",
    "baglam": "(function(){var AD={\"1\": [\"Büyücü\", \"İrade ve Yaratım\"], \"2\": [\"Baş Rahibe\", \"Sezgi ve İç Bilgelik\"], \"3\": [\"İmparatoriçe\", \"Bolluk ve Yaratıcılık\"], \"4\": "
   },
   {
-   "id": 475,
+   "id": 474,
    "tur": "js",
    "tr": "\"Sezgi ve İç Bilgelik\"",
    "baglam": "(function(){var AD={\"1\": [\"Büyücü\", \"İrade ve Yaratım\"], \"2\": [\"Baş Rahibe\", \"Sezgi ve İç Bilgelik\"], \"3\": [\"İmparatoriçe\", \"Bolluk ve Yaratıcılık\"], \"4\": [\"İmparator\", \"Düzen ve "
   },
   {
-   "id": 476,
+   "id": 475,
    "tur": "js",
    "tr": "\"İmparatoriçe\"",
    "baglam": "(function(){var AD={\"1\": [\"Büyücü\", \"İrade ve Yaratım\"], \"2\": [\"Baş Rahibe\", \"Sezgi ve İç Bilgelik\"], \"3\": [\"İmparatoriçe\", \"Bolluk ve Yaratıcılık\"], \"4\": [\"İmparator\", \"Düzen ve Otorite\"], \"5\": [\"Aziz\""
   },
   {
-   "id": 477,
+   "id": 476,
    "tur": "js",
    "tr": "\"Bolluk ve Yaratıcılık\"",
    "baglam": "(function(){var AD={\"1\": [\"Büyücü\", \"İrade ve Yaratım\"], \"2\": [\"Baş Rahibe\", \"Sezgi ve İç Bilgelik\"], \"3\": [\"İmparatoriçe\", \"Bolluk ve Yaratıcılık\"], \"4\": [\"İmparator\", \"Düzen ve Otorite\"], \"5\": [\"Aziz\", \"Gelenek ve Öğreti\"], \""
   },
   {
-   "id": 478,
+   "id": 477,
    "tur": "js",
    "tr": "\"İmparator\"",
    "baglam": "AD={\"1\": [\"Büyücü\", \"İrade ve Yaratım\"], \"2\": [\"Baş Rahibe\", \"Sezgi ve İç Bilgelik\"], \"3\": [\"İmparatoriçe\", \"Bolluk ve Yaratıcılık\"], \"4\": [\"İmparator\", \"Düzen ve Otorite\"], \"5\": [\"Aziz\", \"Gelenek ve Öğreti\"], \"6\": [\"Aşıklar\", \"Sev"
   },
   {
-   "id": 479,
+   "id": 478,
    "tur": "js",
    "tr": "\"Düzen ve Otorite\"",
    "baglam": "yücü\", \"İrade ve Yaratım\"], \"2\": [\"Baş Rahibe\", \"Sezgi ve İç Bilgelik\"], \"3\": [\"İmparatoriçe\", \"Bolluk ve Yaratıcılık\"], \"4\": [\"İmparator\", \"Düzen ve Otorite\"], \"5\": [\"Aziz\", \"Gelenek ve Öğreti\"], \"6\": [\"Aşıklar\", \"Sevgi ve Seçim\"], \"7\": "
   },
   {
-   "id": 480,
+   "id": 479,
    "tur": "js",
    "tr": "\"Aziz\"",
    "baglam": " \"2\": [\"Baş Rahibe\", \"Sezgi ve İç Bilgelik\"], \"3\": [\"İmparatoriçe\", \"Bolluk ve Yaratıcılık\"], \"4\": [\"İmparator\", \"Düzen ve Otorite\"], \"5\": [\"Aziz\", \"Gelenek ve Öğreti\"], \"6\": [\"Aşıklar\", \"Sevgi ve Seçim\"], \"7\": [\"Savaş Arabası"
   },
   {
-   "id": 481,
+   "id": 480,
    "tur": "js",
    "tr": "\"Gelenek ve Öğreti\"",
    "baglam": "Baş Rahibe\", \"Sezgi ve İç Bilgelik\"], \"3\": [\"İmparatoriçe\", \"Bolluk ve Yaratıcılık\"], \"4\": [\"İmparator\", \"Düzen ve Otorite\"], \"5\": [\"Aziz\", \"Gelenek ve Öğreti\"], \"6\": [\"Aşıklar\", \"Sevgi ve Seçim\"], \"7\": [\"Savaş Arabası\", \"İrade ve İlerleme"
   },
   {
-   "id": 482,
+   "id": 481,
    "tur": "js",
    "tr": "\"Aşıklar\"",
    "baglam": "lgelik\"], \"3\": [\"İmparatoriçe\", \"Bolluk ve Yaratıcılık\"], \"4\": [\"İmparator\", \"Düzen ve Otorite\"], \"5\": [\"Aziz\", \"Gelenek ve Öğreti\"], \"6\": [\"Aşıklar\", \"Sevgi ve Seçim\"], \"7\": [\"Savaş Arabası\", \"İrade ve İlerleme\"], \"8\": [\"Adalet\""
   },
   {
-   "id": 483,
+   "id": 482,
    "tur": "js",
    "tr": "\"Sevgi ve Seçim\"",
    "baglam": "3\": [\"İmparatoriçe\", \"Bolluk ve Yaratıcılık\"], \"4\": [\"İmparator\", \"Düzen ve Otorite\"], \"5\": [\"Aziz\", \"Gelenek ve Öğreti\"], \"6\": [\"Aşıklar\", \"Sevgi ve Seçim\"], \"7\": [\"Savaş Arabası\", \"İrade ve İlerleme\"], \"8\": [\"Adalet\", \"Denge ve Soruml"
   },
   {
-   "id": 484,
+   "id": 483,
    "tur": "js",
    "tr": "\"Savaş Arabası\"",
    "baglam": "luk ve Yaratıcılık\"], \"4\": [\"İmparator\", \"Düzen ve Otorite\"], \"5\": [\"Aziz\", \"Gelenek ve Öğreti\"], \"6\": [\"Aşıklar\", \"Sevgi ve Seçim\"], \"7\": [\"Savaş Arabası\", \"İrade ve İlerleme\"], \"8\": [\"Adalet\", \"Denge ve Sorumluluk\"], \"9\": [\"Ermiş\", \""
   },
   {
-   "id": 485,
+   "id": 484,
    "tur": "js",
    "tr": "\"İrade ve İlerleme\"",
    "baglam": "k\"], \"4\": [\"İmparator\", \"Düzen ve Otorite\"], \"5\": [\"Aziz\", \"Gelenek ve Öğreti\"], \"6\": [\"Aşıklar\", \"Sevgi ve Seçim\"], \"7\": [\"Savaş Arabası\", \"İrade ve İlerleme\"], \"8\": [\"Adalet\", \"Denge ve Sorumluluk\"], \"9\": [\"Ermiş\", \"İçe Dönüş ve Arayış\"]"
   },
   {
-   "id": 486,
+   "id": 485,
    "tur": "js",
    "tr": "\"Adalet\"",
    "baglam": "en ve Otorite\"], \"5\": [\"Aziz\", \"Gelenek ve Öğreti\"], \"6\": [\"Aşıklar\", \"Sevgi ve Seçim\"], \"7\": [\"Savaş Arabası\", \"İrade ve İlerleme\"], \"8\": [\"Adalet\", \"Denge ve Sorumluluk\"], \"9\": [\"Ermiş\", \"İçe Dönüş ve Arayış\"], \"10\": [\"Kader Ç"
   },
   {
-   "id": 487,
+   "id": 486,
    "tur": "js",
    "tr": "\"Denge ve Sorumluluk\"",
    "baglam": "ite\"], \"5\": [\"Aziz\", \"Gelenek ve Öğreti\"], \"6\": [\"Aşıklar\", \"Sevgi ve Seçim\"], \"7\": [\"Savaş Arabası\", \"İrade ve İlerleme\"], \"8\": [\"Adalet\", \"Denge ve Sorumluluk\"], \"9\": [\"Ermiş\", \"İçe Dönüş ve Arayış\"], \"10\": [\"Kader Çarkı\", \"Döngüler ve Değ"
   },
   {
-   "id": 488,
+   "id": 487,
    "tur": "js",
    "tr": "\"Ermiş\"",
    "baglam": "ve Öğreti\"], \"6\": [\"Aşıklar\", \"Sevgi ve Seçim\"], \"7\": [\"Savaş Arabası\", \"İrade ve İlerleme\"], \"8\": [\"Adalet\", \"Denge ve Sorumluluk\"], \"9\": [\"Ermiş\", \"İçe Dönüş ve Arayış\"], \"10\": [\"Kader Çarkı\", \"Döngüler ve Değişim\"], \"11\": [\""
   },
   {
-   "id": 489,
+   "id": 488,
    "tur": "js",
    "tr": "\"İçe Dönüş ve Arayış\"",
    "baglam": "\"], \"6\": [\"Aşıklar\", \"Sevgi ve Seçim\"], \"7\": [\"Savaş Arabası\", \"İrade ve İlerleme\"], \"8\": [\"Adalet\", \"Denge ve Sorumluluk\"], \"9\": [\"Ermiş\", \"İçe Dönüş ve Arayış\"], \"10\": [\"Kader Çarkı\", \"Döngüler ve Değişim\"], \"11\": [\"Güç\", \"İç Güç ve Şefkat"
   },
   {
-   "id": 490,
+   "id": 489,
    "tur": "js",
    "tr": "\"Kader Çarkı\"",
    "baglam": "Seçim\"], \"7\": [\"Savaş Arabası\", \"İrade ve İlerleme\"], \"8\": [\"Adalet\", \"Denge ve Sorumluluk\"], \"9\": [\"Ermiş\", \"İçe Dönüş ve Arayış\"], \"10\": [\"Kader Çarkı\", \"Döngüler ve Değişim\"], \"11\": [\"Güç\", \"İç Güç ve Şefkatli Kuvvet\"], \"12\": [\"As"
   },
   {
-   "id": 491,
+   "id": 490,
    "tur": "js",
    "tr": "\"Döngüler ve Değişim\"",
    "baglam": "\"Savaş Arabası\", \"İrade ve İlerleme\"], \"8\": [\"Adalet\", \"Denge ve Sorumluluk\"], \"9\": [\"Ermiş\", \"İçe Dönüş ve Arayış\"], \"10\": [\"Kader Çarkı\", \"Döngüler ve Değişim\"], \"11\": [\"Güç\", \"İç Güç ve Şefkatli Kuvvet\"], \"12\": [\"Asılan Adam\", \"Teslimiyet"
   },
   {
-   "id": 492,
+   "id": 491,
    "tur": "js",
    "tr": "\"Güç\"",
    "baglam": "leme\"], \"8\": [\"Adalet\", \"Denge ve Sorumluluk\"], \"9\": [\"Ermiş\", \"İçe Dönüş ve Arayış\"], \"10\": [\"Kader Çarkı\", \"Döngüler ve Değişim\"], \"11\": [\"Güç\", \"İç Güç ve Şefkatli Kuvvet\"], \"12\": [\"Asılan Adam\", \"Teslimiyet ve Yeni Bakış\""
   },
   {
-   "id": 493,
+   "id": 492,
    "tur": "js",
    "tr": "\"İç Güç ve Şefkatli Kuvvet\"",
    "baglam": " \"8\": [\"Adalet\", \"Denge ve Sorumluluk\"], \"9\": [\"Ermiş\", \"İçe Dönüş ve Arayış\"], \"10\": [\"Kader Çarkı\", \"Döngüler ve Değişim\"], \"11\": [\"Güç\", \"İç Güç ve Şefkatli Kuvvet\"], \"12\": [\"Asılan Adam\", \"Teslimiyet ve Yeni Bakış\"], \"13\": [\"Ölüm\", \"Dönüşüm ve"
   },
   {
-   "id": 494,
+   "id": 493,
    "tur": "js",
    "tr": "\"Asılan Adam\"",
    "baglam": "\"], \"9\": [\"Ermiş\", \"İçe Dönüş ve Arayış\"], \"10\": [\"Kader Çarkı\", \"Döngüler ve Değişim\"], \"11\": [\"Güç\", \"İç Güç ve Şefkatli Kuvvet\"], \"12\": [\"Asılan Adam\", \"Teslimiyet ve Yeni Bakış\"], \"13\": [\"Ölüm\", \"Dönüşüm ve Yenilenme\"], \"14\": [\"D"
   },
   {
-   "id": 495,
+   "id": 494,
    "tur": "js",
    "tr": "\"Teslimiyet ve Yeni Bakış\"",
    "baglam": "ş\", \"İçe Dönüş ve Arayış\"], \"10\": [\"Kader Çarkı\", \"Döngüler ve Değişim\"], \"11\": [\"Güç\", \"İç Güç ve Şefkatli Kuvvet\"], \"12\": [\"Asılan Adam\", \"Teslimiyet ve Yeni Bakış\"], \"13\": [\"Ölüm\", \"Dönüşüm ve Yenilenme\"], \"14\": [\"Denge\", \"Ölçülülük ve Uyum\"],"
   },
   {
-   "id": 496,
+   "id": 495,
    "tur": "js",
    "tr": "\"Ölüm\"",
    "baglam": "Kader Çarkı\", \"Döngüler ve Değişim\"], \"11\": [\"Güç\", \"İç Güç ve Şefkatli Kuvvet\"], \"12\": [\"Asılan Adam\", \"Teslimiyet ve Yeni Bakış\"], \"13\": [\"Ölüm\", \"Dönüşüm ve Yenilenme\"], \"14\": [\"Denge\", \"Ölçülülük ve Uyum\"], \"15\": [\"Şeytan\""
   },
   {
-   "id": 497,
+   "id": 496,
    "tur": "js",
    "tr": "\"Dönüşüm ve Yenilenme\"",
    "baglam": "rkı\", \"Döngüler ve Değişim\"], \"11\": [\"Güç\", \"İç Güç ve Şefkatli Kuvvet\"], \"12\": [\"Asılan Adam\", \"Teslimiyet ve Yeni Bakış\"], \"13\": [\"Ölüm\", \"Dönüşüm ve Yenilenme\"], \"14\": [\"Denge\", \"Ölçülülük ve Uyum\"], \"15\": [\"Şeytan\", \"Bağlar ve Gölge\"], \"1"
   },
   {
-   "id": 498,
+   "id": 497,
    "tur": "js",
    "tr": "\"Denge\"",
    "baglam": "1\": [\"Güç\", \"İç Güç ve Şefkatli Kuvvet\"], \"12\": [\"Asılan Adam\", \"Teslimiyet ve Yeni Bakış\"], \"13\": [\"Ölüm\", \"Dönüşüm ve Yenilenme\"], \"14\": [\"Denge\", \"Ölçülülük ve Uyum\"], \"15\": [\"Şeytan\", \"Bağlar ve Gölge\"], \"16\": [\"Kule\", \"Ani"
   },
   {
-   "id": 499,
+   "id": 498,
    "tur": "js",
    "tr": "\"Ölçülülük ve Uyum\"",
    "baglam": "\", \"İç Güç ve Şefkatli Kuvvet\"], \"12\": [\"Asılan Adam\", \"Teslimiyet ve Yeni Bakış\"], \"13\": [\"Ölüm\", \"Dönüşüm ve Yenilenme\"], \"14\": [\"Denge\", \"Ölçülülük ve Uyum\"], \"15\": [\"Şeytan\", \"Bağlar ve Gölge\"], \"16\": [\"Kule\", \"Ani Değişim ve Gerçek\"],"
   },
   {
-   "id": 500,
+   "id": 499,
    "tur": "js",
    "tr": "\"Şeytan\"",
    "baglam": "\"], \"12\": [\"Asılan Adam\", \"Teslimiyet ve Yeni Bakış\"], \"13\": [\"Ölüm\", \"Dönüşüm ve Yenilenme\"], \"14\": [\"Denge\", \"Ölçülülük ve Uyum\"], \"15\": [\"Şeytan\", \"Bağlar ve Gölge\"], \"16\": [\"Kule\", \"Ani Değişim ve Gerçek\"], \"17\": [\"Yıldız\", "
   },
   {
-   "id": 501,
+   "id": 500,
    "tur": "js",
    "tr": "\"Bağlar ve Gölge\"",
    "baglam": "[\"Asılan Adam\", \"Teslimiyet ve Yeni Bakış\"], \"13\": [\"Ölüm\", \"Dönüşüm ve Yenilenme\"], \"14\": [\"Denge\", \"Ölçülülük ve Uyum\"], \"15\": [\"Şeytan\", \"Bağlar ve Gölge\"], \"16\": [\"Kule\", \"Ani Değişim ve Gerçek\"], \"17\": [\"Yıldız\", \"Umut ve Şifa\"], \"1"
   },
   {
-   "id": 502,
+   "id": 501,
    "tur": "js",
    "tr": "\"Kule\"",
    "baglam": " ve Yeni Bakış\"], \"13\": [\"Ölüm\", \"Dönüşüm ve Yenilenme\"], \"14\": [\"Denge\", \"Ölçülülük ve Uyum\"], \"15\": [\"Şeytan\", \"Bağlar ve Gölge\"], \"16\": [\"Kule\", \"Ani Değişim ve Gerçek\"], \"17\": [\"Yıldız\", \"Umut ve Şifa\"], \"18\": [\"Ay\", \"Bili"
   },
   {
-   "id": 503,
+   "id": 502,
    "tur": "js",
    "tr": "\"Ani Değişim ve Gerçek\"",
    "baglam": " Bakış\"], \"13\": [\"Ölüm\", \"Dönüşüm ve Yenilenme\"], \"14\": [\"Denge\", \"Ölçülülük ve Uyum\"], \"15\": [\"Şeytan\", \"Bağlar ve Gölge\"], \"16\": [\"Kule\", \"Ani Değişim ve Gerçek\"], \"17\": [\"Yıldız\", \"Umut ve Şifa\"], \"18\": [\"Ay\", \"Bilinçdışı ve Sezgi\"], \"19\": "
   },
   {
-   "id": 504,
+   "id": 503,
    "tur": "js",
    "tr": "\"Yıldız\"",
    "baglam": " ve Yenilenme\"], \"14\": [\"Denge\", \"Ölçülülük ve Uyum\"], \"15\": [\"Şeytan\", \"Bağlar ve Gölge\"], \"16\": [\"Kule\", \"Ani Değişim ve Gerçek\"], \"17\": [\"Yıldız\", \"Umut ve Şifa\"], \"18\": [\"Ay\", \"Bilinçdışı ve Sezgi\"], \"19\": [\"Güneş\", \"Neşe ve"
   },
   {
-   "id": 505,
+   "id": 504,
    "tur": "js",
    "tr": "\"Umut ve Şifa\"",
    "baglam": "nme\"], \"14\": [\"Denge\", \"Ölçülülük ve Uyum\"], \"15\": [\"Şeytan\", \"Bağlar ve Gölge\"], \"16\": [\"Kule\", \"Ani Değişim ve Gerçek\"], \"17\": [\"Yıldız\", \"Umut ve Şifa\"], \"18\": [\"Ay\", \"Bilinçdışı ve Sezgi\"], \"19\": [\"Güneş\", \"Neşe ve Aydınlanma\"], \""
   },
   {
-   "id": 506,
+   "id": 505,
    "tur": "js",
    "tr": "\"Ay\"",
    "baglam": "Ölçülülük ve Uyum\"], \"15\": [\"Şeytan\", \"Bağlar ve Gölge\"], \"16\": [\"Kule\", \"Ani Değişim ve Gerçek\"], \"17\": [\"Yıldız\", \"Umut ve Şifa\"], \"18\": [\"Ay\", \"Bilinçdışı ve Sezgi\"], \"19\": [\"Güneş\", \"Neşe ve Aydınlanma\"], \"20\": [\"Mahkeme"
   },
   {
-   "id": 507,
+   "id": 506,
    "tur": "js",
    "tr": "\"Bilinçdışı ve Sezgi\"",
    "baglam": "lük ve Uyum\"], \"15\": [\"Şeytan\", \"Bağlar ve Gölge\"], \"16\": [\"Kule\", \"Ani Değişim ve Gerçek\"], \"17\": [\"Yıldız\", \"Umut ve Şifa\"], \"18\": [\"Ay\", \"Bilinçdışı ve Sezgi\"], \"19\": [\"Güneş\", \"Neşe ve Aydınlanma\"], \"20\": [\"Mahkeme\", \"Uyanış ve Yeniden D"
   },
   {
-   "id": 508,
+   "id": 507,
    "tur": "js",
    "tr": "\"Güneş\"",
    "baglam": " \"Bağlar ve Gölge\"], \"16\": [\"Kule\", \"Ani Değişim ve Gerçek\"], \"17\": [\"Yıldız\", \"Umut ve Şifa\"], \"18\": [\"Ay\", \"Bilinçdışı ve Sezgi\"], \"19\": [\"Güneş\", \"Neşe ve Aydınlanma\"], \"20\": [\"Mahkeme\", \"Uyanış ve Yeniden Doğuş\"], \"21\": [\"D"
   },
   {
-   "id": 509,
+   "id": 508,
    "tur": "js",
    "tr": "\"Neşe ve Aydınlanma\"",
    "baglam": "ve Gölge\"], \"16\": [\"Kule\", \"Ani Değişim ve Gerçek\"], \"17\": [\"Yıldız\", \"Umut ve Şifa\"], \"18\": [\"Ay\", \"Bilinçdışı ve Sezgi\"], \"19\": [\"Güneş\", \"Neşe ve Aydınlanma\"], \"20\": [\"Mahkeme\", \"Uyanış ve Yeniden Doğuş\"], \"21\": [\"Dünya\", \"Tamamlanma ve "
   },
   {
-   "id": 510,
+   "id": 509,
    "tur": "js",
    "tr": "\"Mahkeme\"",
    "baglam": "i Değişim ve Gerçek\"], \"17\": [\"Yıldız\", \"Umut ve Şifa\"], \"18\": [\"Ay\", \"Bilinçdışı ve Sezgi\"], \"19\": [\"Güneş\", \"Neşe ve Aydınlanma\"], \"20\": [\"Mahkeme\", \"Uyanış ve Yeniden Doğuş\"], \"21\": [\"Dünya\", \"Tamamlanma ve Bütünlük\"], \"22\": ["
   },
   {
-   "id": 511,
+   "id": 510,
    "tur": "js",
    "tr": "\"Uyanış ve Yeniden Doğuş\"",
    "baglam": "e Gerçek\"], \"17\": [\"Yıldız\", \"Umut ve Şifa\"], \"18\": [\"Ay\", \"Bilinçdışı ve Sezgi\"], \"19\": [\"Güneş\", \"Neşe ve Aydınlanma\"], \"20\": [\"Mahkeme\", \"Uyanış ve Yeniden Doğuş\"], \"21\": [\"Dünya\", \"Tamamlanma ve Bütünlük\"], \"22\": [\"Aptal\", \"Yeni Başlangıç ve"
   },
   {
-   "id": 512,
+   "id": 511,
    "tur": "js",
    "tr": "\"Dünya\"",
    "baglam": "ve Şifa\"], \"18\": [\"Ay\", \"Bilinçdışı ve Sezgi\"], \"19\": [\"Güneş\", \"Neşe ve Aydınlanma\"], \"20\": [\"Mahkeme\", \"Uyanış ve Yeniden Doğuş\"], \"21\": [\"Dünya\", \"Tamamlanma ve Bütünlük\"], \"22\": [\"Aptal\", \"Yeni Başlangıç ve Özgürlük\"]};func"
   },
   {
-   "id": 513,
+   "id": 512,
    "tur": "js",
    "tr": "\"Tamamlanma ve Bütünlük\"",
    "baglam": ", \"18\": [\"Ay\", \"Bilinçdışı ve Sezgi\"], \"19\": [\"Güneş\", \"Neşe ve Aydınlanma\"], \"20\": [\"Mahkeme\", \"Uyanış ve Yeniden Doğuş\"], \"21\": [\"Dünya\", \"Tamamlanma ve Bütünlük\"], \"22\": [\"Aptal\", \"Yeni Başlangıç ve Özgürlük\"]};function r(n){while(n>22){var "
   },
   {
-   "id": 514,
+   "id": 513,
    "tur": "js",
    "tr": "\"Aptal\"",
    "baglam": "i\"], \"19\": [\"Güneş\", \"Neşe ve Aydınlanma\"], \"20\": [\"Mahkeme\", \"Uyanış ve Yeniden Doğuş\"], \"21\": [\"Dünya\", \"Tamamlanma ve Bütünlük\"], \"22\": [\"Aptal\", \"Yeni Başlangıç ve Özgürlük\"]};function r(n){while(n>22){var t=0;String(n).spl"
   },
   {
-   "id": 515,
+   "id": 514,
    "tur": "js",
    "tr": "\"Yeni Başlangıç ve Özgürlük\"",
    "baglam": ": [\"Güneş\", \"Neşe ve Aydınlanma\"], \"20\": [\"Mahkeme\", \"Uyanış ve Yeniden Doğuş\"], \"21\": [\"Dünya\", \"Tamamlanma ve Bütünlük\"], \"22\": [\"Aptal\", \"Yeni Başlangıç ve Özgürlük\"]};function r(n){while(n>22){var t=0;String(n).split(\"\").forEach(function(d){t+="
   },
   {
-   "id": 516,
+   "id": 515,
    "tur": "js",
    "tr": "\"Gün, ay ve yılı seçmen gerekiyor.\"",
    "baglam": "ick\",function(){var g=+$(\"akG\").value,a=+$(\"akA\").value,y=+$(\"akY\").value,S=$(\"akS\"),N=$(\"akN\");if(!g||!a||!y){S.innerHTML=\"\";N.textContent=\"Gün, ay ve yılı seçmen gerekiyor.\";return}if(g>new Date(y,a,0).getDate()){S.innerHTML=\"\";N.textContent=\"Bu ayda o "
   },
   {
-   "id": 517,
+   "id": 516,
    "tur": "js",
    "tr": "\"Bu ayda o gün yok; tarihi kontrol eder misin?\"",
    "baglam": "a||!y){S.innerHTML=\"\";N.textContent=\"Gün, ay ve yılı seçmen gerekiyor.\";return}if(g>new Date(y,a,0).getDate()){S.innerHTML=\"\";N.textContent=\"Bu ayda o gün yok; tarihi kontrol eder misin?\";return}var A=r(g),B=r(a),C=r(String(y).split(\"\").reduce(function(s,d){return s+"
   },
   {
-   "id": 518,
+   "id": 517,
    "tur": "js",
    "tr": "\"Gün arkanan\"",
    "baglam": "ontrol eder misin?\";return}var A=r(g),B=r(a),C=r(String(y).split(\"\").reduce(function(s,d){return s+ +d},0)),D=r(A+B+C),E=r(A+B+C+D);var L=[[\"Gün arkanan\",A],[\"Ay arkanan\",B],[\"Yıl arkanan\",C],[\"Dördüncü arkanan\",D],[\"Merkez arkanan\","
   },
   {
-   "id": 519,
+   "id": 518,
    "tur": "js",
    "tr": "\"Ay arkanan\"",
    "baglam": "\";return}var A=r(g),B=r(a),C=r(String(y).split(\"\").reduce(function(s,d){return s+ +d},0)),D=r(A+B+C),E=r(A+B+C+D);var L=[[\"Gün arkanan\",A],[\"Ay arkanan\",B],[\"Yıl arkanan\",C],[\"Dördüncü arkanan\",D],[\"Merkez arkanan\",E]];S.innerHTML=L"
   },
   {
-   "id": 520,
+   "id": 519,
    "tur": "js",
    "tr": "\"Yıl arkanan\"",
    "baglam": "g),B=r(a),C=r(String(y).split(\"\").reduce(function(s,d){return s+ +d},0)),D=r(A+B+C),E=r(A+B+C+D);var L=[[\"Gün arkanan\",A],[\"Ay arkanan\",B],[\"Yıl arkanan\",C],[\"Dördüncü arkanan\",D],[\"Merkez arkanan\",E]];S.innerHTML=L.map(function(x){r"
   },
   {
-   "id": 521,
+   "id": 520,
    "tur": "js",
    "tr": "\"Dördüncü arkanan\"",
    "baglam": "ng(y).split(\"\").reduce(function(s,d){return s+ +d},0)),D=r(A+B+C),E=r(A+B+C+D);var L=[[\"Gün arkanan\",A],[\"Ay arkanan\",B],[\"Yıl arkanan\",C],[\"Dördüncü arkanan\",D],[\"Merkez arkanan\",E]];S.innerHTML=L.map(function(x){return '<a href=\"#arkana"
   },
   {
-   "id": 522,
+   "id": 521,
    "tur": "js",
    "tr": "\"Merkez arkanan\"",
    "baglam": "function(s,d){return s+ +d},0)),D=r(A+B+C),E=r(A+B+C+D);var L=[[\"Gün arkanan\",A],[\"Ay arkanan\",B],[\"Yıl arkanan\",C],[\"Dördüncü arkanan\",D],[\"Merkez arkanan\",E]];S.innerHTML=L.map(function(x){return '<a href=\"#arkana-'+x[1]+'\"><small>'+x"
   },
   {
-   "id": 523,
-   "tur": "js",
-   "tr": "'<a href=\"#arkana-'",
-   "baglam": "r L=[[\"Gün arkanan\",A],[\"Ay arkanan\",B],[\"Yıl arkanan\",C],[\"Dördüncü arkanan\",D],[\"Merkez arkanan\",E]];S.innerHTML=L.map(function(x){return '<a href=\"#arkana-'+x[1]+'\"><small>'+x[0]+'</small><b>'+x[1]+' · '+AD[x[1]][0]+'</b><small>'+AD[x[1"
-  },
-  {
-   "id": 524,
+   "id": 522,
    "tur": "js",
    "tr": "\"Bir arkanaya dokun, anlamına git. Bu beş nokta haritanın iskeletidir; aşk, para ve yetenek hatları tam Kader Matrisi'nde hesaplanır.\"",
    "baglam": "ref=\"#arkana-'+x[1]+'\"><small>'+x[0]+'</small><b>'+x[1]+' · '+AD[x[1]][0]+'</b><small>'+AD[x[1]][1]+'</small></a>'}).join(\"\");N.textContent=\"Bir arkanaya dokun, anlamına git. Bu beş nokta haritanın iskeletidir; aşk, para ve yetenek hatları tam Kader Matrisi'nde hesaplanır.\"})})();"
   },
   {
-   "id": 525,
+   "id": 523,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 526,
+   "id": 524,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 527,
+   "id": 525,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 528,
+   "id": 526,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

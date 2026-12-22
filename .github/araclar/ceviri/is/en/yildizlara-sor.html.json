@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,13 +35,15 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "✦ Yıldızlara Sor — Astro Yuvam"
+   "tr": "✦ Yıldızlara Sor — Astro Yuvam",
+   "hazir": "Ask the Stars: Astrology &amp; Numerology Q&amp;A | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Astroloji ve numeroloji hakkında merak ettiğin kavramları sor. Satürn dönüşü, yükselen burç, Kader Matrisi ve daha fazlası — sıcak, dürüst bir rehber.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Ask about any astrology or numerology concept you're curious about: Saturn return, rising sign, Destiny Matrix and more, explained by a warm, honest guide."
   },
   {
    "id": 7,
@@ -53,13 +56,15 @@
    "id": 8,
    "tur": "attr",
    "tr": "✦ Yıldızlara Sor — Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Ask the Stars: Astrology & Numerology Q&A | Astro Yuvam"
   },
   {
    "id": 9,
    "tur": "attr",
    "tr": "Astroloji ve numeroloji hakkında merak ettiğin kavramları sor. Satürn dönüşü, yükselen burç, Kader Matrisi ve daha fazlası — sıcak, dürüst bir rehber.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Ask about any astrology or numerology concept you're curious about: Saturn return, rising sign, Destiny Matrix and more, explained by a warm, honest guide."
   },
   {
    "id": 10,
@@ -114,75 +119,87 @@
   {
    "id": 18,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 19,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 19,
+   "tur": "html",
+   "tr": "Yıldızlara Sor",
+   "hazir": "Ask the Stars"
+  },
+  {
    "id": 20,
    "tur": "html",
-   "tr": "Yıldızlara Sor"
+   "tr": "Astroloji ve numeroloji hakkında merak ettiğin kavramları sor.",
+   "hazir": "Ask about any astrology or numerology concept you're curious about."
   },
   {
    "id": 21,
    "tur": "html",
-   "tr": "Astroloji ve numeroloji hakkında merak ettiğin kavramları sor."
+   "tr": "Her gün <b>5</b> soru hakkın var.",
+   "hazir": "You get <b>5</b> questions a day."
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "Her gün <b>5</b> soru hakkın var."
+   "tr": "Satürn dönüşü nedir?",
+   "hazir": "What is a Saturn return?"
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "Satürn dönüşü nedir?"
+   "tr": "Yükselen burç ne anlatır?",
+   "hazir": "What does your rising sign say about you?"
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "Yükselen burç ne anlatır?"
+   "tr": "Kader Matrisi nedir?",
+   "hazir": "What is the Destiny Matrix?"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "Kader Matrisi nedir?"
+   "tr": "Merkür retrosu nedir?",
+   "hazir": "What is Mercury retrograde?"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "Merkür retrosu nedir?"
+   "tr": "Ay burcu neyi temsil eder?",
+   "hazir": "What does your Moon sign represent?"
   },
   {
    "id": 27,
-   "tur": "html",
-   "tr": "Ay burcu neyi temsil eder?"
+   "tur": "attr",
+   "tr": "Bir kavram sor… (ör. 12. ev ne anlatır?)",
+   "ad": "placeholder",
+   "hazir": "Ask about a concept… (e.g. what does the 12th house mean?)"
   },
   {
    "id": 28,
-   "tur": "attr",
-   "tr": "Bir kavram sor… (ör. 12. ev ne anlatır?)",
-   "ad": "placeholder"
+   "tur": "html",
+   "tr": "Sor",
+   "hazir": "Ask"
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Sor"
+   "tr": "Kendine özel derinlemesine bir okuma al →",
+   "hazir": "Get an in-depth reading made just for you →"
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Kendine özel derinlemesine bir okuma al →"
+   "tr": "\n      Bu sohbet <strong>genel kavram bilgisi</strong> verir; kişiye özel kader okuması yapmaz.\n      Astroloji ve numeroloji sembolik geleneklerdir, kesin kehanet değildir. Kararlar her zaman senindir.\n    ",
+   "hazir": "\n      This chat offers <strong>general information about concepts</strong>; it doesn't give personal readings about your fate.\n      Astrology and numerology are symbolic traditions, not definitive prophecy. The decisions are always yours.\n    "
   },
   {
    "id": 31,
-   "tur": "html",
-   "tr": "\n      Bu sohbet <strong>genel kavram bilgisi</strong> verir; kişiye özel kader okuması yapmaz.\n      Astroloji ve numeroloji sembolik geleneklerdir, kesin kehanet değildir. Kararlar her zaman senindir.\n    "
+   "tur": "js",
+   "tr": "\"user\"",
+   "baglam": "  d.className = \"msg \" + (rol===\"user\" ? \"me\" : \"bot\");"
   },
   {
    "id": 32,
@@ -193,90 +210,138 @@
   {
    "id": 33,
    "tur": "js",
-   "tr": "\"msg bot typing\"",
-   "baglam": "    t = document.createElement(\"div\"); t.id=\"typing\"; t.className=\"msg bot typing\";"
-  },
-  {
-   "id": 34,
-   "tur": "js",
    "tr": "`<div class=\"bubble\"><span class=\"dots\"><span>●</span><span>●</span><span>●</span></span> düşünüyor…</div>`",
    "baglam": "    t.innerHTML = `<div class=\"bubble\"><span class=\"dots\"><span>●</span><span>●</span><span>●</span></span> düşünüyor…</div>`;"
   },
   {
-   "id": 35,
+   "id": 34,
    "tur": "js",
    "tr": "\"Bugünlük soru hakkın doldu — yarın tekrar bekleriz. ✦\"",
    "baglam": "  if(n===0){ kalanEl.innerHTML = \"Bugünlük soru hakkın doldu — yarın tekrar bekleriz. ✦\"; }"
   },
   {
-   "id": 36,
+   "id": 35,
    "tur": "js",
    "tr": "`Bugün kalan soru: <b>${n}</b>`",
    "baglam": "  else if(typeof n===\"number\"){ kalanEl.innerHTML = `Bugün kalan soru: <b>${n}</b>`; }"
   },
   {
-   "id": 37,
+   "id": 36,
    "tur": "js",
    "tr": "\"Yarın yeni sorularınla tekrar bekleriz ✦\"",
    "baglam": "function kilitle(){ bitti=true; q.disabled=true; send.disabled=true; q.placeholder=\"Yarın yeni sorularınla tekrar bekleriz ✦\"; }"
   },
   {
+   "id": 37,
+   "tur": "js",
+   "tr": "\"user\"",
+   "baglam": "  ekle(\"user\", metin); sohbet.push({rol:\"user\", metin});"
+  },
+  {
    "id": 38,
+   "tur": "js",
+   "tr": "\"user\"",
+   "baglam": "  ekle(\"user\", metin); sohbet.push({rol:\"user\", metin});"
+  },
+  {
+   "id": 39,
+   "tur": "js",
+   "tr": "\"application/json\"",
+   "baglam": "      method:\"POST\", headers:{ \"content-type\":\"application/json\" },"
+  },
+  {
+   "id": 40,
+   "tur": "js",
+   "tr": "\"asistan\"",
+   "baglam": "      ekle(\"asistan\", d.mesaj || \"Bugünlük soru hakkın doldu.\");"
+  },
+  {
+   "id": 41,
    "tur": "js",
    "tr": "\"Bugünlük soru hakkın doldu.\"",
    "baglam": "      ekle(\"asistan\", d.mesaj || \"Bugünlük soru hakkın doldu.\");"
   },
   {
-   "id": 39,
+   "id": 42,
+   "tur": "js",
+   "tr": "\"asistan\"",
+   "baglam": "    if(!d.ok){ ekle(\"asistan\", d.mesaj || \"Şu an yanıt veremedim, birazdan tekrar dene.\"); }"
+  },
+  {
+   "id": 43,
    "tur": "js",
    "tr": "\"Şu an yanıt veremedim, birazdan tekrar dene.\"",
    "baglam": "    if(!d.ok){ ekle(\"asistan\", d.mesaj || \"Şu an yanıt veremedim, birazdan tekrar dene.\"); }"
   },
   {
-   "id": 40,
+   "id": 44,
+   "tur": "js",
+   "tr": "\"asistan\"",
+   "baglam": "      ekle(\"asistan\", d.cevap); sohbet.push({rol:\"asistan\", metin:d.cevap});"
+  },
+  {
+   "id": 45,
+   "tur": "js",
+   "tr": "\"asistan\"",
+   "baglam": "      ekle(\"asistan\", d.cevap); sohbet.push({rol:\"asistan\", metin:d.cevap});"
+  },
+  {
+   "id": 46,
+   "tur": "js",
+   "tr": "\"asistan\"",
+   "baglam": "    ekle(\"asistan\", \"Bağlantı kurulamadı. İnternetini kontrol edip birazdan tekrar dener misin?\");"
+  },
+  {
+   "id": 47,
    "tur": "js",
    "tr": "\"Bağlantı kurulamadı. İnternetini kontrol edip birazdan tekrar dener misin?\"",
    "baglam": "    ekle(\"asistan\", \"Bağlantı kurulamadı. İnternetini kontrol edip birazdan tekrar dener misin?\");"
   },
   {
-   "id": 41,
+   "id": 48,
    "tur": "js",
    "tr": "\"Enter\"",
    "baglam": "q.addEventListener(\"keydown\", e=>{ if(e.key===\"Enter\" && !e.shiftKey){ e.preventDefault(); sor(q.value); } });"
   },
   {
-   "id": 42,
+   "id": 49,
    "tur": "js",
    "tr": "\"Escape\"",
    "baglam": "document.addEventListener(\"keydown\", e=>{ if(e.key===\"Escape\") document.querySelectorAll(\".dropdown.open\").forEach(dd=>{ dd.classList.remove("
   },
   {
-   "id": 43,
+   "id": 50,
+   "tur": "js",
+   "tr": "\"asistan\"",
+   "baglam": "ekle(\"asistan\", \"Merhaba! ✦ Ben Yıldız Rehberi. Astroloji ve numeroloji (Kader Matrisi) hakkın"
+  },
+  {
+   "id": 51,
    "tur": "js",
    "tr": "\"Merhaba! ✦ Ben Yıldız Rehberi. Astroloji ve numeroloji (Kader Matrisi) hakkında merak ettiğin kavramları sorabilirsin. Kişiye özel okuma yapmam — onun için derinlemesine Raporlar var. Ne öğrenmek istersin?\"",
    "baglam": "ekle(\"asistan\", \"Merhaba! ✦ Ben Yıldız Rehberi. Astroloji ve numeroloji (Kader Matrisi) hakkında merak ettiğin kavramları sorabilirsin. Kişiye özel okuma yapmam — onun için derinlemesine Raporlar var. Ne öğrenmek istersin?\");"
   },
   {
-   "id": 44,
+   "id": 52,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 45,
+   "id": 53,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 46,
+   "id": 54,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 47,
+   "id": 55,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

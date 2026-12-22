@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Astroloji Nedir? Başlangıçtan İleri Seviyeye Kapsamlı Rehber | Astro Yuvam"
+   "tr": "Astroloji Nedir? Başlangıçtan İleri Seviyeye Kapsamlı Rehber | Astro Yuvam",
+   "hazir": "What Is Astrology? A Complete Guide from Basics to Advanced | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Astroloji nedir, nasıl çalışır ve neyi anlatır? Burçlar, gezegenler, evler, açılar, doğum haritası, astroloji türleri ve kısa tarihi — örnekli, görselli kapsamlı rehber.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "What is astrology, how does it work and what does it tell you? Signs, planets, houses, aspects, the birth chart, types of astrology and a short history."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Astroloji Nedir? Kapsamlı Rehber",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "What Is Astrology? A Complete Guide"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Astroloji nedir, nasıl çalışır ve neyi anlatır? Burçlar, gezegenler, evler, açılar, doğum haritası ve astroloji türleri — örnekli, görselli kapsamlı rehber.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "What is astrology, how does it work and what does it tell you? Signs, planets, houses, aspects, the birth chart and types of astrology, with examples and visuals."
   },
   {
    "id": 9,
@@ -60,6 +65,12 @@
    "tr": [
     "Astroloji Nedir? Başlangıçtan İleri Seviyeye Kapsamlı Rehber",
     "Astroloji nedir, nasıl çalışır ve neyi anlatır? Burçlar, gezegenler, evler, açılar, doğum haritası, astroloji türleri ve kısa tarihi — örnekli, görselli kapsamlı rehber.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "What Is Astrology? A Complete Guide from Basics to Advanced",
+    "What is astrology, how does it work and what does it tell you? Signs, planets, houses, aspects, the birth chart, types of astrology and a short history.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -78,6 +89,18 @@
     "Astroloji kader belirlemez; eğilimleri, güçlü yanları ve zorlanma alanlarını gösterir. Harita bir pusuladır — yönü gösterir, ama yolu yürüyen ve seçimleri yapan kişinin kendisidir.",
     "Astroloji bilimsel mi?",
     "Astrolojinin hesap tarafı doğrudan astronomidir: doğum haritası gezegenlerin gerçek konumlarıyla hesaplanır. Yorum tarafı ise binlerce yıldır biriken sembolik bir dildir. Ptolemaios ve Kepler gibi büyük gökbilimciler astrolojiyle de çalıştı. Astro Yuvam astrolojiyi kendini tanımak için köklü bir öz-tanıma dili olarak sunar."
+   ],
+   "hazir": [
+    "What is astrology?",
+    "Astrology is a thousands-of-years-old tradition of interpretation that draws a symbolic connection between the positions of the Sun, Moon and planets and human character, tendencies and timing. It isn’t a fixed prediction; it’s a symbolic language for getting to know yourself.",
+    "How does astrology work?",
+    "Astrology takes the sky at the moment and place of your birth as a map (your birth chart) and interprets the sign, house and aspect positions of the planets symbolically. The planet tells you “what” energy, the sign its “how” style, the house “where” it plays out, and the aspects the “relationship” between energies.",
+    "Is knowing my Sun sign enough?",
+    "No. Your Sun sign is only one part of your chart. A real reading needs at least your Sun, Moon and rising sign, and ideally the sign, house and aspect placements of every planet, read together.",
+    "Does astrology determine fate?",
+    "Astrology doesn’t decide your fate; it shows tendencies, strengths and areas of challenge. Your chart is a compass. It shows the direction, but you’re the one who walks the path and makes the choices.",
+    "Is astrology a science?",
+    "The calculation side of astrology is pure astronomy: a birth chart is calculated from the planets’ real positions. The interpretation side is a symbolic language built up over thousands of years. Great astronomers such as Ptolemy and Kepler also worked with astrology. Astro Yuvam presents astrology as a time-honored language of self-understanding."
    ]
   },
   {
@@ -94,6 +117,11 @@
     "Astro Yuvam",
     "Yıldız Günlüğü",
     "Astroloji Nedir?"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Star Journal",
+    "What Is Astrology?"
    ]
   },
   {
@@ -149,1146 +177,1330 @@
   {
    "id": 21,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 22,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 23,
+   "id": 22,
    "tur": "attr",
    "tr": "Sayfa yolu",
-   "ad": "aria-label"
+   "ad": "aria-label",
+   "hazir": "Breadcrumb"
+  },
+  {
+   "id": 23,
+   "tur": "html",
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#burclar\">Burçlar &amp; Doğum Haritası</a><span class=\"ay\">›</span><span aria-current=\"page\">Astroloji Nedir?</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Star Journal</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#burclar\">Signs &amp; Birth Chart</a><span class=\"ay\">›</span><span aria-current=\"page\">What Is Astrology?</span>"
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#burclar\">Burçlar &amp; Doğum Haritası</a><span class=\"ay\">›</span><span aria-current=\"page\">Astroloji Nedir?</span>"
+   "tr": "Yıldız Günlüğü · Kapsamlı Rehber",
+   "hazir": "Star Journal · Complete Guide"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "Yıldız Günlüğü · Kapsamlı Rehber"
+   "tr": "Astroloji Nedir? Baştan Sona Kapsamlı Rehber",
+   "hazir": "What Is Astrology? The Complete Guide, Start to Finish"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "Astroloji Nedir? Baştan Sona Kapsamlı Rehber"
+   "tr": "Güncelleme: 23 Eylül 2026 · 14 dk okuma",
+   "hazir": "Updated: September 23, 2026 · 14 min read"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "Güncelleme: 23 Eylül 2026 · 14 dk okuma"
+   "tr": "<span>Temeller</span><span>Astroloji 101</span><span>Rehber</span><span>Burçlar</span>",
+   "hazir": "<span>Basics</span><span>Astrology 101</span><span>Guide</span><span>Zodiac Signs</span>"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "<span>Temeller</span><span>Astroloji 101</span><span>Rehber</span><span>Burçlar</span>"
+   "tr": "Astroloji, gökyüzünü bir kader hükmü olarak değil, kendini tanımak için bir dil olarak okur. Bu rehber, o dilin alfabesini — burçlar, gezegenler, evler ve açıları — sıfırdan, örneklerle ve görsellerle anlatır.",
+   "hazir": "Astrology reads the sky not as a verdict on your fate but as a language for knowing yourself. This guide teaches that language’s alphabet (signs, planets, houses and aspects) from scratch, with examples and visuals."
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Astroloji, gökyüzünü bir kader hükmü olarak değil, kendini tanımak için bir dil olarak okur. Bu rehber, o dilin alfabesini — burçlar, gezegenler, evler ve açıları — sıfırdan, örneklerle ve görsellerle anlatır."
+   "tr": "\"Ben Terazi'yim\" dediğinde aslında çok eski, çok katmanlı bir dilin tek bir harfini söylüyorsun. Astroloji, o dilin tamamıdır: gökyüzünün belirli bir andaki halini bir harita olarak alıp, insan doğası üzerine sembolik bir okuma yapma sanatı. Bu yazıda astrolojinin ne olduğunu, nasıl çalıştığını, yapı taşlarını, türlerini ve kısa tarihini baştan sona anlatıyoruz — hiçbir ön bilgi gerekmeden.",
+   "hazir": "When you say “I’m a Libra,” you’re actually saying a single letter of a very old, many-layered language. Astrology is the whole language: the art of taking the sky at a particular moment as a map and reading it symbolically for what it says about human nature. In this article we explain what astrology is, how it works, its building blocks, its types and its short history from start to finish, with no prior knowledge needed."
   },
   {
    "id": 30,
-   "tur": "html",
-   "tr": "\"Ben Terazi'yim\" dediğinde aslında çok eski, çok katmanlı bir dilin tek bir harfini söylüyorsun. Astroloji, o dilin tamamıdır: gökyüzünün belirli bir andaki halini bir harita olarak alıp, insan doğası üzerine sembolik bir okuma yapma sanatı. Bu yazıda astrolojinin ne olduğunu, nasıl çalıştığını, yapı taşlarını, türlerini ve kısa tarihini baştan sona anlatıyoruz — hiçbir ön bilgi gerekmeden."
-  },
-  {
-   "id": 31,
    "tur": "html",
    "tr": "İçindekiler",
    "hazir": "Contents"
   },
   {
+   "id": 31,
+   "tur": "html",
+   "tr": "<a href=\"#nedir\">Astroloji nedir?</a>",
+   "hazir": "<a href=\"#nedir\">What is astrology?</a>"
+  },
+  {
    "id": 32,
    "tur": "html",
-   "tr": "<a href=\"#nedir\">Astroloji nedir?</a>"
+   "tr": "<a href=\"#nasil\">Astroloji nasıl çalışır?</a>",
+   "hazir": "<a href=\"#nasil\">How does astrology work?</a>"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "<a href=\"#nasil\">Astroloji nasıl çalışır?</a>"
+   "tr": "<a href=\"#burclar\">12 burç ve elementler</a>",
+   "hazir": "<a href=\"#burclar\">The 12 signs and the elements</a>"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "<a href=\"#burclar\">12 burç ve elementler</a>"
+   "tr": "<a href=\"#gezegenler\">Gezegenler</a>",
+   "hazir": "<a href=\"#gezegenler\">Planets</a>"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "<a href=\"#gezegenler\">Gezegenler</a>"
+   "tr": "<a href=\"#evler\">12 ev</a>",
+   "hazir": "<a href=\"#evler\">The 12 houses</a>"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "<a href=\"#evler\">12 ev</a>"
+   "tr": "<a href=\"#acilar\">Açılar</a>",
+   "hazir": "<a href=\"#acilar\">Aspects</a>"
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "<a href=\"#acilar\">Açılar</a>"
+   "tr": "<a href=\"#harita\">Doğum haritası: kalbi</a>",
+   "hazir": "<a href=\"#harita\">The birth chart: the heart of it all</a>"
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "<a href=\"#harita\">Doğum haritası: kalbi</a>"
+   "tr": "<a href=\"#turler\">Astroloji türleri</a>",
+   "hazir": "<a href=\"#turler\">Types of astrology</a>"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "<a href=\"#turler\">Astroloji türleri</a>"
+   "tr": "<a href=\"#tarih\">Kısa tarihi</a>",
+   "hazir": "<a href=\"#tarih\">A short history</a>"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "<a href=\"#tarih\">Kısa tarihi</a>"
+   "tr": "<a href=\"#bilim\">Astroloji bilimsel mi?</a>",
+   "hazir": "<a href=\"#bilim\">Is astrology a science?</a>"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "<a href=\"#bilim\">Astroloji bilimsel mi?</a>"
+   "tr": "<a href=\"#basla\">Nasıl başlanır?</a>",
+   "hazir": "<a href=\"#basla\">How to get started</a>"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "<a href=\"#basla\">Nasıl başlanır?</a>"
+   "tr": "<a href=\"#sss\">Sık sorulanlar</a>",
+   "hazir": "<a href=\"#sss\">FAQ</a>"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "<a href=\"#sss\">Sık sorulanlar</a>"
+   "tr": "Astroloji Nedir?",
+   "hazir": "What Is Astrology?"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "Astroloji Nedir?"
+   "tr": "Kısa cevap",
+   "hazir": "Short answer"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Kısa cevap"
+   "tr": "Astroloji; Güneş, Ay ve gezegenlerin gökyüzündeki konumlarıyla insan karakteri, eğilimleri ve zamanlama arasında sembolik bir ilişki kuran, binlerce yıllık bir yorumlama geleneğidir. Kesin bir kehanet değil, kendini tanımak için sembolik bir dildir.",
+   "hazir": "Astrology is a thousands-of-years-old tradition of interpretation that draws a symbolic connection between the positions of the Sun, Moon and planets and human character, tendencies and timing. It isn’t a fixed prediction; it’s a symbolic language for getting to know yourself."
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "Astroloji; Güneş, Ay ve gezegenlerin gökyüzündeki konumlarıyla insan karakteri, eğilimleri ve zamanlama arasında sembolik bir ilişki kuran, binlerce yıllık bir yorumlama geleneğidir. Kesin bir kehanet değil, kendini tanımak için sembolik bir dildir."
+   "tr": "Astroloji kelimesi Yunanca <em>astron</em> (yıldız) ve <em>logos</em> (söz, bilgi) sözcüklerinden gelir: \"yıldızların dili\". Temel fikir sade ama derindir — gökyüzündeki düzenle yeryüzündeki deneyim arasında <strong>anlamlı bir yankı</strong> olduğu varsayımı. Astroloji gezegenlerin seni \"ışınla etkilediğini\" iddia etmez; onları bir <strong>sembol dizgesi</strong>, bir ayna olarak kullanır. Ay'ın duyguyla, Mars'ın enerjiyle, Satürn'ün olgunlukla ilişkilendirilmesi, bin yıllar boyunca biriken bir sembolik sözlüğün parçasıdır.",
+   "hazir": "The word astrology comes from the Greek <em>astron</em> (star) and <em>logos</em> (word, knowledge): “the language of the stars.” The core idea is simple but deep: the assumption that there is a <strong>meaningful echo</strong> between the order of the sky and our experience on Earth. Astrology doesn’t claim the planets “beam” their influence onto you; it uses them as a <strong>system of symbols</strong>, a mirror. Linking the Moon with emotion, Mars with energy and Saturn with maturity is part of a symbolic vocabulary built up over thousands of years."
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Astroloji kelimesi Yunanca <em>astron</em> (yıldız) ve <em>logos</em> (söz, bilgi) sözcüklerinden gelir: \"yıldızların dili\". Temel fikir sade ama derindir — gökyüzündeki düzenle yeryüzündeki deneyim arasında <strong>anlamlı bir yankı</strong> olduğu varsayımı. Astroloji gezegenlerin seni \"ışınla etkilediğini\" iddia etmez; onları bir <strong>sembol dizgesi</strong>, bir ayna olarak kullanır. Ay'ın duyguyla, Mars'ın enerjiyle, Satürn'ün olgunlukla ilişkilendirilmesi, bin yıllar boyunca biriken bir sembolik sözlüğün parçasıdır."
+   "tr": "Önemli bir ayrım: astroloji ile astronomi aynı şey değildir. <strong>Astronomi</strong>, gök cisimlerinin fiziksel doğasını inceleyen bir bilimdir. <strong>Astroloji</strong> ise aynı gök cisimlerinin <em>sembolik anlamıyla</em> ilgilenen yorumsal bir gelenektir. İkisi antik çağda iç içeydi; bugün ayrı alanlardır.",
+   "hazir": "An important distinction: astrology and astronomy are not the same thing. <strong>Astronomy</strong> is a science that studies the physical nature of celestial bodies. <strong>Astrology</strong> is an interpretive tradition concerned with the <em>symbolic meaning</em> of those same bodies. The two were intertwined in ancient times; today they are separate fields."
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Önemli bir ayrım: astroloji ile astronomi aynı şey değildir. <strong>Astronomi</strong>, gök cisimlerinin fiziksel doğasını inceleyen bir bilimdir. <strong>Astroloji</strong> ise aynı gök cisimlerinin <em>sembolik anlamıyla</em> ilgilenen yorumsal bir gelenektir. İkisi antik çağda iç içeydi; bugün ayrı alanlardır."
+   "tr": "Astroloji Nasıl Çalışır?",
+   "hazir": "How Does Astrology Work?"
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "Astroloji Nasıl Çalışır?"
+   "tr": "Kısa cevap",
+   "hazir": "Short answer"
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Kısa cevap"
+   "tr": "Astroloji, doğduğun an ve yerde gökyüzünün halini bir harita olarak alır. Sonra dört katmanı okur: gezegen \"ne\" enerjisini, burç o enerjinin \"nasıl\" ifade edildiğini, ev \"nerede\" (hayatın hangi alanında) yaşandığını, açılar ise enerjiler arası \"ilişkiyi\" anlatır.",
+   "hazir": "Astrology takes the sky at the moment and place of your birth as a map. Then it reads four layers: the planet tells you “what” energy, the sign “how” that energy is expressed, the house “where” (in which area of life) it plays out, and the aspects the “relationship” between energies."
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "Astroloji, doğduğun an ve yerde gökyüzünün halini bir harita olarak alır. Sonra dört katmanı okur: gezegen \"ne\" enerjisini, burç o enerjinin \"nasıl\" ifade edildiğini, ev \"nerede\" (hayatın hangi alanında) yaşandığını, açılar ise enerjiler arası \"ilişkiyi\" anlatır."
+   "tr": "Astrolojinin mekanizması aslında bir <strong>dilbilgisi</strong> gibidir. Dört temel bileşen bir cümle kurar:",
+   "hazir": "Astrology works a lot like <strong>grammar</strong>. Four basic components build a sentence:"
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "Astrolojinin mekanizması aslında bir <strong>dilbilgisi</strong> gibidir. Dört temel bileşen bir cümle kurar:"
+   "tr": "Bileşen",
+   "hazir": "Component"
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "Bileşen"
+   "tr": "Sorusu",
+   "hazir": "Its question"
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "Sorusu"
+   "tr": "Örnek",
+   "hazir": "Sample"
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "Örnek"
+   "tr": "Gezegen",
+   "hazir": "Planet"
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "Gezegen"
+   "tr": "<strong>Ne?</strong> — hangi enerji",
+   "hazir": "<strong>What?</strong> — which energy"
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "<strong>Ne?</strong> — hangi enerji"
+   "tr": "Mars = eylem, arzu, cesaret",
+   "hazir": "Mars = action, desire, courage"
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "Mars = eylem, arzu, cesaret"
+   "tr": "Burç",
+   "hazir": "Sign"
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "Burç"
+   "tr": "<strong>Nasıl?</strong> — hangi stil",
+   "hazir": "<strong>How?</strong> — which style"
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "<strong>Nasıl?</strong> — hangi stil"
+   "tr": "Mars Koç'ta = atılgan, doğrudan",
+   "hazir": "Mars in Aries = bold, direct"
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "Mars Koç'ta = atılgan, doğrudan"
+   "tr": "Ev",
+   "hazir": "House"
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "Ev"
+   "tr": "<strong>Nerede?</strong> — hangi alan",
+   "hazir": "<strong>Where?</strong> — which area"
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "<strong>Nerede?</strong> — hangi alan"
+   "tr": "10. evde = kariyerde görünür",
+   "hazir": "In the 10th house = visible in your career"
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "10. evde = kariyerde görünür"
+   "tr": "Açı",
+   "hazir": "Aspect"
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "Açı"
+   "tr": "<strong>İlişki?</strong> — uyum/gerilim",
+   "hazir": "<strong>Relationship?</strong> — harmony/tension"
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "<strong>İlişki?</strong> — uyum/gerilim"
+   "tr": "Mars–Satürn karesi = sabırla frenlenen enerji",
+   "hazir": "Mars square Saturn = energy reined in by patience"
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "Mars–Satürn karesi = sabırla frenlenen enerji"
+   "tr": "Yani \"Mars, Koç burcunda, 10. evde ve Satürn'le kare\" tek bir sembolik cümledir: <em>\"Hayatının kariyer alanında, atılgan ama zaman zaman sabırla sınanan güçlü bir irade.\"</em> Astrolog bu cümleleri harita boyunca okuyup birbirine bağlayarak bütüncül bir portre çıkarır.",
+   "hazir": "So “Mars in Aries, in the 10th house, square Saturn” is a single symbolic sentence: <em>“A strong will in the career area of your life, bold but tested by patience from time to time.”</em> An astrologer reads these sentences throughout the chart and links them together to build a whole portrait."
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "Yani \"Mars, Koç burcunda, 10. evde ve Satürn'le kare\" tek bir sembolik cümledir: <em>\"Hayatının kariyer alanında, atılgan ama zaman zaman sabırla sınanan güçlü bir irade.\"</em> Astrolog bu cümleleri harita boyunca okuyup birbirine bağlayarak bütüncül bir portre çıkarır."
+   "tr": "12 Burç ve Dört Element",
+   "hazir": "The 12 Zodiac Signs and the Four Elements"
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "12 Burç ve Dört Element"
+   "tr": "Kısa cevap",
+   "hazir": "Short answer"
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Kısa cevap"
+   "tr": "12 burç, zodyak kuşağının 30'ar derecelik dilimleridir. Her burç bir <strong>element</strong> (ateş, toprak, hava, su) ve bir <strong>nitelik</strong> (öncü, sabit, değişken) taşır; bu ikisi burcun temel karakterini belirler.",
+   "hazir": "The 12 signs are 30-degree slices of the zodiac belt. Each sign carries an <strong>element</strong> (fire, earth, air, water) and a <strong>modality</strong> (cardinal, fixed, mutable); together these set the sign’s basic character."
   },
   {
    "id": 71,
-   "tur": "html",
-   "tr": "12 burç, zodyak kuşağının 30'ar derecelik dilimleridir. Her burç bir <strong>element</strong> (ateş, toprak, hava, su) ve bir <strong>nitelik</strong> (öncü, sabit, değişken) taşır; bu ikisi burcun temel karakterini belirler."
+   "tur": "attr",
+   "tr": "12 burcu ve elementlerini gösteren zodyak çemberi: ateş, toprak, hava ve su burçları farklı renklerde",
+   "ad": "aria-label",
+   "hazir": "Zodiac wheel showing the 12 signs and their elements: fire, earth, air and water signs in different colors"
   },
   {
    "id": 72,
-   "tur": "attr",
-   "tr": "12 burcu ve elementlerini gösteren zodyak çemberi: ateş, toprak, hava ve su burçları farklı renklerde",
-   "ad": "aria-label"
+   "tur": "html",
+   "tr": "Zodyak",
+   "hazir": "Zodiac"
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "Zodyak"
+   "tr": "<b id=\"geo-name\">Ateş üçgeni</b><span id=\"geo-signs\">Koç · Aslan · Yay</span>",
+   "hazir": "<b id=\"geo-name\">Fire trine</b><span id=\"geo-signs\">Aries · Leo · Sagittarius</span>"
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "<b id=\"geo-name\">Ateş üçgeni</b><span id=\"geo-signs\">Koç · Aslan · Yay</span>"
+   "tr": "<span class=\"dot d-fire\"></span>Ateş &nbsp; <span class=\"dot d-earth\"></span>Toprak &nbsp; <span class=\"dot d-air\"></span>Hava &nbsp; <span class=\"dot d-water\"></span>Su &nbsp;— aynı elementi paylaşan burçlar bir <b>üçgen</b> (trigon), aynı niteliği paylaşanlar bir <b>kare</b> oluşturur.",
+   "hazir": "<span class=\"dot d-fire\"></span>Fire &nbsp; <span class=\"dot d-earth\"></span>Earth &nbsp; <span class=\"dot d-air\"></span>Air &nbsp; <span class=\"dot d-water\"></span>Water &nbsp;— signs that share an element form a <b>triangle</b> (trine), and signs that share a modality form a <b>square</b>."
   },
   {
    "id": 75,
-   "tur": "html",
-   "tr": "<span class=\"dot d-fire\"></span>Ateş &nbsp; <span class=\"dot d-earth\"></span>Toprak &nbsp; <span class=\"dot d-air\"></span>Hava &nbsp; <span class=\"dot d-water\"></span>Su &nbsp;— aynı elementi paylaşan burçlar bir <b>üçgen</b> (trigon), aynı niteliği paylaşanlar bir <b>kare</b> oluşturur."
-  },
-  {
-   "id": 76,
    "tur": "js",
    "tr": "'Ateş üçgeni'",
    "baglam": "      ['Ateş üçgeni','Koç · Aslan · Yay','var(--fire)'],"
   },
   {
-   "id": 77,
+   "id": 76,
    "tur": "js",
    "tr": "'Koç · Aslan · Yay'",
    "baglam": "      ['Ateş üçgeni','Koç · Aslan · Yay','var(--fire)'],"
   },
   {
-   "id": 78,
+   "id": 77,
    "tur": "js",
    "tr": "'Toprak üçgeni'",
    "baglam": "      ['Toprak üçgeni','Boğa · Başak · Oğlak','var(--earth)'],"
   },
   {
-   "id": 79,
+   "id": 78,
    "tur": "js",
    "tr": "'Boğa · Başak · Oğlak'",
    "baglam": "      ['Toprak üçgeni','Boğa · Başak · Oğlak','var(--earth)'],"
   },
   {
-   "id": 80,
+   "id": 79,
    "tur": "js",
    "tr": "'Hava üçgeni'",
    "baglam": "      ['Hava üçgeni','İkizler · Terazi · Kova','var(--air)'],"
   },
   {
-   "id": 81,
+   "id": 80,
    "tur": "js",
    "tr": "'İkizler · Terazi · Kova'",
    "baglam": "      ['Hava üçgeni','İkizler · Terazi · Kova','var(--air)'],"
   },
   {
-   "id": 82,
+   "id": 81,
    "tur": "js",
    "tr": "'Su üçgeni'",
    "baglam": "      ['Su üçgeni','Yengeç · Akrep · Balık','var(--water)'],"
   },
   {
-   "id": 83,
+   "id": 82,
    "tur": "js",
    "tr": "'Yengeç · Akrep · Balık'",
    "baglam": "      ['Su üçgeni','Yengeç · Akrep · Balık','var(--water)'],"
   },
   {
-   "id": 84,
+   "id": 83,
    "tur": "js",
    "tr": "'Öncü karesi'",
    "baglam": "      ['Öncü karesi','Koç · Yengeç · Terazi · Oğlak','#e0687a'],"
   },
   {
-   "id": 85,
+   "id": 84,
    "tur": "js",
    "tr": "'Koç · Yengeç · Terazi · Oğlak'",
    "baglam": "      ['Öncü karesi','Koç · Yengeç · Terazi · Oğlak','#e0687a'],"
   },
   {
-   "id": 86,
+   "id": 85,
    "tur": "js",
    "tr": "'Sabit karesi'",
    "baglam": "      ['Sabit karesi','Boğa · Aslan · Akrep · Kova','var(--gold-soft)'],"
   },
   {
-   "id": 87,
+   "id": 86,
    "tur": "js",
    "tr": "'Boğa · Aslan · Akrep · Kova'",
    "baglam": "      ['Sabit karesi','Boğa · Aslan · Akrep · Kova','var(--gold-soft)'],"
   },
   {
-   "id": 88,
+   "id": 87,
    "tur": "js",
    "tr": "'Değişken karesi'",
    "baglam": "      ['Değişken karesi','İkizler · Başak · Yay · Balık','#b58cf0']"
   },
   {
-   "id": 89,
+   "id": 88,
    "tur": "js",
    "tr": "'İkizler · Başak · Yay · Balık'",
    "baglam": "      ['Değişken karesi','İkizler · Başak · Yay · Balık','#b58cf0']"
   },
   {
-   "id": 90,
+   "id": 89,
    "tur": "js",
-   "tr": "'(prefers-reduced-motion: reduce)'",
-   "baglam": "    var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;"
+   "tr": "'dur'",
+   "baglam": "    if(rm){ geo.classList.add('dur'); if(nameEl){nameEl.textContent='12 burç · 4 element · 3 nitelik';nameEl.style."
   },
   {
-   "id": 91,
+   "id": 90,
    "tur": "js",
    "tr": "'12 burç · 4 element · 3 nitelik'",
    "baglam": "    if(rm){ geo.classList.add('dur'); if(nameEl){nameEl.textContent='12 burç · 4 element · 3 nitelik';nameEl.style.color='var(--gold-soft)';signEl.textContent='Her burç bir elementi"
   },
   {
-   "id": 92,
+   "id": 91,
    "tur": "js",
    "tr": "'Her burç bir elementin ve bir niteliğin kesişimidir.'",
    "baglam": "ssList.add('dur'); if(nameEl){nameEl.textContent='12 burç · 4 element · 3 nitelik';nameEl.style.color='var(--gold-soft)';signEl.textContent='Her burç bir elementin ve bir niteliğin kesişimidir.';} return; }"
   },
   {
-   "id": 93,
+   "id": 92,
    "tur": "html",
-   "tr": "Dört element burçları mizaç olarak gruplandırır: <strong>ateş</strong> (Koç, Aslan, Yay) coşku ve girişim; <strong>toprak</strong> (Boğa, Başak, Oğlak) somutluk ve istikrar; <strong>hava</strong> (İkizler, Terazi, Kova) düşünce ve iletişim; <strong>su</strong> (Yengeç, Akrep, Balık) duygu ve sezgidir. Üç nitelik ise burcun mevsim içindeki rolünü verir:"
+   "tr": "Dört element burçları mizaç olarak gruplandırır: <strong>ateş</strong> (Koç, Aslan, Yay) coşku ve girişim; <strong>toprak</strong> (Boğa, Başak, Oğlak) somutluk ve istikrar; <strong>hava</strong> (İkizler, Terazi, Kova) düşünce ve iletişim; <strong>su</strong> (Yengeç, Akrep, Balık) duygu ve sezgidir. Üç nitelik ise burcun mevsim içindeki rolünü verir:",
+   "hazir": "The four elements group the signs by temperament: <strong>fire</strong> (Aries, Leo, Sagittarius) is enthusiasm and initiative; <strong>earth</strong> (Taurus, Virgo, Capricorn) is the tangible and stability; <strong>air</strong> (Gemini, Libra, Aquarius) is thought and communication; <strong>water</strong> (Cancer, Scorpio, Pisces) is feeling and intuition. The three modalities describe each sign’s role within its season:"
   },
   {
-   "id": 94,
+   "id": 93,
    "tur": "html",
    "tr": "Nitelik",
    "hazir": "Modality"
   },
   {
+   "id": 94,
+   "tur": "html",
+   "tr": "Ne yapar",
+   "hazir": "What it does"
+  },
+  {
    "id": 95,
    "tur": "html",
-   "tr": "Ne yapar"
+   "tr": "Burçlar",
+   "hazir": "Signs"
   },
   {
    "id": 96,
-   "tur": "html",
-   "tr": "Burçlar"
-  },
-  {
-   "id": 97,
    "tur": "html",
    "tr": "Öncü",
    "hazir": "Cardinal"
   },
   {
+   "id": 97,
+   "tur": "html",
+   "tr": "Başlatır, harekete geçirir",
+   "hazir": "Starts things, sets them in motion"
+  },
+  {
    "id": 98,
    "tur": "html",
-   "tr": "Başlatır, harekete geçirir"
+   "tr": "Koç, Yengeç, Terazi, Oğlak",
+   "hazir": "Aries, Cancer, Libra, Capricorn"
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "Koç, Yengeç, Terazi, Oğlak"
+   "tr": "Sabit",
+   "hazir": "Fixed"
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "Sabit"
+   "tr": "Sürdürür, derinleştirir",
+   "hazir": "Sustains, deepens"
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "Sürdürür, derinleştirir"
+   "tr": "Boğa, Aslan, Akrep, Kova",
+   "hazir": "Taurus, Leo, Scorpio, Aquarius"
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "Boğa, Aslan, Akrep, Kova"
+   "tr": "Değişken",
+   "hazir": "Mutable"
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Değişken"
+   "tr": "Uyarlar, dönüştürür",
+   "hazir": "Adapts, transforms"
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "Uyarlar, dönüştürür"
+   "tr": "İkizler, Başak, Yay, Balık",
+   "hazir": "Gemini, Virgo, Sagittarius, Pisces"
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "İkizler, Başak, Yay, Balık"
+   "tr": "Element ve niteliğin birleşimi burcun özünü verir: Koç \"öncü ateş\" olduğu için başlatıcı ve atılgandır; Akrep \"sabit su\" olduğu için duygusal olarak yoğun ve kararlıdır. Burçların tek tek karakteri için <a href=\"/burclar.html\">12 burç profilleri</a> sayfasına göz atabilirsin.",
+   "hazir": "Element and modality together give a sign its essence: Aries is “cardinal fire,” so it’s an initiator and bold; Scorpio is “fixed water,” so it’s emotionally intense and determined. For each sign’s individual character, take a look at our <a href=\"/burclar.html\">12 zodiac sign profiles</a>."
   },
   {
    "id": 106,
    "tur": "html",
-   "tr": "Element ve niteliğin birleşimi burcun özünü verir: Koç \"öncü ateş\" olduğu için başlatıcı ve atılgandır; Akrep \"sabit su\" olduğu için duygusal olarak yoğun ve kararlıdır. Burçların tek tek karakteri için <a href=\"/burclar.html\">12 burç profilleri</a> sayfasına göz atabilirsin."
+   "tr": "Gezegenler — Enerjinin Kaynağı",
+   "hazir": "Planets: The Source of the Energy"
   },
   {
    "id": 107,
    "tur": "html",
-   "tr": "Gezegenler — Enerjinin Kaynağı"
+   "tr": "Kısa cevap",
+   "hazir": "Short answer"
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "Kısa cevap"
+   "tr": "Gezegenler, haritadaki farklı işlevleri temsil eder: Güneş kimliği, Ay duyguyu, Merkür zihni, Venüs sevgiyi, Mars eylemi anlatır. Her gezegen \"ne tür bir enerji\" olduğunu söyler; o enerjinin rengini burcu, alanını ise evi belirler.",
+   "hazir": "The planets stand for different functions in the chart: the Sun describes identity, the Moon emotion, Mercury the mind, Venus love and Mars action. Each planet tells you “what kind of energy” it is; its sign sets the color of that energy and its house sets the area."
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Gezegenler, haritadaki farklı işlevleri temsil eder: Güneş kimliği, Ay duyguyu, Merkür zihni, Venüs sevgiyi, Mars eylemi anlatır. Her gezegen \"ne tür bir enerji\" olduğunu söyler; o enerjinin rengini burcu, alanını ise evi belirler."
+   "tr": "Güneş",
+   "hazir": "Sun"
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "Güneş"
+   "tr": "Öz, kimlik, hayat gücü, \"ben kimim\"",
+   "hazir": "Essence, identity, life force, “who am I”"
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "Öz, kimlik, hayat gücü, \"ben kimim\""
+   "tr": "Ay",
+   "hazir": "The Moon"
   },
   {
    "id": 112,
    "tur": "html",
-   "tr": "Ay"
+   "tr": "Duygular, ihtiyaçlar, iç dünya, güvenlik",
+   "hazir": "Emotions, needs, inner world, security"
   },
   {
    "id": 113,
    "tur": "html",
-   "tr": "Duygular, ihtiyaçlar, iç dünya, güvenlik"
+   "tr": "Merkür",
+   "hazir": "Mercury"
   },
   {
    "id": 114,
    "tur": "html",
-   "tr": "Merkür"
+   "tr": "Zihin, iletişim, öğrenme, düşünme biçimi",
+   "hazir": "Mind, communication, learning, way of thinking"
   },
   {
    "id": 115,
    "tur": "html",
-   "tr": "Zihin, iletişim, öğrenme, düşünme biçimi"
+   "tr": "Venüs",
+   "hazir": "Venus"
   },
   {
    "id": 116,
    "tur": "html",
-   "tr": "Venüs"
+   "tr": "Sevgi, değerler, estetik, ilişki tarzı",
+   "hazir": "Love, values, aesthetics, relationship style"
   },
   {
    "id": 117,
-   "tur": "html",
-   "tr": "Sevgi, değerler, estetik, ilişki tarzı"
-  },
-  {
-   "id": 118,
    "tur": "html",
    "tr": "Mars",
    "hazir": "Mars"
   },
   {
+   "id": 118,
+   "tur": "html",
+   "tr": "Enerji, arzu, cesaret, harekete geçme",
+   "hazir": "Energy, desire, courage, taking action"
+  },
+  {
    "id": 119,
    "tur": "html",
-   "tr": "Enerji, arzu, cesaret, harekete geçme"
+   "tr": "Jüpiter",
+   "hazir": "Jupiter"
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "Jüpiter"
+   "tr": "Büyüme, şans, anlam, genişleme",
+   "hazir": "Growth, luck, meaning, expansion"
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "Büyüme, şans, anlam, genişleme"
+   "tr": "Satürn",
+   "hazir": "Saturn"
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "Satürn"
+   "tr": "Disiplin, sınır, olgunluk, sorumluluk",
+   "hazir": "Discipline, limits, maturity, responsibility"
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "Disiplin, sınır, olgunluk, sorumluluk"
+   "tr": "Uranüs",
+   "hazir": "Uranus"
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "Uranüs"
+   "tr": "Özgürlük, yenilik, ani değişim",
+   "hazir": "Freedom, innovation, sudden change"
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "Özgürlük, yenilik, ani değişim"
+   "tr": "Neptün",
+   "hazir": "Neptune"
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "Neptün"
+   "tr": "Hayal, sezgi, ruhsallık, çözülme",
+   "hazir": "Imagination, intuition, spirituality, dissolving"
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "Hayal, sezgi, ruhsallık, çözülme"
+   "tr": "Plüton",
+   "hazir": "Pluto"
   },
   {
    "id": 128,
    "tur": "html",
-   "tr": "Plüton"
+   "tr": "Dönüşüm, güç, derinlik, yeniden doğuş",
+   "hazir": "Transformation, power, depth, rebirth"
   },
   {
    "id": 129,
    "tur": "html",
-   "tr": "Dönüşüm, güç, derinlik, yeniden doğuş"
+   "tr": "Güneş, Ay ve Merkür'den Mars'a kadar olanlara <strong>kişisel gezegenler</strong> denir; günlük karakterini en çok bunlar renklendirir. Jüpiter ve Satürn <strong>toplumsal</strong>, dış üçlü (Uranüs, Neptün, Plüton) ise <strong>kuşaksal</strong> gezegenlerdir — bir nesli ortak temalarla işaretlerler. Belirli gezegenleri derinlemesine okumak istersen <a href=\"/saturn-astrolojide.html\">Satürn</a>, <a href=\"/jupiter-astrolojide.html\">Jüpiter</a> ve <a href=\"/pluton-astrolojide.html\">Plüton</a> yazılarımız var; sevgi ve eylem ekseni için <a href=\"/venus-mars-burcu.html\">Venüs &amp; Mars burcun</a> rehberine bakabilirsin.",
+   "hazir": "The Sun, the Moon and the planets from Mercury to Mars are called <strong>personal planets</strong>; they color your everyday character the most. Jupiter and Saturn are the <strong>social</strong> planets, and the outer three (Uranus, Neptune, Pluto) are <strong>generational</strong> planets, marking a whole generation with shared themes. If you want to read particular planets in depth, we have articles on <a href=\"/saturn-astrolojide.html\">Saturn</a>, <a href=\"/jupiter-astrolojide.html\">Jupiter</a> and <a href=\"/pluton-astrolojide.html\">Pluto</a>; for the love-and-action axis, see our <a href=\"/venus-mars-burcu.html\">Venus &amp; Mars sign</a> guide."
   },
   {
    "id": 130,
    "tur": "html",
-   "tr": "Güneş, Ay ve Merkür'den Mars'a kadar olanlara <strong>kişisel gezegenler</strong> denir; günlük karakterini en çok bunlar renklendirir. Jüpiter ve Satürn <strong>toplumsal</strong>, dış üçlü (Uranüs, Neptün, Plüton) ise <strong>kuşaksal</strong> gezegenlerdir — bir nesli ortak temalarla işaretlerler. Belirli gezegenleri derinlemesine okumak istersen <a href=\"/saturn-astrolojide.html\">Satürn</a>, <a href=\"/jupiter-astrolojide.html\">Jüpiter</a> ve <a href=\"/pluton-astrolojide.html\">Plüton</a> yazılarımız var; sevgi ve eylem ekseni için <a href=\"/venus-mars-burcu.html\">Venüs &amp; Mars burcun</a> rehberine bakabilirsin."
+   "tr": "12 Ev — Hayatın Alanları",
+   "hazir": "The 12 Houses: Areas of Life"
   },
   {
    "id": 131,
    "tur": "html",
-   "tr": "12 Ev — Hayatın Alanları"
+   "tr": "Kısa cevap",
+   "hazir": "Short answer"
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "Kısa cevap"
+   "tr": "Evler, haritayı hayatın on iki alanına böler: kimlik, para, iletişim, yuva, aşk, sağlık/iş, ilişkiler, dönüşüm, inanç, kariyer, dostluk ve içsel dünya. Bir gezegenin hangi evde olduğu, o enerjinin hayatının hangi alanında en çok konuştuğunu gösterir. Evler doğum saatine bağlıdır.",
+   "hazir": "The houses divide the chart into twelve areas of life: identity, money, communication, home, love, health/work, relationships, transformation, belief, career, friendship and the inner world. The house a planet sits in shows the area of your life where that energy speaks loudest. Houses depend on your birth time."
   },
   {
    "id": 133,
-   "tur": "html",
-   "tr": "Evler, haritayı hayatın on iki alanına böler: kimlik, para, iletişim, yuva, aşk, sağlık/iş, ilişkiler, dönüşüm, inanç, kariyer, dostluk ve içsel dünya. Bir gezegenin hangi evde olduğu, o enerjinin hayatının hangi alanında en çok konuştuğunu gösterir. Evler doğum saatine bağlıdır."
+   "tur": "attr",
+   "tr": "12 evi numaralandıran doğum haritası çemberi; 1. ev solda ufuk çizgisinde başlar",
+   "ad": "aria-label",
+   "hazir": "Birth chart wheel numbering the 12 houses; the 1st house starts on the horizon line on the left"
   },
   {
    "id": 134,
-   "tur": "attr",
-   "tr": "12 evi numaralandıran doğum haritası çemberi; 1. ev solda ufuk çizgisinde başlar",
-   "ad": "aria-label"
+   "tur": "html",
+   "tr": "AC",
+   "hazir": "AC"
   },
   {
    "id": 135,
    "tur": "html",
-   "tr": "AC"
+   "tr": "DC",
+   "hazir": "DC"
   },
   {
    "id": 136,
    "tur": "html",
-   "tr": "DC"
+   "tr": "MC",
+   "hazir": "MC"
   },
   {
    "id": 137,
    "tur": "html",
-   "tr": "MC"
+   "tr": "IC",
+   "hazir": "IC"
   },
   {
    "id": 138,
    "tur": "html",
-   "tr": "IC"
+   "tr": "12 ev, 1. evden (sol ufuk / yükselen) başlayarak saat yönünün tersine ilerler. AC=Yükselen, DC=Alçalan, MC=Tepe noktası (kariyer), IC=Dip nokta (kök/yuva).",
+   "hazir": "The 12 houses run counterclockwise, starting from the 1st house (the left horizon, or Ascendant). AC = Ascendant, DC = Descendant, MC = Midheaven (career), IC = Imum Coeli (roots/home)."
   },
   {
    "id": 139,
    "tur": "html",
-   "tr": "12 ev, 1. evden (sol ufuk / yükselen) başlayarak saat yönünün tersine ilerler. AC=Yükselen, DC=Alçalan, MC=Tepe noktası (kariyer), IC=Dip nokta (kök/yuva)."
+   "tr": "Her ev bir yaşam temasıdır: <strong>1</strong> kendin ve görünümün, <strong>2</strong> para ve değerler, <strong>3</strong> iletişim ve kardeşler, <strong>4</strong> yuva ve kökler, <strong>5</strong> yaratıcılık ve aşk, <strong>6</strong> günlük iş ve sağlık, <strong>7</strong> ortaklıklar ve evlilik, <strong>8</strong> dönüşüm ve paylaşılan kaynaklar, <strong>9</strong> inanç ve yolculuk, <strong>10</strong> kariyer ve toplumsal rol, <strong>11</strong> dostluk ve hedefler, <strong>12</strong> bilinçdışı ve geri çekilme. Evleri örneklerle derinleştiren <a href=\"/astrolojide-evler.html\">Astrolojide evler</a> yazımızda her evi tek tek açıklıyoruz.",
+   "hazir": "Each house is a life theme: <strong>1</strong> yourself and your appearance, <strong>2</strong> money and values, <strong>3</strong> communication and siblings, <strong>4</strong> home and roots, <strong>5</strong> creativity and romance, <strong>6</strong> daily work and health, <strong>7</strong> partnerships and marriage, <strong>8</strong> transformation and shared resources, <strong>9</strong> belief and travel, <strong>10</strong> career and public role, <strong>11</strong> friendship and goals, <strong>12</strong> the unconscious and retreat. In our article <a href=\"/astrolojide-evler.html\">Houses in astrology</a>, we explain each house one by one with examples."
   },
   {
    "id": 140,
    "tur": "html",
-   "tr": "Her ev bir yaşam temasıdır: <strong>1</strong> kendin ve görünümün, <strong>2</strong> para ve değerler, <strong>3</strong> iletişim ve kardeşler, <strong>4</strong> yuva ve kökler, <strong>5</strong> yaratıcılık ve aşk, <strong>6</strong> günlük iş ve sağlık, <strong>7</strong> ortaklıklar ve evlilik, <strong>8</strong> dönüşüm ve paylaşılan kaynaklar, <strong>9</strong> inanç ve yolculuk, <strong>10</strong> kariyer ve toplumsal rol, <strong>11</strong> dostluk ve hedefler, <strong>12</strong> bilinçdışı ve geri çekilme. Evleri örneklerle derinleştiren <a href=\"/astrolojide-evler.html\">Astrolojide evler</a> yazımızda her evi tek tek açıklıyoruz."
+   "tr": "Açılar — Enerjiler Arası İlişki",
+   "hazir": "Aspects: How the Energies Relate"
   },
   {
    "id": 141,
    "tur": "html",
-   "tr": "Açılar — Enerjiler Arası İlişki"
+   "tr": "Kısa cevap",
+   "hazir": "Short answer"
   },
   {
    "id": 142,
    "tur": "html",
-   "tr": "Kısa cevap"
+   "tr": "Açılar, gezegenler arasındaki gökyüzü mesafesidir ve iki enerjinin uyumlu mu yoksa gergin mi çalıştığını gösterir. Kavuşum birleştirir, üçgen ve altmışlık akıtır, kare ve karşıt gerilim/büyüme yaratır.",
+   "hazir": "Aspects are the distances in the sky between planets, and they show whether two energies work in harmony or in tension. A conjunction merges, a trine and a sextile flow, and a square and an opposition create tension and growth."
   },
   {
    "id": 143,
    "tur": "html",
-   "tr": "Açılar, gezegenler arasındaki gökyüzü mesafesidir ve iki enerjinin uyumlu mu yoksa gergin mi çalıştığını gösterir. Kavuşum birleştirir, üçgen ve altmışlık akıtır, kare ve karşıt gerilim/büyüme yaratır."
+   "tr": "Kavuşum",
+   "hazir": "Conjunction"
   },
   {
    "id": 144,
    "tur": "html",
-   "tr": "Kavuşum"
+   "tr": "0° · birleşme",
+   "hazir": "0° · merging"
   },
   {
    "id": 145,
    "tur": "html",
-   "tr": "0° · birleşme"
+   "tr": "Altmışlık",
+   "hazir": "Sextile"
   },
   {
    "id": 146,
    "tur": "html",
-   "tr": "Altmışlık"
+   "tr": "60° · fırsat",
+   "hazir": "60° · opportunity"
   },
   {
    "id": 147,
    "tur": "html",
-   "tr": "60° · fırsat"
+   "tr": "Kare",
+   "hazir": "Square"
   },
   {
    "id": 148,
    "tur": "html",
-   "tr": "Kare"
+   "tr": "90° · gerilim",
+   "hazir": "90° · tension"
   },
   {
    "id": 149,
    "tur": "html",
-   "tr": "90° · gerilim"
+   "tr": "Üçgen",
+   "hazir": "Trine"
   },
   {
    "id": 150,
    "tur": "html",
-   "tr": "Üçgen"
+   "tr": "120° · akış",
+   "hazir": "120° · flow"
   },
   {
    "id": 151,
    "tur": "html",
-   "tr": "120° · akış"
+   "tr": "Karşıt",
+   "hazir": "Opposition"
   },
   {
    "id": 152,
    "tur": "html",
-   "tr": "Karşıt"
+   "tr": "180° · denge",
+   "hazir": "180° · balance"
   },
   {
    "id": 153,
    "tur": "html",
-   "tr": "180° · denge"
+   "tr": "Açılar bir haritanın \"kişiliğini\" belirleyen dokudur. Akıcı açılar (üçgen, altmışlık) yeteneklerin doğal aktığı yerleri; zorlayıcı açılar (kare, karşıt) ise büyümek için sürtünme yaşadığın alanları gösterir — ve çoğu zaman en büyük gücün, en çok çalıştığın o zorlu açılardan doğar. Açıların ne kadar \"sıkı\" olduğu <strong>orb</strong> denen tolerans payıyla ölçülür. Detaylar için <a href=\"/acilar-aspektler.html\">Açılar (aspektler)</a> rehberimize bakabilirsin.",
+   "hazir": "Aspects are the texture that gives a chart its “personality.” Flowing aspects (trine, sextile) show where your talents come naturally; challenging aspects (square, opposition) show the areas where you feel friction in order to grow, and your greatest strength often comes from the very hard aspects you work on most. How “tight” an aspect is gets measured by a margin of tolerance called the <strong>orb</strong>. For details, see our <a href=\"/acilar-aspektler.html\">Aspects</a> guide."
   },
   {
    "id": 154,
    "tur": "html",
-   "tr": "Açılar bir haritanın \"kişiliğini\" belirleyen dokudur. Akıcı açılar (üçgen, altmışlık) yeteneklerin doğal aktığı yerleri; zorlayıcı açılar (kare, karşıt) ise büyümek için sürtünme yaşadığın alanları gösterir — ve çoğu zaman en büyük gücün, en çok çalıştığın o zorlu açılardan doğar. Açıların ne kadar \"sıkı\" olduğu <strong>orb</strong> denen tolerans payıyla ölçülür. Detaylar için <a href=\"/acilar-aspektler.html\">Açılar (aspektler)</a> rehberimize bakabilirsin."
+   "tr": "Doğum Haritası — Astrolojinin Kalbi",
+   "hazir": "The Birth Chart: The Heart of Astrology"
   },
   {
    "id": 155,
    "tur": "html",
-   "tr": "Doğum Haritası — Astrolojinin Kalbi"
+   "tr": "Kısa cevap",
+   "hazir": "Short answer"
   },
   {
    "id": 156,
    "tur": "html",
-   "tr": "Kısa cevap"
+   "tr": "Doğum haritası, tam doğduğun an ve yerde gökyüzünün fotoğrafıdır. Burçlar, gezegenler, evler ve açıların hepsi bu tek diyagramda birleşir. Çıkarmak için doğum tarihi, saati ve yeri gerekir.",
+   "hazir": "A birth chart is a snapshot of the sky at the exact moment and place you were born. Signs, planets, houses and aspects all come together in this one diagram. To cast it, you need your birth date, time and place."
   },
   {
    "id": 157,
    "tur": "html",
-   "tr": "Doğum haritası, tam doğduğun an ve yerde gökyüzünün fotoğrafıdır. Burçlar, gezegenler, evler ve açıların hepsi bu tek diyagramda birleşir. Çıkarmak için doğum tarihi, saati ve yeri gerekir."
+   "tr": "Şu ana kadar anlattığımız dört katmanın hepsi tek bir yerde buluşur: doğum haritan. Bir dış çember (burçlar), içine yerleşmiş gezegenler, on iki eve bölünmüş bir alan ve gezegenleri birbirine bağlayan açı çizgileri. \"Ben Aslan'ım\" dediğinde bu haritanın yalnızca Güneş'inin burcunu söylemiş olursun; gerçek portre ise tüm katmanların birlikte okunmasıyla ortaya çıkar.",
+   "hazir": "All four layers we’ve covered so far meet in one place: your birth chart. An outer circle (the signs), the planets placed inside it, a space divided into twelve houses and the aspect lines connecting the planets. When you say “I’m a Leo,” you’re naming only the sign of the Sun in this chart; the real portrait appears when all the layers are read together."
   },
   {
    "id": 158,
    "tur": "html",
-   "tr": "Şu ana kadar anlattığımız dört katmanın hepsi tek bir yerde buluşur: doğum haritan. Bir dış çember (burçlar), içine yerleşmiş gezegenler, on iki eve bölünmüş bir alan ve gezegenleri birbirine bağlayan açı çizgileri. \"Ben Aslan'ım\" dediğinde bu haritanın yalnızca Güneş'inin burcunu söylemiş olursun; gerçek portre ise tüm katmanların birlikte okunmasıyla ortaya çıkar."
+   "tr": "Yeni başlayan biri için en sağlam giriş <strong>üçlüyü</strong> tanımaktır: Güneş (özün), Ay (duygusal ihtiyaçların) ve yükselen (dışa yansıyan tavrın). Kendi haritanı ücretsiz çıkarmak istersen <a href=\"/dogum-haritasi-hesaplama.html\">Doğum Haritası Hesaplama</a> aracını kullanabilir, haritanın nasıl okunduğunu adım adım gördüğümüz <a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir?</a> yazısına geçebilirsin. Yükselenin ne anlattığını merak ediyorsan <a href=\"/yukselen-burc-nedir.html\">yükselen burç</a> ve <a href=\"/gunes-ay-yukselen.html\">Güneş–Ay–yükselen üçlüsü</a> rehberleri tam sana göre.",
+   "hazir": "For a beginner, the most solid starting point is to get to know your <strong>big three</strong>: the Sun (your core), the Moon (your emotional needs) and the rising sign (the way you come across). If you’d like to cast your own chart for free, you can use our <a href=\"/dogum-haritasi-hesaplama.html\">Birth Chart Calculator</a>, then move on to <a href=\"/dogum-haritasi-nedir.html\">What is a birth chart?</a>, where we walk through reading a chart step by step. If you’re curious what your rising sign says, our guides to the <a href=\"/yukselen-burc-nedir.html\">rising sign</a> and the <a href=\"/gunes-ay-yukselen.html\">Sun, Moon and rising sign</a> are made for you."
   },
   {
    "id": 159,
    "tur": "html",
-   "tr": "Yeni başlayan biri için en sağlam giriş <strong>üçlüyü</strong> tanımaktır: Güneş (özün), Ay (duygusal ihtiyaçların) ve yükselen (dışa yansıyan tavrın). Kendi haritanı ücretsiz çıkarmak istersen <a href=\"/dogum-haritasi-hesaplama.html\">Doğum Haritası Hesaplama</a> aracını kullanabilir, haritanın nasıl okunduğunu adım adım gördüğümüz <a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir?</a> yazısına geçebilirsin. Yükselenin ne anlattığını merak ediyorsan <a href=\"/yukselen-burc-nedir.html\">yükselen burç</a> ve <a href=\"/gunes-ay-yukselen.html\">Güneş–Ay–yükselen üçlüsü</a> rehberleri tam sana göre."
+   "tr": "Astroloji Türleri",
+   "hazir": "Types of Astrology"
   },
   {
    "id": 160,
    "tur": "html",
-   "tr": "Astroloji Türleri"
+   "tr": "Kısa cevap",
+   "hazir": "Short answer"
   },
   {
    "id": 161,
    "tur": "html",
-   "tr": "Kısa cevap"
+   "tr": "Astroloji tek bir teknik değil, bir teknikler ailesidir. En yaygınları: natal (doğum haritası), transit (güncel dönem), sinastri (ilişki uyumu), horary (soru astrolojisi) ve solar/lunar return (yıllık/aylık döngü). Ayrıca geleneksel, Vedik ve numeroloji gibi komşu yaklaşımlar vardır.",
+   "hazir": "Astrology isn’t one technique but a family of techniques. The most common are natal (the birth chart), transits (the current period), synastry (relationship compatibility), horary (question astrology) and solar/lunar returns (yearly/monthly cycles). There are also neighboring approaches such as traditional astrology, Vedic astrology and numerology."
   },
   {
    "id": 162,
    "tur": "html",
-   "tr": "Astroloji tek bir teknik değil, bir teknikler ailesidir. En yaygınları: natal (doğum haritası), transit (güncel dönem), sinastri (ilişki uyumu), horary (soru astrolojisi) ve solar/lunar return (yıllık/aylık döngü). Ayrıca geleneksel, Vedik ve numeroloji gibi komşu yaklaşımlar vardır."
+   "tr": "Tür",
+   "hazir": "Type"
   },
   {
    "id": 163,
    "tur": "html",
-   "tr": "Tür"
+   "tr": "Neyi okur",
+   "hazir": "What it reads"
   },
   {
    "id": 164,
    "tur": "html",
-   "tr": "Neyi okur"
+   "tr": "Detay",
+   "hazir": "Learn more"
   },
   {
    "id": 165,
    "tur": "html",
-   "tr": "Detay"
+   "tr": "Natal",
+   "hazir": "Natal"
   },
   {
    "id": 166,
    "tur": "html",
-   "tr": "Natal"
+   "tr": "Doğum haritan; karakterin ve potansiyelin",
+   "hazir": "Your birth chart; your character and potential"
   },
   {
    "id": 167,
    "tur": "html",
-   "tr": "Doğum haritan; karakterin ve potansiyelin"
+   "tr": "<a href=\"/dogum-haritasi-nedir.html\">Doğum haritası</a>",
+   "hazir": "<a href=\"/dogum-haritasi-nedir.html\">Birth chart</a>"
   },
   {
    "id": 168,
    "tur": "html",
-   "tr": "<a href=\"/dogum-haritasi-nedir.html\">Doğum haritası</a>"
+   "tr": "Transit",
+   "hazir": "Transits"
   },
   {
    "id": 169,
    "tur": "html",
-   "tr": "Transit"
+   "tr": "Güncel gökyüzünün haritanı nasıl etkilediği",
+   "hazir": "How the current sky affects your chart"
   },
   {
    "id": 170,
    "tur": "html",
-   "tr": "Güncel gökyüzünün haritanı nasıl etkilediği"
+   "tr": "<a href=\"/retrograd-nedir.html\">Retrograd</a>",
+   "hazir": "<a href=\"/retrograd-nedir.html\">Retrograde</a>"
   },
   {
    "id": 171,
    "tur": "html",
-   "tr": "<a href=\"/retrograd-nedir.html\">Retrograd</a>"
+   "tr": "Sinastri",
+   "hazir": "Synastry"
   },
   {
    "id": 172,
    "tur": "html",
-   "tr": "Sinastri"
+   "tr": "İki haritanın ilişki uyumu",
+   "hazir": "The relationship compatibility of two charts"
   },
   {
    "id": 173,
    "tur": "html",
-   "tr": "İki haritanın ilişki uyumu"
+   "tr": "<a href=\"/sinastri-nedir.html\">Sinastri</a>",
+   "hazir": "<a href=\"/sinastri-nedir.html\">Synastry</a>"
   },
   {
    "id": 174,
    "tur": "html",
-   "tr": "<a href=\"/sinastri-nedir.html\">Sinastri</a>"
+   "tr": "Solar / Lunar Return",
+   "hazir": "Solar / Lunar Return"
   },
   {
    "id": 175,
    "tur": "html",
-   "tr": "Solar / Lunar Return"
+   "tr": "Yeni yaşın ve ayın teması",
+   "hazir": "The theme of your new year and new month"
   },
   {
    "id": 176,
    "tur": "html",
-   "tr": "Yeni yaşın ve ayın teması"
+   "tr": "<a href=\"/#cards\">Return raporları</a>",
+   "hazir": "<a href=\"/#cards\">Return reports</a>"
   },
   {
    "id": 177,
    "tur": "html",
-   "tr": "<a href=\"/#cards\">Return raporları</a>"
+   "tr": "Horary",
+   "hazir": "Horary"
   },
   {
    "id": 178,
    "tur": "html",
-   "tr": "Horary"
+   "tr": "Tek bir soruya, sorulduğu anın gökyüzüyle yanıt",
+   "hazir": "An answer to a single question, from the sky at the moment it’s asked"
   },
   {
    "id": 179,
    "tur": "html",
-   "tr": "Tek bir soruya, sorulduğu anın gökyüzüyle yanıt"
+   "tr": "<a href=\"/#cards\">Soru astrolojisi</a>",
+   "hazir": "<a href=\"/#cards\">Horary astrology</a>"
   },
   {
    "id": 180,
    "tur": "html",
-   "tr": "<a href=\"/#cards\">Soru astrolojisi</a>"
+   "tr": "Geleneksel / Helenistik",
+   "hazir": "Traditional / Hellenistic"
   },
   {
    "id": 181,
    "tur": "html",
-   "tr": "Geleneksel / Helenistik"
+   "tr": "Antik teknikler: asaletler, dönemler",
+   "hazir": "Ancient techniques: dignities, time periods"
   },
   {
    "id": 182,
    "tur": "html",
-   "tr": "Antik teknikler: asaletler, dönemler"
+   "tr": "<a href=\"/osmanli-astrolojisi-nedir.html\">Osmanlı astrolojisi</a>",
+   "hazir": "<a href=\"/osmanli-astrolojisi-nedir.html\">Ottoman astrology</a>"
   },
   {
    "id": 183,
    "tur": "html",
-   "tr": "<a href=\"/osmanli-astrolojisi-nedir.html\">Osmanlı astrolojisi</a>"
+   "tr": "Astrokartografi",
+   "hazir": "Astrocartography"
   },
   {
    "id": 184,
    "tur": "html",
-   "tr": "Astrokartografi"
+   "tr": "Haritanın yeryüzü coğrafyasına izdüşümü",
+   "hazir": "Your chart projected onto the map of the world"
   },
   {
    "id": 185,
    "tur": "html",
-   "tr": "Haritanın yeryüzü coğrafyasına izdüşümü"
+   "tr": "<a href=\"/astrokartografi-nedir.html\">Astrokartografi</a>",
+   "hazir": "<a href=\"/astrokartografi-nedir.html\">Astrocartography</a>"
   },
   {
    "id": 186,
    "tur": "html",
-   "tr": "<a href=\"/astrokartografi-nedir.html\">Astrokartografi</a>"
+   "tr": "Bunların yanında <strong>numeroloji</strong> — doğum tarihinden ve isimden türeyen sayılarla çalışan komşu bir sembolik sistemdir; astrolojiyle sık sık birlikte kullanılır. Merak edersen <a href=\"/yasam-yolu-sayisi-nedir.html\">yaşam yolu sayısı</a> ile başlayabilirsin.",
+   "hazir": "Alongside these is <strong>numerology</strong>, a neighboring symbolic system that works with numbers derived from your birth date and name; it’s often used together with astrology. If you’re curious, start with your <a href=\"/yasam-yolu-sayisi-nedir.html\">Life Path Number</a>."
   },
   {
    "id": 187,
    "tur": "html",
-   "tr": "Bunların yanında <strong>numeroloji</strong> — doğum tarihinden ve isimden türeyen sayılarla çalışan komşu bir sembolik sistemdir; astrolojiyle sık sık birlikte kullanılır. Merak edersen <a href=\"/yasam-yolu-sayisi-nedir.html\">yaşam yolu sayısı</a> ile başlayabilirsin."
+   "tr": "Astrolojinin Kısa Tarihi",
+   "hazir": "A Short History of Astrology"
   },
   {
    "id": 188,
    "tur": "html",
-   "tr": "Astrolojinin Kısa Tarihi"
+   "tr": "Kısa cevap",
+   "hazir": "Short answer"
   },
   {
    "id": 189,
    "tur": "html",
-   "tr": "Kısa cevap"
+   "tr": "Astroloji, yaklaşık 4.000 yıl önce Mezopotamya'da (Babil) doğdu, Helenistik dönemde bugünkü doğum haritası sistemine kavuştu, Ortaçağ'da İslam dünyası ve Avrupa'da gelişti, modern çağda ise psikolojik bir dile evrildi.",
+   "hazir": "Astrology was born about 4,000 years ago in Mesopotamia (Babylon), took on today’s birth chart system in the Hellenistic period, developed in the Islamic world and Europe in the Middle Ages, and in the modern era evolved into a psychological language."
   },
   {
    "id": 190,
    "tur": "html",
-   "tr": "Astroloji, yaklaşık 4.000 yıl önce Mezopotamya'da (Babil) doğdu, Helenistik dönemde bugünkü doğum haritası sistemine kavuştu, Ortaçağ'da İslam dünyası ve Avrupa'da gelişti, modern çağda ise psikolojik bir dile evrildi."
+   "tr": "MÖ ~2000 · Babil",
+   "hazir": "c. 2000 BCE · Babylon"
   },
   {
    "id": 191,
    "tur": "html",
-   "tr": "MÖ ~2000 · Babil"
+   "tr": "İlk gök gözlemleri ve alâmetler; gezegen hareketleri kayıt altına alınır.",
+   "hazir": "The first sky observations and omens; planetary movements are recorded."
   },
   {
    "id": 192,
    "tur": "html",
-   "tr": "İlk gök gözlemleri ve alâmetler; gezegen hareketleri kayıt altına alınır."
+   "tr": "MÖ ~5. yy · Zodyak",
+   "hazir": "c. 5th century BCE · The zodiac"
   },
   {
    "id": 193,
    "tur": "html",
-   "tr": "MÖ ~5. yy · Zodyak"
+   "tr": "12 burçlu zodyak kuşağı sistemleşir.",
+   "hazir": "The 12-sign zodiac belt becomes a system."
   },
   {
    "id": 194,
    "tur": "html",
-   "tr": "12 burçlu zodyak kuşağı sistemleşir."
+   "tr": "MÖ ~2. yy · Helenistik",
+   "hazir": "c. 2nd century BCE · Hellenistic"
   },
   {
    "id": 195,
    "tur": "html",
-   "tr": "MÖ ~2. yy · Helenistik"
+   "tr": "Yunan dünyasında evler, açılar ve kişisel doğum haritası doğar — bugünkü astrolojinin temeli.",
+   "hazir": "Houses, aspects and the personal birth chart are born in the Greek world, the foundation of today’s astrology."
   },
   {
    "id": 196,
    "tur": "html",
-   "tr": "Yunan dünyasında evler, açılar ve kişisel doğum haritası doğar — bugünkü astrolojinin temeli."
+   "tr": "~8–13. yy · İslam Altın Çağı",
+   "hazir": "c. 8th–13th century · Islamic Golden Age"
   },
   {
    "id": 197,
    "tur": "html",
-   "tr": "~8–13. yy · İslam Altın Çağı"
+   "tr": "Bîrûnî, Ebu Ma'şer gibi âlimler teknikleri geliştirir; bilgi Avrupa'ya aktarılır.",
+   "hazir": "Scholars such as al-Biruni and Abu Ma’shar refine the techniques; the knowledge passes on to Europe."
   },
   {
    "id": 198,
    "tur": "html",
-   "tr": "Bîrûnî, Ebu Ma'şer gibi âlimler teknikleri geliştirir; bilgi Avrupa'ya aktarılır."
+   "tr": "~15–17. yy · Rönesans",
+   "hazir": "c. 15th–17th century · Renaissance"
   },
   {
    "id": 199,
    "tur": "html",
-   "tr": "~15–17. yy · Rönesans"
+   "tr": "Saray astrolojisi zirvede; astronomiyle birlikte anılır.",
+   "hazir": "Court astrology is at its peak and mentioned in the same breath as astronomy."
   },
   {
    "id": 200,
    "tur": "html",
-   "tr": "Saray astrolojisi zirvede; astronomiyle birlikte anılır."
+   "tr": "20. yy · Psikolojik astroloji",
+   "hazir": "20th century · Psychological astrology"
   },
   {
    "id": 201,
    "tur": "html",
-   "tr": "20. yy · Psikolojik astroloji"
+   "tr": "Jung'un arketip fikriyle astroloji, kehanetten çok öz-farkındalık diline döner.",
+   "hazir": "With Jung’s idea of archetypes, astrology turns from a language of prediction into a language of self-awareness."
   },
   {
    "id": 202,
    "tur": "html",
-   "tr": "Jung'un arketip fikriyle astroloji, kehanetten çok öz-farkındalık diline döner."
+   "tr": "Osmanlı'daki müneccimlik geleneğini merak edersen <a href=\"/osmanli-astrolojisi-nedir.html\">Osmanlı astrolojisi</a> yazımız bu tarihin bize en yakın halkasını anlatıyor.",
+   "hazir": "If you’re curious about the Ottoman tradition of court astrologers, our article on <a href=\"/osmanli-astrolojisi-nedir.html\">Ottoman astrology</a> covers the chapter of this history closest to Turkey."
   },
   {
    "id": 203,
    "tur": "html",
-   "tr": "Osmanlı'daki müneccimlik geleneğini merak edersen <a href=\"/osmanli-astrolojisi-nedir.html\">Osmanlı astrolojisi</a> yazımız bu tarihin bize en yakın halkasını anlatıyor."
+   "tr": "Astroloji Bilimsel mi?",
+   "hazir": "Is Astrology a Science?"
   },
   {
    "id": 204,
    "tur": "html",
-   "tr": "Astroloji Bilimsel mi?"
+   "tr": "Kısa cevap",
+   "hazir": "Short answer"
   },
   {
    "id": 205,
    "tur": "html",
-   "tr": "Kısa cevap"
+   "tr": "Astrolojinin iki yüzü vardır: hesap tarafı doğrudan astronomidir, yorum tarafı ise binlerce yıllık sembolik bir dildir. Astro Yuvam astrolojiyi kendini tanımak için bir ayna, bir öz-tanıma dili olarak sunar.",
+   "hazir": "Astrology has two sides: the calculation side is pure astronomy, and the interpretation side is a symbolic language thousands of years old. Astro Yuvam presents astrology as a mirror for knowing yourself, a language of self-understanding."
   },
   {
    "id": 206,
    "tur": "html",
-   "tr": "Astrolojinin iki yüzü vardır: hesap tarafı doğrudan astronomidir, yorum tarafı ise binlerce yıllık sembolik bir dildir. Astro Yuvam astrolojiyi kendini tanımak için bir ayna, bir öz-tanıma dili olarak sunar."
+   "tr": "Astroloji ile astronomi tarihin büyük bölümünde aynı disiplinin iki parçasıydı. Ptolemaios hem astronomi klasiği <em>Almagest</em>'i hem astroloji klasiği <em>Tetrabiblos</em>'u yazdı; Kepler, Tycho Brahe ve Galileo doğum haritaları çıkardı; Osmanlı'da müneccimbaşılar hem gökyüzünü gözlemler hem takvim ve eşref saat hesaplardı. Bugün de bir doğum haritası, gezegenlerin gerçek konumlarıyla, astronomik hassasiyette hesaplanır. Bu hesabı anlamlı kılan ise binlerce yıldır gözlemle biriken zengin bir <strong>sembolik dildir</strong>: sana eğilimlerini, güçlü yanlarını ve hayatındaki dönemlerin temalarını gösterir. Bu konuyu tüm yönleriyle ele aldığımız <a href=\"/astroloji-bilimsel-mi.html\">Astroloji bilimsel mi?</a> yazısında derinleştiriyoruz.",
+   "hazir": "For most of history, astrology and astronomy were two parts of the same discipline. Ptolemy wrote both the astronomy classic <em>Almagest</em> and the astrology classic <em>Tetrabiblos</em>; Kepler, Tycho Brahe and Galileo cast birth charts; and in the Ottoman Empire, the chief court astrologers both observed the sky and calculated calendars and auspicious hours. Today, too, a birth chart is calculated from the planets’ real positions with astronomical precision. What gives this calculation meaning is a rich <strong>symbolic language</strong> built up through thousands of years of observation: it shows you your tendencies, your strengths and the themes of the periods in your life. We go deeper into every side of this topic in our article <a href=\"/astroloji-bilimsel-mi.html\">Is astrology a science?</a>"
   },
   {
    "id": 207,
    "tur": "html",
-   "tr": "Astroloji ile astronomi tarihin büyük bölümünde aynı disiplinin iki parçasıydı. Ptolemaios hem astronomi klasiği <em>Almagest</em>'i hem astroloji klasiği <em>Tetrabiblos</em>'u yazdı; Kepler, Tycho Brahe ve Galileo doğum haritaları çıkardı; Osmanlı'da müneccimbaşılar hem gökyüzünü gözlemler hem takvim ve eşref saat hesaplardı. Bugün de bir doğum haritası, gezegenlerin gerçek konumlarıyla, astronomik hassasiyette hesaplanır. Bu hesabı anlamlı kılan ise binlerce yıldır gözlemle biriken zengin bir <strong>sembolik dildir</strong>: sana eğilimlerini, güçlü yanlarını ve hayatındaki dönemlerin temalarını gösterir. Bu konuyu tüm yönleriyle ele aldığımız <a href=\"/astroloji-bilimsel-mi.html\">Astroloji bilimsel mi?</a> yazısında derinleştiriyoruz."
+   "tr": "Astrolojiye Nasıl Başlanır?",
+   "hazir": "How to Get Started with Astrology"
   },
   {
    "id": 208,
    "tur": "html",
-   "tr": "Astrolojiye Nasıl Başlanır?"
+   "tr": "Kısa cevap",
+   "hazir": "Short answer"
   },
   {
    "id": 209,
    "tur": "html",
-   "tr": "Kısa cevap"
+   "tr": "En sağlam başlangıç üç adımdır: (1) doğum haritanı çıkar, (2) Güneş–Ay–yükselen üçlünü öğren, (3) gezegenlerin burç ve evlerine, sonra açılara bak. Bütünü zamanla oturur.",
+   "hazir": "The most solid start takes three steps: (1) cast your birth chart, (2) learn your Sun, Moon and rising sign, (3) look at the planets’ signs and houses, then the aspects. The whole picture comes together over time."
   },
   {
    "id": 210,
    "tur": "html",
-   "tr": "En sağlam başlangıç üç adımdır: (1) doğum haritanı çıkar, (2) Güneş–Ay–yükselen üçlünü öğren, (3) gezegenlerin burç ve evlerine, sonra açılara bak. Bütünü zamanla oturur."
+   "tr": "<strong>Haritanı çıkar.</strong> Doğum tarihi, saati ve yerinle <a href=\"/dogum-haritasi-hesaplama.html\">ücretsiz doğum haritası aracını</a> kullan. Saatini bilmiyorsan yine başla; sadece yükselen ve evler \"sınırlı\" kalır.",
+   "hazir": "<strong>Cast your chart.</strong> Use our <a href=\"/dogum-haritasi-hesaplama.html\">free birth chart tool</a> with your birth date, time and place. If you don’t know your time, start anyway; only your rising sign and houses will be “limited.”"
   },
   {
    "id": 211,
    "tur": "html",
-   "tr": "<strong>Haritanı çıkar.</strong> Doğum tarihi, saati ve yerinle <a href=\"/dogum-haritasi-hesaplama.html\">ücretsiz doğum haritası aracını</a> kullan. Saatini bilmiyorsan yine başla; sadece yükselen ve evler \"sınırlı\" kalır."
+   "tr": "<strong>Üçlünü tanı.</strong> Güneş burcun özünü, Ay burcun duygusal ihtiyaçlarını, yükselenin dışa yansıyan tavrını anlatır. <a href=\"/gunes-ay-yukselen.html\">Bu üçlü rehberiyle</a> başla.",
+   "hazir": "<strong>Get to know your big three.</strong> Your Sun sign describes your core, your Moon sign your emotional needs and your rising sign the way you come across. Start with <a href=\"/gunes-ay-yukselen.html\">this guide to the big three</a>."
   },
   {
    "id": 212,
    "tur": "html",
-   "tr": "<strong>Üçlünü tanı.</strong> Güneş burcun özünü, Ay burcun duygusal ihtiyaçlarını, yükselenin dışa yansıyan tavrını anlatır. <a href=\"/gunes-ay-yukselen.html\">Bu üçlü rehberiyle</a> başla."
+   "tr": "<strong>Katmanları ekle.</strong> Sırasıyla gezegenlerin burçları → evleri → açıları. Harita bir cümle değil, birbirini tamamlayan bir metindir; acele etme.",
+   "hazir": "<strong>Add the layers.</strong> In order: the planets’ signs → houses → aspects. A chart isn’t a single sentence but a text whose parts complete each other; don’t rush."
   },
   {
    "id": 213,
    "tur": "html",
-   "tr": "<strong>Katmanları ekle.</strong> Sırasıyla gezegenlerin burçları → evleri → açıları. Harita bir cümle değil, birbirini tamamlayan bir metindir; acele etme."
+   "tr": "<strong>Bağlam kur.</strong> Tek bir yerleşimi tüm haritadan koparıp \"kötü/iyi\" diye etiketleme. Astroloji hep bütünle konuşur.",
+   "hazir": "<strong>Keep the context.</strong> Don’t pull one placement out of the whole chart and label it “bad” or “good.” Astrology always speaks through the whole."
   },
   {
    "id": 214,
    "tur": "html",
-   "tr": "<strong>Bağlam kur.</strong> Tek bir yerleşimi tüm haritadan koparıp \"kötü/iyi\" diye etiketleme. Astroloji hep bütünle konuşur."
+   "tr": "Astroloji, gökyüzünü bir emir değil, bir ayna olarak okuyan çok katmanlı bir dildir. Bu dili öğrenmenin en kişisel yolu, kendi haritandan başlamaktır — çünkü asıl merak edilen soru hep aynıdır: \"Peki bütün bunlar <em>benim</em> için ne söylüyor?\"",
+   "hazir": "Astrology is a many-layered language that reads the sky as a mirror, not a command. The most personal way to learn it is to start with your own chart, because the question everyone really wants answered is always the same: “So what does all of this say about <em>me</em>?”"
   },
   {
    "id": 215,
    "tur": "html",
-   "tr": "Astroloji, gökyüzünü bir emir değil, bir ayna olarak okuyan çok katmanlı bir dildir. Bu dili öğrenmenin en kişisel yolu, kendi haritandan başlamaktır — çünkü asıl merak edilen soru hep aynıdır: \"Peki bütün bunlar <em>benim</em> için ne söylüyor?\""
+   "tr": "Kendi gökyüzünü okumak ister misin?",
+   "hazir": "Want to read your own sky?"
   },
   {
    "id": 216,
    "tur": "html",
-   "tr": "Kendi gökyüzünü okumak ister misin?"
+   "tr": "Ücretsiz doğum haritanı çıkar →",
+   "hazir": "Get your free birth chart →"
   },
   {
    "id": 217,
    "tur": "html",
-   "tr": "Ücretsiz doğum haritanı çıkar →"
+   "tr": "Sık Sorulan Sorular",
+   "hazir": "Frequently Asked Questions"
   },
   {
    "id": 218,
    "tur": "html",
-   "tr": "Sık Sorulan Sorular"
+   "tr": "Güneş burcumu bilmek yeterli mi?",
+   "hazir": "Is knowing my Sun sign enough?"
   },
   {
    "id": 219,
    "tur": "html",
-   "tr": "Güneş burcumu bilmek yeterli mi?"
+   "tr": "Hayır. Güneş burcu haritanın yalnızca bir parçasıdır. Gerçek bir okuma için en az Güneş, Ay ve yükselen burcun; ideal olarak da tüm gezegenlerin burç, ev ve açı yerleşimlerinin birlikte değerlendirilmesi gerekir. İki kişinin Güneş burcu aynı olsa bile haritalarının geri kalanı bambaşka olabilir.",
+   "hazir": "No. Your Sun sign is only one part of your chart. A real reading needs at least your Sun, Moon and rising sign, and ideally the sign, house and aspect placements of every planet, read together. Even if two people share a Sun sign, the rest of their charts can be completely different."
   },
   {
    "id": 220,
    "tur": "html",
-   "tr": "Hayır. Güneş burcu haritanın yalnızca bir parçasıdır. Gerçek bir okuma için en az Güneş, Ay ve yükselen burcun; ideal olarak da tüm gezegenlerin burç, ev ve açı yerleşimlerinin birlikte değerlendirilmesi gerekir. İki kişinin Güneş burcu aynı olsa bile haritalarının geri kalanı bambaşka olabilir."
+   "tr": "Astroloji kaderi mi belirler?",
+   "hazir": "Does astrology determine fate?"
   },
   {
    "id": 221,
    "tur": "html",
-   "tr": "Astroloji kaderi mi belirler?"
+   "tr": "Hayır. Astroloji kader belirlemez; eğilimleri, güçlü yanları ve zorlanma alanlarını gösterir. Harita bir pusuladır — yönü gösterir, ama yolu yürüyen ve seçimleri yapan sensin.",
+   "hazir": "No. Astrology doesn’t decide your fate; it shows tendencies, strengths and areas of challenge. Your chart is a compass. It shows the direction, but you’re the one who walks the path and makes the choices."
   },
   {
    "id": 222,
    "tur": "html",
-   "tr": "Hayır. Astroloji kader belirlemez; eğilimleri, güçlü yanları ve zorlanma alanlarını gösterir. Harita bir pusuladır — yönü gösterir, ama yolu yürüyen ve seçimleri yapan sensin."
+   "tr": "Doğum saatimi bilmiyorum, yine de işe yarar mı?",
+   "hazir": "I don’t know my birth time. Is it still useful?"
   },
   {
    "id": 223,
    "tur": "html",
-   "tr": "Doğum saatimi bilmiyorum, yine de işe yarar mı?"
+   "tr": "Evet. Saat olmadan da Güneş, çoğu gezegenin burcu ve gezegenler arası açılar yorumlanabilir. Yalnızca yükselen burç ve ev yerleşimleri saate bağlı olduğu için netliğini kaybeder. Mümkünse nüfus kaydından saatini öğrenmen haritanı çok daha isabetli kılar.",
+   "hazir": "Yes. Even without a time, your Sun, the signs of most planets and the aspects between planets can be interpreted. Only your rising sign and house placements lose their precision, since they depend on the time. If you can, finding your time from your birth certificate or official records will make your chart far more accurate."
   },
   {
    "id": 224,
    "tur": "html",
-   "tr": "Evet. Saat olmadan da Güneş, çoğu gezegenin burcu ve gezegenler arası açılar yorumlanabilir. Yalnızca yükselen burç ve ev yerleşimleri saate bağlı olduğu için netliğini kaybeder. Mümkünse nüfus kaydından saatini öğrenmen haritanı çok daha isabetli kılar."
+   "tr": "Astroloji ile astronomi aynı şey mi?",
+   "hazir": "Are astrology and astronomy the same thing?"
   },
   {
    "id": 225,
    "tur": "html",
-   "tr": "Astroloji ile astronomi aynı şey mi?"
+   "tr": "Hayır. Astronomi gök cisimlerinin fiziksel doğasını inceleyen bir bilimdir; astroloji ise aynı gök cisimlerinin sembolik anlamıyla ilgilenen yorumsal bir gelenektir. Antik çağda iç içeydiler, bugün ayrı alanlardır.",
+   "hazir": "No. Astronomy is a science that studies the physical nature of celestial bodies; astrology is an interpretive tradition concerned with the symbolic meaning of those same bodies. They were intertwined in ancient times; today they are separate fields."
   },
   {
    "id": 226,
    "tur": "html",
-   "tr": "Hayır. Astronomi gök cisimlerinin fiziksel doğasını inceleyen bir bilimdir; astroloji ise aynı gök cisimlerinin sembolik anlamıyla ilgilenen yorumsal bir gelenektir. Antik çağda iç içeydiler, bugün ayrı alanlardır."
+   "tr": "Numeroloji astrolojinin parçası mı?",
+   "hazir": "Is numerology part of astrology?"
   },
   {
    "id": 227,
    "tur": "html",
-   "tr": "Numeroloji astrolojinin parçası mı?"
+   "tr": "Hayır, ayrı bir sistemdir; ama komşudur. Numeroloji doğum tarihinden ve isimden türeyen sayılarla çalışır ve astrolojiyle birlikte sık kullanılır. <a href=\"/yasam-yolu-sayisi-nedir.html\">Yaşam yolu sayısı</a> güzel bir başlangıç noktasıdır.",
+   "hazir": "No, it’s a separate system, but a close neighbor. Numerology works with numbers derived from your birth date and name and is often used alongside astrology. Your <a href=\"/yasam-yolu-sayisi-nedir.html\">Life Path Number</a> is a great place to start."
   },
   {
    "id": 228,
-   "tur": "html",
-   "tr": "Hayır, ayrı bir sistemdir; ama komşudur. Numeroloji doğum tarihinden ve isimden türeyen sayılarla çalışır ve astrolojiyle birlikte sık kullanılır. <a href=\"/yasam-yolu-sayisi-nedir.html\">Yaşam yolu sayısı</a> güzel bir başlangıç noktasıdır."
-  },
-  {
-   "id": 229,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 230,
+   "id": 229,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 231,
+   "id": 230,
    "tur": "html",
    "tr": "Kendi haritanın tamamını okumak ister misin?",
    "hazir": "Want a reading of your whole chart?"
   },
   {
-   "id": 232,
+   "id": 231,
    "tur": "html",
    "tr": "<b>Doğum Haritası Analizi (Haritanı Tanı)</b><span>Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.</span><em>20+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Birth Chart Report</b><span>Sun, Moon and rising sign, a reading of each of the 12 houses, love, career, money, life purpose and dated forecasts for the next 12 months.</span><em>20+ page PDF · {{PRICE:natal}}</em>"
   },
   {
-   "id": 233,
+   "id": 232,
    "tur": "html",
-   "tr": "<b>Vedik Doğum Haritası (Jyotiṣa)</b><span>Lagna, nakşatra, Rasi ve Navamşa, yogalar, Mangal doşa, Sade Sati ve gerçek tarihli daşa dönemleri.</span><em>12+ sayfa PDF · ₺350</em>"
+   "tr": "<b>Vedik Doğum Haritası (Jyotiṣa)</b><span>Lagna, nakşatra, Rasi ve Navamşa, yogalar, Mangal doşa, Sade Sati ve gerçek tarihli daşa dönemleri.</span><em>12+ sayfa PDF · ₺350</em>",
+   "hazir": "<b>Vedic Birth Chart (Jyotiṣa)</b><span>Lagna, nakshatras, Rasi and Navamsa, yogas, Mangal dosha, Sade Sati and dasha periods with real dates.</span><em>12+ page PDF · {{PRICE:vedik}}</em>"
   },
   {
-   "id": 234,
+   "id": 233,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 234,
+   "tur": "html",
+   "tr": "İlgili İçerikler",
+   "hazir": "Related Reading"
+  },
+  {
    "id": 235,
    "tur": "html",
-   "tr": "İlgili İçerikler"
+   "tr": "\n      <a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir?</a>\n      <a href=\"/yukselen-burc-nedir.html\">Yükselen burç nedir?</a>\n      <a href=\"/astrolojide-evler.html\">Astrolojide evler</a>\n      <a href=\"/acilar-aspektler.html\">Açılar (aspektler)</a>\n      <a href=\"/burclar.html\">12 burç profili</a>\n      <a href=\"/astroloji-bilimsel-mi.html\">Astroloji bilimsel mi?</a>\n    <!--AYBAG:ilgili--><a href=\"/dogum-haritasi-analizi.html\">Doğum Haritası Analizi (Haritanı Tanı)</a><a href=\"/vedik-harita-analizi.html\">Vedik Doğum Haritası (Jyotiṣa)</a><!--/AYBAG:ilgili-->",
+   "hazir": "\n      <a href=\"/dogum-haritasi-nedir.html\">What is a birth chart?</a>\n      <a href=\"/yukselen-burc-nedir.html\">What is a rising sign?</a>\n      <a href=\"/astrolojide-evler.html\">Houses in astrology</a>\n      <a href=\"/acilar-aspektler.html\">Aspects</a>\n      <a href=\"/burclar.html\">12 zodiac sign profiles</a>\n      <a href=\"/astroloji-bilimsel-mi.html\">Is astrology a science?</a>\n    <!--AYBAG:ilgili--><a href=\"/dogum-haritasi-analizi.html\">Birth Chart Report</a><a href=\"/vedik-harita-analizi.html\">Vedic Birth Chart (Jyotiṣa)</a><!--/AYBAG:ilgili-->"
   },
   {
    "id": 236,
    "tur": "html",
-   "tr": "\n      <a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir?</a>\n      <a href=\"/yukselen-burc-nedir.html\">Yükselen burç nedir?</a>\n      <a href=\"/astrolojide-evler.html\">Astrolojide evler</a>\n      <a href=\"/acilar-aspektler.html\">Açılar (aspektler)</a>\n      <a href=\"/burclar.html\">12 burç profili</a>\n      <a href=\"/astroloji-bilimsel-mi.html\">Astroloji bilimsel mi?</a>\n    <!--AYBAG:ilgili--><a href=\"/dogum-haritasi-analizi.html\">Doğum Haritası Analizi (Haritanı Tanı)</a><a href=\"/vedik-harita-analizi.html\">Vedik Doğum Haritası (Jyotiṣa)</a><!--/AYBAG:ilgili-->"
+   "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz, tıbbi, hukuki veya finansal tavsiye yerine geçmez. Astroloji bir öz-tanıma dilidir. Kararlar her zaman senindir.",
+   "hazir": "Astro Yuvam content is meant for self-awareness and guidance. It is not a definitive prediction and is not a substitute for medical, legal or financial advice. Astrology is a language of self-understanding. The decisions are always yours."
   },
   {
    "id": 237,
    "tur": "html",
-   "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz, tıbbi, hukuki veya finansal tavsiye yerine geçmez. Astroloji bir öz-tanıma dilidir. Kararlar her zaman senindir."
+   "tr": "← Tüm yazılar: Yıldız Günlüğü",
+   "hazir": "← All articles: Star Journal"
   },
   {
    "id": 238,
-   "tur": "html",
-   "tr": "← Tüm yazılar: Yıldız Günlüğü"
-  },
-  {
-   "id": 239,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 240,
+   "id": 239,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 241,
+   "id": 240,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 242,
+   "id": 241,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

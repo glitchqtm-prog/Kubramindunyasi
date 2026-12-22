@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Kişiye Özel Doğum Haritası Analizi – 20+ Sayfa PDF Rapor | Astro Yuvam"
+   "tr": "Kişiye Özel Doğum Haritası Analizi – 20+ Sayfa PDF Rapor | Astro Yuvam",
+   "hazir": "Personalized Birth Chart Reading – 20+ Page PDF Report | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Doğduğun andaki gerçek gezegen konumlarıyla hazırlanan, 20+ sayfalık kişiye özel doğum haritası analizi. 9 bölüm, 12 evin tek tek yorumu, kariyer, ilişki ve önündeki 12 aya dair tarihli öngörüler. Gün içinde e-postanda PDF olarak.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "A 20+ page personalized birth chart reading built from the real planetary positions at your birth: 9 sections, all 12 houses, love, career and the year ahead."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Kişiye Özel Doğum Haritası Analizi – PDF Rapor | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Personalized Birth Chart Reading – PDF Report | Astro Yuvam"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Gerçek gökyüzü verisiyle hazırlanan 20+ sayfalık doğum haritası analizin. 9 bölüm, 12 evin tek tek yorumu, kariyer, ilişki ve önündeki 12 aya dair tarihli öngörüler.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Your 20+ page birth chart reading, built from real sky data: 9 sections, all 12 houses one by one, career, relationships and dated forecasts for the year ahead."
   },
   {
    "id": 9,
@@ -60,6 +65,11 @@
    "tr": [
     "Kişiye Özel Doğum Haritası Analizi Raporu",
     "Doğduğun andaki gerçek gezegen konumlarıyla (Placidus ev sistemi + Swiss Ephemeris) hazırlanan, 20+ sayfalık kişiye özel doğum haritası analizi. 9 bölüm, 51 alt başlık, 12 evin tek tek yorumu, kariyer, ilişki ve önündeki 12 aya dair tarihli öngörüler.",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Personalized Birth Chart Reading Report",
+    "A 20+ page personalized birth chart reading built from the real planetary positions at the moment you were born (Placidus house system + Swiss Ephemeris). 9 sections, 51 subsections, each of the 12 houses read one by one, career, relationships and dated forecasts for the 12 months ahead.",
     "Astro Yuvam"
    ]
   },
@@ -123,952 +133,1124 @@
   {
    "id": 19,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 20,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 20,
+   "tur": "html",
+   "tr": "Doğum Haritası Analizi · PDF Rapor",
+   "hazir": "Birth Chart Report · PDF"
+  },
+  {
    "id": 21,
    "tur": "html",
-   "tr": "Doğum Haritası Analizi · PDF Rapor"
+   "tr": "Doğum haritan <em>sana ne söylüyor?</em>",
+   "hazir": "What is your birth chart <em>telling you?</em>"
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "Doğum haritan <em>sana ne söylüyor?</em>"
+   "tr": "Doğduğun andaki <b style=\"color:var(--dh-ink)\">gerçek gezegen konumlarıyla</b> hazırlanan, kişiye özel doğum haritası analizin. Kim olduğunu, ilişkilerini, kariyerini ve önündeki dönemi; her konuyu kendi başlığı altında, açık ve derinlemesine anlatır.",
+   "hazir": "Your personalized birth chart reading, built from the <b style=\"color:var(--dh-ink)\">real planetary positions</b> at the moment you were born. It covers who you are, your relationships, your career and the period ahead, each topic under its own heading, clearly and in depth."
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "Doğduğun andaki <b style=\"color:var(--dh-ink)\">gerçek gezegen konumlarıyla</b> hazırlanan, kişiye özel doğum haritası analizin. Kim olduğunu, ilişkilerini, kariyerini ve önündeki dönemi; her konuyu kendi başlığı altında, açık ve derinlemesine anlatır."
+   "tr": "\n    <span><b>20+</b> sayfa</span>\n    <span><b>9</b> ana bölüm</span>\n    <span><b>51</b> alt başlık</span>\n    <span><b>12</b> evin tek tek analizi</span>\n    <span>E-postana <b>PDF</b></span>\n    <span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  ",
+   "hazir": "\n    <span><b>20+</b> pages</span>\n    <span><b>9</b> main sections</span>\n    <span><b>51</b> subsections</span>\n    <span>All <b>12</b> houses, one by one</span>\n    <span><b>PDF</b> to your inbox</span>\n    <span>📄 <b>3</b>-page sample version</span>\n  "
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "\n    <span><b>20+</b> sayfa</span>\n    <span><b>9</b> ana bölüm</span>\n    <span><b>51</b> alt başlık</span>\n    <span><b>12</b> evin tek tek analizi</span>\n    <span>E-postana <b>PDF</b></span>\n    <span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  "
+   "tr": "<b>₺400</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:matrix_uyum}}</b> · one-time payment"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "<b>₺400</b> · tek seferlik ödeme"
+   "tr": "✦ Raporumu Hazırlat",
+   "hazir": "✦ Get My Report"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "✦ Raporumu Hazırlat"
+   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin",
+   "hazir": "Delivered to your inbox when ready · a PDF that’s yours to keep"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin"
+   "tr": "Tamamen kişiye özel",
+   "hazir": "Fully personalized"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "Tamamen kişiye özel"
+   "tr": "Senin gerçek haritana göre baştan hazırlanır",
+   "hazir": "Built from scratch around your real chart"
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Senin gerçek haritana göre baştan hazırlanır"
+   "tr": "E-postana PDF",
+   "hazir": "PDF to your inbox"
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "E-postana PDF"
+   "tr": "Hazır olduğunda e-postana gönderilir",
+   "hazir": "Sent to your inbox as soon as it’s ready"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Hazır olduğunda e-postana gönderilir"
+   "tr": "Güvenli ödeme",
+   "hazir": "Secure checkout"
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Güvenli ödeme"
+   "tr": "SSL şifreli · kart bilgisi saklanmaz",
+   "hazir": "SSL encrypted · card details never stored"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "SSL şifreli · kart bilgisi saklanmaz"
+   "tr": "Ömür boyu erişim",
+   "hazir": "Lifetime access"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Ömür boyu erişim"
+   "tr": "PDF senin — istediğin zaman tekrar oku",
+   "hazir": "The PDF is yours — reread it any time"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "PDF senin — istediğin zaman tekrar oku"
+   "tr": "Tam olarak ne alıyorsun?",
+   "hazir": "What exactly do you get?"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "Tam olarak ne alıyorsun?"
+   "tr": "Belirsizlik yok. Raporun içindeki her bölümü ve her başlığı satın almadan önce burada görüyorsun. Hayatının her alanı — ilişkiden kariyere, ruhsal yolundan geleceğe — kendi başlığı altında derinlemesine ele alınıyor.",
+   "hazir": "No guesswork. You can see every section and every heading in the report here, before you buy. Every area of your life, from relationships to career, from your spiritual path to your future, is covered in depth under its own heading."
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Belirsizlik yok. Raporun içindeki her bölümü ve her başlığı satın almadan önce burada görüyorsun. Hayatının her alanı — ilişkiden kariyere, ruhsal yolundan geleceğe — kendi başlığı altında derinlemesine ele alınıyor."
+   "tr": "sayfa",
+   "hazir": "pages"
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "sayfa"
+   "tr": "ana bölüm",
+   "hazir": "main sections"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "ana bölüm"
+   "tr": "alt başlık",
+   "hazir": "subsections"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "alt başlık"
+   "tr": "evin analizi",
+   "hazir": "houses analyzed"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "evin analizi"
+   "tr": "I",
+   "hazir": "I"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "I"
+   "tr": "Sana Dair — Güneş, Ay, Yükselen",
+   "hazir": "About You — Sun, Moon, Rising Sign"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "Sana Dair — Güneş, Ay, Yükselen"
+   "tr": "Kim olduğunu üç katmanda ortaya çıkaran temel göstergeler: yüzeyde göründüğün, içinde hissettiğin ve özünde olduğun.",
+   "hazir": "The core indicators that reveal who you are on three levels: how you come across, what you feel inside and who you are at heart."
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "Kim olduğunu üç katmanda ortaya çıkaran temel göstergeler: yüzeyde göründüğün, içinde hissettiğin ve özünde olduğun."
+   "tr": "Güneş burcun ve gerçek kimliğin",
+   "hazir": "Your Sun sign and your true identity"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Güneş burcun ve gerçek kimliğin"
+   "tr": "Ay burcun ve duygusal ihtiyaçların",
+   "hazir": "Your Moon sign and your emotional needs"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "Ay burcun ve duygusal ihtiyaçların"
+   "tr": "Yükselen burcun ve dışa yansıttığın imaj",
+   "hazir": "Your rising sign and the image you project"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Yükselen burcun ve dışa yansıttığın imaj"
+   "tr": "Güneş–Ay–Yükselen kombinasyonun nasıl çalışıyor",
+   "hazir": "How your Sun–Moon–Rising combination works"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Güneş–Ay–Yükselen kombinasyonun nasıl çalışıyor"
+   "tr": "İçsel çelişkilerin nereden geliyor",
+   "hazir": "Where your inner contradictions come from"
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "İçsel çelişkilerin nereden geliyor"
+   "tr": "Element dengen ve mizacın",
+   "hazir": "Your element balance and temperament"
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Element dengen ve mizacın"
+   "tr": "Aralarındaki uyum ve gerilim noktaları",
+   "hazir": "Where they harmonize and where they clash"
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "Aralarındaki uyum ve gerilim noktaları"
+   "tr": "Nitelik dengen ve kişilik yapın",
+   "hazir": "Your modality balance and personality structure"
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "Nitelik dengen ve kişilik yapın"
+   "tr": "II",
+   "hazir": "II"
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "II"
+   "tr": "Aşk, İlişkiler ve Partner Potansiyeli",
+   "hazir": "Love, Relationships and Partner Potential"
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "Aşk, İlişkiler ve Partner Potansiyeli"
+   "tr": "İlişkilerine dair yıllardır sorduğun soruların cevabı tek bölümde — kendi kalıpların ve neye ihtiyaç duyduğun.",
+   "hazir": "Answers to the questions you’ve been asking about your relationships for years, in one section: your own patterns and what you need."
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "İlişkilerine dair yıllardır sorduğun soruların cevabı tek bölümde — kendi kalıpların ve neye ihtiyaç duyduğun."
+   "tr": "Aşk dilin: nasıl sevip nasıl sevilmek istiyorsun",
+   "hazir": "Your love language: how you love and how you want to be loved"
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "Aşk dilin: nasıl sevip nasıl sevilmek istiyorsun"
+   "tr": "İdeal partner profili (kişilik, enerji, değerler)",
+   "hazir": "Your ideal partner profile (personality, energy, values)"
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "İdeal partner profili (kişilik, enerji, değerler)"
+   "tr": "Karşına çıkabilecek ilişki problem örüntüleri",
+   "hazir": "Relationship problem patterns you may run into"
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "Karşına çıkabilecek ilişki problem örüntüleri"
+   "tr": "Hangi konularda taviz veriyorsun, vermemelisin",
+   "hazir": "Where you compromise, and where you shouldn’t"
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "Hangi konularda taviz veriyorsun, vermemelisin"
+   "tr": "Partnerinin mesleği neler olabilir",
+   "hazir": "What your partner’s profession might be"
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "Partnerinin mesleği neler olabilir"
+   "tr": "Uzun ilişki / evlilik potansiyelini gösteren işaretler",
+   "hazir": "Signs of long-term relationship or marriage potential"
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "Uzun ilişki / evlilik potansiyelini gösteren işaretler"
+   "tr": "Partnerinle nerede tanışabilirsin",
+   "hazir": "Where you might meet your partner"
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "Partnerinle nerede tanışabilirsin"
+   "tr": "III",
+   "hazir": "III"
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "III"
+   "tr": "Kariyer, Yetenek ve Para",
+   "hazir": "Career, Talent and Money"
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "Kariyer, Yetenek ve Para"
+   "tr": "Doğal olarak iyi olduğun şey, hangi alanda parladığın, neden bazı işlerde tükendiğin — para ile ilişkin de burada.",
+   "hazir": "What you’re naturally good at, where you shine, why some jobs burn you out — and your relationship with money."
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "Doğal olarak iyi olduğun şey, hangi alanda parladığın, neden bazı işlerde tükendiğin — para ile ilişkin de burada."
+   "tr": "Doğal yeteneklerin ve ortaya çıkarmanın yolları",
+   "hazir": "Your natural talents and how to bring them out"
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "Doğal yeteneklerin ve ortaya çıkarmanın yolları"
+   "tr": "Para kazanma dinamiklerin",
+   "hazir": "Your money-making dynamics"
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "Para kazanma dinamiklerin"
+   "tr": "Sana uygun kariyer alanları ve sektörler",
+   "hazir": "Career fields and industries that suit you"
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "Sana uygun kariyer alanları ve sektörler"
+   "tr": "Elinden ne iş gelir, neyi başarıyla yaparsın",
+   "hazir": "What work you’re good at, and what you do well"
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "Elinden ne iş gelir, neyi başarıyla yaparsın"
+   "tr": "Potansiyelini parlatacak işler ve yetenekler",
+   "hazir": "Jobs and skills that will make your potential shine"
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Potansiyelini parlatacak işler ve yetenekler"
+   "tr": "IV",
+   "hazir": "IV"
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "IV"
+   "tr": "Yaşam Amacın ve Ruhsal Yön",
+   "hazir": "Your Life Purpose and Spiritual Direction"
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "Yaşam Amacın ve Ruhsal Yön"
+   "tr": "Bu hayatta keşfetmek için geldiğin tema; konfor alanın ile büyüme alanın arasındaki gerilim.",
+   "hazir": "The theme you came into this life to explore; the tension between your comfort zone and your growth zone."
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "Bu hayatta keşfetmek için geldiğin tema; konfor alanın ile büyüme alanın arasındaki gerilim."
+   "tr": "Kuzey Düğüm — yaşam amacın",
+   "hazir": "North Node — your life purpose"
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "Kuzey Düğüm — yaşam amacın"
+   "tr": "Güney Düğüm — geçmişten getirdiğin yetenekler ve seni tüketen örüntüler",
+   "hazir": "South Node — talents you bring from the past and patterns that drain you"
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "Güney Düğüm — geçmişten getirdiğin yetenekler ve seni tüketen örüntüler"
+   "tr": "Konfor alanından çıkma çağrısı",
+   "hazir": "The call to step out of your comfort zone"
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "Konfor alanından çıkma çağrısı"
+   "tr": "Karmik dersler ve dönüşüm noktaları",
+   "hazir": "Karmic lessons and turning points"
   },
   {
    "id": 77,
    "tur": "html",
-   "tr": "Karmik dersler ve dönüşüm noktaları"
+   "tr": "Hayat boyu seni izleyen tema",
+   "hazir": "The theme that follows you through life"
   },
   {
    "id": 78,
    "tur": "html",
-   "tr": "Hayat boyu seni izleyen tema"
+   "tr": "Yaşayabileceğin büyük değişimler hangi konularda",
+   "hazir": "The areas where you may go through major changes"
   },
   {
    "id": 79,
    "tur": "html",
-   "tr": "Yaşayabileceğin büyük değişimler hangi konularda"
+   "tr": "V",
+   "hazir": "V"
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "V"
+   "tr": "Satürn ve Hayattaki Sınavların",
+   "hazir": "Saturn and Your Life Tests"
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "Satürn ve Hayattaki Sınavların"
+   "tr": "Seni en çok zorlayacak ama aynı zamanda en çok büyütecek alan. Satürn bir ceza değil, en adil öğretmendir.",
+   "hazir": "The area that will challenge you most, and also help you grow the most. Saturn isn’t a punishment; it’s the fairest teacher."
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "Seni en çok zorlayacak ama aynı zamanda en çok büyütecek alan. Satürn bir ceza değil, en adil öğretmendir."
+   "tr": "Seni en çok zorlayacak, sınayacak ve büyütecek konu",
+   "hazir": "The issue that will challenge, test and grow you the most"
   },
   {
    "id": 83,
    "tur": "html",
-   "tr": "Seni en çok zorlayacak, sınayacak ve büyütecek konu"
+   "tr": "Üstesinden geldikçe en çok güçleneceğin konu",
+   "hazir": "The area where you’ll grow strongest as you overcome it"
   },
   {
    "id": 84,
    "tur": "html",
-   "tr": "Üstesinden geldikçe en çok güçleneceğin konu"
+   "tr": "VI",
+   "hazir": "VI"
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "VI"
+   "tr": "Chiron — Yaraların ve Şifa Yolların",
+   "hazir": "Chiron — Your Wounds and Paths to Healing"
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "Chiron — Yaraların ve Şifa Yolların"
+   "tr": "Haritanın en hassas noktası. Chiron yarayı gösterir; ama şifanın da tam adresini işaret eder.",
+   "hazir": "The most sensitive point in your chart. Chiron shows the wound, but it also points to exactly where healing lies."
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "Haritanın en hassas noktası. Chiron yarayı gösterir; ama şifanın da tam adresini işaret eder."
+   "tr": "En savunmasız hissettiğin, en çok acı çektiğin konu",
+   "hazir": "Where you feel most vulnerable and hurt the most"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "En savunmasız hissettiğin, en çok acı çektiğin konu"
+   "tr": "Kendine bakım verdikçe en çok güçleneceğin konu",
+   "hazir": "Where you’ll grow strongest as you take care of yourself"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "Kendine bakım verdikçe en çok güçleneceğin konu"
+   "tr": "VII",
+   "hazir": "VII"
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "VII"
+   "tr": "Ev Ev Doğum Haritan — 12 Evin Detaylı Analizi",
+   "hazir": "Your Birth Chart House by House — A Detailed Look at All 12 Houses"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "Ev Ev Doğum Haritan — 12 Evin Detaylı Analizi"
+   "tr": "Çoğu raporun atladığı bölüm. Hayatının 12 alanını temsil eden 12 evin tamamını tek tek geziyoruz — ev uçları, yöneticileri ve içindeki gezegenlerle birlikte, senin haritana özel.",
+   "hazir": "The section most reports skip. We go through all 12 houses, which stand for the 12 areas of your life, one by one, with their cusps, their rulers and the planets inside them, specific to your chart."
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Çoğu raporun atladığı bölüm. Hayatının 12 alanını temsil eden 12 evin tamamını tek tek geziyoruz — ev uçları, yöneticileri ve içindeki gezegenlerle birlikte, senin haritana özel."
+   "tr": "1. Ev — Kimlik, beden ve ilk izlenim",
+   "hazir": "1st House — Identity, body and first impressions"
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "1. Ev — Kimlik, beden ve ilk izlenim"
+   "tr": "2. Ev — Para, değerler ve öz-değer",
+   "hazir": "2nd House — money, values and self-worth"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "2. Ev — Para, değerler ve öz-değer"
+   "tr": "3. Ev — İletişim, zihin ve yakın çevre",
+   "hazir": "3rd House — communication, mind and close circle"
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "3. Ev — İletişim, zihin ve yakın çevre"
+   "tr": "4. Ev — Kökler, aile ve iç dünya",
+   "hazir": "4th House — Roots, family and your inner world"
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "4. Ev — Kökler, aile ve iç dünya"
+   "tr": "5. Ev — Yaratıcılık, aşk macerası ve sevinç",
+   "hazir": "5th House — Creativity, romance and joy"
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "5. Ev — Yaratıcılık, aşk macerası ve sevinç"
+   "tr": "6. Ev — Sağlık, iş ve günlük rutin",
+   "hazir": "6th House — Health, work and daily routine"
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "6. Ev — Sağlık, iş ve günlük rutin"
+   "tr": "7. Ev — İlişkiler, evlilik ve ortaklıklar",
+   "hazir": "7th House — Relationships, marriage and partnerships"
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "7. Ev — İlişkiler, evlilik ve ortaklıklar"
+   "tr": "8. Ev — Dönüşüm, miras ve paylaşılan kaynaklar",
+   "hazir": "8th House — Transformation, inheritance and shared resources"
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "8. Ev — Dönüşüm, miras ve paylaşılan kaynaklar"
+   "tr": "9. Ev — Felsefe, yüksek öğrenim ve yurt dışı",
+   "hazir": "9th House — Philosophy, higher education and life abroad"
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "9. Ev — Felsefe, yüksek öğrenim ve yurt dışı"
+   "tr": "10. Ev — Kariyer, statü ve toplumsal kimlik",
+   "hazir": "10th House — Career, status and public identity"
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "10. Ev — Kariyer, statü ve toplumsal kimlik"
+   "tr": "11. Ev — Arkadaşlar, topluluk ve hayaller",
+   "hazir": "11th House — Friends, community and dreams"
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "11. Ev — Arkadaşlar, topluluk ve hayaller"
+   "tr": "12. Ev — Bilinçdışı, gizlilik ve ruhsal derinlik",
+   "hazir": "12th House — The unconscious, privacy and spiritual depth"
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "12. Ev — Bilinçdışı, gizlilik ve ruhsal derinlik"
+   "tr": "VIII",
+   "hazir": "VIII"
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "VIII"
+   "tr": "Önümüzdeki 12 Ay — Zamanın Sana Getirdikleri",
+   "hazir": "The Next 12 Months — What Time Brings You"
   },
   {
    "id": 106,
    "tur": "html",
-   "tr": "Önümüzdeki 12 Ay — Zamanın Sana Getirdikleri"
+   "tr": "Çoğu kişinin en çok sevdiği bölüm. Doğum haritan \"kim olduğunu\" söyler; bu bölüm ise şu andan itibaren önündeki bir yılı, senin gerçek transitlerine dayanarak dönem dönem okur — önce yılın genel yayını çizip sonra somut, güncel öngörüler verir.",
+   "hazir": "The section most people love best. Your birth chart tells you “who you are”; this section reads the year ahead of you, period by period, based on your real transits. It first sketches the overall arc of the year, then gives concrete, up-to-date forecasts."
   },
   {
    "id": 107,
    "tur": "html",
-   "tr": "Çoğu kişinin en çok sevdiği bölüm. Doğum haritan \"kim olduğunu\" söyler; bu bölüm ise şu andan itibaren önündeki bir yılı, senin gerçek transitlerine dayanarak dönem dönem okur — önce yılın genel yayını çizip sonra somut, güncel öngörüler verir."
+   "tr": "Önündeki 12 ayın genel yayı — \"bu nasıl bir yıl?\"",
+   "hazir": "The overall arc of the 12 months ahead — “what kind of year will this be?”"
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "Önündeki 12 ayın genel yayı — \"bu nasıl bir yıl?\""
+   "tr": "Dönem dönem öne çıkan transitler, haritana bağlanarak",
+   "hazir": "The key transits of each period, linked to your chart"
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Dönem dönem öne çıkan transitler, haritana bağlanarak"
+   "tr": "Her dönem için günlük hayattan somut senaryolar",
+   "hazir": "Concrete, everyday scenarios for each period"
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "Her dönem için günlük hayattan somut senaryolar"
+   "tr": "Yalnızca sınavlar değil — fırsat ve açılım pencereleri",
+   "hazir": "Not just tests — windows of opportunity and openings too"
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "Yalnızca sınavlar değil — fırsat ve açılım pencereleri"
+   "tr": "IX",
+   "hazir": "IX"
   },
   {
    "id": 112,
    "tur": "html",
-   "tr": "IX"
+   "tr": "Kişisel Potansiyel Metrikleri ve Raporun Özeti",
+   "hazir": "Personal Potential Metrics and Report Summary"
   },
   {
    "id": 113,
    "tur": "html",
-   "tr": "Kişisel Potansiyel Metrikleri ve Raporun Özeti"
+   "tr": "Raporu bütünleştiren kapanış — haritanın ana melodisini tek bakışta toparlayan görsel göstergeler ve sana özel özet.",
+   "hazir": "The closing section that ties the report together: visual indicators that capture your chart’s main melody at a glance, plus a summary written for you."
   },
   {
    "id": 114,
    "tur": "html",
-   "tr": "Raporu bütünleştiren kapanış — haritanın ana melodisini tek bakışta toparlayan görsel göstergeler ve sana özel özet."
+   "tr": "Kişisel potansiyel metrikleri (görsel göstergeler)",
+   "hazir": "Personal potential metrics (visual indicators)"
   },
   {
    "id": 115,
    "tur": "html",
-   "tr": "Kişisel potansiyel metrikleri (görsel göstergeler)"
+   "tr": "Raporun ana temalarının özeti",
+   "hazir": "A summary of the report’s main themes"
   },
   {
    "id": 116,
    "tur": "html",
-   "tr": "Raporun ana temalarının özeti"
+   "tr": "Hayatının her alanına uygulayabileceğin öneriler",
+   "hazir": "Suggestions you can apply to every area of your life"
   },
   {
    "id": 117,
    "tur": "html",
-   "tr": "Hayatının her alanına uygulayabileceğin öneriler"
+   "tr": "Sana özel rehber cümle",
+   "hazir": "A guiding sentence just for you"
   },
   {
    "id": 118,
    "tur": "html",
-   "tr": "Sana özel rehber cümle"
+   "tr": "Teknik ek: gezegen konumları, ev çizgileri ve açı tablosu",
+   "hazir": "Technical appendix: planet positions, house cusps and aspect table"
   },
   {
    "id": 119,
    "tur": "html",
-   "tr": "Teknik ek: gezegen konumları, ev çizgileri ve açı tablosu"
+   "tr": "Her raporun başında, sana özel çizilmiş <b style=\"color:var(--dh-ink)\">doğum haritası çarkın</b> da yer alır.",
+   "hazir": "Every report also opens with your <b style=\"color:var(--dh-ink)\">birth chart wheel</b>, drawn just for you."
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "Her raporun başında, sana özel çizilmiş <b style=\"color:var(--dh-ink)\">doğum haritası çarkın</b> da yer alır."
+   "tr": "Satın almadan önce gör",
+   "hazir": "See it before you buy"
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "Satın almadan önce gör"
+   "tr": "Ne aldığını merak etmene gerek yok. İşte raporun dilinden gerçek bir bölüm — her yerleşim, sana ne söylediği ve ne yapabileceğinle birlikte anlatılıyor.",
+   "hazir": "No need to wonder what you’re getting. Here’s a real section in the report’s own voice: each placement is explained along with what it tells you and what you can do with it."
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "Ne aldığını merak etmene gerek yok. İşte raporun dilinden gerçek bir bölüm — her yerleşim, sana ne söylediği ve ne yapabileceğinle birlikte anlatılıyor."
+   "tr": "Rapordan bir bölüm",
+   "hazir": "An excerpt from the report"
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "Rapordan bir bölüm"
+   "tr": "Güneş Burcun ve Gerçek Kimliğin",
+   "hazir": "Your Sun Sign and Your True Identity"
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "Güneş Burcun ve Gerçek Kimliğin"
+   "tr": "Güneşin Yengeç burcunda, 6. Evde konumlanan bir yerleşim, özünde ne olduğunu anlatır: derine giden duygu katmanları, koruduğun şeylere sahip çıkma içgüdüsü ve çevreni beslemek için duyduğun içsel bir çağrı. 6. Evdeki Güneş ise bu özü günlük hayatın ritmine, işe ve hizmete bağlar — kimliğini bulmanın yolu soyut ideallerden değil, her gün somut katkılar sağlamaktan geçer.",
+   "hazir": "A Sun in Cancer placed in the 6th House describes who you are at your core: deep layers of feeling, an instinct to stand up for what you protect, and an inner call to nourish the people around you. The Sun in the 6th House links that core to the rhythm of daily life, to work and to service. The way you find your identity isn’t through abstract ideals but through making concrete contributions every day."
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "Güneşin Yengeç burcunda, 6. Evde konumlanan bir yerleşim, özünde ne olduğunu anlatır: derine giden duygu katmanları, koruduğun şeylere sahip çıkma içgüdüsü ve çevreni beslemek için duyduğun içsel bir çağrı. 6. Evdeki Güneş ise bu özü günlük hayatın ritmine, işe ve hizmete bağlar — kimliğini bulmanın yolu soyut ideallerden değil, her gün somut katkılar sağlamaktan geçer."
+   "tr": "\n      <span class=\"pill\">🔮 Şu olaylar yaşanabilir…</span>\n      <span class=\"pill\">⚠️ Sorun ne olabilir…</span>\n      <span class=\"pill\">🌱 Bu sana ne öğretmek istiyor…</span>\n      <span class=\"pill\">✅ Çözüm ne olabilir…</span>\n    ",
+   "hazir": "\n      <span class=\"pill\">🔮 What may happen…</span>\n      <span class=\"pill\">⚠️ What the problem may be…</span>\n      <span class=\"pill\">🌱 What this wants to teach you…</span>\n      <span class=\"pill\">✅ What the solution may be…</span>\n    "
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "\n      <span class=\"pill\">🔮 Şu olaylar yaşanabilir…</span>\n      <span class=\"pill\">⚠️ Sorun ne olabilir…</span>\n      <span class=\"pill\">🌱 Bu sana ne öğretmek istiyor…</span>\n      <span class=\"pill\">✅ Çözüm ne olabilir…</span>\n    "
+   "tr": "📄 3 sayfalık örnek raporu incele",
+   "hazir": "📄 See the 3-page sample report"
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "📄 3 sayfalık örnek raporu incele"
+   "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle",
+   "hazir": "A 3-page sample version · taken from a real report, using “Sample Person” details"
   },
   {
    "id": 128,
    "tur": "html",
-   "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle"
+   "tr": "Peki bu rapor neye dayanıyor?",
+   "hazir": "So what is this report based on?"
   },
   {
    "id": 129,
    "tur": "html",
-   "tr": "Peki bu rapor neye dayanıyor?"
+   "tr": "Yorumun güvenilir olması için, önce hesabın doğru olması gerekir. Raporun, tahmini ya da hazır kalıplarla değil; senin doğduğun andaki gerçek gökyüzüyle hazırlanır.",
+   "hazir": "For an interpretation to be trustworthy, the calculation has to be right first. Your report isn’t built on estimates or ready-made templates; it’s built on the real sky at the moment you were born."
   },
   {
    "id": 130,
    "tur": "html",
-   "tr": "Yorumun güvenilir olması için, önce hesabın doğru olması gerekir. Raporun, tahmini ya da hazır kalıplarla değil; senin doğduğun andaki gerçek gökyüzüyle hazırlanır."
+   "tr": "Gerçek astronomik veri",
+   "hazir": "Real astronomical data"
   },
   {
    "id": 131,
    "tur": "html",
-   "tr": "Gerçek astronomik veri"
+   "tr": "Gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile, yüksek hassasiyetle hesaplanır. Tahmin yok — doğduğun anki gökyüzü.",
+   "hazir": "Planet positions are calculated with high precision using <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b>, the standard of professional astrology software. No guessing — the sky at the moment you were born."
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "Gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile, yüksek hassasiyetle hesaplanır. Tahmin yok — doğduğun anki gökyüzü."
+   "tr": "En yaygın kullanılan yöntem",
+   "hazir": "The most widely used method"
   },
   {
    "id": 133,
    "tur": "html",
-   "tr": "En yaygın kullanılan yöntem"
+   "tr": "Haritan, dünya genelinde astrologların en çok tercih ettiği <b style=\"color:var(--dh-ink)\">Placidus ev sistemi</b> ve tropikal zodyak ile kurulur — en yaygın kabul gören, en çok güvenilen çerçeve.",
+   "hazir": "Your chart is set up with the <b style=\"color:var(--dh-ink)\">Placidus house system</b>, the one astrologers around the world use most, and the tropical zodiac — the most widely accepted and trusted framework."
   },
   {
    "id": 134,
    "tur": "html",
-   "tr": "Haritan, dünya genelinde astrologların en çok tercih ettiği <b style=\"color:var(--dh-ink)\">Placidus ev sistemi</b> ve tropikal zodyak ile kurulur — en yaygın kabul gören, en çok güvenilen çerçeve."
+   "tr": "Saat dilimi doğru işlenir",
+   "hazir": "Time zones handled correctly"
   },
   {
    "id": 135,
    "tur": "html",
-   "tr": "Saat dilimi doğru işlenir"
+   "tr": "Doğum yerine ve tarihine göre tarihsel saat dilimi ve yaz saati farkları hesaba katılır. Yükselen burcun ve ev konumların bu yüzden isabetli çıkar.",
+   "hazir": "Historical time zones and daylight saving time are taken into account for your birth place and date. That’s why your rising sign and house positions come out accurate."
   },
   {
    "id": 136,
    "tur": "html",
-   "tr": "Doğum yerine ve tarihine göre tarihsel saat dilimi ve yaz saati farkları hesaba katılır. Yükselen burcun ve ev konumların bu yüzden isabetli çıkar."
+   "tr": "Ücretsiz araçla birebir aynı",
+   "hazir": "Exactly the same as the free tool"
   },
   {
    "id": 137,
    "tur": "html",
-   "tr": "Ücretsiz araçla birebir aynı"
+   "tr": "Rapor, <a href=\"/dogum-haritasi-hesaplama.html\">ücretsiz doğum haritası hesaplayıcımızın</a> kullandığı motorla aynı sonucu verir. Önce ücretsiz dene, tutarlılığı kendin gör.",
+   "hazir": "The report uses the same engine as our <a href=\"/dogum-haritasi-hesaplama.html\">free birth chart calculator</a> and gives the same result. Try the free one first and see the consistency for yourself."
   },
   {
    "id": 138,
    "tur": "html",
-   "tr": "Rapor, <a href=\"/dogum-haritasi-hesaplama.html\">ücretsiz doğum haritası hesaplayıcımızın</a> kullandığı motorla aynı sonucu verir. Önce ücretsiz dene, tutarlılığı kendin gör."
+   "tr": "\n    Yorumları, bu gerçek verilere dayanarak senin için hazırlarız. Her rapor hazır bir kalıp değil, senin haritandaki gerçek yerleşimlere göre baştan yazılır — ve bunu ileri teknolojiyle, tutarlı bir kalitede yapabiliyoruz.\n  ",
+   "hazir": "\n    We write your interpretations for you based on this real data. No report is a ready-made template; each one is written from scratch around the actual placements in your chart, and advanced technology lets us do this with consistent quality.\n  "
   },
   {
    "id": 139,
    "tur": "html",
-   "tr": "\n    Yorumları, bu gerçek verilere dayanarak senin için hazırlarız. Her rapor hazır bir kalıp değil, senin haritandaki gerçek yerleşimlere göre baştan yazılır — ve bunu ileri teknolojiyle, tutarlı bir kalitede yapabiliyoruz.\n  "
+   "tr": "Sadece metin değil — görsel bir bütün",
+   "hazir": "Not just text — a visual whole"
   },
   {
    "id": 140,
    "tur": "html",
-   "tr": "Sadece metin değil — görsel bir bütün"
+   "tr": "Raporun sonunda, haritandaki vurguları tek bakışta gösteren kişisel potansiyel göstergelerin yer alır. (Aşağıdaki değerler örnektir; seninkiler haritana göre hesaplanır.)",
+   "hazir": "At the end of the report you’ll find your personal potential indicators, which show the emphases in your chart at a glance. (The values below are examples; yours are calculated from your chart.)"
   },
   {
    "id": 141,
    "tur": "html",
-   "tr": "Raporun sonunda, haritandaki vurguları tek bakışta gösteren kişisel potansiyel göstergelerin yer alır. (Aşağıdaki değerler örnektir; seninkiler haritana göre hesaplanır.)"
+   "tr": "Duygusal Derinlik<small>Su elementi vurgusu</small>",
+   "hazir": "Emotional Depth<small>Water element emphasis</small>"
   },
   {
    "id": 142,
    "tur": "html",
-   "tr": "Duygusal Derinlik<small>Su elementi vurgusu</small>"
+   "tr": "Dönüşüm Kapasitesi<small>8. ev & Plüton etkisi</small>",
+   "hazir": "Capacity for Transformation<small>8th house &amp; Pluto influence</small>"
   },
   {
    "id": 143,
    "tur": "html",
-   "tr": "Dönüşüm Kapasitesi<small>8. ev & Plüton etkisi</small>"
+   "tr": "İlişki Büyüme Alanı<small>Kuzey Düğüm yönelimi</small>",
+   "hazir": "Relationship Growth Area<small>North Node direction</small>"
   },
   {
    "id": 144,
    "tur": "html",
-   "tr": "İlişki Büyüme Alanı<small>Kuzey Düğüm yönelimi</small>"
+   "tr": "Kariyer Yönelim Netliği<small>10. ev & MC</small>",
+   "hazir": "Career Direction Clarity<small>10th house &amp; MC</small>"
   },
   {
    "id": 145,
    "tur": "html",
-   "tr": "Kariyer Yönelim Netliği<small>10. ev & MC</small>"
+   "tr": "Bu oranlar bir ölçüm değil; haritandaki vurguları görselleştiren sembolik göstergelerdir.",
+   "hazir": "These percentages aren't a measurement; they're symbolic indicators that visualize the emphases in your chart."
   },
   {
    "id": 146,
    "tur": "html",
-   "tr": "Bu oranlar bir ölçüm değil; haritandaki vurguları görselleştiren sembolik göstergelerdir."
+   "tr": "Geleceğe dair de konuşur",
+   "hazir": "It speaks to the future too"
   },
   {
    "id": 147,
    "tur": "html",
-   "tr": "Geleceğe dair de konuşur"
+   "tr": "Doğum haritan yalnızca \"kimsin\" demez; \"önünde ne olabilir\" sorusuna da yanıt arar.",
+   "hazir": "Your birth chart doesn’t only say “who you are”; it also looks for an answer to “what may lie ahead.”"
   },
   {
    "id": 148,
    "tur": "html",
-   "tr": "Doğum haritan yalnızca \"kimsin\" demez; \"önünde ne olabilir\" sorusuna da yanıt arar."
+   "tr": "Rapor, geneli anlatıp bırakmaz. Her önemli yerleşimde <b style=\"color:var(--dh-ink)\">\"şu olaylar yaşanabilir…\"</b> başlığıyla, günlük hayatına dokunan somut senaryolar verir. Ayrı bir bölümde ise <b style=\"color:var(--dh-ink)\">önündeki 12 ayın transit takvimini</b> dönem dönem yorumlar — önce yılın genel yayını çizer, sonra hem sınavları hem de <b style=\"color:var(--dh-ink)\">fırsat pencerelerini</b> dengeli biçimde gösterir.",
+   "hazir": "The report doesn’t just describe the big picture and stop there. For every important placement, under the heading <b style=\"color:var(--dh-ink)\">“what may happen…”</b>, it gives concrete scenarios that touch your daily life. A separate section reads the <b style=\"color:var(--dh-ink)\">transit calendar for the 12 months ahead</b> period by period: it first sketches the overall arc of the year, then shows both the tests and the <b style=\"color:var(--dh-ink)\">windows of opportunity</b> in balance."
   },
   {
    "id": 149,
    "tur": "html",
-   "tr": "Rapor, geneli anlatıp bırakmaz. Her önemli yerleşimde <b style=\"color:var(--dh-ink)\">\"şu olaylar yaşanabilir…\"</b> başlığıyla, günlük hayatına dokunan somut senaryolar verir. Ayrı bir bölümde ise <b style=\"color:var(--dh-ink)\">önündeki 12 ayın transit takvimini</b> dönem dönem yorumlar — önce yılın genel yayını çizer, sonra hem sınavları hem de <b style=\"color:var(--dh-ink)\">fırsat pencerelerini</b> dengeli biçimde gösterir."
+   "tr": "\"Bu dönemde eylem ile kısıtlama arasında gerginlik hissedebilirsin; planların beklenenden yavaş ilerliyorsa bunun bir nedeni olabilir. Küçük adımlara odaklan…\"",
+   "hazir": "“In this period you may feel tension between action and restraint; if your plans are moving more slowly than expected, there may be a reason for it. Focus on small steps…”"
   },
   {
    "id": 150,
    "tur": "html",
-   "tr": "\"Bu dönemde eylem ile kısıtlama arasında gerginlik hissedebilirsin; planların beklenenden yavaş ilerliyorsa bunun bir nedeni olabilir. Küçük adımlara odaklan…\""
+   "tr": "Öngörülerimizi her zaman gerekçesiyle ve <b style=\"color:var(--dh-ink)\">\"olabilir / yaşanabilir / denk gelebilir\"</b> diliyle veririz — çünkü haritan bir eğilim gösterir, kesin bir kader dayatmaz. Kararlar her zaman senindir.",
+   "hazir": "We always give our forecasts with their reasoning and in the language of <b style=\"color:var(--dh-ink)\">“may / could / might happen”</b>, because your chart shows a tendency; it doesn’t impose a fixed fate. The decisions are always yours."
   },
   {
    "id": 151,
    "tur": "html",
-   "tr": "Öngörülerimizi her zaman gerekçesiyle ve <b style=\"color:var(--dh-ink)\">\"olabilir / yaşanabilir / denk gelebilir\"</b> diliyle veririz — çünkü haritan bir eğilim gösterir, kesin bir kader dayatmaz. Kararlar her zaman senindir."
+   "tr": "Kimler için?",
+   "hazir": "Who is it for?"
   },
   {
    "id": 152,
    "tur": "html",
-   "tr": "Kimler için?"
+   "tr": "Kendini tanımak isteyen",
+   "hazir": "Wanting to know yourself"
   },
   {
    "id": 153,
    "tur": "html",
-   "tr": "Kendini tanımak isteyen"
+   "tr": "Neden böyle hissettiğini, hangi kalıpları tekrarladığını merak edenler için bir ayna.",
+   "hazir": "A mirror for anyone wondering why they feel the way they do, and which patterns they keep repeating."
   },
   {
    "id": 154,
    "tur": "html",
-   "tr": "Neden böyle hissettiğini, hangi kalıpları tekrarladığını merak edenler için bir ayna."
+   "tr": "Bir yol ayrımında olan",
+   "hazir": "Anyone at a crossroads"
   },
   {
    "id": 155,
    "tur": "html",
-   "tr": "Bir yol ayrımında olan"
+   "tr": "İlişki ya da kariyer kararında, kendi eğilimlerini net görmek isteyenlere.",
+   "hazir": "For anyone facing a relationship or career decision who wants to see their own tendencies clearly."
   },
   {
    "id": 156,
    "tur": "html",
-   "tr": "İlişki ya da kariyer kararında, kendi eğilimlerini net görmek isteyenlere."
+   "tr": "Anlamlı bir hediye arayan",
+   "hazir": "Looking for a meaningful gift"
   },
   {
    "id": 157,
    "tur": "html",
-   "tr": "Anlamlı bir hediye arayan"
+   "tr": "Sevdiğin biri için: sadece doğum bilgileri yeterli, gerisini biz hazırlarız.",
+   "hazir": "For someone you love: their birth details are all we need, and we prepare the rest."
   },
   {
    "id": 158,
    "tur": "html",
-   "tr": "Sevdiğin biri için: sadece doğum bilgileri yeterli, gerisini biz hazırlarız."
+   "tr": "Nasıl çalışır?",
+   "hazir": "How does it work?"
   },
   {
    "id": 159,
    "tur": "html",
-   "tr": "Nasıl çalışır?"
+   "tr": "Üç adımda raporun e-postanda.",
+   "hazir": "Your report in your inbox in three steps."
   },
   {
    "id": 160,
    "tur": "html",
-   "tr": "Üç adımda raporun e-postanda."
+   "tr": "Bilgilerini gir",
+   "hazir": "Enter your details"
   },
   {
    "id": 161,
    "tur": "html",
-   "tr": "Bilgilerini gir"
+   "tr": "Doğum tarihi, saati ve yerin — 30 saniye sürer. Saatini bilmiyorsan da alabilirsin.",
+   "hazir": "Your birth date, time and place — it takes 30 seconds. You can order even if you don’t know your birth time."
   },
   {
    "id": 162,
    "tur": "html",
-   "tr": "Doğum tarihi, saati ve yerin — 30 saniye sürer. Saatini bilmiyorsan da alabilirsin."
+   "tr": "Güvenle öde",
+   "hazir": "Pay securely"
   },
   {
    "id": 163,
    "tur": "html",
-   "tr": "Güvenle öde"
+   "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz.",
+   "hazir": "Complete your payment by card through our secure checkout. Your card details are never stored."
   },
   {
    "id": 164,
    "tur": "html",
-   "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz."
+   "tr": "Hazır olunca e-postanda",
+   "hazir": "In your inbox when it’s ready"
   },
   {
    "id": 165,
    "tur": "html",
-   "tr": "Hazır olunca e-postanda"
+   "tr": "Raporun sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin.",
+   "hazir": "Your report is prepared just for you and sent to your inbox as a PDF when it’s ready. It’s yours to keep."
   },
   {
    "id": 166,
    "tur": "html",
-   "tr": "Raporun sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin."
+   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=natal\">✦ Raporumu Hazırlat — ₺400</a>\n  ",
+   "hazir": "\n    <a class=\"dh-btn\" href=\"order.html?type=natal\">✦ Get My Report — {{PRICE:natal}}</a>\n  "
   },
   {
    "id": 167,
-   "tur": "html",
-   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=natal\">✦ Raporumu Hazırlat — ₺400</a>\n  "
-  },
-  {
-   "id": 168,
    "tur": "html",
    "tr": "Sıkça sorulan sorular",
    "hazir": "Frequently asked questions"
   },
   {
+   "id": 168,
+   "tur": "html",
+   "tr": "Aklına takılanların cevabı burada.",
+   "hazir": "Answers to the questions on your mind."
+  },
+  {
    "id": 169,
    "tur": "html",
-   "tr": "Aklına takılanların cevabı burada."
+   "tr": "Satın almadan önce örnek rapor görebilir miyim?",
+   "hazir": "Can I see a sample report before I buy?"
   },
   {
    "id": 170,
    "tur": "html",
-   "tr": "Satın almadan önce örnek rapor görebilir miyim?"
+   "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır.",
+   "hazir": "Yes. Use the “See the 3-page sample report” button on this page to open a 3-page sample version taken from a real report, using “Sample Person” details. The sample shows you 3 pages of the report; yours is fully personalized and prepared at full length."
   },
   {
    "id": 171,
    "tur": "html",
-   "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır."
+   "tr": "Doğum saatimi bilmiyorum, yine de alabilir miyim?",
+   "hazir": "I don’t know my birth time. Can I still order?"
   },
   {
    "id": 172,
    "tur": "html",
-   "tr": "Doğum saatimi bilmiyorum, yine de alabilir miyim?"
+   "tr": "Alabilirsin. Saatini bilmiyorsan varsayılan olarak 12:00 kullanılır; gezegen konumların ve burçların yine doğru hesaplanır. Yalnızca yükselen burç ve ev konumları saate bağlı olduğu için tam kesinlik taşımayabilir. Saatini biliyorsan girmen raporu belirgin şekilde isabetli kılar.",
+   "hazir": "Yes. If you don’t know your birth time, 12:00 noon is used by default; your planet positions and signs are still calculated correctly. Only your rising sign and house positions depend on the time, so they may not be fully precise. If you know your birth time, entering it makes the report noticeably more accurate."
   },
   {
    "id": 173,
    "tur": "html",
-   "tr": "Alabilirsin. Saatini bilmiyorsan varsayılan olarak 12:00 kullanılır; gezegen konumların ve burçların yine doğru hesaplanır. Yalnızca yükselen burç ve ev konumları saate bağlı olduğu için tam kesinlik taşımayabilir. Saatini biliyorsan girmen raporu belirgin şekilde isabetli kılar."
+   "tr": "Rapor gerçekten kişiye özel mi?",
+   "hazir": "Is the report really personalized?"
   },
   {
    "id": 174,
    "tur": "html",
-   "tr": "Rapor gerçekten kişiye özel mi?"
+   "tr": "Evet. Doğum tarihin, saatin ve yerinden hesaplanan gerçek gezegen konumlarına göre her rapor sıfırdan hazırlanır. Hazır bir metin değil; senin haritandaki yerleşimlere, açılara ve evlere göre baştan yazılır.",
+   "hazir": "Yes. Every report is prepared from scratch based on the real planetary positions calculated from your birth date, time and place. It isn’t a stock text; it’s written from the ground up around the placements, aspects and houses in your chart."
   },
   {
    "id": 175,
    "tur": "html",
-   "tr": "Evet. Doğum tarihin, saatin ve yerinden hesaplanan gerçek gezegen konumlarına göre her rapor sıfırdan hazırlanır. Hazır bir metin değil; senin haritandaki yerleşimlere, açılara ve evlere göre baştan yazılır."
+   "tr": "Raporum ne kadar sürede gelir?",
+   "hazir": "How soon will I get my report?"
   },
   {
    "id": 176,
    "tur": "html",
-   "tr": "Raporum ne kadar sürede gelir?"
+   "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir. Gelen kutunda göremezsen spam / gereksiz klasörünü kontrol etmeyi unutma.",
+   "hazir": "Once your payment is confirmed, your report is prepared just for you and sent to your inbox as a PDF when it’s ready. If you don’t see it in your inbox, remember to check your spam or junk folder."
   },
   {
    "id": 177,
    "tur": "html",
-   "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir. Gelen kutunda göremezsen spam / gereksiz klasörünü kontrol etmeyi unutma."
+   "tr": "Astrolojiye inanmıyorum ama merak ediyorum — bana uygun mu?",
+   "hazir": "I don’t believe in astrology, but I’m curious. Is this for me?"
   },
   {
    "id": 178,
    "tur": "html",
-   "tr": "Astrolojiye inanmıyorum ama merak ediyorum — bana uygun mu?"
+   "tr": "Sorun değil, çoğu okuyucu öyle başlıyor. Raporu bir kader okuması gibi değil, kendini tanıman için düşündürücü bir kişilik aynası olarak da okuyabilirsin. Hesaplama kısmı gerçek ve hassastır; yorumları ise sana kalmış bir rehberlik çerçevesidir.",
+   "hazir": "That’s fine; that’s how most readers start. You can read the report not as a reading of fate but as a thought-provoking mirror of your personality that helps you get to know yourself. The calculation is real and precise; the interpretations are a framework for guidance, and what you do with them is up to you."
   },
   {
    "id": 179,
    "tur": "html",
-   "tr": "Sorun değil, çoğu okuyucu öyle başlıyor. Raporu bir kader okuması gibi değil, kendini tanıman için düşündürücü bir kişilik aynası olarak da okuyabilirsin. Hesaplama kısmı gerçek ve hassastır; yorumları ise sana kalmış bir rehberlik çerçevesidir."
+   "tr": "Rapor hangi formatta ve ne kadar uzunlukta geliyor?",
+   "hazir": "What format is the report, and how long is it?"
   },
   {
    "id": 180,
    "tur": "html",
-   "tr": "Rapor hangi formatta ve ne kadar uzunlukta geliyor?"
+   "tr": "Rapor, e-postana PDF olarak gelir ve 20+ sayfadır (haritandaki yoğunluğa göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsin.",
+   "hazir": "The report comes to your inbox as a PDF and runs to 20+ pages (it may be a little longer depending on how busy your chart is). You can read it comfortably on a computer, on your phone or in print, and keep it for good."
   },
   {
    "id": 181,
    "tur": "html",
-   "tr": "Rapor, e-postana PDF olarak gelir ve 20+ sayfadır (haritandaki yoğunluğa göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsin."
+   "tr": "Ödeme güvenli mi?",
+   "hazir": "Is payment secure?"
   },
   {
    "id": 182,
    "tur": "html",
-   "tr": "Ödeme güvenli mi?"
+   "tr": "Evet. Ödemen güvenli ödeme altyapısı üzerinden, SSL şifrelemeyle alınır; kart bilgilerin tarafımızca saklanmaz. Doğum bilgilerin yalnızca raporunu hazırlamak için kullanılır, üçüncü kişilerle paylaşılmaz.",
+   "hazir": "Yes. Your payment is taken through a secure checkout with SSL encryption; we never store your card details. Your birth details are used only to prepare your report and are never shared with third parties."
   },
   {
    "id": 183,
    "tur": "html",
-   "tr": "Evet. Ödemen güvenli ödeme altyapısı üzerinden, SSL şifrelemeyle alınır; kart bilgilerin tarafımızca saklanmaz. Doğum bilgilerin yalnızca raporunu hazırlamak için kullanılır, üçüncü kişilerle paylaşılmaz."
+   "tr": "İade veya iptal mümkün mü?",
+   "hazir": "Can I get a refund or cancel?"
   },
   {
    "id": 184,
    "tur": "html",
-   "tr": "İade veya iptal mümkün mü?"
+   "tr": "Raporlar sana özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>.",
+   "hazir": "Reports are personalized digital products created on demand, so they can't be refunded once they've been generated. But if a technical error means your report isn't generated or doesn't reach you, we'll generate it again or refund you. You'll find the details in our <a href=\"mesafeli-satis.html\">Terms of Sale</a>."
   },
   {
    "id": 185,
-   "tur": "html",
-   "tr": "Raporlar sana özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>."
+   "tur": "attr",
+   "tr": "Konuyu yakından tanı",
+   "ad": "aria-label",
+   "hazir": "Get to know the topic"
   },
   {
    "id": 186,
-   "tur": "attr",
+   "tur": "html",
    "tr": "Konuyu yakından tanı",
-   "ad": "aria-label"
+   "hazir": "Get to know the topic"
   },
   {
    "id": 187,
    "tur": "html",
-   "tr": "Konuyu yakından tanı"
+   "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır.",
+   "hazir": "Before you get your report, or while you read it, these guides and free tools explain the basics in plain language."
   },
   {
    "id": 188,
    "tur": "html",
-   "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır."
+   "tr": "<a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir?</a><a href=\"/gunes-ay-yukselen.html\">Güneş, Ay ve Yükselen</a><a href=\"/astrolojide-evler.html\">Astrolojide 12 ev</a><a href=\"/dogum-saati-nasil-ogrenilir.html\">Doğum saatimi nasıl öğrenirim?</a><a href=\"/dogum-haritasi-hesaplama.html\">Ücretsiz doğum haritası</a>",
+   "hazir": "<a href=\"/dogum-haritasi-nedir.html\">What is a birth chart?</a><a href=\"/gunes-ay-yukselen.html\">Sun, Moon and rising sign</a><a href=\"/astrolojide-evler.html\">The 12 houses in astrology</a><a href=\"/dogum-saati-nasil-ogrenilir.html\">How do I find my birth time?</a><a href=\"/dogum-haritasi-hesaplama.html\">Free birth chart</a>"
   },
   {
    "id": 189,
-   "tur": "html",
-   "tr": "<a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir?</a><a href=\"/gunes-ay-yukselen.html\">Güneş, Ay ve Yükselen</a><a href=\"/astrolojide-evler.html\">Astrolojide 12 ev</a><a href=\"/dogum-saati-nasil-ogrenilir.html\">Doğum saatimi nasıl öğrenirim?</a><a href=\"/dogum-haritasi-hesaplama.html\">Ücretsiz doğum haritası</a>"
-  },
-  {
-   "id": 190,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
+   "id": 190,
+   "tur": "html",
+   "tr": "Tamamlayıcı raporlar",
+   "hazir": "Complementary reports"
+  },
+  {
    "id": 191,
    "tur": "html",
-   "tr": "Tamamlayıcı raporlar"
+   "tr": "Bu raporla birlikte iyi gider",
+   "hazir": "Pairs well with this report"
   },
   {
    "id": 192,
    "tur": "html",
-   "tr": "Bu raporla birlikte iyi gider"
+   "tr": "<b>Kariyer ve Meslek Haritası</b><span>Sana uygun 3 meslek alanı, çalışma tarzı, para kazanma yolu ve önümüzdeki 24 ayın kariyer dönemleri.</span><em>14+ sayfa PDF · ₺350</em>",
+   "hazir": "<b>Career &amp; Vocation Chart</b><span>3 career fields that suit you, your working style, how you make money and your career periods over the next 24 months.</span><em>14+ page PDF · {{PRICE:kariyer}}</em>"
   },
   {
    "id": 193,
-   "tur": "html",
-   "tr": "<b>Kariyer ve Meslek Haritası</b><span>Sana uygun 3 meslek alanı, çalışma tarzı, para kazanma yolu ve önümüzdeki 24 ayın kariyer dönemleri.</span><em>14+ sayfa PDF · ₺350</em>"
-  },
-  {
-   "id": 194,
    "tur": "html",
    "tr": "<b>Aşk Haritası</b><span>Aşk dilin, partner profilin, tanışma ortamları ve önümüzdeki 24 ayın aşk dönemleri.</span><em>11+ sayfa PDF · ₺350</em>",
    "hazir": "<b>Love Chart</b><span>Your love language, your partner profile, where you’re likely to meet, and your love periods over the next 24 months.</span><em>11+ page PDF · {{PRICE:ask}}</em>"
   },
   {
-   "id": 195,
+   "id": 194,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 195,
+   "tur": "html",
+   "tr": "Kendini tanımanın en net yolu",
+   "hazir": "The clearest way to know yourself"
+  },
+  {
    "id": 196,
    "tur": "html",
-   "tr": "Kendini tanımanın en net yolu"
+   "tr": "Doğduğun andaki gökyüzü, senin hakkında düşündüğünden fazlasını söylüyor. Gel, birlikte okuyalım.",
+   "hazir": "The sky at the moment you were born says more about you than you think. Come on, let’s read it together."
   },
   {
    "id": 197,
    "tur": "html",
-   "tr": "Doğduğun andaki gökyüzü, senin hakkında düşündüğünden fazlasını söylüyor. Gel, birlikte okuyalım."
+   "tr": "<b>₺400</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:matrix_uyum}}</b> · one-time payment"
   },
   {
    "id": 198,
    "tur": "html",
-   "tr": "<b>₺400</b> · tek seferlik ödeme"
+   "tr": "✦ Raporumu Hazırlat",
+   "hazir": "✦ Get My Report"
   },
   {
    "id": 199,
    "tur": "html",
-   "tr": "✦ Raporumu Hazırlat"
+   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin",
+   "hazir": "Delivered to your inbox when ready · a PDF that’s yours to keep"
   },
   {
    "id": 200,
    "tur": "html",
-   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin"
+   "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  ",
+   "hazir": "\n    Astro Yuvam reports are meant for self-awareness and guidance. They don't make definite predictions and are not a substitute for medical, psychological, legal or financial advice. Your decisions are always your own.\n  "
   },
   {
    "id": 201,
    "tur": "html",
-   "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  "
+   "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n",
+   "hazir": "\n  © 2026 Astro Yuvam — All rights reserved.<br>\n  <a href=\"/hakkimizda.html\">About Us</a> · <a href=\"/fiyatlar.html\">Prices</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Free Tools</a><br>\n  <a href=\"gizlilik-kvkk.html\">Privacy Policy</a> ·\n  <a href=\"mesafeli-satis.html\">Distance Sales Agreement</a>\n"
   },
   {
    "id": 202,
-   "tur": "html",
-   "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n"
-  },
-  {
-   "id": 203,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 204,
+   "id": 203,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 205,
+   "id": 204,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 206,
+   "id": 205,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

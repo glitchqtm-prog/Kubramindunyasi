@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Venüs ve Mars Burcu: Aşk ve Tutkunun Haritası | Astro Yuvam"
+   "tr": "Venüs ve Mars Burcu: Aşk ve Tutkunun Haritası | Astro Yuvam",
+   "hazir": "Venus and Mars Signs: How You Love and What You Desire | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Venüs burcu nasıl sevdiğini, Mars burcu neyi arzuladığını anlatır. Aşk ve tutku gezegenlerini, ilişkilerdeki rollerini dürüst ve sade bir dille açıklıyoruz.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Your Venus sign shows how you love, your Mars sign what you desire. A clear, honest guide to the planets of love and passion and their roles in relationships."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Venüs ve Mars Burcu: Aşk ve Tutkunun Haritası",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Venus and Mars Signs: How You Love and What You Desire"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Venüs burcu nasıl sevdiğini, Mars burcu neyi arzuladığını anlatır. Aşk ve tutku gezegenlerini, ilişkilerdeki rollerini dürüst ve sade bir dille açıklıyoruz.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Your Venus sign shows how you love, your Mars sign what you desire. A clear, honest guide to the planets of love and passion and their roles in relationships."
   },
   {
    "id": 9,
@@ -60,6 +65,12 @@
    "tr": [
     "Venüs ve Mars Burcu: Aşk ve Tutkunun Haritası",
     "Venüs burcu nasıl sevdiğini, Mars burcu neyi arzuladığını anlatır. Aşk ve tutku gezegenlerini, ilişkilerdeki rollerini dürüst ve sade bir dille açıklıyoruz.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Venus and Mars Signs: How You Love and What You Desire",
+    "Your Venus sign shows how you love, your Mars sign what you desire. A clear, honest guide to the planets of love and passion and their roles in relationships.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -74,6 +85,14 @@
     "Mars burcu, doğduğun anda Mars'ın bulunduğu burçtur. Arzunu, enerjini, harekete geçme biçimini ve tutkunu temsil eder.",
     "Venüs ve Mars burcu ilişkileri nasıl etkiler?",
     "Venüs neye çekildiğini ve nasıl sevmek istediğini, Mars ise nasıl arzuladığını ve harekete geçtiğini gösterir. İkisi birlikte aşktaki tarzını anlatır, ancak bir ilişkinin tamamını tek başına belirlemez."
+   ],
+   "hazir": [
+    "What is a Venus sign?",
+    "Your Venus sign is the sign Venus was in at the moment you were born. It represents how you love, what you value, and what attracts and delights you.",
+    "What is a Mars sign?",
+    "Your Mars sign is the sign Mars was in at the moment you were born. It represents your desire, your energy, your passion and the way you take action.",
+    "How do Venus and Mars signs affect relationships?",
+    "Venus shows what you're drawn to and how you want to love; Mars shows how you desire and how you make your move. Together they describe your style in love, but on their own they don't decide the whole story of a relationship."
    ]
   },
   {
@@ -90,6 +109,11 @@
     "Astro Yuvam",
     "Yıldız Günlüğü",
     "Venüs ve Mars Burcu"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Star Journal",
+    "Venus and Mars Signs"
    ]
   },
   {
@@ -145,231 +169,248 @@
   {
    "id": 21,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 22,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 23,
+   "id": 22,
    "tur": "attr",
    "tr": "Sayfa yolu",
    "ad": "aria-label",
    "hazir": "Breadcrumb"
   },
   {
-   "id": 24,
+   "id": 23,
    "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#ask-iliski\">Aşk &amp; İlişki</a><span class=\"ay\">›</span><span aria-current=\"page\">Venüs ve Mars Burcu</span>"
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#ask-iliski\">Aşk &amp; İlişki</a><span class=\"ay\">›</span><span aria-current=\"page\">Venüs ve Mars Burcu</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Star Journal</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#ask-iliski\">Love &amp; Relationships</a><span class=\"ay\">›</span><span aria-current=\"page\">Venus and Mars Signs</span>"
   },
   {
-   "id": 25,
+   "id": 24,
    "tur": "html",
    "tr": "Yıldız Günlüğü",
    "hazir": "Star Journal"
   },
   {
-   "id": 26,
+   "id": 25,
    "tur": "html",
-   "tr": "Venüs ve Mars Burcu: Aşk ve Tutkunun Haritası"
+   "tr": "Venüs ve Mars Burcu: Aşk ve Tutkunun Haritası",
+   "hazir": "Venus and Mars Signs: A Map of Love and Passion"
   },
   {
-   "id": 27,
+   "id": 26,
    "tur": "html",
    "tr": "19 Eylül 2026 · 6 dk okuma",
    "hazir": "September 19, 2026 · 6 min read"
   },
   {
+   "id": 27,
+   "tur": "html",
+   "tr": "<span>İlişkiler</span><span>Doğum Haritası</span>",
+   "hazir": "<span>Relationships</span><span>Birth Chart</span>"
+  },
+  {
    "id": 28,
    "tur": "html",
-   "tr": "<span>İlişkiler</span><span>Doğum Haritası</span>"
+   "tr": "Güneş burcun kim olduğunu anlatır; ama aşkta nasıl sevdiğin Venüs'te, neyi arzuladığın Mars'ta gizlidir.",
+   "hazir": "Your Sun sign describes who you are, but how you love lies in Venus and what you desire lies in Mars."
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Güneş burcun kim olduğunu anlatır; ama aşkta nasıl sevdiğin Venüs'te, neyi arzuladığın Mars'ta gizlidir."
+   "tr": "Aşk söz konusu olduğunda güneş burcu çoğu zaman hikâyenin yalnızca başlangıcıdır. İki insanın nasıl sevdiği, birbirini nasıl çektiği ve tutkunun nereden geldiği, doğum haritasında iki gezegenle çok daha net anlatılır: Venüs ve Mars. Venüs sevme biçimini, Mars ise arzu ve hareket biçimini temsil eder. Bu ikisini tanımak, aşktaki tarzını ve neden belirli insanlara çekildiğini anlamana yardımcı olur.",
+   "hazir": "When it comes to love, your Sun sign is often just the start of the story. How two people love, how they attract each other and where the passion comes from is described far more clearly by two planets in the birth chart: Venus and Mars. Venus represents the way you love, and Mars the way you desire and act. Getting to know these two helps you understand your style in love and why you're drawn to certain people."
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Aşk söz konusu olduğunda güneş burcu çoğu zaman hikâyenin yalnızca başlangıcıdır. İki insanın nasıl sevdiği, birbirini nasıl çektiği ve tutkunun nereden geldiği, doğum haritasında iki gezegenle çok daha net anlatılır: Venüs ve Mars. Venüs sevme biçimini, Mars ise arzu ve hareket biçimini temsil eder. Bu ikisini tanımak, aşktaki tarzını ve neden belirli insanlara çekildiğini anlamana yardımcı olur."
+   "tr": "Venüs Burcu Nedir?",
+   "hazir": "What Is a Venus Sign?"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Venüs Burcu Nedir?"
+   "tr": "Venüs burcu, sen doğduğun anda Venüs'ün bulunduğu burçtur. Venüs; sevgiyi, çekimi, zevkleri ve neye değer verdiğini yönetir. Nasıl flört ettiğin, bir ilişkide neyin seni mutlu ettiği, güzellik ve uyum anlayışın çoğu zaman Venüs burcunla ilişkilendirilir. Kimileri için sevgi istikrar ve sadakat demekken, kimileri için heyecan, özgürlük ya da entelektüel yakınlıktır; Venüs bu tercihin rengini verir.",
+   "hazir": "Your Venus sign is the sign Venus was in at the moment you were born. Venus rules love, attraction, pleasure and what you value. The way you flirt, what makes you happy in a relationship, and your sense of beauty and harmony are often linked to your Venus sign. For some people love means stability and loyalty; for others it means excitement, freedom or a meeting of minds. Venus gives that preference its color."
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Venüs burcu, sen doğduğun anda Venüs'ün bulunduğu burçtur. Venüs; sevgiyi, çekimi, zevkleri ve neye değer verdiğini yönetir. Nasıl flört ettiğin, bir ilişkide neyin seni mutlu ettiği, güzellik ve uyum anlayışın çoğu zaman Venüs burcunla ilişkilendirilir. Kimileri için sevgi istikrar ve sadakat demekken, kimileri için heyecan, özgürlük ya da entelektüel yakınlıktır; Venüs bu tercihin rengini verir."
+   "tr": "Mars Burcu Nedir?",
+   "hazir": "What Is a Mars Sign?"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "Mars Burcu Nedir?"
+   "tr": "Mars burcu, doğduğun anda Mars'ın bulunduğu burçtur. Mars; arzuyu, enerjiyi, hırsı ve harekete geçme biçimini temsil eder. Bir şeyi istediğinde nasıl peşinden gittiğin, öfkeni nasıl ifade ettiğin ve fiziksel çekimini nasıl yaşadığın sıklıkla Mars burcunla açıklanır. Venüs neyi çektiğini gösterirse, Mars o çekimi nasıl eyleme döktüğünü gösterir.",
+   "hazir": "Your Mars sign is the sign Mars was in at the moment you were born. Mars represents desire, energy, ambition and the way you take action. How you go after something you want, how you express anger and how you experience physical attraction are often explained by your Mars sign. If Venus shows what attracts you, Mars shows how you turn that attraction into action."
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Mars burcu, doğduğun anda Mars'ın bulunduğu burçtur. Mars; arzuyu, enerjiyi, hırsı ve harekete geçme biçimini temsil eder. Bir şeyi istediğinde nasıl peşinden gittiğin, öfkeni nasıl ifade ettiğin ve fiziksel çekimini nasıl yaşadığın sıklıkla Mars burcunla açıklanır. Venüs neyi çektiğini gösterirse, Mars o çekimi nasıl eyleme döktüğünü gösterir."
+   "tr": "Venüs ve Mars: İki Farklı Rol",
+   "hazir": "Venus and Mars: Two Different Roles"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "Venüs ve Mars: İki Farklı Rol"
+   "tr": "Bu iki gezegen aşkın tamamlayıcı iki yüzü gibidir. Venüs daha alıcı ve uyum arayan tarafı; Mars ise daha girişken ve harekete geçen tarafı temsil eder. Bir kişinin Venüs'ü nazik ve romantik bir sevgi diliyle konuşurken, Mars'ı çok daha doğrudan ve tutkulu olabilir. İkisi arasındaki bu denge, herkesin aşkta kendine özgü bir imzası olmasının sebebidir.",
+   "hazir": "These two planets are like two complementary sides of love. Venus represents the receptive side that seeks harmony; Mars represents the side that takes the initiative and makes the move. One person's Venus may speak a gentle, romantic language of love while their Mars is far more direct and passionate. This balance between the two is why everyone has their own signature in love."
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "Bu iki gezegen aşkın tamamlayıcı iki yüzü gibidir. Venüs daha alıcı ve uyum arayan tarafı; Mars ise daha girişken ve harekete geçen tarafı temsil eder. Bir kişinin Venüs'ü nazik ve romantik bir sevgi diliyle konuşurken, Mars'ı çok daha doğrudan ve tutkulu olabilir. İkisi arasındaki bu denge, herkesin aşkta kendine özgü bir imzası olmasının sebebidir."
+   "tr": "İlişkilerde Venüs ve Mars",
+   "hazir": "Venus and Mars in Relationships"
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "İlişkilerde Venüs ve Mars"
+   "tr": "İki kişinin Venüs ve Mars burçları, aralarındaki çekimin nasıl işlediğine dair ipuçları verir. Örneğin birinin Mars'ı, diğerinin Venüs'üyle uyumlu bir burçtaysa, aralarında doğal bir kıvılcım hissedilebilir. Ancak astrolojide çekim, tek bir gezegene indirgenemez; iki haritanın bütünlüklü karşılaştırılmasına <a href=\"/sinastri-nedir.html\">sinastri</a> denir ve gerçek uyum resmini o verir.",
+   "hazir": "Two people's Venus and Mars signs offer clues about how the attraction between them works. For example, if one person's Mars is in a sign that harmonizes with the other's Venus, a natural spark may be felt between them. But in astrology, attraction can't be reduced to a single planet. The full comparison of two charts is called <a href=\"/sinastri-nedir.html\">synastry</a>, and that is what gives the real picture of compatibility."
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "İki kişinin Venüs ve Mars burçları, aralarındaki çekimin nasıl işlediğine dair ipuçları verir. Örneğin birinin Mars'ı, diğerinin Venüs'üyle uyumlu bir burçtaysa, aralarında doğal bir kıvılcım hissedilebilir. Ancak astrolojide çekim, tek bir gezegene indirgenemez; iki haritanın bütünlüklü karşılaştırılmasına <a href=\"/sinastri-nedir.html\">sinastri</a> denir ve gerçek uyum resmini o verir."
+   "tr": "Venüs ve Mars Burcunu Nasıl Öğrenirsin?",
+   "hazir": "How to Find Your Venus and Mars Sign"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "Venüs ve Mars Burcunu Nasıl Öğrenirsin?"
+   "tr": "Venüs ve Mars, Güneş'e görece yakın hareket eden gezegenlerdir ve burçlarını kesin olarak bilmek doğum tarihine, çoğu zaman da saatine bağlıdır. En sağlam yol, doğum tarihi, saati ve yeriyle çıkarılan kişisel doğum haritandır; bu harita Venüs ve Mars'ın yanı sıra Güneş'i, Ay'ı ve tüm gezegenleri bir arada gösterir. Aşktaki tarzını merak ediyorsan, <a href=\"/uyum-testi.html\">ücretsiz uyum testimizle</a> eğlenceli bir başlangıç da yapabilirsin.",
+   "hazir": "Venus and Mars move relatively close to the Sun, and knowing their signs for certain depends on your birth date and often on your birth time too. The most reliable way is your personal birth chart, drawn from your birth date, time and place; it shows Venus and Mars along with the Sun, the Moon and all the other planets together. If you're curious about your style in love, you can also make a fun start with <a href=\"/uyum-testi.html\">our free compatibility test</a>."
   },
   {
    "id": 40,
-   "tur": "html",
-   "tr": "Venüs ve Mars, Güneş'e görece yakın hareket eden gezegenlerdir ve burçlarını kesin olarak bilmek doğum tarihine, çoğu zaman da saatine bağlıdır. En sağlam yol, doğum tarihi, saati ve yeriyle çıkarılan kişisel doğum haritandır; bu harita Venüs ve Mars'ın yanı sıra Güneş'i, Ay'ı ve tüm gezegenleri bir arada gösterir. Aşktaki tarzını merak ediyorsan, <a href=\"/uyum-testi.html\">ücretsiz uyum testimizle</a> eğlenceli bir başlangıç da yapabilirsin."
-  },
-  {
-   "id": 41,
    "tur": "html",
    "tr": "Sıkça Sorulan Sorular",
    "hazir": "Frequently Asked Questions"
   },
   {
+   "id": 41,
+   "tur": "html",
+   "tr": "Venüs burcu nedir?",
+   "hazir": "What is a Venus sign?"
+  },
+  {
    "id": 42,
    "tur": "html",
-   "tr": "Venüs burcu nedir?"
+   "tr": "Doğduğun anda Venüs'ün bulunduğu burçtur. Nasıl sevdiğini, neye değer verdiğini, çekim ve zevk anlayışını temsil eder.",
+   "hazir": "It's the sign Venus was in at the moment you were born. It represents how you love, what you value, and what attracts and delights you."
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "Doğduğun anda Venüs'ün bulunduğu burçtur. Nasıl sevdiğini, neye değer verdiğini, çekim ve zevk anlayışını temsil eder."
+   "tr": "Mars burcu nedir?",
+   "hazir": "What is a Mars sign?"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "Mars burcu nedir?"
+   "tr": "Doğduğun anda Mars'ın bulunduğu burçtur. Arzunu, enerjini, harekete geçme biçimini ve tutkunu temsil eder.",
+   "hazir": "It's the sign Mars was in at the moment you were born. It represents your desire, your energy, your passion and the way you take action."
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Doğduğun anda Mars'ın bulunduğu burçtur. Arzunu, enerjini, harekete geçme biçimini ve tutkunu temsil eder."
+   "tr": "Venüs ve Mars burcu ilişkileri nasıl etkiler?",
+   "hazir": "How do Venus and Mars signs affect relationships?"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "Venüs ve Mars burcu ilişkileri nasıl etkiler?"
+   "tr": "Venüs neye çekildiğini ve nasıl sevmek istediğini, Mars ise nasıl arzuladığını ve harekete geçtiğini gösterir. İkisi birlikte aşktaki tarzını anlatır, ancak bir ilişkinin tamamını tek başına belirlemez.",
+   "hazir": "Venus shows what you're drawn to and how you want to love; Mars shows how you desire and how you make your move. Together they describe your style in love, but on their own they don't decide the whole story of a relationship."
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Venüs neye çekildiğini ve nasıl sevmek istediğini, Mars ise nasıl arzuladığını ve harekete geçtiğini gösterir. İkisi birlikte aşktaki tarzını anlatır, ancak bir ilişkinin tamamını tek başına belirlemez."
+   "tr": "Aşkta nasıl sevdiğin ve neyi arzuladığın, güneş burcundan çok daha zengin bir hikâye. Venüs ve Mars burcun, o hikâyenin iki temel karakteri. İkisinin senin haritanda nasıl konuştuğunu merak ediyorsan, <a href=\"/ask-haritasi-analizi.html\">kişiye özel raporun</a> tüm resmi gösterir.",
+   "hazir": "How you love and what you desire is a far richer story than your Sun sign alone. Your Venus and Mars signs are its two main characters. If you're curious how the two of them talk to each other in your chart, <a href=\"/ask-haritasi-analizi.html\">your personal report</a> shows the full picture."
   },
   {
    "id": 48,
-   "tur": "html",
-   "tr": "Aşkta nasıl sevdiğin ve neyi arzuladığın, güneş burcundan çok daha zengin bir hikâye. Venüs ve Mars burcun, o hikâyenin iki temel karakteri. İkisinin senin haritanda nasıl konuştuğunu merak ediyorsan, <a href=\"/ask-haritasi-analizi.html\">kişiye özel raporun</a> tüm resmi gösterir."
-  },
-  {
-   "id": 49,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 50,
+   "id": 49,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 51,
+   "id": 50,
    "tur": "html",
    "tr": "Aşkta seni neyin beklediğini merak ediyor musun?",
    "hazir": "Curious what's waiting for you in love?"
   },
   {
-   "id": 52,
+   "id": 51,
    "tur": "html",
    "tr": "<b>Aşk Haritası</b><span>Aşk dilin, partner profilin, tanışma ortamları ve önümüzdeki 24 ayın aşk dönemleri.</span><em>11+ sayfa PDF · ₺350</em>",
    "hazir": "<b>Love Chart</b><span>Your love language, your partner profile, where you’re likely to meet, and your love periods over the next 24 months.</span><em>11+ page PDF · {{PRICE:ask}}</em>"
   },
   {
-   "id": 53,
+   "id": 52,
    "tur": "html",
    "tr": "<b>Sinastri (İlişki Uyumu)</b><span>İki haritanın karşılaştırması: duygusal, fiziksel, zihinsel uyum ve 12 aylık tarihli ilişki öngörüleri.</span><em>18+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Synastry (Relationship Compatibility)</b><span>A comparison of two charts: emotional, physical and mental compatibility, plus dated relationship forecasts for 12 months.</span><em>18+ page PDF · {{PRICE:sinastri}}</em>"
   },
   {
-   "id": 54,
+   "id": 53,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 55,
+   "id": 54,
    "tur": "html",
    "tr": "İlgili İçerikler",
    "hazir": "Related Reading"
   },
   {
-   "id": 56,
+   "id": 55,
    "tur": "html",
-   "tr": "<a href=\"/sekt-gunduz-gece-haritasi.html\">Gündüz mü gece mi? (Sekt)</a><a href=\"/sinastri-nedir.html\">Sinastri nedir, uyum nasıl bakılır?</a><a href=\"/gunes-ay-yukselen.html\">Güneş, Ay ve yükselen üçlüsü</a><!--AYBAG:ilgili--><a href=\"/ask-haritasi-analizi.html\">Aşk Haritası</a><a href=\"/sinastri-uyum-analizi.html\">Sinastri (İlişki Uyumu)</a><a href=\"/haritada-evlilik-gostergeleri.html\">Evlilik göstergeleri hesaplama</a><a href=\"/neden-hep-ayni-tip-insana-asik-oluyorum.html\">Neden hep aynı tip insana âşık oluyorum?</a><!--/AYBAG:ilgili-->"
+   "tr": "<a href=\"/sekt-gunduz-gece-haritasi.html\">Gündüz mü gece mi? (Sekt)</a><a href=\"/sinastri-nedir.html\">Sinastri nedir, uyum nasıl bakılır?</a><a href=\"/gunes-ay-yukselen.html\">Güneş, Ay ve yükselen üçlüsü</a><!--AYBAG:ilgili--><a href=\"/ask-haritasi-analizi.html\">Aşk Haritası</a><a href=\"/sinastri-uyum-analizi.html\">Sinastri (İlişki Uyumu)</a><a href=\"/haritada-evlilik-gostergeleri.html\">Evlilik göstergeleri hesaplama</a><a href=\"/neden-hep-ayni-tip-insana-asik-oluyorum.html\">Neden hep aynı tip insana âşık oluyorum?</a><!--/AYBAG:ilgili-->",
+   "hazir": "<a href=\"/sekt-gunduz-gece-haritasi.html\">Day or night chart? (Sect)</a><a href=\"/sinastri-nedir.html\">What is synastry, and how is compatibility read?</a><a href=\"/gunes-ay-yukselen.html\">The Sun, Moon and rising sign trio</a><!--AYBAG:ilgili--><a href=\"/ask-haritasi-analizi.html\">Love Chart</a><a href=\"/sinastri-uyum-analizi.html\">Synastry (Relationship Compatibility)</a><a href=\"/haritada-evlilik-gostergeleri.html\">Marriage indicators calculator</a><a href=\"/neden-hep-ayni-tip-insana-asik-oluyorum.html\">Why do I always fall for the same type?</a><!--/AYBAG:ilgili-->"
   },
   {
-   "id": 57,
+   "id": 56,
    "tur": "html",
    "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz. Kararlar her zaman senindir.",
    "hazir": "Astro Yuvam content is meant for self-awareness and guidance; it is not a definitive prediction. The decisions are always yours."
   },
   {
-   "id": 58,
+   "id": 57,
    "tur": "html",
    "tr": "← Tüm yazılar: Yıldız Günlüğü",
    "hazir": "← All articles: Star Journal"
   },
   {
-   "id": 59,
+   "id": 58,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 60,
+   "id": 59,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 61,
+   "id": 60,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 62,
+   "id": 61,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

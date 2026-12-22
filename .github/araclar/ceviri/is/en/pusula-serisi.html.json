@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Pusula Serisi – Doğum Haritana Göre Kişiye Özel Yol Planı | Astro Yuvam"
+   "tr": "Pusula Serisi – Doğum Haritana Göre Kişiye Özel Yol Planı | Astro Yuvam",
+   "hazir": "Compass Series: A Personal Action Plan from Your Birth Chart | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Yorum değil, plan: doğum haritanın bütününden çıkan gerçek yolları ve her birinin güncel fiyatlarla, senin şehrine, bütçene ve vaktine göre hazırlanmış adım adım planını veren, Astro Yuvam'a özgü rapor serisi. İş, aşk, para, yetenek, yaşam düzeni ve hepsini birleştiren Altın Pusula.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Not a reading, a plan: real paths drawn from your whole birth chart, each with a step-by-step plan built around your city, budget and time, at today's prices."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Pusula Serisi – Doğum Haritana Göre Kişiye Özel Yol Planı | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Compass Series: A Personal Action Plan from Your Birth Chart | Astro Yuvam"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Yorum değil, plan: doğum haritanın bütününden çıkan gerçek yolları ve her birinin güncel fiyatlarla, senin şehrine, bütçene ve vaktine göre hazırlanmış adım adım planını veren, Astro Yuvam'a özgü rapor serisi. İş, aşk, para, yetenek, yaşam düzeni ve hepsini birleştiren Altın Pusula.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Not a reading, a plan: real paths drawn from your whole birth chart, each with a step-by-step plan built around your city, budget and time, at today's prices."
   },
   {
    "id": 9,
@@ -60,6 +65,11 @@
    "tr": [
     "Pusula Serisi — Doğum Haritana Göre Kişiye Özel Yol Planı",
     "Yorum değil, plan: doğum haritanın bütününden çıkan gerçek yolları ve her birinin güncel fiyatlarla, senin şehrine, bütçene ve vaktine göre hazırlanmış adım adım planını veren, Astro Yuvam'a özgü rapor serisi. İş, aşk, para, yetenek, yaşam düzeni ve hepsini birleştiren Altın Pusula.",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "The Compass Series — A Personal Action Plan from Your Birth Chart",
+    "Not a reading, a plan: a report series unique to Astro Yuvam that finds the real paths in your whole birth chart and gives each one a step-by-step plan, at today's prices, built around your city, budget and time. Career, love, money, skills, daily life, and the Gold Compass that brings them all together.",
     "Astro Yuvam"
    ]
   },
@@ -123,922 +133,1091 @@
   {
    "id": 19,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 20,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 20,
+   "tur": "html",
+   "tr": "Pusula Serisi · Kişiye Özel Yol Planı",
+   "hazir": "The Compass Series · Your Personal Action Plan"
+  },
+  {
    "id": 21,
    "tur": "html",
-   "tr": "Pusula Serisi · Kişiye Özel Yol Planı"
+   "tr": "Yorum değil, <em>plan.</em>",
+   "hazir": "Not a reading. <em>A plan.</em>"
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "Yorum değil, <em>plan.</em>"
+   "tr": "Haritan sana neye yatkın olduğunu söyler; ama oturup planını kimse yapmaz. Pusula, doğum haritanın <b style=\"color:var(--dh-ink)\">bütününden çıkan 2–3 gerçek yolu</b> seçer ve her birini bugünün fiyatları, bugünün araçları ve senin koşullarınla adım adım planlar.",
+   "hazir": "Your chart tells you what you're inclined toward, but nobody sits down and makes the plan. The Compass picks <b style=\"color:var(--dh-ink)\">2–3 real paths that come from your whole chart</b> and plans each one step by step, with today's prices, today's tools and your own circumstances."
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "Haritan sana neye yatkın olduğunu söyler; ama oturup planını kimse yapmaz. Pusula, doğum haritanın <b style=\"color:var(--dh-ink)\">bütününden çıkan 2–3 gerçek yolu</b> seçer ve her birini bugünün fiyatları, bugünün araçları ve senin koşullarınla adım adım planlar."
+   "tr": "\n    <span><b>2–3</b> net öneri</span><span>Her öneri en az <b>3 göstergeye</b> dayanır</span><span>Raporun hazırlandığı günün <b>güncel fiyatları</b></span><span>İlk <b>7 gün · 30 gün · 90 gün · 12 ay</b></span><span>Senin şehrin, bütçen, vaktin</span><span>E-postana <b>PDF</b></span>\n  ",
+   "hazir": "\n    <span><b>2–3</b> clear recommendations</span><span>Each one rests on at least <b>3 indicators</b></span><span><b>Current prices</b> as of the day your report is prepared</span><span>First <b>7 days · 30 days · 90 days · 12 months</b></span><span>Your city, your budget, your time</span><span>A <b>PDF</b> in your inbox</span>\n  "
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "\n    <span><b>2–3</b> net öneri</span><span>Her öneri en az <b>3 göstergeye</b> dayanır</span><span>Raporun hazırlandığı günün <b>güncel fiyatları</b></span><span>İlk <b>7 gün · 30 gün · 90 gün · 12 ay</b></span><span>Senin şehrin, bütçen, vaktin</span><span>E-postana <b>PDF</b></span>\n  "
+   "tr": "<b>₺590</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:pusula_is}}</b> · one-time payment"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "<b>₺590</b> · tek seferlik ödeme"
+   "tr": "Altın Pusula: <span data-pusula-fiyat=\"butun\"><b>₺1.490</b> · tek seferlik ödeme</span>",
+   "hazir": "Gold Compass: <span data-pusula-fiyat=\"butun\"><b>{{PRICE:pusula_butun}}</b> · one-time payment</span>"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "Altın Pusula: <span data-pusula-fiyat=\"butun\"><b>₺1.490</b> · tek seferlik ödeme</span>"
+   "tr": "✦ Pusulanı Seç",
+   "hazir": "✦ Choose Your Compass"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "✦ Pusulanı Seç"
+   "tr": "Astro Yuvam'a özgü okuma · yoğunluğa bağlı olarak 48 saat içinde e-postanda · PDF olarak ömür boyu senin",
+   "hazir": "A reading unique to Astro Yuvam · in your inbox within 48 hours, depending on demand · yours to keep forever as a PDF"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "Astro Yuvam'a özgü okuma · yoğunluğa bağlı olarak 48 saat içinde e-postanda · PDF olarak ömür boyu senin"
+   "tr": "Soyut değil, somut",
+   "hazir": "Concrete, not abstract"
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Soyut değil, somut"
+   "tr": "Ne, kime, kaç paraya, hangi araçla, ilk hafta ne",
+   "hazir": "What, for whom, for how much, with which tools, and what to do in week one"
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Ne, kime, kaç paraya, hangi araçla, ilk hafta ne"
+   "tr": "Haritanın bütünü",
+   "hazir": "Your whole chart"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Haritanın bütünü"
+   "tr": "Tek göstergeden sonuç çıkarılmaz",
+   "hazir": "No conclusion is drawn from a single indicator"
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Tek göstergeden sonuç çıkarılmaz"
+   "tr": "Bugüne göre",
+   "hazir": "Grounded in today"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "Bugüne göre"
+   "tr": "Güncel gökyüzü, güncel fiyatlar, gerçek tarihler",
+   "hazir": "Today's sky, today's prices, real dates"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Güncel gökyüzü, güncel fiyatlar, gerçek tarihler"
+   "tr": "Güvenli ödeme",
+   "hazir": "Secure checkout"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "Güvenli ödeme"
+   "tr": "SSL şifreli · kart bilgisi saklanmaz",
+   "hazir": "SSL encrypted · card details never stored"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "SSL şifreli · kart bilgisi saklanmaz"
+   "tr": "Alışılmış okumadan farkı ne?",
+   "hazir": "How is it different from a typical reading?"
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Alışılmış okumadan farkı ne?"
+   "tr": "Aynı harita iki ayrı biçimde okunabilir. Biri seni on seçenekle baş başa bırakır, diğeri önüne yapılacak işi koyar.",
+   "hazir": "The same chart can be read in two very different ways. One leaves you alone with ten options; the other puts the actual work in front of you."
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "Aynı harita iki ayrı biçimde okunabilir. Biri seni on seçenekle baş başa bırakır, diğeri önüne yapılacak işi koyar."
+   "tr": "Alışılmış okuma",
+   "hazir": "A typical reading"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "Alışılmış okuma"
+   "tr": "“Güneş'in şu burçta: şu meslekler sana uygun. Venüs'ün şu burçta: iletişim ya da sanat. Mars'ın şu burçta: sağlık sektörü.”",
+   "hazir": "“Your Sun is in this sign: these careers suit you. Your Venus is in this sign: communication or art. Your Mars is in this sign: healthcare.”"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "“Güneş'in şu burçta: şu meslekler sana uygun. Venüs'ün şu burçta: iletişim ya da sanat. Mars'ın şu burçta: sağlık sektörü.”"
+   "tr": "Her gösterge ayrı bir yöne çeker",
+   "hazir": "Each indicator pulls in a different direction"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Her gösterge ayrı bir yöne çeker"
+   "tr": "On seçenek, sıfır plan",
+   "hazir": "Ten options, zero plan"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "On seçenek, sıfır plan"
+   "tr": "Bütçen, şehrin, vaktin hesaba katılmaz",
+   "hazir": "Your budget, city and time aren't taken into account"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "Bütçen, şehrin, vaktin hesaba katılmaz"
+   "tr": "Okursun, hak verirsin, hayatında bir şey değişmez",
+   "hazir": "You read it, you nod along, and nothing in your life changes"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "Okursun, hak verirsin, hayatında bir şey değişmez"
+   "tr": "Pusula",
+   "hazir": "The Compass"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Pusula"
+   "tr": "Göstergeler tek tek anlatılır, ama sonuç ancak <b>birbirinden bağımsız en az üç gösterge aynı şeyi söylediğinde</b> çıkar.",
+   "hazir": "Indicators are explained one by one, but a conclusion is only drawn <b>when at least three independent indicators say the same thing</b>."
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "Göstergeler tek tek anlatılır, ama sonuç ancak <b>birbirinden bağımsız en az üç gösterge aynı şeyi söylediğinde</b> çıkar."
+   "tr": "Haritanın bütününden 2–3 yol",
+   "hazir": "2–3 paths from your whole chart"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Haritanın bütününden 2–3 yol"
+   "tr": "Birbirine ters düşen göstergeler çözülür: sana özgü olan orada saklıdır",
+   "hazir": "Contradictory indicators get resolved: that's where what's uniquely yours is hiding"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Birbirine ters düşen göstergeler çözülür: sana özgü olan orada saklıdır"
+   "tr": "Koşullarına sığmayan fikir elenir",
+   "hazir": "Ideas that don't fit your circumstances are filtered out"
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "Koşullarına sığmayan fikir elenir"
+   "tr": "Her yol; maliyeti, araçları, takvimi ve hesabıyla gelir",
+   "hazir": "Every path comes with its costs, tools, timeline and numbers"
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Her yol; maliyeti, araçları, takvimi ve hesabıyla gelir"
+   "tr": "Bu okuma yalnızca Astro Yuvam'da",
+   "hazir": "This reading exists only at Astro Yuvam"
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "Bu okuma yalnızca Astro Yuvam'da"
+   "tr": "Pusula, bizim geliştirdiğimiz bir okuma yöntemi. Başka yerde bulamazsın; çünkü işin zor kısmını, yani göstergeleri birbirine bağlayıp hayata çevirmeyi üstleniyor.",
+   "hazir": "The Compass is a reading method we developed. You won't find it anywhere else, because it takes on the hard part: connecting the indicators and turning them into real life."
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "Pusula, bizim geliştirdiğimiz bir okuma yöntemi. Başka yerde bulamazsın; çünkü işin zor kısmını, yani göstergeleri birbirine bağlayıp hayata çevirmeyi üstleniyor."
+   "tr": "Üç gösterge kuralı",
+   "hazir": "The three-indicator rule"
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "Üç gösterge kuralı"
+   "tr": "Bir şeyin raporuna girebilmesi için haritanda <b>birbirinden bağımsız en az üç göstergenin</b> aynı şeyi söylemesi gerekir. Tek bir gezegenden, tek bir burçtan sonuç çıkarılmaz.",
+   "hazir": "For something to make it into your report, <b>at least three independent indicators</b> in your chart have to say the same thing. No conclusion is drawn from a single planet or a single sign."
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "Bir şeyin raporuna girebilmesi için haritanda <b>birbirinden bağımsız en az üç göstergenin</b> aynı şeyi söylemesi gerekir. Tek bir gezegenden, tek bir burçtan sonuç çıkarılmaz."
+   "tr": "Gerçeklik süzgeci",
+   "hazir": "The reality filter"
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "Gerçeklik süzgeci"
+   "tr": "Haritadan çıkan her fikir senin şehrinle, bütçenle, vaktinle ve istemediklerinle karşılaştırılır. Hayatına sığmayan fikir, ne kadar parlak olursa olsun elenir.",
+   "hazir": "Every idea that comes out of your chart is checked against your city, your budget, your time and the things you don't want. An idea that doesn't fit your life is dropped, however brilliant it is."
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "Haritadan çıkan her fikir senin şehrinle, bütçenle, vaktinle ve istemediklerinle karşılaştırılır. Hayatına sığmayan fikir, ne kadar parlak olursa olsun elenir."
+   "tr": "Bugünün tarihi",
+   "hazir": "Today's date"
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "Bugünün tarihi"
+   "tr": "Gökyüzü raporunun hazırlandığı güne göre okunur; fiyatlar ve araçlar o gün derlenir. Rapor “bir gün” demez, <b>tarih</b> verir.",
+   "hazir": "The sky is read as of the day your report is prepared, and prices and tools are gathered that same day. The report doesn't say “someday”; it gives you <b>dates</b>."
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "Gökyüzü raporunun hazırlandığı güne göre okunur; fiyatlar ve araçlar o gün derlenir. Rapor “bir gün” demez, <b>tarih</b> verir."
+   "tr": "Daha önce okuduklarınla çelişirse",
+   "hazir": "If it contradicts something you've read before"
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "Daha önce okuduklarınla çelişirse"
+   "tr": "Başka bir yorumda “sana uygun” denen bir alan Pusula'da çıkmayabilir. O yorumlar tek tek eğilimleri anlatır; Pusula hepsini birlikte tartar ve süzer. Burada yazan, eğilimlerin içinden <b>sana kalan</b>dır.",
+   "hazir": "An area another reading called “right for you” may not show up in your Compass. Those readings describe tendencies one at a time; the Compass weighs them all together and filters them. What's written here is <b>what's left for you</b> out of all those tendencies."
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "Başka bir yorumda “sana uygun” denen bir alan Pusula'da çıkmayabilir. O yorumlar tek tek eğilimleri anlatır; Pusula hepsini birlikte tartar ve süzer. Burada yazan, eğilimlerin içinden <b>sana kalan</b>dır."
+   "tr": "Altın Pusula: hayatının bütün yol planı",
+   "hazir": "Gold Compass: your whole-life roadmap"
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "Altın Pusula: hayatının bütün yol planı"
+   "tr": "Beş pusulanın hepsi, tek seferde ve birbirine bağlanarak. Ayrı ayrı beş rapor değil; aynı haritadan çıkan tek bir bütün.",
+   "hazir": "All five compasses, in one go and connected to each other. Not five separate reports, but one whole that comes from the same chart."
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "Beş pusulanın hepsi, tek seferde ve birbirine bağlanarak. Ayrı ayrı beş rapor değil; aynı haritadan çıkan tek bir bütün."
+   "tr": "Altın Pusula",
+   "hazir": "Gold Compass"
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "Altın Pusula"
+   "tr": "<b style=\"color:var(--dh-ink)\">İş, aşk, para, yetenek ve yaşam düzeni aynı kişinin aynı haftasına sığmak zorunda.</b> Altın Pusula beş alanı birlikte çözer: iş önerin akşamlarını dolduruyorsa günlük düzenin bunu bilir; para planın işinin kazancını yönetir; öğreneceğin beceri iş yolunu besler.",
+   "hazir": "<b style=\"color:var(--dh-ink)\">Career, love, money, skills and daily life all have to fit into the same week of the same person.</b> The Gold Compass solves all five areas together: if your career recommendation fills your evenings, your daily routine knows it; your money plan manages what your work earns; the skill you learn feeds your career path."
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "<b style=\"color:var(--dh-ink)\">İş, aşk, para, yetenek ve yaşam düzeni aynı kişinin aynı haftasına sığmak zorunda.</b> Altın Pusula beş alanı birlikte çözer: iş önerin akşamlarını dolduruyorsa günlük düzenin bunu bilir; para planın işinin kazancını yönetir; öğreneceğin beceri iş yolunu besler."
+   "tr": "Hayatının ana ipliği: beş alanı bağlayan tek tema",
+   "hazir": "The main thread of your life: one theme that connects all five areas"
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "Hayatının ana ipliği: beş alanı bağlayan tek tema"
+   "tr": "Her alan için 1–2 öneri, toplam 7–9 yol; her biri kendi planıyla",
+   "hazir": "1–2 recommendations per area, 7–9 paths in total, each with its own plan"
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "Her alan için 1–2 öneri, toplam 7–9 yol; her biri kendi planıyla"
+   "tr": "Güncel fiyatlar, araçlar, kazanç hesapları",
+   "hazir": "Current prices, tools and earnings calculations"
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "Güncel fiyatlar, araçlar, kazanç hesapları"
+   "tr": "Alanların birbirine nasıl bağlandığı ve hangisinden başlanacağı",
+   "hazir": "How the areas connect, and which one to start with"
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "Alanların birbirine nasıl bağlandığı ve hangisinden başlanacağı"
+   "tr": "Beş alanı kapsayan birleşik 12 aylık takvim",
+   "hazir": "A combined 12-month calendar covering all five areas"
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "Beş alanı kapsayan birleşik 12 aylık takvim"
+   "tr": "“Senin Bir Haftan”: bütün önerilerin tek haftaya yerleşmiş hâli",
+   "hazir": "“A Week in Your Life”: every recommendation placed into a single week"
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "“Senin Bir Haftan”: bütün önerilerin tek haftaya yerleşmiş hâli"
+   "tr": "Sana özel izleme ve okuma listesi, hazır cümleler",
+   "hazir": "A personal watch and reading list, plus ready-to-use phrases"
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "Sana özel izleme ve okuma listesi, hazır cümleler"
+   "tr": "“Bir Sayfada Sen”: saklayacağın tek sayfalık özet",
+   "hazir": "“You on One Page”: a one-page summary to keep"
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "“Bir Sayfada Sen”: saklayacağın tek sayfalık özet"
+   "tr": "<b>₺1.490</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:pusula_butun}}</b> · one-time payment"
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "<b>₺1.490</b> · tek seferlik ödeme"
+   "tr": "Altın Pusula'yı Hazırlat →",
+   "hazir": "Get My Gold Compass →"
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "Altın Pusula'yı Hazırlat →"
+   "tr": "Beş pusula, tek yöntem",
+   "hazir": "Five compasses, one method"
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "Beş pusula, tek yöntem"
+   "tr": "Hangi konuda yol arıyorsan onun pusulasını seç. Hepsi aynı titizlikle hazırlanır; değişen yalnızca haritada bakılan yerler ve planın türüdür.",
+   "hazir": "Pick the compass for the area where you're looking for a path. They're all prepared with the same care; only the parts of the chart we look at and the type of plan change."
   },
   {
    "id": 76,
-   "tur": "html",
-   "tr": "Hangi konuda yol arıyorsan onun pusulasını seç. Hepsi aynı titizlikle hazırlanır; değişen yalnızca haritada bakılan yerler ve planın türüdür."
+   "tur": "attr",
+   "tr": "İş Pusulası",
+   "ad": "alt",
+   "hazir": "Career Compass"
   },
   {
    "id": 77,
-   "tur": "attr",
-   "tr": "İş Pusulası",
-   "ad": "alt"
+   "tur": "html",
+   "tr": "I",
+   "hazir": "I"
   },
   {
    "id": 78,
    "tur": "html",
-   "tr": "I"
+   "tr": "İş Pusulası",
+   "hazir": "Career Compass"
   },
   {
    "id": 79,
    "tur": "html",
-   "tr": "İş Pusulası"
+   "tr": "<b style=\"color:var(--dh-ink)\">Ne iş yapmalıyım, nereden başlamalıyım?</b> Haritanın gösterdiği iş ve kazanç yolu: maaşlı bir uzmanlık, meslek değişimi, serbest çalışma, kendi işin ya da yan gelir. Hangisi çıkıyorsa onun planı.",
+   "hazir": "<b style=\"color:var(--dh-ink)\">What work should I do, and where do I start?</b> The work and income path your chart points to: a salaried specialty, a career change, freelancing, your own business or a side income. Whichever comes up, you get its plan."
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "<b style=\"color:var(--dh-ink)\">Ne iş yapmalıyım, nereden başlamalıyım?</b> Haritanın gösterdiği iş ve kazanç yolu: maaşlı bir uzmanlık, meslek değişimi, serbest çalışma, kendi işin ya da yan gelir. Hangisi çıkıyorsa onun planı."
+   "tr": "Tam olarak ne iş, kime, hangi biçimde",
+   "hazir": "Exactly what work, for whom, and in what form"
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "Tam olarak ne iş, kime, hangi biçimde"
+   "tr": "Kalem kalem başlangıç maliyeti",
+   "hazir": "Startup costs, item by item"
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "Kalem kalem başlangıç maliyeti"
+   "tr": "Öğrenmen gerekenler ve ücretsiz kaynaklar",
+   "hazir": "What you need to learn, and free resources"
   },
   {
    "id": 83,
    "tur": "html",
-   "tr": "Öğrenmen gerekenler ve ücretsiz kaynaklar"
+   "tr": "Fiyat × adet mantığıyla kazanç hesabı",
+   "hazir": "An earnings calculation based on price × volume"
   },
   {
    "id": 84,
    "tur": "html",
-   "tr": "Fiyat × adet mantığıyla kazanç hesabı"
+   "tr": "İş Pusulası'nı Hazırlat →",
+   "hazir": "Get My Career Compass →"
   },
   {
    "id": 85,
-   "tur": "html",
-   "tr": "İş Pusulası'nı Hazırlat →"
+   "tur": "attr",
+   "tr": "Aşk Pusulası",
+   "ad": "alt",
+   "hazir": "Love Compass"
   },
   {
    "id": 86,
-   "tur": "attr",
-   "tr": "Aşk Pusulası",
-   "ad": "alt"
+   "tur": "html",
+   "tr": "II",
+   "hazir": "II"
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "II"
+   "tr": "Aşk Pusulası",
+   "hazir": "Love Compass"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "Aşk Pusulası"
+   "tr": "<b style=\"color:var(--dh-ink)\">Neden hep aynı yere varıyorum, nerede değişir?</b> Sana uyan ilişki biçimi, tekrar eden düğümün nerede başladığı ve doğru zeminde tanışmanın ya da mevcut ilişkini iyileştirmenin planı.",
+   "hazir": "<b style=\"color:var(--dh-ink)\">Why do I always end up in the same place, and where does that change?</b> The kind of relationship that suits you, where your recurring knot begins, and a plan for meeting people in the right setting or improving the relationship you're in."
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "<b style=\"color:var(--dh-ink)\">Neden hep aynı yere varıyorum, nerede değişir?</b> Sana uyan ilişki biçimi, tekrar eden düğümün nerede başladığı ve doğru zeminde tanışmanın ya da mevcut ilişkini iyileştirmenin planı."
+   "tr": "Düğümün başladığı an ve çıkış yolu",
+   "hazir": "The moment the knot begins, and the way out"
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "Düğümün başladığı an ve çıkış yolu"
+   "tr": "Şehrinde sana uyan tanışma zeminleri",
+   "hazir": "The places to meet people in your city that suit you"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "Şehrinde sana uyan tanışma zeminleri"
+   "tr": "Hazır konuşma cümleleri",
+   "hazir": "Ready-to-use conversation phrases"
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Hazır konuşma cümleleri"
+   "tr": "7 · 30 · 90 günlük adımlar",
+   "hazir": "Steps for 7 · 30 · 90 days"
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "7 · 30 · 90 günlük adımlar"
+   "tr": "Aşk Pusulası'nı Hazırlat →",
+   "hazir": "Get My Love Compass →"
   },
   {
    "id": 94,
-   "tur": "html",
-   "tr": "Aşk Pusulası'nı Hazırlat →"
+   "tur": "attr",
+   "tr": "Para Pusulası",
+   "ad": "alt",
+   "hazir": "Money Compass"
   },
   {
    "id": 95,
-   "tur": "attr",
-   "tr": "Para Pusulası",
-   "ad": "alt"
+   "tur": "html",
+   "tr": "III",
+   "hazir": "III"
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "III"
+   "tr": "Para Pusulası",
+   "hazir": "Money Compass"
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "Para Pusulası"
+   "tr": "<b style=\"color:var(--dh-ink)\">Param neden elimde durmuyor, nasıl toparlarım?</b> Harcama ve kazanma tarafındaki düğümün, sana uyan birikim düzeni ve gerçekçi bir ek gelir kanalı. Yatırım tavsiyesi değil; alışkanlık ve düzen planı.",
+   "hazir": "<b style=\"color:var(--dh-ink)\">Why does money never stay with me, and how do I get it together?</b> Your knot on the spending and earning side, a savings routine that suits you and a realistic extra income channel. Not investment advice; a plan for habits and structure."
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "<b style=\"color:var(--dh-ink)\">Param neden elimde durmuyor, nasıl toparlarım?</b> Harcama ve kazanma tarafındaki düğümün, sana uyan birikim düzeni ve gerçekçi bir ek gelir kanalı. Yatırım tavsiyesi değil; alışkanlık ve düzen planı."
+   "tr": "Para düğümün ve tetikleyicileri",
+   "hazir": "Your money knot and its triggers"
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "Para düğümün ve tetikleyicileri"
+   "tr": "Bugün kurulacak düzen, adım adım",
+   "hazir": "The routine to set up today, step by step"
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "Bugün kurulacak düzen, adım adım"
+   "tr": "Güncel bütçe ve birikim araçları",
+   "hazir": "Current budgeting and savings tools"
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "Güncel bütçe ve birikim araçları"
+   "tr": "6 aylık hedef ve takvim",
+   "hazir": "A 6-month goal and timeline"
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "6 aylık hedef ve takvim"
+   "tr": "Para Pusulası'nı Hazırlat →",
+   "hazir": "Get My Money Compass →"
   },
   {
    "id": 103,
-   "tur": "html",
-   "tr": "Para Pusulası'nı Hazırlat →"
+   "tur": "attr",
+   "tr": "Yetenek Pusulası",
+   "ad": "alt",
+   "hazir": "Skills Compass"
   },
   {
    "id": 104,
-   "tur": "attr",
-   "tr": "Yetenek Pusulası",
-   "ad": "alt"
+   "tur": "html",
+   "tr": "IV",
+   "hazir": "IV"
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "IV"
+   "tr": "Yetenek Pusulası",
+   "hazir": "Skills Compass"
   },
   {
    "id": 106,
    "tur": "html",
-   "tr": "Yetenek Pusulası"
+   "tr": "<b style=\"color:var(--dh-ink)\">Neyi öğrenirsem gerçekten karşılığını alırım?</b> Öğrenmene en çok değecek 2–3 beceri, sana uyan öğrenme biçimi ve hafta hafta program.",
+   "hazir": "<b style=\"color:var(--dh-ink)\">What could I learn that would really pay off?</b> The 2–3 skills most worth learning for you, the way of learning that suits you, and a week-by-week program."
   },
   {
    "id": 107,
    "tur": "html",
-   "tr": "<b style=\"color:var(--dh-ink)\">Neyi öğrenirsem gerçekten karşılığını alırım?</b> Öğrenmene en çok değecek 2–3 beceri, sana uyan öğrenme biçimi ve hafta hafta program."
+   "tr": "Becerinin hangi dalı, hangi seviye",
+   "hazir": "Which branch of the skill, at what level"
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "Becerinin hangi dalı, hangi seviye"
+   "tr": "Bugün nerede karşılık buluyor",
+   "hazir": "Where it's in demand today"
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Bugün nerede karşılık buluyor"
+   "tr": "Güncel ücretsiz ve ücretli kaynaklar",
+   "hazir": "Current free and paid resources"
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "Güncel ücretsiz ve ücretli kaynaklar"
+   "tr": "12 haftalık öğrenme programı",
+   "hazir": "A 12-week learning program"
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "12 haftalık öğrenme programı"
+   "tr": "Yetenek Pusulası'nı Hazırlat →",
+   "hazir": "Get My Skills Compass →"
   },
   {
    "id": 112,
-   "tur": "html",
-   "tr": "Yetenek Pusulası'nı Hazırlat →"
+   "tur": "attr",
+   "tr": "Yaşam Pusulası",
+   "ad": "alt",
+   "hazir": "Life Compass"
   },
   {
    "id": 113,
-   "tur": "attr",
-   "tr": "Yaşam Pusulası",
-   "ad": "alt"
+   "tur": "html",
+   "tr": "V",
+   "hazir": "V"
   },
   {
    "id": 114,
    "tur": "html",
-   "tr": "V"
+   "tr": "Yaşam Pusulası",
+   "hazir": "Life Compass"
   },
   {
    "id": 115,
    "tur": "html",
-   "tr": "Yaşam Pusulası"
+   "tr": "<b style=\"color:var(--dh-ink)\">Neden hep yorgunum, nasıl bir düzen bana iyi gelir?</b> Sana uyan günlük ritim, yaşaman gereken ortamın özellikleri ve enerjini tüketen alışkanlık; 30 günlük yeni düzen planıyla.",
+   "hazir": "<b style=\"color:var(--dh-ink)\">Why am I always tired, and what kind of routine would do me good?</b> The daily rhythm that suits you, the qualities of the environment you should live in, and the habit that drains your energy, with a 30-day plan for a new routine."
   },
   {
    "id": 116,
    "tur": "html",
-   "tr": "<b style=\"color:var(--dh-ink)\">Neden hep yorgunum, nasıl bir düzen bana iyi gelir?</b> Sana uyan günlük ritim, yaşaman gereken ortamın özellikleri ve enerjini tüketen alışkanlık; 30 günlük yeni düzen planıyla."
+   "tr": "Bir günün ve bir haftanın somut taslağı",
+   "hazir": "A concrete outline of a day and a week"
   },
   {
    "id": 117,
    "tur": "html",
-   "tr": "Bir günün ve bir haftanın somut taslağı"
+   "tr": "Evde ve çalışma alanında düşük maliyetli değişiklikler",
+   "hazir": "Low-cost changes at home and in your workspace"
   },
   {
    "id": 118,
    "tur": "html",
-   "tr": "Evde ve çalışma alanında düşük maliyetli değişiklikler"
+   "tr": "Taşınmayı düşünüyorsan bakılacak ölçütler",
+   "hazir": "What to look for if you're thinking of moving"
   },
   {
    "id": 119,
    "tur": "html",
-   "tr": "Taşınmayı düşünüyorsan bakılacak ölçütler"
+   "tr": "Hafta hafta 30 günlük plan",
+   "hazir": "A 30-day plan, week by week"
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "Hafta hafta 30 günlük plan"
+   "tr": "Yaşam Pusulası'nı Hazırlat →",
+   "hazir": "Get My Life Compass →"
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "Yaşam Pusulası'nı Hazırlat →"
+   "tr": "Her önerinin içinde ne var?",
+   "hazir": "What's inside each recommendation?"
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "Her önerinin içinde ne var?"
+   "tr": "Önerilerin her biri kendi planıyla gelir. İş Pusulası'nda bir önerinin başlıkları şöyle; diğer pusulalarda başlıklar konuya göre uyarlanır.",
+   "hazir": "Every recommendation comes with its own plan. Here are the headings for one recommendation in the Career Compass; in the other compasses, the headings are adapted to the topic."
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "Önerilerin her biri kendi planıyla gelir. İş Pusulası'nda bir önerinin başlıkları şöyle; diğer pusulalarda başlıklar konuya göre uyarlanır."
+   "tr": "<b>Neden sen</b>Bu önerinin haritanda hangi göstergelerden, nasıl çıktığı.",
+   "hazir": "<b>Why you</b>Which indicators in your chart this recommendation comes from, and how."
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "<b>Neden sen</b>Bu önerinin haritanda hangi göstergelerden, nasıl çıktığı."
+   "tr": "<b>Tam olarak ne</b>Genel alan değil; daraltılmış, bugün yapılabilir tanım.",
+   "hazir": "<b>Exactly what</b>Not a general field, but a narrowed-down description you can act on today."
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "<b>Tam olarak ne</b>Genel alan değil; daraltılmış, bugün yapılabilir tanım."
+   "tr": "<b>Kime</b>Müşteri ya da işveren kim, nerede, ona ilk nasıl ulaşılır.",
+   "hazir": "<b>For whom</b>Who the client or employer is, where they are, and how to reach them first."
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "<b>Kime</b>Müşteri ya da işveren kim, nerede, ona ilk nasıl ulaşılır."
+   "tr": "<b>Başlangıç maliyeti</b>Kalem kalem güncel fiyatlar; ücretsiz ve en ucuz seçenek ayrı.",
+   "hazir": "<b>Startup cost</b>Current prices, item by item; the free and the cheapest options listed separately."
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "<b>Başlangıç maliyeti</b>Kalem kalem güncel fiyatlar; ücretsiz ve en ucuz seçenek ayrı."
+   "tr": "<b>Beceri açığı</b>Neyi biliyorsun, neyi öğrenmelisin, nereden, kaç haftada.",
+   "hazir": "<b>Skill gap</b>What you know, what you need to learn, where, and in how many weeks."
   },
   {
    "id": 128,
    "tur": "html",
-   "tr": "<b>Beceri açığı</b>Neyi biliyorsun, neyi öğrenmelisin, nereden, kaç haftada."
+   "tr": "<b>Araçlar</b>Uygulama, yapay zekâ aracı, platform, ekipman; hangisi ne işe yarar.",
+   "hazir": "<b>Tools</b>Apps, AI tools, platforms, equipment; what each one is for."
   },
   {
    "id": 129,
    "tur": "html",
-   "tr": "<b>Araçlar</b>Uygulama, yapay zekâ aracı, platform, ekipman; hangisi ne işe yarar."
+   "tr": "<b>Takvim</b>İlk 7 gün, 30 gün, 90 gün ve 12 ay için yapılacaklar.",
+   "hazir": "<b>Timeline</b>What to do in the first 7 days, 30 days, 90 days and 12 months."
   },
   {
    "id": 130,
    "tur": "html",
-   "tr": "<b>Takvim</b>İlk 7 gün, 30 gün, 90 gün ve 12 ay için yapılacaklar."
+   "tr": "<b>Kazanç hesabı</b>Fiyat × adet mantığıyla üç senaryo; hesap açıkça gösterilir.",
+   "hazir": "<b>Earnings calculation</b>Three scenarios based on price × volume; the math is shown in full."
   },
   {
    "id": 131,
    "tur": "html",
-   "tr": "<b>Kazanç hesabı</b>Fiyat × adet mantığıyla üç senaryo; hesap açıkça gösterilir."
+   "tr": "<b>Takılacağın yer</b>Haritana göre nerede zorlanacağın ve buna özel çözüm.",
+   "hazir": "<b>Where you'll get stuck</b>Where your chart says you'll struggle, and a solution made for it."
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "<b>Takılacağın yer</b>Haritana göre nerede zorlanacağın ve buna özel çözüm."
+   "tr": "<b>Zamanlama ve karar ölçütü</b>Ne zaman başla, hangi tarihte neye bakıp yön değiştir.",
+   "hazir": "<b>Timing and decision points</b>When to start, and on which date to check what and change course."
   },
   {
    "id": 133,
    "tur": "html",
-   "tr": "<b>Zamanlama ve karar ölçütü</b>Ne zaman başla, hangi tarihte neye bakıp yön değiştir."
+   "tr": "<b style=\"color:var(--dh-ink)\">Planın yanında gelenler.</b> Her pusulanın sonunda, haritandan çıkan sonuçlara göre hazırlanmış “sana özel” bölümler var: neden tam sana göre olduğu açıklanan film ve dizi listesi (Türk ve yabancı), zor anlar için hazır cümleler, sana uyan çalışma ya da öğrenme düzeni, alışverişte senin kuralın, seni dolduran ve boşaltan şeyler gibi. Hangi bölümlerin geleceği pusulanın konusuna göre değişir.",
+   "hazir": "<b style=\"color:var(--dh-ink)\">What comes with the plan.</b> At the end of each compass there are personal sections built from your chart's results, such as a film and TV list (international and Turkish) with an explanation of why each one suits you, ready-to-use phrases for hard moments, the work or study routine that suits you, your personal shopping rule, and the things that fill you up and drain you. Which sections you get depends on the compass's topic."
   },
   {
    "id": 134,
    "tur": "html",
-   "tr": "<b style=\"color:var(--dh-ink)\">Planın yanında gelenler.</b> Her pusulanın sonunda, haritandan çıkan sonuçlara göre hazırlanmış “sana özel” bölümler var: neden tam sana göre olduğu açıklanan film ve dizi listesi (Türk ve yabancı), zor anlar için hazır cümleler, sana uyan çalışma ya da öğrenme düzeni, alışverişte senin kuralın, seni dolduran ve boşaltan şeyler gibi. Hangi bölümlerin geleceği pusulanın konusuna göre değişir."
+   "tr": "Bir örnek: aynı harita, iki sonuç",
+   "hazir": "An example: the same chart, two results"
   },
   {
    "id": 135,
    "tur": "html",
-   "tr": "Bir örnek: aynı harita, iki sonuç"
+   "tr": "Yükselen Oğlak · Güneş Boğa 5. evde · Ay Yengeç 7. evde · Merkür Koç 4. evde · Venüs İkizler 6. evde · Mars Başak 9. evde · Satürn Terazi 10. evde. Alışılmış okuma buradan “yemek ya da finans, iletişim, sağlık sektörü” çıkarır. Pusula ise şunu:",
+   "hazir": "Capricorn rising · Sun in Taurus in the 5th house · Moon in Cancer in the 7th house · Mercury in Aries in the 4th house · Venus in Gemini in the 6th house · Mars in Virgo in the 9th house · Saturn in Libra in the 10th house. A typical reading turns this into “food or finance, communication, healthcare.” The Compass turns it into this:"
   },
   {
    "id": 136,
    "tur": "html",
-   "tr": "Yükselen Oğlak · Güneş Boğa 5. evde · Ay Yengeç 7. evde · Merkür Koç 4. evde · Venüs İkizler 6. evde · Mars Başak 9. evde · Satürn Terazi 10. evde. Alışılmış okuma buradan “yemek ya da finans, iletişim, sağlık sektörü” çıkarır. Pusula ise şunu:"
+   "tr": "Kısa ve net cevap",
+   "hazir": "The short answer"
   },
   {
    "id": 137,
    "tur": "html",
-   "tr": "Kısa ve net cevap"
+   "tr": "Senin için çıkan iş yolları",
+   "hazir": "Your career paths"
   },
   {
    "id": 138,
    "tur": "html",
-   "tr": "Senin için çıkan iş yolları"
+   "tr": "1. öneri · Ana yol",
+   "hazir": "Recommendation 1 · Main path"
   },
   {
    "id": 139,
    "tur": "html",
-   "tr": "1. öneri · Ana yol"
+   "tr": "Sipariş usulü, kişiye özel küçük ölçekli üretim",
+   "hazir": "Small-scale, made-to-order, personalized production"
   },
   {
    "id": 140,
    "tur": "html",
-   "tr": "Sipariş usulü, kişiye özel küçük ölçekli üretim"
+   "tr": "Elle tutulur ve kusursuz iş çıkarma (Güneş Boğa 5. ev, Mars Başak, Yükselen Oğlak) ile tek tek insana hizmet (Ay 7. ev, Venüs 6. ev, Satürn 10. ev) birleşiyor.",
+   "hazir": "Making tangible, flawless work (Sun in Taurus in the 5th house, Mars in Virgo, Capricorn rising) combines with serving people one by one (Moon in the 7th house, Venus in the 6th house, Saturn in the 10th house)."
   },
   {
    "id": 141,
    "tur": "html",
-   "tr": "Elle tutulur ve kusursuz iş çıkarma (Güneş Boğa 5. ev, Mars Başak, Yükselen Oğlak) ile tek tek insana hizmet (Ay 7. ev, Venüs 6. ev, Satürn 10. ev) birleşiyor."
+   "tr": "2. öneri · Hemen başlanabilir yan yol",
+   "hazir": "Recommendation 2 · A side path you can start right away"
   },
   {
    "id": 142,
    "tur": "html",
-   "tr": "2. öneri · Hemen başlanabilir yan yol"
+   "tr": "Evlerde birebir düzen ve yaşam alanı danışmanlığı",
+   "hazir": "One-on-one home organization and living-space consulting"
   },
   {
    "id": 143,
    "tur": "html",
-   "tr": "Evlerde birebir düzen ve yaşam alanı danışmanlığı"
+   "tr": "Neredeyse sıfır sermaye; titizlik ve birebir ilgi temalarının ikisini de kullanır.",
+   "hazir": "Almost zero capital; it uses both the meticulousness and the one-on-one attention themes."
   },
   {
    "id": 144,
    "tur": "html",
-   "tr": "Neredeyse sıfır sermaye; titizlik ve birebir ilgi temalarının ikisini de kullanır."
+   "tr": "Senin için en kritik nokta",
+   "hazir": "Your most critical point"
   },
   {
    "id": 145,
    "tur": "html",
-   "tr": "Senin için en kritik nokta"
+   "tr": "Hız ile sabır arasındaki çekişme",
+   "hazir": "The tug-of-war between speed and patience"
   },
   {
    "id": 146,
    "tur": "html",
-   "tr": "Hız ile sabır arasındaki çekişme"
+   "tr": "Merkür Koç hemen sonuç ister, Satürn 10. evde karşılığın geç geleceğini söyler. Bu kişi üçüncü ayda “olmuyor” deyip bırakmaya yatkın; plan bu yüzden ilk haftadan itibaren küçük ve görünür kazanımlarla kurulur.",
+   "hazir": "Mercury in Aries wants results now; Saturn in the 10th house says the rewards will come late. This person tends to give up in the third month saying “it's not working,” so the plan is built on small, visible wins from the very first week."
   },
   {
    "id": 147,
    "tur": "html",
-   "tr": "Merkür Koç hemen sonuç ister, Satürn 10. evde karşılığın geç geleceğini söyler. Bu kişi üçüncü ayda “olmuyor” deyip bırakmaya yatkın; plan bu yüzden ilk haftadan itibaren küçük ve görünür kazanımlarla kurulur."
+   "tr": "Örnek görünüm — kurgusal bir harita. Seninki kendi doğum bilgilerinden ve koşullarından çıkar.",
+   "hazir": "Sample view — a fictional chart. Yours comes from your own birth details and circumstances."
   },
   {
    "id": 148,
    "tur": "html",
-   "tr": "Örnek görünüm — kurgusal bir harita. Seninki kendi doğum bilgilerinden ve koşullarından çıkar."
+   "tr": "Bu örnekte “sosyal medyada içerik üret” çıkmadı; çünkü harita kalabalığı değil, tek tek insanı gösteriyor. Sende ne çıkacağını senin haritan söyler: bir uzmanlıkta derinleşmek de olabilir, meslek değiştirmek de, kendi işini kurmak da.",
+   "hazir": "In this example, “create content on social media” didn't come up, because the chart points to individual people, not crowds. What comes up for you depends on your chart: it could be going deeper into a specialty, changing careers or starting your own business."
   },
   {
    "id": 149,
    "tur": "html",
-   "tr": "Bu örnekte “sosyal medyada içerik üret” çıkmadı; çünkü harita kalabalığı değil, tek tek insanı gösteriyor. Sende ne çıkacağını senin haritan söyler: bir uzmanlıkta derinleşmek de olabilir, meslek değiştirmek de, kendi işini kurmak da."
+   "tr": "Üç söz veriyoruz",
+   "hazir": "Three promises"
   },
   {
    "id": 150,
    "tur": "html",
-   "tr": "Üç söz veriyoruz"
+   "tr": "Pusula'nın her raporunda değişmeyen üç şey.",
+   "hazir": "Three things that never change in any Compass report."
   },
   {
    "id": 151,
    "tur": "html",
-   "tr": "Pusula'nın her raporunda değişmeyen üç şey."
+   "tr": "Seni tanımadan plan yapmıyoruz",
+   "hazir": "We don't make a plan without getting to know you"
   },
   {
    "id": 152,
    "tur": "html",
-   "tr": "Seni tanımadan plan yapmıyoruz"
+   "tr": "Haritan bütçeni, şehrini, haftada kaç saatin olduğunu bilmez. Sipariş sırasında birkaç kısa soru soruyoruz. Nasıl yazdığın önemli değil; aklına geldiği gibi yaz, biz anlarız.",
+   "hazir": "Your chart doesn't know your budget, your city or how many hours you have a week. So we ask a few short questions when you order. It doesn't matter how you write; just write whatever comes to mind and we'll understand."
   },
   {
    "id": 153,
    "tur": "html",
-   "tr": "Haritan bütçeni, şehrini, haftada kaç saatin olduğunu bilmez. Sipariş sırasında birkaç kısa soru soruyoruz. Nasıl yazdığın önemli değil; aklına geldiği gibi yaz, biz anlarız."
+   "tr": "Rakamlar bugünün rakamları",
+   "hazir": "The numbers are today's numbers"
   },
   {
    "id": 154,
    "tur": "html",
-   "tr": "Rakamlar bugünün rakamları"
+   "tr": "Fiyatlar, araçlar ve piyasa bilgisi raporunun hazırlandığı gün derlenir. Hangi tarihte derlendiği ve kaynakları raporun ekinde yazar.",
+   "hazir": "Prices, tools and market information are gathered on the day your report is prepared. The date they were gathered and the sources are listed in the report's appendix."
   },
   {
    "id": 155,
    "tur": "html",
-   "tr": "Fiyatlar, araçlar ve piyasa bilgisi raporunun hazırlandığı gün derlenir. Hangi tarihte derlendiği ve kaynakları raporun ekinde yazar."
+   "tr": "Takılacağın yeri de söylüyoruz",
+   "hazir": "We also tell you where you'll get stuck"
   },
   {
    "id": 156,
    "tur": "html",
-   "tr": "Takılacağın yeri de söylüyoruz"
+   "tr": "Her plan bir yerde tökezler. Haritana göre nerede zorlanacağını, erteleme mi, fiyat isteyememe mi, çabuk sıkılma mı olduğunu ve o an için hazır çözümünü raporda bulursun.",
+   "hazir": "Every plan stumbles somewhere. In your report you'll find where your chart says you'll struggle, whether it's procrastination, not being able to ask for a fair price or getting bored quickly, and a ready solution for that moment."
   },
   {
    "id": 157,
    "tur": "html",
-   "tr": "Her plan bir yerde tökezler. Haritana göre nerede zorlanacağını, erteleme mi, fiyat isteyememe mi, çabuk sıkılma mı olduğunu ve o an için hazır çözümünü raporda bulursun."
+   "tr": "Nasıl çalışır?",
+   "hazir": "How does it work?"
   },
   {
    "id": 158,
    "tur": "html",
-   "tr": "Nasıl çalışır?"
+   "tr": "Üç adımda pusulan e-postanda.",
+   "hazir": "Your compass in your inbox in three steps."
   },
   {
    "id": 159,
    "tur": "html",
-   "tr": "Üç adımda pusulan e-postanda."
+   "tr": "Bilgilerini ve koşullarını gir",
+   "hazir": "Enter your details and circumstances"
   },
   {
    "id": 160,
    "tur": "html",
-   "tr": "Bilgilerini ve koşullarını gir"
+   "tr": "Doğum tarihi, saati ve yerin; ardından durumunu anlatan birkaç kısa soru. Evler doğum saatine göre hesaplandığı için doğum saati zorunludur.",
+   "hazir": "Your birth date, time and place, then a few short questions about your situation. Because the houses are calculated from your birth time, your birth time is required."
   },
   {
    "id": 161,
    "tur": "html",
-   "tr": "Doğum tarihi, saati ve yerin; ardından durumunu anlatan birkaç kısa soru. Evler doğum saatine göre hesaplandığı için doğum saati zorunludur."
+   "tr": "Güvenle öde",
+   "hazir": "Pay securely"
   },
   {
    "id": 162,
    "tur": "html",
-   "tr": "Güvenle öde"
+   "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz.",
+   "hazir": "Complete your payment by card through our secure checkout. Your card details are never stored."
   },
   {
    "id": 163,
    "tur": "html",
-   "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz."
+   "tr": "Hazır olunca e-postanda",
+   "hazir": "In your inbox when it’s ready"
   },
   {
    "id": 164,
    "tur": "html",
-   "tr": "Hazır olunca e-postanda"
+   "tr": "Pusulan sana özel hazırlanır ve yoğunluğa bağlı olarak 48 saat içinde PDF olarak e-postana gönderilir. Altın Pusula beş alanı birlikte çözdüğü için 72 saat içinde gelir. Ömür boyu senin.",
+   "hazir": "Your compass is prepared just for you and emailed to you as a PDF within 48 hours, depending on demand. Because the Gold Compass solves all five areas together, it arrives within 72 hours. It's yours forever."
   },
   {
    "id": 165,
    "tur": "html",
-   "tr": "Pusulan sana özel hazırlanır ve yoğunluğa bağlı olarak 48 saat içinde PDF olarak e-postana gönderilir. Altın Pusula beş alanı birlikte çözdüğü için 72 saat içinde gelir. Ömür boyu senin."
+   "tr": "\n    <a class=\"dh-btn\" href=\"#pusulalar\">✦ Pusulanı Seç</a>\n  ",
+   "hazir": "\n    <a class=\"dh-btn\" href=\"#pusulalar\">✦ Choose Your Compass</a>\n  "
   },
   {
    "id": 166,
-   "tur": "html",
-   "tr": "\n    <a class=\"dh-btn\" href=\"#pusulalar\">✦ Pusulanı Seç</a>\n  "
-  },
-  {
-   "id": 167,
    "tur": "html",
    "tr": "Sıkça sorulan sorular",
    "hazir": "Frequently asked questions"
   },
   {
+   "id": 167,
+   "tur": "html",
+   "tr": "Aklına takılanların cevabı burada.",
+   "hazir": "Answers to the questions on your mind."
+  },
+  {
    "id": 168,
    "tur": "html",
-   "tr": "Aklına takılanların cevabı burada."
+   "tr": "Pusula'nın diğer raporlarınızdan farkı ne?",
+   "hazir": "How is the Compass different from your other reports?"
   },
   {
    "id": 169,
    "tur": "html",
-   "tr": "Pusula'nın diğer raporlarınızdan farkı ne?"
+   "tr": "Diğer raporlarımız haritanı anlatır ve önündeki dönemleri gösterir. Pusula bir adım öteye geçer: haritanın bütününden 2–3 yol seçer ve her birini maliyeti, araçları, takvimi ve hesabıyla planlar. Kariyer Haritası “hangi alanlar sana uygun” sorusunu yanıtlar; İş Pusulası “hangisini, nasıl, kaç paraya, hangi sırayla yapacağım” sorusunu.",
+   "hazir": "Our other reports describe your chart and show the periods ahead of you. The Compass goes a step further: it picks 2–3 paths from your whole chart and plans each one with its costs, tools, timeline and numbers. The Career & Vocation Chart answers “which fields suit me?”; the Career Compass answers “which one, how, for how much and in what order?”"
   },
   {
    "id": 170,
    "tur": "html",
-   "tr": "Diğer raporlarımız haritanı anlatır ve önündeki dönemleri gösterir. Pusula bir adım öteye geçer: haritanın bütününden 2–3 yol seçer ve her birini maliyeti, araçları, takvimi ve hesabıyla planlar. Kariyer Haritası “hangi alanlar sana uygun” sorusunu yanıtlar; İş Pusulası “hangisini, nasıl, kaç paraya, hangi sırayla yapacağım” sorusunu."
+   "tr": "Altın Pusula ile tek tek pusulaların farkı ne?",
+   "hazir": "What's the difference between the Gold Compass and the single compasses?"
   },
   {
    "id": 171,
    "tur": "html",
-   "tr": "Altın Pusula ile tek tek pusulaların farkı ne?"
+   "tr": "Tek bir pusula bir alana derinlemesine bakar ve o alanda 2–3 yol verir. Altın Pusula beş alanı birlikte çözer: her alan için 1–2 yol çıkarır ve bunları birbirine bağlar; aynı saatleri iki kez harcamayan, aynı bütçeyi paylaşan tek bir plan kurar. Ayrıca birleşik 12 aylık takvim, tek haftaya yerleşmiş program ve tek sayfalık özet yalnızca Altın Pusula'dadır.",
+   "hazir": "A single compass looks deeply at one area and gives you 2–3 paths in it. The Gold Compass solves all five areas together: it finds 1–2 paths for each area and connects them, building one plan that never spends the same hours twice and shares the same budget. The combined 12-month calendar, the program laid out in a single week and the one-page summary are only in the Gold Compass."
   },
   {
    "id": 172,
    "tur": "html",
-   "tr": "Tek bir pusula bir alana derinlemesine bakar ve o alanda 2–3 yol verir. Altın Pusula beş alanı birlikte çözer: her alan için 1–2 yol çıkarır ve bunları birbirine bağlar; aynı saatleri iki kez harcamayan, aynı bütçeyi paylaşan tek bir plan kurar. Ayrıca birleşik 12 aylık takvim, tek haftaya yerleşmiş program ve tek sayfalık özet yalnızca Altın Pusula'dadır."
+   "tr": "Daha önce aldığım raporda başka bir şey yazıyordu. Hangisi doğru?",
+   "hazir": "A report I bought before said something different. Which one is right?"
   },
   {
    "id": 173,
    "tur": "html",
-   "tr": "Daha önce aldığım raporda başka bir şey yazıyordu. Hangisi doğru?"
+   "tr": "İkisi de doğru, ama farklı sorulara cevap veriyorlar. Diğer raporlarımız haritandaki eğilimleri tek tek anlatır: “şuna da yatkınsın, buna da.” Pusula bu eğilimlerin hepsini birlikte tartar, en az üç göstergenin buluştuğu yerleri alır ve bugünkü koşullarına göre süzer. Bu yüzden başka raporda geçen bir alan Pusula'da yer almayabilir; Pusula'da yazan, o eğilimlerin içinden sana kalan yoldur.",
+   "hazir": "Both are right, but they answer different questions. Our other reports describe the tendencies in your chart one by one: “you're inclined toward this, and that too.” The Compass weighs all those tendencies together, takes the places where at least three indicators meet, and filters them through your current circumstances. That's why an area mentioned in another report may not appear in your Compass; what's written in the Compass is the path that's left for you out of those tendencies."
   },
   {
    "id": 174,
    "tur": "html",
-   "tr": "İkisi de doğru, ama farklı sorulara cevap veriyorlar. Diğer raporlarımız haritandaki eğilimleri tek tek anlatır: “şuna da yatkınsın, buna da.” Pusula bu eğilimlerin hepsini birlikte tartar, en az üç göstergenin buluştuğu yerleri alır ve bugünkü koşullarına göre süzer. Bu yüzden başka raporda geçen bir alan Pusula'da yer almayabilir; Pusula'da yazan, o eğilimlerin içinden sana kalan yoldur."
+   "tr": "Neden yalnızca 2–3 öneri?",
+   "hazir": "Why only 2–3 recommendations?"
   },
   {
    "id": 175,
    "tur": "html",
-   "tr": "Neden yalnızca 2–3 öneri?"
+   "tr": "Çünkü on seçenek insanı yine kararsız bırakır. Bir fikrin öneriye dönüşmesi için haritanda birbirinden bağımsız en az üç göstergenin aynı şeyi söylemesi ve senin koşullarına sığması gerekir. Bu elekten geçenler genelde iki ya da üç tanedir.",
+   "hazir": "Because ten options still leave you undecided. For an idea to become a recommendation, at least three independent indicators in your chart have to say the same thing, and it has to fit your circumstances. What makes it through that filter is usually two or three paths."
   },
   {
    "id": 176,
    "tur": "html",
-   "tr": "Çünkü on seçenek insanı yine kararsız bırakır. Bir fikrin öneriye dönüşmesi için haritanda birbirinden bağımsız en az üç göstergenin aynı şeyi söylemesi ve senin koşullarına sığması gerekir. Bu elekten geçenler genelde iki ya da üç tanedir."
+   "tr": "Pusulam ne zaman gelir?",
+   "hazir": "When will I get my compass?"
   },
   {
    "id": 177,
    "tur": "html",
-   "tr": "Pusulam ne zaman gelir?"
+   "tr": "Tek alanlı pusulalar yoğunluğa bağlı olarak 48 saat içinde, Altın Pusula 72 saat içinde PDF olarak e-postana gelir. Diğer raporlarımızdan uzun sürmesinin nedeni basit: yazdıkların tek tek okunuyor, şehrin ve bütçen için güncel araştırma yapılıyor, plan ondan sonra yazılıyor. Gelen kutunda göremezsen spam/gereksiz klasörüne de bak.",
+   "hazir": "Single-area compasses arrive in your inbox as a PDF within 48 hours, depending on demand, and the Gold Compass within 72 hours. The reason it takes longer than our other reports is simple: what you write is read carefully, up-to-date research is done for your city and budget, and only then is the plan written. If you don't see it in your inbox, check your spam/junk folder too."
   },
   {
    "id": 178,
    "tur": "html",
-   "tr": "Tek alanlı pusulalar yoğunluğa bağlı olarak 48 saat içinde, Altın Pusula 72 saat içinde PDF olarak e-postana gelir. Diğer raporlarımızdan uzun sürmesinin nedeni basit: yazdıkların tek tek okunuyor, şehrin ve bütçen için güncel araştırma yapılıyor, plan ondan sonra yazılıyor. Gelen kutunda göremezsen spam/gereksiz klasörüne de bak."
+   "tr": "Doğum saatimi bilmiyorum, alabilir miyim?",
+   "hazir": "I don't know my birth time. Can I still order?"
   },
   {
    "id": 179,
    "tur": "html",
-   "tr": "Doğum saatimi bilmiyorum, alabilir miyim?"
+   "tr": "Pusula evlere ve yükselene dayandığı için doğum saati gerekir. Saatini bilmiyorsan <a href=\"/dogum-saati-nasil-ogrenilir.html\">doğum saati nasıl öğrenilir</a> rehberimize bakabilirsin.",
+   "hazir": "Because the Compass relies on the houses and the Ascendant, your birth time is required. If you don't know it, see our guide on <a href=\"/dogum-saati-nasil-ogrenilir.html\">how to find your birth time</a>."
   },
   {
    "id": 180,
    "tur": "html",
-   "tr": "Pusula evlere ve yükselene dayandığı için doğum saati gerekir. Saatini bilmiyorsan <a href=\"/dogum-saati-nasil-ogrenilir.html\">doğum saati nasıl öğrenilir</a> rehberimize bakabilirsin."
+   "tr": "Sorulara düzgün cevap yazamazsam?",
+   "hazir": "What if I can't write good answers to the questions?"
   },
   {
    "id": 181,
    "tur": "html",
-   "tr": "Sorulara düzgün cevap yazamazsam?"
+   "tr": "Düzgün yazmak zorunda değilsin. Kısa, dağınık, yazım hatalı, aklına geldiği gibi yaz; ne demek istediğin anlaşılır. Anlaşılmayan bir yer olursa tahmin yürütülmez, plan o noktada iki olasılığı da kapsar.",
+   "hazir": "You don't have to write well. Write short, messy, with typos, whatever comes to mind; what you mean will be understood. If something isn't clear, we don't guess; the plan covers both possibilities at that point."
   },
   {
    "id": 182,
    "tur": "html",
-   "tr": "Düzgün yazmak zorunda değilsin. Kısa, dağınık, yazım hatalı, aklına geldiği gibi yaz; ne demek istediğin anlaşılır. Anlaşılmayan bir yer olursa tahmin yürütülmez, plan o noktada iki olasılığı da kapsar."
+   "tr": "Kazanç garantisi veriyor musunuz?",
+   "hazir": "Do you guarantee earnings?"
   },
   {
    "id": 183,
    "tur": "html",
-   "tr": "Kazanç garantisi veriyor musunuz?"
+   "tr": "Hayır. Rapordaki kazanç hesapları “şu fiyattan şu kadar satarsan eline şu geçer” türünden örnek senaryolardır. Plan yolu ve adımları gösterir; yürümek sana kalır. Pusula yatırım tavsiyesi, hukuki görüş ya da tıbbi danışmanlık içermez.",
+   "hazir": "No. The earnings calculations in the report are example scenarios of the “if you sell this many at this price, this is what you'll take home” kind. The plan shows you the path and the steps; walking it is up to you. The Compass doesn't include investment advice, legal opinion or medical counseling."
   },
   {
    "id": 184,
    "tur": "html",
-   "tr": "Hayır. Rapordaki kazanç hesapları “şu fiyattan şu kadar satarsan eline şu geçer” türünden örnek senaryolardır. Plan yolu ve adımları gösterir; yürümek sana kalır. Pusula yatırım tavsiyesi, hukuki görüş ya da tıbbi danışmanlık içermez."
+   "tr": "Rapordaki fiyatlar ne kadar güncel?",
+   "hazir": "How current are the prices in the report?"
   },
   {
    "id": 185,
    "tur": "html",
-   "tr": "Rapordaki fiyatlar ne kadar güncel?"
+   "tr": "Fiyat, araç ve piyasa bilgileri raporunun hazırlandığı gün derlenir; derleme tarihi ve kaynakları raporun ekinde yer alır. Fiyatlar zamanla değiştiği için bir adımı atmadan önce ilgili kaynaktan son hâline bakmanı öneririz.",
+   "hazir": "Price, tool and market information is gathered on the day your report is prepared; the date and sources are listed in the report's appendix. Because prices change over time, we recommend checking the latest figures at the source before you take a step."
   },
   {
    "id": 186,
    "tur": "html",
-   "tr": "Fiyat, araç ve piyasa bilgileri raporunun hazırlandığı gün derlenir; derleme tarihi ve kaynakları raporun ekinde yer alır. Fiyatlar zamanla değiştiği için bir adımı atmadan önce ilgili kaynaktan son hâline bakmanı öneririz."
+   "tr": "Pusula raporlarının fiyatı ne kadar?",
+   "hazir": "How much do the Compass reports cost?"
   },
   {
    "id": 187,
    "tur": "html",
-   "tr": "Pusula raporlarının fiyatı ne kadar?"
+   "tr": "Her Pusula ₺590, beş alanı tek planda birleştiren Altın Pusula ₺1.490'dır. Ödeme tek seferliktir, abonelik yoktur.",
+   "hazir": "Each Compass is {{PRICE:pusula_is}}, and the Gold Compass, which brings all five areas together in one plan, is {{PRICE:pusula_butun}}. It's a one-time payment, with no subscription."
   },
   {
    "id": 188,
    "tur": "html",
-   "tr": "Her Pusula ₺590, beş alanı tek planda birleştiren Altın Pusula ₺1.490'dır. Ödeme tek seferliktir, abonelik yoktur."
+   "tr": "Düşünmesi bizden, yürümesi senden",
+   "hazir": "We do the thinking, you do the walking"
   },
   {
    "id": 189,
    "tur": "html",
-   "tr": "Düşünmesi bizden, yürümesi senden"
+   "tr": "Kendi başına oturup yapmaya vakit bulamadığın hesabı, araştırmayı ve planı biz yapalım. Sana yalnızca ilk adımı atmak kalsın.",
+   "hazir": "Let us do the math, the research and the planning you never find the time to sit down and do yourself. All that's left for you is the first step."
   },
   {
    "id": 190,
    "tur": "html",
-   "tr": "Kendi başına oturup yapmaya vakit bulamadığın hesabı, araştırmayı ve planı biz yapalım. Sana yalnızca ilk adımı atmak kalsın."
+   "tr": "<b>₺590</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:pusula_is}}</b> · one-time payment"
   },
   {
    "id": 191,
    "tur": "html",
-   "tr": "<b>₺590</b> · tek seferlik ödeme"
+   "tr": "Altın Pusula: <span data-pusula-fiyat=\"butun\"><b>₺1.490</b> · tek seferlik ödeme</span>",
+   "hazir": "Gold Compass: <span data-pusula-fiyat=\"butun\"><b>{{PRICE:pusula_butun}}</b> · one-time payment</span>"
   },
   {
    "id": 192,
    "tur": "html",
-   "tr": "Altın Pusula: <span data-pusula-fiyat=\"butun\"><b>₺1.490</b> · tek seferlik ödeme</span>"
+   "tr": "✦ Pusulanı Seç",
+   "hazir": "✦ Choose Your Compass"
   },
   {
    "id": 193,
    "tur": "html",
-   "tr": "✦ Pusulanı Seç"
+   "tr": "Yoğunluğa bağlı olarak 48 saat içinde e-postanda (Altın Pusula 72 saat) · PDF olarak ömür boyu senin",
+   "hazir": "In your inbox within 48 hours, depending on demand (Gold Compass: 72 hours) · yours to keep forever as a PDF"
   },
   {
    "id": 194,
    "tur": "html",
-   "tr": "Yoğunluğa bağlı olarak 48 saat içinde e-postanda (Altın Pusula 72 saat) · PDF olarak ömür boyu senin"
+   "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kazanç hesapları örnek senaryolardır, gelir garantisi değildir. Kararlarınız her zaman size aittir.\n  ",
+   "hazir": "\n    Astro Yuvam reports are meant for self-awareness and guidance. They are not fixed predictions and do not replace medical, psychological, legal or financial advice. Earnings calculations are example scenarios, not an income guarantee. Your decisions are always your own.\n  "
   },
   {
    "id": 195,
    "tur": "html",
-   "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kazanç hesapları örnek senaryolardır, gelir garantisi değildir. Kararlarınız her zaman size aittir.\n  "
+   "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n",
+   "hazir": "\n  © 2026 Astro Yuvam — All rights reserved.<br>\n  <a href=\"/hakkimizda.html\">About Us</a> · <a href=\"/fiyatlar.html\">Prices</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Free Tools</a><br>\n  <a href=\"gizlilik-kvkk.html\">Privacy Policy</a> ·\n  <a href=\"mesafeli-satis.html\">Distance Sales Agreement</a>\n"
   },
   {
    "id": 196,
-   "tur": "html",
-   "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n"
-  },
-  {
-   "id": 197,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 198,
+   "id": 197,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 199,
+   "id": 198,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 200,
+   "id": 199,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

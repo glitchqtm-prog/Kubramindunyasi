@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Vedik Doğum Haritası Raporu (Jyotiṣa) – Nakşatra, Daşa ve Yogalar, 12+ Sayfa PDF | Astro Yuvam"
+   "tr": "Vedik Doğum Haritası Raporu (Jyotiṣa) – Nakşatra, Daşa ve Yogalar, 12+ Sayfa PDF | Astro Yuvam",
+   "hazir": "Vedic Birth Chart Report: Nakshatra, Dasha & Yogas | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Lahiri ayanamsa ile hesaplanan Vedik (Hint) doğum haritası raporu: Lagna, Ay burcu ve doğum nakşatran, Rasi ve Navamşa haritaları, yogalar, Mangal doşa, Sade Sati ve gerçek tarihli daşa dönemlerin.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "A Vedic birth chart report calculated with Lahiri ayanamsa: Lagna, Moon sign and birth nakshatra, Rasi and Navamsa charts, yogas, Sade Sati and dated dashas."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Vedik Doğum Haritası Raporu (Jyotiṣa) – Nakşatra, Daşa ve Yogalar, 12+ Sayfa PDF | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Vedic Birth Chart Report (Jyotiṣa): Nakshatra, Dasha & Yogas, 12+ Page PDF | Astro Yuvam"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Lahiri ayanamsa ile hesaplanan Vedik (Hint) doğum haritası raporu: Lagna, Ay burcu ve doğum nakşatran, Rasi ve Navamşa haritaları, yogalar, Mangal doşa, Sade Sati ve gerçek tarihli daşa dönemlerin.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "A Vedic birth chart report calculated with Lahiri ayanamsa: Lagna, Moon sign and birth nakshatra, Rasi and Navamsa charts, yogas, Sade Sati and dated dashas."
   },
   {
    "id": 9,
@@ -60,6 +65,11 @@
    "tr": [
     "Kişiye Özel Vedik Doğum Haritası Raporu (Jyotiṣa)",
     "Lahiri ayanamsa ile hesaplanan Vedik (Hint) doğum haritası raporu: Lagna, Ay burcu ve doğum nakşatran, Rasi ve Navamşa haritaları, yogalar, Mangal doşa, Sade Sati ve gerçek tarihli daşa dönemlerin.",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Personal Vedic Birth Chart Report (Jyotiṣa)",
+    "A Vedic birth chart report calculated with Lahiri ayanamsa: Lagna, Moon sign and birth nakshatra, Rasi and Navamsa charts, yogas, Sade Sati and dated dashas.",
     "Astro Yuvam"
    ]
   },
@@ -123,837 +133,914 @@
   {
    "id": 19,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 20,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 20,
+   "tur": "html",
+   "tr": "Vedik Astroloji · Jyotiṣa",
+   "hazir": "Vedic Astrology · Jyotiṣa"
+  },
+  {
    "id": 21,
    "tur": "html",
-   "tr": "Vedik Astroloji · Jyotiṣa"
+   "tr": "Vedik haritan: <em>nakşatran ve daşan</em>",
+   "hazir": "Your Vedic chart: <em>your nakshatra and your dasha</em>"
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "Vedik haritan: <em>nakşatran ve daşan</em>"
+   "tr": "Hint astrolojisinde harita yıldız zodyakına göre çıkarılır; bu yüzden Vedik burcun çoğu zaman bildiğinden farklıdır. Bu rapor haritanı <b style=\"color:var(--dh-ink)\">Lahiri ayanamsa</b> ile hesaplar ve şu an hangi gezegen döneminde olduğunu tarihleriyle söyler.",
+   "hazir": "In Indian astrology, the chart is cast in the sidereal zodiac, so your Vedic sign is often different from the one you know. This report calculates your chart with <b style=\"color:var(--dh-ink)\">Lahiri ayanamsa</b> and tells you, with dates, which planetary period you're in right now."
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "Hint astrolojisinde harita yıldız zodyakına göre çıkarılır; bu yüzden Vedik burcun çoğu zaman bildiğinden farklıdır. Bu rapor haritanı <b style=\"color:var(--dh-ink)\">Lahiri ayanamsa</b> ile hesaplar ve şu an hangi gezegen döneminde olduğunu tarihleriyle söyler."
+   "tr": "\n    <span><b>12+</b> sayfa</span><span>Rasi (D1) + Navamşa (D9)</span><span><b>27</b> nakşatra içinden seninki</span><span>Gerçek tarihli daşa takvimi</span><span>E-postana <b>PDF</b></span><span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  ",
+   "hazir": "\n    <span><b>12+</b> pages</span><span>Rasi (D1) + Navamsa (D9)</span><span>Yours out of <b>27</b> nakshatras</span><span>Dasha calendar with real dates</span><span><b>PDF</b> to your inbox</span><span>📄 <b>3</b>-page sample version</span>\n  "
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "\n    <span><b>12+</b> sayfa</span><span>Rasi (D1) + Navamşa (D9)</span><span><b>27</b> nakşatra içinden seninki</span><span>Gerçek tarihli daşa takvimi</span><span>E-postana <b>PDF</b></span><span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  "
+   "tr": "<b>₺350</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:vedik}}</b> · one-time payment"
   },
   {
    "id": 25,
-   "tur": "html",
-   "tr": "<b>₺350</b> · tek seferlik ödeme",
-   "hazir": "<b>{{PRICE:kariyer}}</b> · one-time payment"
-  },
-  {
-   "id": 26,
    "tur": "html",
    "tr": "✦ Raporumu Hazırlat",
    "hazir": "✦ Get My Report"
   },
   {
-   "id": 27,
+   "id": 26,
    "tur": "html",
    "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin",
    "hazir": "Delivered to your inbox when ready · a PDF that’s yours to keep"
   },
   {
-   "id": 28,
+   "id": 27,
    "tur": "html",
    "tr": "Tamamen kişiye özel",
    "hazir": "Fully personalized"
   },
   {
-   "id": 29,
+   "id": 28,
    "tur": "html",
    "tr": "Senin gerçek verinle baştan hesaplanır",
    "hazir": "Calculated from scratch with your real data"
   },
   {
-   "id": 30,
+   "id": 29,
    "tur": "html",
    "tr": "E-postana PDF",
    "hazir": "PDF to your inbox"
   },
   {
-   "id": 31,
+   "id": 30,
    "tur": "html",
    "tr": "Hazır olduğunda e-postana gönderilir",
    "hazir": "Sent to your inbox as soon as it’s ready"
   },
   {
-   "id": 32,
+   "id": 31,
    "tur": "html",
    "tr": "Güvenli ödeme",
    "hazir": "Secure checkout"
   },
   {
-   "id": 33,
+   "id": 32,
    "tur": "html",
    "tr": "SSL şifreli · kart bilgisi saklanmaz",
    "hazir": "SSL encrypted · card details never stored"
   },
   {
-   "id": 34,
+   "id": 33,
    "tur": "html",
    "tr": "Ömür boyu erişim",
    "hazir": "Lifetime access"
   },
   {
-   "id": 35,
+   "id": 34,
    "tur": "html",
    "tr": "PDF senin — istediğin zaman tekrar oku",
    "hazir": "The PDF is yours — reread it any time"
   },
   {
-   "id": 36,
+   "id": 35,
    "tur": "html",
    "tr": "İlk sayfada net cevabın",
    "hazir": "A clear answer on page one"
   },
   {
-   "id": 37,
+   "id": 36,
    "tur": "html",
-   "tr": "Raporun ilk sayfasında cevabın hazır: Vedik yükselenin, Ay burcun, doğum nakşatran, şu an içinde bulunduğun daşa ve alt dönem, Sade Sati ve Mangal doşa durumun."
+   "tr": "Raporun ilk sayfasında cevabın hazır: Vedik yükselenin, Ay burcun, doğum nakşatran, şu an içinde bulunduğun daşa ve alt dönem, Sade Sati ve Mangal doşa durumun.",
+   "hazir": "Your answer is ready on the first page of your report: your Vedic rising sign, your Moon sign, your birth nakshatra, the dasha and sub-period you're in now, and your Sade Sati and Mangal Dosha status."
   },
   {
-   "id": 38,
+   "id": 37,
    "tur": "html",
    "tr": "Kısa ve net cevap",
    "hazir": "The short answer"
   },
   {
+   "id": 38,
+   "tur": "html",
+   "tr": "Vedik haritanın kısa cevabı",
+   "hazir": "Your Vedic chart's short answer"
+  },
+  {
    "id": 39,
    "tur": "html",
-   "tr": "Vedik haritanın kısa cevabı"
+   "tr": "Lagna (Vedik yükselenin)",
+   "hazir": "Lagna (your Vedic rising sign)"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "Lagna (Vedik yükselenin)"
+   "tr": "Yay (Dhanu)",
+   "hazir": "Sagittarius (Dhanu)"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Yay (Dhanu)"
+   "tr": "18.4° · nakşatra Purva Aşadha",
+   "hazir": "18.4° · nakshatra Purva Ashadha"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "18.4° · nakşatra Purva Aşadha"
+   "tr": "Ay burcun (Rashi)",
+   "hazir": "Your Moon sign (Rashi)"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "Ay burcun (Rashi)"
+   "tr": "Aslan (Simha)",
+   "hazir": "Leo (Simha)"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "Aslan (Simha)"
+   "tr": "Vedik Güneş burcun: İkizler",
+   "hazir": "Your Vedic Sun sign: Gemini"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Vedik Güneş burcun: İkizler"
+   "tr": "Doğum nakşatran",
+   "hazir": "Your birth nakshatra"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "Doğum nakşatran"
+   "tr": "Magha · 3. pada",
+   "hazir": "Magha · 3rd pada"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Magha · 3. pada"
+   "tr": "Yöneticisi: Ketu",
+   "hazir": "Ruler: Ketu"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Yöneticisi: Ketu"
+   "tr": "Şu anki dönemin (daşa)",
+   "hazir": "Your current period (dasha)"
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "Şu anki dönemin (daşa)"
+   "tr": "Merkür / Venüs",
+   "hazir": "Mercury / Venus"
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Merkür / Venüs"
+   "tr": "Antardaşa: 12 Mart 2026 – 11 Ocak 2029",
+   "hazir": "Antardasha: March 12, 2026 – January 11, 2029"
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "Antardaşa: 12 Mart 2026 – 11 Ocak 2029"
+   "tr": "Sade Sati",
+   "hazir": "Sade Sati"
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "Sade Sati"
+   "tr": "Şu an değilsin",
+   "hazir": "Not right now"
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "Şu an değilsin"
+   "tr": "Sıradaki: 21 Temmuz 2034 – 2 Ekim 2041",
+   "hazir": "Next: July 21, 2034 – October 2, 2041"
   },
   {
    "id": 54,
-   "tur": "html",
-   "tr": "Sıradaki: 21 Temmuz 2034 – 2 Ekim 2041"
-  },
-  {
-   "id": 55,
    "tur": "html",
    "tr": "Örnek görünüm — seninki kendi doğum bilgilerinden hesaplanır.",
    "hazir": "Sample view — yours is calculated from your own birth details."
   },
   {
-   "id": 56,
+   "id": 55,
    "tur": "html",
    "tr": "Tam olarak ne alıyorsun?",
    "hazir": "What exactly do you get?"
   },
   {
-   "id": 57,
+   "id": 56,
    "tur": "html",
-   "tr": "Raporun içindeki her bölümü satın almadan önce burada görüyorsun. Sanskrit terimler ilk kullanıldıkları yerde Türkçesiyle açıklanır."
+   "tr": "Raporun içindeki her bölümü satın almadan önce burada görüyorsun. Sanskrit terimler ilk kullanıldıkları yerde Türkçesiyle açıklanır.",
+   "hazir": "You see every section of the report here before you buy. Sanskrit terms are explained in plain English the first time they appear."
   },
   {
-   "id": 58,
+   "id": 57,
    "tur": "html",
    "tr": "sayfa",
    "hazir": "pages"
   },
   {
+   "id": 58,
+   "tur": "html",
+   "tr": "graha (gezegen)",
+   "hazir": "grahas (planets)"
+  },
+  {
    "id": 59,
    "tur": "html",
-   "tr": "graha (gezegen)"
+   "tr": "Kuzey Hint çizimi",
+   "hazir": "North Indian style"
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "Kuzey Hint çizimi"
+   "tr": "yıllık daşa döngüsü",
+   "hazir": "-year dasha cycle"
   },
   {
    "id": 61,
-   "tur": "html",
-   "tr": "yıllık daşa döngüsü"
-  },
-  {
-   "id": 62,
    "tur": "html",
    "tr": "I",
    "hazir": "I"
   },
   {
+   "id": 62,
+   "tur": "html",
+   "tr": "Lagna, Ay Burcun ve Nakşatran",
+   "hazir": "Lagna, Your Moon Sign and Your Nakshatra"
+  },
+  {
    "id": 63,
    "tur": "html",
-   "tr": "Lagna, Ay Burcun ve Nakşatran"
+   "tr": "Vedik haritanın kapısı Lagna, kalbi Ay burcu ve doğum nakşatran; Batı burcunla farkı.",
+   "hazir": "Lagna is the doorway to your Vedic chart, your Moon sign and birth nakshatra are its heart; plus how it differs from your Western sign."
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "Vedik haritanın kapısı Lagna, kalbi Ay burcu ve doğum nakşatran; Batı burcunla farkı."
+   "tr": "Lagna ve yöneticisi",
+   "hazir": "Lagna and its ruler"
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "Lagna ve yöneticisi"
+   "tr": "Rashi (Ay burcu) ve anlamı",
+   "hazir": "Your Rashi (Moon sign) and its meaning"
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "Rashi (Ay burcu) ve anlamı"
+   "tr": "Doğum nakşatran, padası ve yöneticisi",
+   "hazir": "Your birth nakshatra, its pada and its ruler"
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "Doğum nakşatran, padası ve yöneticisi"
+   "tr": "Batı ve Vedik burç farkın",
+   "hazir": "The difference between your Western and Vedic signs"
   },
   {
    "id": 68,
-   "tur": "html",
-   "tr": "Batı ve Vedik burç farkın"
-  },
-  {
-   "id": 69,
    "tur": "html",
    "tr": "II",
    "hazir": "II"
   },
   {
+   "id": 69,
+   "tur": "html",
+   "tr": "Gezegenlerin (Graha) ve Evlerin",
+   "hazir": "Your Planets (Grahas) and Houses"
+  },
+  {
    "id": 70,
    "tur": "html",
-   "tr": "Gezegenlerin (Graha) ve Evlerin"
+   "tr": "9 gezegenin burç, ev, nakşatra ve asalet durumu; Güneş'e çok yakın (asta) ve vargottama gezegenler.",
+   "hazir": "The sign, house, nakshatra and dignity of all 9 planets; planets combust (too close to the Sun, asta) and vargottama planets."
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "9 gezegenin burç, ev, nakşatra ve asalet durumu; Güneş'e çok yakın (asta) ve vargottama gezegenler."
+   "tr": "9 graha: burç, ev, nakşatra",
+   "hazir": "The 9 grahas: sign, house, nakshatra"
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "9 graha: burç, ev, nakşatra"
+   "tr": "Yücelme, düşüş, kendi burcu, mulatrikona",
+   "hazir": "Exaltation, debilitation, own sign, moolatrikona"
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "Yücelme, düşüş, kendi burcu, mulatrikona"
+   "tr": "Asta (yanık) ve vargottama gezegenler",
+   "hazir": "Combust (asta) and vargottama planets"
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "Asta (yanık) ve vargottama gezegenler"
+   "tr": "Rasi (D1) haritası — Kuzey Hint çizimi",
+   "hazir": "Rasi (D1) chart — North Indian style"
   },
   {
    "id": 75,
-   "tur": "html",
-   "tr": "Rasi (D1) haritası — Kuzey Hint çizimi"
-  },
-  {
-   "id": 76,
    "tur": "html",
    "tr": "III",
    "hazir": "III"
   },
   {
+   "id": 76,
+   "tur": "html",
+   "tr": "Navamşa ve Yogaların",
+   "hazir": "Your Navamsa and Yogas"
+  },
+  {
    "id": 77,
    "tur": "html",
-   "tr": "Navamşa ve Yogaların"
+   "tr": "Evlilik ve ruhun olgunluğunu gösteren Navamşa (D9) ve haritandaki özel gezegen birleşimleri.",
+   "hazir": "The Navamsa (D9), which shows marriage and the maturity of the soul, and the special planetary combinations in your chart."
   },
   {
    "id": 78,
    "tur": "html",
-   "tr": "Evlilik ve ruhun olgunluğunu gösteren Navamşa (D9) ve haritandaki özel gezegen birleşimleri."
+   "tr": "Navamşa (D9) haritası",
+   "hazir": "Navamsa (D9) chart"
   },
   {
    "id": 79,
    "tur": "html",
-   "tr": "Navamşa (D9) haritası"
+   "tr": "D9'da güçlenen ve zayıflayan gezegenler",
+   "hazir": "Planets that gain or lose strength in the D9"
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "D9'da güçlenen ve zayıflayan gezegenler"
+   "tr": "Yogaların: Raja, Dhana, Gaja Kesari, Pañça Mahapuruşa, Parivartana…",
+   "hazir": "Your yogas: Raja, Dhana, Gaja Kesari, Pancha Mahapurusha, Parivartana…"
   },
   {
    "id": 81,
-   "tur": "html",
-   "tr": "Yogaların: Raja, Dhana, Gaja Kesari, Pañça Mahapuruşa, Parivartana…"
-  },
-  {
-   "id": 82,
    "tur": "html",
    "tr": "IV",
    "hazir": "IV"
   },
   {
+   "id": 82,
+   "tur": "html",
+   "tr": "Mangal Doşa ve Sade Sati",
+   "hazir": "Mangal Dosha and Sade Sati"
+  },
+  {
    "id": 83,
    "tur": "html",
-   "tr": "Mangal Doşa ve Sade Sati"
+   "tr": "Geleneğin iki önemli dikkat noktası; korkutmadan, geleneğin bakışıyla ve dengeleme önerileriyle.",
+   "hazir": "Two key points of attention in the tradition, explained without fearmongering, from the tradition's own perspective and with balancing suggestions."
   },
   {
    "id": 84,
    "tur": "html",
-   "tr": "Geleneğin iki önemli dikkat noktası; korkutmadan, geleneğin bakışıyla ve dengeleme önerileriyle."
+   "tr": "Mangal doşa: var mı, derecesi, iptal nedenleri",
+   "hazir": "Mangal Dosha: whether you have it, its degree, reasons it may be canceled"
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "Mangal doşa: var mı, derecesi, iptal nedenleri"
+   "tr": "Sade Sati: şu an içinde misin, sıradaki dönem",
+   "hazir": "Sade Sati: whether you're in it now, and your next period"
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "Sade Sati: şu an içinde misin, sıradaki dönem"
+   "tr": "Sade Sati'nin üç evresi, burçları ve tarihleri",
+   "hazir": "The three phases of Sade Sati, their signs and dates"
   },
   {
    "id": 87,
-   "tur": "html",
-   "tr": "Sade Sati'nin üç evresi, burçları ve tarihleri"
-  },
-  {
-   "id": 88,
    "tur": "html",
    "tr": "V",
    "hazir": "V"
   },
   {
+   "id": 88,
+   "tur": "html",
+   "tr": "Daşa Takvimin: Hayatının Gezegen Dönemleri",
+   "hazir": "Your Dasha Calendar: The Planetary Periods of Your Life"
+  },
+  {
    "id": 89,
    "tur": "html",
-   "tr": "Daşa Takvimin: Hayatının Gezegen Dönemleri"
+   "tr": "Raporun kalbi: Vimşottari daşa sistemine göre hayatının gezegen dönemleri, gerçek tarihleriyle.",
+   "hazir": "The heart of the report: the planetary periods of your life under the Vimshottari dasha system, with real dates."
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "Raporun kalbi: Vimşottari daşa sistemine göre hayatının gezegen dönemleri, gerçek tarihleriyle."
+   "tr": "Şu anki Mahadaşa ve Antardaşa (tarihleriyle)",
+   "hazir": "Your current Mahadasha and Antardasha (with dates)"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "Şu anki Mahadaşa ve Antardaşa (tarihleriyle)"
+   "tr": "Aktif Mahadaşa'nın tüm alt dönemleri",
+   "hazir": "All sub-periods of your active Mahadasha"
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Aktif Mahadaşa'nın tüm alt dönemleri"
+   "tr": "Sıradaki alt dönem ve sıradaki Mahadaşa",
+   "hazir": "Your next sub-period and next Mahadasha"
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "Sıradaki alt dönem ve sıradaki Mahadaşa"
+   "tr": "Ömür boyu daşa zaman çizelgesi (görsel)",
+   "hazir": "Lifetime dasha timeline (visual)"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "Ömür boyu daşa zaman çizelgesi (görsel)"
+   "tr": "Vedik gelenekten pratik öneriler",
+   "hazir": "Practical suggestions from the Vedic tradition"
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "Vedik gelenekten pratik öneriler"
+   "tr": "Teknik ek: tüm konumlar ve tablolar",
+   "hazir": "Technical appendix: all positions and tables"
   },
   {
    "id": 96,
-   "tur": "html",
-   "tr": "Teknik ek: tüm konumlar ve tablolar"
-  },
-  {
-   "id": 97,
    "tur": "html",
    "tr": "Satın almadan önce gör",
    "hazir": "See it before you buy"
   },
   {
-   "id": 98,
+   "id": 97,
    "tur": "html",
    "tr": "Raporun dilinden bir bölüm — hesaplanan her bulgu, sana ne söylediği ve ne yapabileceğinle birlikte anlatılıyor.",
    "hazir": "A passage in the report's own voice: every calculated finding comes with what it tells you and what you can do with it."
   },
   {
-   "id": 99,
+   "id": 98,
    "tur": "html",
    "tr": "Rapordan bir bölüm",
    "hazir": "An excerpt from the report"
   },
   {
+   "id": 99,
+   "tur": "html",
+   "tr": "Şu Anki Dönemin: Merkür Mahadaşası",
+   "hazir": "Your Current Period: Mercury Mahadasha"
+  },
+  {
    "id": 100,
    "tur": "html",
-   "tr": "Şu Anki Dönemin: Merkür Mahadaşası"
+   "tr": "17 yıl süren Merkür Mahadaşası'nın içindesin ve şu an Venüs Antardaşası'ndasın. Merkür haritanda 7. evde, kendi burcu İkizler'de: bu dönem boyunca hayatının merkezine iletişim, ortaklıklar, anlaşmalar ve öğrenme yerleşir.",
+   "hazir": "You're in the 17-year Mercury Mahadasha, and right now in the Venus Antardasha. Mercury sits in your 7th house, in its own sign of Gemini: throughout this period, communication, partnerships, agreements and learning move to the center of your life."
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "17 yıl süren Merkür Mahadaşası'nın içindesin ve şu an Venüs Antardaşası'ndasın. Merkür haritanda 7. evde, kendi burcu İkizler'de: bu dönem boyunca hayatının merkezine iletişim, ortaklıklar, anlaşmalar ve öğrenme yerleşir."
+   "tr": "Venüs alt dönemi bu temaya estetik ve ilişki rengi katar. Bir iş birliğinin resmileşmesi, yaratıcı bir işin görünür olması ya da bir ilişkinin netleşmesi bu yıllarda öne çıkabilir. Gelenek bu dönemde cuma günlerini güzellik ve cömertlik için değerlendirmeyi önerir.",
+   "hazir": "The Venus sub-period adds a touch of beauty and relationships to this theme. A collaboration becoming official, a creative project getting noticed or a relationship becoming clear may stand out in these years. The tradition suggests using Fridays during this period for beauty and generosity."
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "Venüs alt dönemi bu temaya estetik ve ilişki rengi katar. Bir iş birliğinin resmileşmesi, yaratıcı bir işin görünür olması ya da bir ilişkinin netleşmesi bu yıllarda öne çıkabilir. Gelenek bu dönemde cuma günlerini güzellik ve cömertlik için değerlendirmeyi önerir."
+   "tr": "<span class=\"pill\">🕉️ Daşa ve antardaşa</span><span class=\"pill\">🌙 Nakşatra</span><span class=\"pill\">🪔 Geleneksel öneriler</span>",
+   "hazir": "<span class=\"pill\">🕉️ Dasha and antardasha</span><span class=\"pill\">🌙 Nakshatra</span><span class=\"pill\">🪔 Traditional suggestions</span>"
   },
   {
    "id": 103,
-   "tur": "html",
-   "tr": "<span class=\"pill\">🕉️ Daşa ve antardaşa</span><span class=\"pill\">🌙 Nakşatra</span><span class=\"pill\">🪔 Geleneksel öneriler</span>"
-  },
-  {
-   "id": 104,
    "tur": "html",
    "tr": "📄 3 sayfalık örnek raporu incele",
    "hazir": "📄 See the 3-page sample report"
   },
   {
-   "id": 105,
+   "id": 104,
    "tur": "html",
    "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle",
    "hazir": "A 3-page sample version · taken from a real report, using “Sample Person” details"
   },
   {
-   "id": 106,
+   "id": 105,
    "tur": "html",
    "tr": "Peki bu rapor neye dayanıyor?",
    "hazir": "So what is this report based on?"
   },
   {
+   "id": 106,
+   "tur": "html",
+   "tr": "Vedik astroloji farklı bir zodyak ve farklı teknikler kullanır. Bu rapor geleneğin standart yöntemlerini gerçek efemerisle uygular.",
+   "hazir": "Vedic astrology uses a different zodiac and different techniques. This report applies the tradition's standard methods with a real ephemeris."
+  },
+  {
    "id": 107,
    "tur": "html",
-   "tr": "Vedik astroloji farklı bir zodyak ve farklı teknikler kullanır. Bu rapor geleneğin standart yöntemlerini gerçek efemerisle uygular."
+   "tr": "Lahiri ayanamsa",
+   "hazir": "Lahiri ayanamsa"
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "Lahiri ayanamsa"
+   "tr": "Yıldız (sidereal) zodyakı, Hindistan'ın resmî standardı olan <b style=\"color:var(--dh-ink)\">Lahiri (Chitrapakṣa)</b> ayanamsa ile hesaplanır.",
+   "hazir": "The sidereal zodiac is calculated with <b style=\"color:var(--dh-ink)\">Lahiri (Chitrapakṣa)</b> ayanamsa, India's official standard."
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Yıldız (sidereal) zodyakı, Hindistan'ın resmî standardı olan <b style=\"color:var(--dh-ink)\">Lahiri (Chitrapakṣa)</b> ayanamsa ile hesaplanır."
+   "tr": "Tam burç ev sistemi",
+   "hazir": "Whole sign houses"
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "Tam burç ev sistemi"
+   "tr": "Vedik geleneğe uygun olarak tam burç (whole sign) evleri kullanılır; Rahu ve Ketu ortalama düğümlerdir.",
+   "hazir": "In keeping with Vedic tradition, whole sign houses are used; Rahu and Ketu are the mean nodes."
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "Vedik geleneğe uygun olarak tam burç (whole sign) evleri kullanılır; Rahu ve Ketu ortalama düğümlerdir."
+   "tr": "Vimşottari daşa",
+   "hazir": "Vimshottari dasha"
   },
   {
    "id": 112,
    "tur": "html",
-   "tr": "Vimşottari daşa"
+   "tr": "120 yıllık Vimşottari daşa sistemi, doğum anındaki Ay'ın nakşatra konumundan gün gün hesaplanır; tüm tarihler gerçek takvim tarihidir.",
+   "hazir": "The 120-year Vimshottari dasha system is calculated to the day from the nakshatra position of the Moon at your birth; every date is a real calendar date."
   },
   {
    "id": 113,
-   "tur": "html",
-   "tr": "120 yıllık Vimşottari daşa sistemi, doğum anındaki Ay'ın nakşatra konumundan gün gün hesaplanır; tüm tarihler gerçek takvim tarihidir."
-  },
-  {
-   "id": 114,
    "tur": "html",
    "tr": "Gerçek astronomik veri",
    "hazir": "Real astronomical data"
   },
   {
-   "id": 115,
+   "id": 114,
    "tur": "html",
    "tr": "Gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile yüksek hassasiyetle hesaplanır. Tahmin yok — gerçek gökyüzü.",
    "hazir": "Planet positions are calculated with high precision using the <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b>, the standard in professional astrology software. No guesswork — the real sky."
   },
   {
-   "id": 116,
+   "id": 115,
    "tur": "html",
    "tr": "Kimler için?",
    "hazir": "Who is it for?"
   },
   {
+   "id": 116,
+   "tur": "html",
+   "tr": "Vedik astrolojiyi merak eden",
+   "hazir": "Curious about Vedic astrology"
+  },
+  {
    "id": 117,
    "tur": "html",
-   "tr": "Vedik astrolojiyi merak eden"
+   "tr": "Hint astrolojisinin kendi haritasına ne dediğini görmek isteyenlere.",
+   "hazir": "For anyone who wants to see what Indian astrology says about their own chart."
   },
   {
    "id": 118,
    "tur": "html",
-   "tr": "Hint astrolojisinin kendi haritasına ne dediğini görmek isteyenlere."
+   "tr": "Batı haritasını bilen",
+   "hazir": "Already know your Western chart"
   },
   {
    "id": 119,
    "tur": "html",
-   "tr": "Batı haritasını bilen"
+   "tr": "Batı ve Vedik haritalarını karşılaştırarak daha derin bir tablo arayanlara.",
+   "hazir": "For anyone looking for a deeper picture by comparing their Western and Vedic charts."
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "Batı ve Vedik haritalarını karşılaştırarak daha derin bir tablo arayanlara."
+   "tr": "Hayat dönemlerini anlamak isteyen",
+   "hazir": "Want to understand the chapters of your life"
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "Hayat dönemlerini anlamak isteyen"
+   "tr": "Şu an hangi gezegen döneminde olduğunu ve sıradaki dönemi bilmek isteyenlere.",
+   "hazir": "For anyone who wants to know which planetary period they're in now, and what comes next."
   },
   {
    "id": 122,
-   "tur": "html",
-   "tr": "Şu an hangi gezegen döneminde olduğunu ve sıradaki dönemi bilmek isteyenlere."
-  },
-  {
-   "id": 123,
    "tur": "html",
    "tr": "Nasıl çalışır?",
    "hazir": "How does it work?"
   },
   {
-   "id": 124,
+   "id": 123,
    "tur": "html",
    "tr": "Üç adımda raporun e-postanda.",
    "hazir": "Your report in your inbox in three steps."
   },
   {
-   "id": 125,
+   "id": 124,
    "tur": "html",
    "tr": "Bilgilerini gir",
    "hazir": "Enter your details"
   },
   {
-   "id": 126,
+   "id": 125,
    "tur": "html",
-   "tr": "Doğum tarihi, saati ve yerin. Lagna ve daşa başlangıcı doğum saatine bağlı olduğu için doğum saati zorunludur."
+   "tr": "Doğum tarihi, saati ve yerin. Lagna ve daşa başlangıcı doğum saatine bağlı olduğu için doğum saati zorunludur.",
+   "hazir": "Your birth date, time and place. Your birth time is required, because the Lagna and the start of your dashas depend on it."
   },
   {
-   "id": 127,
+   "id": 126,
    "tur": "html",
    "tr": "Güvenle öde",
    "hazir": "Pay securely"
   },
   {
-   "id": 128,
+   "id": 127,
    "tur": "html",
    "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz.",
    "hazir": "Complete your payment by card through our secure checkout. Your card details are never stored."
   },
   {
-   "id": 129,
+   "id": 128,
    "tur": "html",
    "tr": "Hazır olunca e-postanda",
    "hazir": "In your inbox when it’s ready"
   },
   {
-   "id": 130,
+   "id": 129,
    "tur": "html",
    "tr": "Raporun sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin.",
    "hazir": "Your report is prepared just for you and sent to your inbox as a PDF when it’s ready. It’s yours to keep."
   },
   {
-   "id": 131,
+   "id": 130,
    "tur": "html",
-   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=vedik\">✦ Raporumu Hazırlat — ₺350</a>\n  "
+   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=vedik\">✦ Raporumu Hazırlat — ₺350</a>\n  ",
+   "hazir": "\n    <a class=\"dh-btn\" href=\"order.html?type=vedik\">✦ Get My Report — {{PRICE:vedik}}</a>\n  "
   },
   {
-   "id": 132,
+   "id": 131,
    "tur": "html",
    "tr": "Sıkça sorulan sorular",
    "hazir": "Frequently asked questions"
   },
   {
-   "id": 133,
+   "id": 132,
    "tur": "html",
    "tr": "Aklına takılanların cevabı burada.",
    "hazir": "Answers to the questions on your mind."
   },
   {
-   "id": 134,
+   "id": 133,
    "tur": "html",
    "tr": "Satın almadan önce örnek rapor görebilir miyim?",
    "hazir": "Can I see a sample report before I buy?"
   },
   {
-   "id": 135,
+   "id": 134,
    "tur": "html",
    "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır.",
    "hazir": "Yes. Use the “See the 3-page sample report” button on this page to open a 3-page sample version taken from a real report, using “Sample Person” details. The sample shows you 3 pages of the report; yours is fully personalized and prepared at full length."
   },
   {
+   "id": 135,
+   "tur": "html",
+   "tr": "Vedik burcum neden farklı çıkıyor?",
+   "hazir": "Why is my Vedic sign different?"
+  },
+  {
    "id": 136,
    "tur": "html",
-   "tr": "Vedik burcum neden farklı çıkıyor?"
+   "tr": "Batı astrolojisi mevsimlere bağlı tropikal zodyakı, Vedik astroloji ise yıldızlara bağlı sidereal zodyakı kullanır. Aradaki fark (ayanamsa) bugün yaklaşık 24°'dir; bu yüzden çoğu kişinin Vedik burcu Batı burcundan bir burç geride çıkar.",
+   "hazir": "Western astrology uses the tropical zodiac, which is tied to the seasons; Vedic astrology uses the sidereal zodiac, which is tied to the stars. The gap between them (the ayanamsa) is about 24° today, which is why most people's Vedic sign comes out one sign behind their Western sign."
   },
   {
    "id": 137,
-   "tur": "html",
-   "tr": "Batı astrolojisi mevsimlere bağlı tropikal zodyakı, Vedik astroloji ise yıldızlara bağlı sidereal zodyakı kullanır. Aradaki fark (ayanamsa) bugün yaklaşık 24°'dir; bu yüzden çoğu kişinin Vedik burcu Batı burcundan bir burç geride çıkar."
-  },
-  {
-   "id": 138,
    "tur": "html",
    "tr": "Doğum saatim olmadan alabilir miyim?",
    "hazir": "Can I order without my birth time?"
   },
   {
+   "id": 138,
+   "tur": "html",
+   "tr": "Bu rapor için doğum saati zorunludur. Lagna (Vedik yükselen) ve evler doğum saatine bağlıdır; daşa tarihleri de Ay'ın doğum anındaki kesin konumundan hesaplanır.",
+   "hazir": "A birth time is required for this report. The Lagna (Vedic rising sign) and the houses depend on your birth time, and your dasha dates are calculated from the Moon's exact position at the moment of your birth."
+  },
+  {
    "id": 139,
    "tur": "html",
-   "tr": "Bu rapor için doğum saati zorunludur. Lagna (Vedik yükselen) ve evler doğum saatine bağlıdır; daşa tarihleri de Ay'ın doğum anındaki kesin konumundan hesaplanır."
+   "tr": "Rapor Sanskrit terimlerle mi yazılıyor?",
+   "hazir": "Is the report written in Sanskrit terms?"
   },
   {
    "id": 140,
    "tur": "html",
-   "tr": "Rapor Sanskrit terimlerle mi yazılıyor?"
+   "tr": "Hayır, rapor sade Türkçeyle yazılır. Lagna, nakşatra, daşa gibi terimler ilk kullanıldıkları yerde Türkçesiyle açıklanır.",
+   "hazir": "No, the report is written in plain English. Terms like Lagna, nakshatra and dasha are explained in plain English the first time they appear."
   },
   {
    "id": 141,
-   "tur": "html",
-   "tr": "Hayır, rapor sade Türkçeyle yazılır. Lagna, nakşatra, daşa gibi terimler ilk kullanıldıkları yerde Türkçesiyle açıklanır."
-  },
-  {
-   "id": 142,
    "tur": "html",
    "tr": "Raporum ne kadar sürede gelir?",
    "hazir": "How soon will I get my report?"
   },
   {
-   "id": 143,
+   "id": 142,
    "tur": "html",
    "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir. Gelen kutunda göremezsen spam / gereksiz ya da \"Tanıtımlar\" klasörünü kontrol etmeyi unutma.",
    "hazir": "Once your payment is confirmed, your report is prepared just for you and emailed as a PDF as soon as it's ready. If you don't see it in your inbox, check your spam/junk or \"Promotions\" folder."
   },
   {
-   "id": 144,
+   "id": 143,
    "tur": "html",
    "tr": "Rapor hangi formatta ve ne kadar uzunlukta geliyor?",
    "hazir": "What format is the report, and how long is it?"
   },
   {
-   "id": 145,
+   "id": 144,
    "tur": "html",
-   "tr": "Rapor e-postana PDF olarak gelir ve 12+ sayfadır (verinin yoğunluğuna göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsin."
+   "tr": "Rapor e-postana PDF olarak gelir ve 12+ sayfadır (verinin yoğunluğuna göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsin.",
+   "hazir": "The report is delivered to your inbox as a PDF and runs 12+ pages (it can be a little longer depending on how much your chart has to say). You can read it comfortably on a computer, on your phone or in print, and keep it for life."
   },
   {
-   "id": 146,
+   "id": 145,
    "tur": "html",
    "tr": "Ödeme güvenli mi?",
    "hazir": "Is payment secure?"
   },
   {
-   "id": 147,
+   "id": 146,
    "tur": "html",
    "tr": "Evet. Ödemen güvenli ödeme altyapısı üzerinden, SSL şifrelemeyle alınır; kart bilgilerin tarafımızca saklanmaz. Bilgilerin yalnızca raporunu hazırlamak için kullanılır, üçüncü kişilerle paylaşılmaz.",
    "hazir": "Yes. Payment goes through secure checkout with SSL encryption, and we never store your card details. Your information is used only to prepare your report and is never shared with third parties."
   },
   {
-   "id": 148,
+   "id": 147,
    "tur": "html",
    "tr": "İade veya iptal mümkün mü?",
    "hazir": "Can I get a refund or cancel?"
   },
   {
-   "id": 149,
+   "id": 148,
    "tur": "html",
    "tr": "Raporlar sana özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>.",
    "hazir": "Reports are personalized digital products created on demand, so they can't be refunded once they've been generated. But if a technical error means your report isn't generated or doesn't reach you, we'll generate it again or refund you. You'll find the details in our <a href=\"mesafeli-satis.html\">Terms of Sale</a>."
   },
   {
-   "id": 150,
+   "id": 149,
    "tur": "attr",
    "tr": "Konuyu yakından tanı",
    "ad": "aria-label",
    "hazir": "Get to know the topic"
   },
   {
-   "id": 151,
+   "id": 150,
    "tur": "html",
    "tr": "Konuyu yakından tanı",
    "hazir": "Get to know the topic"
   },
   {
-   "id": 152,
+   "id": 151,
    "tur": "html",
    "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır.",
    "hazir": "Before you get your report, or while you read it, these guides and free tools explain the basics in plain language."
   },
   {
-   "id": 153,
+   "id": 152,
    "tur": "html",
-   "tr": "<a href=\"/astroloji-nedir.html\">Astroloji nedir?</a><a href=\"/ay-burcu-nedir.html\">Ay burcu nedir?</a><a href=\"/yukselen-burc-nedir.html\">Yükselen burç nedir?</a><a href=\"/dogum-haritasi-hesaplama.html\">Ücretsiz doğum haritası</a>"
+   "tr": "<a href=\"/astroloji-nedir.html\">Astroloji nedir?</a><a href=\"/ay-burcu-nedir.html\">Ay burcu nedir?</a><a href=\"/yukselen-burc-nedir.html\">Yükselen burç nedir?</a><a href=\"/dogum-haritasi-hesaplama.html\">Ücretsiz doğum haritası</a>",
+   "hazir": "<a href=\"/astroloji-nedir.html\">What is astrology?</a><a href=\"/ay-burcu-nedir.html\">What is a Moon sign?</a><a href=\"/yukselen-burc-nedir.html\">What is a rising sign?</a><a href=\"/dogum-haritasi-hesaplama.html\">Free birth chart</a>"
   },
   {
-   "id": 154,
+   "id": 153,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 155,
+   "id": 154,
    "tur": "html",
    "tr": "Tamamlayıcı raporlar",
    "hazir": "Complementary reports"
   },
   {
-   "id": 156,
+   "id": 155,
    "tur": "html",
    "tr": "Bu raporla birlikte iyi gider",
    "hazir": "Pairs well with this report"
   },
   {
-   "id": 157,
+   "id": 156,
    "tur": "html",
    "tr": "<b>Karmik Harita</b><span>Ay Düğümleri, Satürn, Chiron ve 12. ev ile ruh görevin; karmik eşiklerin yaşlarıyla birlikte.</span><em>13+ sayfa PDF · ₺300</em>",
    "hazir": "<b>Karmic Chart</b><span>Your soul's task through the lunar nodes, Saturn, Chiron and the 12th house, with your karmic thresholds and the ages they fall at.</span><em>13+ page PDF · {{PRICE:karmik}}</em>"
   },
   {
-   "id": 158,
+   "id": 157,
    "tur": "html",
    "tr": "<b>Doğum Haritası Analizi (Haritanı Tanı)</b><span>Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.</span><em>20+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Birth Chart Report</b><span>Sun, Moon and rising sign, a reading of each of the 12 houses, love, career, money, life purpose and dated forecasts for the next 12 months.</span><em>20+ page PDF · {{PRICE:natal}}</em>"
   },
   {
-   "id": 159,
+   "id": 158,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 159,
+   "tur": "html",
+   "tr": "Yıldızların eski dili",
+   "hazir": "The ancient language of the stars"
+  },
+  {
    "id": 160,
    "tur": "html",
-   "tr": "Yıldızların eski dili"
+   "tr": "Binlerce yıllık Jyotiṣa geleneğiyle nakşatranı, yogalarını ve hayatının gezegen dönemlerini birlikte okuyalım.",
+   "hazir": "Let's read your nakshatra, your yogas and the planetary periods of your life together, through the thousands-of-years-old Jyotiṣa tradition."
   },
   {
    "id": 161,
    "tur": "html",
-   "tr": "Binlerce yıllık Jyotiṣa geleneğiyle nakşatranı, yogalarını ve hayatının gezegen dönemlerini birlikte okuyalım."
+   "tr": "<b>₺350</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:vedik}}</b> · one-time payment"
   },
   {
    "id": 162,
-   "tur": "html",
-   "tr": "<b>₺350</b> · tek seferlik ödeme",
-   "hazir": "<b>{{PRICE:kariyer}}</b> · one-time payment"
-  },
-  {
-   "id": 163,
    "tur": "html",
    "tr": "✦ Raporumu Hazırlat",
    "hazir": "✦ Get My Report"
   },
   {
-   "id": 164,
+   "id": 163,
    "tur": "html",
    "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin",
    "hazir": "Delivered to your inbox when ready · a PDF that’s yours to keep"
   },
   {
-   "id": 165,
+   "id": 164,
    "tur": "html",
    "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  ",
    "hazir": "\n    Astro Yuvam reports are meant for self-awareness and guidance. They don't make definite predictions and are not a substitute for medical, psychological, legal or financial advice. Your decisions are always your own.\n  "
   },
   {
-   "id": 166,
+   "id": 165,
    "tur": "html",
    "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n",
    "hazir": "\n  © 2026 Astro Yuvam — All rights reserved.<br>\n  <a href=\"/hakkimizda.html\">About Us</a> · <a href=\"/fiyatlar.html\">Prices</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Free Tools</a><br>\n  <a href=\"gizlilik-kvkk.html\">Privacy Policy</a> ·\n  <a href=\"mesafeli-satis.html\">Distance Sales Agreement</a>\n"
   },
   {
-   "id": 167,
+   "id": 166,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 168,
+   "id": 167,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 169,
+   "id": 168,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 170,
+   "id": 169,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"
   },
   {
-   "id": 171,
+   "id": 170,
    "tur": "js",
    "tr": "\"ornek-vedik-harita-raporu.pdf\"",
    "baglam": "addEventListener(\"load\",function(){setTimeout(function(){try{fetch(\"ornek-vedik-harita-raporu.pdf\",{method:\"HEAD\"}).then(function(r){if(r.ok)document.getElementById(\"ornek-pdf\")."

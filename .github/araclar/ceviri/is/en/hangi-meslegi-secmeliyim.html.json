@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Hangi Mesleği Seçmeliyim? Doğum Haritasına Göre Meslek ve Kariyer | Astro Yuvam"
+   "tr": "Hangi Mesleği Seçmeliyim? Doğum Haritasına Göre Meslek ve Kariyer | Astro Yuvam",
+   "hazir": "What Career Is Right for Me? Astrology Career Guide | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Hangi mesleği seçmeliyim, bana uygun meslek hangisi? Doğum haritasında MC (tepe noktası), 10. ev ve 6. ev ne anlatır; 12 MC burcuna göre meslek eğilimleri etkileşimli rehberde. Kişiye özel Kariyer Haritası ile 3 meslek alanı.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "What career should I choose? See what your MC, 10th and 6th houses reveal, explore career leanings for all 12 MC signs and find your 3 best-fit career fields."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Hangi Mesleği Seçmeliyim?",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "What Career Should I Choose?"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Hangi mesleği seçmeliyim, bana uygun meslek hangisi? Doğum haritasında MC (tepe noktası), 10. ev ve 6. ev ne anlatır; 12 MC burcuna göre meslek eğilimleri etkileşimli rehberde. Kişiye özel Kariyer Haritası ile 3 meslek alanı.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "What career should I choose? See what your MC, 10th and 6th houses reveal, explore career leanings for all 12 MC signs and find your 3 best-fit career fields."
   },
   {
    "id": 9,
@@ -60,6 +65,16 @@
    "tr": [
     "Hangi Mesleği Seçmeliyim?",
     "Hangi mesleği seçmeliyim, bana uygun meslek hangisi? Doğum haritasında MC (tepe noktası), 10. ev ve 6. ev ne anlatır; 12 MC burcuna göre meslek eğilimleri etkileşimli rehberde. Kişiye özel Kariyer Haritası ile 3 meslek alanı.",
+    "Astro Yuvam",
+    "Astro Yuvam",
+    "AstroYuvam",
+    "astroyuvam.com",
+    "TR",
+    "tr"
+   ],
+   "hazir": [
+    "What Career Should I Choose?",
+    "What career should I choose? See what your MC, 10th and 6th houses reveal, explore career leanings for all 12 MC signs and find your 3 best-fit career fields.",
     "Astro Yuvam",
     "Astro Yuvam",
     "AstroYuvam",
@@ -80,6 +95,16 @@
     "Güneş burcu genel bir eğilim verir ama meslek için tek başına yetmez. Aynı Güneş burcundan iki kişinin MC'si, 10. evi ve Satürn'ü çok farklı olabilir. Bu yüzden meslek sorularında haritanın bütününe bakmak gerekir.",
     "Kariyer değiştirmek için doğru zaman ne zaman?",
     "Transit Jüpiter'in MC'ye ya da 10. eve dokunduğu dönemler genellikle fırsat, Satürn geçişleri ise yeniden yapılanma dönemleri olarak okunur. Kariyer Haritası raporumuz önümüzdeki 24 ayın fırsat ve dikkat dönemlerini gerçek gezegen hareketlerinden tarih tarih verir."
+   ],
+   "hazir": [
+    "How can you tell your career from your birth chart?",
+    "The main place to look is the Midheaven (MC) and the 10th house: they show your place in society and your career direction. The 6th house describes your daily work routine and the 2nd house how you earn money. The positions of the Sun and Saturn also matter for life purpose and lasting success.",
+    "How do I find my MC sign?",
+    "Your MC depends on your birth time. Enter your birth date, time and place in our free birth chart tool, and your Midheaven (MC) sign and degree appear on the cards at the top.",
+    "Should you choose a career based on your zodiac sign?",
+    "Your Sun sign gives a general leaning, but on its own it isn’t enough for a career decision. Two people with the same Sun sign can have very different MCs, 10th houses and Saturn placements. That’s why career questions call for looking at the whole chart.",
+    "When is the right time to change careers?",
+    "Periods when transiting Jupiter touches your MC or 10th house are usually read as times of opportunity, while Saturn transits are read as times of restructuring. Our Career & Vocation Chart report lists the opportunity and caution periods of the next 24 months, date by date, from real planetary movements."
    ]
   },
   {
@@ -96,6 +121,11 @@
     "Astro Yuvam",
     "Yıldız Günlüğü",
     "Hangi Mesleği Seçmeliyim?"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Star Journal",
+    "What Career Should I Choose?"
    ]
   },
   {
@@ -151,459 +181,500 @@
   {
    "id": 21,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 22,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 23,
+   "id": 22,
    "tur": "attr",
    "tr": "Sayfa yolu",
-   "ad": "aria-label"
+   "ad": "aria-label",
+   "hazir": "Breadcrumb"
+  },
+  {
+   "id": 23,
+   "tur": "html",
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#hesaplamalar\">Hesaplamalar</a><span class=\"ay\">›</span><span aria-current=\"page\">Hangi Mesleği Seçmeliyim?</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Star Journal</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#hesaplamalar\">Calculations</a><span class=\"ay\">›</span><span aria-current=\"page\">What Career Should I Choose?</span>"
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#hesaplamalar\">Hesaplamalar</a><span class=\"ay\">›</span><span aria-current=\"page\">Hangi Mesleği Seçmeliyim?</span>"
+   "tr": "Hayat Soruları",
+   "hazir": "Life Questions"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "Hayat Soruları"
+   "tr": "Hangi Mesleği Seçmeliyim?",
+   "hazir": "What Career Should I Choose?"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "Hangi Mesleği Seçmeliyim?"
+   "tr": "Güncelleme: 29 Eylül 2026",
+   "hazir": "Updated: September 29, 2026"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "Güncelleme: 29 Eylül 2026"
+   "tr": "Üniversite tercihinde, iş değişikliğinde ya da ‘ben aslında ne istiyorum?’ dediğin her an bu soru geri gelir. Doğum haritası, doğal yeteneklerinin ve seni besleyen çalışma biçiminin haritasıdır.",
+   "hazir": "When you’re picking a college major, changing jobs, or any time you find yourself asking ‘what do I actually want?’, this question comes back. Your birth chart is a map of your natural talents and the way of working that feeds you."
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "Üniversite tercihinde, iş değişikliğinde ya da ‘ben aslında ne istiyorum?’ dediğin her an bu soru geri gelir. Doğum haritası, doğal yeteneklerinin ve seni besleyen çalışma biçiminin haritasıdır."
+   "tr": "<b>Kısa cevap:</b> Doğum haritasında meslek için ilk bakılacak yer <b>Tepe Noktası (MC)</b> ve 10. evdir; ardından günlük çalışma düzenini gösteren 6. ev ve para kazanma yolunu gösteren 2. ev gelir. MC burcun, hangi alanda görünür olmak ve iz bırakmak istediğini anlatır. Aşağıdan MC burcunu seç ve yatkın olabileceğin alanları gör.",
+   "hazir": "<b>Short answer:</b> In your birth chart, the first place to look for career is the <b>Midheaven (MC)</b> and the 10th house; next come the 6th house, which shows your daily work routine, and the 2nd house, which shows how you earn money. Your MC sign tells you where you want to be visible and leave your mark. Choose your MC sign below to see the fields you may be drawn to."
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "<b>Kısa cevap:</b> Doğum haritasında meslek için ilk bakılacak yer <b>Tepe Noktası (MC)</b> ve 10. evdir; ardından günlük çalışma düzenini gösteren 6. ev ve para kazanma yolunu gösteren 2. ev gelir. MC burcun, hangi alanda görünür olmak ve iz bırakmak istediğini anlatır. Aşağıdan MC burcunu seç ve yatkın olabileceğin alanları gör."
+   "tr": "Etkileşimli rehber",
+   "hazir": "Interactive guide"
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Etkileşimli rehber"
+   "tr": "MC (Tepe Noktası) burcun hangisi?",
+   "hazir": "What is your MC (Midheaven) sign?"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "MC (Tepe Noktası) burcun hangisi?"
+   "tr": "♈︎ Koç",
+   "hazir": "♈︎ Aries"
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "♈︎ Koç",
-   "hazir": "♈︎ The Ram"
+   "tr": "♉︎ Boğa",
+   "hazir": "♉︎ Taurus"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "♉︎ Boğa"
+   "tr": "♊︎ İkizler",
+   "hazir": "♊︎ Gemini"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "♊︎ İkizler"
+   "tr": "♋︎ Yengeç",
+   "hazir": "♋︎ The Crab"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "♋︎ Yengeç"
+   "tr": "♌︎ Aslan",
+   "hazir": "♌︎ Leo"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "♌︎ Aslan"
+   "tr": "♍︎ Başak",
+   "hazir": "♍︎ Virgo"
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "♍︎ Başak"
+   "tr": "♎︎ Terazi",
+   "hazir": "♎︎ The Scales"
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "♎︎ Terazi"
+   "tr": "♏︎ Akrep",
+   "hazir": "♏︎ Scorpio"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "♏︎ Akrep"
+   "tr": "♐︎ Yay",
+   "hazir": "♐︎ The Archer"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "♐︎ Yay"
+   "tr": "♑︎ Oğlak",
+   "hazir": "♑︎ The Sea-Goat"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "♑︎ Oğlak"
+   "tr": "♒︎ Kova",
+   "hazir": "♒︎ Aquarius"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "♒︎ Kova"
+   "tr": "♓︎ Balık",
+   "hazir": "♓︎ Pisces"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "♓︎ Balık"
+   "tr": "♈︎ MC Koç: Öncü ve girişimci",
+   "hazir": "♈︎ MC Aries: Pioneering and enterprising"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "♈︎ MC Koç: Öncü ve girişimci"
+   "tr": "<b>Yatkın olabileceğin alanlar:</b> Kendi işini kurmak, spor, acil durum ve güvenlik meslekleri, mühendislik, satış ve liderlik isteyen roller.",
+   "hazir": "<b>Fields you may be drawn to:</b> Starting your own business, sports, emergency and security services, engineering, sales and roles that call for leadership."
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "<b>Yatkın olabileceğin alanlar:</b> Kendi işini kurmak, spor, acil durum ve güvenlik meslekleri, mühendislik, satış ve liderlik isteyen roller."
+   "tr": "<b>Dikkat:</b> Rutin ve yavaş ilerleyen yapılar seni çabuk sıkar.",
+   "hazir": "<b>Watch out:</b> Routine, slow-moving structures bore you quickly."
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "<b>Dikkat:</b> Rutin ve yavaş ilerleyen yapılar seni çabuk sıkar."
+   "tr": "MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.",
+   "hazir": "MC alone doesn’t decide your career; the planets in your 10th house, the ruler of your MC, and your 2nd and 6th houses complete the picture."
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar."
+   "tr": "MC burcunu bilmiyorsan <a href=\"/dogum-haritasi-hesaplama.html\">ücretsiz doğum haritanı</a> çıkar; en üstteki kartlarda yazar.",
+   "hazir": "If you don’t know your MC sign, get your <a href=\"/dogum-haritasi-hesaplama.html\">free birth chart</a>; it’s shown on the cards at the top."
   },
   {
    "id": 48,
-   "tur": "html",
-   "tr": "MC burcunu bilmiyorsan <a href=\"/dogum-haritasi-hesaplama.html\">ücretsiz doğum haritanı</a> çıkar; en üstteki kartlarda yazar."
-  },
-  {
-   "id": 49,
    "tur": "js",
    "tr": "\"Koç\"",
    "baglam": "(function(){var V={\"Koç\": \"<p class=\\\"hy-bs\\\">♈︎ MC Koç: Öncü ve girişimci</p><p><b>Yatkın olabileceğin "
   },
   {
-   "id": 50,
+   "id": 49,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">♈︎ MC Koç: Öncü ve girişimci</p><p><b>Yatkın olabileceğin alanlar:</b> Kendi işini kurmak, spor, acil durum ve güvenlik meslekleri, mühendislik, satış ve liderlik isteyen roller.</p><p class=\\\"dikkat\\\"><b>Dikkat:</b> Rutin ve yavaş ilerleyen yapılar seni çabuk sıkar.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\"",
    "baglam": "(function(){var V={\"Koç\": \"<p class=\\\"hy-bs\\\">♈︎ MC Koç: Öncü ve girişimci</p><p><b>Yatkın olabileceğin alanlar:</b> Kendi işini kurmak, spor, acil durum ve güvenlik meslekleri, mühendislik, satış ve liderlik isteyen roller.</p><p class=\\\"dikkat\\\"><b>Dikkat:</b> Rutin ve yavaş ilerleyen yapılar seni çabuk sıkar.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Boğa\": \"<p class=\\\"hy-bs\\\">♉︎ MC Boğa: Kalıcı değer üreten</p><p><b>Yatkın ol"
   },
   {
-   "id": 51,
+   "id": 50,
    "tur": "js",
    "tr": "\"Boğa\"",
    "baglam": "ni çabuk sıkar.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Boğa\": \"<p class=\\\"hy-bs\\\">♉︎ MC Boğa: Kalıcı değer üreten</p><p><b>Yatkın olabileceğ"
   },
   {
-   "id": 52,
+   "id": 51,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">♉︎ MC Boğa: Kalıcı değer üreten</p><p><b>Yatkın olabileceğin alanlar:</b> Finans ve bankacılık, gayrimenkul, gastronomi, tarım, tasarım, müzik ve güzellik sektörü.</p><p class=\\\"dikkat\\\"><b>Dikkat:</b> Sürekli değişen, güvencesiz ortamlar enerjini düşürebilir.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\"",
    "baglam": " sıkar.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Boğa\": \"<p class=\\\"hy-bs\\\">♉︎ MC Boğa: Kalıcı değer üreten</p><p><b>Yatkın olabileceğin alanlar:</b> Finans ve bankacılık, gayrimenkul, gastronomi, tarım, tasarım, müzik ve güzellik sektörü.</p><p class=\\\"dikkat\\\"><b>Dikkat:</b> Sürekli değişen, güvencesiz ortamlar enerjini düşürebilir.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"İkizler\": \"<p class=\\\"hy-bs\\\">♊︎ MC İkizler: İletişimci ve çok yönlü</p><p><b"
   },
   {
-   "id": 53,
+   "id": 52,
    "tur": "js",
    "tr": "\"İkizler\"",
    "baglam": "ni düşürebilir.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"İkizler\": \"<p class=\\\"hy-bs\\\">♊︎ MC İkizler: İletişimci ve çok yönlü</p><p><b>Yatkın ola"
   },
   {
-   "id": 54,
+   "id": 53,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">♊︎ MC İkizler: İletişimci ve çok yönlü</p><p><b>Yatkın olabileceğin alanlar:</b> Gazetecilik, yazarlık, dijital içerik, öğretmenlik, pazarlama, çeviri ve ticaret.</p><p class=\\\"dikkat\\\"><b>Dikkat:</b> Tek bir işe kapanıp kalmak seni köreltebilir; çeşitlilik ihtiyacın.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\"",
    "baglam": "lir.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"İkizler\": \"<p class=\\\"hy-bs\\\">♊︎ MC İkizler: İletişimci ve çok yönlü</p><p><b>Yatkın olabileceğin alanlar:</b> Gazetecilik, yazarlık, dijital içerik, öğretmenlik, pazarlama, çeviri ve ticaret.</p><p class=\\\"dikkat\\\"><b>Dikkat:</b> Tek bir işe kapanıp kalmak seni köreltebilir; çeşitlilik ihtiyacın.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Yengeç\": \"<p class=\\\"hy-bs\\\">♋︎ MC Yengeç: Koruyan ve besleyen</p><p><b>Yatkı"
   },
   {
-   "id": 55,
+   "id": 54,
    "tur": "js",
    "tr": "\"Yengeç\"",
    "baglam": "ilik ihtiyacın.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Yengeç\": \"<p class=\\\"hy-bs\\\">♋︎ MC Yengeç: Koruyan ve besleyen</p><p><b>Yatkın olabilec"
   },
   {
-   "id": 56,
+   "id": 55,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">♋︎ MC Yengeç: Koruyan ve besleyen</p><p><b>Yatkın olabileceğin alanlar:</b> Sağlık ve bakım, psikolojik danışmanlık, eğitim (özellikle çocuklar), gıda, emlak ve aile işletmeleri.</p><p class=\\\"dikkat\\\"><b>Dikkat:</b> Soğuk, yalnızca rakamlara odaklı ortamlarda kendini yabancı hissedebilirsin.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\"",
    "baglam": "acın.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Yengeç\": \"<p class=\\\"hy-bs\\\">♋︎ MC Yengeç: Koruyan ve besleyen</p><p><b>Yatkın olabileceğin alanlar:</b> Sağlık ve bakım, psikolojik danışmanlık, eğitim (özellikle çocuklar), gıda, emlak ve aile işletmeleri.</p><p class=\\\"dikkat\\\"><b>Dikkat:</b> Soğuk, yalnızca rakamlara odaklı ortamlarda kendini yabancı hissedebilirsin.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Aslan\": \"<p class=\\\"hy-bs\\\">♌︎ MC Aslan: Sahnede ve görünür</p><p><b>Yatkın o"
   },
   {
-   "id": 57,
+   "id": 56,
    "tur": "js",
    "tr": "\"Aslan\"",
    "baglam": "issedebilirsin.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Aslan\": \"<p class=\\\"hy-bs\\\">♌︎ MC Aslan: Sahnede ve görünür</p><p><b>Yatkın olabileceğ"
   },
   {
-   "id": 58,
+   "id": 57,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">♌︎ MC Aslan: Sahnede ve görünür</p><p><b>Yatkın olabileceğin alanlar:</b> Sanat ve eğlence, yöneticilik, marka yüzü olmak, eğitmenlik, lüks ve yaratıcı sektörler.</p><p class=\\\"dikkat\\\"><b>Dikkat:</b> Emeğinin görünmediği, takdir edilmediği yerlerde hevesini kaybedersin.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\"",
    "baglam": "irsin.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Aslan\": \"<p class=\\\"hy-bs\\\">♌︎ MC Aslan: Sahnede ve görünür</p><p><b>Yatkın olabileceğin alanlar:</b> Sanat ve eğlence, yöneticilik, marka yüzü olmak, eğitmenlik, lüks ve yaratıcı sektörler.</p><p class=\\\"dikkat\\\"><b>Dikkat:</b> Emeğinin görünmediği, takdir edilmediği yerlerde hevesini kaybedersin.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Başak\": \"<p class=\\\"hy-bs\\\">♍︎ MC Başak: Uzman ve düzen kuran</p><p><b>Yatkın"
   },
   {
-   "id": 59,
+   "id": 58,
    "tur": "js",
    "tr": "\"Başak\"",
    "baglam": "ni kaybedersin.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Başak\": \"<p class=\\\"hy-bs\\\">♍︎ MC Başak: Uzman ve düzen kuran</p><p><b>Yatkın olabilec"
   },
   {
-   "id": 60,
+   "id": 59,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">♍︎ MC Başak: Uzman ve düzen kuran</p><p><b>Yatkın olabileceğin alanlar:</b> Sağlık, analiz ve veri, muhasebe, editörlük, araştırma, beslenme ve kalite kontrol.</p><p class=\\\"dikkat\\\"><b>Dikkat:</b> Dağınık, plansız ortamlar seni gereğinden fazla yorabilir.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\"",
    "baglam": "ersin.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Başak\": \"<p class=\\\"hy-bs\\\">♍︎ MC Başak: Uzman ve düzen kuran</p><p><b>Yatkın olabileceğin alanlar:</b> Sağlık, analiz ve veri, muhasebe, editörlük, araştırma, beslenme ve kalite kontrol.</p><p class=\\\"dikkat\\\"><b>Dikkat:</b> Dağınık, plansız ortamlar seni gereğinden fazla yorabilir.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Terazi\": \"<p class=\\\"hy-bs\\\">♎︎ MC Terazi: Dengeleyen ve estetik</p><p><b>Yat"
   },
   {
-   "id": 61,
+   "id": 60,
    "tur": "js",
    "tr": "\"Terazi\"",
    "baglam": "azla yorabilir.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Terazi\": \"<p class=\\\"hy-bs\\\">♎︎ MC Terazi: Dengeleyen ve estetik</p><p><b>Yatkın olabil"
   },
   {
-   "id": 62,
+   "id": 61,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">♎︎ MC Terazi: Dengeleyen ve estetik</p><p><b>Yatkın olabileceğin alanlar:</b> Hukuk, diplomasi, insan kaynakları, tasarım, moda, danışmanlık ve arabuluculuk.</p><p class=\\\"dikkat\\\"><b>Dikkat:</b> Sürekli çatışma olan işler iç dengeni bozar.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\"",
    "baglam": "ilir.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Terazi\": \"<p class=\\\"hy-bs\\\">♎︎ MC Terazi: Dengeleyen ve estetik</p><p><b>Yatkın olabileceğin alanlar:</b> Hukuk, diplomasi, insan kaynakları, tasarım, moda, danışmanlık ve arabuluculuk.</p><p class=\\\"dikkat\\\"><b>Dikkat:</b> Sürekli çatışma olan işler iç dengeni bozar.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Akrep\": \"<p class=\\\"hy-bs\\\">♏︎ MC Akrep: Derinlere inen</p><p><b>Yatkın olabi"
   },
   {
-   "id": 63,
+   "id": 62,
    "tur": "js",
    "tr": "\"Akrep\"",
    "baglam": " dengeni bozar.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Akrep\": \"<p class=\\\"hy-bs\\\">♏︎ MC Akrep: Derinlere inen</p><p><b>Yatkın olabileceğin a"
   },
   {
-   "id": 64,
+   "id": 63,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">♏︎ MC Akrep: Derinlere inen</p><p><b>Yatkın olabileceğin alanlar:</b> Psikoloji, araştırma, finans ve yatırım, cerrahi, kriz yönetimi, dedektiflik ve dönüşüm işleri.</p><p class=\\\"dikkat\\\"><b>Dikkat:</b> Yüzeysel, anlamsız bulduğun işlerde uzun süre kalamazsın.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\"",
    "baglam": "bozar.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Akrep\": \"<p class=\\\"hy-bs\\\">♏︎ MC Akrep: Derinlere inen</p><p><b>Yatkın olabileceğin alanlar:</b> Psikoloji, araştırma, finans ve yatırım, cerrahi, kriz yönetimi, dedektiflik ve dönüşüm işleri.</p><p class=\\\"dikkat\\\"><b>Dikkat:</b> Yüzeysel, anlamsız bulduğun işlerde uzun süre kalamazsın.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Yay\": \"<p class=\\\"hy-bs\\\">♐︎ MC Yay: Ufuk açan</p><p><b>Yatkın olabileceğin a"
   },
   {
-   "id": 65,
+   "id": 64,
    "tur": "js",
    "tr": "\"Yay\"",
    "baglam": "üre kalamazsın.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Yay\": \"<p class=\\\"hy-bs\\\">♐︎ MC Yay: Ufuk açan</p><p><b>Yatkın olabileceğin alanlar:"
   },
   {
-   "id": 66,
+   "id": 65,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">♐︎ MC Yay: Ufuk açan</p><p><b>Yatkın olabileceğin alanlar:</b> Akademi, yayıncılık, turizm, uluslararası işler, hukuk, eğitim ve felsefe.</p><p class=\\\"dikkat\\\"><b>Dikkat:</b> Dar, kısıtlayıcı, özgürlüğü olmayan yapılar seni boğar.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\"",
    "baglam": "amazsın.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Yay\": \"<p class=\\\"hy-bs\\\">♐︎ MC Yay: Ufuk açan</p><p><b>Yatkın olabileceğin alanlar:</b> Akademi, yayıncılık, turizm, uluslararası işler, hukuk, eğitim ve felsefe.</p><p class=\\\"dikkat\\\"><b>Dikkat:</b> Dar, kısıtlayıcı, özgürlüğü olmayan yapılar seni boğar.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Oğlak\": \"<p class=\\\"hy-bs\\\">♑︎ MC Oğlak: İnşa eden ve yöneten</p><p><b>Yatkın"
   },
   {
-   "id": 67,
+   "id": 66,
    "tur": "js",
    "tr": "\"Oğlak\"",
    "baglam": "lar seni boğar.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Oğlak\": \"<p class=\\\"hy-bs\\\">♑︎ MC Oğlak: İnşa eden ve yöneten</p><p><b>Yatkın olabilec"
   },
   {
-   "id": 68,
+   "id": 67,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">♑︎ MC Oğlak: İnşa eden ve yöneten</p><p><b>Yatkın olabileceğin alanlar:</b> Yöneticilik, devlet ve kurumlar, mühendislik, mimarlık, finans ve uzun vadeli kariyer basamakları.</p><p class=\\\"dikkat\\\"><b>Dikkat:</b> Sonuç görmediğin, hedefsiz işler motivasyonunu düşürür.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\"",
    "baglam": "boğar.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Oğlak\": \"<p class=\\\"hy-bs\\\">♑︎ MC Oğlak: İnşa eden ve yöneten</p><p><b>Yatkın olabileceğin alanlar:</b> Yöneticilik, devlet ve kurumlar, mühendislik, mimarlık, finans ve uzun vadeli kariyer basamakları.</p><p class=\\\"dikkat\\\"><b>Dikkat:</b> Sonuç görmediğin, hedefsiz işler motivasyonunu düşürür.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Kova\": \"<p class=\\\"hy-bs\\\">♒︎ MC Kova: Yenilikçi ve özgün</p><p><b>Yatkın ola"
   },
   {
-   "id": 69,
+   "id": 68,
    "tur": "js",
    "tr": "\"Kova\"",
    "baglam": "yonunu düşürür.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Kova\": \"<p class=\\\"hy-bs\\\">♒︎ MC Kova: Yenilikçi ve özgün</p><p><b>Yatkın olabileceği"
   },
   {
-   "id": 70,
+   "id": 69,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">♒︎ MC Kova: Yenilikçi ve özgün</p><p><b>Yatkın olabileceğin alanlar:</b> Teknoloji, yazılım, bilim, sosyal girişimcilik, topluluk yönetimi, astroloji ve alternatif alanlar.</p><p class=\\\"dikkat\\\"><b>Dikkat:</b> Katı hiyerarşi ve ‘hep böyle yapılır’ anlayışı seni zorlar.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\"",
    "baglam": "üşürür.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Kova\": \"<p class=\\\"hy-bs\\\">♒︎ MC Kova: Yenilikçi ve özgün</p><p><b>Yatkın olabileceğin alanlar:</b> Teknoloji, yazılım, bilim, sosyal girişimcilik, topluluk yönetimi, astroloji ve alternatif alanlar.</p><p class=\\\"dikkat\\\"><b>Dikkat:</b> Katı hiyerarşi ve ‘hep böyle yapılır’ anlayışı seni zorlar.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Balık\": \"<p class=\\\"hy-bs\\\">♓︎ MC Balık: Sezgisel ve şifalı</p><p><b>Yatkın o"
   },
   {
-   "id": 71,
+   "id": 70,
    "tur": "js",
    "tr": "\"Balık\"",
    "baglam": "şı seni zorlar.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Balık\": \"<p class=\\\"hy-bs\\\">♓︎ MC Balık: Sezgisel ve şifalı</p><p><b>Yatkın olabileceğ"
   },
   {
-   "id": 72,
+   "id": 71,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">♓︎ MC Balık: Sezgisel ve şifalı</p><p><b>Yatkın olabileceğin alanlar:</b> Sanat, müzik, film, psikoloji, şifa meslekleri, sosyal hizmet ve maneviyat.</p><p class=\\\"dikkat\\\"><b>Dikkat:</b> Sert rekabet ve sürekli baskı altında çalışmak enerjini tüketebilir.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\"",
    "baglam": "orlar.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\", \"Balık\": \"<p class=\\\"hy-bs\\\">♓︎ MC Balık: Sezgisel ve şifalı</p><p><b>Yatkın olabileceğin alanlar:</b> Sanat, müzik, film, psikoloji, şifa meslekleri, sosyal hizmet ve maneviyat.</p><p class=\\\"dikkat\\\"><b>Dikkat:</b> Sert rekabet ve sürekli baskı altında çalışmak enerjini tüketebilir.</p><p>MC tek başına mesleği belirlemez; 10. evdeki gezegenler, MC'nin yöneticisi, 2. ve 6. evler de tabloyu tamamlar.</p>\"},k=document.getElementById(\"mc\"),s=k.querySelector(\".hy-sonuc\");k.querySelector"
   },
   {
+   "id": 72,
+   "tur": "html",
+   "tr": "Meslek sorusunda haritanın dört anahtarı",
+   "hazir": "The four keys to career in your chart"
+  },
+  {
    "id": 73,
    "tur": "html",
-   "tr": "Meslek sorusunda haritanın dört anahtarı"
+   "tr": "<b>MC ve 10. ev</b><span>Kariyer yönün, itibarın ve toplumda nasıl tanınmak istediğin. “Ne olmak istiyorum?” sorusunun cevabı.</span>",
+   "hazir": "<b>MC and the 10th house</b><span>Your career direction, your reputation and how you want to be known in the world. The answer to “What do I want to become?”</span>"
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "<b>MC ve 10. ev</b><span>Kariyer yönün, itibarın ve toplumda nasıl tanınmak istediğin. “Ne olmak istiyorum?” sorusunun cevabı.</span>"
+   "tr": "<b>6. ev</b><span>Günlük çalışma düzenin: ofis mi, saha mı, ekip mi, yalnız mı? Mutlu çalışmanın koşulları burada.</span>",
+   "hazir": "<b>6th house</b><span>Your daily work routine: office or field, team or solo? The conditions for being happy at work live here.</span>"
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "<b>6. ev</b><span>Günlük çalışma düzenin: ofis mi, saha mı, ekip mi, yalnız mı? Mutlu çalışmanın koşulları burada.</span>"
+   "tr": "<b>2. ev</b><span>Para kazanma yolun ve değer verdiğin şeyler. Yeteneğini gelire nasıl çevireceğini anlatır.</span>",
+   "hazir": "<b>2nd house</b><span>How you earn money and what you value. It shows how to turn your talent into income.</span>"
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "<b>2. ev</b><span>Para kazanma yolun ve değer verdiğin şeyler. Yeteneğini gelire nasıl çevireceğini anlatır.</span>"
+   "tr": "<b>Satürn ve Güneş</b><span>Satürn emekle kalıcı başarıyı, Güneş ise seni canlı hissettiren amacı gösterir. İkisi uyumluysa yol uzun ama sağlamdır.</span>",
+   "hazir": "<b>Saturn and the Sun</b><span>Saturn shows lasting success through hard work, and the Sun the purpose that makes you feel alive. When the two work well together, the road is long but solid.</span>"
   },
   {
    "id": 77,
    "tur": "html",
-   "tr": "<b>Satürn ve Güneş</b><span>Satürn emekle kalıcı başarıyı, Güneş ise seni canlı hissettiren amacı gösterir. İkisi uyumluysa yol uzun ama sağlamdır.</span>"
+   "tr": "“Yanlış meslekteyim” hissi nereden gelir?",
+   "hazir": "Where does the “I’m in the wrong job” feeling come from?"
   },
   {
    "id": 78,
    "tur": "html",
-   "tr": "“Yanlış meslekteyim” hissi nereden gelir?"
+   "tr": "Çoğu zaman kişi yeteneği olan bir işte ama kendi çalışma biçimine ters bir ortamda çalışıyordur. Örneğin MC'si Aslan olan biri doğru alanda olsa bile emeğinin görünmediği bir yerde söner; 6. evi güçlü Başak olan biri ise sürekli belirsizlik içinde yorulur. Haritada yetenek ile ortam ayrı ayrı okunduğunda, “mesleği değiştirmem mi gerekiyor, yoksa ortamı mı?” sorusu netleşir.",
+   "hazir": "Most of the time, the person is in a field that suits their talents but in an environment that goes against how they work. Someone with a Leo MC, for example, can be in the right field and still fade where their work goes unseen; someone with a strong Virgo 6th house wears out under constant uncertainty. When your chart reads talent and environment separately, the question “Do I need to change careers, or my environment?” becomes clear."
   },
   {
    "id": 79,
    "tur": "html",
-   "tr": "Çoğu zaman kişi yeteneği olan bir işte ama kendi çalışma biçimine ters bir ortamda çalışıyordur. Örneğin MC'si Aslan olan biri doğru alanda olsa bile emeğinin görünmediği bir yerde söner; 6. evi güçlü Başak olan biri ise sürekli belirsizlik içinde yorulur. Haritada yetenek ile ortam ayrı ayrı okunduğunda, “mesleği değiştirmem mi gerekiyor, yoksa ortamı mı?” sorusu netleşir."
+   "tr": "Kariyer Haritası raporu ne verir?",
+   "hazir": "What does the Career Chart report give you?"
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "Kariyer Haritası raporu ne verir?"
+   "tr": "<a href=\"/kariyer-haritasi-analizi.html\">Kariyer ve Meslek Haritası</a>, doğum haritandaki tüm kariyer göstergelerini birlikte değerlendirip sana en uygun <b>3 meslek alanını</b> somut meslek örnekleriyle çıkarır; çalışma tarzını, para kazanma yolunu ve kariyer süper gücünü anlatır. Önümüzdeki 24 ayın fırsat ve dikkat dönemlerini de gerçek gezegen hareketlerinden tarih tarih verir. Kariyerinle birlikte yaşadığın yerin etkisini merak ediyorsan <a href=\"/hangi-sehre-tasinmaliyim.html\">Hangi şehre taşınmalıyım?</a> rehberine de bak.",
+   "hazir": "The <a href=\"/kariyer-haritasi-analizi.html\">Career &amp; Vocation Chart</a> looks at all the career indicators in your birth chart together and identifies the <b>3 career fields</b> that suit you best, with concrete job examples. It describes your working style, how you earn best and your career superpower. It also lists the opportunity and caution periods of the next 24 months, date by date, from real planetary movements. If you’re curious how where you live ties in with your career, see our guide <a href=\"/hangi-sehre-tasinmaliyim.html\">Which city should I move to?</a>"
   },
   {
    "id": 81,
-   "tur": "html",
-   "tr": "<a href=\"/kariyer-haritasi-analizi.html\">Kariyer ve Meslek Haritası</a>, doğum haritandaki tüm kariyer göstergelerini birlikte değerlendirip sana en uygun <b>3 meslek alanını</b> somut meslek örnekleriyle çıkarır; çalışma tarzını, para kazanma yolunu ve kariyer süper gücünü anlatır. Önümüzdeki 24 ayın fırsat ve dikkat dönemlerini de gerçek gezegen hareketlerinden tarih tarih verir. Kariyerinle birlikte yaşadığın yerin etkisini merak ediyorsan <a href=\"/hangi-sehre-tasinmaliyim.html\">Hangi şehre taşınmalıyım?</a> rehberine de bak."
-  },
-  {
-   "id": 82,
    "tur": "html",
    "tr": "Sıkça sorulan sorular",
    "hazir": "Frequently asked questions"
   },
   {
+   "id": 82,
+   "tur": "html",
+   "tr": "Doğum haritasında meslek nereden anlaşılır?",
+   "hazir": "How can you tell your career from your birth chart?"
+  },
+  {
    "id": 83,
    "tur": "html",
-   "tr": "Doğum haritasında meslek nereden anlaşılır?"
+   "tr": "En çok bakılan nokta Tepe Noktası (MC) ve 10. evdir: toplumdaki yerini ve kariyer yönünü gösterir. 6. ev günlük çalışma düzenini, 2. ev para kazanma yolunu anlatır. Güneş ve Satürn'ün konumu da hayat amacı ve kalıcı başarı açısından önemlidir.",
+   "hazir": "The main place to look is the Midheaven (MC) and the 10th house: they show your place in society and your career direction. The 6th house describes your daily work routine and the 2nd house how you earn money. The positions of the Sun and Saturn also matter for life purpose and lasting success."
   },
   {
    "id": 84,
    "tur": "html",
-   "tr": "En çok bakılan nokta Tepe Noktası (MC) ve 10. evdir: toplumdaki yerini ve kariyer yönünü gösterir. 6. ev günlük çalışma düzenini, 2. ev para kazanma yolunu anlatır. Güneş ve Satürn'ün konumu da hayat amacı ve kalıcı başarı açısından önemlidir."
+   "tr": "MC burcumu nasıl öğrenirim?",
+   "hazir": "How do I find my MC sign?"
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "MC burcumu nasıl öğrenirim?"
+   "tr": "MC doğum saatine bağlıdır. Ücretsiz doğum haritası aracımızda doğum tarihini, saatini ve yerini girdiğinde Tepe Noktası (MC) burcu ve derecesi en üstteki kartlarda görünür.",
+   "hazir": "Your MC depends on your birth time. Enter your birth date, time and place in our free birth chart tool, and your Midheaven (MC) sign and degree appear on the cards at the top."
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "MC doğum saatine bağlıdır. Ücretsiz doğum haritası aracımızda doğum tarihini, saatini ve yerini girdiğinde Tepe Noktası (MC) burcu ve derecesi en üstteki kartlarda görünür."
+   "tr": "Burcuma göre meslek seçmek doğru mu?",
+   "hazir": "Should you choose a career based on your zodiac sign?"
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "Burcuma göre meslek seçmek doğru mu?"
+   "tr": "Güneş burcu genel bir eğilim verir ama meslek için tek başına yetmez. Aynı Güneş burcundan iki kişinin MC'si, 10. evi ve Satürn'ü çok farklı olabilir. Bu yüzden meslek sorularında haritanın bütününe bakmak gerekir.",
+   "hazir": "Your Sun sign gives a general leaning, but on its own it isn’t enough for a career decision. Two people with the same Sun sign can have very different MCs, 10th houses and Saturn placements. That’s why career questions call for looking at the whole chart."
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "Güneş burcu genel bir eğilim verir ama meslek için tek başına yetmez. Aynı Güneş burcundan iki kişinin MC'si, 10. evi ve Satürn'ü çok farklı olabilir. Bu yüzden meslek sorularında haritanın bütününe bakmak gerekir."
+   "tr": "Kariyer değiştirmek için doğru zaman ne zaman?",
+   "hazir": "When is the right time to change careers?"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "Kariyer değiştirmek için doğru zaman ne zaman?"
+   "tr": "Transit Jüpiter'in MC'ye ya da 10. eve dokunduğu dönemler genellikle fırsat, Satürn geçişleri ise yeniden yapılanma dönemleri olarak okunur. Kariyer Haritası raporumuz önümüzdeki 24 ayın fırsat ve dikkat dönemlerini gerçek gezegen hareketlerinden tarih tarih verir.",
+   "hazir": "Periods when transiting Jupiter touches your MC or 10th house are usually read as times of opportunity, while Saturn transits are read as times of restructuring. Our Career &amp; Vocation Chart report lists the opportunity and caution periods of the next 24 months, date by date, from real planetary movements."
   },
   {
    "id": 90,
-   "tur": "html",
-   "tr": "Transit Jüpiter'in MC'ye ya da 10. eve dokunduğu dönemler genellikle fırsat, Satürn geçişleri ise yeniden yapılanma dönemleri olarak okunur. Kariyer Haritası raporumuz önümüzdeki 24 ayın fırsat ve dikkat dönemlerini gerçek gezegen hareketlerinden tarih tarih verir."
-  },
-  {
-   "id": 91,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 92,
+   "id": 91,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
+   "id": 92,
+   "tur": "html",
+   "tr": "Sana en uygun meslek alanlarını keşfet",
+   "hazir": "Discover the career fields that suit you best"
+  },
+  {
    "id": 93,
    "tur": "html",
-   "tr": "Sana en uygun meslek alanlarını keşfet"
+   "tr": "<b>Kariyer ve Meslek Haritası</b><span>Sana uygun 3 meslek alanı, çalışma tarzı, para kazanma yolu ve önümüzdeki 24 ayın kariyer dönemleri.</span><em>14+ sayfa PDF · ₺350</em>",
+   "hazir": "<b>Career &amp; Vocation Chart</b><span>3 career fields that suit you, your working style, how you make money and your career periods over the next 24 months.</span><em>14+ page PDF · {{PRICE:kariyer}}</em>"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "<b>Kariyer ve Meslek Haritası</b><span>Sana uygun 3 meslek alanı, çalışma tarzı, para kazanma yolu ve önümüzdeki 24 ayın kariyer dönemleri.</span><em>14+ sayfa PDF · ₺350</em>"
+   "tr": "<b>Transit Raporu (12 Aylık Öngörü)</b><span>Önümüzdeki 12 ayı ev geçişleri ve açılarla tarih tarih anlatan öngörü raporu.</span><em>11+ sayfa PDF · ₺250</em>",
+   "hazir": "<b>Transit Report (12-Month Forecast)</b><span>A forecast report that walks you through the next 12 months date by date, with house transits and aspects.</span><em>11+ page PDF · {{PRICE:transit}}</em>"
   },
   {
    "id": 95,
-   "tur": "html",
-   "tr": "<b>Transit Raporu (12 Aylık Öngörü)</b><span>Önümüzdeki 12 ayı ev geçişleri ve açılarla tarih tarih anlatan öngörü raporu.</span><em>11+ sayfa PDF · ₺250</em>"
-  },
-  {
-   "id": 96,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 96,
+   "tur": "html",
+   "tr": "İlgili İçerikler",
+   "hazir": "Related Reading"
+  },
+  {
    "id": 97,
    "tur": "html",
-   "tr": "İlgili İçerikler"
+   "tr": "<a href=\"/astrolojide-evler.html\">Astrolojide 12 ev</a><a href=\"/saturn-astrolojide.html\">Satürn astrolojide</a><a href=\"/jupiter-astrolojide.html\">Jüpiter astrolojide</a><a href=\"/dogum-haritasi-hesaplama.html\">Ücretsiz doğum haritası</a><!--AYBAG:ilgili--><a href=\"/kariyer-haritasi-analizi.html\">Kariyer ve Meslek Haritası</a><a href=\"/transit-analizi.html\">Transit Raporu (12 Aylık Öngörü)</a><!--/AYBAG:ilgili-->",
+   "hazir": "<a href=\"/astrolojide-evler.html\">The 12 houses in astrology</a><a href=\"/saturn-astrolojide.html\">Saturn in astrology</a><a href=\"/jupiter-astrolojide.html\">Jupiter in astrology</a><a href=\"/dogum-haritasi-hesaplama.html\">Free birth chart</a><!--AYBAG:ilgili--><a href=\"/kariyer-haritasi-analizi.html\">Career &amp; Vocation Chart</a><a href=\"/transit-analizi.html\">Transit Report (12-Month Forecast)</a><!--/AYBAG:ilgili-->"
   },
   {
    "id": 98,
-   "tur": "html",
-   "tr": "<a href=\"/astrolojide-evler.html\">Astrolojide 12 ev</a><a href=\"/saturn-astrolojide.html\">Satürn astrolojide</a><a href=\"/jupiter-astrolojide.html\">Jüpiter astrolojide</a><a href=\"/dogum-haritasi-hesaplama.html\">Ücretsiz doğum haritası</a><!--AYBAG:ilgili--><a href=\"/kariyer-haritasi-analizi.html\">Kariyer ve Meslek Haritası</a><a href=\"/transit-analizi.html\">Transit Raporu (12 Aylık Öngörü)</a><!--/AYBAG:ilgili-->"
-  },
-  {
-   "id": 99,
    "tur": "html",
    "tr": "Astro Yuvam raporları ve araçları öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlar her zaman senindir.",
    "hazir": "Astro Yuvam reports and tools are meant for self-awareness and guidance. They are not definitive predictions and are not a substitute for medical, psychological, legal or financial advice. The decisions are always yours."
   },
   {
-   "id": 100,
+   "id": 99,
    "tur": "html",
    "tr": "<a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Rapor fiyatları</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz araçlar</a> · <a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a>",
    "hazir": "<a href=\"/hakkimizda.html\">About Us</a> · <a href=\"/fiyatlar.html\">Report prices</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Free tools</a> · <a href=\"/yildiz-gunlugu.html\">Star Journal</a>"
   },
   {
-   "id": 101,
+   "id": 100,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 102,
+   "id": 101,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 103,
+   "id": 102,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 104,
+   "id": 103,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

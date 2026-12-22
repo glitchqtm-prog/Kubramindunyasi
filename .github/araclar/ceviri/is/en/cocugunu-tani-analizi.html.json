@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Çocuğunu Tanı – Doğum Haritasıyla Gelişim ve Eğitim Raporu | Astro Yuvam"
+   "tr": "Çocuğunu Tanı – Doğum Haritasıyla Gelişim ve Eğitim Raporu | Astro Yuvam",
+   "hazir": "Child Astrology Report: Your Child's Birth Chart | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Çocuğunun doğum haritasını yaşına göre yorumlayan, 14+ sayfalık gelişim ve eğitim raporu. Öğrenme biçimi, duygusal ihtiyaçlar, sosyal gelişim, yetenekler ve ebeveyne özel uygulama rehberi. Gün içinde e-postanda PDF.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "A 14+ page child astrology report that reads your child's birth chart by age: learning style, emotional needs, social growth, talents and a parent action guide."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Çocuğunu Tanı – Gelişim ve Eğitim Raporu | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Child Astrology Report: Development & Learning | Astro Yuvam"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Çocuğunun gerçek doğum haritasından hazırlanan 14+ sayfalık gelişim ve eğitim raporu. Öğrenme biçimi, duygusal ihtiyaçlar, yetenekler ve ebeveyne özel uygulama rehberi.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "A 14+ page development and learning report from your child's real birth chart: learning style, emotional needs, talents and a practical guide made for parents."
   },
   {
    "id": 9,
@@ -60,6 +65,11 @@
    "tr": [
     "Çocuğunu Tanı — Gelişim ve Eğitim Raporu",
     "Çocuğun doğum haritasını yaşına göre yorumlayan, 14+ sayfalık gelişim ve eğitim raporu. Öğrenme biçimi, duygusal ihtiyaçlar, sosyal gelişim, yetenekler ve ebeveyne özel uygulama rehberi. Placidus + Swiss Ephemeris.",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Child Astrology Report — Development and Learning",
+    "A 14+ page development and learning report that reads your child's birth chart by age: learning style, emotional needs, social growth, talents and a practical guide for parents. Placidus + Swiss Ephemeris.",
     "Astro Yuvam"
    ]
   },
@@ -123,914 +133,1022 @@
   {
    "id": 19,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 20,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 20,
+   "tur": "html",
+   "tr": "Çocuğunu Tanı &middot; Gelişim ve Eğitim Raporu &middot; PDF",
+   "hazir": "Child Astrology Report &middot; Development &amp; Learning &middot; PDF"
+  },
+  {
    "id": 21,
    "tur": "html",
-   "tr": "Çocuğunu Tanı &middot; Gelişim ve Eğitim Raporu &middot; PDF"
+   "tr": "Çocuğun <em>sana ne anlatmak istiyor?</em>",
+   "hazir": "What is your child <em>trying to tell you?</em>"
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "Çocuğun <em>sana ne anlatmak istiyor?</em>"
+   "tr": "Çocuğunun doğduğu andaki <b style=\"color:var(--dh-ink)\">gerçek gökyüzünden</b> yola çıkarak; öğrenme biçimini, duygusal ihtiyaçlarını, sosyal dünyasını ve yeteneklerini okuruz. Amaç etiketlemek değil — onu daha derinden anlaman ve doğru şekilde desteklemen için sana bir ayna tutmak.",
+   "hazir": "Starting from the <b style=\"color:var(--dh-ink)\">real sky</b> at the moment your child was born, we read their learning style, emotional needs, social world and talents. The aim isn't to label them. It's to hold up a mirror so you can understand them more deeply and support them in the right way."
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "Çocuğunun doğduğu andaki <b style=\"color:var(--dh-ink)\">gerçek gökyüzünden</b> yola çıkarak; öğrenme biçimini, duygusal ihtiyaçlarını, sosyal dünyasını ve yeteneklerini okuruz. Amaç etiketlemek değil — onu daha derinden anlaman ve doğru şekilde desteklemen için sana bir ayna tutmak."
+   "tr": "\n    <span><b>14+</b> sayfa</span>\n    <span><b>10</b> bölüm</span>\n    <span><b>Ebeveyn</b> uygulama rehberi</span>\n    <span><b>Yaşına göre</b> yorum</span>\n    <span>E-postana <b>PDF</b></span>\n    <span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  ",
+   "hazir": "\n    <span><b>14+</b> pages</span>\n    <span><b>10</b> sections</span>\n    <span><b>Parent</b> action guide</span>\n    <span>Read <b>for their age</b></span>\n    <span><b>PDF</b> to your inbox</span>\n    <span>📄 <b>3</b>-page sample version</span>\n  "
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "\n    <span><b>14+</b> sayfa</span>\n    <span><b>10</b> bölüm</span>\n    <span><b>Ebeveyn</b> uygulama rehberi</span>\n    <span><b>Yaşına göre</b> yorum</span>\n    <span>E-postana <b>PDF</b></span>\n    <span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  "
+   "tr": "<b>&#8378;400</b> &middot; tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:sinastri}}</b> &middot; one-time payment"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "<b>&#8378;400</b> &middot; tek seferlik ödeme"
+   "tr": "✦ Raporu Hazırlat",
+   "hazir": "✦ Get the Report"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "✦ Raporu Hazırlat"
+   "tr": "Gün içinde e-postanda &middot; PDF olarak ömür boyu senin",
+   "hazir": "In your inbox the same day &middot; yours to keep for life as a PDF"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "Gün içinde e-postanda &middot; PDF olarak ömür boyu senin"
+   "tr": "Yaşına göre yorumlanır",
+   "hazir": "Read for their age"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "Yaşına göre yorumlanır"
+   "tr": "Okul öncesinden ergenliğe, gelişim dönemine uygun",
+   "hazir": "From preschool to the teen years, suited to their stage of development"
   },
   {
    "id": 29,
-   "tur": "html",
-   "tr": "Okul öncesinden ergenliğe, gelişim dönemine uygun"
-  },
-  {
-   "id": 30,
    "tur": "html",
    "tr": "E-postana PDF",
    "hazir": "PDF to your inbox"
   },
   {
-   "id": 31,
+   "id": 30,
    "tur": "html",
    "tr": "Hazır olduğunda e-postana gönderilir",
    "hazir": "Sent to your inbox as soon as it’s ready"
   },
   {
-   "id": 32,
+   "id": 31,
    "tur": "html",
    "tr": "Güvenli ödeme",
    "hazir": "Secure checkout"
   },
   {
-   "id": 33,
+   "id": 32,
    "tur": "html",
-   "tr": "SSL şifreli &middot; kart bilgisi saklanmaz"
+   "tr": "SSL şifreli &middot; kart bilgisi saklanmaz",
+   "hazir": "SSL encrypted &middot; card details never stored"
   },
   {
-   "id": 34,
+   "id": 33,
    "tur": "html",
    "tr": "Ömür boyu erişim",
    "hazir": "Lifetime access"
   },
   {
-   "id": 35,
+   "id": 34,
    "tur": "html",
    "tr": "PDF senin — istediğin zaman tekrar oku",
    "hazir": "The PDF is yours — reread it any time"
   },
   {
-   "id": 36,
+   "id": 35,
    "tur": "html",
    "tr": "Tam olarak ne alıyorsun?",
    "hazir": "What exactly do you get?"
   },
   {
-   "id": 37,
+   "id": 36,
    "tur": "html",
-   "tr": "Belirsizlik yok. Raporun içindeki her bölümü satın almadan önce burada görüyorsun. Çocuğunun zihinsel yapısından duygusal dünyasına, arkadaşlıklarından yeteneklerine kadar her alan kendi başlığı altında ele alınıyor — ve sonunda sana özel, uygulanabilir bir rehber var."
+   "tr": "Belirsizlik yok. Raporun içindeki her bölümü satın almadan önce burada görüyorsun. Çocuğunun zihinsel yapısından duygusal dünyasına, arkadaşlıklarından yeteneklerine kadar her alan kendi başlığı altında ele alınıyor — ve sonunda sana özel, uygulanabilir bir rehber var.",
+   "hazir": "No guesswork. You see every section of the report here before you buy. Every area, from your child's way of thinking to their emotional world, from their friendships to their talents, has its own heading, and at the end there's a practical guide made just for you."
   },
   {
-   "id": 38,
+   "id": 37,
    "tur": "html",
    "tr": "sayfa",
    "hazir": "pages"
   },
   {
-   "id": 39,
+   "id": 38,
    "tur": "html",
    "tr": "ana bölüm",
    "hazir": "main sections"
   },
   {
+   "id": 39,
+   "tur": "html",
+   "tr": "alanlı ebeveyn rehberi",
+   "hazir": "areas in the parent guide"
+  },
+  {
    "id": 40,
    "tur": "html",
-   "tr": "alanlı ebeveyn rehberi"
+   "tr": "Yaşa",
+   "hazir": "By age"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Yaşa"
+   "tr": "göre yorum",
+   "hazir": "tailored reading"
   },
   {
    "id": 42,
-   "tur": "html",
-   "tr": "göre yorum"
-  },
-  {
-   "id": 43,
    "tur": "html",
    "tr": "I",
    "hazir": "I"
   },
   {
+   "id": 43,
+   "tur": "html",
+   "tr": "Zihinsel Yapı ve Öğrenme Biçimi",
+   "hazir": "Mind and Learning Style"
+  },
+  {
    "id": 44,
    "tur": "html",
-   "tr": "Zihinsel Yapı ve Öğrenme Biçimi"
+   "tr": "Çocuğunun nasıl düşündüğünü ve bilgiyi nasıl işlediğini gösteren temel bölüm. Onun öğrenme ritmini anlamanın anahtarı.",
+   "hazir": "The core section showing how your child thinks and processes information. The key to understanding their learning rhythm."
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Çocuğunun nasıl düşündüğünü ve bilgiyi nasıl işlediğini gösteren temel bölüm. Onun öğrenme ritmini anlamanın anahtarı."
+   "tr": "Nasıl düşünür, bilgiyi nasıl işler",
+   "hazir": "How they think and process information"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "Nasıl düşünür, bilgiyi nasıl işler"
+   "tr": "Öğrenme ritmi: hızlı mı, derinlemesine mi",
+   "hazir": "Learning rhythm: fast or deep"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Öğrenme ritmi: hızlı mı, derinlemesine mi"
+   "tr": "Güçlü yanları ve olası zorlanma noktaları",
+   "hazir": "Strengths and possible sticking points"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Güçlü yanları ve olası zorlanma noktaları"
+   "tr": "Ona en iyi neyin öğrettiği (somut senaryolar)",
+   "hazir": "What teaches them best (concrete scenarios)"
   },
   {
    "id": 49,
-   "tur": "html",
-   "tr": "Ona en iyi neyin öğrettiği (somut senaryolar)"
-  },
-  {
-   "id": 50,
    "tur": "html",
    "tr": "II",
    "hazir": "II"
   },
   {
+   "id": 50,
+   "tur": "html",
+   "tr": "Dersler ve Akademik Eğilimler",
+   "hazir": "School Subjects and Academic Leanings"
+  },
+  {
    "id": 51,
    "tur": "html",
-   "tr": "Dersler ve Akademik Eğilimler"
+   "tr": "Hangi alanlara doğal yatkınlık gösterebileceği, hangi ders türlerinde zorlanabileceği ve nasıl anlatılırsa daha iyi öğrendiği.",
+   "hazir": "The areas they may have a natural knack for, the kinds of subjects they may struggle with, and how they learn best when things are explained."
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "Hangi alanlara doğal yatkınlık gösterebileceği, hangi ders türlerinde zorlanabileceği ve nasıl anlatılırsa daha iyi öğrendiği."
+   "tr": "Doğal yatkınlık gösterebileceği alanlar",
+   "hazir": "Areas where they may have a natural knack"
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "Doğal yatkınlık gösterebileceği alanlar"
+   "tr": "Zorlanabileceği ders türleri ve nedenleri",
+   "hazir": "Subjects they may struggle with, and why"
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "Zorlanabileceği ders türleri ve nedenleri"
+   "tr": "\"Neden öğreniyorum?\" ihtiyacı ve motivasyonu",
+   "hazir": "Their need to know \"why am I learning this?\" and their motivation"
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "\"Neden öğreniyorum?\" ihtiyacı ve motivasyonu"
+   "tr": "Öğretmeniyle paylaşabileceğin pratik notlar",
+   "hazir": "Practical notes you can share with their teacher"
   },
   {
    "id": 56,
-   "tur": "html",
-   "tr": "Öğretmeniyle paylaşabileceğin pratik notlar"
-  },
-  {
-   "id": 57,
    "tur": "html",
    "tr": "III",
    "hazir": "III"
   },
   {
+   "id": 57,
+   "tur": "html",
+   "tr": "Dikkat, Çalışma Düzeni ve Motivasyon",
+   "hazir": "Attention, Study Habits and Motivation"
+  },
+  {
    "id": 58,
    "tur": "html",
-   "tr": "Dikkat, Çalışma Düzeni ve Motivasyon"
+   "tr": "Çocuğunun doğal çalışma stili, dikkatinin nasıl işlediği ve onu gerçekten harekete geçiren şeyler.",
+   "hazir": "Your child's natural working style, how their attention works and what truly gets them going."
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "Çocuğunun doğal çalışma stili, dikkatinin nasıl işlediği ve onu gerçekten harekete geçiren şeyler."
+   "tr": "Doğal çalışma stili ve dikkat ritmi",
+   "hazir": "Natural working style and attention rhythm"
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "Doğal çalışma stili ve dikkat ritmi"
+   "tr": "Motivasyonunu artıran ve düşüren şeyler",
+   "hazir": "What boosts their motivation and what drains it"
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "Motivasyonunu artıran ve düşüren şeyler"
+   "tr": "Başlangıç direnci ve rutinle ilişkisi",
+   "hazir": "Resistance to getting started, and their relationship with routine"
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "Başlangıç direnci ve rutinle ilişkisi"
+   "tr": "Ona uygun çalışma yöntemleri",
+   "hazir": "Study methods that suit them"
   },
   {
    "id": 63,
-   "tur": "html",
-   "tr": "Ona uygun çalışma yöntemleri"
-  },
-  {
-   "id": 64,
    "tur": "html",
    "tr": "IV",
    "hazir": "IV"
   },
   {
+   "id": 64,
+   "tur": "html",
+   "tr": "Duygusal Güvenlik ve Okul Deneyimi",
+   "hazir": "Emotional Security and the School Experience"
+  },
+  {
    "id": 65,
    "tur": "html",
-   "tr": "Duygusal Güvenlik ve Okul Deneyimi"
+   "tr": "Çocuğunun duygusal ihtiyaçları, ev ortamının okul başarısına etkisi ve stresi nasıl gösterdiği.",
+   "hazir": "Your child's emotional needs, how home life affects school success, and how they show stress."
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "Çocuğunun duygusal ihtiyaçları, ev ortamının okul başarısına etkisi ve stresi nasıl gösterdiği."
+   "tr": "Duygusal ihtiyaçları ve güvenlik dili",
+   "hazir": "Emotional needs and their language of security"
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "Duygusal ihtiyaçları ve güvenlik dili"
+   "tr": "Ev ortamının okul başarısına etkisi",
+   "hazir": "How home life affects school success"
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "Ev ortamının okul başarısına etkisi"
+   "tr": "Stresi nasıl gösterir, nasıl fark edilir",
+   "hazir": "How they show stress, and how to spot it"
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "Stresi nasıl gösterir, nasıl fark edilir"
+   "tr": "Duygusal olarak nasıl desteklenir",
+   "hazir": "How to support them emotionally"
   },
   {
    "id": 70,
-   "tur": "html",
-   "tr": "Duygusal olarak nasıl desteklenir"
-  },
-  {
-   "id": 71,
    "tur": "html",
    "tr": "V",
    "hazir": "V"
   },
   {
+   "id": 71,
+   "tur": "html",
+   "tr": "Sosyal Çevre, Arkadaşlık ve Otorite",
+   "hazir": "Social Life, Friendships and Authority"
+  },
+  {
    "id": 72,
    "tur": "html",
-   "tr": "Sosyal Çevre, Arkadaşlık ve Otorite"
+   "tr": "Arkadaşlık kurma biçimi, grup içinde davranışı ve öğretmen gibi otorite figürleriyle ilişkisi.",
+   "hazir": "How they make friends, how they act in a group, and how they relate to authority figures such as teachers."
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "Arkadaşlık kurma biçimi, grup içinde davranışı ve öğretmen gibi otorite figürleriyle ilişkisi."
+   "tr": "Arkadaşlık kurma biçimi ve sosyal ihtiyaçları",
+   "hazir": "How they make friends, and their social needs"
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "Arkadaşlık kurma biçimi ve sosyal ihtiyaçları"
+   "tr": "Grup içinde nasıl davranır",
+   "hazir": "How they behave in a group"
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "Grup içinde nasıl davranır"
+   "tr": "Öğretmen ve otoriteyle ilişkisi",
+   "hazir": "Their relationship with teachers and authority"
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "Öğretmen ve otoriteyle ilişkisi"
+   "tr": "Sosyal zorlukları nasıl yaşar ve desteklenir",
+   "hazir": "How they experience social difficulties, and how to support them"
   },
   {
    "id": 77,
-   "tur": "html",
-   "tr": "Sosyal zorlukları nasıl yaşar ve desteklenir"
-  },
-  {
-   "id": 78,
    "tur": "html",
    "tr": "VI",
    "hazir": "VI"
   },
   {
+   "id": 78,
+   "tur": "html",
+   "tr": "Özgüven, Yetenek ve Yaratıcılık",
+   "hazir": "Confidence, Talent and Creativity"
+  },
+  {
    "id": 79,
    "tur": "html",
-   "tr": "Özgüven, Yetenek ve Yaratıcılık"
+   "tr": "Özgüveninin yapısı, hassas noktaları, doğuştan gelen yeteneklerine işaretler ve yaratıcı ifade ihtiyacı.",
+   "hazir": "How their self-confidence is built, its sensitive spots, signs of natural talents and their need for creative expression."
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "Özgüveninin yapısı, hassas noktaları, doğuştan gelen yeteneklerine işaretler ve yaratıcı ifade ihtiyacı."
+   "tr": "Özgüveninin yapısı ve hassas noktaları",
+   "hazir": "How their confidence is built, and its sensitive spots"
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "Özgüveninin yapısı ve hassas noktaları"
+   "tr": "Doğuştan gelen yeteneklerine işaretler",
+   "hazir": "Signs of natural talents"
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "Doğuştan gelen yeteneklerine işaretler"
+   "tr": "Yaratıcı ifade ve oyun ihtiyacı",
+   "hazir": "Their need for creative expression and play"
   },
   {
    "id": 83,
    "tur": "html",
-   "tr": "Yaratıcı ifade ve oyun ihtiyacı"
+   "tr": "Özgüvenini besleyen yaklaşımlar",
+   "hazir": "Approaches that feed their confidence"
   },
   {
    "id": 84,
-   "tur": "html",
-   "tr": "Özgüvenini besleyen yaklaşımlar"
-  },
-  {
-   "id": 85,
    "tur": "html",
    "tr": "VII",
    "hazir": "VII"
   },
   {
+   "id": 85,
+   "tur": "html",
+   "tr": "Disiplin, Sınır İhtiyacı ve Önümüzdeki Dönem",
+   "hazir": "Discipline, Boundaries and the Period Ahead"
+  },
+  {
    "id": 86,
    "tur": "html",
-   "tr": "Disiplin, Sınır İhtiyacı ve Önümüzdeki Dönem"
+   "tr": "Çocuğunun kural ve sınırla ilişkisi; disiplini nasıl öğrendiği — ve önündeki dönemin gelişimsel temaları.",
+   "hazir": "Your child's relationship with rules and boundaries, how they learn discipline, and the developmental themes of the period ahead."
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "Çocuğunun kural ve sınırla ilişkisi; disiplini nasıl öğrendiği — ve önündeki dönemin gelişimsel temaları."
+   "tr": "Kural ve sınır ihtiyacı",
+   "hazir": "Their need for rules and boundaries"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "Kural ve sınır ihtiyacı"
+   "tr": "Disiplini nasıl öğrenir (baskı değil, anlaşma)",
+   "hazir": "How they learn discipline (agreement, not pressure)"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "Disiplini nasıl öğrenir (baskı değil, anlaşma)"
+   "tr": "Sınır koymanın ona işleyen yolu",
+   "hazir": "The way of setting boundaries that works for them"
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "Sınır koymanın ona işleyen yolu"
+   "tr": "Önümüzdeki döneme dair gelişimsel temalar (tarih aralıklı)",
+   "hazir": "Developmental themes for the period ahead (with date ranges)"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "Önümüzdeki döneme dair gelişimsel temalar (tarih aralıklı)"
+   "tr": "Her dönemin fırsatları ve dikkat noktaları",
+   "hazir": "The opportunities and watch points of each period"
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Her dönemin fırsatları ve dikkat noktaları"
+   "tr": "Öngörüler \"olabilir / yaşanabilir\" diliyle, kehanet değil",
+   "hazir": "Forecasts written as \"may / could happen,\" not as prophecy"
   },
   {
    "id": 93,
-   "tur": "html",
-   "tr": "Öngörüler \"olabilir / yaşanabilir\" diliyle, kehanet değil"
-  },
-  {
-   "id": 94,
    "tur": "html",
    "tr": "VIII",
    "hazir": "VIII"
   },
   {
+   "id": 94,
+   "tur": "html",
+   "tr": "Kişisel Potansiyel Metrikleri ve Ebeveyn İçin Uygulama Rehberi",
+   "hazir": "Personal Potential Metrics and a Practical Guide for Parents"
+  },
+  {
    "id": 95,
    "tur": "html",
-   "tr": "Kişisel Potansiyel Metrikleri ve Ebeveyn İçin Uygulama Rehberi"
+   "tr": "Raporun kalbi: tüm bulguları somut ebeveynlik adımlarına dönüştüren, çocuğunuza özel hazırlanmış uygulama rehberi.",
+   "hazir": "The heart of the report: a practical guide made for your child that turns every finding into concrete parenting steps."
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "Raporun kalbi: tüm bulguları somut ebeveynlik adımlarına dönüştüren, çocuğunuza özel hazırlanmış uygulama rehberi."
+   "tr": "Kişisel potansiyel göstergeleri (görsel metrikler)",
+   "hazir": "Personal potential indicators (visual metrics)"
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "Kişisel potansiyel göstergeleri (görsel metrikler)"
+   "tr": "✅ Şunları yapın &middot; ⚠️ Dikkat edin &middot; ❌ Kaçının",
+   "hazir": "✅ Do this &middot; ⚠️ Watch for this &middot; ❌ Avoid this"
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "✅ Şunları yapın &middot; ⚠️ Dikkat edin &middot; ❌ Kaçının"
+   "tr": "📖 Ders çalışırken denenebilecek yöntemler",
+   "hazir": "📖 Methods to try during homework"
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "📖 Ders çalışırken denenebilecek yöntemler"
+   "tr": "🗣️ İletişimde yapıcı yaklaşım",
+   "hazir": "🗣️ A constructive approach to communication"
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "🗣️ İletişimde yapıcı yaklaşım"
+   "tr": "🎯 Motivasyon ve ❤️ özgüven için somut adımlar",
+   "hazir": "🎯 Concrete steps for motivation and ❤️ confidence"
   },
   {
    "id": 101,
-   "tur": "html",
-   "tr": "🎯 Motivasyon ve ❤️ özgüven için somut adımlar"
-  },
-  {
-   "id": 102,
    "tur": "html",
    "tr": "Teknik ek: gezegen konumları, ev çizgileri ve açı tablosu",
    "hazir": "Technical appendix: planet positions, house cusps and aspect table"
   },
   {
-   "id": 103,
+   "id": 102,
    "tur": "html",
-   "tr": "Her raporun başında, çocuğunuza özel çizilmiş <b style=\"color:var(--dh-ink)\">doğum haritası çarkı</b> da yer alır."
+   "tr": "Her raporun başında, çocuğunuza özel çizilmiş <b style=\"color:var(--dh-ink)\">doğum haritası çarkı</b> da yer alır.",
+   "hazir": "Every report also opens with a <b style=\"color:var(--dh-ink)\">birth chart wheel</b> drawn for your child."
   },
   {
-   "id": 104,
+   "id": 103,
    "tur": "html",
    "tr": "Satın almadan önce gör",
    "hazir": "See it before you buy"
   },
   {
-   "id": 105,
+   "id": 104,
    "tur": "html",
-   "tr": "Ne aldığını merak etmene gerek yok. İşte raporun dilinden gerçek bir bölüm — çocuğun öğrenme biçimini nasıl ele aldığımızı gösteren bir alıntı."
+   "tr": "Ne aldığını merak etmene gerek yok. İşte raporun dilinden gerçek bir bölüm — çocuğun öğrenme biçimini nasıl ele aldığımızı gösteren bir alıntı.",
+   "hazir": "No need to wonder what you're getting. Here's a real passage in the report's own voice, an excerpt that shows how we approach a child's learning style."
   },
   {
-   "id": 106,
+   "id": 105,
    "tur": "html",
    "tr": "Rapordan bir bölüm",
    "hazir": "An excerpt from the report"
   },
   {
+   "id": 106,
+   "tur": "html",
+   "tr": "Çocuğunun Öğrenme Biçimi",
+   "hazir": "Your Child's Learning Style"
+  },
+  {
    "id": 107,
    "tur": "html",
-   "tr": "Çocuğunun Öğrenme Biçimi"
+   "tr": "Çocuğunun öğrenme ritmi içe dönük ve derinlemesine bir biçim alabilir. \"Daha hızlı ol\" baskısı yerine \"nasıl anladın, bana anlat\" sorusu çoğu zaman çok daha besleyici olur. Böyle bir çocuğun bilgeliği çoğu zaman sessizlikte ve zamanda mayalanır — sınıfta bir problemi çözerken herkesten uzun düşünüyor görünebilir, oysa zihninde konuyu çoktan çözmüştür…",
+   "hazir": "Your child's learning rhythm may lean inward and deep. Instead of the pressure of \"go faster,\" the question \"how did you figure it out? Tell me\" is often far more nourishing. A child like this often lets wisdom ripen in silence and in time. In class they may look like they're thinking longer than everyone else about a problem, when in fact they've already solved it in their head…"
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "Çocuğunun öğrenme ritmi içe dönük ve derinlemesine bir biçim alabilir. \"Daha hızlı ol\" baskısı yerine \"nasıl anladın, bana anlat\" sorusu çoğu zaman çok daha besleyici olur. Böyle bir çocuğun bilgeliği çoğu zaman sessizlikte ve zamanda mayalanır — sınıfta bir problemi çözerken herkesten uzun düşünüyor görünebilir, oysa zihninde konuyu çoktan çözmüştür…"
+   "tr": "\n      <span class=\"pill\">🔮 Şu olaylar yaşanabilir…</span>\n      <span class=\"pill\">⚠️ Sorun ne olabilir…</span>\n      <span class=\"pill\">🌱 Bu size ne öğretmek istiyor…</span>\n      <span class=\"pill\">✅ Çözüm ne olabilir…</span>\n    ",
+   "hazir": "\n      <span class=\"pill\">🔮 What might happen…</span>\n      <span class=\"pill\">⚠️ What the problem may be…</span>\n      <span class=\"pill\">🌱 What this wants to teach you…</span>\n      <span class=\"pill\">✅ What the solution may be…</span>\n    "
   },
   {
    "id": 109,
-   "tur": "html",
-   "tr": "\n      <span class=\"pill\">🔮 Şu olaylar yaşanabilir…</span>\n      <span class=\"pill\">⚠️ Sorun ne olabilir…</span>\n      <span class=\"pill\">🌱 Bu size ne öğretmek istiyor…</span>\n      <span class=\"pill\">✅ Çözüm ne olabilir…</span>\n    "
-  },
-  {
-   "id": 110,
    "tur": "html",
    "tr": "📄 3 sayfalık örnek raporu incele",
    "hazir": "📄 See the 3-page sample report"
   },
   {
-   "id": 111,
+   "id": 110,
    "tur": "html",
    "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle",
    "hazir": "A 3-page sample version · taken from a real report, using “Sample Person” details"
   },
   {
-   "id": 112,
+   "id": 111,
    "tur": "html",
    "tr": "Peki bu rapor neye dayanıyor?",
    "hazir": "So what is this report based on?"
   },
   {
-   "id": 113,
+   "id": 112,
    "tur": "html",
-   "tr": "Yorumun güvenilir olması için, önce hesabın doğru olması gerekir. Raporun, tahmini ya da hazır kalıplarla değil; çocuğunun doğduğu andaki gerçek gökyüzüyle hazırlanır."
+   "tr": "Yorumun güvenilir olması için, önce hesabın doğru olması gerekir. Raporun, tahmini ya da hazır kalıplarla değil; çocuğunun doğduğu andaki gerçek gökyüzüyle hazırlanır.",
+   "hazir": "For an interpretation to be trustworthy, the calculation has to be right first. Your report isn't built on guesses or ready-made templates; it's prepared from the real sky at the moment your child was born."
   },
   {
-   "id": 114,
+   "id": 113,
    "tur": "html",
    "tr": "Gerçek astronomik veri",
    "hazir": "Real astronomical data"
   },
   {
+   "id": 114,
+   "tur": "html",
+   "tr": "Gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile, yüksek hassasiyetle hesaplanır. Tahmin yok — doğduğu anki gökyüzü.",
+   "hazir": "Planet positions are calculated with high precision using the <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b>, the standard in professional astrology software. No guesswork: the sky as it was when your child was born."
+  },
+  {
    "id": 115,
    "tur": "html",
-   "tr": "Gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile, yüksek hassasiyetle hesaplanır. Tahmin yok — doğduğu anki gökyüzü."
+   "tr": "Yaşına göre yorumlanır",
+   "hazir": "Read for their age"
   },
   {
    "id": 116,
    "tur": "html",
-   "tr": "Yaşına göre yorumlanır"
+   "tr": "Çocuğunun doğum tarihinden yaşı hesaplanır; içerik <b style=\"color:var(--dh-ink)\">okul öncesi, ilkokul–ortaokul ve ergenlik</b> dönemlerine göre kendini ayarlar. Yetişkin diliyle değil, onun dönemine uygun bir dille yazılır.",
+   "hazir": "Your child's age is worked out from their birth date, and the content adjusts itself to <b style=\"color:var(--dh-ink)\">preschool, primary and middle school, and the teen years</b>. It's written in language suited to their stage, not in adult terms."
   },
   {
    "id": 117,
-   "tur": "html",
-   "tr": "Çocuğunun doğum tarihinden yaşı hesaplanır; içerik <b style=\"color:var(--dh-ink)\">okul öncesi, ilkokul–ortaokul ve ergenlik</b> dönemlerine göre kendini ayarlar. Yetişkin diliyle değil, onun dönemine uygun bir dille yazılır."
-  },
-  {
-   "id": 118,
    "tur": "html",
    "tr": "En yaygın kullanılan yöntem",
    "hazir": "The most widely used method"
   },
   {
-   "id": 119,
+   "id": 118,
    "tur": "html",
-   "tr": "Harita, dünya genelinde astrologların en çok tercih ettiği <b style=\"color:var(--dh-ink)\">Placidus ev sistemi</b> ve tropikal zodyak ile kurulur — en yaygın kabul gören çerçeve."
+   "tr": "Harita, dünya genelinde astrologların en çok tercih ettiği <b style=\"color:var(--dh-ink)\">Placidus ev sistemi</b> ve tropikal zodyak ile kurulur — en yaygın kabul gören çerçeve.",
+   "hazir": "The chart is set up with the <b style=\"color:var(--dh-ink)\">Placidus house system</b>, the one most astrologers worldwide prefer, and the tropical zodiac: the most widely accepted framework."
   },
   {
-   "id": 120,
+   "id": 119,
    "tur": "html",
    "tr": "Saat dilimi doğru işlenir",
    "hazir": "Time zones handled correctly"
   },
   {
+   "id": 120,
+   "tur": "html",
+   "tr": "Doğum yerine ve tarihine göre tarihsel saat dilimi ve yaz saati farkları hesaba katılır. Doğum saati biliniyorsa yükselen ve ev konumları güvenle yorumlanır.",
+   "hazir": "Historical time zones and daylight saving time are taken into account based on the place and date of birth. If the birth time is known, the rising sign and house positions can be read with confidence."
+  },
+  {
    "id": 121,
    "tur": "html",
-   "tr": "Doğum yerine ve tarihine göre tarihsel saat dilimi ve yaz saati farkları hesaba katılır. Doğum saati biliniyorsa yükselen ve ev konumları güvenle yorumlanır."
+   "tr": "\n    Yorumları, bu gerçek verilere dayanarak hazırlarız. Her rapor hazır bir kalıp değil, çocuğunun haritasındaki gerçek yerleşimlere göre baştan yazılır.\n  ",
+   "hazir": "\n    We prepare the interpretations from this real data. No report is a ready-made template; each one is written from scratch based on the real placements in your child's chart.\n  "
   },
   {
    "id": 122,
-   "tur": "html",
-   "tr": "\n    Yorumları, bu gerçek verilere dayanarak hazırlarız. Her rapor hazır bir kalıp değil, çocuğunun haritasındaki gerçek yerleşimlere göre baştan yazılır.\n  "
-  },
-  {
-   "id": 123,
    "tur": "html",
    "tr": "Sadece metin değil — görsel bir bütün",
    "hazir": "Not just text — a visual whole"
   },
   {
+   "id": 123,
+   "tur": "html",
+   "tr": "Raporun içinde, çocuğunun haritasındaki vurguları tek bakışta gösteren potansiyel göstergeleri yer alır. (Aşağıdaki değerler örnektir; çocuğununkiler haritasına göre hesaplanır.)",
+   "hazir": "Inside the report you'll find potential indicators that show the emphases in your child's chart at a glance. (The values below are examples; your child's are calculated from their chart.)"
+  },
+  {
    "id": 124,
    "tur": "html",
-   "tr": "Raporun içinde, çocuğunun haritasındaki vurguları tek bakışta gösteren potansiyel göstergeleri yer alır. (Aşağıdaki değerler örnektir; çocuğununkiler haritasına göre hesaplanır.)"
+   "tr": "Öğrenme Merakı<small>11. ev Güneş–Merkür–Jüpiter</small>",
+   "hazir": "Curiosity for Learning<small>11th house Sun–Mercury–Jupiter</small>"
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "Öğrenme Merakı<small>11. ev Güneş–Merkür–Jüpiter</small>"
+   "tr": "Duygusal Denge İhtiyacı<small>4. ev Ay–Neptün</small>",
+   "hazir": "Need for Emotional Balance<small>4th house Moon–Neptune</small>"
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "Duygusal Denge İhtiyacı<small>4. ev Ay–Neptün</small>"
+   "tr": "Yaratıcı İfade<small>5. ev Chiron &amp; Venüs</small>",
+   "hazir": "Creative Expression<small>5th house Chiron &amp; Venus</small>"
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "Yaratıcı İfade<small>5. ev Chiron &amp; Venüs</small>"
+   "tr": "Odak / Çalışma Ritmi<small>Mars–Merkür &amp; Uranüs</small>",
+   "hazir": "Focus / Study Rhythm<small>Mars–Mercury &amp; Uranus</small>"
   },
   {
    "id": 128,
    "tur": "html",
-   "tr": "Odak / Çalışma Ritmi<small>Mars–Merkür &amp; Uranüs</small>"
+   "tr": "Bu oranlar bir ölçüm ya da bir başarı notu değil; çocuğunuzun haritasındaki vurguları görselleştiren sembolik göstergelerdir.",
+   "hazir": "These percentages aren't a measurement or a grade; they're symbolic indicators that visualize the emphases in your child's chart."
   },
   {
    "id": 129,
    "tur": "html",
-   "tr": "Bu oranlar bir ölçüm ya da bir başarı notu değil; çocuğunuzun haritasındaki vurguları görselleştiren sembolik göstergelerdir."
+   "tr": "Önündeki döneme de bakar",
+   "hazir": "It also looks at the period ahead"
   },
   {
    "id": 130,
    "tur": "html",
-   "tr": "Önündeki döneme de bakar"
+   "tr": "Rapor yalnızca \"çocuğun şu an kim\" demez; \"önündeki dönemde neye ihtiyaç duyabilir\" sorusuna da yanıt arar.",
+   "hazir": "The report doesn't only say \"who your child is right now\"; it also looks for an answer to \"what might they need in the period ahead?\""
   },
   {
    "id": 131,
    "tur": "html",
-   "tr": "Rapor yalnızca \"çocuğun şu an kim\" demez; \"önündeki dönemde neye ihtiyaç duyabilir\" sorusuna da yanıt arar."
+   "tr": "Son bölümde, gezegensel hareketlerin çocuğunun haritasıyla kurduğu etkileşimlerden <b style=\"color:var(--dh-ink)\">tarih aralıklı gelişimsel temalar</b> çıkarılır. Her tema, hem olası zorlukları hem de büyüme fırsatlarını birlikte gösterir.",
+   "hazir": "In the final section, <b style=\"color:var(--dh-ink)\">developmental themes with date ranges</b> are drawn from how planetary movements interact with your child's chart. Each theme shows the possible challenges and the opportunities for growth side by side."
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "Son bölümde, gezegensel hareketlerin çocuğunun haritasıyla kurduğu etkileşimlerden <b style=\"color:var(--dh-ink)\">tarih aralıklı gelişimsel temalar</b> çıkarılır. Her tema, hem olası zorlukları hem de büyüme fırsatlarını birlikte gösterir."
+   "tr": "\"Bu dönem, çocuğunun okulda ve sosyal çevrede daha görünür olabileceği, sorumluluk alarak özgüveninin artabileceği bir tema taşıyabilir…\"",
+   "hazir": "\"This period may carry a theme in which your child becomes more visible at school and in their social circle, and their confidence grows as they take on responsibility…\""
   },
   {
    "id": 133,
    "tur": "html",
-   "tr": "\"Bu dönem, çocuğunun okulda ve sosyal çevrede daha görünür olabileceği, sorumluluk alarak özgüveninin artabileceği bir tema taşıyabilir…\""
+   "tr": "Bunlar tarih ya da olay kehaneti <b style=\"color:var(--dh-ink)\">değildir</b>; dönemin genel tonunu ve büyüme fırsatlarını işaret eden temalardır. Çocuğunuz hakkındaki kararlar her zaman ailenize aittir.",
+   "hazir": "These are <b style=\"color:var(--dh-ink)\">not</b> predictions of dates or events; they're themes that point to the general tone of the period and its opportunities for growth. Decisions about your child always belong to your family."
   },
   {
    "id": 134,
-   "tur": "html",
-   "tr": "Bunlar tarih ya da olay kehaneti <b style=\"color:var(--dh-ink)\">değildir</b>; dönemin genel tonunu ve büyüme fırsatlarını işaret eden temalardır. Çocuğunuz hakkındaki kararlar her zaman ailenize aittir."
-  },
-  {
-   "id": 135,
    "tur": "html",
    "tr": "Kimler için?",
    "hazir": "Who is it for?"
   },
   {
+   "id": 135,
+   "tur": "html",
+   "tr": "Çocuğunu daha iyi anlamak isteyen",
+   "hazir": "Wanting to understand your child better"
+  },
+  {
    "id": 136,
    "tur": "html",
-   "tr": "Çocuğunu daha iyi anlamak isteyen"
+   "tr": "Neden böyle davrandığını, neye ihtiyaç duyduğunu merak eden ebeveynler için bir ayna.",
+   "hazir": "A mirror for parents who wonder why their child acts the way they do and what they need."
   },
   {
    "id": 137,
    "tur": "html",
-   "tr": "Neden böyle davrandığını, neye ihtiyaç duyduğunu merak eden ebeveynler için bir ayna."
+   "tr": "Okul sürecinde destek arayan",
+   "hazir": "Looking for support through school"
   },
   {
    "id": 138,
    "tur": "html",
-   "tr": "Okul sürecinde destek arayan"
+   "tr": "Çocuğunun nasıl öğrendiğini bilerek ona doğru şekilde yaklaşmak isteyenlere.",
+   "hazir": "For anyone who wants to approach their child the right way by knowing how they learn."
   },
   {
    "id": 139,
-   "tur": "html",
-   "tr": "Çocuğunun nasıl öğrendiğini bilerek ona doğru şekilde yaklaşmak isteyenlere."
-  },
-  {
-   "id": 140,
    "tur": "html",
    "tr": "Anlamlı bir hediye arayan",
    "hazir": "Looking for a meaningful gift"
   },
   {
-   "id": 141,
+   "id": 140,
    "tur": "html",
-   "tr": "Yeni ebeveynlere, anneanne–babaanne–dede–teyzelere: sadece doğum bilgileri yeterli."
+   "tr": "Yeni ebeveynlere, anneanne–babaanne–dede–teyzelere: sadece doğum bilgileri yeterli.",
+   "hazir": "For new parents, grandparents, aunts and uncles: all you need are the birth details."
   },
   {
-   "id": 142,
+   "id": 141,
    "tur": "html",
    "tr": "Nasıl çalışır?",
    "hazir": "How does it work?"
   },
   {
-   "id": 143,
+   "id": 142,
    "tur": "html",
    "tr": "Üç adımda raporun e-postanda.",
    "hazir": "Your report in your inbox in three steps."
   },
   {
+   "id": 143,
+   "tur": "html",
+   "tr": "Çocuğunun bilgisini gir",
+   "hazir": "Enter your child's details"
+  },
+  {
    "id": 144,
    "tur": "html",
-   "tr": "Çocuğunun bilgisini gir"
+   "tr": "Doğum tarihi, saati, yeri ve cinsiyeti — 30 saniye sürer. Saatini bilmiyorsan da alabilirsin.",
+   "hazir": "Date, time and place of birth, and gender. It takes 30 seconds. You can order even if you don't know the time."
   },
   {
    "id": 145,
-   "tur": "html",
-   "tr": "Doğum tarihi, saati, yeri ve cinsiyeti — 30 saniye sürer. Saatini bilmiyorsan da alabilirsin."
-  },
-  {
-   "id": 146,
    "tur": "html",
    "tr": "Güvenle öde",
    "hazir": "Pay securely"
   },
   {
-   "id": 147,
+   "id": 146,
    "tur": "html",
    "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz.",
    "hazir": "Complete your payment by card through our secure checkout. Your card details are never stored."
   },
   {
-   "id": 148,
+   "id": 147,
    "tur": "html",
    "tr": "Hazır olunca e-postanda",
    "hazir": "In your inbox when it’s ready"
   },
   {
-   "id": 149,
+   "id": 148,
    "tur": "html",
    "tr": "Raporun sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin.",
    "hazir": "Your report is prepared just for you and sent to your inbox as a PDF when it’s ready. It’s yours to keep."
   },
   {
-   "id": 150,
+   "id": 149,
    "tur": "html",
-   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=cocuk\">✦ Raporu Hazırlat — &#8378;400</a>\n  "
+   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=cocuk\">✦ Raporu Hazırlat — &#8378;400</a>\n  ",
+   "hazir": "\n    <a class=\"dh-btn\" href=\"order.html?type=cocuk\">✦ Get the Report — {{PRICE:cocuk}}</a>\n  "
   },
   {
-   "id": 151,
+   "id": 150,
    "tur": "html",
    "tr": "Sıkça sorulan sorular",
    "hazir": "Frequently asked questions"
   },
   {
-   "id": 152,
+   "id": 151,
    "tur": "html",
    "tr": "Aklına takılanların cevabı burada.",
    "hazir": "Answers to the questions on your mind."
   },
   {
-   "id": 153,
+   "id": 152,
    "tur": "html",
    "tr": "Satın almadan önce örnek rapor görebilir miyim?",
    "hazir": "Can I see a sample report before I buy?"
   },
   {
-   "id": 154,
+   "id": 153,
    "tur": "html",
    "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır.",
    "hazir": "Yes. Use the “See the 3-page sample report” button on this page to open a 3-page sample version taken from a real report, using “Sample Person” details. The sample shows you 3 pages of the report; yours is fully personalized and prepared at full length."
   },
   {
+   "id": 154,
+   "tur": "html",
+   "tr": "Çocuğumun doğum saatini bilmiyorum, yine de alabilir miyim?",
+   "hazir": "I don't know my child's birth time. Can I still order?"
+  },
+  {
    "id": 155,
    "tur": "html",
-   "tr": "Çocuğumun doğum saatini bilmiyorum, yine de alabilir miyim?"
+   "tr": "Alabilirsin. Saat bilinmiyorsa varsayılan olarak 12:00 kullanılır; gezegen konumları ve burçlar yine doğru hesaplanır. Yalnızca yükselen burç ve ev konumları saate bağlı olduğu için sınırlı yorumlanır. Saatini biliyorsan girmen raporu belirgin şekilde isabetli kılar.",
+   "hazir": "Yes. If the time is unknown, 12:00 noon is used by default, and the planet positions and signs are still calculated correctly. Only the rising sign and house positions depend on the time, so those are read in a limited way. If you know the time, entering it makes the report noticeably more accurate."
   },
   {
    "id": 156,
    "tur": "html",
-   "tr": "Alabilirsin. Saat bilinmiyorsa varsayılan olarak 12:00 kullanılır; gezegen konumları ve burçlar yine doğru hesaplanır. Yalnızca yükselen burç ve ev konumları saate bağlı olduğu için sınırlı yorumlanır. Saatini biliyorsan girmen raporu belirgin şekilde isabetli kılar."
+   "tr": "Hangi yaşlar için uygun?",
+   "hazir": "What ages is it for?"
   },
   {
    "id": 157,
    "tur": "html",
-   "tr": "Hangi yaşlar için uygun?"
+   "tr": "Okul öncesinden (0–6) ergenliğe (13–17) kadar uygundur; içerik çocuğunun yaşına göre kendini ayarlar. Özellikle ilkokul–ortaokul çağında (7–12) eğitim ve öğrenme odağı en güçlü şekilde işler. 18 yaş ve üzeri için yetişkin doğum haritası raporunu öneririz.",
+   "hazir": "It's suitable from preschool (0–6) to the teen years (13–17), and the content adjusts to your child's age. The focus on education and learning works best in the primary and middle school years (7–12). For ages 18 and up, we recommend the adult birth chart report."
   },
   {
    "id": 158,
    "tur": "html",
-   "tr": "Okul öncesinden (0–6) ergenliğe (13–17) kadar uygundur; içerik çocuğunun yaşına göre kendini ayarlar. Özellikle ilkokul–ortaokul çağında (7–12) eğitim ve öğrenme odağı en güçlü şekilde işler. 18 yaş ve üzeri için yetişkin doğum haritası raporunu öneririz."
+   "tr": "Bu bir tıbbi ya da eğitsel tanı mı?",
+   "hazir": "Is this a medical or educational diagnosis?"
   },
   {
    "id": 159,
    "tur": "html",
-   "tr": "Bu bir tıbbi ya da eğitsel tanı mı?"
+   "tr": "Hayır. Rapor DEHB, disleksi gibi tanılar koymaz, çocuğu bir kalıba sokmaz ve onun ne olacağını söylemez. Öz-farkındalık ve ebeveyn rehberliği amaçlıdır; bir uzmanın (öğretmen, psikolog, pedagog) görüşünün yerine geçmez, onu tamamlayabilir.",
+   "hazir": "No. The report doesn't diagnose conditions such as ADHD or dyslexia, doesn't put your child in a box and doesn't say what they'll become. It's meant for self-awareness and parental guidance; it doesn't replace the view of a professional (a teacher, psychologist or child development specialist), though it can complement it."
   },
   {
    "id": 160,
    "tur": "html",
-   "tr": "Hayır. Rapor DEHB, disleksi gibi tanılar koymaz, çocuğu bir kalıba sokmaz ve onun ne olacağını söylemez. Öz-farkındalık ve ebeveyn rehberliği amaçlıdır; bir uzmanın (öğretmen, psikolog, pedagog) görüşünün yerine geçmez, onu tamamlayabilir."
+   "tr": "Rapor kime hitap ediyor?",
+   "hazir": "Who is the report written for?"
   },
   {
    "id": 161,
    "tur": "html",
-   "tr": "Rapor kime hitap ediyor?"
+   "tr": "Sana, ebeveyne. Çocuğundan üçüncü kişi olarak söz eder; \"sen\" diye çocuğa hitap etmez. Sonunda sana özel, uygulanabilir bir \"Ebeveyn İçin Uygulama Rehberi\" sunar.",
+   "hazir": "For you, the parent. It talks about your child in the third person and doesn't address the child as \"you.\" At the end, it gives you a practical \"Guide for Parents\" made just for you."
   },
   {
    "id": 162,
    "tur": "html",
-   "tr": "Sana, ebeveyne. Çocuğundan üçüncü kişi olarak söz eder; \"sen\" diye çocuğa hitap etmez. Sonunda sana özel, uygulanabilir bir \"Ebeveyn İçin Uygulama Rehberi\" sunar."
+   "tr": "Raporun ne kadar sürede gelir?",
+   "hazir": "How soon will the report arrive?"
   },
   {
    "id": 163,
-   "tur": "html",
-   "tr": "Raporun ne kadar sürede gelir?"
-  },
-  {
-   "id": 164,
    "tur": "html",
    "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir. Gelen kutunda göremezsen spam / gereksiz klasörünü kontrol etmeyi unutma.",
    "hazir": "Once your payment is confirmed, your report is prepared just for you and sent to your inbox as a PDF when it’s ready. If you don’t see it in your inbox, remember to check your spam or junk folder."
   },
   {
-   "id": 165,
+   "id": 164,
    "tur": "html",
    "tr": "Rapor hangi formatta ve ne kadar uzunlukta geliyor?",
    "hazir": "What format is the report, and how long is it?"
   },
   {
-   "id": 166,
+   "id": 165,
    "tur": "html",
-   "tr": "Rapor, e-postana PDF olarak gelir ve 14+ sayfadır (çocuğunun haritasına ve yaşına göre biraz daha uzun olabilir). İçinde doğum haritası çarkı, 10 bölüm ve ebeveyn uygulama rehberi yer alır. Ömür boyu saklayabilirsin."
+   "tr": "Rapor, e-postana PDF olarak gelir ve 14+ sayfadır (çocuğunun haritasına ve yaşına göre biraz daha uzun olabilir). İçinde doğum haritası çarkı, 10 bölüm ve ebeveyn uygulama rehberi yer alır. Ömür boyu saklayabilirsin.",
+   "hazir": "The report is delivered to your inbox as a PDF and runs 14+ pages (it may be a little longer depending on your child's chart and age). It includes the birth chart wheel, 10 sections and the parent action guide. You can keep it forever."
   },
   {
-   "id": 167,
+   "id": 166,
    "tur": "html",
    "tr": "İade veya iptal mümkün mü?",
    "hazir": "Can I get a refund or cancel?"
   },
   {
-   "id": 168,
+   "id": 167,
    "tur": "html",
    "tr": "Raporlar sana özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>.",
    "hazir": "Reports are personalized digital products created on demand, so they can't be refunded once they've been generated. But if a technical error means your report isn't generated or doesn't reach you, we'll generate it again or refund you. You'll find the details in our <a href=\"mesafeli-satis.html\">Terms of Sale</a>."
   },
   {
-   "id": 169,
+   "id": 168,
    "tur": "attr",
    "tr": "Konuyu yakından tanı",
    "ad": "aria-label",
    "hazir": "Get to know the topic"
   },
   {
-   "id": 170,
+   "id": 169,
    "tur": "html",
    "tr": "Konuyu yakından tanı",
    "hazir": "Get to know the topic"
   },
   {
-   "id": 171,
+   "id": 170,
    "tur": "html",
    "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır.",
    "hazir": "Before you get your report, or while you read it, these guides and free tools explain the basics in plain language."
   },
   {
-   "id": 172,
+   "id": 171,
    "tur": "html",
-   "tr": "<a href=\"/cocugum-nasil-ogrenir.html\">Çocuğum nasıl öğrenir?</a><a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir?</a><a href=\"/ay-burcu-nedir.html\">Ay burcu nedir?</a><a href=\"/dogum-haritasinda-kardesler.html\">Haritada kardeşler (3. ev)</a><a href=\"/dogum-haritasi-hesaplama.html\">Ücretsiz doğum haritası</a>"
+   "tr": "<a href=\"/cocugum-nasil-ogrenir.html\">Çocuğum nasıl öğrenir?</a><a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir?</a><a href=\"/ay-burcu-nedir.html\">Ay burcu nedir?</a><a href=\"/dogum-haritasinda-kardesler.html\">Haritada kardeşler (3. ev)</a><a href=\"/dogum-haritasi-hesaplama.html\">Ücretsiz doğum haritası</a>",
+   "hazir": "<a href=\"/cocugum-nasil-ogrenir.html\">How does my child learn?</a><a href=\"/dogum-haritasi-nedir.html\">What is a birth chart?</a><a href=\"/ay-burcu-nedir.html\">What is a Moon sign?</a><a href=\"/dogum-haritasinda-kardesler.html\">Siblings in the chart (3rd house)</a><a href=\"/dogum-haritasi-hesaplama.html\">Free birth chart</a>"
   },
   {
-   "id": 173,
+   "id": 172,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 174,
+   "id": 173,
    "tur": "html",
    "tr": "Tamamlayıcı raporlar",
    "hazir": "Complementary reports"
   },
   {
-   "id": 175,
+   "id": 174,
    "tur": "html",
    "tr": "Bu raporla birlikte iyi gider",
    "hazir": "Pairs well with this report"
   },
   {
-   "id": 176,
+   "id": 175,
    "tur": "html",
    "tr": "<b>Kişisel Numeroloji</b><span>Yaşam Yolu, İfade, Ruh Güdüsü, karmik borçlar, 4 zirve ve bu yılın kişisel sayıları (Pisagor).</span><em>13+ sayfa PDF · ₺250</em>",
    "hazir": "<b>Personal Numerology</b><span>Life Path, Expression, Soul Urge, karmic debts, the 4 pinnacles and this year’s personal numbers (Pythagorean).</span><em>13+ page PDF · {{PRICE:numeroloji}}</em>"
   },
   {
-   "id": 177,
+   "id": 176,
    "tur": "html",
    "tr": "<b>Doğum Haritası Analizi (Haritanı Tanı)</b><span>Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.</span><em>20+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Birth Chart Report</b><span>Sun, Moon and rising sign, a reading of each of the 12 houses, love, career, money, life purpose and dated forecasts for the next 12 months.</span><em>20+ page PDF · {{PRICE:natal}}</em>"
   },
   {
-   "id": 178,
+   "id": 177,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 178,
+   "tur": "html",
+   "tr": "Çocuğunu, onun dilinden tanı",
+   "hazir": "Get to know your child in their own language"
+  },
+  {
    "id": 179,
    "tur": "html",
-   "tr": "Çocuğunu, onun dilinden tanı"
+   "tr": "Çocuğunun doğduğu andaki gökyüzü, onun nasıl öğrendiği ve neye ihtiyaç duyduğu hakkında düşündüğünden fazlasını söylüyor. Gel, birlikte okuyalım.",
+   "hazir": "The sky at the moment your child was born says more than you might think about how they learn and what they need. Come, let's read it together."
   },
   {
    "id": 180,
    "tur": "html",
-   "tr": "Çocuğunun doğduğu andaki gökyüzü, onun nasıl öğrendiği ve neye ihtiyaç duyduğu hakkında düşündüğünden fazlasını söylüyor. Gel, birlikte okuyalım."
+   "tr": "<b>&#8378;400</b> &middot; tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:sinastri}}</b> &middot; one-time payment"
   },
   {
    "id": 181,
    "tur": "html",
-   "tr": "<b>&#8378;400</b> &middot; tek seferlik ödeme"
+   "tr": "✦ Raporu Hazırlat",
+   "hazir": "✦ Get the Report"
   },
   {
    "id": 182,
    "tur": "html",
-   "tr": "✦ Raporu Hazırlat"
+   "tr": "Gün içinde e-postanda &middot; PDF olarak ömür boyu senin",
+   "hazir": "In your inbox the same day &middot; yours to keep for life as a PDF"
   },
   {
    "id": 183,
    "tur": "html",
-   "tr": "Gün içinde e-postanda &middot; PDF olarak ömür boyu senin"
+   "tr": "\n    Astro Yuvam raporları öz-farkındalık ve ebeveyn rehberliği amaçlıdır. Kesin kehanet ya da tıbbi/psikolojik/eğitsel bir tanı değildir, uzman görüşünün yerine geçmez ve çocuğunuzu bir kalıba sokmaz — kararlar her zaman ailenize aittir.\n  ",
+   "hazir": "\n    Astro Yuvam reports are meant for self-awareness and parental guidance. They aren't a definite prediction or a medical, psychological or educational diagnosis, they don't replace expert advice and they don't put your child in a box. Decisions always belong to your family.\n  "
   },
   {
    "id": 184,
    "tur": "html",
-   "tr": "\n    Astro Yuvam raporları öz-farkındalık ve ebeveyn rehberliği amaçlıdır. Kesin kehanet ya da tıbbi/psikolojik/eğitsel bir tanı değildir, uzman görüşünün yerine geçmez ve çocuğunuzu bir kalıba sokmaz — kararlar her zaman ailenize aittir.\n  "
+   "tr": "\n  &copy; 2026 Astro Yuvam &mdash; T&uuml;m haklar&#305; sakl&#305;d&#305;r.<br>\n  <a href=\"/hakkimizda.html\">Hakk&#305;m&#305;zda</a> &middot; <a href=\"/fiyatlar.html\">Fiyatlar</a> &middot; <a href=\"/ucretsiz-astroloji-araclari.html\">&Uuml;cretsiz Ara&ccedil;lar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Ayd&#305;nlatma Metni</a> &middot;\n  <a href=\"mesafeli-satis.html\">Mesafeli Sat&#305;&#351; S&ouml;zle&#351;mesi</a>\n",
+   "hazir": "\n  &copy; 2026 Astro Yuvam &mdash; All rights reserved.<br>\n  <a href=\"/hakkimizda.html\">About Us</a> &middot; <a href=\"/fiyatlar.html\">Prices</a> &middot; <a href=\"/ucretsiz-astroloji-araclari.html\">Free Tools</a><br>\n  <a href=\"gizlilik-kvkk.html\">Privacy Policy</a> &middot;\n  <a href=\"mesafeli-satis.html\">Distance Sales Agreement</a>\n"
   },
   {
    "id": 185,
-   "tur": "html",
-   "tr": "\n  &copy; 2026 Astro Yuvam &mdash; T&uuml;m haklar&#305; sakl&#305;d&#305;r.<br>\n  <a href=\"/hakkimizda.html\">Hakk&#305;m&#305;zda</a> &middot; <a href=\"/fiyatlar.html\">Fiyatlar</a> &middot; <a href=\"/ucretsiz-astroloji-araclari.html\">&Uuml;cretsiz Ara&ccedil;lar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Ayd&#305;nlatma Metni</a> &middot;\n  <a href=\"mesafeli-satis.html\">Mesafeli Sat&#305;&#351; S&ouml;zle&#351;mesi</a>\n"
-  },
-  {
-   "id": 186,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 187,
+   "id": 186,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 188,
+   "id": 187,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 189,
+   "id": 188,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

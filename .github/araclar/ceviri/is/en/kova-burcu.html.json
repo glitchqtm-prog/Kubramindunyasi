@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,13 +35,15 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Kova Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu | Astro Yuvam"
+   "tr": "Kova Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu | Astro Yuvam",
+   "hazir": "Aquarius Traits: Woman, Man, Dates &amp; Compatibility | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Kova burcu özellikleri: karakteri, kadını ve erkeği, hangi ay/tarihleri, hangi element ve grup, sembolü, İngilizcesi (Aquarius), aşk ve kariyer, uyumlu ve zorlu burçları, yükselen Kova. Etkileşimli kişilik radarı, zodyak matrisi ve uyum gezgini ile dürüst, sembolik bir rehber.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Aquarius traits: dates (January 20 – February 18), air element, symbol, the Aquarius woman and man, love, career, rising sign and compatibility."
   },
   {
    "id": 7,
@@ -48,6 +51,12 @@
    "tr": [
     "Kova Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu",
     "Kova burcunun karakteri, kadını ve erkeği, hangi ay/tarihleri, elementi ve niteliği, sembolü, İngilizcesi, aşk ve kariyer hayatı, uyumlu ve zorlu burçları, yükselen Kova ve sık sorulan sorular.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Aquarius Traits: Woman, Man, Dates & Compatibility",
+    "The Aquarius personality, the Aquarius woman and man, dates and season, element and modality, symbol, name origin, love and career, best and most challenging matches, Aquarius rising and frequently asked questions.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -72,6 +81,24 @@
     "Kova burcu erkeği özgün, bağımsız ve vizyonerdir.",
     "Kova burcu hangi burçlarla zorlanır?",
     "Kova; Boğa ve Akrep ve benzeri farklı ritimli burçlarla daha çok sabır ve anlayış gerektiren bir dinamik yaşayabilir. Ancak astrolojide uyumsuzluk bir kader değil, farklı ritimlerin karşılaşmasıdır."
+   ],
+   "hazir": [
+    "What are the Aquarius dates?",
+    "Aquarius covers people born between January 20 and February 18. It falls in the middle of winter, belongs to the air element and the fixed modality, and is ruled by Saturn and Uranus.",
+    "What element is Aquarius?",
+    "Aquarius is an air sign. Air stands for ideas, communication, the mind and relationships. The other air signs are Gemini and Libra.",
+    "Is Aquarius cardinal, fixed or mutable?",
+    "Aquarius is a fixed sign. Fixed signs sustain what has been started, put down roots and make things last; they carry the energy of stability and determination.",
+    "What does Aquarius mean?",
+    "Aquarius is Latin for “water bearer,” and its symbol is ♒. In Turkish the sign is called Kova, meaning bucket.",
+    "Who is Aquarius most compatible with?",
+    "Aquarius tends to get along naturally with Gemini, Libra, Aries and Sagittarius. Still, real compatibility depends on both people’s full birth charts, not just their Sun signs.",
+    "What is an Aquarius woman like?",
+    "The Aquarius woman is original, independent and smart.",
+    "What is an Aquarius man like?",
+    "The Aquarius man is original, independent and visionary.",
+    "Which signs are least compatible with Aquarius?",
+    "With Taurus, Scorpio and other signs that move at a different rhythm, Aquarius may face a dynamic that calls for more patience and understanding. In astrology, though, incompatibility isn’t fate; it’s two different rhythms meeting."
    ]
   },
   {
@@ -85,13 +112,15 @@
    "id": 10,
    "tur": "attr",
    "tr": "Kova Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Aquarius Traits: Woman, Man, Dates & Compatibility | Astro Yuvam"
   },
   {
    "id": 11,
    "tur": "attr",
    "tr": "Kova burcu özellikleri: karakteri, kadını ve erkeği, hangi ay/tarihleri, hangi element ve grup, sembolü, İngilizcesi (Aquarius), aşk ve kariyer, uyumlu ve zorlu burçları, yükselen Kova. Etkileşimli kişilik radarı, zodyak matrisi ve uyum gezgini ile dürüst, sembolik bir rehber.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Aquarius traits: dates (January 20 – February 18), air element, symbol, the Aquarius woman and man, love, career, rising sign and compatibility."
   },
   {
    "id": 12,
@@ -146,928 +175,1035 @@
   {
    "id": 20,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 21,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 21,
+   "tur": "html",
+   "tr": "Kova Burcu",
+   "hazir": "Aquarius"
+  },
+  {
    "id": 22,
    "tur": "html",
-   "tr": "Kova Burcu"
+   "tr": "<b>Hava</b> · <b>Sabit</b> · Yönetici: <b>Satürn / Uranüs</b> · 20 Ocak – 18 Şubat · <b>Aquarius</b>",
+   "hazir": "<b>Air</b> · <b>Fixed</b> · Rulers: <b>Saturn / Uranus</b> · January 20 – February 18 · <b>The Water Bearer</b>"
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "<b>Hava</b> · <b>Sabit</b> · Yönetici: <b>Satürn / Uranüs</b> · 20 Ocak – 18 Şubat · <b>Aquarius</b>"
+   "tr": "<span>Özgün</span><span>Vizyoner</span><span>Bağımsız</span><span>İnsancıl</span>",
+   "hazir": "<span>Original</span><span>Visionary</span><span>Independent</span><span>Humanitarian</span>"
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "<span>Özgün</span><span>Vizyoner</span><span>Bağımsız</span><span>İnsancıl</span>"
+   "tr": "Kova, havanın özgün ve vizyoner gücüdür; Satürn ve Uranüs tarafından yönetilir. Özgürlüğün, geleceğin, insanlığın ve sıra dışı fikirlerin burcudur.",
+   "hazir": "Aquarius is the original, visionary power of air, ruled by Saturn and Uranus. It is the sign of freedom, the future, humanity and unconventional ideas."
   },
   {
    "id": 25,
-   "tur": "html",
-   "tr": "Kova, havanın özgün ve vizyoner gücüdür; Satürn ve Uranüs tarafından yönetilir. Özgürlüğün, geleceğin, insanlığın ve sıra dışı fikirlerin burcudur."
-  },
-  {
-   "id": 26,
    "tur": "html",
    "tr": "<span class=\"bi-kicker\">✦ Burç İmzası</span><span class=\"bi-ipucu\">Çarktaki bir sembole dokun → o burcun künyesini ve element üçgenini gör</span>",
    "hazir": "<span class=\"bi-kicker\">✦ Sign Signature</span><span class=\"bi-ipucu\">Tap a symbol on the wheel → see that sign’s profile and its element triangle</span>"
   },
   {
-   "id": 27,
+   "id": 26,
    "tur": "attr",
    "tr": "Kova burcu ve Hava element üçgeni",
-   "ad": "aria-label"
+   "ad": "aria-label",
+   "hazir": "Aquarius and the air element triangle"
   },
   {
-   "id": 28,
+   "id": 27,
    "tur": "attr",
    "tr": "Koç",
    "ad": "aria-label",
    "hazir": "Aries"
   },
   {
-   "id": 29,
+   "id": 28,
    "tur": "attr",
    "tr": "Boğa",
    "ad": "aria-label",
    "hazir": "Taurus"
   },
   {
-   "id": 30,
+   "id": 29,
    "tur": "attr",
    "tr": "İkizler",
    "ad": "aria-label",
    "hazir": "Gemini"
   },
   {
-   "id": 31,
+   "id": 30,
    "tur": "attr",
    "tr": "Yengeç",
    "ad": "aria-label",
    "hazir": "Cancer"
   },
   {
-   "id": 32,
+   "id": 31,
    "tur": "attr",
    "tr": "Aslan",
    "ad": "aria-label",
    "hazir": "Leo"
   },
   {
-   "id": 33,
+   "id": 32,
    "tur": "attr",
    "tr": "Başak",
    "ad": "aria-label",
    "hazir": "Virgo"
   },
   {
-   "id": 34,
+   "id": 33,
    "tur": "attr",
    "tr": "Terazi",
    "ad": "aria-label",
    "hazir": "Libra"
   },
   {
-   "id": 35,
+   "id": 34,
    "tur": "attr",
    "tr": "Akrep",
    "ad": "aria-label",
    "hazir": "Scorpio"
   },
   {
-   "id": 36,
+   "id": 35,
    "tur": "attr",
    "tr": "Yay",
    "ad": "aria-label",
    "hazir": "Sagittarius"
   },
   {
-   "id": 37,
+   "id": 36,
    "tur": "attr",
    "tr": "Oğlak",
    "ad": "aria-label",
    "hazir": "Capricorn"
   },
   {
-   "id": 38,
+   "id": 37,
    "tur": "attr",
    "tr": "Kova",
    "ad": "aria-label",
    "hazir": "Aquarius"
   },
   {
-   "id": 39,
+   "id": 38,
    "tur": "attr",
    "tr": "Balık",
    "ad": "aria-label",
    "hazir": "Pisces"
   },
   {
+   "id": 39,
+   "tur": "html",
+   "tr": "Kova",
+   "hazir": "Aquarius"
+  },
+  {
    "id": 40,
    "tur": "html",
-   "tr": "Kova"
+   "tr": "Kova Burcu",
+   "hazir": "Aquarius"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Kova Burcu"
+   "tr": "20 Ocak – 18 Şubat",
+   "hazir": "January 20 – February 18"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "20 Ocak – 18 Şubat"
+   "tr": "<span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:#b9aefc\"></span>Hava</span>",
+   "hazir": "<span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:#b9aefc\"></span>Air</span>"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "<span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:#b9aefc\"></span>Hava</span>"
+   "tr": "<span class=\"bi-et\">Nitelik</span><span class=\"bi-vl\" id=\"bi-nit\">Sabit</span>",
+   "hazir": "<span class=\"bi-et\">Modality</span><span class=\"bi-vl\" id=\"bi-nit\">Fixed</span>"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "<span class=\"bi-et\">Nitelik</span><span class=\"bi-vl\" id=\"bi-nit\">Sabit</span>"
+   "tr": "<span class=\"bi-et\">Yönetici</span><span class=\"bi-vl\" id=\"bi-yon\">Satürn / Uranüs</span>",
+   "hazir": "<span class=\"bi-et\">Rulers</span><span class=\"bi-vl\" id=\"bi-yon\">Saturn / Uranus</span>"
   },
   {
    "id": 45,
-   "tur": "html",
-   "tr": "<span class=\"bi-et\">Yönetici</span><span class=\"bi-vl\" id=\"bi-yon\">Satürn / Uranüs</span>"
-  },
-  {
-   "id": 46,
    "tur": "html",
    "tr": "<span class=\"bi-et\">Kutup</span><span class=\"bi-vl\" id=\"bi-kut\">Pozitif · eril</span>",
    "hazir": "<span class=\"bi-et\">Polarity</span><span class=\"bi-vl\" id=\"bi-kut\">Positive · masculine</span>"
   },
   {
+   "id": 46,
+   "tur": "html",
+   "tr": "Element kardeşleri (Hava üçgeni)",
+   "hazir": "Element siblings (air triangle)"
+  },
+  {
    "id": 47,
    "tur": "html",
-   "tr": "Element kardeşleri (Hava üçgeni)"
+   "tr": "<a class=\"bi-cip\" href=\"/ikizler-burcu.html\"><b style=\"color:#b9aefc\">♊︎</b> İkizler</a><a class=\"bi-cip\" href=\"/terazi-burcu.html\"><b style=\"color:#b9aefc\">♎︎</b> Terazi</a>",
+   "hazir": "<a class=\"bi-cip\" href=\"/ikizler-burcu.html\"><b style=\"color:#b9aefc\">♊︎</b> Gemini</a><a class=\"bi-cip\" href=\"/terazi-burcu.html\"><b style=\"color:#b9aefc\">♎︎</b> Libra</a>"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "<a class=\"bi-cip\" href=\"/ikizler-burcu.html\"><b style=\"color:#b9aefc\">♊︎</b> İkizler</a><a class=\"bi-cip\" href=\"/terazi-burcu.html\"><b style=\"color:#b9aefc\">♎︎</b> Terazi</a>"
+   "tr": "Kova burcu sayfası →",
+   "hazir": "Aquarius sign page →"
   },
   {
    "id": 49,
-   "tur": "html",
-   "tr": "Kova burcu sayfası →"
-  },
-  {
-   "id": 50,
    "tur": "attr",
    "tr": "İçindekiler",
    "ad": "aria-label",
    "hazir": "Table of contents"
   },
   {
-   "id": 51,
+   "id": 50,
    "tur": "html",
    "tr": "İçindekiler",
    "hazir": "Contents"
   },
   {
+   "id": 51,
+   "tur": "html",
+   "tr": "<a href=\"#ozellikleri\">Kova Burcu Özellikleri</a>",
+   "hazir": "<a href=\"#ozellikleri\">Aquarius Traits</a>"
+  },
+  {
    "id": 52,
    "tur": "html",
-   "tr": "<a href=\"#ozellikleri\">Kova Burcu Özellikleri</a>"
+   "tr": "<a href=\"#hangi-ay\">Hangi Ay? Tarihleri</a>",
+   "hazir": "<a href=\"#hangi-ay\">Cancer Dates</a>"
   },
   {
    "id": 53,
-   "tur": "html",
-   "tr": "<a href=\"#hangi-ay\">Hangi Ay? Tarihleri</a>",
-   "hazir": "<a href=\"#hangi-ay\">Aries Dates</a>"
-  },
-  {
-   "id": 54,
    "tur": "html",
    "tr": "<a href=\"#element\">Hangi Element?</a>",
    "hazir": "<a href=\"#element\">Element</a>"
   },
   {
-   "id": 55,
+   "id": 54,
    "tur": "html",
    "tr": "<a href=\"#grup\">Hangi Grup? (Nitelik)</a>",
    "hazir": "<a href=\"#grup\">Modality</a>"
   },
   {
-   "id": 56,
+   "id": 55,
    "tur": "html",
    "tr": "<a href=\"#sembol\">Sembolü ve Anlamı</a>",
    "hazir": "<a href=\"#sembol\">Symbol and Meaning</a>"
   },
   {
-   "id": 57,
+   "id": 56,
    "tur": "html",
    "tr": "<a href=\"#ingilizce\">İngilizcesi</a>",
    "hazir": "<a href=\"#ingilizce\">Name and Origin</a>"
   },
   {
-   "id": 58,
+   "id": 57,
    "tur": "html",
    "tr": "<a href=\"#radar\">Kişilik Radarı</a>",
    "hazir": "<a href=\"#radar\">Personality Radar</a>"
   },
   {
-   "id": 59,
+   "id": 58,
    "tur": "html",
    "tr": "<a href=\"#matris\">Zodyak Matrisi</a>",
    "hazir": "<a href=\"#matris\">Zodiac Matrix</a>"
   },
   {
+   "id": 59,
+   "tur": "html",
+   "tr": "<a href=\"#kadin\">Kova Burcu Kadını</a>",
+   "hazir": "<a href=\"#kadin\">The Aquarius Woman</a>"
+  },
+  {
    "id": 60,
    "tur": "html",
-   "tr": "<a href=\"#kadin\">Kova Burcu Kadını</a>"
+   "tr": "<a href=\"#erkek\">Kova Burcu Erkeği</a>",
+   "hazir": "<a href=\"#erkek\">The Aquarius Man</a>"
   },
   {
    "id": 61,
-   "tur": "html",
-   "tr": "<a href=\"#erkek\">Kova Burcu Erkeği</a>"
-  },
-  {
-   "id": 62,
    "tur": "html",
    "tr": "<a href=\"#ask\">Aşk ve İlişkiler</a>",
    "hazir": "<a href=\"#ask\">Love and Relationships</a>"
   },
   {
-   "id": 63,
+   "id": 62,
    "tur": "html",
    "tr": "<a href=\"#kariyer\">Kariyer ve Para</a>",
    "hazir": "<a href=\"#kariyer\">Career and Money</a>"
   },
   {
-   "id": 64,
+   "id": 63,
    "tur": "html",
-   "tr": "<a href=\"#yukselen\">Yükselen Kova</a>"
+   "tr": "<a href=\"#yukselen\">Yükselen Kova</a>",
+   "hazir": "<a href=\"#yukselen\">Aquarius Rising</a>"
   },
   {
-   "id": 65,
+   "id": 64,
    "tur": "html",
    "tr": "<a href=\"#uyum\">Uyumlu &amp; Zorlu Burçlar</a>",
    "hazir": "<a href=\"#uyum\">Best &amp; Challenging Matches</a>"
   },
   {
-   "id": 66,
+   "id": 65,
    "tur": "html",
-   "tr": "<a href=\"#unluler\">Ünlü Kova Burçları</a>"
+   "tr": "<a href=\"#unluler\">Ünlü Kova Burçları</a>",
+   "hazir": "<a href=\"#unluler\">Famous Aquarians</a>"
   },
   {
-   "id": 67,
+   "id": 66,
    "tur": "html",
    "tr": "<a href=\"#gunluk\">Günlük &amp; Haftalık Yorum</a>",
    "hazir": "<a href=\"#gunluk\">Weekly &amp; Yearly Horoscope</a>"
   },
   {
-   "id": 68,
+   "id": 67,
    "tur": "html",
    "tr": "<a href=\"#sss\">Sık Sorulan Sorular</a>",
    "hazir": "<a href=\"#sss\">FAQ</a>"
   },
   {
+   "id": 68,
+   "tur": "html",
+   "tr": "Kova Burcu Özellikleri ve Karakteri",
+   "hazir": "Aquarius Traits and Personality"
+  },
+  {
    "id": 69,
    "tur": "html",
-   "tr": "Kova Burcu Özellikleri ve Karakteri"
+   "tr": "Kova enerjisi özgün, bağımsız ve geleceğe dönüktür. Kalıpların ötesini görür; herkesten farklı düşünür, sıra dışı fikirlere ve daha iyi bir dünya hayaline değer verir. Kendisi olmaktan asla vazgeçmez.",
+   "hazir": "Aquarius energy is original, independent and future-oriented. It sees beyond the usual patterns; it thinks differently from everyone else and values unconventional ideas and the dream of a better world. It never stops being itself."
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Kova enerjisi özgün, bağımsız ve geleceğe dönüktür. Kalıpların ötesini görür; herkesten farklı düşünür, sıra dışı fikirlere ve daha iyi bir dünya hayaline değer verir. Kendisi olmaktan asla vazgeçmez."
+   "tr": "Yönetici gezegenleri Satürn ve Uranüs, Kova&#x27;ya hem yapı hem de yenilik, hem mantık hem de devrimci bir bakış kazandırır. Zihinsel, ilerici ve insancıldır; topluluğu ve ortak iyiyi önemser.",
+   "hazir": "Its ruling planets, Saturn and Uranus, give Aquarius both structure and innovation, both logic and a revolutionary outlook. It is cerebral, progressive and humanitarian, and it cares about community and the common good."
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "Yönetici gezegenleri Satürn ve Uranüs, Kova&#x27;ya hem yapı hem de yenilik, hem mantık hem de devrimci bir bakış kazandırır. Zihinsel, ilerici ve insancıldır; topluluğu ve ortak iyiyi önemser."
+   "tr": "En büyük gücü özgünlüğü ve vizyonudur; kimsenin görmediğini görür, geleceği sezer. Zorlandığı nokta ise duygusal mesafe ve inatçılık — fikirlerine bağlıyken, kalbini açmak ona zaman alabilir.",
+   "hazir": "Its greatest strengths are originality and vision: it sees what no one else sees and senses the future. Where it struggles is emotional distance and stubbornness. Attached as it is to its ideas, opening its heart can take time."
   },
   {
    "id": 72,
-   "tur": "html",
-   "tr": "En büyük gücü özgünlüğü ve vizyonudur; kimsenin görmediğini görür, geleceği sezer. Zorlandığı nokta ise duygusal mesafe ve inatçılık — fikirlerine bağlıyken, kalbini açmak ona zaman alabilir."
-  },
-  {
-   "id": 73,
    "tur": "html",
    "tr": "Element",
    "hazir": "Element"
   },
   {
-   "id": 74,
+   "id": 73,
    "tur": "html",
-   "tr": "Hava"
+   "tr": "Hava",
+   "hazir": "Air"
   },
   {
-   "id": 75,
+   "id": 74,
    "tur": "html",
    "tr": "Nitelik",
    "hazir": "Modality"
   },
   {
-   "id": 76,
+   "id": 75,
    "tur": "html",
-   "tr": "Sabit"
+   "tr": "Sabit",
+   "hazir": "Fixed"
   },
   {
-   "id": 77,
+   "id": 76,
    "tur": "html",
    "tr": "Yönetici",
    "hazir": "Ruler"
   },
   {
-   "id": 78,
+   "id": 77,
    "tur": "html",
-   "tr": "Satürn / Uranüs"
+   "tr": "Satürn / Uranüs",
+   "hazir": "Saturn / Uranus"
   },
   {
-   "id": 79,
+   "id": 78,
    "tur": "html",
    "tr": "Tarihler",
    "hazir": "Dates"
   },
   {
-   "id": 80,
+   "id": 79,
    "tur": "html",
-   "tr": "20 Ocak – 18 Şubat"
+   "tr": "20 Ocak – 18 Şubat",
+   "hazir": "January 20 – February 18"
   },
   {
-   "id": 81,
+   "id": 80,
    "tur": "html",
    "tr": "Sembol",
    "hazir": "Symbol"
   },
   {
-   "id": 82,
+   "id": 81,
    "tur": "html",
-   "tr": "♒︎ Kova"
+   "tr": "♒︎ Kova",
+   "hazir": "♒︎ Aquarius"
   },
   {
-   "id": 83,
+   "id": 82,
    "tur": "html",
    "tr": "İngilizce",
    "hazir": "Latin name"
   },
   {
+   "id": 83,
+   "tur": "html",
+   "tr": "Aquarius",
+   "hazir": "Aquarius"
+  },
+  {
    "id": 84,
    "tur": "html",
-   "tr": "Aquarius"
+   "tr": "Kova Burcu Hangi Ay? Tarihleri ve Mevsimi",
+   "hazir": "Aquarius Dates: When Is Aquarius Season?"
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "Kova Burcu Hangi Ay? Tarihleri ve Mevsimi"
+   "tr": "<b>Kova burcu 20 Ocak – 18 Şubat</b> tarihleri arasında doğanları kapsar ve <b>Kışın ortası</b>na denk gelir.",
+   "hazir": "<b>Aquarius runs from January 20 to February 18</b> and falls in <b>the middle of winter</b>."
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "<b>Kova burcu 20 Ocak – 18 Şubat</b> tarihleri arasında doğanları kapsar ve <b>Kışın ortası</b>na denk gelir."
+   "tr": "Kışın ortası döneminde doğan Kova, hava elementinin ve sabit niteliğin enerjisini taşır. Bu mevsimsel zemin, burcun temel karakterini besleyen ilk katmandır.",
+   "hazir": "Born in the middle of winter, Aquarius carries the energy of the air element and the fixed modality. This seasonal backdrop is the first layer that shapes the sign’s core character."
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "Kışın ortası döneminde doğan Kova, hava elementinin ve sabit niteliğin enerjisini taşır. Bu mevsimsel zemin, burcun temel karakterini besleyen ilk katmandır."
+   "tr": "Kova Burcu Hangi Element?",
+   "hazir": "What Element Is Aquarius?"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "Kova Burcu Hangi Element?"
+   "tr": "Kova bir <b>hava burcudur</b>. Hava elementi fikir, iletişim, zihin ve ilişki enerjisini temsil eder. Diğer hava burçları <a href=\"/ikizler-burcu.html\">İkizler</a> ve <a href=\"/terazi-burcu.html\">Terazi</a>'dır — bu üçü birlikte \"hava üçgenini\" oluşturur.",
+   "hazir": "Aquarius is an <b>air sign</b>. The air element stands for ideas, communication, the mind and relationships. The other air signs are <a href=\"/ikizler-burcu.html\">Gemini</a> and <a href=\"/terazi-burcu.html\">Libra</a>, and together the three form the “air triangle.”"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "Kova bir <b>hava burcudur</b>. Hava elementi fikir, iletişim, zihin ve ilişki enerjisini temsil eder. Diğer hava burçları <a href=\"/ikizler-burcu.html\">İkizler</a> ve <a href=\"/terazi-burcu.html\">Terazi</a>'dır — bu üçü birlikte \"hava üçgenini\" oluşturur."
+   "tr": "Hava elementi Kova&#x27;ya zihinsellik, fikir gücü ve sosyallik verir; ama Kova bunu bireysel değil, toplumsal ve geleceğe dönük bir vizyonla kullanır. Fikirler onun devrim aracıdır.",
+   "hazir": "Air gives Aquarius intellect, the power of ideas and sociability, but Aquarius uses them with a collective, future-focused vision rather than a personal one. Ideas are its tools for revolution."
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "Hava elementi Kova&#x27;ya zihinsellik, fikir gücü ve sosyallik verir; ama Kova bunu bireysel değil, toplumsal ve geleceğe dönük bir vizyonla kullanır. Fikirler onun devrim aracıdır."
+   "tr": "Kova Burcu Hangi Grup? (Nitelik)",
+   "hazir": "What Modality Is Aquarius? (Fixed)"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "Kova Burcu Hangi Grup? (Nitelik)"
+   "tr": "Kova <b>sabit</b> gruptandır. Sabit burçlar başlananı sürdürür, kök salar ve sağlamlaştırır; istikrar ve kararlılık enerjisi taşır. Diğer sabit burçları <a href=\"/boga-burcu.html\">Boğa</a>, <a href=\"/aslan-burcu.html\">Aslan</a>, <a href=\"/akrep-burcu.html\">Akrep</a>'dır.",
+   "hazir": "Aquarius is a <b>fixed</b> sign. Fixed signs sustain what has been started, put down roots and make things last; they carry the energy of stability and determination. The other fixed signs are <a href=\"/boga-burcu.html\">Taurus</a>, <a href=\"/aslan-burcu.html\">Leo</a> and <a href=\"/akrep-burcu.html\">Scorpio</a>."
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Kova <b>sabit</b> gruptandır. Sabit burçlar başlananı sürdürür, kök salar ve sağlamlaştırır; istikrar ve kararlılık enerjisi taşır. Diğer sabit burçları <a href=\"/boga-burcu.html\">Boğa</a>, <a href=\"/aslan-burcu.html\">Aslan</a>, <a href=\"/akrep-burcu.html\">Akrep</a>'dır."
+   "tr": "Kova sabit bir burç olduğu için fikirlerinde ve değerlerinde kararlıdır; inandığı davadan kolay dönmez. Bu sabitlik ona ilkeli bir güç verir; ama aynı kararlılık, bazen inatçılığa dönüşebilir. Aşağıdaki <b>Zodyak Konum Matrisi</b>'nde Kova'ın element ve niteliğe göre nerede durduğunu görebilirsin.",
+   "hazir": "As a fixed sign, Aquarius is firm in its ideas and values and doesn’t easily abandon a cause it believes in. That steadiness gives it principled strength, but the same determination can sometimes turn into stubbornness. In the <b>Zodiac Position Matrix</b> below, you can see where Aquarius sits by element and modality."
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "Kova sabit bir burç olduğu için fikirlerinde ve değerlerinde kararlıdır; inandığı davadan kolay dönmez. Bu sabitlik ona ilkeli bir güç verir; ama aynı kararlılık, bazen inatçılığa dönüşebilir. Aşağıdaki <b>Zodyak Konum Matrisi</b>'nde Kova'ın element ve niteliğe göre nerede durduğunu görebilirsin."
+   "tr": "Kova Burcu Sembolü ve Anlamı",
+   "hazir": "Aquarius Symbol and Meaning"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "Kova Burcu Sembolü ve Anlamı"
+   "tr": "Kova burcunun sembolü, <b>akan su dalgalarını (su taşıyanın döktüğü suyu)</b> temsil eder. Bilginin, ilhamın ve insanlığa akıtılan yeni fikirlerin simgesidir — su değil, 'bilgi akışı'.",
+   "hazir": "The Aquarius symbol represents <b>flowing waves of water (the water poured by the water bearer)</b>. It stands for knowledge, inspiration and new ideas poured out to humanity — not water, but a ‘flow of knowledge.’"
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "Kova burcunun sembolü, <b>akan su dalgalarını (su taşıyanın döktüğü suyu)</b> temsil eder. Bilginin, ilhamın ve insanlığa akıtılan yeni fikirlerin simgesidir — su değil, 'bilgi akışı'."
+   "tr": "Kova Burcu İngilizce (Aquarius)",
+   "hazir": "What Does Aquarius Mean? Name and Origin"
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "Kova Burcu İngilizce (Aquarius)"
+   "tr": "<b>Aquarius</b><span>— \"kova/su taşıyan\" anlamına gelir · sembolü ♒ · telaffuz: \"Akueriyus\"</span>",
+   "hazir": "<b>Aquarius</b><span>— Latin for “water bearer” · symbol ♒ · pronounced “uh-KWAIR-ee-us”</span>"
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "<b>Aquarius</b><span>— \"kova/su taşıyan\" anlamına gelir · sembolü ♒ · telaffuz: \"Akueriyus\"</span>"
+   "tr": "Kova burcu İngilizce <b>Aquarius</b> olarak yazılır. Uluslararası astroloji kaynaklarında burcu bu adla arayabilirsin.",
+   "hazir": "The name <b>Aquarius</b> is Latin for “water bearer.” In Turkish, the sign is called Kova, meaning bucket, after the vessel the water bearer pours from."
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "Kova burcu İngilizce <b>Aquarius</b> olarak yazılır. Uluslararası astroloji kaynaklarında burcu bu adla arayabilirsin."
+   "tr": "Kova Burcu Kişilik Radarı",
+   "hazir": "Aquarius Personality Radar"
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "Kova Burcu Kişilik Radarı"
+   "tr": "Kova'ın baskın enerjilerini altı eksende görselleştirdik. Bu değerler kesin bir ölçüm değil; burcun arketip eğilimlerini gösteren sembolik bir haritadır.",
+   "hazir": "We’ve mapped the dominant energies of Aquarius across six axes. These values aren’t a precise measurement; they’re a symbolic map of the sign’s archetypal tendencies."
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "Kova'ın baskın enerjilerini altı eksende görselleştirdik. Bu değerler kesin bir ölçüm değil; burcun arketip eğilimlerini gösteren sembolik bir haritadır."
+   "tr": "Zodyak Konum Matrisi — Kova Nerede?",
+   "hazir": "Zodiac Position Matrix — Where Does Aquarius Sit?"
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "Zodyak Konum Matrisi — Kova Nerede?"
+   "tr": "Her burç bir element ve bir niteliğin kesişiminde tek bir kareye oturur. Aşağıdaki matriste herhangi bir kareye dokunarak o burcun sayfasına gidebilirsin.",
+   "hazir": "Every sign occupies a single square where one element meets one modality. Tap any square in the matrix below to go to that sign’s page."
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "Her burç bir element ve bir niteliğin kesişiminde tek bir kareye oturur. Aşağıdaki matriste herhangi bir kareye dokunarak o burcun sayfasına gidebilirsin."
+   "tr": "Kova Burcu Kadını",
+   "hazir": "The Aquarius Woman"
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Kova Burcu Kadını"
+   "tr": "Kova burcu kadını özgün, bağımsız ve zekidir. Kalıplara sığmaz; kendine has tarzı, ilerici fikirleri ve özgür ruhuyla dikkat çeker. Sıradanlıktan kaçar, kendisi olmaktan gurur duyar.",
+   "hazir": "The Aquarius woman is original, independent and smart. She doesn’t fit into molds; her unique style, progressive ideas and free spirit get noticed. She avoids the ordinary and is proud to be herself."
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "Kova burcu kadını özgün, bağımsız ve zekidir. Kalıplara sığmaz; kendine has tarzı, ilerici fikirleri ve özgür ruhuyla dikkat çeker. Sıradanlıktan kaçar, kendisi olmaktan gurur duyar."
+   "tr": "İlişkilerde önce arkadaşlık ve zihinsel uyum arar; özgürlüğüne ve bireyselliğine saygı bekler. Ona alan tanıyan, fikirlerini paylaşabildiği ve onu olduğu gibi kabul eden bir partnerle en mutlu halindedir.",
+   "hazir": "In relationships she looks for friendship and a mental connection first, and she expects respect for her freedom and individuality. She is happiest with a partner who gives her space, shares ideas with her and accepts her as she is."
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "İlişkilerde önce arkadaşlık ve zihinsel uyum arar; özgürlüğüne ve bireyselliğine saygı bekler. Ona alan tanıyan, fikirlerini paylaşabildiği ve onu olduğu gibi kabul eden bir partnerle en mutlu halindedir."
+   "tr": "Kova Burcu Erkeği",
+   "hazir": "The Aquarius Man"
   },
   {
    "id": 106,
    "tur": "html",
-   "tr": "Kova Burcu Erkeği"
+   "tr": "Kova burcu erkeği özgün, bağımsız ve vizyonerdir. Farklı düşünmeyi, özgür olmayı ve daha büyük bir amaca hizmet etmeyi sever. Zeki, ilerici ve biraz da gizemlidir.",
+   "hazir": "The Aquarius man is original, independent and visionary. He likes thinking differently, being free and serving a bigger purpose. He’s smart, progressive and a little mysterious."
   },
   {
    "id": 107,
    "tur": "html",
-   "tr": "Kova burcu erkeği özgün, bağımsız ve vizyonerdir. Farklı düşünmeyi, özgür olmayı ve daha büyük bir amaca hizmet etmeyi sever. Zeki, ilerici ve biraz da gizemlidir."
+   "tr": "Aşkta önce zihinsel bağ ve arkadaşlık kurar; sahiplenmeden ve kısıtlamadan hoşlanmaz. Özgürlüğüne saygı gösteren, onunla aynı vizyonu paylaşabilen bir partnerle derin ve sadık bir bağ kurar.",
+   "hazir": "In love he builds a mental connection and a friendship first; he doesn’t like possessiveness or restrictions. With a partner who respects his freedom and shares his vision, he forms a deep and loyal bond."
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "Aşkta önce zihinsel bağ ve arkadaşlık kurar; sahiplenmeden ve kısıtlamadan hoşlanmaz. Özgürlüğüne saygı gösteren, onunla aynı vizyonu paylaşabilen bir partnerle derin ve sadık bir bağ kurar."
+   "tr": "Aşk ve İlişkilerde Kova",
+   "hazir": "Aquarius in Love and Relationships"
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Aşk ve İlişkilerde Kova"
+   "tr": "Aşkta Kova özgün, özgürlükçü ve arkadaşlık temellidir. İlişkiyi önce zihinsel bir bağ ve ortak bir vizyon olarak kurar; sahiplenmeden çok özgürlüğe dayalı bir yakınlık ister.",
+   "hazir": "In love, Aquarius is original, freedom-loving and grounded in friendship. It builds a relationship first as a mental bond and a shared vision, and it wants closeness based on freedom rather than possessiveness."
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "Aşkta Kova özgün, özgürlükçü ve arkadaşlık temellidir. İlişkiyi önce zihinsel bir bağ ve ortak bir vizyon olarak kurar; sahiplenmeden çok özgürlüğe dayalı bir yakınlık ister."
+   "tr": "Duygusal mesafesi ve bağımsızlık ihtiyacı zaman zaman soğuk algılanabilir. Ona özgürlük tanıyan, fikirlerine saygı gösteren bir partnerle en sadık, en açık ve en bağlı halindedir.",
+   "hazir": "Its emotional distance and need for independence can sometimes come across as cold. With a partner who gives it freedom and respects its ideas, Aquarius is at its most loyal, open and committed."
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "Duygusal mesafesi ve bağımsızlık ihtiyacı zaman zaman soğuk algılanabilir. Ona özgürlük tanıyan, fikirlerine saygı gösteren bir partnerle en sadık, en açık ve en bağlı halindedir."
+   "tr": "Kariyer ve Para Hayatında Kova",
+   "hazir": "Aquarius Career and Money"
   },
   {
    "id": 112,
    "tur": "html",
-   "tr": "Kariyer ve Para Hayatında Kova"
+   "tr": "Kova; yenilik, teknoloji ve toplumsal fayda gerektiren alanlarda parlar. Bilim, teknoloji, mühendislik, sosyal projeler, aktivizm ve yaratıcı yenilik doğal alanlarıdır. Geleceği bugünden kurar.",
+   "hazir": "Aquarius shines in fields that call for innovation, technology and social impact. Science, technology, engineering, social projects, activism and creative innovation are its natural territory. It builds the future starting today."
   },
   {
    "id": 113,
    "tur": "html",
-   "tr": "Kova; yenilik, teknoloji ve toplumsal fayda gerektiren alanlarda parlar. Bilim, teknoloji, mühendislik, sosyal projeler, aktivizm ve yaratıcı yenilik doğal alanlarıdır. Geleceği bugünden kurar."
+   "tr": "Katı hiyerarşik, kuralcı ve değişime kapalı ortamlarda zorlanabilir. En iyi, özgün olabildiği, fikirlerini uygulayabildiği ve bir amaca hizmet edebildiği işlerde performans gösterir.",
+   "hazir": "It can struggle in rigidly hierarchical, rule-bound settings that resist change. Aquarius performs best in work where it can be original, put its ideas into practice and serve a purpose."
   },
   {
    "id": 114,
-   "tur": "html",
-   "tr": "Katı hiyerarşik, kuralcı ve değişime kapalı ortamlarda zorlanabilir. En iyi, özgün olabildiği, fikirlerini uygulayabildiği ve bir amaca hizmet edebildiği işlerde performans gösterir."
-  },
-  {
-   "id": 115,
    "tur": "html",
    "tr": "Işık Yanı",
    "hazir": "Light Side"
   },
   {
-   "id": 116,
+   "id": 115,
    "tur": "html",
-   "tr": "Özgünlük, vizyon, bağımsızlık, insancıllık, zekâ, ilericilik, ilkelilik"
+   "tr": "Özgünlük, vizyon, bağımsızlık, insancıllık, zekâ, ilericilik, ilkelilik",
+   "hazir": "Originality, vision, independence, humanitarianism, intelligence, progressiveness, strong principles"
   },
   {
-   "id": 117,
+   "id": 116,
    "tur": "html",
    "tr": "Gölge Yanı",
    "hazir": "Shadow Side"
   },
   {
+   "id": 117,
+   "tur": "html",
+   "tr": "Duygusal mesafe, inatçılık, asilik, soğuk algılanma, aşırı bireysellik",
+   "hazir": "Emotional distance, stubbornness, rebelliousness, coming across as cold, excessive individualism"
+  },
+  {
    "id": 118,
    "tur": "html",
-   "tr": "Duygusal mesafe, inatçılık, asilik, soğuk algılanma, aşırı bireysellik"
+   "tr": "Yükselen Kova",
+   "hazir": "Aquarius Rising"
   },
   {
    "id": 119,
    "tur": "html",
-   "tr": "Yükselen Kova"
+   "tr": "Yükselen Kova olan kişiler özgün, farklı ve zekâ dolu bir ilk izlenim bırakır. Sıra dışı enerjileriyle fark edilirler; kalıba girmeyen, bağımsız bir duruşları vardır.",
+   "hazir": "People with Aquarius rising make an original, different and clever first impression. They’re noticed for their unconventional energy and carry themselves with an independent air that refuses to fit a mold."
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "Yükselen Kova olan kişiler özgün, farklı ve zekâ dolu bir ilk izlenim bırakır. Sıra dışı enerjileriyle fark edilirler; kalıba girmeyen, bağımsız bir duruşları vardır."
+   "tr": "Genellikle özgür, ilerici ve biraz mesafeli görünürler. Hayata özgün, vizyoner ve insancıl bir tavırla yaklaşırlar.",
+   "hazir": "They usually seem free-spirited, progressive and a little distant, and they approach life with an original, visionary and humanitarian attitude."
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "Genellikle özgür, ilerici ve biraz mesafeli görünürler. Hayata özgün, vizyoner ve insancıl bir tavırla yaklaşırlar."
+   "tr": "Not: Yükselen burç yalnızca doğum tarihinden hesaplanamaz; doğduğun saat ve yer de gerekir. Yükselenin hakkında daha fazlası için <a href=\"/yukselen-burc-nedir.html\">Yükselen Burç Nedir?</a> yazımıza göz atabilir, ücretsiz <a href=\"/dogum-haritasi-hesaplama.html\">doğum haritanı</a> çıkarabilirsin.",
+   "hazir": "Note: Your rising sign can’t be calculated from your birth date alone; you also need your time and place of birth. To learn more, read our <a href=\"/yukselen-burc-nedir.html\">What Is a Rising Sign?</a> guide, or calculate your free <a href=\"/dogum-haritasi-hesaplama.html\">birth chart</a>."
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "Not: Yükselen burç yalnızca doğum tarihinden hesaplanamaz; doğduğun saat ve yer de gerekir. Yükselenin hakkında daha fazlası için <a href=\"/yukselen-burc-nedir.html\">Yükselen Burç Nedir?</a> yazımıza göz atabilir, ücretsiz <a href=\"/dogum-haritasi-hesaplama.html\">doğum haritanı</a> çıkarabilirsin."
+   "tr": "Kova ile Uyumlu ve Zorlu Burçlar",
+   "hazir": "Aquarius Compatibility: Best and Most Challenging Matches"
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "Kova ile Uyumlu ve Zorlu Burçlar"
+   "tr": "Astrolojide uyum, yalnızca güneş burcuna bakılarak kesin belirlenmez; iki kişinin tüm doğum haritası önemlidir. Yine de güneş burçları sembolik bir çerçeve sunar. Aşağıdaki <b>Uyum Gezgini</b> ile herhangi bir burca dokunup Kova ile uyumunu keşfedebilirsin.",
+   "hazir": "In astrology, compatibility can’t be settled by looking at Sun signs alone; both people’s full birth charts matter. Still, Sun signs offer a symbolic frame. With the <b>Compatibility Explorer</b> below, tap any sign to explore its compatibility with Aquarius."
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "Astrolojide uyum, yalnızca güneş burcuna bakılarak kesin belirlenmez; iki kişinin tüm doğum haritası önemlidir. Yine de güneş burçları sembolik bir çerçeve sunar. Aşağıdaki <b>Uyum Gezgini</b> ile herhangi bir burca dokunup Kova ile uyumunu keşfedebilirsin."
+   "tr": "Kova ile Doğal Akan Burçlar",
+   "hazir": "Natural Matches for Aquarius"
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "Kova ile Doğal Akan Burçlar"
+   "tr": "<span class=\"g\">♊︎</span><a href=\"/ikizler-burcu.html\">İkizler</a>",
+   "hazir": "<span class=\"g\">♊︎</span><a href=\"/ikizler-burcu.html\">Gemini</a>"
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "<span class=\"g\">♊︎</span><a href=\"/ikizler-burcu.html\">İkizler</a>"
+   "tr": "İkisi de hava burcu — Kova ve İkizler aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır.",
+   "hazir": "Both are air signs, so Aquarius and Gemini speak the same language. The pairing leans toward a natural flow, a shared rhythm and a warm, easy harmony."
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "İkisi de hava burcu — Kova ve İkizler aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır."
+   "tr": "<span class=\"g\">♎︎</span><a href=\"/terazi-burcu.html\">Terazi</a>",
+   "hazir": "<span class=\"g\">♎︎</span><a href=\"/terazi-burcu.html\">Libra</a>"
   },
   {
    "id": 128,
    "tur": "html",
-   "tr": "<span class=\"g\">♎︎</span><a href=\"/terazi-burcu.html\">Terazi</a>"
+   "tr": "İkisi de hava burcu — Kova ve Terazi aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır.",
+   "hazir": "Both are air signs, so Aquarius and Libra speak the same language. The pairing leans toward a natural flow, a shared rhythm and a warm, easy harmony."
   },
   {
    "id": 129,
    "tur": "html",
-   "tr": "İkisi de hava burcu — Kova ve Terazi aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır."
+   "tr": "<span class=\"g\">♈︎</span><a href=\"/koc-burcu.html\">Koç</a>",
+   "hazir": "<span class=\"g\">♈︎</span><a href=\"/koc-burcu.html\">Aries</a>"
   },
   {
    "id": 130,
    "tur": "html",
-   "tr": "<span class=\"g\">♈︎</span><a href=\"/koc-burcu.html\">Koç</a>"
+   "tr": "Hava ve Ateş birbirini körükler; Kova ile Koç arasında kolay iletişim ve destekleyici, canlı bir çekim doğar.",
+   "hazir": "Air and fire feed each other: between Aquarius and Aries there’s easy communication and a lively, supportive attraction."
   },
   {
    "id": 131,
    "tur": "html",
-   "tr": "Hava ve Ateş birbirini körükler; Kova ile Koç arasında kolay iletişim ve destekleyici, canlı bir çekim doğar."
+   "tr": "<span class=\"g\">♐︎</span><a href=\"/yay-burcu.html\">Yay</a>",
+   "hazir": "<span class=\"g\">♐︎</span><a href=\"/yay-burcu.html\">Sagittarius</a>"
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "<span class=\"g\">♐︎</span><a href=\"/yay-burcu.html\">Yay</a>"
+   "tr": "Hava ve Ateş birbirini körükler; Kova ile Yay arasında kolay iletişim ve destekleyici, canlı bir çekim doğar.",
+   "hazir": "Air and fire feed each other: between Aquarius and Sagittarius there’s easy communication and a lively, supportive attraction."
   },
   {
    "id": 133,
    "tur": "html",
-   "tr": "Hava ve Ateş birbirini körükler; Kova ile Yay arasında kolay iletişim ve destekleyici, canlı bir çekim doğar."
+   "tr": "<span class=\"g\">♌︎</span><a href=\"/aslan-burcu.html\">Aslan</a>",
+   "hazir": "<span class=\"g\">♌︎</span><a href=\"/aslan-burcu.html\">Leo</a>"
   },
   {
    "id": 134,
    "tur": "html",
-   "tr": "<span class=\"g\">♌︎</span><a href=\"/aslan-burcu.html\">Aslan</a>"
+   "tr": "Zodyağın karşıt uçları: Kova ile Aslan birbirini hem güçlü biçimde çeker hem dengeler; farklarını kabul ederlerse birbirini tamamlar.",
+   "hazir": "Opposite ends of the zodiac: Aquarius and Leo pull strongly toward each other and balance each other too. If they accept their differences, they complete each other."
   },
   {
    "id": 135,
    "tur": "html",
-   "tr": "Zodyağın karşıt uçları: Kova ile Aslan birbirini hem güçlü biçimde çeker hem dengeler; farklarını kabul ederlerse birbirini tamamlar."
+   "tr": "Kova'ın Sabır İsteyeceği Burçlar",
+   "hazir": "Signs That Test Aquarius’ Patience"
   },
   {
    "id": 136,
-   "tur": "html",
-   "tr": "Kova'ın Sabır İsteyeceği Burçlar"
-  },
-  {
-   "id": 137,
    "tur": "html",
    "tr": "Zorlu eşleşmeler çoğu zaman en çok büyüme getiren ilişkilerdir; emek ve anlayışla, gerilim bir öğretmene dönüşebilir.",
    "hazir": "Challenging matches are often the relationships that bring the most growth. With effort and understanding, tension can become a teacher."
   },
   {
+   "id": 137,
+   "tur": "html",
+   "tr": "<span class=\"g\">♉︎</span><a href=\"/boga-burcu.html\">Boğa</a>",
+   "hazir": "<span class=\"g\">♉︎</span><a href=\"/boga-burcu.html\">Taurus</a>"
+  },
+  {
    "id": 138,
    "tur": "html",
-   "tr": "<span class=\"g\">♉︎</span><a href=\"/boga-burcu.html\">Boğa</a>"
+   "tr": "Kova ve Boğa farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir.",
+   "hazir": "Aquarius and Taurus move at different rhythms. It’s a spark-filled bond that helps both grow, and it gets stronger with patience and mutual understanding."
   },
   {
    "id": 139,
    "tur": "html",
-   "tr": "Kova ve Boğa farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir."
+   "tr": "<span class=\"g\">♏︎</span><a href=\"/akrep-burcu.html\">Akrep</a>",
+   "hazir": "<span class=\"g\">♏︎</span><a href=\"/akrep-burcu.html\">Scorpio</a>"
   },
   {
    "id": 140,
    "tur": "html",
-   "tr": "<span class=\"g\">♏︎</span><a href=\"/akrep-burcu.html\">Akrep</a>"
+   "tr": "Kova ve Akrep farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir.",
+   "hazir": "Aquarius and Scorpio move at different rhythms. It’s a spark-filled bond that helps both grow, and it gets stronger with patience and mutual understanding."
   },
   {
    "id": 141,
    "tur": "html",
-   "tr": "Kova ve Akrep farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir."
+   "tr": "<span class=\"g\">♋︎</span><a href=\"/yengec-burcu.html\">Yengeç</a>",
+   "hazir": "<span class=\"g\">♋︎</span><a href=\"/yengec-burcu.html\">Cancer</a>"
   },
   {
    "id": 142,
    "tur": "html",
-   "tr": "<span class=\"g\">♋︎</span><a href=\"/yengec-burcu.html\">Yengeç</a>"
+   "tr": "Kova ile Yengeç farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler.",
+   "hazir": "Aquarius and Cancer speak different languages. Getting in sync takes some fine-tuning, but they can teach each other a lot."
   },
   {
    "id": 143,
    "tur": "html",
-   "tr": "Kova ile Yengeç farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler."
+   "tr": "<span class=\"g\">♍︎</span><a href=\"/basak-burcu.html\">Başak</a>",
+   "hazir": "<span class=\"g\">♍︎</span><a href=\"/basak-burcu.html\">Virgo</a>"
   },
   {
    "id": 144,
    "tur": "html",
-   "tr": "<span class=\"g\">♍︎</span><a href=\"/basak-burcu.html\">Başak</a>"
+   "tr": "Kova ile Başak farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler.",
+   "hazir": "Aquarius and Virgo speak different languages. Getting in sync takes some fine-tuning, but they can teach each other a lot."
   },
   {
    "id": 145,
    "tur": "html",
-   "tr": "Kova ile Başak farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler."
+   "tr": "<span class=\"g\">♓︎</span><a href=\"/balik-burcu.html\">Balık</a>",
+   "hazir": "<span class=\"g\">♓︎</span><a href=\"/balik-burcu.html\">Pisces</a>"
   },
   {
    "id": 146,
    "tur": "html",
-   "tr": "<span class=\"g\">♓︎</span><a href=\"/balik-burcu.html\">Balık</a>"
+   "tr": "Komşu burçlar Kova ve Balık: tanıdık ama farklı enerjiler; küçük ayarlarla yumuşayan, öğretici bir bağ.",
+   "hazir": "Neighboring signs Aquarius and Pisces: familiar yet different energies. It’s a bond that softens with small adjustments and teaches them both something."
   },
   {
    "id": 147,
-   "tur": "html",
-   "tr": "Komşu burçlar Kova ve Balık: tanıdık ama farklı enerjiler; küçük ayarlarla yumuşayan, öğretici bir bağ."
-  },
-  {
-   "id": 148,
    "tur": "html",
    "tr": "İkinizin uyumunu merak mı ediyorsun?",
    "hazir": "Curious how compatible you two are?"
   },
   {
-   "id": 149,
+   "id": 148,
    "tur": "html",
    "tr": "İki isim ve iki doğum tarihiyle sembolik uyum yorumunu hemen keşfet — ya da tüm haritayı kapsayan detaylı sinastri raporunu al.",
    "hazir": "Get a symbolic compatibility reading right away with two names and two birth dates, or order a detailed synastry report that covers both full charts."
   },
   {
-   "id": 150,
+   "id": 149,
    "tur": "html",
    "tr": "Ücretsiz Uyum Testi'ni dene →",
    "hazir": "Try the free Compatibility Test →"
   },
   {
-   "id": 151,
+   "id": 150,
    "tur": "html",
    "tr": "Detaylı Sinastri (İlişki) Raporu →",
    "hazir": "Detailed Synastry Report →"
   },
   {
+   "id": 151,
+   "tur": "html",
+   "tr": "Ünlü Kova Burçları",
+   "hazir": "Famous Aquarians"
+  },
+  {
    "id": 152,
    "tur": "html",
-   "tr": "Ünlü Kova Burçları"
+   "tr": "Kova burcunun karakterini taşıyan tanınmış isimlerden bazıları:",
+   "hazir": "Some well-known people who carry the Aquarius character:"
   },
   {
    "id": 153,
    "tur": "html",
-   "tr": "Kova burcunun karakterini taşıyan tanınmış isimlerden bazıları:"
+   "tr": "<span><b>Ajda Pekkan</b> · 12 Şubat</span><span><b>Beyazıt Öztürk</b> · 31 Ocak</span><span><b>Arda Turan</b> · 30 Ocak</span><span><b>Oprah Winfrey</b> · 29 Ocak</span><span><b>Cristiano Ronaldo</b> · 5 Şubat</span><span><b>Michael Jordan</b> · 17 Şubat</span>",
+   "hazir": "<span><b>Shakira</b> · February 2</span><span><b>Bob Marley</b> · February 6</span><span><b>Harry Styles</b> · February 1</span><span><b>Oprah Winfrey</b> · January 29</span><span><b>Cristiano Ronaldo</b> · February 5</span><span><b>Michael Jordan</b> · February 17</span>"
   },
   {
    "id": 154,
    "tur": "html",
-   "tr": "<span><b>Ajda Pekkan</b> · 12 Şubat</span><span><b>Beyazıt Öztürk</b> · 31 Ocak</span><span><b>Arda Turan</b> · 30 Ocak</span><span><b>Oprah Winfrey</b> · 29 Ocak</span><span><b>Cristiano Ronaldo</b> · 5 Şubat</span><span><b>Michael Jordan</b> · 17 Şubat</span>"
+   "tr": "Kova Burcu Günlük ve Haftalık Yorum",
+   "hazir": "Aquarius Weekly and Yearly Horoscope"
   },
   {
    "id": 155,
    "tur": "html",
-   "tr": "Kova Burcu Günlük ve Haftalık Yorum"
+   "tr": "Kova'ın genel karakteri kalıcıdır; ama gökyüzü her gün değişir. Bu haftanın ve önümüzdeki yılın enerjisini gerçek gökyüzüne dayalı okumak istersen:",
+   "hazir": "The core Aquarius character stays the same, but the sky changes every day. If you want a reading of this week’s energy and the year ahead, based on the real sky:"
   },
   {
    "id": 156,
    "tur": "html",
-   "tr": "Kova'ın genel karakteri kalıcıdır; ama gökyüzü her gün değişir. Bu haftanın ve önümüzdeki yılın enerjisini gerçek gökyüzüne dayalı okumak istersen:"
+   "tr": "<a href=\"/haftalik-burc-yorumlari/kova.html\"><b>Kova Haftalık Yorum →</b><small>Kova için bu haftanın enerjisi</small></a><a href=\"/2027-burc-yorumlari.html\"><b>2027 Burç Yorumları →</b><small>12 burç için yıl boyu rehber</small></a>",
+   "hazir": "<a href=\"/haftalik-burc-yorumlari/kova.html\"><b>Aquarius Weekly Horoscope →</b><small>This week’s energy for Aquarius</small></a><a href=\"/2027-burc-yorumlari.html\"><b>2027 Horoscopes →</b><small>A year-long guide for all 12 signs</small></a>"
   },
   {
    "id": 157,
    "tur": "html",
-   "tr": "<a href=\"/haftalik-burc-yorumlari/kova.html\"><b>Kova Haftalık Yorum →</b><small>Kova için bu haftanın enerjisi</small></a><a href=\"/2027-burc-yorumlari.html\"><b>2027 Burç Yorumları →</b><small>12 burç için yıl boyu rehber</small></a>"
+   "tr": "Kova Burcu Hakkında Sık Sorulan Sorular",
+   "hazir": "Frequently Asked Questions About Aquarius"
   },
   {
    "id": 158,
    "tur": "html",
-   "tr": "Kova Burcu Hakkında Sık Sorulan Sorular"
+   "tr": "Kova burcu hangi tarihler arasıdır?",
+   "hazir": "What are the Aquarius dates?"
   },
   {
    "id": 159,
    "tur": "html",
-   "tr": "Kova burcu hangi tarihler arasıdır?"
+   "tr": "Kova burcu 20 Ocak – 18 Şubat tarihleri arasında doğanları kapsar. Kışın ortası&#x27;na denk gelir; hava elementine ve sabit niteliğe bağlıdır, yöneticisi Satürn / Uranüs.",
+   "hazir": "Aquarius covers people born between January 20 and February 18. It falls in the middle of winter, belongs to the air element and the fixed modality, and is ruled by Saturn and Uranus."
   },
   {
    "id": 160,
    "tur": "html",
-   "tr": "Kova burcu 20 Ocak – 18 Şubat tarihleri arasında doğanları kapsar. Kışın ortası&#x27;na denk gelir; hava elementine ve sabit niteliğe bağlıdır, yöneticisi Satürn / Uranüs."
+   "tr": "Kova burcu hangi element?",
+   "hazir": "What element is Aquarius?"
   },
   {
    "id": 161,
    "tur": "html",
-   "tr": "Kova burcu hangi element?"
+   "tr": "Kova bir hava burcudur. Hava elementi fikir, iletişim, zihin ve ilişki enerjisini temsil eder. Diğer hava burçları İkizler ve Terazi&#x27;dır.",
+   "hazir": "Aquarius is an air sign. Air stands for ideas, communication, the mind and relationships. The other air signs are Gemini and Libra."
   },
   {
    "id": 162,
    "tur": "html",
-   "tr": "Kova bir hava burcudur. Hava elementi fikir, iletişim, zihin ve ilişki enerjisini temsil eder. Diğer hava burçları İkizler ve Terazi&#x27;dır."
+   "tr": "Kova burcu hangi grup? (nitelik)",
+   "hazir": "Is Aquarius cardinal, fixed or mutable?"
   },
   {
    "id": 163,
    "tur": "html",
-   "tr": "Kova burcu hangi grup? (nitelik)"
+   "tr": "Kova sabit (kardinal/sabit/değişken) gruptandır. Sabit burçlar başlananı sürdürür, kök salar ve sağlamlaştırır; istikrar ve kararlılık enerjisi taşır.",
+   "hazir": "Aquarius is a fixed sign. Fixed signs sustain what has been started, put down roots and make things last; they carry the energy of stability and determination."
   },
   {
    "id": 164,
    "tur": "html",
-   "tr": "Kova sabit (kardinal/sabit/değişken) gruptandır. Sabit burçlar başlananı sürdürür, kök salar ve sağlamlaştırır; istikrar ve kararlılık enerjisi taşır."
+   "tr": "Kova burcu İngilizce nasıl yazılır?",
+   "hazir": "What does Aquarius mean?"
   },
   {
    "id": 165,
    "tur": "html",
-   "tr": "Kova burcu İngilizce nasıl yazılır?"
+   "tr": "Kova burcu İngilizce &quot;Aquarius&quot; olarak yazılır; sembolü ♒&#x27;dir.",
+   "hazir": "Aquarius is Latin for “water bearer,” and its symbol is ♒. In Turkish the sign is called Kova, meaning bucket."
   },
   {
    "id": 166,
    "tur": "html",
-   "tr": "Kova burcu İngilizce &quot;Aquarius&quot; olarak yazılır; sembolü ♒&#x27;dir."
+   "tr": "Kova burcu hangi burçla anlaşır?",
+   "hazir": "Who is Aquarius most compatible with?"
   },
   {
    "id": 167,
    "tur": "html",
-   "tr": "Kova burcu hangi burçla anlaşır?"
+   "tr": "Kova; özellikle İkizler, Terazi, Koç, Yay ile doğal bir uyum eğilimi taşır. Yine de gerçek uyum yalnızca güneş burcuna değil, iki kişinin tüm doğum haritasına bağlıdır.",
+   "hazir": "Aquarius tends to get along naturally with Gemini, Libra, Aries and Sagittarius. Still, real compatibility depends on both people’s full birth charts, not just their Sun signs."
   },
   {
    "id": 168,
    "tur": "html",
-   "tr": "Kova; özellikle İkizler, Terazi, Koç, Yay ile doğal bir uyum eğilimi taşır. Yine de gerçek uyum yalnızca güneş burcuna değil, iki kişinin tüm doğum haritasına bağlıdır."
+   "tr": "Kova burcu kadını nasıldır?",
+   "hazir": "What is an Aquarius woman like?"
   },
   {
    "id": 169,
    "tur": "html",
-   "tr": "Kova burcu kadını nasıldır?"
+   "tr": "Kova burcu kadını özgün, bağımsız ve zekidir.",
+   "hazir": "The Aquarius woman is original, independent and smart."
   },
   {
    "id": 170,
    "tur": "html",
-   "tr": "Kova burcu kadını özgün, bağımsız ve zekidir."
+   "tr": "Kova burcu erkeği nasıldır?",
+   "hazir": "What is an Aquarius man like?"
   },
   {
    "id": 171,
    "tur": "html",
-   "tr": "Kova burcu erkeği nasıldır?"
+   "tr": "Kova burcu erkeği özgün, bağımsız ve vizyonerdir.",
+   "hazir": "The Aquarius man is original, independent and visionary."
   },
   {
    "id": 172,
    "tur": "html",
-   "tr": "Kova burcu erkeği özgün, bağımsız ve vizyonerdir."
+   "tr": "Kova burcu hangi burçlarla zorlanır?",
+   "hazir": "Which signs are least compatible with Aquarius?"
   },
   {
    "id": 173,
    "tur": "html",
-   "tr": "Kova burcu hangi burçlarla zorlanır?"
+   "tr": "Kova; Boğa ve Akrep ve benzeri farklı ritimli burçlarla daha çok sabır ve anlayış gerektiren bir dinamik yaşayabilir. Ancak astrolojide uyumsuzluk bir kader değil, farklı ritimlerin karşılaşmasıdır.",
+   "hazir": "With Taurus, Scorpio and other signs that move at a different rhythm, Aquarius may face a dynamic that calls for more patience and understanding. In astrology, though, incompatibility isn’t fate; it’s two different rhythms meeting."
   },
   {
    "id": 174,
-   "tur": "html",
-   "tr": "Kova; Boğa ve Akrep ve benzeri farklı ritimli burçlarla daha çok sabır ve anlayış gerektiren bir dinamik yaşayabilir. Ancak astrolojide uyumsuzluk bir kader değil, farklı ritimlerin karşılaşmasıdır."
-  },
-  {
-   "id": 175,
    "tur": "html",
    "tr": "Peki ya senin haritan?",
    "hazir": "What about your own chart?"
   },
   {
-   "id": 176,
+   "id": 175,
    "tur": "html",
    "tr": "Güneş burcun buzdağının yalnızca görünen ucu. Ay'ın, yükselenin ve tüm gezegenlerin senin için ne söylüyor?",
    "hazir": "Your Sun sign is only the tip of the iceberg. What do your Moon, your rising sign and all your planets say about you?"
   },
   {
-   "id": 177,
+   "id": 176,
    "tur": "html",
    "tr": "Kişiye özel doğum haritası raporunu al →",
    "hazir": "Get your personal birth chart report →"
   },
   {
-   "id": 178,
+   "id": 177,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 179,
+   "id": 178,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 180,
+   "id": 179,
    "tur": "html",
    "tr": "Kendi haritanın tamamını okumak ister misin?",
    "hazir": "Want a reading of your whole chart?"
   },
   {
-   "id": 181,
+   "id": 180,
    "tur": "html",
    "tr": "<b>Doğum Haritası Analizi (Haritanı Tanı)</b><span>Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.</span><em>20+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Birth Chart Report</b><span>Sun, Moon and rising sign, a reading of each of the 12 houses, love, career, money, life purpose and dated forecasts for the next 12 months.</span><em>20+ page PDF · {{PRICE:natal}}</em>"
   },
   {
-   "id": 182,
+   "id": 181,
    "tur": "html",
    "tr": "<b>Aşk Haritası</b><span>Aşk dilin, partner profilin, tanışma ortamları ve önümüzdeki 24 ayın aşk dönemleri.</span><em>11+ sayfa PDF · ₺350</em>",
    "hazir": "<b>Love Chart</b><span>Your love language, your partner profile, where you’re likely to meet, and your love periods over the next 24 months.</span><em>11+ page PDF · {{PRICE:ask}}</em>"
   },
   {
-   "id": 183,
+   "id": 182,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 184,
+   "id": 183,
    "tur": "html",
    "tr": "Astroloji binlerce yıllık sembolik bir gelenektir; kesin bir kader iddiası değil, öz-farkındalık aracıdır.",
    "hazir": "Astrology is a symbolic tradition thousands of years old. It doesn’t claim to predict a fixed fate; it’s a tool for self-awareness."
   },
   {
-   "id": 185,
+   "id": 184,
    "tur": "html",
    "tr": "Tüm Burçlar",
    "hazir": "All Zodiac Signs"
   },
   {
-   "id": 186,
+   "id": 185,
    "tur": "html",
-   "tr": "<a href=\"/koc-burcu.html\"><span class=\"g\">♈︎</span>Koç</a><a href=\"/boga-burcu.html\"><span class=\"g\">♉︎</span>Boğa</a><a href=\"/ikizler-burcu.html\"><span class=\"g\">♊︎</span>İkizler</a><a href=\"/yengec-burcu.html\"><span class=\"g\">♋︎</span>Yengeç</a><a href=\"/aslan-burcu.html\"><span class=\"g\">♌︎</span>Aslan</a><a href=\"/basak-burcu.html\"><span class=\"g\">♍︎</span>Başak</a><a href=\"/terazi-burcu.html\"><span class=\"g\">♎︎</span>Terazi</a><a href=\"/akrep-burcu.html\"><span class=\"g\">♏︎</span>Akrep</a><a href=\"/yay-burcu.html\"><span class=\"g\">♐︎</span>Yay</a><a href=\"/oglak-burcu.html\"><span class=\"g\">♑︎</span>Oğlak</a><a href=\"/kova-burcu.html\" class=\"aktif\"><span class=\"g\">♒︎</span>Kova</a><a href=\"/balik-burcu.html\"><span class=\"g\">♓︎</span>Balık</a>"
+   "tr": "<a href=\"/koc-burcu.html\"><span class=\"g\">♈︎</span>Koç</a><a href=\"/boga-burcu.html\"><span class=\"g\">♉︎</span>Boğa</a><a href=\"/ikizler-burcu.html\"><span class=\"g\">♊︎</span>İkizler</a><a href=\"/yengec-burcu.html\"><span class=\"g\">♋︎</span>Yengeç</a><a href=\"/aslan-burcu.html\"><span class=\"g\">♌︎</span>Aslan</a><a href=\"/basak-burcu.html\"><span class=\"g\">♍︎</span>Başak</a><a href=\"/terazi-burcu.html\"><span class=\"g\">♎︎</span>Terazi</a><a href=\"/akrep-burcu.html\"><span class=\"g\">♏︎</span>Akrep</a><a href=\"/yay-burcu.html\"><span class=\"g\">♐︎</span>Yay</a><a href=\"/oglak-burcu.html\"><span class=\"g\">♑︎</span>Oğlak</a><a href=\"/kova-burcu.html\" class=\"aktif\"><span class=\"g\">♒︎</span>Kova</a><a href=\"/balik-burcu.html\"><span class=\"g\">♓︎</span>Balık</a>",
+   "hazir": "<a href=\"/koc-burcu.html\"><span class=\"g\">♈︎</span>Aries</a><a href=\"/boga-burcu.html\"><span class=\"g\">♉︎</span>Taurus</a><a href=\"/ikizler-burcu.html\"><span class=\"g\">♊︎</span>Gemini</a><a href=\"/yengec-burcu.html\"><span class=\"g\">♋︎</span>Cancer</a><a href=\"/aslan-burcu.html\"><span class=\"g\">♌︎</span>Leo</a><a href=\"/basak-burcu.html\"><span class=\"g\">♍︎</span>Virgo</a><a href=\"/terazi-burcu.html\"><span class=\"g\">♎︎</span>Libra</a><a href=\"/akrep-burcu.html\"><span class=\"g\">♏︎</span>Scorpio</a><a href=\"/yay-burcu.html\"><span class=\"g\">♐︎</span>Sagittarius</a><a href=\"/oglak-burcu.html\"><span class=\"g\">♑︎</span>Capricorn</a><a href=\"/kova-burcu.html\" class=\"aktif\"><span class=\"g\">♒︎</span>Aquarius</a><a href=\"/balik-burcu.html\"><span class=\"g\">♓︎</span>Pisces</a>"
   },
   {
-   "id": 187,
+   "id": 186,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 188,
+   "id": 187,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 189,
+   "id": 188,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 190,
+   "id": 189,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

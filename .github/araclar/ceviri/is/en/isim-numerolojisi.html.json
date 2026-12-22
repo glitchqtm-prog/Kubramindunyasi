@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "İsim Numerolojisi: İsminin Sayısal Anlamı Nedir? | Astro Yuvam"
+   "tr": "İsim Numerolojisi: İsminin Sayısal Anlamı Nedir? | Astro Yuvam",
+   "hazir": "Name Numerology: What Does Your Name's Number Mean? | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "İsim numerolojisi nedir, harfler nasıl sayıya çevrilir ve ismin ne anlatır? İfade sayısı ile yaşam yolu sayısının farkını sade bir dille açıklayan rehber.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "What is name numerology, how do letters become numbers and what does your name reveal? A plain-language guide to the Expression Number vs. the Life Path Number."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "İsim Numerolojisi: İsminin Sayısal Anlamı Nedir?",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Name Numerology: What Does Your Name's Number Mean?"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "İsim numerolojisi nedir, harfler nasıl sayıya çevrilir ve ismin ne anlatır? İfade sayısı ile yaşam yolu sayısının farkını açıklayan rehber.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "What is name numerology, how are letters turned into numbers and what does your name say about you? The Expression Number vs. the Life Path Number, explained."
   },
   {
    "id": 9,
@@ -60,6 +65,12 @@
    "tr": [
     "İsim Numerolojisi: İsminin Sayısal Anlamı Nedir?",
     "İsim numerolojisi nedir, harfler nasıl sayıya çevrilir ve ismin ne anlatır? İfade sayısı ile yaşam yolu sayısının farkını sade bir dille açıklayan rehber.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Name Numerology: What Does Your Name's Number Mean?",
+    "What is name numerology, how do letters become numbers and what does your name reveal? A plain-language guide to the Expression Number vs. the Life Path Number.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -74,6 +85,14 @@
     "Hayır. Yaşam yolu sayısı doğum tarihinden hesaplanır ve hayatının ana temasını anlatır. İsim sayısı ise adının harflerinden hesaplanır ve kendini nasıl ifade ettiğini, dışa yansıyan enerjini temsil eder. İkisi birbirini tamamlar.",
     "İsim numerolojisi kader mi belirler?",
     "İsim numerolojisi sabit bir kader çizmez; isminin taşıdığı titreşimi, yani öne çıkardığı yetenekleri ve eğilimleri anlatır. Doğum tarihinden gelen sayılarla birlikte okunduğunda kendini tanımak için zengin bir dil sunar."
+   ],
+   "hazir": [
+    "What is name numerology?",
+    "Name numerology turns the letters of a name into numbers and adds them up, then reads the vibration the name carries through the symbolic number that results. Its best-known result is the Expression (name) Number.",
+    "Is the name number the same as the Life Path Number?",
+    "No. The Life Path Number is calculated from your date of birth and describes the main theme of your life. The name number is calculated from the letters of your name and represents how you express yourself and the energy you give off. The two complement each other.",
+    "Does name numerology decide your destiny?",
+    "Name numerology doesn't draw a fixed destiny. It describes the vibration your name carries: the talents and tendencies it brings to the fore. Read together with the numbers from your birth date, it gives you a rich language for getting to know yourself."
    ]
   },
   {
@@ -90,6 +109,11 @@
     "Astro Yuvam",
     "Yıldız Günlüğü",
     "İsim Numerolojisi"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Star Journal",
+    "Name Numerology"
    ]
   },
   {
@@ -145,270 +169,296 @@
   {
    "id": 21,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 22,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 23,
+   "id": 22,
    "tur": "attr",
    "tr": "Sayfa yolu",
    "ad": "aria-label",
    "hazir": "Breadcrumb"
   },
   {
-   "id": 24,
+   "id": 23,
    "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#numeroloji\">Numeroloji &amp; Arkana</a><span class=\"ay\">›</span><span aria-current=\"page\">İsim Numerolojisi</span>"
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#numeroloji\">Numeroloji &amp; Arkana</a><span class=\"ay\">›</span><span aria-current=\"page\">İsim Numerolojisi</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Star Journal</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#numeroloji\">Numerology &amp; Arcana</a><span class=\"ay\">›</span><span aria-current=\"page\">Name Numerology</span>"
   },
   {
-   "id": 25,
+   "id": 24,
    "tur": "html",
    "tr": "Yıldız Günlüğü",
    "hazir": "Star Journal"
   },
   {
-   "id": 26,
+   "id": 25,
    "tur": "html",
-   "tr": "İsim Numerolojisi: İsminin Sayısal Anlamı Nedir?"
+   "tr": "İsim Numerolojisi: İsminin Sayısal Anlamı Nedir?",
+   "hazir": "Name Numerology: What Does Your Name's Number Mean?"
   },
   {
-   "id": 27,
+   "id": 26,
    "tur": "html",
    "tr": "13 Ağustos 2026 · 6 dk okuma",
    "hazir": "August 13, 2026 · 6 min read"
   },
   {
+   "id": 27,
+   "tur": "html",
+   "tr": "<span>Numeroloji</span><span>Sayılar</span>",
+   "hazir": "<span>Numerology</span><span>Numbers</span>"
+  },
+  {
    "id": 28,
    "tur": "html",
-   "tr": "<span>Numeroloji</span><span>Sayılar</span>"
+   "tr": "Doğum tarihin bir sayı taşır; ama ismin de öyle. İsim numerolojisi, adının harflerindeki sembolik titreşimi okumanın adıdır.",
+   "hazir": "Your birth date carries a number, and so does your name. Name numerology is the art of reading the symbolic vibration in the letters of your name."
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Doğum tarihin bir sayı taşır; ama ismin de öyle. İsim numerolojisi, adının harflerindeki sembolik titreşimi okumanın adıdır."
+   "tr": "Numerolojide en çok bilinen sayı, doğum tarihinden çıkan yaşam yolu sayısıdır. Ama numerolojinin bir de ikinci kalbi vardır: ismin. Sana verilen ad, harfleriyle birlikte sembolik bir titreşim taşır ve bu titreşim, kendini dünyaya nasıl ifade ettiğini anlatır. Bu yazıda isim numerolojisinin ne olduğunu, harflerin nasıl sayıya çevrildiğini ve isim sayısının yaşam yolundan farkını anlatıyoruz.",
+   "hazir": "The best-known number in numerology is the Life Path Number, which comes from your date of birth. But numerology has a second heart: your name. The name you were given carries a symbolic vibration through its letters, and that vibration describes how you express yourself to the world. In this guide we explain what name numerology is, how letters are turned into numbers and how your name number differs from your Life Path."
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Numerolojide en çok bilinen sayı, doğum tarihinden çıkan yaşam yolu sayısıdır. Ama numerolojinin bir de ikinci kalbi vardır: ismin. Sana verilen ad, harfleriyle birlikte sembolik bir titreşim taşır ve bu titreşim, kendini dünyaya nasıl ifade ettiğini anlatır. Bu yazıda isim numerolojisinin ne olduğunu, harflerin nasıl sayıya çevrildiğini ve isim sayısının yaşam yolundan farkını anlatıyoruz."
+   "tr": "İsim Numerolojisi Nedir?",
+   "hazir": "What Is Name Numerology?"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "İsim Numerolojisi Nedir?"
+   "tr": "İsim numerolojisi, bir ismin her harfini bir sayıya çevirip bu sayıları toplayarak tek haneli sembolik bir sayı elde etme yöntemidir. Elde edilen bu sayıya çoğu zaman \"ifade sayısı\" ya da \"isim sayısı\" denir. Fikir şudur: doğum tarihin sana ne getirdiğini anlatırsa, ismin de kendini nasıl ortaya koyduğunu, dışa yansıyan enerjini temsil eder.",
+   "hazir": "Name numerology turns every letter of a name into a number and adds those numbers up to reach a single-digit symbolic number. This number is usually called the \"Expression Number\" or \"name number.\" The idea is simple: if your birth date describes what life brings you, your name represents how you put yourself out there, the energy you project."
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "İsim numerolojisi, bir ismin her harfini bir sayıya çevirip bu sayıları toplayarak tek haneli sembolik bir sayı elde etme yöntemidir. Elde edilen bu sayıya çoğu zaman \"ifade sayısı\" ya da \"isim sayısı\" denir. Fikir şudur: doğum tarihin sana ne getirdiğini anlatırsa, ismin de kendini nasıl ortaya koyduğunu, dışa yansıyan enerjini temsil eder."
+   "tr": "Harfler Sayıya Nasıl Çevrilir?",
+   "hazir": "How Are Letters Converted to Numbers?"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "Harfler Sayıya Nasıl Çevrilir?"
+   "tr": "En yaygın sistemde (Pisagor sistemi) harfler 1'den 9'a kadar sayılarla eşleştirilir:",
+   "hazir": "In the most widely used system (the Pythagorean system), the letters are matched with the numbers 1 to 9:"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "En yaygın sistemde (Pisagor sistemi) harfler 1'den 9'a kadar sayılarla eşleştirilir:"
+   "tr": "A J S",
+   "hazir": "A J S"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "A J S"
+   "tr": "B K T",
+   "hazir": "B K T"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "B K T"
+   "tr": "C L U",
+   "hazir": "C L U"
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "C L U"
+   "tr": "D M V",
+   "hazir": "D M V"
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "D M V"
+   "tr": "E N W",
+   "hazir": "E N W"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "E N W"
+   "tr": "F O X",
+   "hazir": "F O X"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "F O X"
+   "tr": "G P Y",
+   "hazir": "G P Y"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "G P Y"
+   "tr": "H Q Z",
+   "hazir": "H Q Z"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "H Q Z"
+   "tr": "I R",
+   "hazir": "I R"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "I R"
+   "tr": "İsmindeki her harfin karşılığını bulur, hepsini toplar ve sonucu tek haneye inene kadar rakamlarını toplamaya devam edersin. Örneğin toplam 27 çıktıysa: 2 + 7 = 9. Yani ismin sayısı 9 olur. (Türkçe'ye özgü harfler için genellikle en yakın Latin karşılığı kullanılır.)",
+   "hazir": "Find the value of each letter in your name, add them all up, then keep adding the digits until you're down to a single digit. For example, if the total is 27: 2 + 7 = 9. So the name number is 9. (Letters specific to Turkish, such as Ç, Ğ, İ, Ö, Ş and Ü, usually take the value of their closest Latin letter.)"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "İsmindeki her harfin karşılığını bulur, hepsini toplar ve sonucu tek haneye inene kadar rakamlarını toplamaya devam edersin. Örneğin toplam 27 çıktıysa: 2 + 7 = 9. Yani ismin sayısı 9 olur. (Türkçe'ye özgü harfler için genellikle en yakın Latin karşılığı kullanılır.)"
+   "tr": "Küçük Bir Örnek",
+   "hazir": "A Quick Example"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Küçük Bir Örnek"
+   "tr": "Diyelim ki bir isimdeki harflerin karşılıkları toplandığında 23 çıktı. 2 + 3 = 5. Bu ismin ifade sayısı 5'tir. Numerolojide 5, çoğu zaman özgürlük, hareket, merak ve değişimle ilişkilendirilir. Yani bu isim, dışa \"canlı, meraklı ve değişime açık\" bir titreşim yayıyor diye yorumlanır. Her sayının kendine göre bir teması vardır ve isim sayın, bu temalardan hangisini taşıdığını gösterir.",
+   "hazir": "Say the letter values in a name add up to 23. 2 + 3 = 5, so the name's Expression Number is 5. In numerology, 5 is usually linked with freedom, movement, curiosity and change. So this name is read as giving off a \"lively, curious and open to change\" vibration. Every number has its own theme, and your name number shows which of these themes you carry."
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "Diyelim ki bir isimdeki harflerin karşılıkları toplandığında 23 çıktı. 2 + 3 = 5. Bu ismin ifade sayısı 5'tir. Numerolojide 5, çoğu zaman özgürlük, hareket, merak ve değişimle ilişkilendirilir. Yani bu isim, dışa \"canlı, meraklı ve değişime açık\" bir titreşim yayıyor diye yorumlanır. Her sayının kendine göre bir teması vardır ve isim sayın, bu temalardan hangisini taşıdığını gösterir."
+   "tr": "İsim Sayısı ile Yaşam Yolu Sayısı Farkı",
+   "hazir": "Name Number vs. Life Path Number"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "İsim Sayısı ile Yaşam Yolu Sayısı Farkı"
+   "tr": "İkisi sık karıştırılır ama farklı şeyleri anlatır:",
+   "hazir": "The two are often confused, but they describe different things:"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "İkisi sık karıştırılır ama farklı şeyleri anlatır:"
+   "tr": "<strong>Yaşam yolu sayısı</strong> doğum tarihinden hesaplanır ve hayatının ana temasını, yürüdüğün yolu anlatır.",
+   "hazir": "<strong>The Life Path Number</strong> is calculated from your date of birth and describes the main theme of your life, the path you walk."
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "<strong>Yaşam yolu sayısı</strong> doğum tarihinden hesaplanır ve hayatının ana temasını, yürüdüğün yolu anlatır."
+   "tr": "<strong>İsim (ifade) sayısı</strong> adının harflerinden hesaplanır ve kendini nasıl ifade ettiğini, insanların sende hissettiği enerjiyi anlatır.",
+   "hazir": "<strong>The name (Expression) Number</strong> is calculated from the letters of your name and describes how you express yourself, the energy people sense in you."
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "<strong>İsim (ifade) sayısı</strong> adının harflerinden hesaplanır ve kendini nasıl ifade ettiğini, insanların sende hissettiği enerjiyi anlatır."
+   "tr": "İkisi birbirini tamamlar: biri \"nereye gidiyorsun\", diğeri \"bunu nasıl yapıyorsun\" sorusuna yanıt verir. Yaşam yolu sayısını ve nasıl hesaplandığını <a href=\"/yasam-yolu-sayisi-nedir.html\">Yaşam Yolu Sayısı yazımızda</a> ayrıntılı bulabilirsin.",
+   "hazir": "They complement each other: one answers \"where are you going?\" and the other \"how are you going about it?\" You'll find the Life Path Number and how it's calculated in detail in our <a href=\"/yasam-yolu-sayisi-nedir.html\">Life Path Number guide</a>."
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "İkisi birbirini tamamlar: biri \"nereye gidiyorsun\", diğeri \"bunu nasıl yapıyorsun\" sorusuna yanıt verir. Yaşam yolu sayısını ve nasıl hesaplandığını <a href=\"/yasam-yolu-sayisi-nedir.html\">Yaşam Yolu Sayısı yazımızda</a> ayrıntılı bulabilirsin."
+   "tr": "İsim Numerolojisi Kader mi Belirler?",
+   "hazir": "Does Name Numerology Decide Your Destiny?"
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "İsim Numerolojisi Kader mi Belirler?"
+   "tr": "İsim numerolojisi sabit bir kader çizmez; isminin taşıdığı titreşimi, yani öne çıkardığı yetenekleri ve eğilimleri anlatır. İsmindeki sayı seni bir kalıba sokmaz; kendini daha iyi tanıman için güçlü bir ayna tutar. Bir isim sayısının \"iyi\" ya da \"kötü\" olması diye bir şey yoktur; her sayının kendine has bir gücü ve gölgesi vardır.",
+   "hazir": "Name numerology doesn't draw a fixed destiny. It describes the vibration your name carries: the talents and tendencies it brings forward. The number in your name doesn't put you in a box; it holds up a strong mirror so you can know yourself better. There's no such thing as a \"good\" or \"bad\" name number. Every number has its own strength and its own shadow."
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "İsim numerolojisi sabit bir kader çizmez; isminin taşıdığı titreşimi, yani öne çıkardığı yetenekleri ve eğilimleri anlatır. İsmindeki sayı seni bir kalıba sokmaz; kendini daha iyi tanıman için güçlü bir ayna tutar. Bir isim sayısının \"iyi\" ya da \"kötü\" olması diye bir şey yoktur; her sayının kendine has bir gücü ve gölgesi vardır."
+   "tr": "İsmin, taşıdığın sembolik bir melodidir. Kendi isminin sayısını ve titreşimini hemen, ücretsiz görmek istersen, İsminin Titreşimi aracımızla saniyeler içinde hesaplayabilirsin.",
+   "hazir": "Your name is a symbolic melody you carry. If you'd like to see your own name number and its vibration right away, for free, you can calculate it in seconds with our Name Vibration tool."
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "İsmin, taşıdığın sembolik bir melodidir. Kendi isminin sayısını ve titreşimini hemen, ücretsiz görmek istersen, İsminin Titreşimi aracımızla saniyeler içinde hesaplayabilirsin."
+   "tr": "İsminin sayısını hemen öğren",
+   "hazir": "Find your name number now"
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "İsminin sayısını hemen öğren"
+   "tr": "Ücretsiz: İsminin Titreşimi'ni hesapla →",
+   "hazir": "Free: calculate your Name Vibration →"
   },
   {
    "id": 56,
-   "tur": "html",
-   "tr": "Ücretsiz: İsminin Titreşimi'ni hesapla →"
-  },
-  {
-   "id": 57,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 58,
+   "id": 57,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 59,
+   "id": 58,
    "tur": "html",
    "tr": "Tüm sayılarını tek raporda gör",
    "hazir": "See all your numbers in one report"
   },
   {
-   "id": 60,
+   "id": 59,
    "tur": "html",
    "tr": "<b>Kişisel Numeroloji</b><span>Yaşam Yolu, İfade, Ruh Güdüsü, karmik borçlar, 4 zirve ve bu yılın kişisel sayıları (Pisagor).</span><em>13+ sayfa PDF · ₺250</em>",
    "hazir": "<b>Personal Numerology</b><span>Life Path, Expression, Soul Urge, karmic debts, the 4 pinnacles and this year’s personal numbers (Pythagorean).</span><em>13+ page PDF · {{PRICE:numeroloji}}</em>"
   },
   {
-   "id": 61,
+   "id": 60,
    "tur": "html",
    "tr": "<b>Kader Matrisi</b><span>22 Büyük Arkana oktagramı: karmik kuyruk, aşk-para-yetenek hatları, çakralar, blokajlar ve yaş dönemleri.</span><em>24+ sayfa PDF · ₺300</em>",
    "hazir": "<b>Destiny Matrix</b><span>The 22 Major Arcana octagram: karmic tail, love, money and talent lines, chakras, blocks and age periods.</span><em>24+ page PDF · {{PRICE:matrix}}</em>"
   },
   {
-   "id": 62,
+   "id": 61,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 63,
+   "id": 62,
    "tur": "html",
    "tr": "İlgili İçerikler",
    "hazir": "Related Reading"
   },
   {
-   "id": 64,
+   "id": 63,
    "tur": "html",
-   "tr": "<a href=\"/numeroloji-nedir.html\">Numeroloji nedir?</a><a href=\"/numerolojide-sayilarin-anlami.html\">Sayıların anlamı</a><a href=\"/isim-titresimi.html\">İsminin Titreşimi (ücretsiz araç)</a><a href=\"/yasam-yolu-sayisi-nedir.html\">Yaşam Yolu Sayısı nedir?</a><a href=\"/yasam-yolu.html\">Yaşam Yolu Sayın (ücretsiz araç)</a><!--AYBAG:ilgili--><a href=\"/numeroloji-analizi.html\">Kişisel Numeroloji</a><a href=\"/kader-matrisi-analizi.html\">Kader Matrisi</a><a href=\"/bebek-ismi-numeroloji.html\">Bebeğime hangi ismi koymalıyım?</a><!--/AYBAG:ilgili-->"
+   "tr": "<a href=\"/numeroloji-nedir.html\">Numeroloji nedir?</a><a href=\"/numerolojide-sayilarin-anlami.html\">Sayıların anlamı</a><a href=\"/isim-titresimi.html\">İsminin Titreşimi (ücretsiz araç)</a><a href=\"/yasam-yolu-sayisi-nedir.html\">Yaşam Yolu Sayısı nedir?</a><a href=\"/yasam-yolu.html\">Yaşam Yolu Sayın (ücretsiz araç)</a><!--AYBAG:ilgili--><a href=\"/numeroloji-analizi.html\">Kişisel Numeroloji</a><a href=\"/kader-matrisi-analizi.html\">Kader Matrisi</a><a href=\"/bebek-ismi-numeroloji.html\">Bebeğime hangi ismi koymalıyım?</a><!--/AYBAG:ilgili-->",
+   "hazir": "<a href=\"/numeroloji-nedir.html\">What is numerology?</a><a href=\"/numerolojide-sayilarin-anlami.html\">Number meanings</a><a href=\"/isim-titresimi.html\">Name Vibration (free tool)</a><a href=\"/yasam-yolu-sayisi-nedir.html\">What is a Life Path Number?</a><a href=\"/yasam-yolu.html\">Your Life Path Number (free tool)</a><!--AYBAG:ilgili--><a href=\"/numeroloji-analizi.html\">Personal Numerology</a><a href=\"/kader-matrisi-analizi.html\">Destiny Matrix</a><a href=\"/bebek-ismi-numeroloji.html\">What should I name my baby?</a><!--/AYBAG:ilgili-->"
   },
   {
-   "id": 65,
+   "id": 64,
    "tur": "html",
    "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz. Kararlar her zaman senindir.",
    "hazir": "Astro Yuvam content is meant for self-awareness and guidance; it is not a definitive prediction. The decisions are always yours."
   },
   {
-   "id": 66,
+   "id": 65,
    "tur": "html",
    "tr": "← Tüm yazılar: Yıldız Günlüğü",
    "hazir": "← All articles: Star Journal"
   },
   {
-   "id": 67,
+   "id": 66,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 68,
+   "id": 67,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 69,
+   "id": 68,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 70,
+   "id": 69,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

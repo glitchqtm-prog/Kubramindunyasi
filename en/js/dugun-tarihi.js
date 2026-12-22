@@ -42,7 +42,7 @@
     es.forEach(function (s, n) {
       if (s === null || s === "") return; s = +s; var f = ((v.ms - s) % 12 + 12) % 12, kim = n === 0 ? "Person 1’s sign<!--" : "Person 2’s sign<!--";
       if (f === 0 || f === 4 || f === 8) { p++; ek.push(["+", "Relative to " + kim + " burcu " + BN[s] + "-->, the Moon is " + (f === 0 ? "in the same sign" : "in the same element (trine)") + "; emotional harmony gets a boost."]); }
-      else if (f === 3 || f === 9 || f === 6) { p--; ek.push(["-", "Relative to " + kim + " burcu " + BN[s] + "-->, the Moon forms a tense aspect<!--" + (f === 6 ? "-->, an opposition<!--" : "kare") + "-->; feelings may run higher that day."]); }
+      else if (f === 3 || f === 9 || f === 6) { p--; ek.push(["-", "Relative to " + kim + " burcu " + BN[s] + "-->, the Moon forms a tense aspect<!--" + (f === 6 ? "-->, an opposition<!--" : "-->, a square<!--") + "-->; feelings may run higher that day."]); }
       if (v.vs === s) { p++; ek.push(["+", "Venus is in " + kim + " burcu " + BN[s] + "-->; the planet of love gives it direct support."]); }
     });
     return { p: p, ek: ek };
@@ -54,7 +54,7 @@
     var ks = kisisel(v), top = v.top + ks.p, sn = SINIF[sinif(top)];
     var li = v.kod.map(function (c) { var n = NEDEN[c]; return [n[0], n[1].replace("{v}", BN[v.vs]).replace("{a}", BN[v.ms])]; }).concat(ks.ek);
     var kalan = Math.round((d - new Date(new Date().getFullYear(), new Date().getMonth(), new Date().getDate())) / 864e5);
-    sonuc.innerHTML = '<div class="y-dg-kart ' + sn[0] + '"><div class="y-dg-rozet">' + sn[1] + '</div><div class="y-dg-t">' + trT(d, true) + '</div><div class="y-dg-mini">Moon in ' + BN[v.ms] + " · Venus in " + BN[v.vs] + (kalan > 0 ? " · " + kalan + " days to go" : "") + '</div><div class="dt-puan" aria-label="Score">' + puanCubugu(top) + "</div></div>" +
+    sonuc.innerHTML = '<div class="y-dg-kart ' + sn[0] + '"><div class="y-dg-rozet">' + sn[1] + '</div><div class="y-dg-t">' + trT(d, true) + '</div><div class="y-dg-mini">Moon in ' + BN[v.ms] + " · Venus in " + BN[v.vs] + (kalan > 0 ? " · " + kalan + " days to go" : "") + '</div><div class="dt-puan" aria-label="Puan">' + puanCubugu(top) + "</div></div>" +
       '<ul class="y-dg-n">' + li.map(function (x) { return '<li class="n' + (x[0] === "+" ? "a" : x[0] === "-" ? "e" : "n") + '">' + x[1] + "</li>"; }).join("") + "</ul>" +
       '<div class="y-btns"><button type="button" class="y-btn dt-pay">Share this date</button><button type="button" class="y-btn y-ghost dt-ics">Add to my calendar</button><button type="button" class="y-btn y-ghost dt-yakin">Better days nearby</button></div><div class="dt-yakin-l"></div>';
     sonuc.querySelector(".dt-pay").onclick = paylas; sonuc.querySelector(".dt-ics").onclick = ics;

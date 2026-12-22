@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Progresyon Raporu – Ruhsal Olgunlaşma Haritası ve Hayat Döngün, 12+ Sayfa PDF | Astro Yuvam"
+   "tr": "Progresyon Raporu – Ruhsal Olgunlaşma Haritası ve Hayat Döngün, 12+ Sayfa PDF | Astro Yuvam",
+   "hazir": "Progressions Report: Your Inner Growth Chart & Life Cycle | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Sekonder progresyonla bugünkü seni okuyan rapor: hayat döngündeki yerin (8 lunasyon evresi), progres Ay&#x27;ın 3 yıllık duygusal takvimi, progres Güneş&#x27;in büyük eşikleri ve önümüzdeki 3 yılın dönüm noktaları tarihleriyle.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "A secondary progressions report on who you are today: your place in the 8-phase life cycle, a 3-year progressed Moon calendar and dated turning points ahead."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Progresyon Raporu – Ruhsal Olgunlaşma Haritası ve Hayat Döngün, 12+ Sayfa PDF | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Progressions Report: Your Inner Growth Chart & Life Cycle | Astro Yuvam"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Sekonder progresyonla bugünkü seni okuyan rapor: hayat döngündeki yerin (8 lunasyon evresi), progres Ay&#x27;ın 3 yıllık duygusal takvimi, progres Güneş&#x27;in büyük eşikleri ve önümüzdeki 3 yılın dönüm noktaları tarihleriyle.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "A secondary progressions report on who you are today: your place in the 8-phase life cycle, a 3-year progressed Moon calendar and dated turning points ahead."
   },
   {
    "id": 9,
@@ -60,6 +65,11 @@
    "tr": [
     "Kişiye Özel Progresyon Raporu",
     "Sekonder progresyonla bugünkü seni okuyan rapor: hayat döngündeki yerin (8 lunasyon evresi), progres Ay'ın 3 yıllık duygusal takvimi, progres Güneş'in büyük eşikleri ve önümüzdeki 3 yılın dönüm noktaları tarihleriyle.",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Personal Progressions Report",
+    "A secondary progressions report on who you are today: your place in the 8-phase life cycle, a 3-year progressed Moon calendar and dated turning points ahead.",
     "Astro Yuvam"
    ]
   },
@@ -123,810 +133,887 @@
   {
    "id": 19,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 20,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 20,
+   "tur": "html",
+   "tr": "Progresyon · PDF Rapor",
+   "hazir": "Progressions · PDF Report"
+  },
+  {
    "id": 21,
    "tur": "html",
-   "tr": "Progresyon · PDF Rapor"
+   "tr": "Doğumdaki sen ve <em>bugünkü sen</em>",
+   "hazir": "The you at birth and <em>the you of today</em>"
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "Doğumdaki sen ve <em>bugünkü sen</em>"
+   "tr": "Doğum haritan tohumsa, progresyon onun bugün hangi evrede olduğunu gösterir. Bu rapor <b style=\"color:var(--dh-ink)\">bugünkü seni</b> ve önündeki dönüm noktalarını tarihleriyle okur.",
+   "hazir": "If your birth chart is the seed, progressions show what stage it has reached today. This report reads <b style=\"color:var(--dh-ink)\">who you are now</b> and the turning points ahead of you, with their dates."
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "Doğum haritan tohumsa, progresyon onun bugün hangi evrede olduğunu gösterir. Bu rapor <b style=\"color:var(--dh-ink)\">bugünkü seni</b> ve önündeki dönüm noktalarını tarihleriyle okur."
+   "tr": "\n    <span><b>12+</b> sayfa</span><span>Natal + progres çift çark</span><span><b>8</b> evreden hangisindesin</span><span><b>3</b> yıllık duygusal takvim</span><span>E-postana <b>PDF</b></span><span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  ",
+   "hazir": "\n    <span><b>12+</b> pages</span><span>Natal + progressed bi-wheel</span><span>Which of the <b>8</b> phases you're in</span><span><b>3</b>-year emotional calendar</span><span><b>PDF</b> to your inbox</span><span>📄 <b>3</b>-page sample version</span>\n  "
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "\n    <span><b>12+</b> sayfa</span><span>Natal + progres çift çark</span><span><b>8</b> evreden hangisindesin</span><span><b>3</b> yıllık duygusal takvim</span><span>E-postana <b>PDF</b></span><span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  "
+   "tr": "<b>₺300</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:progresyon}}</b> · one-time payment"
   },
   {
    "id": 25,
-   "tur": "html",
-   "tr": "<b>₺300</b> · tek seferlik ödeme"
-  },
-  {
-   "id": 26,
    "tur": "html",
    "tr": "✦ Raporumu Hazırlat",
    "hazir": "✦ Get My Report"
   },
   {
-   "id": 27,
+   "id": 26,
    "tur": "html",
    "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin",
    "hazir": "Delivered to your inbox when ready · a PDF that’s yours to keep"
   },
   {
-   "id": 28,
+   "id": 27,
    "tur": "html",
    "tr": "Tamamen kişiye özel",
    "hazir": "Fully personalized"
   },
   {
-   "id": 29,
+   "id": 28,
    "tur": "html",
    "tr": "Senin gerçek verinle baştan hesaplanır",
    "hazir": "Calculated from scratch with your real data"
   },
   {
-   "id": 30,
+   "id": 29,
    "tur": "html",
    "tr": "E-postana PDF",
    "hazir": "PDF to your inbox"
   },
   {
-   "id": 31,
+   "id": 30,
    "tur": "html",
    "tr": "Hazır olduğunda e-postana gönderilir",
    "hazir": "Sent to your inbox as soon as it’s ready"
   },
   {
-   "id": 32,
+   "id": 31,
    "tur": "html",
    "tr": "Güvenli ödeme",
    "hazir": "Secure checkout"
   },
   {
-   "id": 33,
+   "id": 32,
    "tur": "html",
    "tr": "SSL şifreli · kart bilgisi saklanmaz",
    "hazir": "SSL encrypted · card details never stored"
   },
   {
-   "id": 34,
+   "id": 33,
    "tur": "html",
    "tr": "Ömür boyu erişim",
    "hazir": "Lifetime access"
   },
   {
-   "id": 35,
+   "id": 34,
    "tur": "html",
    "tr": "PDF senin — istediğin zaman tekrar oku",
    "hazir": "The PDF is yours — reread it any time"
   },
   {
-   "id": 36,
+   "id": 35,
    "tur": "html",
    "tr": "İlk sayfada net cevabın",
    "hazir": "A clear answer on page one"
   },
   {
-   "id": 37,
+   "id": 36,
    "tur": "html",
-   "tr": "Raporun ilk sayfasında cevabın hazır: hayat döngündeki yerin, duygusal gündemin, olgunlaşan kimliğin ve önümüzdeki 3 yılın ana teması."
+   "tr": "Raporun ilk sayfasında cevabın hazır: hayat döngündeki yerin, duygusal gündemin, olgunlaşan kimliğin ve önümüzdeki 3 yılın ana teması.",
+   "hazir": "The answer is waiting on the first page of your report: your place in the life cycle, your emotional focus, your maturing identity and the main theme of the next 3 years."
   },
   {
-   "id": 38,
+   "id": 37,
    "tur": "html",
    "tr": "Kısa ve net cevap",
    "hazir": "The short answer"
   },
   {
+   "id": 38,
+   "tur": "html",
+   "tr": "Şu an hayatının neresindesin",
+   "hazir": "Where you are in your life right now"
+  },
+  {
    "id": 39,
    "tur": "html",
-   "tr": "Şu an hayatının neresindesin"
+   "tr": "Şu an hayat döngündeki yerin",
+   "hazir": "Your place in the life cycle right now"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "Şu an hayat döngündeki yerin"
+   "tr": "Yeni Ay evresi",
+   "hazir": "New Moon phase"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Yeni Ay evresi"
+   "tr": "Tohum ekme, yeni bir hayat döngüsünün sezgisel başlangıcı",
+   "hazir": "Planting seeds: the intuitive start of a new life cycle"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "Tohum ekme, yeni bir hayat döngüsünün sezgisel başlangıcı"
+   "tr": "Progres Ay'ın (duygusal gündemin)",
+   "hazir": "Your progressed Moon (your emotional focus)"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "Progres Ay'ın (duygusal gündemin)"
+   "tr": "Başak · 8. ev",
+   "hazir": "Virgo · 8th house"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "Başak · 8. ev"
+   "tr": "Bu eve Eylül 2026'da girdi",
+   "hazir": "Entered this house in September 2026"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Bu eve Eylül 2026'da girdi"
+   "tr": "Progres Güneş'in",
+   "hazir": "Your progressed Sun"
   },
   {
    "id": 46,
-   "tur": "html",
-   "tr": "Progres Güneş'in"
-  },
-  {
-   "id": 47,
    "tur": "html",
    "tr": "Aslan",
    "hazir": "Leo"
   },
   {
+   "id": 47,
+   "tur": "html",
+   "tr": "Sıradaki burç: Başak — Ağustos 2047",
+   "hazir": "Next sign: Virgo — August 2047"
+  },
+  {
    "id": 48,
    "tur": "html",
-   "tr": "Sıradaki burç: Başak — Ağustos 2047"
+   "tr": "Önümüzdeki 3 yılın ana teması",
+   "hazir": "The main theme of the next 3 years"
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "Önümüzdeki 3 yılın ana teması"
+   "tr": "Progres Güneş → natal Plüton üçgen",
+   "hazir": "Progressed Sun → trine natal Pluto"
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Progres Güneş → natal Plüton üçgen"
+   "tr": "Tam: 19 Haziran 2027",
+   "hazir": "Exact: June 19, 2027"
   },
   {
    "id": 51,
-   "tur": "html",
-   "tr": "Tam: 19 Haziran 2027"
-  },
-  {
-   "id": 52,
    "tur": "html",
    "tr": "Örnek görünüm — seninki kendi doğum bilgilerinden hesaplanır.",
    "hazir": "Sample view — yours is calculated from your own birth details."
   },
   {
-   "id": 53,
+   "id": 52,
    "tur": "html",
    "tr": "Tam olarak ne alıyorsun?",
    "hazir": "What exactly do you get?"
   },
   {
-   "id": 54,
+   "id": 53,
    "tur": "html",
-   "tr": "Raporun içindeki her bölümü satın almadan önce burada görüyorsun. Progresyon hızlı olayları değil, iç dünyanın yavaş ve derin dönüşümünü anlatır."
+   "tr": "Raporun içindeki her bölümü satın almadan önce burada görüyorsun. Progresyon hızlı olayları değil, iç dünyanın yavaş ve derin dönüşümünü anlatır.",
+   "hazir": "You can see every section of the report here before you buy. Progressions don't describe fast-moving events; they describe the slow, deep transformation of your inner world."
   },
   {
-   "id": 55,
+   "id": 54,
    "tur": "html",
    "tr": "sayfa",
    "hazir": "pages"
   },
   {
-   "id": 56,
+   "id": 55,
    "tur": "html",
-   "tr": "lunasyon evresi"
+   "tr": "lunasyon evresi",
+   "hazir": "lunation phases"
   },
   {
-   "id": 57,
+   "id": 56,
    "tur": "html",
    "tr": "aylık takvim",
    "hazir": "month calendar"
   },
   {
-   "id": 58,
+   "id": 57,
    "tur": "html",
    "tr": "ana bölüm",
    "hazir": "main sections"
   },
   {
-   "id": 59,
+   "id": 58,
    "tur": "html",
    "tr": "I",
    "hazir": "I"
   },
   {
+   "id": 59,
+   "tur": "html",
+   "tr": "Bugünkü Sen",
+   "hazir": "The You of Today"
+  },
+  {
    "id": 60,
    "tur": "html",
-   "tr": "Bugünkü Sen"
+   "tr": "Doğum haritanla bugünkü progres haritanın karşılaştırması: burç değiştiren gezegenler ve yeni temalar.",
+   "hazir": "Your birth chart compared with today's progressed chart: planets that have changed sign and the new themes they bring."
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "Doğum haritanla bugünkü progres haritanın karşılaştırması: burç değiştiren gezegenler ve yeni temalar."
+   "tr": "Natal (iç) ve progres (dış) çift çark",
+   "hazir": "Natal (inner) and progressed (outer) bi-wheel"
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "Natal (iç) ve progres (dış) çift çark"
+   "tr": "Burç değiştiren progres gezegenler",
+   "hazir": "Progressed planets that have changed sign"
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "Burç değiştiren progres gezegenler"
+   "tr": "Progres Yükselen ve MC",
+   "hazir": "Progressed rising sign and MC"
   },
   {
    "id": 64,
-   "tur": "html",
-   "tr": "Progres Yükselen ve MC"
-  },
-  {
-   "id": 65,
    "tur": "html",
    "tr": "II",
    "hazir": "II"
   },
   {
+   "id": 65,
+   "tur": "html",
+   "tr": "Hayat Döngündeki Yerin",
+   "hazir": "Your Place in the Life Cycle"
+  },
+  {
    "id": 66,
    "tur": "html",
-   "tr": "Hayat Döngündeki Yerin"
+   "tr": "Progres Güneş–Ay döngüsünün 8 evresinden hangisindesin; son Yeni Ay'dan beri ne değişti.",
+   "hazir": "Which of the 8 phases of the progressed Sun–Moon cycle you're in, and what has changed since the last New Moon."
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "Progres Güneş–Ay döngüsünün 8 evresinden hangisindesin; son Yeni Ay'dan beri ne değişti."
+   "tr": "İçinde bulunduğun evre ve başlangıç tarihi",
+   "hazir": "The phase you're in and when it began"
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "İçinde bulunduğun evre ve başlangıç tarihi"
+   "tr": "Son progres Yeni Ay",
+   "hazir": "The last progressed New Moon"
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "Son progres Yeni Ay"
+   "tr": "Sıradaki Dolunay ve Yeni Ay",
+   "hazir": "The next Full Moon and New Moon"
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Sıradaki Dolunay ve Yeni Ay"
+   "tr": "8 evre görseli",
+   "hazir": "An 8-phase visual"
   },
   {
    "id": 71,
-   "tur": "html",
-   "tr": "8 evre görseli"
-  },
-  {
-   "id": 72,
    "tur": "html",
    "tr": "III",
    "hazir": "III"
   },
   {
+   "id": 72,
+   "tur": "html",
+   "tr": "Duygusal Gündemin: Progres Ay",
+   "hazir": "Your Emotional Focus: The Progressed Moon"
+  },
+  {
    "id": 73,
    "tur": "html",
-   "tr": "Duygusal Gündemin: Progres Ay"
+   "tr": "Progres Ay yaklaşık 2,5 yılda bir burç değiştirir; şu an nerede olduğu ve önümüzdeki 36 ayın takvimi.",
+   "hazir": "The progressed Moon changes sign roughly every 2.5 years: where it is now, and a calendar of the next 36 months."
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "Progres Ay yaklaşık 2,5 yılda bir burç değiştirir; şu an nerede olduğu ve önümüzdeki 36 ayın takvimi."
+   "tr": "Şu anki burç ve ev (giriş tarihiyle)",
+   "hazir": "Current sign and house (with the date it entered)"
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "Şu anki burç ve ev (giriş tarihiyle)"
+   "tr": "Önümüzdeki 36 ayın burç ve ev geçişleri",
+   "hazir": "Sign and house changes over the next 36 months"
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "Önümüzdeki 36 ayın burç ve ev geçişleri"
+   "tr": "Her geçişin duygusal teması",
+   "hazir": "The emotional theme of each change"
   },
   {
    "id": 77,
-   "tur": "html",
-   "tr": "Her geçişin duygusal teması"
-  },
-  {
-   "id": 78,
    "tur": "html",
    "tr": "IV",
    "hazir": "IV"
   },
   {
+   "id": 78,
+   "tur": "html",
+   "tr": "Kimliğin, Aşkın, İraden ve Zihnin",
+   "hazir": "Your Identity, Love, Will and Mind"
+  },
+  {
    "id": 79,
    "tur": "html",
-   "tr": "Kimliğin, Aşkın, İraden ve Zihnin"
+   "tr": "Progres Güneş'in büyük eşikleri; progres Venüs, Mars ve Merkür'ün burç değişimleri ve istasyonları.",
+   "hazir": "The progressed Sun's major thresholds; sign changes and stations of progressed Venus, Mars and Mercury."
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "Progres Güneş'in büyük eşikleri; progres Venüs, Mars ve Merkür'ün burç değişimleri ve istasyonları."
+   "tr": "Progres Güneş'in burç değişimleri (yaşlarıyla)",
+   "hazir": "The progressed Sun's sign changes (with your age)"
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "Progres Güneş'in burç değişimleri (yaşlarıyla)"
+   "tr": "Progres Venüs, Mars, Merkür",
+   "hazir": "Progressed Venus, Mars, Mercury"
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "Progres Venüs, Mars, Merkür"
+   "tr": "Progres istasyonlar: yön değiştiren temalar",
+   "hazir": "Progressed stations: themes that change direction"
   },
   {
    "id": 83,
-   "tur": "html",
-   "tr": "Progres istasyonlar: yön değiştiren temalar"
-  },
-  {
-   "id": 84,
    "tur": "html",
    "tr": "V",
    "hazir": "V"
   },
   {
+   "id": 84,
+   "tur": "html",
+   "tr": "Önümüzdeki 3 Yılın Dönüm Noktaları",
+   "hazir": "Turning Points of the Next 3 Years"
+  },
+  {
    "id": 85,
    "tur": "html",
-   "tr": "Önümüzdeki 3 Yılın Dönüm Noktaları"
+   "tr": "Progres gezegenlerin natal haritana yapacağı tam açılar — kesin tarihleriyle.",
+   "hazir": "The exact aspects your progressed planets will make to your natal chart, with precise dates."
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "Progres gezegenlerin natal haritana yapacağı tam açılar — kesin tarihleriyle."
+   "tr": "Önümüzdeki 36 ayın progres açıları",
+   "hazir": "Progressed aspects over the next 36 months"
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "Önümüzdeki 36 ayın progres açıları"
+   "tr": "Her birinin getirdiği tema",
+   "hazir": "The theme each one brings"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "Her birinin getirdiği tema"
+   "tr": "Nasıl değerlendirilir",
+   "hazir": "How to work with it"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "Nasıl değerlendirilir"
+   "tr": "Bu evreden en iyi geçmek için öneriler",
+   "hazir": "Suggestions for moving through this phase at your best"
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "Bu evreden en iyi geçmek için öneriler"
+   "tr": "Teknik ek: progres konumlar ve takvim",
+   "hazir": "Technical appendix: progressed positions and calendar"
   },
   {
    "id": 91,
-   "tur": "html",
-   "tr": "Teknik ek: progres konumlar ve takvim"
-  },
-  {
-   "id": 92,
    "tur": "html",
    "tr": "Satın almadan önce gör",
    "hazir": "See it before you buy"
   },
   {
-   "id": 93,
+   "id": 92,
    "tur": "html",
    "tr": "Raporun dilinden bir bölüm — hesaplanan her bulgu, sana ne söylediği ve ne yapabileceğinle birlikte anlatılıyor.",
    "hazir": "A passage in the report's own voice: every calculated finding comes with what it tells you and what you can do with it."
   },
   {
-   "id": 94,
+   "id": 93,
    "tur": "html",
    "tr": "Rapordan bir bölüm",
    "hazir": "An excerpt from the report"
   },
   {
+   "id": 94,
+   "tur": "html",
+   "tr": "Hayat Döngündeki Yerin: Yeni Ay Evresi",
+   "hazir": "Your Place in the Life Cycle: The New Moon Phase"
+  },
+  {
    "id": 95,
    "tur": "html",
-   "tr": "Hayat Döngündeki Yerin: Yeni Ay Evresi"
+   "tr": "Progres Güneş ile progres Ay, Kasım 2024'te yeniden buluştu: hayatının otuz yıllık büyük döngüsünde yeni bir sayfa açıldı. Bu evre dışarıdan çok sessiz görünür; ama içeride yeni bir hayat fikri, yeni bir “ben kimim” cevabı filizlenir.",
+   "hazir": "Your progressed Sun and progressed Moon met again in November 2024: a new page has opened in the great thirty-year cycle of your life. From the outside this phase looks very quiet, but inside, a new idea of life and a new answer to “who am I?” is starting to sprout."
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "Progres Güneş ile progres Ay, Kasım 2024'te yeniden buluştu: hayatının otuz yıllık büyük döngüsünde yeni bir sayfa açıldı. Bu evre dışarıdan çok sessiz görünür; ama içeride yeni bir hayat fikri, yeni bir “ben kimim” cevabı filizlenir."
+   "tr": "Önümüzdeki üç buçuk yıl, acele sonuç almak için değil, tohumu doğru toprağa ekmek için. Eskisi kadar heyecan vermeyen alışkanlıklar kendiliğinden geride kalabilir; bunları zorla tutmak yerine, içinden gelen yeni yöne alan açmak bu evrenin anahtarıdır.",
+   "hazir": "The next three and a half years aren't about rushing for results; they're about planting the seed in the right soil. Habits that no longer excite you the way they used to may fall away on their own. Rather than holding on to them, making room for the new direction rising from within is the key to this phase."
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "Önümüzdeki üç buçuk yıl, acele sonuç almak için değil, tohumu doğru toprağa ekmek için. Eskisi kadar heyecan vermeyen alışkanlıklar kendiliğinden geride kalabilir; bunları zorla tutmak yerine, içinden gelen yeni yöne alan açmak bu evrenin anahtarıdır."
+   "tr": "<span class=\"pill\">🌑 Lunasyon evresi</span><span class=\"pill\">🌙 Progres Ay</span><span class=\"pill\">📅 Dönüm noktaları</span>",
+   "hazir": "<span class=\"pill\">🌑 Lunation phase</span><span class=\"pill\">🌙 Progressed Moon</span><span class=\"pill\">📅 Turning points</span>"
   },
   {
    "id": 98,
-   "tur": "html",
-   "tr": "<span class=\"pill\">🌑 Lunasyon evresi</span><span class=\"pill\">🌙 Progres Ay</span><span class=\"pill\">📅 Dönüm noktaları</span>"
-  },
-  {
-   "id": 99,
    "tur": "html",
    "tr": "📄 3 sayfalık örnek raporu incele",
    "hazir": "📄 See the 3-page sample report"
   },
   {
-   "id": 100,
+   "id": 99,
    "tur": "html",
    "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle",
    "hazir": "A 3-page sample version · taken from a real report, using “Sample Person” details"
   },
   {
-   "id": 101,
+   "id": 100,
    "tur": "html",
    "tr": "Peki bu rapor neye dayanıyor?",
    "hazir": "So what is this report based on?"
   },
   {
+   "id": 101,
+   "tur": "html",
+   "tr": "Sekonder progresyon, doğumdan sonraki her günü hayatının bir yılına karşılık getirir. Tüm konumlar o güne göre gerçek efemerisle hesaplanır.",
+   "hazir": "Secondary progressions match each day after your birth to one year of your life. Every position is calculated for that day using a real ephemeris."
+  },
+  {
    "id": 102,
    "tur": "html",
-   "tr": "Sekonder progresyon, doğumdan sonraki her günü hayatının bir yılına karşılık getirir. Tüm konumlar o güne göre gerçek efemerisle hesaplanır."
+   "tr": "Sekonder progresyon",
+   "hazir": "Secondary progressions"
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Sekonder progresyon"
+   "tr": "“Bir gün = bir yıl” kuralıyla: bugünkü yaşın kadar gün sonrasının gerçek gökyüzü, senin bugünkü iç haritandır.",
+   "hazir": "Following the “one day = one year” rule, the real sky as many days after your birth as you are years old is your inner chart today."
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "“Bir gün = bir yıl” kuralıyla: bugünkü yaşın kadar gün sonrasının gerçek gökyüzü, senin bugünkü iç haritandır."
+   "tr": "Progres köşeler",
+   "hazir": "Progressed angles"
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "Progres köşeler"
+   "tr": "Progres Yükselen ve MC, sağ açıklıkta Güneş yayı yöntemiyle hesaplanır.",
+   "hazir": "The progressed rising sign and MC are calculated with the solar arc in right ascension method."
   },
   {
    "id": 106,
    "tur": "html",
-   "tr": "Progres Yükselen ve MC, sağ açıklıkta Güneş yayı yöntemiyle hesaplanır."
+   "tr": "Kesin tarihler",
+   "hazir": "Exact dates"
   },
   {
    "id": 107,
    "tur": "html",
-   "tr": "Kesin tarihler"
+   "tr": "Burç ve ev geçişleri, istasyonlar ve lunasyonlar ikiye bölme yöntemiyle gün hassasiyetinde bulunur.",
+   "hazir": "Sign and house changes, stations and lunations are pinned down to the day using the bisection method."
   },
   {
    "id": 108,
-   "tur": "html",
-   "tr": "Burç ve ev geçişleri, istasyonlar ve lunasyonlar ikiye bölme yöntemiyle gün hassasiyetinde bulunur."
-  },
-  {
-   "id": 109,
    "tur": "html",
    "tr": "Gerçek astronomik veri",
    "hazir": "Real astronomical data"
   },
   {
-   "id": 110,
+   "id": 109,
    "tur": "html",
    "tr": "Gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile yüksek hassasiyetle hesaplanır. Tahmin yok — gerçek gökyüzü.",
    "hazir": "Planet positions are calculated with high precision using the <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b>, the standard in professional astrology software. No guesswork — the real sky."
   },
   {
-   "id": 111,
+   "id": 110,
    "tur": "html",
    "tr": "Kimler için?",
    "hazir": "Who is it for?"
   },
   {
+   "id": 111,
+   "tur": "html",
+   "tr": "Bir geçiş dönemindeki",
+   "hazir": "People in a transition"
+  },
+  {
    "id": 112,
    "tur": "html",
-   "tr": "Bir geçiş dönemindeki"
+   "tr": "“Artık eskisi gibi değilim” hissini anlamlandırmak isteyenlere.",
+   "hazir": "For anyone who wants to make sense of the feeling “I'm not who I used to be.”"
   },
   {
    "id": 113,
    "tur": "html",
-   "tr": "“Artık eskisi gibi değilim” hissini anlamlandırmak isteyenlere."
+   "tr": "İç yolculuğa önem veren",
+   "hazir": "People who value the inner journey"
   },
   {
    "id": 114,
    "tur": "html",
-   "tr": "İç yolculuğa önem veren"
+   "tr": "Olaylardan çok iç dünyasının nasıl olgunlaştığını merak edenlere.",
+   "hazir": "For those more curious about how their inner world is maturing than about outside events."
   },
   {
    "id": 115,
    "tur": "html",
-   "tr": "Olaylardan çok iç dünyasının nasıl olgunlaştığını merak edenlere."
+   "tr": "Doğum haritasını bilen",
+   "hazir": "People who know their birth chart"
   },
   {
    "id": 116,
    "tur": "html",
-   "tr": "Doğum haritasını bilen"
+   "tr": "Natal haritasının bugün hangi evrede çalıştığını görmek isteyenlere.",
+   "hazir": "For those who want to see what stage their natal chart is working through today."
   },
   {
    "id": 117,
-   "tur": "html",
-   "tr": "Natal haritasının bugün hangi evrede çalıştığını görmek isteyenlere."
-  },
-  {
-   "id": 118,
    "tur": "html",
    "tr": "Nasıl çalışır?",
    "hazir": "How does it work?"
   },
   {
-   "id": 119,
+   "id": 118,
    "tur": "html",
    "tr": "Üç adımda raporun e-postanda.",
    "hazir": "Your report in your inbox in three steps."
   },
   {
-   "id": 120,
+   "id": 119,
    "tur": "html",
    "tr": "Bilgilerini gir",
    "hazir": "Enter your details"
   },
   {
-   "id": 121,
+   "id": 120,
    "tur": "html",
-   "tr": "Doğum tarihi, saati ve yerin. Progres Ay'ın ev geçişleri ve progres köşeler doğum saatine bağlı olduğu için doğum saati zorunludur."
+   "tr": "Doğum tarihi, saati ve yerin. Progres Ay'ın ev geçişleri ve progres köşeler doğum saatine bağlı olduğu için doğum saati zorunludur.",
+   "hazir": "Your birth date, time and place. Your birth time is required, because the progressed Moon's house changes and the progressed angles depend on it."
   },
   {
-   "id": 122,
+   "id": 121,
    "tur": "html",
    "tr": "Güvenle öde",
    "hazir": "Pay securely"
   },
   {
-   "id": 123,
+   "id": 122,
    "tur": "html",
    "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz.",
    "hazir": "Complete your payment by card through our secure checkout. Your card details are never stored."
   },
   {
-   "id": 124,
+   "id": 123,
    "tur": "html",
    "tr": "Hazır olunca e-postanda",
    "hazir": "In your inbox when it’s ready"
   },
   {
-   "id": 125,
+   "id": 124,
    "tur": "html",
    "tr": "Raporun sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin.",
    "hazir": "Your report is prepared just for you and sent to your inbox as a PDF when it’s ready. It’s yours to keep."
   },
   {
-   "id": 126,
+   "id": 125,
    "tur": "html",
-   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=progresyon\">✦ Raporumu Hazırlat — ₺300</a>\n  "
+   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=progresyon\">✦ Raporumu Hazırlat — ₺300</a>\n  ",
+   "hazir": "\n    <a class=\"dh-btn\" href=\"order.html?type=progresyon\">✦ Get My Report — {{PRICE:progresyon}}</a>\n  "
   },
   {
-   "id": 127,
+   "id": 126,
    "tur": "html",
    "tr": "Sıkça sorulan sorular",
    "hazir": "Frequently asked questions"
   },
   {
-   "id": 128,
+   "id": 127,
    "tur": "html",
    "tr": "Aklına takılanların cevabı burada.",
    "hazir": "Answers to the questions on your mind."
   },
   {
-   "id": 129,
+   "id": 128,
    "tur": "html",
    "tr": "Satın almadan önce örnek rapor görebilir miyim?",
    "hazir": "Can I see a sample report before I buy?"
   },
   {
-   "id": 130,
+   "id": 129,
    "tur": "html",
    "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır.",
    "hazir": "Yes. Use the “See the 3-page sample report” button on this page to open a 3-page sample version taken from a real report, using “Sample Person” details. The sample shows you 3 pages of the report; yours is fully personalized and prepared at full length."
   },
   {
+   "id": 130,
+   "tur": "html",
+   "tr": "Transit raporundan farkı ne?",
+   "hazir": "How is it different from the Transit Report?"
+  },
+  {
    "id": 131,
    "tur": "html",
-   "tr": "Transit raporundan farkı ne?"
+   "tr": "Transit raporu gökyüzündeki gezegenlerin bugün haritana dokunuşunu, yani dışarıdan gelen olayları anlatır. Progresyon ise haritanın kendi içinden olgunlaşmasını, iç dünyanın yavaş ve derin dönüşümünü okur. İkisi birbirini tamamlar.",
+   "hazir": "The Transit Report describes how the planets in today's sky touch your chart, that is, events that come from outside. Progressions read how your chart matures from within: the slow, deep transformation of your inner world. The two complement each other."
   },
   {
    "id": 132,
-   "tur": "html",
-   "tr": "Transit raporu gökyüzündeki gezegenlerin bugün haritana dokunuşunu, yani dışarıdan gelen olayları anlatır. Progresyon ise haritanın kendi içinden olgunlaşmasını, iç dünyanın yavaş ve derin dönüşümünü okur. İkisi birbirini tamamlar."
-  },
-  {
-   "id": 133,
    "tur": "html",
    "tr": "Doğum saatim olmadan alabilir miyim?",
    "hazir": "Can I order without my birth time?"
   },
   {
+   "id": 133,
+   "tur": "html",
+   "tr": "Bu rapor için doğum saati zorunludur. Progres Ay'ın ev geçişleri, progres Yükselen ve MC doğum saatine bağlıdır.",
+   "hazir": "Your birth time is required for this report. The progressed Moon's house changes and the progressed rising sign and MC depend on it."
+  },
+  {
    "id": 134,
    "tur": "html",
-   "tr": "Bu rapor için doğum saati zorunludur. Progres Ay'ın ev geçişleri, progres Yükselen ve MC doğum saatine bağlıdır."
+   "tr": "Hangi yaş için uygun?",
+   "hazir": "What age is it suitable for?"
   },
   {
    "id": 135,
    "tur": "html",
-   "tr": "Hangi yaş için uygun?"
+   "tr": "Her yaş için. Rapor bugünkü yaşına göre hesaplanır; genç biri için ilk büyük eşikleri, olgun biri için yaşadığı dönüşümün anlamını öne çıkarır.",
+   "hazir": "Any age. The report is calculated for your current age: for a younger person it highlights the first major thresholds, and for an older person it brings out the meaning of the transformation they've been living through."
   },
   {
    "id": 136,
-   "tur": "html",
-   "tr": "Her yaş için. Rapor bugünkü yaşına göre hesaplanır; genç biri için ilk büyük eşikleri, olgun biri için yaşadığı dönüşümün anlamını öne çıkarır."
-  },
-  {
-   "id": 137,
    "tur": "html",
    "tr": "Raporum ne kadar sürede gelir?",
    "hazir": "How soon will I get my report?"
   },
   {
-   "id": 138,
+   "id": 137,
    "tur": "html",
    "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir. Gelen kutunda göremezsen spam / gereksiz ya da \"Tanıtımlar\" klasörünü kontrol etmeyi unutma.",
    "hazir": "Once your payment is confirmed, your report is prepared just for you and emailed as a PDF as soon as it's ready. If you don't see it in your inbox, check your spam/junk or \"Promotions\" folder."
   },
   {
-   "id": 139,
+   "id": 138,
    "tur": "html",
    "tr": "Rapor hangi formatta ve ne kadar uzunlukta geliyor?",
    "hazir": "What format is the report, and how long is it?"
   },
   {
-   "id": 140,
+   "id": 139,
    "tur": "html",
-   "tr": "Rapor e-postana PDF olarak gelir ve 12+ sayfadır (verinin yoğunluğuna göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsin."
+   "tr": "Rapor e-postana PDF olarak gelir ve 12+ sayfadır (verinin yoğunluğuna göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsin.",
+   "hazir": "The report is delivered to your inbox as a PDF and runs 12+ pages (it can be a little longer depending on how much your chart has to say). You can read it comfortably on a computer, on your phone or in print, and keep it for life."
   },
   {
-   "id": 141,
+   "id": 140,
    "tur": "html",
    "tr": "Ödeme güvenli mi?",
    "hazir": "Is payment secure?"
   },
   {
-   "id": 142,
+   "id": 141,
    "tur": "html",
    "tr": "Evet. Ödemen güvenli ödeme altyapısı üzerinden, SSL şifrelemeyle alınır; kart bilgilerin tarafımızca saklanmaz. Bilgilerin yalnızca raporunu hazırlamak için kullanılır, üçüncü kişilerle paylaşılmaz.",
    "hazir": "Yes. Payment goes through secure checkout with SSL encryption, and we never store your card details. Your information is used only to prepare your report and is never shared with third parties."
   },
   {
-   "id": 143,
+   "id": 142,
    "tur": "html",
    "tr": "İade veya iptal mümkün mü?",
    "hazir": "Can I get a refund or cancel?"
   },
   {
-   "id": 144,
+   "id": 143,
    "tur": "html",
    "tr": "Raporlar sana özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>.",
    "hazir": "Reports are personalized digital products created on demand, so they can't be refunded once they've been generated. But if a technical error means your report isn't generated or doesn't reach you, we'll generate it again or refund you. You'll find the details in our <a href=\"mesafeli-satis.html\">Terms of Sale</a>."
   },
   {
-   "id": 145,
+   "id": 144,
    "tur": "attr",
    "tr": "Konuyu yakından tanı",
    "ad": "aria-label",
    "hazir": "Get to know the topic"
   },
   {
-   "id": 146,
+   "id": 145,
    "tur": "html",
    "tr": "Konuyu yakından tanı",
    "hazir": "Get to know the topic"
   },
   {
-   "id": 147,
+   "id": 146,
    "tur": "html",
    "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır.",
    "hazir": "Before you get your report, or while you read it, these guides and free tools explain the basics in plain language."
   },
   {
-   "id": 148,
+   "id": 147,
    "tur": "html",
-   "tr": "<a href=\"/dolunay-yeni-ay-ay-dongusu.html\">Ay döngüsü rehberi</a><a href=\"/ay-burcu-nedir.html\">Ay burcu nedir?</a><a href=\"/saturn-astrolojide.html\">Satürn astrolojide</a>"
+   "tr": "<a href=\"/dolunay-yeni-ay-ay-dongusu.html\">Ay döngüsü rehberi</a><a href=\"/ay-burcu-nedir.html\">Ay burcu nedir?</a><a href=\"/saturn-astrolojide.html\">Satürn astrolojide</a>",
+   "hazir": "<a href=\"/dolunay-yeni-ay-ay-dongusu.html\">Lunar cycle guide</a><a href=\"/ay-burcu-nedir.html\">What is a Moon sign?</a><a href=\"/saturn-astrolojide.html\">Saturn in astrology</a>"
   },
   {
-   "id": 149,
+   "id": 148,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 150,
+   "id": 149,
    "tur": "html",
    "tr": "Tamamlayıcı raporlar",
    "hazir": "Complementary reports"
   },
   {
-   "id": 151,
+   "id": 150,
    "tur": "html",
    "tr": "Bu raporla birlikte iyi gider",
    "hazir": "Pairs well with this report"
   },
   {
-   "id": 152,
+   "id": 151,
    "tur": "html",
    "tr": "<b>Solar Return (Kişisel Yıl Haritası)</b><span>Doğum gününden doğum gününe kişisel yeni yılının haritası ve temaları.</span><em>14+ sayfa PDF · ₺200</em>",
    "hazir": "<b>Solar Return (Your Personal Year Chart)</b><span>The chart and themes of your personal new year, from one birthday to the next.</span><em>14+ page PDF · {{PRICE:solar_return}}</em>"
   },
   {
-   "id": 153,
+   "id": 152,
    "tur": "html",
    "tr": "<b>Karmik Harita</b><span>Ay Düğümleri, Satürn, Chiron ve 12. ev ile ruh görevin; karmik eşiklerin yaşlarıyla birlikte.</span><em>13+ sayfa PDF · ₺300</em>",
    "hazir": "<b>Karmic Chart</b><span>Your soul's task through the lunar nodes, Saturn, Chiron and the 12th house, with your karmic thresholds and the ages they fall at.</span><em>13+ page PDF · {{PRICE:karmik}}</em>"
   },
   {
-   "id": 154,
+   "id": 153,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 154,
+   "tur": "html",
+   "tr": "Tohum hangi evrede?",
+   "hazir": "What stage is your seed at?"
+  },
+  {
    "id": 155,
    "tur": "html",
-   "tr": "Tohum hangi evrede?"
+   "tr": "Doğduğun anın gökyüzü seninle birlikte büyüyor. Bugün hangi evrede olduğunu birlikte okuyalım.",
+   "hazir": "The sky of the moment you were born grows along with you. Let's read together which phase you're in today."
   },
   {
    "id": 156,
    "tur": "html",
-   "tr": "Doğduğun anın gökyüzü seninle birlikte büyüyor. Bugün hangi evrede olduğunu birlikte okuyalım."
+   "tr": "<b>₺300</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:progresyon}}</b> · one-time payment"
   },
   {
    "id": 157,
-   "tur": "html",
-   "tr": "<b>₺300</b> · tek seferlik ödeme"
-  },
-  {
-   "id": 158,
    "tur": "html",
    "tr": "✦ Raporumu Hazırlat",
    "hazir": "✦ Get My Report"
   },
   {
-   "id": 159,
+   "id": 158,
    "tur": "html",
    "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin",
    "hazir": "Delivered to your inbox when ready · a PDF that’s yours to keep"
   },
   {
-   "id": 160,
+   "id": 159,
    "tur": "html",
    "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  ",
    "hazir": "\n    Astro Yuvam reports are meant for self-awareness and guidance. They don't make definite predictions and are not a substitute for medical, psychological, legal or financial advice. Your decisions are always your own.\n  "
   },
   {
-   "id": 161,
+   "id": 160,
    "tur": "html",
    "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n",
    "hazir": "\n  © 2026 Astro Yuvam — All rights reserved.<br>\n  <a href=\"/hakkimizda.html\">About Us</a> · <a href=\"/fiyatlar.html\">Prices</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Free Tools</a><br>\n  <a href=\"gizlilik-kvkk.html\">Privacy Policy</a> ·\n  <a href=\"mesafeli-satis.html\">Distance Sales Agreement</a>\n"
   },
   {
-   "id": 162,
+   "id": 161,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 163,
+   "id": 162,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 164,
+   "id": 163,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 165,
+   "id": 164,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"
+  },
+  {
+   "id": 165,
+   "tur": "js",
+   "tr": "\"ornek-progresyon-raporu.pdf\"",
+   "baglam": "addEventListener(\"load\",function(){setTimeout(function(){try{fetch(\"ornek-progresyon-raporu.pdf\",{method:\"HEAD\"}).then(function(r){if(r.ok)document.getElementById(\"ornek-pdf\")."
   }
  ]
 }

@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,13 +35,15 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Oğlak Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu | Astro Yuvam"
+   "tr": "Oğlak Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu | Astro Yuvam",
+   "hazir": "Capricorn Traits: Woman, Man, Dates &amp; Compatibility | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Oğlak burcu özellikleri: karakteri, kadını ve erkeği, hangi ay/tarihleri, hangi element ve grup, sembolü, İngilizcesi (Capricorn), aşk ve kariyer, uyumlu ve zorlu burçları, yükselen Oğlak. Etkileşimli kişilik radarı, zodyak matrisi ve uyum gezgini ile dürüst, sembolik bir rehber.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Capricorn traits: dates (December 22 – January 19), earth element, symbol, the Capricorn woman and man, love, career, rising sign and compatibility."
   },
   {
    "id": 7,
@@ -48,6 +51,12 @@
    "tr": [
     "Oğlak Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu",
     "Oğlak burcunun karakteri, kadını ve erkeği, hangi ay/tarihleri, elementi ve niteliği, sembolü, İngilizcesi, aşk ve kariyer hayatı, uyumlu ve zorlu burçları, yükselen Oğlak ve sık sorulan sorular.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Capricorn Traits: Woman, Man, Dates & Compatibility",
+    "The Capricorn personality, the Capricorn woman and man, dates and season, element and modality, symbol, name origin, love and career, best and most challenging matches, Capricorn rising and frequently asked questions.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -72,6 +81,24 @@
     "Oğlak burcu erkeği hırslı, sorumlu ve güvenilirdir.",
     "Oğlak burcu hangi burçlarla zorlanır?",
     "Oğlak; Koç ve Terazi ve benzeri farklı ritimli burçlarla daha çok sabır ve anlayış gerektiren bir dinamik yaşayabilir. Ancak astrolojide uyumsuzluk bir kader değil, farklı ritimlerin karşılaşmasıdır."
+   ],
+   "hazir": [
+    "What are the Capricorn dates?",
+    "Capricorn covers people born between December 22 and January 19. It falls at the start of winter, belongs to the earth element and the cardinal modality, and is ruled by Saturn.",
+    "What element is Capricorn?",
+    "Capricorn is an earth sign. Earth stands for practicality, patience, reliability and productivity. The other earth signs are Taurus and Virgo.",
+    "Is Capricorn cardinal, fixed or mutable?",
+    "Capricorn is a cardinal sign. Cardinal signs open a season and carry the energy of starting things, setting them in motion and leading.",
+    "What does Capricorn mean?",
+    "Capricorn comes from the Latin for “goat-horned,” and its symbol is ♑. In Turkish the sign is called Oğlak, which means young goat.",
+    "Who is Capricorn most compatible with?",
+    "Capricorn tends to get along naturally with Taurus, Virgo, Pisces and Scorpio. Still, real compatibility depends on both people’s full birth charts, not just their Sun signs.",
+    "What is a Capricorn woman like?",
+    "The Capricorn woman is strong, determined and goal-oriented.",
+    "What is a Capricorn man like?",
+    "The Capricorn man is ambitious, responsible and reliable.",
+    "Which signs are least compatible with Capricorn?",
+    "With Aries, Libra and other signs that move at a different rhythm, Capricorn may face a dynamic that calls for more patience and understanding. In astrology, though, incompatibility isn’t fate; it’s two different rhythms meeting."
    ]
   },
   {
@@ -85,13 +112,15 @@
    "id": 10,
    "tur": "attr",
    "tr": "Oğlak Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Capricorn Traits: Woman, Man, Dates & Compatibility | Astro Yuvam"
   },
   {
    "id": 11,
    "tur": "attr",
    "tr": "Oğlak burcu özellikleri: karakteri, kadını ve erkeği, hangi ay/tarihleri, hangi element ve grup, sembolü, İngilizcesi (Capricorn), aşk ve kariyer, uyumlu ve zorlu burçları, yükselen Oğlak. Etkileşimli kişilik radarı, zodyak matrisi ve uyum gezgini ile dürüst, sembolik bir rehber.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Capricorn traits: dates (December 22 – January 19), earth element, symbol, the Capricorn woman and man, love, career, rising sign and compatibility."
   },
   {
    "id": 12,
@@ -146,929 +175,1035 @@
   {
    "id": 20,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 21,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 21,
+   "tur": "html",
+   "tr": "Oğlak Burcu",
+   "hazir": "Capricorn"
+  },
+  {
    "id": 22,
    "tur": "html",
-   "tr": "Oğlak Burcu"
+   "tr": "<b>Toprak</b> · <b>Öncü</b> · Yönetici: <b>Satürn</b> · 22 Aralık – 19 Ocak · <b>Capricorn</b>",
+   "hazir": "<b>Earth</b> · <b>Cardinal</b> · Ruler: <b>Saturn</b> · December 22 – January 19 · <b>The Sea-Goat</b>"
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "<b>Toprak</b> · <b>Öncü</b> · Yönetici: <b>Satürn</b> · 22 Aralık – 19 Ocak · <b>Capricorn</b>"
+   "tr": "<span>Disiplinli</span><span>Hırslı</span><span>Sorumlu</span><span>Kararlı</span>",
+   "hazir": "<span>Disciplined</span><span>Ambitious</span><span>Responsible</span><span>Determined</span>"
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "<span>Disiplinli</span><span>Hırslı</span><span>Sorumlu</span><span>Kararlı</span>"
+   "tr": "Oğlak, toprağın disiplinli ve hırslı gücüdür; Satürn tarafından yönetilir. Sorumluluğun, hedefin, sabrın ve zirveye tırmanışın burcudur.",
+   "hazir": "Capricorn is the disciplined, ambitious power of earth, ruled by Saturn. It is the sign of responsibility, goals, patience and the climb to the top."
   },
   {
    "id": 25,
-   "tur": "html",
-   "tr": "Oğlak, toprağın disiplinli ve hırslı gücüdür; Satürn tarafından yönetilir. Sorumluluğun, hedefin, sabrın ve zirveye tırmanışın burcudur."
-  },
-  {
-   "id": 26,
    "tur": "html",
    "tr": "<span class=\"bi-kicker\">✦ Burç İmzası</span><span class=\"bi-ipucu\">Çarktaki bir sembole dokun → o burcun künyesini ve element üçgenini gör</span>",
    "hazir": "<span class=\"bi-kicker\">✦ Sign Signature</span><span class=\"bi-ipucu\">Tap a symbol on the wheel → see that sign’s profile and its element triangle</span>"
   },
   {
-   "id": 27,
+   "id": 26,
    "tur": "attr",
    "tr": "Oğlak burcu ve Toprak element üçgeni",
-   "ad": "aria-label"
+   "ad": "aria-label",
+   "hazir": "Capricorn and the earth element triangle"
   },
   {
-   "id": 28,
+   "id": 27,
    "tur": "attr",
    "tr": "Koç",
    "ad": "aria-label",
    "hazir": "Aries"
   },
   {
-   "id": 29,
+   "id": 28,
    "tur": "attr",
    "tr": "Boğa",
    "ad": "aria-label",
    "hazir": "Taurus"
   },
   {
-   "id": 30,
+   "id": 29,
    "tur": "attr",
    "tr": "İkizler",
    "ad": "aria-label",
    "hazir": "Gemini"
   },
   {
-   "id": 31,
+   "id": 30,
    "tur": "attr",
    "tr": "Yengeç",
    "ad": "aria-label",
    "hazir": "Cancer"
   },
   {
-   "id": 32,
+   "id": 31,
    "tur": "attr",
    "tr": "Aslan",
    "ad": "aria-label",
    "hazir": "Leo"
   },
   {
-   "id": 33,
+   "id": 32,
    "tur": "attr",
    "tr": "Başak",
    "ad": "aria-label",
    "hazir": "Virgo"
   },
   {
-   "id": 34,
+   "id": 33,
    "tur": "attr",
    "tr": "Terazi",
    "ad": "aria-label",
    "hazir": "Libra"
   },
   {
-   "id": 35,
+   "id": 34,
    "tur": "attr",
    "tr": "Akrep",
    "ad": "aria-label",
    "hazir": "Scorpio"
   },
   {
-   "id": 36,
+   "id": 35,
    "tur": "attr",
    "tr": "Yay",
    "ad": "aria-label",
    "hazir": "Sagittarius"
   },
   {
-   "id": 37,
+   "id": 36,
    "tur": "attr",
    "tr": "Oğlak",
    "ad": "aria-label",
    "hazir": "Capricorn"
   },
   {
-   "id": 38,
+   "id": 37,
    "tur": "attr",
    "tr": "Kova",
    "ad": "aria-label",
    "hazir": "Aquarius"
   },
   {
-   "id": 39,
+   "id": 38,
    "tur": "attr",
    "tr": "Balık",
    "ad": "aria-label",
    "hazir": "Pisces"
   },
   {
+   "id": 39,
+   "tur": "html",
+   "tr": "Oğlak",
+   "hazir": "Capricorn"
+  },
+  {
    "id": 40,
    "tur": "html",
-   "tr": "Oğlak"
+   "tr": "Oğlak Burcu",
+   "hazir": "Capricorn"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Oğlak Burcu"
+   "tr": "22 Aralık – 19 Ocak",
+   "hazir": "December 22 – January 19"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "22 Aralık – 19 Ocak"
+   "tr": "<span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:#8fb98a\"></span>Toprak</span>",
+   "hazir": "<span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:#8fb98a\"></span>Earth</span>"
   },
   {
    "id": 43,
-   "tur": "html",
-   "tr": "<span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:#8fb98a\"></span>Toprak</span>"
-  },
-  {
-   "id": 44,
    "tur": "html",
    "tr": "<span class=\"bi-et\">Nitelik</span><span class=\"bi-vl\" id=\"bi-nit\">Öncü</span>",
    "hazir": "<span class=\"bi-et\">Modality</span><span class=\"bi-vl\" id=\"bi-nit\">Cardinal</span>"
   },
   {
+   "id": 44,
+   "tur": "html",
+   "tr": "<span class=\"bi-et\">Yönetici</span><span class=\"bi-vl\" id=\"bi-yon\">Satürn</span>",
+   "hazir": "<span class=\"bi-et\">Ruler</span><span class=\"bi-vl\" id=\"bi-yon\">Saturn</span>"
+  },
+  {
    "id": 45,
    "tur": "html",
-   "tr": "<span class=\"bi-et\">Yönetici</span><span class=\"bi-vl\" id=\"bi-yon\">Satürn</span>"
+   "tr": "<span class=\"bi-et\">Kutup</span><span class=\"bi-vl\" id=\"bi-kut\">Negatif · dişil</span>",
+   "hazir": "<span class=\"bi-et\">Polarity</span><span class=\"bi-vl\" id=\"bi-kut\">Negative · feminine</span>"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "<span class=\"bi-et\">Kutup</span><span class=\"bi-vl\" id=\"bi-kut\">Negatif · dişil</span>"
+   "tr": "Element kardeşleri (Toprak üçgeni)",
+   "hazir": "Element siblings (earth triangle)"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Element kardeşleri (Toprak üçgeni)"
+   "tr": "<a class=\"bi-cip\" href=\"/boga-burcu.html\"><b style=\"color:#8fb98a\">♉︎</b> Boğa</a><a class=\"bi-cip\" href=\"/basak-burcu.html\"><b style=\"color:#8fb98a\">♍︎</b> Başak</a>",
+   "hazir": "<a class=\"bi-cip\" href=\"/boga-burcu.html\"><b style=\"color:#8fb98a\">♉︎</b> Taurus</a><a class=\"bi-cip\" href=\"/basak-burcu.html\"><b style=\"color:#8fb98a\">♍︎</b> Virgo</a>"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "<a class=\"bi-cip\" href=\"/boga-burcu.html\"><b style=\"color:#8fb98a\">♉︎</b> Boğa</a><a class=\"bi-cip\" href=\"/basak-burcu.html\"><b style=\"color:#8fb98a\">♍︎</b> Başak</a>"
+   "tr": "Oğlak burcu sayfası →",
+   "hazir": "Capricorn sign page →"
   },
   {
    "id": 49,
-   "tur": "html",
-   "tr": "Oğlak burcu sayfası →"
-  },
-  {
-   "id": 50,
    "tur": "attr",
    "tr": "İçindekiler",
    "ad": "aria-label",
    "hazir": "Table of contents"
   },
   {
-   "id": 51,
+   "id": 50,
    "tur": "html",
    "tr": "İçindekiler",
    "hazir": "Contents"
   },
   {
+   "id": 51,
+   "tur": "html",
+   "tr": "<a href=\"#ozellikleri\">Oğlak Burcu Özellikleri</a>",
+   "hazir": "<a href=\"#ozellikleri\">Capricorn Traits</a>"
+  },
+  {
    "id": 52,
    "tur": "html",
-   "tr": "<a href=\"#ozellikleri\">Oğlak Burcu Özellikleri</a>"
+   "tr": "<a href=\"#hangi-ay\">Hangi Ay? Tarihleri</a>",
+   "hazir": "<a href=\"#hangi-ay\">Cancer Dates</a>"
   },
   {
    "id": 53,
-   "tur": "html",
-   "tr": "<a href=\"#hangi-ay\">Hangi Ay? Tarihleri</a>",
-   "hazir": "<a href=\"#hangi-ay\">Aries Dates</a>"
-  },
-  {
-   "id": 54,
    "tur": "html",
    "tr": "<a href=\"#element\">Hangi Element?</a>",
    "hazir": "<a href=\"#element\">Element</a>"
   },
   {
-   "id": 55,
+   "id": 54,
    "tur": "html",
    "tr": "<a href=\"#grup\">Hangi Grup? (Nitelik)</a>",
    "hazir": "<a href=\"#grup\">Modality</a>"
   },
   {
-   "id": 56,
+   "id": 55,
    "tur": "html",
    "tr": "<a href=\"#sembol\">Sembolü ve Anlamı</a>",
    "hazir": "<a href=\"#sembol\">Symbol and Meaning</a>"
   },
   {
-   "id": 57,
+   "id": 56,
    "tur": "html",
    "tr": "<a href=\"#ingilizce\">İngilizcesi</a>",
    "hazir": "<a href=\"#ingilizce\">Name and Origin</a>"
   },
   {
-   "id": 58,
+   "id": 57,
    "tur": "html",
    "tr": "<a href=\"#radar\">Kişilik Radarı</a>",
    "hazir": "<a href=\"#radar\">Personality Radar</a>"
   },
   {
-   "id": 59,
+   "id": 58,
    "tur": "html",
    "tr": "<a href=\"#matris\">Zodyak Matrisi</a>",
    "hazir": "<a href=\"#matris\">Zodiac Matrix</a>"
   },
   {
+   "id": 59,
+   "tur": "html",
+   "tr": "<a href=\"#kadin\">Oğlak Burcu Kadını</a>",
+   "hazir": "<a href=\"#kadin\">The Capricorn Woman</a>"
+  },
+  {
    "id": 60,
    "tur": "html",
-   "tr": "<a href=\"#kadin\">Oğlak Burcu Kadını</a>"
+   "tr": "<a href=\"#erkek\">Oğlak Burcu Erkeği</a>",
+   "hazir": "<a href=\"#erkek\">The Capricorn Man</a>"
   },
   {
    "id": 61,
-   "tur": "html",
-   "tr": "<a href=\"#erkek\">Oğlak Burcu Erkeği</a>"
-  },
-  {
-   "id": 62,
    "tur": "html",
    "tr": "<a href=\"#ask\">Aşk ve İlişkiler</a>",
    "hazir": "<a href=\"#ask\">Love and Relationships</a>"
   },
   {
-   "id": 63,
+   "id": 62,
    "tur": "html",
    "tr": "<a href=\"#kariyer\">Kariyer ve Para</a>",
    "hazir": "<a href=\"#kariyer\">Career and Money</a>"
   },
   {
-   "id": 64,
+   "id": 63,
    "tur": "html",
-   "tr": "<a href=\"#yukselen\">Yükselen Oğlak</a>"
+   "tr": "<a href=\"#yukselen\">Yükselen Oğlak</a>",
+   "hazir": "<a href=\"#yukselen\">Capricorn Rising</a>"
   },
   {
-   "id": 65,
+   "id": 64,
    "tur": "html",
    "tr": "<a href=\"#uyum\">Uyumlu &amp; Zorlu Burçlar</a>",
    "hazir": "<a href=\"#uyum\">Best &amp; Challenging Matches</a>"
   },
   {
-   "id": 66,
+   "id": 65,
    "tur": "html",
-   "tr": "<a href=\"#unluler\">Ünlü Oğlak Burçları</a>"
+   "tr": "<a href=\"#unluler\">Ünlü Oğlak Burçları</a>",
+   "hazir": "<a href=\"#unluler\">Famous Capricorns</a>"
   },
   {
-   "id": 67,
+   "id": 66,
    "tur": "html",
    "tr": "<a href=\"#gunluk\">Günlük &amp; Haftalık Yorum</a>",
    "hazir": "<a href=\"#gunluk\">Weekly &amp; Yearly Horoscope</a>"
   },
   {
-   "id": 68,
+   "id": 67,
    "tur": "html",
    "tr": "<a href=\"#sss\">Sık Sorulan Sorular</a>",
    "hazir": "<a href=\"#sss\">FAQ</a>"
   },
   {
+   "id": 68,
+   "tur": "html",
+   "tr": "Oğlak Burcu Özellikleri ve Karakteri",
+   "hazir": "Capricorn Traits and Personality"
+  },
+  {
    "id": 69,
    "tur": "html",
-   "tr": "Oğlak Burcu Özellikleri ve Karakteri"
+   "tr": "Oğlak enerjisi disiplinli, hırslı ve stratejiktir. Uzun vadeli düşünür; hedefine sabırla, adım adım ve vazgeçmeden tırmanır. Sorumluluk almaktan çekinmez, olgun ve gerçekçidir.",
+   "hazir": "Capricorn energy is disciplined, ambitious and strategic. It thinks long term and climbs toward its goal patiently, step by step, without giving up. It doesn’t shy away from responsibility; it’s mature and realistic."
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Oğlak enerjisi disiplinli, hırslı ve stratejiktir. Uzun vadeli düşünür; hedefine sabırla, adım adım ve vazgeçmeden tırmanır. Sorumluluk almaktan çekinmez, olgun ve gerçekçidir."
+   "tr": "Yönetici gezegeni Satürn, Oğlak&#x27;a disiplin, dayanıklılık ve zaman içinde ustalaşma gücü kazandırır. Kısa yolları değil, sağlam ve kalıcı başarıyı seçer; emekle gelen her şeye değer verir.",
+   "hazir": "Its ruling planet, Saturn, gives Capricorn discipline, endurance and the power to master things over time. It chooses solid, lasting success over shortcuts and values everything that comes through hard work."
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "Yönetici gezegeni Satürn, Oğlak&#x27;a disiplin, dayanıklılık ve zaman içinde ustalaşma gücü kazandırır. Kısa yolları değil, sağlam ve kalıcı başarıyı seçer; emekle gelen her şeye değer verir."
+   "tr": "En büyük gücü kararlılığı ve sorumluluk duygusudur; sözünü tutar, yükü taşır. Zorlandığı nokta ise fazla ciddiyet ve katılık — hep çalışmak, gevşemeyi ve duygularını göstermeyi zorlaştırabilir.",
+   "hazir": "Its greatest strengths are determination and a sense of responsibility: it keeps its word and carries the load. Where it struggles is being too serious and rigid. Always working can make it hard to relax and show its feelings."
   },
   {
    "id": 72,
-   "tur": "html",
-   "tr": "En büyük gücü kararlılığı ve sorumluluk duygusudur; sözünü tutar, yükü taşır. Zorlandığı nokta ise fazla ciddiyet ve katılık — hep çalışmak, gevşemeyi ve duygularını göstermeyi zorlaştırabilir."
-  },
-  {
-   "id": 73,
    "tur": "html",
    "tr": "Element",
    "hazir": "Element"
   },
   {
-   "id": 74,
+   "id": 73,
    "tur": "html",
-   "tr": "Toprak"
+   "tr": "Toprak",
+   "hazir": "Earth"
   },
   {
-   "id": 75,
+   "id": 74,
    "tur": "html",
    "tr": "Nitelik",
    "hazir": "Modality"
   },
   {
-   "id": 76,
+   "id": 75,
    "tur": "html",
    "tr": "Öncü",
    "hazir": "Cardinal"
   },
   {
-   "id": 77,
+   "id": 76,
    "tur": "html",
    "tr": "Yönetici",
    "hazir": "Ruler"
   },
   {
-   "id": 78,
+   "id": 77,
    "tur": "html",
-   "tr": "Satürn"
+   "tr": "Satürn",
+   "hazir": "Saturn"
   },
   {
-   "id": 79,
+   "id": 78,
    "tur": "html",
    "tr": "Tarihler",
    "hazir": "Dates"
   },
   {
-   "id": 80,
+   "id": 79,
    "tur": "html",
-   "tr": "22 Aralık – 19 Ocak"
+   "tr": "22 Aralık – 19 Ocak",
+   "hazir": "December 22 – January 19"
   },
   {
-   "id": 81,
+   "id": 80,
    "tur": "html",
    "tr": "Sembol",
    "hazir": "Symbol"
   },
   {
-   "id": 82,
+   "id": 81,
    "tur": "html",
-   "tr": "♑︎ Oğlak"
+   "tr": "♑︎ Oğlak",
+   "hazir": "♑︎ The Sea-Goat"
   },
   {
-   "id": 83,
+   "id": 82,
    "tur": "html",
    "tr": "İngilizce",
    "hazir": "Latin name"
   },
   {
+   "id": 83,
+   "tur": "html",
+   "tr": "Capricorn",
+   "hazir": "Capricorn"
+  },
+  {
    "id": 84,
    "tur": "html",
-   "tr": "Capricorn"
+   "tr": "Oğlak Burcu Hangi Ay? Tarihleri ve Mevsimi",
+   "hazir": "Capricorn Dates: When Is Capricorn Season?"
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "Oğlak Burcu Hangi Ay? Tarihleri ve Mevsimi"
+   "tr": "<b>Oğlak burcu 22 Aralık – 19 Ocak</b> tarihleri arasında doğanları kapsar ve <b>Kışın başlangıcı</b>na denk gelir.",
+   "hazir": "<b>Capricorn runs from December 22 to January 19</b> and falls at <b>the start of winter</b>."
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "<b>Oğlak burcu 22 Aralık – 19 Ocak</b> tarihleri arasında doğanları kapsar ve <b>Kışın başlangıcı</b>na denk gelir."
+   "tr": "Kışın başlangıcı döneminde doğan Oğlak, toprak elementinin ve öncü niteliğin enerjisini taşır. Bu mevsimsel zemin, burcun temel karakterini besleyen ilk katmandır.",
+   "hazir": "Born at the start of winter, Capricorn carries the energy of the earth element and the cardinal modality. This seasonal backdrop is the first layer that shapes the sign’s core character."
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "Kışın başlangıcı döneminde doğan Oğlak, toprak elementinin ve öncü niteliğin enerjisini taşır. Bu mevsimsel zemin, burcun temel karakterini besleyen ilk katmandır."
+   "tr": "Oğlak Burcu Hangi Element?",
+   "hazir": "What Element Is Capricorn?"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "Oğlak Burcu Hangi Element?"
+   "tr": "Oğlak bir <b>toprak burcudur</b>. Toprak elementi somutluk, sabır, güven ve üretkenlik enerjisini temsil eder. Diğer toprak burçları <a href=\"/boga-burcu.html\">Boğa</a> ve <a href=\"/basak-burcu.html\">Başak</a>'dır — bu üçü birlikte \"toprak üçgenini\" oluşturur.",
+   "hazir": "Capricorn is an <b>earth sign</b>. The earth element stands for practicality, patience, reliability and productivity. The other earth signs are <a href=\"/boga-burcu.html\">Taurus</a> and <a href=\"/basak-burcu.html\">Virgo</a>, and together the three form the “earth triangle.”"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "Oğlak bir <b>toprak burcudur</b>. Toprak elementi somutluk, sabır, güven ve üretkenlik enerjisini temsil eder. Diğer toprak burçları <a href=\"/boga-burcu.html\">Boğa</a> ve <a href=\"/basak-burcu.html\">Başak</a>'dır — bu üçü birlikte \"toprak üçgenini\" oluşturur."
+   "tr": "Toprak elementi Oğlak&#x27;a gerçekçilik, dayanıklılık ve somut başarı verir. Hayali değil, inşa edileni sever; sabırla, planla ve emekle kalıcı eserler ortaya koyar.",
+   "hazir": "Earth gives Capricorn realism, endurance and tangible success. It loves what gets built, not what gets dreamed, and it creates lasting work through patience, planning and effort."
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "Toprak elementi Oğlak&#x27;a gerçekçilik, dayanıklılık ve somut başarı verir. Hayali değil, inşa edileni sever; sabırla, planla ve emekle kalıcı eserler ortaya koyar."
+   "tr": "Oğlak Burcu Hangi Grup? (Nitelik)",
+   "hazir": "What Modality Is Capricorn? (Cardinal)"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "Oğlak Burcu Hangi Grup? (Nitelik)"
+   "tr": "Oğlak <b>öncü</b> gruptandır. Öncü burçlar bir mevsimi başlatır ve başlatma, harekete geçirme, liderlik enerjisi taşır. Diğer öncü burçları <a href=\"/koc-burcu.html\">Koç</a>, <a href=\"/yengec-burcu.html\">Yengeç</a>, <a href=\"/terazi-burcu.html\">Terazi</a>'dır.",
+   "hazir": "Capricorn is a <b>cardinal</b> sign. Cardinal signs open a season and carry the energy of starting things, setting them in motion and leading. The other cardinal signs are <a href=\"/koc-burcu.html\">Aries</a>, <a href=\"/yengec-burcu.html\">Cancer</a> and <a href=\"/terazi-burcu.html\">Libra</a>."
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Oğlak <b>öncü</b> gruptandır. Öncü burçlar bir mevsimi başlatır ve başlatma, harekete geçirme, liderlik enerjisi taşır. Diğer öncü burçları <a href=\"/koc-burcu.html\">Koç</a>, <a href=\"/yengec-burcu.html\">Yengeç</a>, <a href=\"/terazi-burcu.html\">Terazi</a>'dır."
+   "tr": "Oğlak öncü bir burç olduğu için hedef koyar, yapı kurar ve harekete geçirir; ama Koç&#x27;un aksine sabırla ve planla ilerler. Liderliği sessiz ama sağlamdır; disiplini onun süper gücüdür. Aşağıdaki <b>Zodyak Konum Matrisi</b>'nde Oğlak'ın element ve niteliğe göre nerede durduğunu görebilirsin.",
+   "hazir": "As a cardinal sign, Capricorn sets goals, builds structures and gets things moving, but unlike Aries it advances with patience and a plan. Its leadership is quiet but solid, and discipline is its superpower. In the <b>Zodiac Position Matrix</b> below, you can see where Capricorn sits by element and modality."
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "Oğlak öncü bir burç olduğu için hedef koyar, yapı kurar ve harekete geçirir; ama Koç&#x27;un aksine sabırla ve planla ilerler. Liderliği sessiz ama sağlamdır; disiplini onun süper gücüdür. Aşağıdaki <b>Zodyak Konum Matrisi</b>'nde Oğlak'ın element ve niteliğe göre nerede durduğunu görebilirsin."
+   "tr": "Oğlak Burcu Sembolü ve Anlamı",
+   "hazir": "Capricorn Symbol and Meaning"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "Oğlak Burcu Sembolü ve Anlamı"
+   "tr": "Oğlak burcunun sembolü, <b>deniz keçisini (balık kuyruklu dağ keçisi)</b> temsil eder. Hem zirveye tırmanan hırsı hem de derin, duygusal kökleri simgeler.",
+   "hazir": "The Capricorn symbol represents <b>the sea-goat (a mountain goat with a fish’s tail)</b>. It stands both for the ambition that climbs to the summit and for deep emotional roots."
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "Oğlak burcunun sembolü, <b>deniz keçisini (balık kuyruklu dağ keçisi)</b> temsil eder. Hem zirveye tırmanan hırsı hem de derin, duygusal kökleri simgeler."
+   "tr": "Oğlak Burcu İngilizce (Capricorn)",
+   "hazir": "What Does Capricorn Mean? Name and Origin"
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "Oğlak Burcu İngilizce (Capricorn)"
+   "tr": "<b>Capricorn</b><span>— \"oğlak/dağ keçisi\" anlamına gelir · sembolü ♑ · telaffuz: \"Keprikorn\"</span>",
+   "hazir": "<b>Capricorn</b><span>— from Latin for “goat-horned” · symbol ♑ · pronounced “KAP-rih-korn”</span>"
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "<b>Capricorn</b><span>— \"oğlak/dağ keçisi\" anlamına gelir · sembolü ♑ · telaffuz: \"Keprikorn\"</span>"
+   "tr": "Oğlak burcu İngilizce <b>Capricorn</b> olarak yazılır. Uluslararası astroloji kaynaklarında burcu bu adla arayabilirsin.",
+   "hazir": "The name <b>Capricorn</b> comes from the Latin Capricornus, meaning “goat-horned.” In Turkish, the sign is called Oğlak, which means young goat."
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "Oğlak burcu İngilizce <b>Capricorn</b> olarak yazılır. Uluslararası astroloji kaynaklarında burcu bu adla arayabilirsin."
+   "tr": "Oğlak Burcu Kişilik Radarı",
+   "hazir": "Capricorn Personality Radar"
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "Oğlak Burcu Kişilik Radarı"
+   "tr": "Oğlak'ın baskın enerjilerini altı eksende görselleştirdik. Bu değerler kesin bir ölçüm değil; burcun arketip eğilimlerini gösteren sembolik bir haritadır.",
+   "hazir": "We’ve mapped the dominant energies of Capricorn across six axes. These values aren’t a precise measurement; they’re a symbolic map of the sign’s archetypal tendencies."
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "Oğlak'ın baskın enerjilerini altı eksende görselleştirdik. Bu değerler kesin bir ölçüm değil; burcun arketip eğilimlerini gösteren sembolik bir haritadır."
+   "tr": "Zodyak Konum Matrisi — Oğlak Nerede?",
+   "hazir": "Zodiac Position Matrix — Where Does Capricorn Sit?"
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "Zodyak Konum Matrisi — Oğlak Nerede?"
+   "tr": "Her burç bir element ve bir niteliğin kesişiminde tek bir kareye oturur. Aşağıdaki matriste herhangi bir kareye dokunarak o burcun sayfasına gidebilirsin.",
+   "hazir": "Every sign occupies a single square where one element meets one modality. Tap any square in the matrix below to go to that sign’s page."
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "Her burç bir element ve bir niteliğin kesişiminde tek bir kareye oturur. Aşağıdaki matriste herhangi bir kareye dokunarak o burcun sayfasına gidebilirsin."
+   "tr": "Oğlak Burcu Kadını",
+   "hazir": "The Capricorn Woman"
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Oğlak Burcu Kadını"
+   "tr": "Oğlak burcu kadını güçlü, kararlı ve hedef odaklıdır. Zarif bir ciddiyeti ve olgunluğu vardır; ne istediğini bilir, sabırla üzerine gider ve saygı uyandırır.",
+   "hazir": "The Capricorn woman is strong, determined and goal-oriented. She has an elegant seriousness and maturity; she knows what she wants, pursues it patiently and commands respect."
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "Oğlak burcu kadını güçlü, kararlı ve hedef odaklıdır. Zarif bir ciddiyeti ve olgunluğu vardır; ne istediğini bilir, sabırla üzerine gider ve saygı uyandırır."
+   "tr": "İlişkilerde sadık, güvenilir ve kalıcılık arayışındadır; oyunlardan hoşlanmaz, gerçek ve sağlam bir bağ ister. Güven kurulduğunda sıcak ve son derece bağlı bir partnere dönüşür.",
+   "hazir": "In relationships she is loyal, reliable and looking for something lasting. She has no time for games; she wants a real, solid bond. Once trust is built, she becomes a warm and deeply devoted partner."
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "İlişkilerde sadık, güvenilir ve kalıcılık arayışındadır; oyunlardan hoşlanmaz, gerçek ve sağlam bir bağ ister. Güven kurulduğunda sıcak ve son derece bağlı bir partnere dönüşür."
+   "tr": "Oğlak Burcu Erkeği",
+   "hazir": "The Capricorn Man"
   },
   {
    "id": 106,
    "tur": "html",
-   "tr": "Oğlak Burcu Erkeği"
+   "tr": "Oğlak burcu erkeği hırslı, sorumlu ve güvenilirdir. Kariyerine ve hedeflerine odaklıdır; sözünün eri olmayı, ailesini korumayı ve sağlam bir gelecek kurmayı önemser.",
+   "hazir": "The Capricorn man is ambitious, responsible and reliable. He is focused on his career and goals, and he cares about keeping his word, protecting his family and building a secure future."
   },
   {
    "id": 107,
    "tur": "html",
-   "tr": "Oğlak burcu erkeği hırslı, sorumlu ve güvenilirdir. Kariyerine ve hedeflerine odaklıdır; sözünün eri olmayı, ailesini korumayı ve sağlam bir gelecek kurmayı önemser."
+   "tr": "Aşkta temkinli ama ciddidir; kalbini yavaş açar ama açtığında kalıcı bağlanır. Sevgisini büyük sözlerle değil, istikrar, güven ve somut destekle gösterir; olgunlaştıkça daha da sıcaklaşır.",
+   "hazir": "In love he is cautious but serious; he opens his heart slowly, but when he does, he commits for good. He shows his love through stability, trust and tangible support rather than grand words, and he grows warmer as he matures."
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "Aşkta temkinli ama ciddidir; kalbini yavaş açar ama açtığında kalıcı bağlanır. Sevgisini büyük sözlerle değil, istikrar, güven ve somut destekle gösterir; olgunlaştıkça daha da sıcaklaşır."
+   "tr": "Aşk ve İlişkilerde Oğlak",
+   "hazir": "Capricorn in Love and Relationships"
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Aşk ve İlişkilerde Oğlak"
+   "tr": "Aşkta Oğlak ciddi, sadık ve kalıcılık odaklıdır. Yüzeysel ilişkilerden çok gerçek, sağlam ve güvenli bir bağ arar. Sevgisini istikrar, sorumluluk ve somut destekle gösterir.",
+   "hazir": "In love, Capricorn is serious, loyal and focused on the long term. Rather than shallow relationships, it looks for a real, solid and secure bond. It shows love through stability, responsibility and tangible support."
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "Aşkta Oğlak ciddi, sadık ve kalıcılık odaklıdır. Yüzeysel ilişkilerden çok gerçek, sağlam ve güvenli bir bağ arar. Sevgisini istikrar, sorumluluk ve somut destekle gösterir."
+   "tr": "Fazla ciddiyeti ve duygularını göstermekte zorlanması zaman zaman mesafe yaratabilir. Ona sabırla güven veren bir partnerle zamanla en sıcak, en sadık ve en koruyucu halini gösterir.",
+   "hazir": "Its seriousness and difficulty showing feelings can sometimes create distance. With a partner who patiently builds trust, Capricorn over time shows its warmest, most loyal and most protective side."
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "Fazla ciddiyeti ve duygularını göstermekte zorlanması zaman zaman mesafe yaratabilir. Ona sabırla güven veren bir partnerle zamanla en sıcak, en sadık ve en koruyucu halini gösterir."
+   "tr": "Kariyer ve Para Hayatında Oğlak",
+   "hazir": "Capricorn Career and Money"
   },
   {
    "id": 112,
    "tur": "html",
-   "tr": "Kariyer ve Para Hayatında Oğlak"
+   "tr": "Oğlak; disiplin, strateji ve uzun vadeli hedef gerektiren alanlarda parlar. Yöneticilik, finans, hukuk, mühendislik, girişimcilik ve devlet işleri doğal alanlarıdır. Zirveye sabırla tırmanır.",
+   "hazir": "Capricorn shines in fields that call for discipline, strategy and long-term goals. Management, finance, law, engineering, entrepreneurship and public service are its natural territory. It climbs to the top patiently."
   },
   {
    "id": 113,
    "tur": "html",
-   "tr": "Oğlak; disiplin, strateji ve uzun vadeli hedef gerektiren alanlarda parlar. Yöneticilik, finans, hukuk, mühendislik, girişimcilik ve devlet işleri doğal alanlarıdır. Zirveye sabırla tırmanır."
+   "tr": "Plansız, disiplinsiz ve ciddiyetsiz ortamlarda zorlanabilir. En iyi, sorumluluk alabildiği, emeğinin karşılığını gördüğü ve uzun vadeli ilerleyebildiği işlerde performans gösterir.",
+   "hazir": "It can struggle in unplanned, undisciplined or unserious settings. Capricorn performs best in work where it can take responsibility, see its effort rewarded and progress over the long term."
   },
   {
    "id": 114,
-   "tur": "html",
-   "tr": "Plansız, disiplinsiz ve ciddiyetsiz ortamlarda zorlanabilir. En iyi, sorumluluk alabildiği, emeğinin karşılığını gördüğü ve uzun vadeli ilerleyebildiği işlerde performans gösterir."
-  },
-  {
-   "id": 115,
    "tur": "html",
    "tr": "Işık Yanı",
    "hazir": "Light Side"
   },
   {
-   "id": 116,
+   "id": 115,
    "tur": "html",
-   "tr": "Disiplin, kararlılık, sorumluluk, sabır, güvenilirlik, strateji, olgunluk"
+   "tr": "Disiplin, kararlılık, sorumluluk, sabır, güvenilirlik, strateji, olgunluk",
+   "hazir": "Discipline, determination, responsibility, patience, reliability, strategy, maturity"
   },
   {
-   "id": 117,
+   "id": 116,
    "tur": "html",
    "tr": "Gölge Yanı",
    "hazir": "Shadow Side"
   },
   {
+   "id": 117,
+   "tur": "html",
+   "tr": "Aşırı ciddiyet, katılık, işkoliklik, duyguları bastırma, karamsarlığa kayma",
+   "hazir": "Too much seriousness, rigidity, workaholism, bottling up feelings, a slide into pessimism"
+  },
+  {
    "id": 118,
    "tur": "html",
-   "tr": "Aşırı ciddiyet, katılık, işkoliklik, duyguları bastırma, karamsarlığa kayma"
+   "tr": "Yükselen Oğlak",
+   "hazir": "Capricorn Rising"
   },
   {
    "id": 119,
    "tur": "html",
-   "tr": "Yükselen Oğlak"
+   "tr": "Yükselen Oğlak olan kişiler ciddi, olgun ve güven veren bir ilk izlenim bırakır. Sakin bir otoriteleri vardır; abartısız ama saygı uyandıran bir duruş sergilerler.",
+   "hazir": "People with Capricorn rising make a serious, mature and reassuring first impression. They have a calm authority and come across as understated but respected."
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "Yükselen Oğlak olan kişiler ciddi, olgun ve güven veren bir ilk izlenim bırakır. Sakin bir otoriteleri vardır; abartısız ama saygı uyandıran bir duruş sergilerler."
+   "tr": "Genellikle ağırbaşlı, kararlı ve sorumlu görünürler. Hayata gerçekçi, disiplinli ve hedef odaklı bir tavırla yaklaşırlar.",
+   "hazir": "They usually seem composed, determined and responsible, and they approach life with a realistic, disciplined, goal-oriented attitude."
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "Genellikle ağırbaşlı, kararlı ve sorumlu görünürler. Hayata gerçekçi, disiplinli ve hedef odaklı bir tavırla yaklaşırlar."
+   "tr": "Not: Yükselen burç yalnızca doğum tarihinden hesaplanamaz; doğduğun saat ve yer de gerekir. Yükselenin hakkında daha fazlası için <a href=\"/yukselen-burc-nedir.html\">Yükselen Burç Nedir?</a> yazımıza göz atabilir, ücretsiz <a href=\"/dogum-haritasi-hesaplama.html\">doğum haritanı</a> çıkarabilirsin.",
+   "hazir": "Note: Your rising sign can’t be calculated from your birth date alone; you also need your time and place of birth. To learn more, read our <a href=\"/yukselen-burc-nedir.html\">What Is a Rising Sign?</a> guide, or calculate your free <a href=\"/dogum-haritasi-hesaplama.html\">birth chart</a>."
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "Not: Yükselen burç yalnızca doğum tarihinden hesaplanamaz; doğduğun saat ve yer de gerekir. Yükselenin hakkında daha fazlası için <a href=\"/yukselen-burc-nedir.html\">Yükselen Burç Nedir?</a> yazımıza göz atabilir, ücretsiz <a href=\"/dogum-haritasi-hesaplama.html\">doğum haritanı</a> çıkarabilirsin."
+   "tr": "Oğlak ile Uyumlu ve Zorlu Burçlar",
+   "hazir": "Capricorn Compatibility: Best and Most Challenging Matches"
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "Oğlak ile Uyumlu ve Zorlu Burçlar"
+   "tr": "Astrolojide uyum, yalnızca güneş burcuna bakılarak kesin belirlenmez; iki kişinin tüm doğum haritası önemlidir. Yine de güneş burçları sembolik bir çerçeve sunar. Aşağıdaki <b>Uyum Gezgini</b> ile herhangi bir burca dokunup Oğlak ile uyumunu keşfedebilirsin.",
+   "hazir": "In astrology, compatibility can’t be settled by looking at Sun signs alone; both people’s full birth charts matter. Still, Sun signs offer a symbolic frame. With the <b>Compatibility Explorer</b> below, tap any sign to explore its compatibility with Capricorn."
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "Astrolojide uyum, yalnızca güneş burcuna bakılarak kesin belirlenmez; iki kişinin tüm doğum haritası önemlidir. Yine de güneş burçları sembolik bir çerçeve sunar. Aşağıdaki <b>Uyum Gezgini</b> ile herhangi bir burca dokunup Oğlak ile uyumunu keşfedebilirsin."
+   "tr": "Oğlak ile Doğal Akan Burçlar",
+   "hazir": "Natural Matches for Capricorn"
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "Oğlak ile Doğal Akan Burçlar"
+   "tr": "<span class=\"g\">♉︎</span><a href=\"/boga-burcu.html\">Boğa</a>",
+   "hazir": "<span class=\"g\">♉︎</span><a href=\"/boga-burcu.html\">Taurus</a>"
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "<span class=\"g\">♉︎</span><a href=\"/boga-burcu.html\">Boğa</a>"
+   "tr": "İkisi de toprak burcu — Oğlak ve Boğa aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır.",
+   "hazir": "Both are earth signs, so Capricorn and Taurus speak the same language. The pairing leans toward a natural flow, a shared rhythm and a warm, easy harmony."
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "İkisi de toprak burcu — Oğlak ve Boğa aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır."
+   "tr": "<span class=\"g\">♍︎</span><a href=\"/basak-burcu.html\">Başak</a>",
+   "hazir": "<span class=\"g\">♍︎</span><a href=\"/basak-burcu.html\">Virgo</a>"
   },
   {
    "id": 128,
    "tur": "html",
-   "tr": "<span class=\"g\">♍︎</span><a href=\"/basak-burcu.html\">Başak</a>"
+   "tr": "İkisi de toprak burcu — Oğlak ve Başak aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır.",
+   "hazir": "Both are earth signs, so Capricorn and Virgo speak the same language. The pairing leans toward a natural flow, a shared rhythm and a warm, easy harmony."
   },
   {
    "id": 129,
    "tur": "html",
-   "tr": "İkisi de toprak burcu — Oğlak ve Başak aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır."
+   "tr": "<span class=\"g\">♓︎</span><a href=\"/balik-burcu.html\">Balık</a>",
+   "hazir": "<span class=\"g\">♓︎</span><a href=\"/balik-burcu.html\">Pisces</a>"
   },
   {
    "id": 130,
    "tur": "html",
-   "tr": "<span class=\"g\">♓︎</span><a href=\"/balik-burcu.html\">Balık</a>"
+   "tr": "Toprak ve Su birbirini körükler; Oğlak ile Balık arasında kolay iletişim ve destekleyici, canlı bir çekim doğar.",
+   "hazir": "Earth and water feed each other: between Capricorn and Pisces there’s easy communication and a lively, supportive attraction."
   },
   {
    "id": 131,
    "tur": "html",
-   "tr": "Toprak ve Su birbirini körükler; Oğlak ile Balık arasında kolay iletişim ve destekleyici, canlı bir çekim doğar."
+   "tr": "<span class=\"g\">♏︎</span><a href=\"/akrep-burcu.html\">Akrep</a>",
+   "hazir": "<span class=\"g\">♏︎</span><a href=\"/akrep-burcu.html\">Scorpio</a>"
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "<span class=\"g\">♏︎</span><a href=\"/akrep-burcu.html\">Akrep</a>"
+   "tr": "Toprak ve Su birbirini körükler; Oğlak ile Akrep arasında kolay iletişim ve destekleyici, canlı bir çekim doğar.",
+   "hazir": "Earth and water feed each other: between Capricorn and Scorpio there’s easy communication and a lively, supportive attraction."
   },
   {
    "id": 133,
    "tur": "html",
-   "tr": "Toprak ve Su birbirini körükler; Oğlak ile Akrep arasında kolay iletişim ve destekleyici, canlı bir çekim doğar."
+   "tr": "<span class=\"g\">♋︎</span><a href=\"/yengec-burcu.html\">Yengeç</a>",
+   "hazir": "<span class=\"g\">♋︎</span><a href=\"/yengec-burcu.html\">Cancer</a>"
   },
   {
    "id": 134,
    "tur": "html",
-   "tr": "<span class=\"g\">♋︎</span><a href=\"/yengec-burcu.html\">Yengeç</a>"
+   "tr": "Zodyağın karşıt uçları: Oğlak ile Yengeç birbirini hem güçlü biçimde çeker hem dengeler; farklarını kabul ederlerse birbirini tamamlar.",
+   "hazir": "Opposite ends of the zodiac: Capricorn and Cancer pull strongly toward each other and balance each other too. If they accept their differences, they complete each other."
   },
   {
    "id": 135,
    "tur": "html",
-   "tr": "Zodyağın karşıt uçları: Oğlak ile Yengeç birbirini hem güçlü biçimde çeker hem dengeler; farklarını kabul ederlerse birbirini tamamlar."
+   "tr": "Oğlak'ın Sabır İsteyeceği Burçlar",
+   "hazir": "Signs That Test Capricorn’s Patience"
   },
   {
    "id": 136,
-   "tur": "html",
-   "tr": "Oğlak'ın Sabır İsteyeceği Burçlar"
-  },
-  {
-   "id": 137,
    "tur": "html",
    "tr": "Zorlu eşleşmeler çoğu zaman en çok büyüme getiren ilişkilerdir; emek ve anlayışla, gerilim bir öğretmene dönüşebilir.",
    "hazir": "Challenging matches are often the relationships that bring the most growth. With effort and understanding, tension can become a teacher."
   },
   {
+   "id": 137,
+   "tur": "html",
+   "tr": "<span class=\"g\">♈︎</span><a href=\"/koc-burcu.html\">Koç</a>",
+   "hazir": "<span class=\"g\">♈︎</span><a href=\"/koc-burcu.html\">Aries</a>"
+  },
+  {
    "id": 138,
    "tur": "html",
-   "tr": "<span class=\"g\">♈︎</span><a href=\"/koc-burcu.html\">Koç</a>"
+   "tr": "Oğlak ve Koç farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir.",
+   "hazir": "Capricorn and Aries move at different rhythms. It’s a spark-filled bond that helps both grow, and it gets stronger with patience and mutual understanding."
   },
   {
    "id": 139,
    "tur": "html",
-   "tr": "Oğlak ve Koç farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir."
+   "tr": "<span class=\"g\">♎︎</span><a href=\"/terazi-burcu.html\">Terazi</a>",
+   "hazir": "<span class=\"g\">♎︎</span><a href=\"/terazi-burcu.html\">Libra</a>"
   },
   {
    "id": 140,
    "tur": "html",
-   "tr": "<span class=\"g\">♎︎</span><a href=\"/terazi-burcu.html\">Terazi</a>"
+   "tr": "Oğlak ve Terazi farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir.",
+   "hazir": "Capricorn and Libra move at different rhythms. It’s a spark-filled bond that helps both grow, and it gets stronger with patience and mutual understanding."
   },
   {
    "id": 141,
    "tur": "html",
-   "tr": "Oğlak ve Terazi farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir."
+   "tr": "<span class=\"g\">♊︎</span><a href=\"/ikizler-burcu.html\">İkizler</a>",
+   "hazir": "<span class=\"g\">♊︎</span><a href=\"/ikizler-burcu.html\">Gemini</a>"
   },
   {
    "id": 142,
    "tur": "html",
-   "tr": "<span class=\"g\">♊︎</span><a href=\"/ikizler-burcu.html\">İkizler</a>"
+   "tr": "Oğlak ile İkizler farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler.",
+   "hazir": "Capricorn and Gemini speak different languages. Getting in sync takes some fine-tuning, but they can teach each other a lot."
   },
   {
    "id": 143,
    "tur": "html",
-   "tr": "Oğlak ile İkizler farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler."
+   "tr": "<span class=\"g\">♌︎</span><a href=\"/aslan-burcu.html\">Aslan</a>",
+   "hazir": "<span class=\"g\">♌︎</span><a href=\"/aslan-burcu.html\">Leo</a>"
   },
   {
    "id": 144,
    "tur": "html",
-   "tr": "<span class=\"g\">♌︎</span><a href=\"/aslan-burcu.html\">Aslan</a>"
+   "tr": "Oğlak ile Aslan farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler.",
+   "hazir": "Capricorn and Leo speak different languages. Getting in sync takes some fine-tuning, but they can teach each other a lot."
   },
   {
    "id": 145,
    "tur": "html",
-   "tr": "Oğlak ile Aslan farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler."
+   "tr": "<span class=\"g\">♒︎</span><a href=\"/kova-burcu.html\">Kova</a>",
+   "hazir": "<span class=\"g\">♒︎</span><a href=\"/kova-burcu.html\">Aquarius</a>"
   },
   {
    "id": 146,
    "tur": "html",
-   "tr": "<span class=\"g\">♒︎</span><a href=\"/kova-burcu.html\">Kova</a>"
+   "tr": "Komşu burçlar Oğlak ve Kova: tanıdık ama farklı enerjiler; küçük ayarlarla yumuşayan, öğretici bir bağ.",
+   "hazir": "Neighboring signs Capricorn and Aquarius: familiar yet different energies. It’s a bond that softens with small adjustments and teaches them both something."
   },
   {
    "id": 147,
-   "tur": "html",
-   "tr": "Komşu burçlar Oğlak ve Kova: tanıdık ama farklı enerjiler; küçük ayarlarla yumuşayan, öğretici bir bağ."
-  },
-  {
-   "id": 148,
    "tur": "html",
    "tr": "İkinizin uyumunu merak mı ediyorsun?",
    "hazir": "Curious how compatible you two are?"
   },
   {
-   "id": 149,
+   "id": 148,
    "tur": "html",
    "tr": "İki isim ve iki doğum tarihiyle sembolik uyum yorumunu hemen keşfet — ya da tüm haritayı kapsayan detaylı sinastri raporunu al.",
    "hazir": "Get a symbolic compatibility reading right away with two names and two birth dates, or order a detailed synastry report that covers both full charts."
   },
   {
-   "id": 150,
+   "id": 149,
    "tur": "html",
    "tr": "Ücretsiz Uyum Testi'ni dene →",
    "hazir": "Try the free Compatibility Test →"
   },
   {
-   "id": 151,
+   "id": 150,
    "tur": "html",
    "tr": "Detaylı Sinastri (İlişki) Raporu →",
    "hazir": "Detailed Synastry Report →"
   },
   {
+   "id": 151,
+   "tur": "html",
+   "tr": "Ünlü Oğlak Burçları",
+   "hazir": "Famous Capricorns"
+  },
+  {
    "id": 152,
    "tur": "html",
-   "tr": "Ünlü Oğlak Burçları"
+   "tr": "Oğlak burcunun karakterini taşıyan tanınmış isimlerden bazıları:",
+   "hazir": "Some well-known people who carry the Capricorn character:"
   },
   {
    "id": 153,
    "tur": "html",
-   "tr": "Oğlak burcunun karakterini taşıyan tanınmış isimlerden bazıları:"
+   "tr": "<span><b>Barış Manço</b> · 2 Ocak</span><span><b>Burak Özçivit</b> · 24 Aralık</span><span><b>Fazıl Say</b> · 14 Ocak</span><span><b>Muhammad Ali</b> · 17 Ocak</span><span><b>Michelle Obama</b> · 17 Ocak</span><span><b>Denzel Washington</b> · 28 Aralık</span>",
+   "hazir": "<span><b>Elvis Presley</b> · January 8</span><span><b>Martin Luther King Jr.</b> · January 15</span><span><b>David Bowie</b> · January 8</span><span><b>Muhammad Ali</b> · January 17</span><span><b>Michelle Obama</b> · January 17</span><span><b>Denzel Washington</b> · December 28</span>"
   },
   {
    "id": 154,
    "tur": "html",
-   "tr": "<span><b>Barış Manço</b> · 2 Ocak</span><span><b>Burak Özçivit</b> · 24 Aralık</span><span><b>Fazıl Say</b> · 14 Ocak</span><span><b>Muhammad Ali</b> · 17 Ocak</span><span><b>Michelle Obama</b> · 17 Ocak</span><span><b>Denzel Washington</b> · 28 Aralık</span>"
+   "tr": "Oğlak Burcu Günlük ve Haftalık Yorum",
+   "hazir": "Capricorn Weekly and Yearly Horoscope"
   },
   {
    "id": 155,
    "tur": "html",
-   "tr": "Oğlak Burcu Günlük ve Haftalık Yorum"
+   "tr": "Oğlak'ın genel karakteri kalıcıdır; ama gökyüzü her gün değişir. Bu haftanın ve önümüzdeki yılın enerjisini gerçek gökyüzüne dayalı okumak istersen:",
+   "hazir": "The core Capricorn character stays the same, but the sky changes every day. If you want a reading of this week’s energy and the year ahead, based on the real sky:"
   },
   {
    "id": 156,
    "tur": "html",
-   "tr": "Oğlak'ın genel karakteri kalıcıdır; ama gökyüzü her gün değişir. Bu haftanın ve önümüzdeki yılın enerjisini gerçek gökyüzüne dayalı okumak istersen:"
+   "tr": "<a href=\"/haftalik-burc-yorumlari/oglak.html\"><b>Oğlak Haftalık Yorum →</b><small>Oğlak için bu haftanın enerjisi</small></a><a href=\"/2027-burc-yorumlari.html\"><b>2027 Burç Yorumları →</b><small>12 burç için yıl boyu rehber</small></a>",
+   "hazir": "<a href=\"/haftalik-burc-yorumlari/oglak.html\"><b>Capricorn Weekly Horoscope →</b><small>This week’s energy for Capricorn</small></a><a href=\"/2027-burc-yorumlari.html\"><b>2027 Horoscopes →</b><small>A year-long guide for all 12 signs</small></a>"
   },
   {
    "id": 157,
    "tur": "html",
-   "tr": "<a href=\"/haftalik-burc-yorumlari/oglak.html\"><b>Oğlak Haftalık Yorum →</b><small>Oğlak için bu haftanın enerjisi</small></a><a href=\"/2027-burc-yorumlari.html\"><b>2027 Burç Yorumları →</b><small>12 burç için yıl boyu rehber</small></a>"
+   "tr": "Oğlak Burcu Hakkında Sık Sorulan Sorular",
+   "hazir": "Frequently Asked Questions About Capricorn"
   },
   {
    "id": 158,
    "tur": "html",
-   "tr": "Oğlak Burcu Hakkında Sık Sorulan Sorular"
+   "tr": "Oğlak burcu hangi tarihler arasıdır?",
+   "hazir": "What are the Capricorn dates?"
   },
   {
    "id": 159,
    "tur": "html",
-   "tr": "Oğlak burcu hangi tarihler arasıdır?"
+   "tr": "Oğlak burcu 22 Aralık – 19 Ocak tarihleri arasında doğanları kapsar. Kışın başlangıcı&#x27;na denk gelir; toprak elementine ve öncü niteliğe bağlıdır, yöneticisi Satürn.",
+   "hazir": "Capricorn covers people born between December 22 and January 19. It falls at the start of winter, belongs to the earth element and the cardinal modality, and is ruled by Saturn."
   },
   {
    "id": 160,
    "tur": "html",
-   "tr": "Oğlak burcu 22 Aralık – 19 Ocak tarihleri arasında doğanları kapsar. Kışın başlangıcı&#x27;na denk gelir; toprak elementine ve öncü niteliğe bağlıdır, yöneticisi Satürn."
+   "tr": "Oğlak burcu hangi element?",
+   "hazir": "What element is Capricorn?"
   },
   {
    "id": 161,
    "tur": "html",
-   "tr": "Oğlak burcu hangi element?"
+   "tr": "Oğlak bir toprak burcudur. Toprak elementi somutluk, sabır, güven ve üretkenlik enerjisini temsil eder. Diğer toprak burçları Boğa ve Başak&#x27;dır.",
+   "hazir": "Capricorn is an earth sign. Earth stands for practicality, patience, reliability and productivity. The other earth signs are Taurus and Virgo."
   },
   {
    "id": 162,
    "tur": "html",
-   "tr": "Oğlak bir toprak burcudur. Toprak elementi somutluk, sabır, güven ve üretkenlik enerjisini temsil eder. Diğer toprak burçları Boğa ve Başak&#x27;dır."
+   "tr": "Oğlak burcu hangi grup? (nitelik)",
+   "hazir": "Is Capricorn cardinal, fixed or mutable?"
   },
   {
    "id": 163,
    "tur": "html",
-   "tr": "Oğlak burcu hangi grup? (nitelik)"
+   "tr": "Oğlak öncü (kardinal/sabit/değişken) gruptandır. Öncü burçlar bir mevsimi başlatır ve başlatma, harekete geçirme, liderlik enerjisi taşır.",
+   "hazir": "Capricorn is a cardinal sign. Cardinal signs open a season and carry the energy of starting things, setting them in motion and leading."
   },
   {
    "id": 164,
    "tur": "html",
-   "tr": "Oğlak öncü (kardinal/sabit/değişken) gruptandır. Öncü burçlar bir mevsimi başlatır ve başlatma, harekete geçirme, liderlik enerjisi taşır."
+   "tr": "Oğlak burcu İngilizce nasıl yazılır?",
+   "hazir": "What does Capricorn mean?"
   },
   {
    "id": 165,
    "tur": "html",
-   "tr": "Oğlak burcu İngilizce nasıl yazılır?"
+   "tr": "Oğlak burcu İngilizce &quot;Capricorn&quot; olarak yazılır; sembolü ♑&#x27;dir.",
+   "hazir": "Capricorn comes from the Latin for “goat-horned,” and its symbol is ♑. In Turkish the sign is called Oğlak, which means young goat."
   },
   {
    "id": 166,
    "tur": "html",
-   "tr": "Oğlak burcu İngilizce &quot;Capricorn&quot; olarak yazılır; sembolü ♑&#x27;dir."
+   "tr": "Oğlak burcu hangi burçla anlaşır?",
+   "hazir": "Who is Capricorn most compatible with?"
   },
   {
    "id": 167,
    "tur": "html",
-   "tr": "Oğlak burcu hangi burçla anlaşır?"
+   "tr": "Oğlak; özellikle Boğa, Başak, Balık, Akrep ile doğal bir uyum eğilimi taşır. Yine de gerçek uyum yalnızca güneş burcuna değil, iki kişinin tüm doğum haritasına bağlıdır.",
+   "hazir": "Capricorn tends to get along naturally with Taurus, Virgo, Pisces and Scorpio. Still, real compatibility depends on both people’s full birth charts, not just their Sun signs."
   },
   {
    "id": 168,
    "tur": "html",
-   "tr": "Oğlak; özellikle Boğa, Başak, Balık, Akrep ile doğal bir uyum eğilimi taşır. Yine de gerçek uyum yalnızca güneş burcuna değil, iki kişinin tüm doğum haritasına bağlıdır."
+   "tr": "Oğlak burcu kadını nasıldır?",
+   "hazir": "What is a Capricorn woman like?"
   },
   {
    "id": 169,
    "tur": "html",
-   "tr": "Oğlak burcu kadını nasıldır?"
+   "tr": "Oğlak burcu kadını güçlü, kararlı ve hedef odaklıdır.",
+   "hazir": "The Capricorn woman is strong, determined and goal-oriented."
   },
   {
    "id": 170,
    "tur": "html",
-   "tr": "Oğlak burcu kadını güçlü, kararlı ve hedef odaklıdır."
+   "tr": "Oğlak burcu erkeği nasıldır?",
+   "hazir": "What is a Capricorn man like?"
   },
   {
    "id": 171,
    "tur": "html",
-   "tr": "Oğlak burcu erkeği nasıldır?"
+   "tr": "Oğlak burcu erkeği hırslı, sorumlu ve güvenilirdir.",
+   "hazir": "The Capricorn man is ambitious, responsible and reliable."
   },
   {
    "id": 172,
    "tur": "html",
-   "tr": "Oğlak burcu erkeği hırslı, sorumlu ve güvenilirdir."
+   "tr": "Oğlak burcu hangi burçlarla zorlanır?",
+   "hazir": "Which signs are least compatible with Capricorn?"
   },
   {
    "id": 173,
    "tur": "html",
-   "tr": "Oğlak burcu hangi burçlarla zorlanır?"
+   "tr": "Oğlak; Koç ve Terazi ve benzeri farklı ritimli burçlarla daha çok sabır ve anlayış gerektiren bir dinamik yaşayabilir. Ancak astrolojide uyumsuzluk bir kader değil, farklı ritimlerin karşılaşmasıdır.",
+   "hazir": "With Aries, Libra and other signs that move at a different rhythm, Capricorn may face a dynamic that calls for more patience and understanding. In astrology, though, incompatibility isn’t fate; it’s two different rhythms meeting."
   },
   {
    "id": 174,
-   "tur": "html",
-   "tr": "Oğlak; Koç ve Terazi ve benzeri farklı ritimli burçlarla daha çok sabır ve anlayış gerektiren bir dinamik yaşayabilir. Ancak astrolojide uyumsuzluk bir kader değil, farklı ritimlerin karşılaşmasıdır."
-  },
-  {
-   "id": 175,
    "tur": "html",
    "tr": "Peki ya senin haritan?",
    "hazir": "What about your own chart?"
   },
   {
-   "id": 176,
+   "id": 175,
    "tur": "html",
    "tr": "Güneş burcun buzdağının yalnızca görünen ucu. Ay'ın, yükselenin ve tüm gezegenlerin senin için ne söylüyor?",
    "hazir": "Your Sun sign is only the tip of the iceberg. What do your Moon, your rising sign and all your planets say about you?"
   },
   {
-   "id": 177,
+   "id": 176,
    "tur": "html",
    "tr": "Kişiye özel doğum haritası raporunu al →",
    "hazir": "Get your personal birth chart report →"
   },
   {
-   "id": 178,
+   "id": 177,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 179,
+   "id": 178,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 180,
+   "id": 179,
    "tur": "html",
    "tr": "Kendi haritanın tamamını okumak ister misin?",
    "hazir": "Want a reading of your whole chart?"
   },
   {
-   "id": 181,
+   "id": 180,
    "tur": "html",
    "tr": "<b>Doğum Haritası Analizi (Haritanı Tanı)</b><span>Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.</span><em>20+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Birth Chart Report</b><span>Sun, Moon and rising sign, a reading of each of the 12 houses, love, career, money, life purpose and dated forecasts for the next 12 months.</span><em>20+ page PDF · {{PRICE:natal}}</em>"
   },
   {
-   "id": 182,
+   "id": 181,
    "tur": "html",
    "tr": "<b>Aşk Haritası</b><span>Aşk dilin, partner profilin, tanışma ortamları ve önümüzdeki 24 ayın aşk dönemleri.</span><em>11+ sayfa PDF · ₺350</em>",
    "hazir": "<b>Love Chart</b><span>Your love language, your partner profile, where you’re likely to meet, and your love periods over the next 24 months.</span><em>11+ page PDF · {{PRICE:ask}}</em>"
   },
   {
-   "id": 183,
+   "id": 182,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 184,
+   "id": 183,
    "tur": "html",
    "tr": "Astroloji binlerce yıllık sembolik bir gelenektir; kesin bir kader iddiası değil, öz-farkındalık aracıdır.",
    "hazir": "Astrology is a symbolic tradition thousands of years old. It doesn’t claim to predict a fixed fate; it’s a tool for self-awareness."
   },
   {
-   "id": 185,
+   "id": 184,
    "tur": "html",
    "tr": "Tüm Burçlar",
    "hazir": "All Zodiac Signs"
   },
   {
-   "id": 186,
+   "id": 185,
    "tur": "html",
-   "tr": "<a href=\"/koc-burcu.html\"><span class=\"g\">♈︎</span>Koç</a><a href=\"/boga-burcu.html\"><span class=\"g\">♉︎</span>Boğa</a><a href=\"/ikizler-burcu.html\"><span class=\"g\">♊︎</span>İkizler</a><a href=\"/yengec-burcu.html\"><span class=\"g\">♋︎</span>Yengeç</a><a href=\"/aslan-burcu.html\"><span class=\"g\">♌︎</span>Aslan</a><a href=\"/basak-burcu.html\"><span class=\"g\">♍︎</span>Başak</a><a href=\"/terazi-burcu.html\"><span class=\"g\">♎︎</span>Terazi</a><a href=\"/akrep-burcu.html\"><span class=\"g\">♏︎</span>Akrep</a><a href=\"/yay-burcu.html\"><span class=\"g\">♐︎</span>Yay</a><a href=\"/oglak-burcu.html\" class=\"aktif\"><span class=\"g\">♑︎</span>Oğlak</a><a href=\"/kova-burcu.html\"><span class=\"g\">♒︎</span>Kova</a><a href=\"/balik-burcu.html\"><span class=\"g\">♓︎</span>Balık</a>"
+   "tr": "<a href=\"/koc-burcu.html\"><span class=\"g\">♈︎</span>Koç</a><a href=\"/boga-burcu.html\"><span class=\"g\">♉︎</span>Boğa</a><a href=\"/ikizler-burcu.html\"><span class=\"g\">♊︎</span>İkizler</a><a href=\"/yengec-burcu.html\"><span class=\"g\">♋︎</span>Yengeç</a><a href=\"/aslan-burcu.html\"><span class=\"g\">♌︎</span>Aslan</a><a href=\"/basak-burcu.html\"><span class=\"g\">♍︎</span>Başak</a><a href=\"/terazi-burcu.html\"><span class=\"g\">♎︎</span>Terazi</a><a href=\"/akrep-burcu.html\"><span class=\"g\">♏︎</span>Akrep</a><a href=\"/yay-burcu.html\"><span class=\"g\">♐︎</span>Yay</a><a href=\"/oglak-burcu.html\" class=\"aktif\"><span class=\"g\">♑︎</span>Oğlak</a><a href=\"/kova-burcu.html\"><span class=\"g\">♒︎</span>Kova</a><a href=\"/balik-burcu.html\"><span class=\"g\">♓︎</span>Balık</a>",
+   "hazir": "<a href=\"/koc-burcu.html\"><span class=\"g\">♈︎</span>Aries</a><a href=\"/boga-burcu.html\"><span class=\"g\">♉︎</span>Taurus</a><a href=\"/ikizler-burcu.html\"><span class=\"g\">♊︎</span>Gemini</a><a href=\"/yengec-burcu.html\"><span class=\"g\">♋︎</span>Cancer</a><a href=\"/aslan-burcu.html\"><span class=\"g\">♌︎</span>Leo</a><a href=\"/basak-burcu.html\"><span class=\"g\">♍︎</span>Virgo</a><a href=\"/terazi-burcu.html\"><span class=\"g\">♎︎</span>Libra</a><a href=\"/akrep-burcu.html\"><span class=\"g\">♏︎</span>Scorpio</a><a href=\"/yay-burcu.html\"><span class=\"g\">♐︎</span>Sagittarius</a><a href=\"/oglak-burcu.html\" class=\"aktif\"><span class=\"g\">♑︎</span>Capricorn</a><a href=\"/kova-burcu.html\"><span class=\"g\">♒︎</span>Aquarius</a><a href=\"/balik-burcu.html\"><span class=\"g\">♓︎</span>Pisces</a>"
   },
   {
-   "id": 187,
+   "id": 186,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 188,
+   "id": 187,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 189,
+   "id": 188,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 190,
+   "id": 189,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

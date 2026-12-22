@@ -323,7 +323,7 @@ function hesapla(){
   $("#band").textContent = bandTxt;
   $("#yorum").textContent = yorumTxt;
   $("#altlar").innerHTML = [["Communication",iletisim],["Passion",tutku],["Harmony",uyum],["Trust",guven]]
-    .map(([ad,v])=>`<div class="alt"><div class="satir"><span>${ad}</span><span>${v}%</span></div><div class="bar"><i data-w="${v}"></i></div></div>`).join("");
+    .map(([ad,v])=>`<div class="alt"><div class="satir"><span>${ad}</span><span>%${v}</span></div><div class="bar"><i data-w="${v}"></i></div></div>`).join("");
 
   // Kozmik Kart için sonucu sakla (testle birebir aynı veriler)
   sonKart = {
@@ -346,7 +346,7 @@ function hesapla(){
 async function paylas(){
   const metin=$("#paylas").dataset.metin||"", url=location.origin+"/en/zodiac-compatibility-test.html", toast=$("#toast");
   if(navigator.share){ try{ await navigator.share({title:"Compatibility Test — Astro Yuvam",text:metin,url}); return; }catch(e){} }
-  try{ await navigator.clipboard.writeText(metin+" "+url); toast.textContent="Copied! Now you can share it. 💞"; }
+  try{ await navigator.clipboard.writeText(metin+" "+url); toast.textContent="Copied! Ready to share. 💞"; }
   catch(e){ toast.textContent="Link: "+url; }
   setTimeout(()=>toast.textContent="",5000);
 }
@@ -437,7 +437,7 @@ function kozmikKartCiz(d){
   g.fillText('✦   A S T R O   Y U V A M   ✦', cx, 152);
   // etiket
   g.fillStyle=muted; g.font='27px "Segoe UI",system-ui,sans-serif';
-  g.fillText('C O S M I C   M A T C H   C A R D', cx, 232);
+  g.fillText('C O S M I C   C O M P A T I B I L I T Y   C A R D', cx, 232);
 
   // isimler
   kIsimler(g, d.ad1, d.ad2, cx, 358, 900, cream, rose);
@@ -500,7 +500,7 @@ function kozmikKartCiz(d){
 let kartBlob=null, kartURL=null;
 function kartOlustur(){
   if(!sonKart) return;
-  const btn=$("#kartBtn"); const eski=btn.textContent; btn.textContent="Creating…"; btn.disabled=true;
+  const btn=$("#kartBtn"); const eski=btn.textContent; btn.textContent="Preparing…"; btn.disabled=true;
   try{
     const cv=kozmikKartCiz(sonKart);
     cv.toBlob(b=>{

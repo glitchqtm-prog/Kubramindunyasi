@@ -56,13 +56,13 @@
     try { fetch("https://astro-rapor.onrender.com/api/health", { mode: "no-cors" }).catch(function () {}); } catch (e) {}   // sunucuyu uyandır
     if (!document.getElementById("ayt-css")) { var st = document.createElement("style"); st.id = "ayt-css"; st.textContent = css; document.head.appendChild(st); }
     var tek = v.o.length === 1, ort = document.createElement("div"); ort.id = "ayt-ort"; ort.setAttribute("role", "dialog"); ort.setAttribute("aria-label", "Add to your calendar");
-    var apple = '<a class="ayt-b' + (IOS || MAC ? " ana" : "") + '" data-yol="apple" href="#">' + ikonApple + '<span>Apple Calendar<small>iPhone, iPad and Mac · one tap to ' + (tek ? "ekle" : "add them all") + '</small></span></a>';
+    var apple = '<a class="ayt-b' + (IOS || MAC ? " ana" : "") + '" data-yol="apple" href="#">' + ikonApple + '<span>Apple Calendar<small>iPhone, iPad and Mac · one tap to ' + (tek ? "add" : "add them all") + '</small></span></a>';
     var google = tek
       ? '<a class="ayt-b' + (!IOS && !MAC ? " ana" : "") + '" target="_blank" rel="noopener" href="' + esc(googleTek(v.o[0], v.u)) + '">' + ikonGoogle + '<span>Google Calendar<small>Android and desktop</small></span></a>'
       : '<a class="ayt-b' + (!IOS && !MAC ? " ana" : "") + '" data-yol="gabone" href="#">' + ikonGoogle + '<span>Add all to Google Calendar<small>Added as a separate calendar called “Astro Yuvam”</small></span></a>'
-        + '<details' + (ANDROID ? " open" : "") + '><summary>Add to Google Calendar one by one (' + v.o.length + ' dates)</summary><ul class="ayt-l">' + v.o.map(function (o) { var p = o[0].split("-"); return "<li><span>" + (+p[2]) + "." + p[1] + " · " + esc(o[1]) + '</span><a target="_blank" rel="noopener" href="' + esc(googleTek(o, v.u)) + '">+ Add</a></li>'; }).join("") + "</ul></details>";
+        + '<details' + (ANDROID ? " open" : "") + '><summary>Add to Google Calendar one by one (' + v.o.length + ' tarih)</summary><ul class="ayt-l">' + v.o.map(function (o) { var p = o[0].split("-"); return "<li><span>" + (+p[2]) + "." + p[1] + " · " + esc(o[1]) + '</span><a target="_blank" rel="noopener" href="' + esc(googleTek(o, v.u)) + '">+ Add</a></li>'; }).join("") + "</ul></details>";
     var dosya = '<a class="ayt-b" data-yol="dosya" href="#">' + ikonDosya + '<span>Download calendar file<small>Outlook, Samsung Calendar and other apps</small></span></a>';
-    ort.innerHTML = '<div class="ayt-k"><h3>Add to your calendar</h3><p>' + (tek ? "Add this date" : v.o.length + " tarihi") + ' to your phone’s calendar. Each one gets a reminder the day before.</p>'
+    ort.innerHTML = '<div class="ayt-k"><h3>Add to your calendar</h3><p>' + (tek ? "This date" : v.o.length + " dates") + ' can go straight into your phone’s calendar, with a reminder the day before each one.</p>'
       + (IOS || MAC ? apple + google : google + apple) + dosya
       + '<div class="ayt-not">' + (tek ? "" : "On Google, “add all” works with one click on a computer; on a phone, adding them one by one is easier. ") + 'The first time may take a few seconds to open.</div>'
       + '<button type="button" class="ayt-kapat">Close</button></div>';

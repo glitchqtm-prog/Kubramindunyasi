@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Jüpiter Astrolojide Ne Anlama Gelir? Şans ve Büyüme | Astro Yuvam"
+   "tr": "Jüpiter Astrolojide Ne Anlama Gelir? Şans ve Büyüme | Astro Yuvam",
+   "hazir": "Jupiter in Astrology: Meaning, Luck and Growth | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Jüpiter astrolojide ne anlatır? Şans, bolluk, büyüme, inanç ve genişleme temalarını; en “iyicil” gezegeni dürüst ve sade bir dille açıklıyoruz.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "What does Jupiter mean in astrology? Luck, abundance, growth, faith and expansion: we explain the most “benefic” planet in honest, plain language."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Jüpiter Astrolojide Ne Anlama Gelir? Şans ve Büyüme",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Jupiter in Astrology: Meaning, Luck and Growth"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Jüpiter astrolojide ne anlatır? Şans, bolluk, büyüme, inanç ve genişleme temalarını; en “iyicil” gezegeni dürüst ve sade bir dille açıklıyoruz.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "What does Jupiter mean in astrology? Luck, abundance, growth, faith and expansion: we explain the most “benefic” planet in honest, plain language."
   },
   {
    "id": 9,
@@ -60,6 +65,12 @@
    "tr": [
     "Jüpiter Astrolojide Ne Anlama Gelir? Şans ve Büyüme",
     "Jüpiter astrolojide ne anlatır? Şans, bolluk, büyüme, inanç ve genişleme temalarını; en “iyicil” gezegeni dürüst ve sade bir dille açıklıyoruz.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Jupiter in Astrology: Meaning, Luck and Growth",
+    "What does Jupiter mean in astrology? Luck, abundance, growth, faith and expansion: we explain the most “benefic” planet in honest, plain language.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -74,6 +85,14 @@
     "Jüpiter geleneksel olarak “büyük iyicil”, yani en bereketli gezegen sayılır. Ancak şans tek başına yeterli değildir; sunduğu fırsatları ölçüyle değerlendirmek gerekir.",
     "Jüpiter bir burçta ne kadar kalır?",
     "Jüpiter her burçta yaklaşık bir yıl kalır ve tüm zodyağı dolaşması yaklaşık 12 yıl sürer."
+   ],
+   "hazir": [
+    "What does Jupiter represent in astrology?",
+    "Jupiter represents growth, abundance, luck, optimism and the search for meaning. It shows which area of life carries a natural potential for expansion.",
+    "Is Jupiter the luckiest planet?",
+    "Jupiter is traditionally called the “greater benefic,” the most generous planet. But luck alone isn't enough; the opportunities it brings need to be used with a sense of measure.",
+    "How long does Jupiter stay in a sign?",
+    "Jupiter stays in each sign for about a year and takes roughly 12 years to travel through the whole zodiac."
    ]
   },
   {
@@ -90,6 +109,11 @@
     "Astro Yuvam",
     "Yıldız Günlüğü",
     "Jüpiter Astrolojide Ne Anlama Gelir?"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Star Journal",
+    "What Does Jupiter Mean in Astrology?"
    ]
   },
   {
@@ -145,237 +169,266 @@
   {
    "id": 21,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 22,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 23,
+   "id": 22,
    "tur": "attr",
    "tr": "Sayfa yolu",
-   "ad": "aria-label"
+   "ad": "aria-label",
+   "hazir": "Breadcrumb"
+  },
+  {
+   "id": 23,
+   "tur": "html",
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#gezegenler\">Gezegenler &amp; Ay</a><span class=\"ay\">›</span><span aria-current=\"page\">Jüpiter Astrolojide Ne Anlama Gelir?</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Star Journal</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#gezegenler\">Planets &amp; Moon</a><span class=\"ay\">›</span><span aria-current=\"page\">What Does Jupiter Mean in Astrology?</span>"
   },
   {
    "id": 24,
-   "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#gezegenler\">Gezegenler &amp; Ay</a><span class=\"ay\">›</span><span aria-current=\"page\">Jüpiter Astrolojide Ne Anlama Gelir?</span>"
-  },
-  {
-   "id": 25,
    "tur": "html",
    "tr": "Yıldız Günlüğü",
    "hazir": "Star Journal"
   },
   {
+   "id": 25,
+   "tur": "html",
+   "tr": "Jüpiter Astrolojide Ne Anlama Gelir? Şans ve Büyüme",
+   "hazir": "What Does Jupiter Mean in Astrology? Luck and Growth"
+  },
+  {
    "id": 26,
    "tur": "html",
-   "tr": "Jüpiter Astrolojide Ne Anlama Gelir? Şans ve Büyüme"
+   "tr": "19 Eylül 2026 · 6 dk okuma",
+   "hazir": "September 19, 2026 · 6 min read"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "19 Eylül 2026 · 6 dk okuma"
+   "tr": "<span>Gezegenler</span><span>Büyüme</span>",
+   "hazir": "<span>Planets</span><span>Growth</span>"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "<span>Gezegenler</span><span>Büyüme</span>"
+   "tr": "Satürn emek isterse, Jüpiter kapıları açar. Astrolojide büyümenin, şansın ve genişlemenin gezegenidir.",
+   "hazir": "If Saturn asks for hard work, Jupiter opens doors. In astrology it is the planet of growth, luck and expansion."
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Satürn emek isterse, Jüpiter kapıları açar. Astrolojide büyümenin, şansın ve genişlemenin gezegenidir."
+   "tr": "Astrolojide Jüpiter, geleneksel olarak “büyük iyicil” (great benefic) diye anılır; yani doğası gereği bolluk, fırsat ve iyimserlik getiren gezegen olarak görülür. Satürn bize sınırları öğretirken, Jüpiter ufku genişletir. Onun haritandaki yeri, hayatın hangi alanında doğal bir bolluk, şans ve büyüme potansiyeli taşıdığını gösterir. Bu yazıda Jüpiter'in ne anlattığını ve neden dengeye ihtiyaç duyduğunu ele alıyoruz.",
+   "hazir": "In astrology, Jupiter is traditionally known as the “great benefic”: the planet seen as bringing abundance, opportunity and optimism by its very nature. Where Saturn teaches us about limits, Jupiter widens the horizon. Its place in your chart shows the area of life where you carry a natural potential for abundance, luck and growth. In this article we look at what Jupiter stands for and why it needs balance."
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Astrolojide Jüpiter, geleneksel olarak “büyük iyicil” (great benefic) diye anılır; yani doğası gereği bolluk, fırsat ve iyimserlik getiren gezegen olarak görülür. Satürn bize sınırları öğretirken, Jüpiter ufku genişletir. Onun haritandaki yeri, hayatın hangi alanında doğal bir bolluk, şans ve büyüme potansiyeli taşıdığını gösterir. Bu yazıda Jüpiter'in ne anlattığını ve neden dengeye ihtiyaç duyduğunu ele alıyoruz."
+   "tr": "Jüpiter Astrolojide Ne Anlatır?",
+   "hazir": "What Does Jupiter Represent in Astrology?"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Jüpiter Astrolojide Ne Anlatır?"
+   "tr": "Jüpiter; büyüme, genişleme, şans, bolluk ve anlam arayışını temsil eder. İnanç, felsefe, yüksek eğitim, uzak yolculuklar ve hayata iyimser bakış onun alanına girer. Jüpiter'in dokunduğu konular çoğu zaman kendini kolayca, bereketle geliştiren alanlardır; sanki oralarda hayat sana biraz daha cömert davranır.",
+   "hazir": "Jupiter represents growth, expansion, luck, abundance and the search for meaning. Faith, philosophy, higher education, long-distance travel and an optimistic outlook on life all fall under its domain. The areas Jupiter touches are often the ones that develop easily and generously, as if life is a little kinder to you there."
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Jüpiter; büyüme, genişleme, şans, bolluk ve anlam arayışını temsil eder. İnanç, felsefe, yüksek eğitim, uzak yolculuklar ve hayata iyimser bakış onun alanına girer. Jüpiter'in dokunduğu konular çoğu zaman kendini kolayca, bereketle geliştiren alanlardır; sanki oralarda hayat sana biraz daha cömert davranır."
+   "tr": "Jüpiter'in İki Yüzü",
+   "hazir": "The Two Faces of Jupiter"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "Jüpiter'in İki Yüzü"
+   "tr": "Her armağan gibi Jüpiter'in de bir dengesi vardır. Olumlu yüzünde cömertlik, fırsatlar, umut ve büyüme bulunur. Aşırıya kaçtığında ise abartı, savurganlık, aşırı iyimserlik ya da “daha fazla” isteği ortaya çıkabilir. Jüpiter'in bereketini gerçek bir kazanca çevirmek, onun sunduğu fırsatları ölçüyle değerlendirmekten geçer.",
+   "hazir": "Like every gift, Jupiter comes with its own balance. On its positive side you'll find generosity, opportunity, hope and growth. When it goes too far, exaggeration, extravagance, over-optimism or a constant hunger for “more” can show up. Turning Jupiter's abundance into real gain comes down to using the opportunities it offers with a sense of measure."
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Her armağan gibi Jüpiter'in de bir dengesi vardır. Olumlu yüzünde cömertlik, fırsatlar, umut ve büyüme bulunur. Aşırıya kaçtığında ise abartı, savurganlık, aşırı iyimserlik ya da “daha fazla” isteği ortaya çıkabilir. Jüpiter'in bereketini gerçek bir kazanca çevirmek, onun sunduğu fırsatları ölçüyle değerlendirmekten geçer."
+   "tr": "Jüpiter Hangi Burcu Yönetir?",
+   "hazir": "Which Sign Does Jupiter Rule?"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "Jüpiter Hangi Burcu Yönetir?"
+   "tr": "Modern astrolojide Jüpiter, Yay burcunun yöneticisidir; geleneksel astrolojide ise hem Yay'ı hem de Balık'ı yönetir. Bu yüzden Jüpiter; özgürlük, keşif, inanç ve anlam arayışıyla ilişkilendirilen Yay temalarıyla yakından bağlantılıdır.",
+   "hazir": "In modern astrology, Jupiter is the ruler of Sagittarius; in traditional astrology, it rules both Sagittarius and Pisces. That's why Jupiter is closely tied to Sagittarius themes: freedom, exploration, faith and the search for meaning."
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "Modern astrolojide Jüpiter, Yay burcunun yöneticisidir; geleneksel astrolojide ise hem Yay'ı hem de Balık'ı yönetir. Bu yüzden Jüpiter; özgürlük, keşif, inanç ve anlam arayışıyla ilişkilendirilen Yay temalarıyla yakından bağlantılıdır."
+   "tr": "Jüpiter Bir Burçta Ne Kadar Kalır?",
+   "hazir": "How Long Does Jupiter Stay in a Sign?"
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Jüpiter Bir Burçta Ne Kadar Kalır?"
+   "tr": "Jüpiter her burçta yaklaşık bir yıl kalır ve tüm zodyağı dolaşması yaklaşık 12 yıl sürer. Bu yüzden “Jüpiter dönüşü” yaklaşık 12 yılda bir yaşanır ve çoğu zaman yeni bir büyüme ya da fırsat döngüsünün başlangıcı olarak yorumlanır. Jüpiter'in o an hangi burçta olduğu, o yıl hangi temaların genişleme eğiliminde olduğuna dair genel bir çerçeve verir.",
+   "hazir": "Jupiter stays in each sign for about a year and takes roughly 12 years to travel through the whole zodiac. So the “Jupiter return” comes around about every 12 years and is often read as the start of a new cycle of growth or opportunity. The sign Jupiter is in at any given time gives a general picture of which themes tend to expand that year."
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "Jüpiter her burçta yaklaşık bir yıl kalır ve tüm zodyağı dolaşması yaklaşık 12 yıl sürer. Bu yüzden “Jüpiter dönüşü” yaklaşık 12 yılda bir yaşanır ve çoğu zaman yeni bir büyüme ya da fırsat döngüsünün başlangıcı olarak yorumlanır. Jüpiter'in o an hangi burçta olduğu, o yıl hangi temaların genişleme eğiliminde olduğuna dair genel bir çerçeve verir."
+   "tr": "Doğum Haritanda Jüpiter",
+   "hazir": "Jupiter in Your Birth Chart"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "Doğum Haritanda Jüpiter"
+   "tr": "Jüpiter'in haritandaki burcu ve evi, hayatın hangi alanında doğal bir bolluk, güven ve büyüme potansiyeli taşıdığını anlatır. Onu bir garanti değil, değerlendirmen için açık duran bir kapı gibi görmek en sağlıklısıdır. Jüpiter'in senin için ne söylediğini bütüncül görmek istersen, <a href=\"/dogum-haritasi-nedir.html\">doğum haritası</a> iyi bir başlangıçtır.",
+   "hazir": "The sign and house of Jupiter in your chart describe the area of life where you carry a natural potential for abundance, confidence and growth. It's healthiest to see it not as a guarantee but as an open door waiting for you to walk through. If you want the full picture of what Jupiter says about you, your <a href=\"/dogum-haritasi-nedir.html\">birth chart</a> is a good place to start."
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "Jüpiter'in haritandaki burcu ve evi, hayatın hangi alanında doğal bir bolluk, güven ve büyüme potansiyeli taşıdığını anlatır. Onu bir garanti değil, değerlendirmen için açık duran bir kapı gibi görmek en sağlıklısıdır. Jüpiter'in senin için ne söylediğini bütüncül görmek istersen, <a href=\"/dogum-haritasi-nedir.html\">doğum haritası</a> iyi bir başlangıçtır."
+   "tr": "Gündüz Haritasında Jüpiter: Sektin Yardımcısı",
+   "hazir": "Jupiter in a Day Chart: The Sect Benefic"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Gündüz Haritasında Jüpiter: Sektin Yardımcısı"
+   "tr": "Antik astrolojide Jüpiter, Güneş ve Satürn ile birlikte gündüz takımındadır; bu takım ayrımına <a href=\"/sekt-gunduz-gece-haritasi.html\">sekt (sect)</a> denir. Gündüz doğduysan, yani doğduğun anda Güneş ufkun üstündeyse, Jüpiter haritanın en yardımcı gezegeni olur: fırsatlar, destek ve kolaylık en çok Jüpiter'in bulunduğu evin konularından gelebilir.",
+   "hazir": "In ancient astrology, Jupiter belongs to the day team along with the Sun and Saturn; this division into teams is called <a href=\"/sekt-gunduz-gece-haritasi.html\">sect</a>. If you were born during the day, meaning the Sun was above the horizon at the moment of your birth, Jupiter becomes the most helpful planet in your chart: opportunities, support and ease are most likely to come through the matters of the house Jupiter occupies."
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "Antik astrolojide Jüpiter, Güneş ve Satürn ile birlikte gündüz takımındadır; bu takım ayrımına <a href=\"/sekt-gunduz-gece-haritasi.html\">sekt (sect)</a> denir. Gündüz doğduysan, yani doğduğun anda Güneş ufkun üstündeyse, Jüpiter haritanın en yardımcı gezegeni olur: fırsatlar, destek ve kolaylık en çok Jüpiter'in bulunduğu evin konularından gelebilir."
+   "tr": "Gece haritasında bu rolü Venüs üstlenir. Jüpiter yine olumlu bir gezegendir ama cömertliği bazen aşırılığa, fazla iyimserliğe ya da “nasılsa olur” rahatlığına kayabilir. Haritanın hangi takımda olduğunu ve yardımcı gezegeninin hangi evde durduğunu <a href=\"/sekt-gunduz-gece-haritasi.html#hesapla\">sekt hesaplama aracımızla</a> görebilirsin.",
+   "hazir": "In a night chart, Venus takes on this role. Jupiter is still a positive planet, but its generosity can sometimes tip into excess, too much optimism or a laid-back “it'll work out somehow” attitude. You can see which team your chart belongs to and which house its helpful planet sits in with our <a href=\"/sekt-gunduz-gece-haritasi.html#hesapla\">sect calculator</a>."
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "Gece haritasında bu rolü Venüs üstlenir. Jüpiter yine olumlu bir gezegendir ama cömertliği bazen aşırılığa, fazla iyimserliğe ya da “nasılsa olur” rahatlığına kayabilir. Haritanın hangi takımda olduğunu ve yardımcı gezegeninin hangi evde durduğunu <a href=\"/sekt-gunduz-gece-haritasi.html#hesapla\">sekt hesaplama aracımızla</a> görebilirsin."
+   "tr": "Sıkça Sorulan Sorular",
+   "hazir": "Frequently Asked Questions"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "Sıkça Sorulan Sorular"
+   "tr": "Jüpiter astrolojide neyi temsil eder?",
+   "hazir": "What does Jupiter represent in astrology?"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Jüpiter astrolojide neyi temsil eder?"
+   "tr": "Jüpiter; büyüme, bolluk, şans, iyimserlik ve anlam arayışını temsil eder. Hayatın hangi alanında doğal bir genişleme potansiyeli taşıdığını gösterir.",
+   "hazir": "Jupiter represents growth, abundance, luck, optimism and the search for meaning. It shows which area of life carries a natural potential for expansion."
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "Jüpiter; büyüme, bolluk, şans, iyimserlik ve anlam arayışını temsil eder. Hayatın hangi alanında doğal bir genişleme potansiyeli taşıdığını gösterir."
+   "tr": "Jüpiter en şanslı gezegen mi?",
+   "hazir": "Is Jupiter the luckiest planet?"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Jüpiter en şanslı gezegen mi?"
+   "tr": "Jüpiter geleneksel olarak “büyük iyicil”, yani en bereketli gezegen sayılır. Ancak şans tek başına yeterli değildir; sunduğu fırsatları ölçüyle değerlendirmek gerekir.",
+   "hazir": "Jupiter is traditionally called the “greater benefic,” the most generous planet. But luck alone isn't enough; the opportunities it brings need to be used with a sense of measure."
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Jüpiter geleneksel olarak “büyük iyicil”, yani en bereketli gezegen sayılır. Ancak şans tek başına yeterli değildir; sunduğu fırsatları ölçüyle değerlendirmek gerekir."
+   "tr": "Jüpiter bir burçta ne kadar kalır?",
+   "hazir": "How long does Jupiter stay in a sign?"
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "Jüpiter bir burçta ne kadar kalır?"
+   "tr": "Jüpiter her burçta yaklaşık bir yıl kalır ve tüm zodyağı dolaşması yaklaşık 12 yıl sürer.",
+   "hazir": "Jupiter stays in each sign for about a year and takes roughly 12 years to travel through the whole zodiac."
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Jüpiter her burçta yaklaşık bir yıl kalır ve tüm zodyağı dolaşması yaklaşık 12 yıl sürer."
+   "tr": "Jüpiter, gökyüzünün cömert öğretmenidir; ama gerçek büyüme onun fırsatlarını bilinçle değerlendirmekle gelir. Jüpiter'in senin haritanda nerede parladığını merak ediyorsan, <a href=\"/transit-analizi.html\">kişiye özel raporun</a> iyi bir başlangıçtır.",
+   "hazir": "Jupiter is the sky's generous teacher, but real growth comes from using its opportunities consciously. If you're curious where Jupiter shines in your own chart, a <a href=\"/transit-analizi.html\">personal report</a> is a good place to start."
   },
   {
    "id": 51,
-   "tur": "html",
-   "tr": "Jüpiter, gökyüzünün cömert öğretmenidir; ama gerçek büyüme onun fırsatlarını bilinçle değerlendirmekle gelir. Jüpiter'in senin haritanda nerede parladığını merak ediyorsan, <a href=\"/transit-analizi.html\">kişiye özel raporun</a> iyi bir başlangıçtır."
-  },
-  {
-   "id": 52,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 53,
+   "id": 52,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
+   "id": 53,
+   "tur": "html",
+   "tr": "Önündeki 12 ayı tarih tarih gör",
+   "hazir": "See the next 12 months, date by date"
+  },
+  {
    "id": 54,
    "tur": "html",
-   "tr": "Önündeki 12 ayı tarih tarih gör"
+   "tr": "<b>Transit Raporu (12 Aylık Öngörü)</b><span>Önümüzdeki 12 ayı ev geçişleri ve açılarla tarih tarih anlatan öngörü raporu.</span><em>11+ sayfa PDF · ₺250</em>",
+   "hazir": "<b>Transit Report (12-Month Forecast)</b><span>A forecast report that walks you through the next 12 months date by date, with house transits and aspects.</span><em>11+ page PDF · {{PRICE:transit}}</em>"
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "<b>Transit Raporu (12 Aylık Öngörü)</b><span>Önümüzdeki 12 ayı ev geçişleri ve açılarla tarih tarih anlatan öngörü raporu.</span><em>11+ sayfa PDF · ₺250</em>"
+   "tr": "<b>Kariyer ve Meslek Haritası</b><span>Sana uygun 3 meslek alanı, çalışma tarzı, para kazanma yolu ve önümüzdeki 24 ayın kariyer dönemleri.</span><em>14+ sayfa PDF · ₺350</em>",
+   "hazir": "<b>Career &amp; Vocation Chart</b><span>3 career fields that suit you, your working style, how you make money and your career periods over the next 24 months.</span><em>14+ page PDF · {{PRICE:kariyer}}</em>"
   },
   {
    "id": 56,
-   "tur": "html",
-   "tr": "<b>Kariyer ve Meslek Haritası</b><span>Sana uygun 3 meslek alanı, çalışma tarzı, para kazanma yolu ve önümüzdeki 24 ayın kariyer dönemleri.</span><em>14+ sayfa PDF · ₺350</em>"
-  },
-  {
-   "id": 57,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 57,
+   "tur": "html",
+   "tr": "İlgili İçerikler",
+   "hazir": "Related Reading"
+  },
+  {
    "id": 58,
    "tur": "html",
-   "tr": "İlgili İçerikler"
+   "tr": "<a href=\"/saturn-astrolojide.html\">Satürn astrolojide</a><a href=\"/pluton-astrolojide.html\">Plüton astrolojide</a><!--AYBAG:ilgili--><a href=\"/transit-analizi.html\">Transit Raporu (12 Aylık Öngörü)</a><a href=\"/kariyer-haritasi-analizi.html\">Kariyer ve Meslek Haritası</a><a href=\"/bugun-gokyuzu.html\">Bugün gökyüzü (günlük veri)</a><!--/AYBAG:ilgili-->",
+   "hazir": "<a href=\"/saturn-astrolojide.html\">Saturn in astrology</a><a href=\"/pluton-astrolojide.html\">Pluto in astrology</a><!--AYBAG:ilgili--><a href=\"/transit-analizi.html\">Transit Report (12-Month Forecast)</a><a href=\"/kariyer-haritasi-analizi.html\">Career &amp; Vocation Chart</a><a href=\"/bugun-gokyuzu.html\">Today's sky (daily data)</a><!--/AYBAG:ilgili-->"
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "<a href=\"/saturn-astrolojide.html\">Satürn astrolojide</a><a href=\"/pluton-astrolojide.html\">Plüton astrolojide</a><!--AYBAG:ilgili--><a href=\"/transit-analizi.html\">Transit Raporu (12 Aylık Öngörü)</a><a href=\"/kariyer-haritasi-analizi.html\">Kariyer ve Meslek Haritası</a><a href=\"/bugun-gokyuzu.html\">Bugün gökyüzü (günlük veri)</a><!--/AYBAG:ilgili-->"
+   "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz. Kararlar her zaman senindir.",
+   "hazir": "Astro Yuvam content is meant for self-awareness and guidance; it is not a definitive prediction. The decisions are always yours."
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz. Kararlar her zaman senindir."
+   "tr": "← Tüm yazılar: Yıldız Günlüğü",
+   "hazir": "← All articles: Star Journal"
   },
   {
    "id": 61,
-   "tur": "html",
-   "tr": "← Tüm yazılar: Yıldız Günlüğü"
-  },
-  {
-   "id": 62,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 63,
+   "id": 62,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 64,
+   "id": 63,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 65,
+   "id": 64,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

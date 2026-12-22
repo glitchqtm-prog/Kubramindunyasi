@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Bu İş Teklifini Kabul Etmeli miyim? Soru Astrolojisi (Horary) ile Net Cevap | Astro Yuvam"
+   "tr": "Bu İş Teklifini Kabul Etmeli miyim? Soru Astrolojisi (Horary) ile Net Cevap | Astro Yuvam",
+   "hazir": "Should I Accept This Job Offer? A Horary Astrology Answer | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "İş teklifini kabul etmeli miyim, işimi değiştirmeli miyim? Horary (soru astrolojisi) sorunun sorulduğu anın gökyüzünden cevap arar. Nasıl iyi soru sorulur, iş teklifi için örnek sorular ve doğum saati gerektirmeyen kişiye özel okuma.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Should you take the job offer or switch jobs? Horary astrology answers from the sky at the moment you ask. How to ask, sample questions, no birth time needed."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Bu İş Teklifini Kabul Etmeli miyim?",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Should I Accept This Job Offer?"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "İş teklifini kabul etmeli miyim, işimi değiştirmeli miyim? Horary (soru astrolojisi) sorunun sorulduğu anın gökyüzünden cevap arar. Nasıl iyi soru sorulur, iş teklifi için örnek sorular ve doğum saati gerektirmeyen kişiye özel okuma.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Should you take the job offer or switch jobs? Horary astrology answers from the sky at the moment you ask. How to ask, sample questions, no birth time needed."
   },
   {
    "id": 9,
@@ -60,6 +65,16 @@
    "tr": [
     "Bu İş Teklifini Kabul Etmeli miyim?",
     "İş teklifini kabul etmeli miyim, işimi değiştirmeli miyim? Horary (soru astrolojisi) sorunun sorulduğu anın gökyüzünden cevap arar. Nasıl iyi soru sorulur, iş teklifi için örnek sorular ve doğum saati gerektirmeyen kişiye özel okuma.",
+    "Astro Yuvam",
+    "Astro Yuvam",
+    "AstroYuvam",
+    "astroyuvam.com",
+    "TR",
+    "tr"
+   ],
+   "hazir": [
+    "Should I Accept This Job Offer?",
+    "Should you take the job offer or switch jobs? Horary astrology answers from the sky at the moment you ask. How to ask, sample questions, no birth time needed.",
     "Astro Yuvam",
     "Astro Yuvam",
     "AstroYuvam",
@@ -80,6 +95,16 @@
     "Evet, horary'nin en büyük avantajı budur: doğum saatine hiç ihtiyaç duymaz. Harita, soruyu sorduğun an için çıkarılır.",
     "Horary kesin cevap verir mi?",
     "Horary sorduğun soruya net bir cevap verir: evet ya da hayır, ardından ne zaman ve nasıl. Kader hükmü değildir; karar her zaman senin elinde kalır. Soru Astrolojisi raporumuz da cevabı en başta, açıkça verir."
+   ],
+   "hazir": [
+    "What is horary astrology?",
+    "Horary astrology is an ancient method that answers one specific question by looking at the sky at the moment the question is asked, instead of at a birth chart. No birth details are needed; a clear question is enough. The subject of the question is assigned to a house, the person asking to the 1st house, and the reading looks at how the planets ruling those houses relate to each other.",
+    "How does horary look at a job offer question?",
+    "The person asking is represented by the 1st house and its ruler, and the job and career by the 10th house and its ruler. If the two significators are moving toward each other to form a harmonious aspect, and the Moon supports them, the answer reads as positive. How strong the significators are, whether they're retrograde, and the Moon's last aspect also set the tone of the answer.",
+    "Does horary work if I don't know my birth time?",
+    "Yes, and that's horary's biggest advantage: it doesn't need a birth time at all. The chart is cast for the moment you ask the question.",
+    "Does horary give a definite answer?",
+    "Horary gives a clear answer to the question you ask: yes or no, followed by when and how. It isn't a verdict of fate; the decision always stays in your hands. Our Horary Astrology Report also gives you the answer clearly, right at the start."
    ]
   },
   {
@@ -96,6 +121,11 @@
     "Astro Yuvam",
     "Yıldız Günlüğü",
     "Bu İş Teklifini Kabul Etmeli miyim?"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Star Journal",
+    "Should I Accept This Job Offer?"
    ]
   },
   {
@@ -151,138 +181,159 @@
   {
    "id": 21,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 22,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 23,
+   "id": 22,
    "tur": "attr",
    "tr": "Sayfa yolu",
    "ad": "aria-label",
    "hazir": "Breadcrumb"
   },
   {
-   "id": 24,
+   "id": 23,
    "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#hesaplamalar\">Hesaplamalar</a><span class=\"ay\">›</span><span aria-current=\"page\">Bu İş Teklifini Kabul Etmeli miyim?</span>"
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#hesaplamalar\">Hesaplamalar</a><span class=\"ay\">›</span><span aria-current=\"page\">Bu İş Teklifini Kabul Etmeli miyim?</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Star Journal</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#hesaplamalar\">Calculations</a><span class=\"ay\">›</span><span aria-current=\"page\">Should I Accept This Job Offer?</span>"
   },
   {
-   "id": 25,
+   "id": 24,
    "tur": "html",
    "tr": "Hayat Soruları",
    "hazir": "Life Questions"
   },
   {
-   "id": 26,
+   "id": 25,
    "tur": "html",
-   "tr": "Bu İş Teklifini Kabul Etmeli miyim?"
+   "tr": "Bu İş Teklifini Kabul Etmeli miyim?",
+   "hazir": "Should I Accept This Job Offer?"
   },
   {
-   "id": 27,
+   "id": 26,
    "tur": "html",
    "tr": "Güncelleme: 29 Eylül 2026",
    "hazir": "Updated: September 29, 2026"
   },
   {
+   "id": 27,
+   "tur": "html",
+   "tr": "Masada bir teklif var ve karar vermen gerekiyor. Artıları, eksileri yazdın ama içindeki soru bitmiyor. Astrolojinin bu an için özel bir yöntemi var: soru astrolojisi.",
+   "hazir": "There's an offer on the table and you have to decide. You've written out the pros and cons, but the question inside you won't settle. Astrology has a method made for exactly this moment: horary astrology."
+  },
+  {
    "id": 28,
    "tur": "html",
-   "tr": "Masada bir teklif var ve karar vermen gerekiyor. Artıları, eksileri yazdın ama içindeki soru bitmiyor. Astrolojinin bu an için özel bir yöntemi var: soru astrolojisi."
+   "tr": "<b>Kısa cevap:</b> Tek ve somut bir karar sorusu için astrolojide <b>horary (soru astrolojisi)</b> kullanılır. Doğum saatin gerekmez; sorunun sorulduğu anın gökyüzü çıkarılır. İş teklifinde sen 1. ev, iş 10. ev ile temsil edilirsin; bu evlerin göstergeleri yaklaşıp uyumlu açı yapıyorsa ve Ay destekliyorsa cevap olumlu eğilimdedir.",
+   "hazir": "<b>Short answer:</b> For a single, concrete decision, astrology uses <b>horary astrology</b>. You don't need your birth time; a chart is cast for the moment the question is asked. In a job offer question, you are represented by the 1st house and the job by the 10th; if the significators of these houses are moving toward a harmonious aspect and the Moon supports them, the answer leans toward yes."
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "<b>Kısa cevap:</b> Tek ve somut bir karar sorusu için astrolojide <b>horary (soru astrolojisi)</b> kullanılır. Doğum saatin gerekmez; sorunun sorulduğu anın gökyüzü çıkarılır. İş teklifinde sen 1. ev, iş 10. ev ile temsil edilirsin; bu evlerin göstergeleri yaklaşıp uyumlu açı yapıyorsa ve Ay destekliyorsa cevap olumlu eğilimdedir."
+   "tr": "Horary nasıl çalışır?",
+   "hazir": "How Does Horary Astrology Work?"
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Horary nasıl çalışır?"
+   "tr": "Horary, astrolojinin en eski ve en pratik dallarından biridir. Mantığı şudur: bir soru, soranın aklında en çok yer kapladığı anda doğar ve o anın gökyüzü sorunun cevabını taşır. Klasik astrolojide William Lilly'nin 17. yüzyılda derlediği kurallar bugün de kullanılır; Osmanlı müneccimleri de benzer bir yöntemle ‘tek soru’ bakardı.",
+   "hazir": "Horary is one of the oldest and most practical branches of astrology. The idea is this: a question is born at the moment it weighs most on the asker's mind, and the sky at that moment carries the answer. In classical astrology, the rules William Lilly compiled in the 17th century are still used today, and Ottoman astrologers read a ‘single question’ with a similar method."
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Horary, astrolojinin en eski ve en pratik dallarından biridir. Mantığı şudur: bir soru, soranın aklında en çok yer kapladığı anda doğar ve o anın gökyüzü sorunun cevabını taşır. Klasik astrolojide William Lilly'nin 17. yüzyılda derlediği kurallar bugün de kullanılır; Osmanlı müneccimleri de benzer bir yöntemle ‘tek soru’ bakardı."
+   "tr": "<b>1. ev · Sen</b><span>Soruyu soran kişi. 1. evin yöneticisi senin göstergendir.</span>",
+   "hazir": "<b>1st house · You</b><span>The person asking the question. The ruler of the 1st house is your significator.</span>"
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "<b>1. ev · Sen</b><span>Soruyu soran kişi. 1. evin yöneticisi senin göstergendir.</span>"
+   "tr": "<b>10. ev · İş ve kariyer</b><span>Teklif edilen iş, işveren ve kariyerdeki yeri.</span>",
+   "hazir": "<b>10th house · Work and career</b><span>The job on offer, the employer and your standing in your career.</span>"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "<b>10. ev · İş ve kariyer</b><span>Teklif edilen iş, işveren ve kariyerdeki yeri.</span>"
+   "tr": "<b>Ay · Olayların akışı</b><span>Ay'ın yapacağı açılar sürecin nasıl gelişeceğini anlatır.</span>",
+   "hazir": "<b>Moon · How events unfold</b><span>The aspects the Moon is about to make describe how the process will develop.</span>"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "<b>Ay · Olayların akışı</b><span>Ay'ın yapacağı açılar sürecin nasıl gelişeceğini anlatır.</span>"
+   "tr": "<b>Açılar · Olacak mı?</b><span>Göstergeler birbirine yaklaşıp uyumlu açı yapıyorsa iş gerçekleşme eğilimindedir.</span>",
+   "hazir": "<b>Aspects · Will it happen?</b><span>If the significators are moving toward a harmonious aspect, the matter tends to come about.</span>"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "<b>Açılar · Olacak mı?</b><span>Göstergeler birbirine yaklaşıp uyumlu açı yapıyorsa iş gerçekleşme eğilimindedir.</span>"
+   "tr": "İyi bir soru nasıl sorulur?",
+   "hazir": "How to Ask a Good Horary Question"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "İyi bir soru nasıl sorulur?"
+   "tr": "Soru rehberi",
+   "hazir": "Question guide"
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Soru rehberi"
+   "tr": "Horary'de sorunun biçimi cevabı belirler",
+   "hazir": "In horary, the way you phrase the question shapes the answer"
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "Horary'de sorunun biçimi cevabı belirler"
+   "tr": "İyi soru",
+   "hazir": "Good question"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "İyi soru"
+   "tr": "Zayıf soru",
+   "hazir": "Weak question"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "Zayıf soru"
+   "tr": "İş teklifi örnekleri",
+   "hazir": "Job offer examples"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "İş teklifi örnekleri"
+   "tr": "İyi bir horary sorusu",
+   "hazir": "A good horary question"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "İyi bir horary sorusu"
+   "tr": "Tek ve net bir konu: <i>“X şirketinin teklifini kabul edersem bu iş benim için hayırlı olur mu?”</i>",
+   "hazir": "One clear topic: <i>“If I accept Company X's offer, will this job be good for me?”</i>"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "Tek ve net bir konu: <i>“X şirketinin teklifini kabul edersem bu iş benim için hayırlı olur mu?”</i>"
+   "tr": "Cevabı evet/hayır ya da iki seçenek arasında olabilecek biçimde.",
+   "hazir": "Phrased so the answer can be yes/no or a choice between two options."
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "Cevabı evet/hayır ya da iki seçenek arasında olabilecek biçimde."
+   "tr": "Senin hayatını ilgilendiren, gerçekten merak ettiğin ve üzerine düşündüğün bir soru.",
+   "hazir": "A question that concerns your own life, that you genuinely want answered and have thought about."
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Senin hayatını ilgilendiren, gerçekten merak ettiğin ve üzerine düşündüğün bir soru."
+   "tr": "Sorulduğu an önemlidir: aklını en çok kurcaladığı anda sor.",
+   "hazir": "The moment you ask matters: ask when it's weighing on your mind the most."
   },
   {
    "id": 46,
-   "tur": "html",
-   "tr": "Sorulduğu an önemlidir: aklını en çok kurcaladığı anda sor."
+   "tur": "js",
+   "tr": "\"iyi\"",
+   "baglam": "(function(){var V={\"iyi\": \"<p class=\\\"hy-bs\\\">İyi bir horary sorusu</p><ul><li>Tek ve net bir konu: <i>“"
   },
   {
    "id": 47,
@@ -304,150 +355,170 @@
   },
   {
    "id": 50,
-   "tur": "html",
-   "tr": "Karar anında astroloji ne işe yarar?"
+   "tur": "js",
+   "tr": "\"soru\"",
+   "baglam": "li>“Mülakata girdiğim şirketten teklif gelecek mi?”</li><li>“Bu işte istediğim maaşı alabilir miyim?”</li></ul>\"},k=document.getElementById(\"soru\"),s=k.querySelector(\".hy-sonuc\");k.querySelector(\".hy-sec\").addEventListener(\"cl"
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "Horary kararı senin yerine vermez; ama içindeki belirsizliğe bir çerçeve getirir. Teklifin sana gerçekten ne getireceğini, sürecin hızlı mı yavaş mı gelişeceğini, gizli bir engel olup olmadığını ve iki seçenekten hangisinin daha güçlü göründüğünü gösterir. Bu bilgiyle artılar–eksiler listen çok daha net okunur."
+   "tr": "Karar anında astroloji ne işe yarar?",
+   "hazir": "How Can Astrology Help When You're Deciding?"
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "Soru Astrolojisi raporu"
+   "tr": "Horary kararı senin yerine vermez; ama içindeki belirsizliğe bir çerçeve getirir. Teklifin sana gerçekten ne getireceğini, sürecin hızlı mı yavaş mı gelişeceğini, gizli bir engel olup olmadığını ve iki seçenekten hangisinin daha güçlü göründüğünü gösterir. Bu bilgiyle artılar–eksiler listen çok daha net okunur.",
+   "hazir": "Horary doesn't make the decision for you, but it gives the uncertainty inside you a frame. It shows what the offer will really bring you, whether things will move quickly or slowly, whether there's a hidden obstacle, and which of two options looks stronger. With that, your list of pros and cons reads much more clearly."
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "<a href=\"/soru-astrolojisi-analizi.html\">Soru Astrolojisi (Horary) raporu</a>, aklındaki soruyu sorduğun anın gökyüzünden cevaplar ve en başta net bir <b>kısa cevapla</b> başlar; ardından göstergeleri, zamanlamayı ve sana düşen adımları anlatır. Doğum bilgisi gerekmez. Kariyerinin uzun vadeli yönünü merak ediyorsan <a href=\"/hangi-meslegi-secmeliyim.html\">Hangi mesleği seçmeliyim?</a> rehberi ve <a href=\"/kariyer-haritasi-analizi.html\">Kariyer Haritası</a> bu sorunun tamamlayıcısıdır."
+   "tr": "Soru Astrolojisi raporu",
+   "hazir": "Horary Astrology Report"
   },
   {
    "id": 54,
+   "tur": "html",
+   "tr": "<a href=\"/soru-astrolojisi-analizi.html\">Soru Astrolojisi (Horary) raporu</a>, aklındaki soruyu sorduğun anın gökyüzünden cevaplar ve en başta net bir <b>kısa cevapla</b> başlar; ardından göstergeleri, zamanlamayı ve sana düşen adımları anlatır. Doğum bilgisi gerekmez. Kariyerinin uzun vadeli yönünü merak ediyorsan <a href=\"/hangi-meslegi-secmeliyim.html\">Hangi mesleği seçmeliyim?</a> rehberi ve <a href=\"/kariyer-haritasi-analizi.html\">Kariyer Haritası</a> bu sorunun tamamlayıcısıdır.",
+   "hazir": "The <a href=\"/soru-astrolojisi-analizi.html\">Horary Astrology Report</a> answers the question on your mind from the sky at the moment you ask it. It opens with a clear <b>short answer</b>, then walks you through the significators, the timing and the steps that are yours to take. No birth details needed. If you're curious about the long-term direction of your career, the <a href=\"/hangi-meslegi-secmeliyim.html\">Which career should I choose?</a> guide and the <a href=\"/kariyer-haritasi-analizi.html\">Career &amp; Vocation Chart</a> complement this question."
+  },
+  {
+   "id": 55,
    "tur": "html",
    "tr": "Sıkça sorulan sorular",
    "hazir": "Frequently asked questions"
   },
   {
-   "id": 55,
-   "tur": "html",
-   "tr": "Horary astroloji nedir?"
-  },
-  {
    "id": 56,
    "tur": "html",
-   "tr": "Horary (soru astrolojisi), doğum haritası yerine sorunun sorulduğu anın gökyüzüne bakarak tek ve somut bir soruya cevap arayan kadim bir yöntemdir. Doğum bilgisi gerekmez; yalnızca net bir soru yeterlidir. Soru konusu bir eve, soran kişi 1. eve bağlanır ve bu evlerin yöneticisi olan gezegenlerin ilişkisine bakılır."
+   "tr": "Horary astroloji nedir?",
+   "hazir": "What is horary astrology?"
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "Horary iş teklifi sorusuna nasıl bakar?"
+   "tr": "Horary (soru astrolojisi), doğum haritası yerine sorunun sorulduğu anın gökyüzüne bakarak tek ve somut bir soruya cevap arayan kadim bir yöntemdir. Doğum bilgisi gerekmez; yalnızca net bir soru yeterlidir. Soru konusu bir eve, soran kişi 1. eve bağlanır ve bu evlerin yöneticisi olan gezegenlerin ilişkisine bakılır.",
+   "hazir": "Horary astrology is an ancient method that answers one specific question by looking at the sky at the moment the question is asked, instead of at a birth chart. No birth details are needed; a clear question is enough. The subject of the question is assigned to a house, the person asking to the 1st house, and the reading looks at how the planets ruling those houses relate to each other."
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "Soran kişi 1. ev ve yöneticisiyle, iş ve kariyer ise 10. ev ve yöneticisiyle temsil edilir. İki gösterge birbirine yaklaşıp uyumlu bir açı yapıyorsa, Ay da destekliyorsa bu olumlu okunur. Göstergelerin gücü, retro olup olmadıkları ve Ay'ın son açısı da cevabın tonunu belirler."
+   "tr": "Horary iş teklifi sorusuna nasıl bakar?",
+   "hazir": "How does horary look at a job offer question?"
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "Doğum saatim yoksa horary işe yarar mı?"
+   "tr": "Soran kişi 1. ev ve yöneticisiyle, iş ve kariyer ise 10. ev ve yöneticisiyle temsil edilir. İki gösterge birbirine yaklaşıp uyumlu bir açı yapıyorsa, Ay da destekliyorsa bu olumlu okunur. Göstergelerin gücü, retro olup olmadıkları ve Ay'ın son açısı da cevabın tonunu belirler.",
+   "hazir": "The person asking is represented by the 1st house and its ruler, and the job and career by the 10th house and its ruler. If the two significators are moving toward each other to form a harmonious aspect, and the Moon supports them, the answer reads as positive. How strong the significators are, whether they're retrograde, and the Moon's last aspect also set the tone of the answer."
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "Evet, horary'nin en büyük avantajı budur: doğum saatine hiç ihtiyaç duymaz. Harita, soruyu sorduğun an için çıkarılır."
+   "tr": "Doğum saatim yoksa horary işe yarar mı?",
+   "hazir": "Does horary work if I don't know my birth time?"
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "Horary kesin cevap verir mi?"
+   "tr": "Evet, horary'nin en büyük avantajı budur: doğum saatine hiç ihtiyaç duymaz. Harita, soruyu sorduğun an için çıkarılır.",
+   "hazir": "Yes, and that's horary's biggest advantage: it doesn't need a birth time at all. The chart is cast for the moment you ask the question."
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "Horary sorduğun soruya net bir cevap verir: evet ya da hayır, ardından ne zaman ve nasıl. Kader hükmü değildir; karar her zaman senin elinde kalır. Soru Astrolojisi raporumuz da cevabı en başta, açıkça verir."
+   "tr": "Horary kesin cevap verir mi?",
+   "hazir": "Does horary give a definite answer?"
   },
   {
    "id": 63,
+   "tur": "html",
+   "tr": "Horary sorduğun soruya net bir cevap verir: evet ya da hayır, ardından ne zaman ve nasıl. Kader hükmü değildir; karar her zaman senin elinde kalır. Soru Astrolojisi raporumuz da cevabı en başta, açıkça verir.",
+   "hazir": "Horary gives a clear answer to the question you ask: yes or no, followed by when and how. It isn't a verdict of fate; the decision always stays in your hands. Our Horary Astrology Report also gives you the answer clearly, right at the start."
+  },
+  {
+   "id": 64,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 64,
+   "id": 65,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 65,
+   "id": 66,
    "tur": "html",
-   "tr": "Aklındaki soruya gökyüzünden cevap al"
+   "tr": "Aklındaki soruya gökyüzünden cevap al",
+   "hazir": "Get an answer from the sky to the question on your mind"
   },
   {
-   "id": 66,
+   "id": 67,
    "tur": "html",
    "tr": "<b>Soru Astrolojisi (Horary)</b><span>Aklındaki tek somut soruya, sorunun sorulduğu anın gökyüzünden en başta net bir cevapla başlayan okuma.</span><em>3–4 sayfa PDF · ₺350</em>",
    "hazir": "<b>Horary Astrology</b><span>A reading that starts with a clear answer to the one concrete question on your mind, drawn from the sky at the moment you asked it.</span><em>3–4 page PDF · {{PRICE:horary}}</em>"
   },
   {
-   "id": 67,
+   "id": 68,
    "tur": "html",
    "tr": "<b>Kariyer ve Meslek Haritası</b><span>Sana uygun 3 meslek alanı, çalışma tarzı, para kazanma yolu ve önümüzdeki 24 ayın kariyer dönemleri.</span><em>14+ sayfa PDF · ₺350</em>",
    "hazir": "<b>Career &amp; Vocation Chart</b><span>3 career fields that suit you, your working style, how you make money and your career periods over the next 24 months.</span><em>14+ page PDF · {{PRICE:kariyer}}</em>"
   },
   {
-   "id": 68,
+   "id": 69,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 69,
+   "id": 70,
    "tur": "html",
    "tr": "İlgili İçerikler",
    "hazir": "Related Reading"
   },
   {
-   "id": 70,
+   "id": 71,
    "tur": "html",
-   "tr": "<a href=\"/osmanli-astrolojisi-nedir.html\">Osmanlı astrolojisi</a><a href=\"/astrolojide-evler.html\">Astrolojide 12 ev</a><a href=\"/yildizlara-sor.html\">Yıldızlara Sor</a><a href=\"/hangi-meslegi-secmeliyim.html\">Hangi mesleği seçmeliyim?</a><!--AYBAG:ilgili--><a href=\"/soru-astrolojisi-analizi.html\">Soru Astrolojisi (Horary)</a><a href=\"/kariyer-haritasi-analizi.html\">Kariyer ve Meslek Haritası</a><!--/AYBAG:ilgili-->"
+   "tr": "<a href=\"/osmanli-astrolojisi-nedir.html\">Osmanlı astrolojisi</a><a href=\"/astrolojide-evler.html\">Astrolojide 12 ev</a><a href=\"/yildizlara-sor.html\">Yıldızlara Sor</a><a href=\"/hangi-meslegi-secmeliyim.html\">Hangi mesleği seçmeliyim?</a><!--AYBAG:ilgili--><a href=\"/soru-astrolojisi-analizi.html\">Soru Astrolojisi (Horary)</a><a href=\"/kariyer-haritasi-analizi.html\">Kariyer ve Meslek Haritası</a><!--/AYBAG:ilgili-->",
+   "hazir": "<a href=\"/osmanli-astrolojisi-nedir.html\">Ottoman astrology</a><a href=\"/astrolojide-evler.html\">The 12 houses in astrology</a><a href=\"/yildizlara-sor.html\">Ask the Stars</a><a href=\"/hangi-meslegi-secmeliyim.html\">Which career should I choose?</a><!--AYBAG:ilgili--><a href=\"/soru-astrolojisi-analizi.html\">Horary Astrology</a><a href=\"/kariyer-haritasi-analizi.html\">Career &amp; Vocation Chart</a><!--/AYBAG:ilgili-->"
   },
   {
-   "id": 71,
+   "id": 72,
    "tur": "html",
    "tr": "Astro Yuvam raporları ve araçları öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlar her zaman senindir.",
    "hazir": "Astro Yuvam reports and tools are meant for self-awareness and guidance. They are not definitive predictions and are not a substitute for medical, psychological, legal or financial advice. The decisions are always yours."
   },
   {
-   "id": 72,
+   "id": 73,
    "tur": "html",
    "tr": "<a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Rapor fiyatları</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz araçlar</a> · <a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a>",
    "hazir": "<a href=\"/hakkimizda.html\">About Us</a> · <a href=\"/fiyatlar.html\">Report prices</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Free tools</a> · <a href=\"/yildiz-gunlugu.html\">Star Journal</a>"
   },
   {
-   "id": 73,
+   "id": 74,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 74,
+   "id": 75,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 75,
+   "id": 76,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 76,
+   "id": 77,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

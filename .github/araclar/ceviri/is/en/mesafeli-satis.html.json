@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -64,7 +65,8 @@
   {
    "id": 10,
    "tur": "html",
-   "tr": "✦ Astro Yuvam"
+   "tr": "✦ Astro Yuvam",
+   "hazir": "✦ Astro Yuvam"
   },
   {
    "id": 11,
@@ -184,7 +186,8 @@
   {
    "id": 34,
    "tur": "html",
-   "tr": "← Ana sayfaya dön"
+   "tr": "← Ana sayfaya dön",
+   "hazir": "← Back to the home page"
   }
  ]
 }

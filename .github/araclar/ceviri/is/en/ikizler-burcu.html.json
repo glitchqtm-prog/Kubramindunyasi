@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,13 +35,15 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "İkizler Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu | Astro Yuvam"
+   "tr": "İkizler Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu | Astro Yuvam",
+   "hazir": "Gemini Traits: Woman, Man, Dates &amp; Compatibility | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "İkizler burcu özellikleri: karakteri, kadını ve erkeği, hangi ay/tarihleri, hangi element ve grup, sembolü, İngilizcesi (Gemini), aşk ve kariyer, uyumlu ve zorlu burçları, yükselen İkizler. Etkileşimli kişilik radarı, zodyak matrisi ve uyum gezgini ile dürüst, sembolik bir rehber.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Gemini traits: dates (May 21 – June 20), air element, symbol, the Gemini woman and man, love, career, rising sign and compatibility, plus interactive tools."
   },
   {
    "id": 7,
@@ -48,6 +51,12 @@
    "tr": [
     "İkizler Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu",
     "İkizler burcunun karakteri, kadını ve erkeği, hangi ay/tarihleri, elementi ve niteliği, sembolü, İngilizcesi, aşk ve kariyer hayatı, uyumlu ve zorlu burçları, yükselen İkizler ve sık sorulan sorular.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Gemini Traits: Woman, Man, Dates & Compatibility",
+    "The Gemini personality, the Gemini woman and man, dates and season, element and modality, symbol, name origin, love and career, best and most challenging matches, Gemini rising and frequently asked questions.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -72,6 +81,24 @@
     "İkizler burcu erkeği zeki, sosyal ve çok yönlüdür.",
     "İkizler burcu hangi burçlarla zorlanır?",
     "İkizler; Başak ve Balık ve benzeri farklı ritimli burçlarla daha çok sabır ve anlayış gerektiren bir dinamik yaşayabilir. Ancak astrolojide uyumsuzluk bir kader değil, farklı ritimlerin karşılaşmasıdır."
+   ],
+   "hazir": [
+    "What are the Gemini dates?",
+    "Gemini covers people born between May 21 and June 20. It falls in late spring, belongs to the air element and the mutable modality, and is ruled by Mercury.",
+    "What element is Gemini?",
+    "Gemini is an air sign. Air stands for ideas, communication, the mind and relationships. The other air signs are Libra and Aquarius.",
+    "Is Gemini cardinal, fixed or mutable?",
+    "Gemini is a mutable sign. Mutable signs close one season and bridge it to the next; they carry the energy of flexibility, adaptation and transformation.",
+    "What does Gemini mean?",
+    "Gemini is Latin for “twins,” and its symbol is ♊. In Turkish the sign is called İkizler, which also means twins.",
+    "Who is Gemini most compatible with?",
+    "Gemini tends to get along naturally with Libra, Aquarius, Leo and Aries. Still, real compatibility depends on both people’s full birth charts, not just their Sun signs.",
+    "What is a Gemini woman like?",
+    "The Gemini woman is lively, smart and a great conversationalist.",
+    "What is a Gemini man like?",
+    "The Gemini man is smart, social and versatile.",
+    "Which signs are least compatible with Gemini?",
+    "With Virgo, Pisces and other signs that move at a different rhythm, Gemini may face a dynamic that calls for more patience and understanding. In astrology, though, incompatibility isn’t fate; it’s two different rhythms meeting."
    ]
   },
   {
@@ -85,13 +112,15 @@
    "id": 10,
    "tur": "attr",
    "tr": "İkizler Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Gemini Traits: Woman, Man, Dates & Compatibility | Astro Yuvam"
   },
   {
    "id": 11,
    "tur": "attr",
    "tr": "İkizler burcu özellikleri: karakteri, kadını ve erkeği, hangi ay/tarihleri, hangi element ve grup, sembolü, İngilizcesi (Gemini), aşk ve kariyer, uyumlu ve zorlu burçları, yükselen İkizler. Etkileşimli kişilik radarı, zodyak matrisi ve uyum gezgini ile dürüst, sembolik bir rehber.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Gemini traits: dates (May 21 – June 20), air element, symbol, the Gemini woman and man, love, career, rising sign and compatibility, plus interactive tools."
   },
   {
    "id": 12,
@@ -146,928 +175,1035 @@
   {
    "id": 20,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 21,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 21,
+   "tur": "html",
+   "tr": "İkizler Burcu",
+   "hazir": "Gemini"
+  },
+  {
    "id": 22,
    "tur": "html",
-   "tr": "İkizler Burcu"
+   "tr": "<b>Hava</b> · <b>Değişken</b> · Yönetici: <b>Merkür</b> · 21 Mayıs – 20 Haziran · <b>Gemini</b>",
+   "hazir": "<b>Air</b> · <b>Mutable</b> · Ruler: <b>Mercury</b> · May 21 – June 20 · <b>The Twins</b>"
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "<b>Hava</b> · <b>Değişken</b> · Yönetici: <b>Merkür</b> · 21 Mayıs – 20 Haziran · <b>Gemini</b>"
+   "tr": "<span>Zeki</span><span>Meraklı</span><span>İletişimci</span><span>Çok yönlü</span>",
+   "hazir": "<span>Clever</span><span>Curious</span><span>Communicative</span><span>Versatile</span>"
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "<span>Zeki</span><span>Meraklı</span><span>İletişimci</span><span>Çok yönlü</span>"
+   "tr": "İkizler, havanın meraklı ve kıvrak zekâsıdır; Merkür tarafından yönetilir. İletişimin, çeşitliliğin ve durmak bilmeyen merakın burcudur.",
+   "hazir": "Gemini is the curious, quick-witted mind of air, ruled by Mercury. It is the sign of communication, variety and restless curiosity."
   },
   {
    "id": 25,
-   "tur": "html",
-   "tr": "İkizler, havanın meraklı ve kıvrak zekâsıdır; Merkür tarafından yönetilir. İletişimin, çeşitliliğin ve durmak bilmeyen merakın burcudur."
-  },
-  {
-   "id": 26,
    "tur": "html",
    "tr": "<span class=\"bi-kicker\">✦ Burç İmzası</span><span class=\"bi-ipucu\">Çarktaki bir sembole dokun → o burcun künyesini ve element üçgenini gör</span>",
    "hazir": "<span class=\"bi-kicker\">✦ Sign Signature</span><span class=\"bi-ipucu\">Tap a symbol on the wheel → see that sign’s profile and its element triangle</span>"
   },
   {
-   "id": 27,
+   "id": 26,
    "tur": "attr",
    "tr": "İkizler burcu ve Hava element üçgeni",
-   "ad": "aria-label"
+   "ad": "aria-label",
+   "hazir": "Gemini and the air element triangle"
   },
   {
-   "id": 28,
+   "id": 27,
    "tur": "attr",
    "tr": "Koç",
    "ad": "aria-label",
    "hazir": "Aries"
   },
   {
-   "id": 29,
+   "id": 28,
    "tur": "attr",
    "tr": "Boğa",
    "ad": "aria-label",
    "hazir": "Taurus"
   },
   {
-   "id": 30,
+   "id": 29,
    "tur": "attr",
    "tr": "İkizler",
    "ad": "aria-label",
    "hazir": "Gemini"
   },
   {
-   "id": 31,
+   "id": 30,
    "tur": "attr",
    "tr": "Yengeç",
    "ad": "aria-label",
    "hazir": "Cancer"
   },
   {
-   "id": 32,
+   "id": 31,
    "tur": "attr",
    "tr": "Aslan",
    "ad": "aria-label",
    "hazir": "Leo"
   },
   {
-   "id": 33,
+   "id": 32,
    "tur": "attr",
    "tr": "Başak",
    "ad": "aria-label",
    "hazir": "Virgo"
   },
   {
-   "id": 34,
+   "id": 33,
    "tur": "attr",
    "tr": "Terazi",
    "ad": "aria-label",
    "hazir": "Libra"
   },
   {
-   "id": 35,
+   "id": 34,
    "tur": "attr",
    "tr": "Akrep",
    "ad": "aria-label",
    "hazir": "Scorpio"
   },
   {
-   "id": 36,
+   "id": 35,
    "tur": "attr",
    "tr": "Yay",
    "ad": "aria-label",
    "hazir": "Sagittarius"
   },
   {
-   "id": 37,
+   "id": 36,
    "tur": "attr",
    "tr": "Oğlak",
    "ad": "aria-label",
    "hazir": "Capricorn"
   },
   {
-   "id": 38,
+   "id": 37,
    "tur": "attr",
    "tr": "Kova",
    "ad": "aria-label",
    "hazir": "Aquarius"
   },
   {
-   "id": 39,
+   "id": 38,
    "tur": "attr",
    "tr": "Balık",
    "ad": "aria-label",
    "hazir": "Pisces"
   },
   {
+   "id": 39,
+   "tur": "html",
+   "tr": "İkizler",
+   "hazir": "Gemini"
+  },
+  {
    "id": 40,
    "tur": "html",
-   "tr": "İkizler"
+   "tr": "İkizler Burcu",
+   "hazir": "Gemini"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "İkizler Burcu"
+   "tr": "21 Mayıs – 20 Haziran",
+   "hazir": "May 21 – June 20"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "21 Mayıs – 20 Haziran"
+   "tr": "<span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:#b9aefc\"></span>Hava</span>",
+   "hazir": "<span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:#b9aefc\"></span>Air</span>"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "<span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:#b9aefc\"></span>Hava</span>"
+   "tr": "<span class=\"bi-et\">Nitelik</span><span class=\"bi-vl\" id=\"bi-nit\">Değişken</span>",
+   "hazir": "<span class=\"bi-et\">Modality</span><span class=\"bi-vl\" id=\"bi-nit\">Mutable</span>"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "<span class=\"bi-et\">Nitelik</span><span class=\"bi-vl\" id=\"bi-nit\">Değişken</span>"
+   "tr": "<span class=\"bi-et\">Yönetici</span><span class=\"bi-vl\" id=\"bi-yon\">Merkür</span>",
+   "hazir": "<span class=\"bi-et\">Ruler</span><span class=\"bi-vl\" id=\"bi-yon\">Mercury</span>"
   },
   {
    "id": 45,
-   "tur": "html",
-   "tr": "<span class=\"bi-et\">Yönetici</span><span class=\"bi-vl\" id=\"bi-yon\">Merkür</span>"
-  },
-  {
-   "id": 46,
    "tur": "html",
    "tr": "<span class=\"bi-et\">Kutup</span><span class=\"bi-vl\" id=\"bi-kut\">Pozitif · eril</span>",
    "hazir": "<span class=\"bi-et\">Polarity</span><span class=\"bi-vl\" id=\"bi-kut\">Positive · masculine</span>"
   },
   {
+   "id": 46,
+   "tur": "html",
+   "tr": "Element kardeşleri (Hava üçgeni)",
+   "hazir": "Element siblings (air triangle)"
+  },
+  {
    "id": 47,
    "tur": "html",
-   "tr": "Element kardeşleri (Hava üçgeni)"
+   "tr": "<a class=\"bi-cip\" href=\"/terazi-burcu.html\"><b style=\"color:#b9aefc\">♎︎</b> Terazi</a><a class=\"bi-cip\" href=\"/kova-burcu.html\"><b style=\"color:#b9aefc\">♒︎</b> Kova</a>",
+   "hazir": "<a class=\"bi-cip\" href=\"/terazi-burcu.html\"><b style=\"color:#b9aefc\">♎︎</b> Libra</a><a class=\"bi-cip\" href=\"/kova-burcu.html\"><b style=\"color:#b9aefc\">♒︎</b> Aquarius</a>"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "<a class=\"bi-cip\" href=\"/terazi-burcu.html\"><b style=\"color:#b9aefc\">♎︎</b> Terazi</a><a class=\"bi-cip\" href=\"/kova-burcu.html\"><b style=\"color:#b9aefc\">♒︎</b> Kova</a>"
+   "tr": "İkizler burcu sayfası →",
+   "hazir": "Gemini sign page →"
   },
   {
    "id": 49,
-   "tur": "html",
-   "tr": "İkizler burcu sayfası →"
-  },
-  {
-   "id": 50,
    "tur": "attr",
    "tr": "İçindekiler",
    "ad": "aria-label",
    "hazir": "Table of contents"
   },
   {
-   "id": 51,
+   "id": 50,
    "tur": "html",
    "tr": "İçindekiler",
    "hazir": "Contents"
   },
   {
+   "id": 51,
+   "tur": "html",
+   "tr": "<a href=\"#ozellikleri\">İkizler Burcu Özellikleri</a>",
+   "hazir": "<a href=\"#ozellikleri\">Gemini Traits</a>"
+  },
+  {
    "id": 52,
    "tur": "html",
-   "tr": "<a href=\"#ozellikleri\">İkizler Burcu Özellikleri</a>"
+   "tr": "<a href=\"#hangi-ay\">Hangi Ay? Tarihleri</a>",
+   "hazir": "<a href=\"#hangi-ay\">Cancer Dates</a>"
   },
   {
    "id": 53,
-   "tur": "html",
-   "tr": "<a href=\"#hangi-ay\">Hangi Ay? Tarihleri</a>",
-   "hazir": "<a href=\"#hangi-ay\">Aries Dates</a>"
-  },
-  {
-   "id": 54,
    "tur": "html",
    "tr": "<a href=\"#element\">Hangi Element?</a>",
    "hazir": "<a href=\"#element\">Element</a>"
   },
   {
-   "id": 55,
+   "id": 54,
    "tur": "html",
    "tr": "<a href=\"#grup\">Hangi Grup? (Nitelik)</a>",
    "hazir": "<a href=\"#grup\">Modality</a>"
   },
   {
-   "id": 56,
+   "id": 55,
    "tur": "html",
    "tr": "<a href=\"#sembol\">Sembolü ve Anlamı</a>",
    "hazir": "<a href=\"#sembol\">Symbol and Meaning</a>"
   },
   {
-   "id": 57,
+   "id": 56,
    "tur": "html",
    "tr": "<a href=\"#ingilizce\">İngilizcesi</a>",
    "hazir": "<a href=\"#ingilizce\">Name and Origin</a>"
   },
   {
-   "id": 58,
+   "id": 57,
    "tur": "html",
    "tr": "<a href=\"#radar\">Kişilik Radarı</a>",
    "hazir": "<a href=\"#radar\">Personality Radar</a>"
   },
   {
-   "id": 59,
+   "id": 58,
    "tur": "html",
    "tr": "<a href=\"#matris\">Zodyak Matrisi</a>",
    "hazir": "<a href=\"#matris\">Zodiac Matrix</a>"
   },
   {
+   "id": 59,
+   "tur": "html",
+   "tr": "<a href=\"#kadin\">İkizler Burcu Kadını</a>",
+   "hazir": "<a href=\"#kadin\">The Gemini Woman</a>"
+  },
+  {
    "id": 60,
    "tur": "html",
-   "tr": "<a href=\"#kadin\">İkizler Burcu Kadını</a>"
+   "tr": "<a href=\"#erkek\">İkizler Burcu Erkeği</a>",
+   "hazir": "<a href=\"#erkek\">The Gemini Man</a>"
   },
   {
    "id": 61,
-   "tur": "html",
-   "tr": "<a href=\"#erkek\">İkizler Burcu Erkeği</a>"
-  },
-  {
-   "id": 62,
    "tur": "html",
    "tr": "<a href=\"#ask\">Aşk ve İlişkiler</a>",
    "hazir": "<a href=\"#ask\">Love and Relationships</a>"
   },
   {
-   "id": 63,
+   "id": 62,
    "tur": "html",
    "tr": "<a href=\"#kariyer\">Kariyer ve Para</a>",
    "hazir": "<a href=\"#kariyer\">Career and Money</a>"
   },
   {
-   "id": 64,
+   "id": 63,
    "tur": "html",
-   "tr": "<a href=\"#yukselen\">Yükselen İkizler</a>"
+   "tr": "<a href=\"#yukselen\">Yükselen İkizler</a>",
+   "hazir": "<a href=\"#yukselen\">Gemini Rising</a>"
   },
   {
-   "id": 65,
+   "id": 64,
    "tur": "html",
    "tr": "<a href=\"#uyum\">Uyumlu &amp; Zorlu Burçlar</a>",
    "hazir": "<a href=\"#uyum\">Best &amp; Challenging Matches</a>"
   },
   {
-   "id": 66,
+   "id": 65,
    "tur": "html",
-   "tr": "<a href=\"#unluler\">Ünlü İkizler Burçları</a>"
+   "tr": "<a href=\"#unluler\">Ünlü İkizler Burçları</a>",
+   "hazir": "<a href=\"#unluler\">Famous Geminis</a>"
   },
   {
-   "id": 67,
+   "id": 66,
    "tur": "html",
    "tr": "<a href=\"#gunluk\">Günlük &amp; Haftalık Yorum</a>",
    "hazir": "<a href=\"#gunluk\">Weekly &amp; Yearly Horoscope</a>"
   },
   {
-   "id": 68,
+   "id": 67,
    "tur": "html",
    "tr": "<a href=\"#sss\">Sık Sorulan Sorular</a>",
    "hazir": "<a href=\"#sss\">FAQ</a>"
   },
   {
+   "id": 68,
+   "tur": "html",
+   "tr": "İkizler Burcu Özellikleri ve Karakteri",
+   "hazir": "Gemini Traits and Personality"
+  },
+  {
    "id": 69,
    "tur": "html",
-   "tr": "İkizler Burcu Özellikleri ve Karakteri"
+   "tr": "İkizler enerjisi hızlı, esnek ve meraklıdır; zihni sürekli çalışır. Öğrenmeyi, konuşmayı, bağlantı kurmayı ve yeni fikirlerle oynamayı sever. Tek bir kalıba sığmaz; çok yönlüdür.",
+   "hazir": "Gemini energy is fast, flexible and curious, and its mind never stops. It loves to learn, talk, make connections and play with new ideas. It doesn’t fit into a single mold; it’s versatile."
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "İkizler enerjisi hızlı, esnek ve meraklıdır; zihni sürekli çalışır. Öğrenmeyi, konuşmayı, bağlantı kurmayı ve yeni fikirlerle oynamayı sever. Tek bir kalıba sığmaz; çok yönlüdür."
+   "tr": "Yönetici gezegeni Merkür, İkizler&#x27;e keskin bir zekâ, kıvrak bir dil ve güçlü bir iletişim yeteneği kazandırır. Kelimelerle oynar, espri yapar, farklı dünyalar arasında kolayca köprü kurar.",
+   "hazir": "Its ruling planet, Mercury, gives Gemini a sharp mind, a nimble tongue and a strong gift for communication. It plays with words, cracks jokes and easily builds bridges between different worlds."
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "Yönetici gezegeni Merkür, İkizler&#x27;e keskin bir zekâ, kıvrak bir dil ve güçlü bir iletişim yeteneği kazandırır. Kelimelerle oynar, espri yapar, farklı dünyalar arasında kolayca köprü kurar."
+   "tr": "En büyük gücü uyum sağlama ve iletişim becerisidir; her ortama girer, herkesle konuşur. Zorlandığı nokta ise dağınıklık ve kararsızlık — ilgisi çabuk kayabilir, bir konuda derinleşmek onu sıkabilir.",
+   "hazir": "Its greatest strengths are adaptability and communication skills: it fits into any setting and can talk to anyone. Where it struggles is scattered focus and indecision. Its interest can shift quickly, and going deep into one subject can bore it."
   },
   {
    "id": 72,
-   "tur": "html",
-   "tr": "En büyük gücü uyum sağlama ve iletişim becerisidir; her ortama girer, herkesle konuşur. Zorlandığı nokta ise dağınıklık ve kararsızlık — ilgisi çabuk kayabilir, bir konuda derinleşmek onu sıkabilir."
-  },
-  {
-   "id": 73,
    "tur": "html",
    "tr": "Element",
    "hazir": "Element"
   },
   {
-   "id": 74,
+   "id": 73,
    "tur": "html",
-   "tr": "Hava"
+   "tr": "Hava",
+   "hazir": "Air"
   },
   {
-   "id": 75,
+   "id": 74,
    "tur": "html",
    "tr": "Nitelik",
    "hazir": "Modality"
   },
   {
-   "id": 76,
+   "id": 75,
    "tur": "html",
-   "tr": "Değişken"
+   "tr": "Değişken",
+   "hazir": "Mutable"
   },
   {
-   "id": 77,
+   "id": 76,
    "tur": "html",
    "tr": "Yönetici",
    "hazir": "Ruler"
   },
   {
-   "id": 78,
+   "id": 77,
    "tur": "html",
-   "tr": "Merkür"
+   "tr": "Merkür",
+   "hazir": "Mercury"
   },
   {
-   "id": 79,
+   "id": 78,
    "tur": "html",
    "tr": "Tarihler",
    "hazir": "Dates"
   },
   {
-   "id": 80,
+   "id": 79,
    "tur": "html",
-   "tr": "21 Mayıs – 20 Haziran"
+   "tr": "21 Mayıs – 20 Haziran",
+   "hazir": "May 21 – June 20"
   },
   {
-   "id": 81,
+   "id": 80,
    "tur": "html",
    "tr": "Sembol",
    "hazir": "Symbol"
   },
   {
-   "id": 82,
+   "id": 81,
    "tur": "html",
-   "tr": "♊︎ İkizler"
+   "tr": "♊︎ İkizler",
+   "hazir": "♊︎ Gemini"
   },
   {
-   "id": 83,
+   "id": 82,
    "tur": "html",
    "tr": "İngilizce",
    "hazir": "Latin name"
   },
   {
+   "id": 83,
+   "tur": "html",
+   "tr": "Gemini",
+   "hazir": "Gemini"
+  },
+  {
    "id": 84,
    "tur": "html",
-   "tr": "Gemini"
+   "tr": "İkizler Burcu Hangi Ay? Tarihleri ve Mevsimi",
+   "hazir": "Gemini Dates: When Is Gemini Season?"
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "İkizler Burcu Hangi Ay? Tarihleri ve Mevsimi"
+   "tr": "<b>İkizler burcu 21 Mayıs – 20 Haziran</b> tarihleri arasında doğanları kapsar ve <b>İlkbaharın sonu</b>na denk gelir.",
+   "hazir": "<b>Gemini runs from May 21 to June 20</b> and falls in <b>late spring</b>."
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "<b>İkizler burcu 21 Mayıs – 20 Haziran</b> tarihleri arasında doğanları kapsar ve <b>İlkbaharın sonu</b>na denk gelir."
+   "tr": "İlkbaharın sonu döneminde doğan İkizler, hava elementinin ve değişken niteliğin enerjisini taşır. Bu mevsimsel zemin, burcun temel karakterini besleyen ilk katmandır.",
+   "hazir": "Born in late spring, Gemini carries the energy of the air element and the mutable modality. This seasonal backdrop is the first layer that shapes the sign’s core character."
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "İlkbaharın sonu döneminde doğan İkizler, hava elementinin ve değişken niteliğin enerjisini taşır. Bu mevsimsel zemin, burcun temel karakterini besleyen ilk katmandır."
+   "tr": "İkizler Burcu Hangi Element?",
+   "hazir": "What Element Is Gemini?"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "İkizler Burcu Hangi Element?"
+   "tr": "İkizler bir <b>hava burcudur</b>. Hava elementi fikir, iletişim, zihin ve ilişki enerjisini temsil eder. Diğer hava burçları <a href=\"/terazi-burcu.html\">Terazi</a> ve <a href=\"/kova-burcu.html\">Kova</a>'dır — bu üçü birlikte \"hava üçgenini\" oluşturur.",
+   "hazir": "Gemini is an <b>air sign</b>. The air element stands for ideas, communication, the mind and relationships. The other air signs are <a href=\"/terazi-burcu.html\">Libra</a> and <a href=\"/kova-burcu.html\">Aquarius</a>, and together the three form the “air triangle.”"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "İkizler bir <b>hava burcudur</b>. Hava elementi fikir, iletişim, zihin ve ilişki enerjisini temsil eder. Diğer hava burçları <a href=\"/terazi-burcu.html\">Terazi</a> ve <a href=\"/kova-burcu.html\">Kova</a>'dır — bu üçü birlikte \"hava üçgenini\" oluşturur."
+   "tr": "Hava elementi İkizler&#x27;e zihinsel çeviklik, iletişim ve sosyallik verir. Fikirler onun yakıtıdır; dünyayı sorularla, sözcüklerle ve merakla keşfeder.",
+   "hazir": "Air gives Gemini mental agility, communication and sociability. Ideas are its fuel; it explores the world through questions, words and curiosity."
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "Hava elementi İkizler&#x27;e zihinsel çeviklik, iletişim ve sosyallik verir. Fikirler onun yakıtıdır; dünyayı sorularla, sözcüklerle ve merakla keşfeder."
+   "tr": "İkizler Burcu Hangi Grup? (Nitelik)",
+   "hazir": "What Modality Is Gemini? (Mutable)"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "İkizler Burcu Hangi Grup? (Nitelik)"
+   "tr": "İkizler <b>değişken</b> gruptandır. Değişken burçlar bir mevsimi kapatıp diğerine bağlar; esneklik, uyum ve dönüştürme enerjisi taşır. Diğer değişken burçları <a href=\"/basak-burcu.html\">Başak</a>, <a href=\"/yay-burcu.html\">Yay</a>, <a href=\"/balik-burcu.html\">Balık</a>'dır.",
+   "hazir": "Gemini is a <b>mutable</b> sign. Mutable signs close one season and bridge it to the next; they carry the energy of flexibility, adaptation and transformation. The other mutable signs are <a href=\"/basak-burcu.html\">Virgo</a>, <a href=\"/yay-burcu.html\">Sagittarius</a> and <a href=\"/balik-burcu.html\">Pisces</a>."
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "İkizler <b>değişken</b> gruptandır. Değişken burçlar bir mevsimi kapatıp diğerine bağlar; esneklik, uyum ve dönüştürme enerjisi taşır. Diğer değişken burçları <a href=\"/basak-burcu.html\">Başak</a>, <a href=\"/yay-burcu.html\">Yay</a>, <a href=\"/balik-burcu.html\">Balık</a>'dır."
+   "tr": "İkizler değişken bir burç olduğu için esnektir, hızlı uyum sağlar ve dönüştürür. Bu esneklik onu çok yönlü kılar; ama aynı akışkanlık, odaklanmayı ve bir yerde durmayı zorlaştırabilir. Aşağıdaki <b>Zodyak Konum Matrisi</b>'nde İkizler'ın element ve niteliğe göre nerede durduğunu görebilirsin.",
+   "hazir": "As a mutable sign, Gemini is flexible, adapts quickly and transforms. That flexibility makes it versatile, but the same fluidity can make focusing and staying in one place harder. In the <b>Zodiac Position Matrix</b> below, you can see where Gemini sits by element and modality."
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "İkizler değişken bir burç olduğu için esnektir, hızlı uyum sağlar ve dönüştürür. Bu esneklik onu çok yönlü kılar; ama aynı akışkanlık, odaklanmayı ve bir yerde durmayı zorlaştırabilir. Aşağıdaki <b>Zodyak Konum Matrisi</b>'nde İkizler'ın element ve niteliğe göre nerede durduğunu görebilirsin."
+   "tr": "İkizler Burcu Sembolü ve Anlamı",
+   "hazir": "Gemini Symbol and Meaning"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "İkizler Burcu Sembolü ve Anlamı"
+   "tr": "İkizler burcunun sembolü, yan yana duran <b>iki figürü (ikizleri)</b> temsil eder. İkilik, çift yönlülük ve zihnin hem bunu hem şunu aynı anda görebilme yeteneğinin simgesidir.",
+   "hazir": "The Gemini symbol represents <b>two figures (the twins)</b> standing side by side. It stands for duality, seeing both sides and the mind’s ability to hold this and that at the same time."
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "İkizler burcunun sembolü, yan yana duran <b>iki figürü (ikizleri)</b> temsil eder. İkilik, çift yönlülük ve zihnin hem bunu hem şunu aynı anda görebilme yeteneğinin simgesidir."
+   "tr": "İkizler Burcu İngilizce (Gemini)",
+   "hazir": "What Does Gemini Mean? Name and Origin"
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "İkizler Burcu İngilizce (Gemini)"
+   "tr": "<b>Gemini</b><span>— \"ikizler\" anlamına gelir · sembolü ♊ · telaffuz: \"Ceminay\"</span>",
+   "hazir": "<b>Gemini</b><span>— Latin for “twins” · symbol ♊ · pronounced “JEM-in-eye”</span>"
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "<b>Gemini</b><span>— \"ikizler\" anlamına gelir · sembolü ♊ · telaffuz: \"Ceminay\"</span>"
+   "tr": "İkizler burcu İngilizce <b>Gemini</b> olarak yazılır. Uluslararası astroloji kaynaklarında burcu bu adla arayabilirsin.",
+   "hazir": "The name <b>Gemini</b> is Latin for “twins,” and Greek myth links the sign to the twin brothers Castor and Pollux. In Turkish, the sign is called İkizler, which also means twins."
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "İkizler burcu İngilizce <b>Gemini</b> olarak yazılır. Uluslararası astroloji kaynaklarında burcu bu adla arayabilirsin."
+   "tr": "İkizler Burcu Kişilik Radarı",
+   "hazir": "Gemini Personality Radar"
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "İkizler Burcu Kişilik Radarı"
+   "tr": "İkizler'ın baskın enerjilerini altı eksende görselleştirdik. Bu değerler kesin bir ölçüm değil; burcun arketip eğilimlerini gösteren sembolik bir haritadır.",
+   "hazir": "We’ve mapped the dominant energies of Gemini across six axes. These values aren’t a precise measurement; they’re a symbolic map of the sign’s archetypal tendencies."
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "İkizler'ın baskın enerjilerini altı eksende görselleştirdik. Bu değerler kesin bir ölçüm değil; burcun arketip eğilimlerini gösteren sembolik bir haritadır."
+   "tr": "Zodyak Konum Matrisi — İkizler Nerede?",
+   "hazir": "Zodiac Position Matrix — Where Does Gemini Sit?"
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "Zodyak Konum Matrisi — İkizler Nerede?"
+   "tr": "Her burç bir element ve bir niteliğin kesişiminde tek bir kareye oturur. Aşağıdaki matriste herhangi bir kareye dokunarak o burcun sayfasına gidebilirsin.",
+   "hazir": "Every sign occupies a single square where one element meets one modality. Tap any square in the matrix below to go to that sign’s page."
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "Her burç bir element ve bir niteliğin kesişiminde tek bir kareye oturur. Aşağıdaki matriste herhangi bir kareye dokunarak o burcun sayfasına gidebilirsin."
+   "tr": "İkizler Burcu Kadını",
+   "hazir": "The Gemini Woman"
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "İkizler Burcu Kadını"
+   "tr": "İkizler burcu kadını canlı, zeki ve sohbeti kuvvetlidir. Meraklı ve espirili yapısıyla dikkat çeker; sıkıcılıktan kaçar, zihinsel olarak uyarılmaya ihtiyaç duyar.",
+   "hazir": "The Gemini woman is lively, smart and a great conversationalist. Her curious, witty nature gets noticed; she avoids boredom and needs mental stimulation."
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "İkizler burcu kadını canlı, zeki ve sohbeti kuvvetlidir. Meraklı ve espirili yapısıyla dikkat çeker; sıkıcılıktan kaçar, zihinsel olarak uyarılmaya ihtiyaç duyar."
+   "tr": "İlişkilerde arkadaşlığı ve iletişimi önemser; konuşabildiği, gülüşebildiği ve birlikte öğrenebildiği bir partneri takdir eder. Özgürlüğüne ve zihinsel alanına saygı duyulmasını ister.",
+   "hazir": "In relationships she values friendship and communication, and she appreciates a partner she can talk with, laugh with and learn alongside. She wants her freedom and mental space respected."
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "İlişkilerde arkadaşlığı ve iletişimi önemser; konuşabildiği, gülüşebildiği ve birlikte öğrenebildiği bir partneri takdir eder. Özgürlüğüne ve zihinsel alanına saygı duyulmasını ister."
+   "tr": "İkizler Burcu Erkeği",
+   "hazir": "The Gemini Man"
   },
   {
    "id": 106,
    "tur": "html",
-   "tr": "İkizler Burcu Erkeği"
+   "tr": "İkizler burcu erkeği zeki, sosyal ve çok yönlüdür. Fikirlerle, sözcüklerle ve insanlarla arası iyidir; her ortama uyum sağlar, sohbetiyle çevresini sarar.",
+   "hazir": "The Gemini man is smart, social and versatile. He gets along well with ideas, words and people; he adapts to any setting and wins people over with his conversation."
   },
   {
    "id": 107,
    "tur": "html",
-   "tr": "İkizler burcu erkeği zeki, sosyal ve çok yönlüdür. Fikirlerle, sözcüklerle ve insanlarla arası iyidir; her ortama uyum sağlar, sohbetiyle çevresini sarar."
+   "tr": "Aşkta zihinsel çekime ihtiyaç duyar; onu güldüren, düşündüren ve şaşırtan biriyle canlanır. Rutin ve tekdüzelik onu çabuk sıkabilir; tazelik ve merak ilişkiyi ayakta tutar.",
+   "hazir": "In love he needs a mental connection; he comes alive with someone who makes him laugh, think and wonder. Routine and monotony can bore him quickly; freshness and curiosity keep the relationship going."
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "Aşkta zihinsel çekime ihtiyaç duyar; onu güldüren, düşündüren ve şaşırtan biriyle canlanır. Rutin ve tekdüzelik onu çabuk sıkabilir; tazelik ve merak ilişkiyi ayakta tutar."
+   "tr": "Aşk ve İlişkilerde İkizler",
+   "hazir": "Gemini in Love and Relationships"
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Aşk ve İlişkilerde İkizler"
+   "tr": "Aşkta İkizler oyunbaz, meraklı ve iletişime açıktır. Zihinsel uyumu fiziksel çekim kadar önemser; konuşmak, tartışmak ve birlikte keşfetmek onun için bağ kurmanın yoludur.",
+   "hazir": "In love, Gemini is playful, curious and open to communication. It values mental compatibility as much as physical attraction; talking, debating and exploring together are how it bonds."
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "Aşkta İkizler oyunbaz, meraklı ve iletişime açıktır. Zihinsel uyumu fiziksel çekim kadar önemser; konuşmak, tartışmak ve birlikte keşfetmek onun için bağ kurmanın yoludur."
+   "tr": "Kararsızlığı ve değişkenliği zaman zaman partneri yorabilir. Ona alan tanıyan, merakını besleyen ve sohbetine ayak uydurabilen biriyle en canlı ve mutlu halindedir.",
+   "hazir": "Its indecision and changeability can sometimes wear a partner out. With someone who gives it space, feeds its curiosity and can keep up with its conversation, Gemini is at its most lively and happy."
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "Kararsızlığı ve değişkenliği zaman zaman partneri yorabilir. Ona alan tanıyan, merakını besleyen ve sohbetine ayak uydurabilen biriyle en canlı ve mutlu halindedir."
+   "tr": "Kariyer ve Para Hayatında İkizler",
+   "hazir": "Gemini Career and Money"
   },
   {
    "id": 112,
    "tur": "html",
-   "tr": "Kariyer ve Para Hayatında İkizler"
+   "tr": "İkizler; iletişim, çeşitlilik ve zihinsel hareket gerektiren alanlarda parlar. Yazarlık, gazetecilik, pazarlama, satış, öğretmenlik, sosyal medya ve ticaret doğal alanlarıdır. Aynı anda birçok işi yürütebilir.",
+   "hazir": "Gemini shines in fields that call for communication, variety and mental movement. Writing, journalism, marketing, sales, teaching, social media and trade are its natural territory. It can juggle many tasks at once."
   },
   {
    "id": 113,
    "tur": "html",
-   "tr": "İkizler; iletişim, çeşitlilik ve zihinsel hareket gerektiren alanlarda parlar. Yazarlık, gazetecilik, pazarlama, satış, öğretmenlik, sosyal medya ve ticaret doğal alanlarıdır. Aynı anda birçok işi yürütebilir."
+   "tr": "Tekdüze, tekrarlı ve sessiz ortamlarda sıkılabilir. En iyi, çeşitliliğin ve insan etkileşiminin olduğu, zihnini sürekli meşgul eden işlerde performans gösterir.",
+   "hazir": "It can get bored in monotonous, repetitive or quiet settings. Gemini performs best in jobs with variety and human interaction that keep its mind constantly busy."
   },
   {
    "id": 114,
-   "tur": "html",
-   "tr": "Tekdüze, tekrarlı ve sessiz ortamlarda sıkılabilir. En iyi, çeşitliliğin ve insan etkileşiminin olduğu, zihnini sürekli meşgul eden işlerde performans gösterir."
-  },
-  {
-   "id": 115,
    "tur": "html",
    "tr": "Işık Yanı",
    "hazir": "Light Side"
   },
   {
-   "id": 116,
+   "id": 115,
    "tur": "html",
-   "tr": "Zekâ, iletişim, uyum, espri, merak, çok yönlülük, öğrenme sevgisi"
+   "tr": "Zekâ, iletişim, uyum, espri, merak, çok yönlülük, öğrenme sevgisi",
+   "hazir": "Intelligence, communication, adaptability, wit, curiosity, versatility, a love of learning"
   },
   {
-   "id": 117,
+   "id": 116,
    "tur": "html",
    "tr": "Gölge Yanı",
    "hazir": "Shadow Side"
   },
   {
+   "id": 117,
+   "tur": "html",
+   "tr": "Kararsızlık, dağınıklık, yüzeysellik, huzursuzluk, sözünde durmakta zorlanma",
+   "hazir": "Indecision, scattered focus, superficiality, restlessness, trouble keeping its word"
+  },
+  {
    "id": 118,
    "tur": "html",
-   "tr": "Kararsızlık, dağınıklık, yüzeysellik, huzursuzluk, sözünde durmakta zorlanma"
+   "tr": "Yükselen İkizler",
+   "hazir": "Gemini Rising"
   },
   {
    "id": 119,
    "tur": "html",
-   "tr": "Yükselen İkizler"
+   "tr": "Yükselen İkizler olan kişiler canlı, konuşkan ve genç enerjili bir ilk izlenim bırakır. Meraklı bakışları ve kıvrak zekâlarıyla hemen fark edilirler; sohbete açıktırlar.",
+   "hazir": "People with Gemini rising make a lively, talkative and youthful first impression. They’re noticed right away for their curious eyes and quick wit, and they’re always up for a conversation."
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "Yükselen İkizler olan kişiler canlı, konuşkan ve genç enerjili bir ilk izlenim bırakır. Meraklı bakışları ve kıvrak zekâlarıyla hemen fark edilirler; sohbete açıktırlar."
+   "tr": "Genellikle hareketli, esprili ve uyumlu görünürler. Hayata merakla ve zihinsel bir çeviklikle yaklaşırlar.",
+   "hazir": "They usually seem active, witty and easygoing, and they approach life with curiosity and mental agility."
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "Genellikle hareketli, esprili ve uyumlu görünürler. Hayata merakla ve zihinsel bir çeviklikle yaklaşırlar."
+   "tr": "Not: Yükselen burç yalnızca doğum tarihinden hesaplanamaz; doğduğun saat ve yer de gerekir. Yükselenin hakkında daha fazlası için <a href=\"/yukselen-burc-nedir.html\">Yükselen Burç Nedir?</a> yazımıza göz atabilir, ücretsiz <a href=\"/dogum-haritasi-hesaplama.html\">doğum haritanı</a> çıkarabilirsin.",
+   "hazir": "Note: Your rising sign can’t be calculated from your birth date alone; you also need your time and place of birth. To learn more, read our <a href=\"/yukselen-burc-nedir.html\">What Is a Rising Sign?</a> guide, or calculate your free <a href=\"/dogum-haritasi-hesaplama.html\">birth chart</a>."
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "Not: Yükselen burç yalnızca doğum tarihinden hesaplanamaz; doğduğun saat ve yer de gerekir. Yükselenin hakkında daha fazlası için <a href=\"/yukselen-burc-nedir.html\">Yükselen Burç Nedir?</a> yazımıza göz atabilir, ücretsiz <a href=\"/dogum-haritasi-hesaplama.html\">doğum haritanı</a> çıkarabilirsin."
+   "tr": "İkizler ile Uyumlu ve Zorlu Burçlar",
+   "hazir": "Gemini Compatibility: Best and Most Challenging Matches"
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "İkizler ile Uyumlu ve Zorlu Burçlar"
+   "tr": "Astrolojide uyum, yalnızca güneş burcuna bakılarak kesin belirlenmez; iki kişinin tüm doğum haritası önemlidir. Yine de güneş burçları sembolik bir çerçeve sunar. Aşağıdaki <b>Uyum Gezgini</b> ile herhangi bir burca dokunup İkizler ile uyumunu keşfedebilirsin.",
+   "hazir": "In astrology, compatibility can’t be settled by looking at Sun signs alone; both people’s full birth charts matter. Still, Sun signs offer a symbolic frame. With the <b>Compatibility Explorer</b> below, tap any sign to explore its compatibility with Gemini."
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "Astrolojide uyum, yalnızca güneş burcuna bakılarak kesin belirlenmez; iki kişinin tüm doğum haritası önemlidir. Yine de güneş burçları sembolik bir çerçeve sunar. Aşağıdaki <b>Uyum Gezgini</b> ile herhangi bir burca dokunup İkizler ile uyumunu keşfedebilirsin."
+   "tr": "İkizler ile Doğal Akan Burçlar",
+   "hazir": "Natural Matches for Gemini"
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "İkizler ile Doğal Akan Burçlar"
+   "tr": "<span class=\"g\">♎︎</span><a href=\"/terazi-burcu.html\">Terazi</a>",
+   "hazir": "<span class=\"g\">♎︎</span><a href=\"/terazi-burcu.html\">Libra</a>"
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "<span class=\"g\">♎︎</span><a href=\"/terazi-burcu.html\">Terazi</a>"
+   "tr": "İkisi de hava burcu — İkizler ve Terazi aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır.",
+   "hazir": "Both are air signs, so Gemini and Libra speak the same language. The pairing leans toward a natural flow, a shared rhythm and a warm, easy harmony."
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "İkisi de hava burcu — İkizler ve Terazi aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır."
+   "tr": "<span class=\"g\">♒︎</span><a href=\"/kova-burcu.html\">Kova</a>",
+   "hazir": "<span class=\"g\">♒︎</span><a href=\"/kova-burcu.html\">Aquarius</a>"
   },
   {
    "id": 128,
    "tur": "html",
-   "tr": "<span class=\"g\">♒︎</span><a href=\"/kova-burcu.html\">Kova</a>"
+   "tr": "İkisi de hava burcu — İkizler ve Kova aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır.",
+   "hazir": "Both are air signs, so Gemini and Aquarius speak the same language. The pairing leans toward a natural flow, a shared rhythm and a warm, easy harmony."
   },
   {
    "id": 129,
    "tur": "html",
-   "tr": "İkisi de hava burcu — İkizler ve Kova aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır."
+   "tr": "<span class=\"g\">♌︎</span><a href=\"/aslan-burcu.html\">Aslan</a>",
+   "hazir": "<span class=\"g\">♌︎</span><a href=\"/aslan-burcu.html\">Leo</a>"
   },
   {
    "id": 130,
    "tur": "html",
-   "tr": "<span class=\"g\">♌︎</span><a href=\"/aslan-burcu.html\">Aslan</a>"
+   "tr": "Hava ve Ateş birbirini körükler; İkizler ile Aslan arasında kolay iletişim ve destekleyici, canlı bir çekim doğar.",
+   "hazir": "Air and fire feed each other: between Gemini and Leo there’s easy communication and a lively, supportive attraction."
   },
   {
    "id": 131,
    "tur": "html",
-   "tr": "Hava ve Ateş birbirini körükler; İkizler ile Aslan arasında kolay iletişim ve destekleyici, canlı bir çekim doğar."
+   "tr": "<span class=\"g\">♈︎</span><a href=\"/koc-burcu.html\">Koç</a>",
+   "hazir": "<span class=\"g\">♈︎</span><a href=\"/koc-burcu.html\">Aries</a>"
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "<span class=\"g\">♈︎</span><a href=\"/koc-burcu.html\">Koç</a>"
+   "tr": "Hava ve Ateş birbirini körükler; İkizler ile Koç arasında kolay iletişim ve destekleyici, canlı bir çekim doğar.",
+   "hazir": "Air and fire feed each other: between Gemini and Aries there’s easy communication and a lively, supportive attraction."
   },
   {
    "id": 133,
    "tur": "html",
-   "tr": "Hava ve Ateş birbirini körükler; İkizler ile Koç arasında kolay iletişim ve destekleyici, canlı bir çekim doğar."
+   "tr": "<span class=\"g\">♐︎</span><a href=\"/yay-burcu.html\">Yay</a>",
+   "hazir": "<span class=\"g\">♐︎</span><a href=\"/yay-burcu.html\">Sagittarius</a>"
   },
   {
    "id": 134,
    "tur": "html",
-   "tr": "<span class=\"g\">♐︎</span><a href=\"/yay-burcu.html\">Yay</a>"
+   "tr": "Zodyağın karşıt uçları: İkizler ile Yay birbirini hem güçlü biçimde çeker hem dengeler; farklarını kabul ederlerse birbirini tamamlar.",
+   "hazir": "Opposite ends of the zodiac: Gemini and Sagittarius pull strongly toward each other and balance each other too. If they accept their differences, they complete each other."
   },
   {
    "id": 135,
    "tur": "html",
-   "tr": "Zodyağın karşıt uçları: İkizler ile Yay birbirini hem güçlü biçimde çeker hem dengeler; farklarını kabul ederlerse birbirini tamamlar."
+   "tr": "İkizler'ın Sabır İsteyeceği Burçlar",
+   "hazir": "Signs That Test Gemini’s Patience"
   },
   {
    "id": 136,
-   "tur": "html",
-   "tr": "İkizler'ın Sabır İsteyeceği Burçlar"
-  },
-  {
-   "id": 137,
    "tur": "html",
    "tr": "Zorlu eşleşmeler çoğu zaman en çok büyüme getiren ilişkilerdir; emek ve anlayışla, gerilim bir öğretmene dönüşebilir.",
    "hazir": "Challenging matches are often the relationships that bring the most growth. With effort and understanding, tension can become a teacher."
   },
   {
+   "id": 137,
+   "tur": "html",
+   "tr": "<span class=\"g\">♍︎</span><a href=\"/basak-burcu.html\">Başak</a>",
+   "hazir": "<span class=\"g\">♍︎</span><a href=\"/basak-burcu.html\">Virgo</a>"
+  },
+  {
    "id": 138,
    "tur": "html",
-   "tr": "<span class=\"g\">♍︎</span><a href=\"/basak-burcu.html\">Başak</a>"
+   "tr": "İkizler ve Başak farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir.",
+   "hazir": "Gemini and Virgo move at different rhythms. It’s a spark-filled bond that helps both grow, and it gets stronger with patience and mutual understanding."
   },
   {
    "id": 139,
    "tur": "html",
-   "tr": "İkizler ve Başak farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir."
+   "tr": "<span class=\"g\">♓︎</span><a href=\"/balik-burcu.html\">Balık</a>",
+   "hazir": "<span class=\"g\">♓︎</span><a href=\"/balik-burcu.html\">Pisces</a>"
   },
   {
    "id": 140,
    "tur": "html",
-   "tr": "<span class=\"g\">♓︎</span><a href=\"/balik-burcu.html\">Balık</a>"
+   "tr": "İkizler ve Balık farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir.",
+   "hazir": "Gemini and Pisces move at different rhythms. It’s a spark-filled bond that helps both grow, and it gets stronger with patience and mutual understanding."
   },
   {
    "id": 141,
    "tur": "html",
-   "tr": "İkizler ve Balık farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir."
+   "tr": "<span class=\"g\">♏︎</span><a href=\"/akrep-burcu.html\">Akrep</a>",
+   "hazir": "<span class=\"g\">♏︎</span><a href=\"/akrep-burcu.html\">Scorpio</a>"
   },
   {
    "id": 142,
    "tur": "html",
-   "tr": "<span class=\"g\">♏︎</span><a href=\"/akrep-burcu.html\">Akrep</a>"
+   "tr": "İkizler ile Akrep farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler.",
+   "hazir": "Gemini and Scorpio speak different languages. Getting in sync takes some fine-tuning, but they can teach each other a lot."
   },
   {
    "id": 143,
    "tur": "html",
-   "tr": "İkizler ile Akrep farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler."
+   "tr": "<span class=\"g\">♑︎</span><a href=\"/oglak-burcu.html\">Oğlak</a>",
+   "hazir": "<span class=\"g\">♑︎</span><a href=\"/oglak-burcu.html\">Capricorn</a>"
   },
   {
    "id": 144,
    "tur": "html",
-   "tr": "<span class=\"g\">♑︎</span><a href=\"/oglak-burcu.html\">Oğlak</a>"
+   "tr": "İkizler ile Oğlak farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler.",
+   "hazir": "Gemini and Capricorn speak different languages. Getting in sync takes some fine-tuning, but they can teach each other a lot."
   },
   {
    "id": 145,
    "tur": "html",
-   "tr": "İkizler ile Oğlak farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler."
+   "tr": "<span class=\"g\">♋︎</span><a href=\"/yengec-burcu.html\">Yengeç</a>",
+   "hazir": "<span class=\"g\">♋︎</span><a href=\"/yengec-burcu.html\">Cancer</a>"
   },
   {
    "id": 146,
    "tur": "html",
-   "tr": "<span class=\"g\">♋︎</span><a href=\"/yengec-burcu.html\">Yengeç</a>"
+   "tr": "Komşu burçlar İkizler ve Yengeç: tanıdık ama farklı enerjiler; küçük ayarlarla yumuşayan, öğretici bir bağ.",
+   "hazir": "Neighboring signs Gemini and Cancer: familiar yet different energies. It’s a bond that softens with small adjustments and teaches them both something."
   },
   {
    "id": 147,
-   "tur": "html",
-   "tr": "Komşu burçlar İkizler ve Yengeç: tanıdık ama farklı enerjiler; küçük ayarlarla yumuşayan, öğretici bir bağ."
-  },
-  {
-   "id": 148,
    "tur": "html",
    "tr": "İkinizin uyumunu merak mı ediyorsun?",
    "hazir": "Curious how compatible you two are?"
   },
   {
-   "id": 149,
+   "id": 148,
    "tur": "html",
    "tr": "İki isim ve iki doğum tarihiyle sembolik uyum yorumunu hemen keşfet — ya da tüm haritayı kapsayan detaylı sinastri raporunu al.",
    "hazir": "Get a symbolic compatibility reading right away with two names and two birth dates, or order a detailed synastry report that covers both full charts."
   },
   {
-   "id": 150,
+   "id": 149,
    "tur": "html",
    "tr": "Ücretsiz Uyum Testi'ni dene →",
    "hazir": "Try the free Compatibility Test →"
   },
   {
-   "id": 151,
+   "id": 150,
    "tur": "html",
    "tr": "Detaylı Sinastri (İlişki) Raporu →",
    "hazir": "Detailed Synastry Report →"
   },
   {
+   "id": 151,
+   "tur": "html",
+   "tr": "Ünlü İkizler Burçları",
+   "hazir": "Famous Geminis"
+  },
+  {
    "id": 152,
    "tur": "html",
-   "tr": "Ünlü İkizler Burçları"
+   "tr": "İkizler burcunun karakterini taşıyan tanınmış isimlerden bazıları:",
+   "hazir": "Some well-known people who carry the Gemini character:"
   },
   {
    "id": 153,
    "tur": "html",
-   "tr": "İkizler burcunun karakterini taşıyan tanınmış isimlerden bazıları:"
+   "tr": "<span><b>Kenan İmirzalıoğlu</b> · 18 Haziran</span><span><b>Gülşen</b> · 29 Mayıs</span><span><b>Kerem Bürsin</b> · 4 Haziran</span><span><b>Angelina Jolie</b> · 4 Haziran</span><span><b>Johnny Depp</b> · 9 Haziran</span><span><b>Marilyn Monroe</b> · 1 Haziran</span>",
+   "hazir": "<span><b>Paul McCartney</b> · June 18</span><span><b>Morgan Freeman</b> · June 1</span><span><b>Natalie Portman</b> · June 9</span><span><b>Angelina Jolie</b> · June 4</span><span><b>Johnny Depp</b> · June 9</span><span><b>Marilyn Monroe</b> · June 1</span>"
   },
   {
    "id": 154,
    "tur": "html",
-   "tr": "<span><b>Kenan İmirzalıoğlu</b> · 18 Haziran</span><span><b>Gülşen</b> · 29 Mayıs</span><span><b>Kerem Bürsin</b> · 4 Haziran</span><span><b>Angelina Jolie</b> · 4 Haziran</span><span><b>Johnny Depp</b> · 9 Haziran</span><span><b>Marilyn Monroe</b> · 1 Haziran</span>"
+   "tr": "İkizler Burcu Günlük ve Haftalık Yorum",
+   "hazir": "Gemini Weekly and Yearly Horoscope"
   },
   {
    "id": 155,
    "tur": "html",
-   "tr": "İkizler Burcu Günlük ve Haftalık Yorum"
+   "tr": "İkizler'ın genel karakteri kalıcıdır; ama gökyüzü her gün değişir. Bu haftanın ve önümüzdeki yılın enerjisini gerçek gökyüzüne dayalı okumak istersen:",
+   "hazir": "The core Gemini character stays the same, but the sky changes every day. If you want a reading of this week’s energy and the year ahead, based on the real sky:"
   },
   {
    "id": 156,
    "tur": "html",
-   "tr": "İkizler'ın genel karakteri kalıcıdır; ama gökyüzü her gün değişir. Bu haftanın ve önümüzdeki yılın enerjisini gerçek gökyüzüne dayalı okumak istersen:"
+   "tr": "<a href=\"/haftalik-burc-yorumlari/ikizler.html\"><b>İkizler Haftalık Yorum →</b><small>İkizler için bu haftanın enerjisi</small></a><a href=\"/2027-burc-yorumlari.html\"><b>2027 Burç Yorumları →</b><small>12 burç için yıl boyu rehber</small></a>",
+   "hazir": "<a href=\"/haftalik-burc-yorumlari/ikizler.html\"><b>Gemini Weekly Horoscope →</b><small>This week’s energy for Gemini</small></a><a href=\"/2027-burc-yorumlari.html\"><b>2027 Horoscopes →</b><small>A year-long guide for all 12 signs</small></a>"
   },
   {
    "id": 157,
    "tur": "html",
-   "tr": "<a href=\"/haftalik-burc-yorumlari/ikizler.html\"><b>İkizler Haftalık Yorum →</b><small>İkizler için bu haftanın enerjisi</small></a><a href=\"/2027-burc-yorumlari.html\"><b>2027 Burç Yorumları →</b><small>12 burç için yıl boyu rehber</small></a>"
+   "tr": "İkizler Burcu Hakkında Sık Sorulan Sorular",
+   "hazir": "Frequently Asked Questions About Gemini"
   },
   {
    "id": 158,
    "tur": "html",
-   "tr": "İkizler Burcu Hakkında Sık Sorulan Sorular"
+   "tr": "İkizler burcu hangi tarihler arasıdır?",
+   "hazir": "What are the Gemini dates?"
   },
   {
    "id": 159,
    "tur": "html",
-   "tr": "İkizler burcu hangi tarihler arasıdır?"
+   "tr": "İkizler burcu 21 Mayıs – 20 Haziran tarihleri arasında doğanları kapsar. İlkbaharın sonu&#x27;na denk gelir; hava elementine ve değişken niteliğe bağlıdır, yöneticisi Merkür.",
+   "hazir": "Gemini covers people born between May 21 and June 20. It falls in late spring, belongs to the air element and the mutable modality, and is ruled by Mercury."
   },
   {
    "id": 160,
    "tur": "html",
-   "tr": "İkizler burcu 21 Mayıs – 20 Haziran tarihleri arasında doğanları kapsar. İlkbaharın sonu&#x27;na denk gelir; hava elementine ve değişken niteliğe bağlıdır, yöneticisi Merkür."
+   "tr": "İkizler burcu hangi element?",
+   "hazir": "What element is Gemini?"
   },
   {
    "id": 161,
    "tur": "html",
-   "tr": "İkizler burcu hangi element?"
+   "tr": "İkizler bir hava burcudur. Hava elementi fikir, iletişim, zihin ve ilişki enerjisini temsil eder. Diğer hava burçları Terazi ve Kova&#x27;dır.",
+   "hazir": "Gemini is an air sign. Air stands for ideas, communication, the mind and relationships. The other air signs are Libra and Aquarius."
   },
   {
    "id": 162,
    "tur": "html",
-   "tr": "İkizler bir hava burcudur. Hava elementi fikir, iletişim, zihin ve ilişki enerjisini temsil eder. Diğer hava burçları Terazi ve Kova&#x27;dır."
+   "tr": "İkizler burcu hangi grup? (nitelik)",
+   "hazir": "Is Gemini cardinal, fixed or mutable?"
   },
   {
    "id": 163,
    "tur": "html",
-   "tr": "İkizler burcu hangi grup? (nitelik)"
+   "tr": "İkizler değişken (kardinal/sabit/değişken) gruptandır. Değişken burçlar bir mevsimi kapatıp diğerine bağlar; esneklik, uyum ve dönüştürme enerjisi taşır.",
+   "hazir": "Gemini is a mutable sign. Mutable signs close one season and bridge it to the next; they carry the energy of flexibility, adaptation and transformation."
   },
   {
    "id": 164,
    "tur": "html",
-   "tr": "İkizler değişken (kardinal/sabit/değişken) gruptandır. Değişken burçlar bir mevsimi kapatıp diğerine bağlar; esneklik, uyum ve dönüştürme enerjisi taşır."
+   "tr": "İkizler burcu İngilizce nasıl yazılır?",
+   "hazir": "What does Gemini mean?"
   },
   {
    "id": 165,
    "tur": "html",
-   "tr": "İkizler burcu İngilizce nasıl yazılır?"
+   "tr": "İkizler burcu İngilizce &quot;Gemini&quot; olarak yazılır; sembolü ♊&#x27;dir.",
+   "hazir": "Gemini is Latin for “twins,” and its symbol is ♊. In Turkish the sign is called İkizler, which also means twins."
   },
   {
    "id": 166,
    "tur": "html",
-   "tr": "İkizler burcu İngilizce &quot;Gemini&quot; olarak yazılır; sembolü ♊&#x27;dir."
+   "tr": "İkizler burcu hangi burçla anlaşır?",
+   "hazir": "Who is Gemini most compatible with?"
   },
   {
    "id": 167,
    "tur": "html",
-   "tr": "İkizler burcu hangi burçla anlaşır?"
+   "tr": "İkizler; özellikle Terazi, Kova, Aslan, Koç ile doğal bir uyum eğilimi taşır. Yine de gerçek uyum yalnızca güneş burcuna değil, iki kişinin tüm doğum haritasına bağlıdır.",
+   "hazir": "Gemini tends to get along naturally with Libra, Aquarius, Leo and Aries. Still, real compatibility depends on both people’s full birth charts, not just their Sun signs."
   },
   {
    "id": 168,
    "tur": "html",
-   "tr": "İkizler; özellikle Terazi, Kova, Aslan, Koç ile doğal bir uyum eğilimi taşır. Yine de gerçek uyum yalnızca güneş burcuna değil, iki kişinin tüm doğum haritasına bağlıdır."
+   "tr": "İkizler burcu kadını nasıldır?",
+   "hazir": "What is a Gemini woman like?"
   },
   {
    "id": 169,
    "tur": "html",
-   "tr": "İkizler burcu kadını nasıldır?"
+   "tr": "İkizler burcu kadını canlı, zeki ve sohbeti kuvvetlidir.",
+   "hazir": "The Gemini woman is lively, smart and a great conversationalist."
   },
   {
    "id": 170,
    "tur": "html",
-   "tr": "İkizler burcu kadını canlı, zeki ve sohbeti kuvvetlidir."
+   "tr": "İkizler burcu erkeği nasıldır?",
+   "hazir": "What is a Gemini man like?"
   },
   {
    "id": 171,
    "tur": "html",
-   "tr": "İkizler burcu erkeği nasıldır?"
+   "tr": "İkizler burcu erkeği zeki, sosyal ve çok yönlüdür.",
+   "hazir": "The Gemini man is smart, social and versatile."
   },
   {
    "id": 172,
    "tur": "html",
-   "tr": "İkizler burcu erkeği zeki, sosyal ve çok yönlüdür."
+   "tr": "İkizler burcu hangi burçlarla zorlanır?",
+   "hazir": "Which signs are least compatible with Gemini?"
   },
   {
    "id": 173,
    "tur": "html",
-   "tr": "İkizler burcu hangi burçlarla zorlanır?"
+   "tr": "İkizler; Başak ve Balık ve benzeri farklı ritimli burçlarla daha çok sabır ve anlayış gerektiren bir dinamik yaşayabilir. Ancak astrolojide uyumsuzluk bir kader değil, farklı ritimlerin karşılaşmasıdır.",
+   "hazir": "With Virgo, Pisces and other signs that move at a different rhythm, Gemini may face a dynamic that calls for more patience and understanding. In astrology, though, incompatibility isn’t fate; it’s two different rhythms meeting."
   },
   {
    "id": 174,
-   "tur": "html",
-   "tr": "İkizler; Başak ve Balık ve benzeri farklı ritimli burçlarla daha çok sabır ve anlayış gerektiren bir dinamik yaşayabilir. Ancak astrolojide uyumsuzluk bir kader değil, farklı ritimlerin karşılaşmasıdır."
-  },
-  {
-   "id": 175,
    "tur": "html",
    "tr": "Peki ya senin haritan?",
    "hazir": "What about your own chart?"
   },
   {
-   "id": 176,
+   "id": 175,
    "tur": "html",
    "tr": "Güneş burcun buzdağının yalnızca görünen ucu. Ay'ın, yükselenin ve tüm gezegenlerin senin için ne söylüyor?",
    "hazir": "Your Sun sign is only the tip of the iceberg. What do your Moon, your rising sign and all your planets say about you?"
   },
   {
-   "id": 177,
+   "id": 176,
    "tur": "html",
    "tr": "Kişiye özel doğum haritası raporunu al →",
    "hazir": "Get your personal birth chart report →"
   },
   {
-   "id": 178,
+   "id": 177,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 179,
+   "id": 178,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 180,
+   "id": 179,
    "tur": "html",
    "tr": "Kendi haritanın tamamını okumak ister misin?",
    "hazir": "Want a reading of your whole chart?"
   },
   {
-   "id": 181,
+   "id": 180,
    "tur": "html",
    "tr": "<b>Doğum Haritası Analizi (Haritanı Tanı)</b><span>Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.</span><em>20+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Birth Chart Report</b><span>Sun, Moon and rising sign, a reading of each of the 12 houses, love, career, money, life purpose and dated forecasts for the next 12 months.</span><em>20+ page PDF · {{PRICE:natal}}</em>"
   },
   {
-   "id": 182,
+   "id": 181,
    "tur": "html",
    "tr": "<b>Aşk Haritası</b><span>Aşk dilin, partner profilin, tanışma ortamları ve önümüzdeki 24 ayın aşk dönemleri.</span><em>11+ sayfa PDF · ₺350</em>",
    "hazir": "<b>Love Chart</b><span>Your love language, your partner profile, where you’re likely to meet, and your love periods over the next 24 months.</span><em>11+ page PDF · {{PRICE:ask}}</em>"
   },
   {
-   "id": 183,
+   "id": 182,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 184,
+   "id": 183,
    "tur": "html",
    "tr": "Astroloji binlerce yıllık sembolik bir gelenektir; kesin bir kader iddiası değil, öz-farkındalık aracıdır.",
    "hazir": "Astrology is a symbolic tradition thousands of years old. It doesn’t claim to predict a fixed fate; it’s a tool for self-awareness."
   },
   {
-   "id": 185,
+   "id": 184,
    "tur": "html",
    "tr": "Tüm Burçlar",
    "hazir": "All Zodiac Signs"
   },
   {
-   "id": 186,
+   "id": 185,
    "tur": "html",
-   "tr": "<a href=\"/koc-burcu.html\"><span class=\"g\">♈︎</span>Koç</a><a href=\"/boga-burcu.html\"><span class=\"g\">♉︎</span>Boğa</a><a href=\"/ikizler-burcu.html\" class=\"aktif\"><span class=\"g\">♊︎</span>İkizler</a><a href=\"/yengec-burcu.html\"><span class=\"g\">♋︎</span>Yengeç</a><a href=\"/aslan-burcu.html\"><span class=\"g\">♌︎</span>Aslan</a><a href=\"/basak-burcu.html\"><span class=\"g\">♍︎</span>Başak</a><a href=\"/terazi-burcu.html\"><span class=\"g\">♎︎</span>Terazi</a><a href=\"/akrep-burcu.html\"><span class=\"g\">♏︎</span>Akrep</a><a href=\"/yay-burcu.html\"><span class=\"g\">♐︎</span>Yay</a><a href=\"/oglak-burcu.html\"><span class=\"g\">♑︎</span>Oğlak</a><a href=\"/kova-burcu.html\"><span class=\"g\">♒︎</span>Kova</a><a href=\"/balik-burcu.html\"><span class=\"g\">♓︎</span>Balık</a>"
+   "tr": "<a href=\"/koc-burcu.html\"><span class=\"g\">♈︎</span>Koç</a><a href=\"/boga-burcu.html\"><span class=\"g\">♉︎</span>Boğa</a><a href=\"/ikizler-burcu.html\" class=\"aktif\"><span class=\"g\">♊︎</span>İkizler</a><a href=\"/yengec-burcu.html\"><span class=\"g\">♋︎</span>Yengeç</a><a href=\"/aslan-burcu.html\"><span class=\"g\">♌︎</span>Aslan</a><a href=\"/basak-burcu.html\"><span class=\"g\">♍︎</span>Başak</a><a href=\"/terazi-burcu.html\"><span class=\"g\">♎︎</span>Terazi</a><a href=\"/akrep-burcu.html\"><span class=\"g\">♏︎</span>Akrep</a><a href=\"/yay-burcu.html\"><span class=\"g\">♐︎</span>Yay</a><a href=\"/oglak-burcu.html\"><span class=\"g\">♑︎</span>Oğlak</a><a href=\"/kova-burcu.html\"><span class=\"g\">♒︎</span>Kova</a><a href=\"/balik-burcu.html\"><span class=\"g\">♓︎</span>Balık</a>",
+   "hazir": "<a href=\"/koc-burcu.html\"><span class=\"g\">♈︎</span>Aries</a><a href=\"/boga-burcu.html\"><span class=\"g\">♉︎</span>Taurus</a><a href=\"/ikizler-burcu.html\" class=\"aktif\"><span class=\"g\">♊︎</span>Gemini</a><a href=\"/yengec-burcu.html\"><span class=\"g\">♋︎</span>Cancer</a><a href=\"/aslan-burcu.html\"><span class=\"g\">♌︎</span>Leo</a><a href=\"/basak-burcu.html\"><span class=\"g\">♍︎</span>Virgo</a><a href=\"/terazi-burcu.html\"><span class=\"g\">♎︎</span>Libra</a><a href=\"/akrep-burcu.html\"><span class=\"g\">♏︎</span>Scorpio</a><a href=\"/yay-burcu.html\"><span class=\"g\">♐︎</span>Sagittarius</a><a href=\"/oglak-burcu.html\"><span class=\"g\">♑︎</span>Capricorn</a><a href=\"/kova-burcu.html\"><span class=\"g\">♒︎</span>Aquarius</a><a href=\"/balik-burcu.html\"><span class=\"g\">♓︎</span>Pisces</a>"
   },
   {
-   "id": 187,
+   "id": 186,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 188,
+   "id": 187,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 189,
+   "id": 188,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 190,
+   "id": 189,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Kader Matrisi Uyum Raporu – İki Doğum Tarihinden 30+ Sayfa İlişki Analizi | Astro Yuvam"
+   "tr": "Kader Matrisi Uyum Raporu – İki Doğum Tarihinden 30+ Sayfa İlişki Analizi | Astro Yuvam",
+   "hazir": "Destiny Matrix Compatibility Report: 30+ Page Couple Reading | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "İki kişinin doğum tarihinden hesaplanan oktagramların birleşimiyle, 22 Büyük Arkana'nın diliyle hazırlanan 30+ sayfalık kişiye özel Kader Matrisi Uyum raporu. Ortak merkez, aşk-para-karmik hatlar, bağlanma dinamikleri, blokajlar, uyum metrikleri ve kriz-çözüm rehberi. Gün içinde e-postanda PDF.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "A 30+ page Destiny Matrix compatibility reading built from both birth dates: your shared center, love, money and karmic lines, blockages and a crisis guide."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Kader Matrisi Uyum Raporu – İlişki Analizi | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Destiny Matrix Compatibility Report: Relationship Reading | Astro Yuvam"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "İki doğum tarihinden hesaplanan oktagramların birleşimiyle, 22 Büyük Arkana'nın diliyle hazırlanan 30+ sayfalık kişiye özel Kader Matrisi Uyum raporu. Ortak merkez, aşk-para-karmik hatlar, blokajlar ve uyum metrikleri.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Two octagrams from two birth dates, combined and read through the 22 Major Arcana: a 30+ page personalized Destiny Matrix Compatibility Report on your relationship."
   },
   {
    "id": 9,
@@ -60,6 +65,11 @@
    "tr": [
     "Kişiye Özel Kader Matrisi Uyum Raporu",
     "İki kişinin doğum tarihinden hesaplanan oktagramların birleşimiyle, 22 Büyük Arkana (Ladini yöntemi) sistemiyle hazırlanan 30+ sayfalık kişiye özel ilişki uyum raporu. 19 bölüm; iki enerji portresi, ortak merkez, ortak aşk-para-karmik hatlar, duygusal-fiziksel-zihinsel-ruhsal bağ, ata hatları, ilişki blokajları, uyum metrikleri ve kriz-çözüm rehberi.",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Personalized Destiny Matrix Compatibility Report",
+    "A 30+ page personalized relationship compatibility report built by combining the octagrams calculated from two people’s birth dates, using the 22 Major Arcana system (Ladini method). 19 sections: two energy portraits, your shared center, shared love, money and karmic lines, emotional, physical, mental and spiritual bonds, ancestral lines, relationship blockages, compatibility metrics and a crisis-and-resolution guide.",
     "Astro Yuvam"
    ]
   },
@@ -123,894 +133,1016 @@
   {
    "id": 19,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 20,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 20,
+   "tur": "html",
+   "tr": "Kader Matrisi Uyum · İlişki Raporu",
+   "hazir": "Destiny Matrix Compatibility · Relationship Report"
+  },
+  {
    "id": 21,
    "tur": "html",
-   "tr": "Kader Matrisi Uyum · İlişki Raporu"
+   "tr": "İki doğum tarihi, <em>bir ilişkinin haritası</em>",
+   "hazir": "Two birth dates, <em>one relationship map</em>"
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "İki doğum tarihi, <em>bir ilişkinin haritası</em>"
+   "tr": "İkinizin doğum tarihinden ayrı ayrı çıkan <b style=\"color:var(--dh-ink)\">iki oktagram</b> üst üste getirilir; birleşimlerinden doğan <b style=\"color:var(--dh-ink)\">ortak enerjiler</b> 22 Büyük Arkana'nın diliyle okunur. Ortak merkezinizi, aşk–para–karmik hatlarınızı, bağlanma dinamiklerinizi, blokajlarınızı ve uyum alanlarınızı tek tek anlatır.",
+   "hazir": "The <b style=\"color:var(--dh-ink)\">two octagrams</b> drawn from each of your birth dates are laid on top of each other, and the <b style=\"color:var(--dh-ink)\">shared energies</b> born from that combination are read in the language of the 22 Major Arcana. The report walks you through your shared center, your love, money and karmic lines, your attachment dynamics, your blockages and your areas of harmony, one by one."
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "İkinizin doğum tarihinden ayrı ayrı çıkan <b style=\"color:var(--dh-ink)\">iki oktagram</b> üst üste getirilir; birleşimlerinden doğan <b style=\"color:var(--dh-ink)\">ortak enerjiler</b> 22 Büyük Arkana'nın diliyle okunur. Ortak merkezinizi, aşk–para–karmik hatlarınızı, bağlanma dinamiklerinizi, blokajlarınızı ve uyum alanlarınızı tek tek anlatır."
+   "tr": "\n    <span><b>30+</b> sayfa</span>\n    <span><b>19</b> ana bölüm</span>\n    <span><b>2</b> oktagram</span>\n    <span><b>5</b> uyum alanı</span>\n    <span>E-postana <b>PDF</b></span>\n    <span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  ",
+   "hazir": "\n    <span><b>30+</b> pages</span>\n    <span><b>19</b> main sections</span>\n    <span><b>2</b> octagrams</span>\n    <span><b>5</b> areas of compatibility</span>\n    <span><b>PDF</b> to your inbox</span>\n    <span>📄 <b>3</b>-page sample version</span>\n    "
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "\n    <span><b>30+</b> sayfa</span>\n    <span><b>19</b> ana bölüm</span>\n    <span><b>2</b> oktagram</span>\n    <span><b>5</b> uyum alanı</span>\n    <span>E-postana <b>PDF</b></span>\n    <span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  "
+   "tr": "<b>₺400</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:matrix_uyum}}</b> · one-time payment"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "<b>₺400</b> · tek seferlik ödeme",
-   "hazir": "<b>{{PRICE:iliski_haritasi}}</b> · one-time payment"
+   "tr": "✦ Uyum Raporumuzu Hazırlat",
+   "hazir": "✦ Get Our Compatibility Report"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "✦ Uyum Raporumuzu Hazırlat"
+   "tr": "Yalnızca iki doğum tarihi yeterli · Gün içinde e-postanda PDF",
+   "hazir": "Just two birth dates · PDF in your inbox the same day"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "Yalnızca iki doğum tarihi yeterli · Gün içinde e-postanda PDF"
+   "tr": "İkinize özel",
+   "hazir": "Made for the two of you"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "İkinize özel"
+   "tr": "İki oktagramın birleşiminden baştan yazılır",
+   "hazir": "Written from scratch from your two combined octagrams"
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "İki oktagramın birleşiminden baştan yazılır"
+   "tr": "Yalnızca iki tarih yeterli",
+   "hazir": "Just two dates needed"
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Yalnızca iki tarih yeterli"
+   "tr": "Doğum saati ya da yeri gerekmez",
+   "hazir": "No birth time or place required"
   },
   {
    "id": 31,
-   "tur": "html",
-   "tr": "Doğum saati ya da yeri gerekmez"
-  },
-  {
-   "id": 32,
    "tur": "html",
    "tr": "Güvenli ödeme",
    "hazir": "Secure checkout"
   },
   {
-   "id": 33,
+   "id": 32,
    "tur": "html",
    "tr": "SSL şifreli · kart bilgisi saklanmaz",
    "hazir": "SSL encrypted · card details never stored"
   },
   {
-   "id": 34,
+   "id": 33,
    "tur": "html",
    "tr": "Ömür boyu erişim",
    "hazir": "Lifetime access"
   },
   {
+   "id": 34,
+   "tur": "html",
+   "tr": "PDF sizin — istediğiniz zaman tekrar okuyun",
+   "hazir": "The PDF is yours — reread it any time"
+  },
+  {
    "id": 35,
    "tur": "html",
-   "tr": "PDF sizin — istediğiniz zaman tekrar okuyun"
+   "tr": "Tam olarak ne alıyorsunuz?",
+   "hazir": "What Exactly Do You Get?"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "Tam olarak ne alıyorsunuz?"
+   "tr": "Belirsizlik yok. Raporun içindeki her bölümü ve her başlığı satın almadan önce burada görüyorsunuz. İki enerji portresinden ortak merkezinize, karmik bağınızdan uyum metriklerinize kadar; ilişkinizin her katmanı kendi başlığı altında derinlemesine ele alınıyor.",
+   "hazir": "No guesswork. You can see every section and heading in the report here, before you buy. From your two energy portraits to your shared center, from your karmic bond to your compatibility metrics, every layer of your relationship gets its own in-depth section."
   },
   {
    "id": 37,
-   "tur": "html",
-   "tr": "Belirsizlik yok. Raporun içindeki her bölümü ve her başlığı satın almadan önce burada görüyorsunuz. İki enerji portresinden ortak merkezinize, karmik bağınızdan uyum metriklerinize kadar; ilişkinizin her katmanı kendi başlığı altında derinlemesine ele alınıyor."
-  },
-  {
-   "id": 38,
    "tur": "html",
    "tr": "sayfa",
    "hazir": "pages"
   },
   {
-   "id": 39,
+   "id": 38,
    "tur": "html",
    "tr": "ana bölüm",
    "hazir": "main sections"
   },
   {
+   "id": 39,
+   "tur": "html",
+   "tr": "oktagram",
+   "hazir": "octagrams"
+  },
+  {
    "id": 40,
    "tur": "html",
-   "tr": "oktagram"
+   "tr": "uyum alanı",
+   "hazir": "areas of compatibility"
   },
   {
    "id": 41,
-   "tur": "html",
-   "tr": "uyum alanı"
-  },
-  {
-   "id": 42,
    "tur": "html",
    "tr": "I",
    "hazir": "I"
   },
   {
+   "id": 42,
+   "tur": "html",
+   "tr": "İki Enerjinin Buluşması — Genel Bakış",
+   "hazir": "Two Energies Meet — An Overview"
+  },
+  {
    "id": 43,
    "tur": "html",
-   "tr": "İki Enerjinin Buluşması — Genel Bakış"
+   "tr": "İki oktagram yan yana konduğunda ilk çarpıcı olan şey: birbirinizi hem tamamlayan hem aynada karşılaştıran iki melodi.",
+   "hazir": "Put your two octagrams side by side and the first thing that stands out is two melodies that both complete and mirror each other."
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "İki oktagram yan yana konduğunda ilk çarpıcı olan şey: birbirinizi hem tamamlayan hem aynada karşılaştıran iki melodi."
+   "tr": "İlişkinizin ana melodisi ve genel dokusu",
+   "hazir": "The main melody and overall texture of your relationship"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "İlişkinizin ana melodisi ve genel dokusu"
+   "tr": "Tekrar eden ortak arkanalar — paylaşılan temalarınız",
+   "hazir": "Recurring shared arcana — the themes you share"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "Tekrar eden ortak arkanalar — paylaşılan temalarınız"
+   "tr": "Tamamlayıcı enerjileriniz",
+   "hazir": "Your complementary energies"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Tamamlayıcı enerjileriniz"
+   "tr": "Sürtünme noktalarınız",
+   "hazir": "Your points of friction"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Sürtünme noktalarınız"
+   "tr": "Ortak merkeziniz, karşılaşma nedeniniz ve ruhsal misyonunuz",
+   "hazir": "Your shared center, why you met and your spiritual mission"
   },
   {
    "id": 49,
-   "tur": "html",
-   "tr": "Ortak merkeziniz, karşılaşma nedeniniz ve ruhsal misyonunuz"
-  },
-  {
-   "id": 50,
    "tur": "html",
    "tr": "II",
    "hazir": "II"
   },
   {
+   "id": 50,
+   "tur": "html",
+   "tr": "Bireysel Enerji Portreleriniz",
+   "hazir": "Your Individual Energy Portraits"
+  },
+  {
    "id": 51,
    "tur": "html",
-   "tr": "Bireysel Enerji Portreleriniz"
+   "tr": "İkinizin de kendi oktagramı tek tek çözülür — merkez öz, kişilik, ruhsal görev, soy hattı ve maddi göreviyle.",
+   "hazir": "Each of your octagrams is decoded on its own — its central essence, personality, spiritual task, ancestral line and material task."
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "İkinizin de kendi oktagramı tek tek çözülür — merkez öz, kişilik, ruhsal görev, soy hattı ve maddi göreviyle."
+   "tr": "Her ikinizin merkez özü ve kişilik portresi",
+   "hazir": "The central essence and personality portrait of each of you"
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "Her ikinizin merkez özü ve kişilik portresi"
+   "tr": "Ruhsal göreviniz ve genetik soy hattınız",
+   "hazir": "Your spiritual task and your ancestral line"
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "Ruhsal göreviniz ve genetik soy hattınız"
+   "tr": "Maddi göreviniz ve baskın tekrar eden enerjileriniz",
+   "hazir": "Your material task and your dominant recurring energies"
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "Maddi göreviniz ve baskın tekrar eden enerjileriniz"
+   "tr": "Eksik arkanalarınız — gelişim davetiyeleriniz",
+   "hazir": "Your missing arcana — your invitations to grow"
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "Eksik arkanalarınız — gelişim davetiyeleriniz"
+   "tr": "Her ikinizin çakra vurguları",
+   "hazir": "The chakra emphasis for each of you"
   },
   {
    "id": 57,
-   "tur": "html",
-   "tr": "Her ikinizin çakra vurguları"
-  },
-  {
-   "id": 58,
    "tur": "html",
    "tr": "III",
    "hazir": "III"
   },
   {
+   "id": 58,
+   "tur": "html",
+   "tr": "İki Haritanın Örtüşmesi — Rezonans, Tamamlayıcılık ve Sürtünme",
+   "hazir": "Where Your Two Charts Overlap — Resonance, Complementarity and Friction"
+  },
+  {
    "id": 59,
    "tur": "html",
-   "tr": "İki Haritanın Örtüşmesi — Rezonans, Tamamlayıcılık ve Sürtünme"
+   "tr": "İki matris üst üste geldiğinde ortaya çıkan üç katman: birlikte taşıdığınız temalar, birbirinizde tamamladığınız eksikler ve birbirinizde tetiklediğiniz gölgeler.",
+   "hazir": "When the two matrices are laid on top of each other, three layers appear: the themes you carry together, the gaps you fill in each other and the shadows you trigger in each other."
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "İki matris üst üste geldiğinde ortaya çıkan üç katman: birlikte taşıdığınız temalar, birbirinizde tamamladığınız eksikler ve birbirinizde tetiklediğiniz gölgeler."
+   "tr": "Çakışan arkanalar — ortak temalarınız",
+   "hazir": "Overlapping arcana — your shared themes"
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "Çakışan arkanalar — ortak temalarınız"
+   "tr": "Tamamlayıcılık: birinin köşesinin diğerinin merkezine düşmesi",
+   "hazir": "Complementarity: when one person’s corner falls on the other’s center"
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "Tamamlayıcılık: birinin köşesinin diğerinin merkezine düşmesi"
+   "tr": "Sürtünme noktaları — birbirinizde tetiklenen gölgeler",
+   "hazir": "Points of friction — the shadows you trigger in each other"
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "Sürtünme noktaları — birbirinizde tetiklenen gölgeler"
+   "tr": "Ortak eksiklikleriniz — birlikte büyüme alanlarınız",
+   "hazir": "What you both lack — your areas to grow together"
   },
   {
    "id": 64,
-   "tur": "html",
-   "tr": "Ortak eksiklikleriniz — birlikte büyüme alanlarınız"
-  },
-  {
-   "id": 65,
    "tur": "html",
    "tr": "IV",
    "hazir": "IV"
   },
   {
+   "id": 65,
+   "tur": "html",
+   "tr": "Her İkinizin Hat Kombinasyonları",
+   "hazir": "Each of Your Line Combinations"
+  },
+  {
    "id": 66,
    "tur": "html",
-   "tr": "Her İkinizin Hat Kombinasyonları"
+   "tr": "İkinizin de matrisi boyunca tekrar eden güçlü enerji dizileri — karmik kuyruktan gizli yeteneğe kadar, ilişkinin içinden de okunacak şekilde.",
+   "hazir": "The strong energy sequences that run through each of your matrices — from the karmic tail to hidden talent — read so they make sense inside the relationship too."
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "İkinizin de matrisi boyunca tekrar eden güçlü enerji dizileri — karmik kuyruktan gizli yeteneğe kadar, ilişkinin içinden de okunacak şekilde."
+   "tr": "Karmik kuyruk kombinasyonunuz",
+   "hazir": "Your karmic tail combination"
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "Karmik kuyruk kombinasyonunuz"
+   "tr": "Aşk & ilişki hattınız",
+   "hazir": "Your love &amp; relationship line"
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "Aşk & ilişki hattınız"
+   "tr": "Para & bolluk hattınız",
+   "hazir": "Your money &amp; abundance line"
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Para & bolluk hattınız"
+   "tr": "Ruhsal & sosyal görev hattınız",
+   "hazir": "Your spiritual &amp; social task line"
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "Ruhsal & sosyal görev hattınız"
+   "tr": "Gizli yetenek hattınız",
+   "hazir": "Your hidden talent line"
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "Gizli yetenek hattınız"
+   "tr": "Her hattın hediyesi, tuzağı ve yönü",
+   "hazir": "The gift, the trap and the direction of each line"
   },
   {
    "id": 73,
-   "tur": "html",
-   "tr": "Her hattın hediyesi, tuzağı ve yönü"
-  },
-  {
-   "id": 74,
    "tur": "html",
    "tr": "V",
    "hazir": "V"
   },
   {
+   "id": 74,
+   "tur": "html",
+   "tr": "Ortak Hatlarınız — Karmik, Aşk ve Para",
+   "hazir": "Your Shared Lines — Karmic, Love and Money"
+  },
+  {
    "id": 75,
    "tur": "html",
-   "tr": "Ortak Hatlarınız — Karmik, Aşk ve Para"
+   "tr": "İki hattın birleşiminden doğan ortak kanallarınız: sizi bir araya getiren enerji ve birlikte açtığınız kapılar.",
+   "hazir": "The shared channels born from combining your two lines: the energy that brought you together and the doors you open together."
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "İki hattın birleşiminden doğan ortak kanallarınız: sizi bir araya getiren enerji ve birlikte açtığınız kapılar."
+   "tr": "Ortak karmik kombinasyonunuz",
+   "hazir": "Your shared karmic combination"
   },
   {
    "id": 77,
    "tur": "html",
-   "tr": "Ortak karmik kombinasyonunuz"
+   "tr": "Ortak aşk hattınız",
+   "hazir": "Your shared love line"
   },
   {
    "id": 78,
    "tur": "html",
-   "tr": "Ortak aşk hattınız"
+   "tr": "Ortak para hattınız",
+   "hazir": "Your shared money line"
   },
   {
    "id": 79,
    "tur": "html",
-   "tr": "Ortak para hattınız"
+   "tr": "Neden karşılaştınız? — ortak karmanız",
+   "hazir": "Why did you meet? — your shared karma"
   },
   {
    "id": 80,
-   "tur": "html",
-   "tr": "Neden karşılaştınız? — ortak karmanız"
-  },
-  {
-   "id": 81,
    "tur": "html",
    "tr": "VI",
    "hazir": "VI"
   },
   {
+   "id": 81,
+   "tur": "html",
+   "tr": "İlişkinin Kalbi ve Bağınız",
+   "hazir": "The Heart of the Relationship and Your Bond"
+  },
+  {
    "id": 82,
    "tur": "html",
-   "tr": "İlişkinin Kalbi ve Bağınız"
+   "tr": "Ortak merkezinizden başlayarak, ilişkinizi ayakta tutan bağın her katmanı — duygusaldan fiziksele, zihinselden ruhsala.",
+   "hazir": "Starting from your shared center, every layer of the bond that holds your relationship up — from emotional to physical, from mental to spiritual."
   },
   {
    "id": 83,
    "tur": "html",
-   "tr": "Ortak merkezinizden başlayarak, ilişkinizi ayakta tutan bağın her katmanı — duygusaldan fiziksele, zihinselden ruhsala."
+   "tr": "İlişkinin kalbi — ortak merkez ve konfor alanınız",
+   "hazir": "The heart of the relationship — your shared center and comfort zone"
   },
   {
    "id": 84,
    "tur": "html",
-   "tr": "İlişkinin kalbi — ortak merkez ve konfor alanınız"
+   "tr": "Duygusal ve fiziksel bağınız",
+   "hazir": "Your emotional and physical bond"
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "Duygusal ve fiziksel bağınız"
+   "tr": "Zihinsel ve ruhsal uyumunuz",
+   "hazir": "Your mental and spiritual compatibility"
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "Zihinsel ve ruhsal uyumunuz"
+   "tr": "Ortak bolluk ve finans enerjiniz",
+   "hazir": "Your shared abundance and money energy"
   },
   {
    "id": 87,
-   "tur": "html",
-   "tr": "Ortak bolluk ve finans enerjiniz"
-  },
-  {
-   "id": 88,
    "tur": "html",
    "tr": "VII",
    "hazir": "VII"
   },
   {
+   "id": 88,
+   "tur": "html",
+   "tr": "İki Soyun Karşılaşması ve Blokajlarınız",
+   "hazir": "Where Two Lineages Meet, and Your Blockages"
+  },
+  {
    "id": 89,
    "tur": "html",
-   "tr": "İki Soyun Karşılaşması ve Blokajlarınız"
+   "tr": "Ata hatlarınızın buluşması ve ilişkinizdeki görünmez tıkanıklıklar — kök sebepleriyle ve her biri için ikinize özel \"çözme reçetesi\".",
+   "hazir": "How your ancestral lines meet and the invisible blocks in your relationship — with their root causes and a “release prescription” for the two of you for each one."
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "Ata hatlarınızın buluşması ve ilişkinizdeki görünmez tıkanıklıklar — kök sebepleriyle ve her biri için ikinize özel \"çözme reçetesi\"."
+   "tr": "İki soyun karşılaşması — ata hatlarınız",
+   "hazir": "Where two lineages meet — your ancestral lines"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "İki soyun karşılaşması — ata hatlarınız"
+   "tr": "İlişki ve iletişim blokajlarınız",
+   "hazir": "Your relationship and communication blockages"
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "İlişki ve iletişim blokajlarınız"
+   "tr": "Ortak para ve değer blokajlarınız",
+   "hazir": "Your shared money and values blockages"
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "Ortak para ve değer blokajlarınız"
+   "tr": "Karmik bağ ve bağlanma blokajlarınız",
+   "hazir": "Your karmic bond and attachment blockages"
   },
   {
    "id": 94,
-   "tur": "html",
-   "tr": "Karmik bağ ve bağlanma blokajlarınız"
-  },
-  {
-   "id": 95,
    "tur": "html",
    "tr": "VIII",
    "hazir": "VIII"
   },
   {
+   "id": 95,
+   "tur": "html",
+   "tr": "Uyum Metrikleri, Kriz-Çözüm Rehberi ve Özet",
+   "hazir": "Compatibility Metrics, Crisis-and-Resolution Guide and Summary"
+  },
+  {
    "id": 96,
    "tur": "html",
-   "tr": "Uyum Metrikleri, Kriz-Çözüm Rehberi ve Özet"
+   "tr": "Raporu bütünleştiren kapanış — beş alanda görsel uyum göstergeleriniz, en olası çatışmalarınız için somut reçeteler ve ilişkinizin özü.",
+   "hazir": "The closing section that ties the report together — visual compatibility indicators across five areas, concrete prescriptions for your most likely conflicts and the essence of your relationship."
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "Raporu bütünleştiren kapanış — beş alanda görsel uyum göstergeleriniz, en olası çatışmalarınız için somut reçeteler ve ilişkinizin özü."
+   "tr": "Uyum metrikleri: duygusal, zihinsel, fiziksel, finansal, ruhsal",
+   "hazir": "Compatibility metrics: emotional, mental, physical, financial, spiritual"
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "Uyum metrikleri: duygusal, zihinsel, fiziksel, finansal, ruhsal"
+   "tr": "Kriz-çözüm rehberi: en olası çatışma noktaları + reçeteler",
+   "hazir": "Crisis-and-resolution guide: your most likely flashpoints + prescriptions"
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "Kriz-çözüm rehberi: en olası çatışma noktaları + reçeteler"
+   "tr": "Ortak niyet — ilişkinizin manifesto cümlesi",
+   "hazir": "Shared intention — your relationship’s manifesto sentence"
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "Ortak niyet — ilişkinizin manifesto cümlesi"
+   "tr": "İlişkinizin özü ve size özel rehber cümle",
+   "hazir": "The essence of your relationship and a guiding sentence just for you"
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "İlişkinizin özü ve size özel rehber cümle"
+   "tr": "Her raporun başında, ikinizin <b style=\"color:var(--dh-ink)\">bireysel oktagramları yan yana</b> ve altında <b style=\"color:var(--dh-ink)\">ilişkinizin ortak enerji noktaları</b> görsel olarak da yer alır.",
+   "hazir": "At the start of every report, your <b style=\"color:var(--dh-ink)\">individual octagrams side by side</b>, with <b style=\"color:var(--dh-ink)\">your relationship’s shared energy points</b> beneath them, are shown visually too."
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "Her raporun başında, ikinizin <b style=\"color:var(--dh-ink)\">bireysel oktagramları yan yana</b> ve altında <b style=\"color:var(--dh-ink)\">ilişkinizin ortak enerji noktaları</b> görsel olarak da yer alır."
+   "tr": "Satın almadan önce görün",
+   "hazir": "See It Before You Buy"
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Satın almadan önce görün"
+   "tr": "Ne aldığınızı merak etmenize gerek yok. İşte raporun dilinden gerçek bir bölüm — ilişkinizin ortak merkezinin ışığı, gölgesi ve yönelmeniz gereken yönle birlikte.",
+   "hazir": "No need to wonder what you’re getting. Here’s a real section in the report’s own voice — the light and shadow of your relationship’s shared center, and the direction to head in."
   },
   {
    "id": 104,
-   "tur": "html",
-   "tr": "Ne aldığınızı merak etmenize gerek yok. İşte raporun dilinden gerçek bir bölüm — ilişkinizin ortak merkezinin ışığı, gölgesi ve yönelmeniz gereken yönle birlikte."
-  },
-  {
-   "id": 105,
    "tur": "html",
    "tr": "Rapordan bir bölüm",
    "hazir": "An excerpt from the report"
   },
   {
+   "id": 105,
+   "tur": "html",
+   "tr": "İlişkinin Kalbi — Ortak Merkeziniz",
+   "hazir": "The Heart of the Relationship — Your Shared Center"
+  },
+  {
    "id": 106,
    "tur": "html",
-   "tr": "İlişkinin Kalbi — Ortak Merkeziniz"
+   "tr": "Bir ilişkinin kalbi, iki kişinin birlikte en rahat hissettikleri, birbirlerine en saf biçimde ulaşabildikleri enerjisel alandır. İki oktagramınız üst üste geldiğinde beliren bu ortak merkez, ilişkinizin temel dokusunu açıklar. Birinin içsel ateşi, diğerinin değer bilinci ve bağlılık isteğiyle buluştuğunda, bu birliktelik gerçek anlamda ilham verici bir zemin üretir; dışarıdan bakanlara bile \"onların yanında insan kendini iyi hissediyor\" dedirten o atmosferin kaynağı budur.",
+   "hazir": "The heart of a relationship is the energetic space where two people feel most at ease together and can reach each other most purely. This shared center, which appears when your two octagrams are laid over each other, explains the basic texture of your relationship. When one person’s inner fire meets the other’s sense of worth and wish for commitment, the union creates a truly inspiring foundation; that’s the source of the atmosphere that makes even outsiders say, “you just feel good around them.”"
   },
   {
    "id": 107,
    "tur": "html",
-   "tr": "Bir ilişkinin kalbi, iki kişinin birlikte en rahat hissettikleri, birbirlerine en saf biçimde ulaşabildikleri enerjisel alandır. İki oktagramınız üst üste geldiğinde beliren bu ortak merkez, ilişkinizin temel dokusunu açıklar. Birinin içsel ateşi, diğerinin değer bilinci ve bağlılık isteğiyle buluştuğunda, bu birliktelik gerçek anlamda ilham verici bir zemin üretir; dışarıdan bakanlara bile \"onların yanında insan kendini iyi hissediyor\" dedirten o atmosferin kaynağı budur."
+   "tr": "\n      <span class=\"pill\">☀️ Işık: birlikte parladığınız an…</span>\n      <span class=\"pill\">🌑 Gölge: hayal yükü…</span>\n      <span class=\"pill\">🪞 Acı noktası aynası…</span>\n      <span class=\"pill\">🧭 Yönelmeniz gereken yön…</span>\n    ",
+   "hazir": "\n      <span class=\"pill\">☀️ Light: the moment you shine together…</span>\n      <span class=\"pill\">🌑 Shadow: the weight of expectations…</span>\n      <span class=\"pill\">🪞 The pain-point mirror…</span>\n      <span class=\"pill\">🧭 The direction to head in…</span>\n      "
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "\n      <span class=\"pill\">☀️ Işık: birlikte parladığınız an…</span>\n      <span class=\"pill\">🌑 Gölge: hayal yükü…</span>\n      <span class=\"pill\">🪞 Acı noktası aynası…</span>\n      <span class=\"pill\">🧭 Yönelmeniz gereken yön…</span>\n    "
+   "tr": "📄 3 sayfalık örnek raporu inceleyin",
+   "hazir": "📄 View the 3-page sample report"
   },
   {
    "id": 109,
-   "tur": "html",
-   "tr": "📄 3 sayfalık örnek raporu inceleyin"
-  },
-  {
-   "id": 110,
    "tur": "html",
    "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle",
    "hazir": "A 3-page sample version · taken from a real report, using “Sample Person” details"
   },
   {
-   "id": 111,
+   "id": 110,
    "tur": "html",
    "tr": "Peki bu rapor neye dayanıyor?",
    "hazir": "So what is this report based on?"
   },
   {
+   "id": 111,
+   "tur": "html",
+   "tr": "Uyum raporu bir tahmin ya da hazır kalıp değildir. Her ikinizin doğum tarihinden ayrı bir oktagram kurulur; sonra bu iki oktagram üst üste getirilerek ortak enerji noktalarınız hesaplanır.",
+   "hazir": "The compatibility report isn’t a guess or a ready-made template. A separate octagram is built from each of your birth dates; then the two octagrams are laid over each other to calculate your shared energy points."
+  },
+  {
    "id": 112,
    "tur": "html",
-   "tr": "Uyum raporu bir tahmin ya da hazır kalıp değildir. Her ikinizin doğum tarihinden ayrı bir oktagram kurulur; sonra bu iki oktagram üst üste getirilerek ortak enerji noktalarınız hesaplanır."
+   "tr": "İki doğum tarihinden hesaplanır",
+   "hazir": "Calculated from two birth dates"
   },
   {
    "id": 113,
    "tur": "html",
-   "tr": "İki doğum tarihinden hesaplanır"
+   "tr": "Her ikinizin gün, ay ve yıl sayıları kendi oktagramını oluşturacak şekilde toplanıp indirgenir. İki bireysel matris çıkar; sonra üst üste getirilir. Tahmin yok — doğrudan tarihlerinizden.",
+   "hazir": "The day, month and year numbers of each of you are added up and reduced to build your own octagram. That gives two individual matrices, which are then laid over each other. No guesswork — straight from your dates."
   },
   {
    "id": 114,
    "tur": "html",
-   "tr": "Her ikinizin gün, ay ve yıl sayıları kendi oktagramını oluşturacak şekilde toplanıp indirgenir. İki bireysel matris çıkar; sonra üst üste getirilir. Tahmin yok — doğrudan tarihlerinizden."
+   "tr": "22 Büyük Arkana dili",
+   "hazir": "The language of the 22 Major Arcana"
   },
   {
    "id": 115,
    "tur": "html",
-   "tr": "22 Büyük Arkana dili"
+   "tr": "Uyum, gökyüzünü değil sayıların ve arketiplerin dilini kullanır. Ortak merkez, ortak aşk–para–karmik kanallarınız <b style=\"color:var(--dh-ink)\">22 Büyük Arkana</b>'dan (Ladini yöntemi) hesaplanır.",
+   "hazir": "Compatibility here uses the language of numbers and archetypes, not the sky. Your shared center and your shared love, money and karmic channels are calculated from the <b style=\"color:var(--dh-ink)\">22 Major Arcana</b> (Ladini method)."
   },
   {
    "id": 116,
    "tur": "html",
-   "tr": "Uyum, gökyüzünü değil sayıların ve arketiplerin dilini kullanır. Ortak merkez, ortak aşk–para–karmik kanallarınız <b style=\"color:var(--dh-ink)\">22 Büyük Arkana</b>'dan (Ladini yöntemi) hesaplanır."
+   "tr": "Sabit ve tutarlı matris",
+   "hazir": "A fixed, consistent matrix"
   },
   {
    "id": 117,
    "tur": "html",
-   "tr": "Sabit ve tutarlı matris"
+   "tr": "İki oktagramın birleşimi sabit toplama–indirgeme kurallarıyla bulunur. Aynı iki doğum tarihi <b style=\"color:var(--dh-ink)\">her zaman aynı ortak matrisi</b> verir; uydurma değil, tekrar üretilebilir.",
+   "hazir": "The two octagrams are combined with fixed addition and reduction rules. The same two birth dates <b style=\"color:var(--dh-ink)\">always give the same shared matrix</b>; nothing is made up, and it can be reproduced."
   },
   {
    "id": 118,
    "tur": "html",
-   "tr": "İki oktagramın birleşimi sabit toplama–indirgeme kurallarıyla bulunur. Aynı iki doğum tarihi <b style=\"color:var(--dh-ink)\">her zaman aynı ortak matrisi</b> verir; uydurma değil, tekrar üretilebilir."
+   "tr": "Etiketlemeyen dürüst çerçeve",
+   "hazir": "An honest framework, no labels"
   },
   {
    "id": 119,
    "tur": "html",
-   "tr": "Etiketlemeyen dürüst çerçeve"
+   "tr": "Uyum raporu sizi \"uyumlu ya da uyumsuz\" diye damgalamaz. Güçlendiğiniz alanları ve bilinçli çabayla açılacak tıkanıklıkları birlikte haritalar — bir kehanet değil, bir ayna.",
+   "hazir": "The compatibility report doesn’t stamp you as “compatible or incompatible.” It maps the areas where you’re strong together and the blocks that conscious effort can open — not a prophecy, but a mirror."
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "Uyum raporu sizi \"uyumlu ya da uyumsuz\" diye damgalamaz. Güçlendiğiniz alanları ve bilinçli çabayla açılacak tıkanıklıkları birlikte haritalar — bir kehanet değil, bir ayna."
+   "tr": "\n    Yorumları, bu matematiksel matrise dayanarak ikiniz için hazırlarız. Her rapor hazır bir kalıp değil, sizin iki oktagramınızdaki gerçek arkanalara ve bunların birleşimine göre baştan yazılır.\n  ",
+   "hazir": "\n    We write the interpretations for the two of you based on this mathematical matrix. No report is a ready-made template; each one is written from scratch from the real arcana in your two octagrams and how they combine.\n    "
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "\n    Yorumları, bu matematiksel matrise dayanarak ikiniz için hazırlarız. Her rapor hazır bir kalıp değil, sizin iki oktagramınızdaki gerçek arkanalara ve bunların birleşimine göre baştan yazılır.\n  "
+   "tr": "İlişkinizi beş alanda görün",
+   "hazir": "See your relationship across five areas"
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "İlişkinizi beş alanda görün"
+   "tr": "Raporun sonunda, ilişkinizin beş temel alanındaki uyumu tek bakışta gösteren görsel göstergeler yer alır. (Aşağıdaki değerler örnektir; sizinkiler kendi ortak matrisinize göre belirlenir.)",
+   "hazir": "At the end of the report, visual indicators show the harmony in the five core areas of your relationship at a glance. (The values below are examples; yours are set by your own shared matrix.)"
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "Raporun sonunda, ilişkinizin beş temel alanındaki uyumu tek bakışta gösteren görsel göstergeler yer alır. (Aşağıdaki değerler örnektir; sizinkiler kendi ortak matrisinize göre belirlenir.)"
+   "tr": "Ruhsal Uyum<small>Ortak misyon: Adalet (8)</small>",
+   "hazir": "Spiritual Compatibility<small>Shared mission: Justice (8)</small>"
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "Ruhsal Uyum<small>Ortak misyon: Adalet (8)</small>"
+   "tr": "Fiziksel Uyum<small>Çekim kanalı: Ermiş (9)</small>",
+   "hazir": "Physical Compatibility<small>Channel of attraction: The Hermit (9)</small>"
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "Fiziksel Uyum<small>Çekim kanalı: Ermiş (9)</small>"
+   "tr": "Duygusal Uyum<small>Ortak kanal: Yıldız (17)</small>",
+   "hazir": "Emotional Compatibility<small>Shared channel: The Star (17)</small>"
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "Duygusal Uyum<small>Ortak kanal: Yıldız (17)</small>"
+   "tr": "Finansal Uyum<small>Ortak kanal: Dünya (21)</small>",
+   "hazir": "Financial Compatibility<small>Shared channel: The World (21)</small>"
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "Finansal Uyum<small>Ortak kanal: Dünya (21)</small>"
+   "tr": "Bu oranlar bir ölçüm değil; iki matristeki vurguları görselleştiren sembolik göstergelerdir. Her alan, raporda gerekçesiyle birlikte açıklanır.",
+   "hazir": "These percentages aren’t measurements; they’re symbolic indicators that visualize the emphases in your two matrices. Each area is explained in the report, with the reasoning behind it."
   },
   {
    "id": 128,
    "tur": "html",
-   "tr": "Bu oranlar bir ölçüm değil; iki matristeki vurguları görselleştiren sembolik göstergelerdir. Her alan, raporda gerekçesiyle birlikte açıklanır."
+   "tr": "Sadece anlatmaz — yol gösterir",
+   "hazir": "It doesn’t just describe — it guides"
   },
   {
    "id": 129,
    "tur": "html",
-   "tr": "Sadece anlatmaz — yol gösterir"
+   "tr": "Uyum raporu yalnızca \"kimsiniz\" demez; en olası çatışma noktalarınızı ve her biri için somut çözüm reçetelerini de verir.",
+   "hazir": "The compatibility report doesn’t just tell you “who you are”; it also gives you your most likely flashpoints and a concrete prescription for each one."
   },
   {
    "id": 130,
    "tur": "html",
-   "tr": "Uyum raporu yalnızca \"kimsiniz\" demez; en olası çatışma noktalarınızı ve her biri için somut çözüm reçetelerini de verir."
+   "tr": "Rapor, ilişkinizin en sık tekrar eden gerilimlerini adlandırır ve her birinin altında yatan <b style=\"color:var(--dh-ink)\">kök sebebi</b> gösterir. Ardından her çatışma için, ikinizin de uygulayabileceği pratik bir <b style=\"color:var(--dh-ink)\">reçete</b> sunar — ve çoğu zaman söylenmeyen ama ikinizin de hissettiği \"acı noktası aynasını\" nazikçe yüzeye çıkarır.",
+   "hazir": "The report names the tensions that come up most often in your relationship and shows the <b style=\"color:var(--dh-ink)\">root cause</b> beneath each one. Then, for every conflict, it offers a practical <b style=\"color:var(--dh-ink)\">prescription</b> you can both use — and gently brings to the surface the “pain-point mirror” you both feel but rarely put into words."
   },
   {
    "id": 131,
    "tur": "html",
-   "tr": "Rapor, ilişkinizin en sık tekrar eden gerilimlerini adlandırır ve her birinin altında yatan <b style=\"color:var(--dh-ink)\">kök sebebi</b> gösterir. Ardından her çatışma için, ikinizin de uygulayabileceği pratik bir <b style=\"color:var(--dh-ink)\">reçete</b> sunar — ve çoğu zaman söylenmeyen ama ikinizin de hissettiği \"acı noktası aynasını\" nazikçe yüzeye çıkarır."
+   "tr": "\"Güç çatışması başladığında durun ve birlikte sorun: 'Şu an birbirimizle mi, yoksa birbirimize karşı mı çalışıyoruz?' Bu soru tek başına bir nefes alanı açabilir…\"",
+   "hazir": "“When a power struggle starts, stop and ask each other: ‘Are we working with each other right now, or against each other?’ That question alone can open up some breathing room…”"
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "\"Güç çatışması başladığında durun ve birlikte sorun: 'Şu an birbirimizle mi, yoksa birbirimize karşı mı çalışıyoruz?' Bu soru tek başına bir nefes alanı açabilir…\""
+   "tr": "Bir blokaj çözülmez engel değil, çoğu zaman iki farklı iç dilin henüz ortak bir çeviri geliştirmemiş olmasıdır. Rapor, bu dilleri öğrenmeniz için pratik köprüler kurar — ama kararlar her zaman sizindir.",
+   "hazir": "A blockage isn’t an obstacle that can’t be cleared; most of the time it simply means two different inner languages haven’t found a shared translation yet. The report builds practical bridges to help you learn each other’s language — but the decisions are always yours."
   },
   {
    "id": 133,
-   "tur": "html",
-   "tr": "Bir blokaj çözülmez engel değil, çoğu zaman iki farklı iç dilin henüz ortak bir çeviri geliştirmemiş olmasıdır. Rapor, bu dilleri öğrenmeniz için pratik köprüler kurar — ama kararlar her zaman sizindir."
-  },
-  {
-   "id": 134,
    "tur": "html",
    "tr": "Kimler için?",
    "hazir": "Who is it for?"
   },
   {
+   "id": 134,
+   "tur": "html",
+   "tr": "Birlikteliğini derinleştirmek isteyen çiftler",
+   "hazir": "Couples who want to deepen their bond"
+  },
+  {
    "id": 135,
    "tur": "html",
-   "tr": "Birlikteliğini derinleştirmek isteyen çiftler"
+   "tr": "Evli, nişanlı, ilişkide ya da yeni tanışan; ilişkilerini daha bilinçli yaşamak isteyenler için.",
+   "hazir": "Married, engaged, together or just getting to know each other; for anyone who wants to live their relationship more consciously."
   },
   {
    "id": 136,
    "tur": "html",
-   "tr": "Evli, nişanlı, ilişkide ya da yeni tanışan; ilişkilerini daha bilinçli yaşamak isteyenler için."
+   "tr": "Kendini ve partnerini anlamak isteyen",
+   "hazir": "Anyone who wants to understand themselves and their partner"
   },
   {
    "id": 137,
    "tur": "html",
-   "tr": "Kendini ve partnerini anlamak isteyen"
+   "tr": "\"Neden hep aynı çatışmayı yaşıyoruz?\" sorusuna ikinizin enerjisinden bir ayna tutar.",
+   "hazir": "It holds up a mirror from both your energies to the question “Why do we keep having the same fight?”"
   },
   {
    "id": 138,
    "tur": "html",
-   "tr": "\"Neden hep aynı çatışmayı yaşıyoruz?\" sorusuna ikinizin enerjisinden bir ayna tutar."
+   "tr": "Çift için anlamlı bir hediye arayan",
+   "hazir": "Anyone looking for a meaningful gift for a couple"
   },
   {
    "id": 139,
    "tur": "html",
-   "tr": "Çift için anlamlı bir hediye arayan"
+   "tr": "Sevdiğiniz bir çifte: sadece iki doğum tarihi yeterli — saat ya da yer gerekmez.",
+   "hazir": "For a couple you love: just two birth dates — no time or place needed."
   },
   {
    "id": 140,
-   "tur": "html",
-   "tr": "Sevdiğiniz bir çifte: sadece iki doğum tarihi yeterli — saat ya da yer gerekmez."
-  },
-  {
-   "id": 141,
    "tur": "html",
    "tr": "Nasıl çalışır?",
    "hazir": "How does it work?"
   },
   {
+   "id": 141,
+   "tur": "html",
+   "tr": "Üç adımda uyum raporunuz e-postanızda.",
+   "hazir": "Your compatibility report in your inbox in three steps."
+  },
+  {
    "id": 142,
    "tur": "html",
-   "tr": "Üç adımda uyum raporunuz e-postanızda."
+   "tr": "İki doğum tarihini girin",
+   "hazir": "Enter the two birth dates"
   },
   {
    "id": 143,
    "tur": "html",
-   "tr": "İki doğum tarihini girin"
+   "tr": "İkinizin de gün, ay ve yılı — 30 saniye sürer. Doğum saati ya da yeri gerekmez.",
+   "hazir": "The day, month and year for each of you — it takes 30 seconds. No birth time or place needed."
   },
   {
    "id": 144,
    "tur": "html",
-   "tr": "İkinizin de gün, ay ve yılı — 30 saniye sürer. Doğum saati ya da yeri gerekmez."
+   "tr": "Güvenle ödeyin",
+   "hazir": "Pay securely"
   },
   {
    "id": 145,
    "tur": "html",
-   "tr": "Güvenle ödeyin"
+   "tr": "Güvenli ödeme altyapısıyla kartınızdan ödemenizi tamamlayın. Kart bilginiz saklanmaz.",
+   "hazir": "Complete your card payment through our secure checkout. Your card details are never stored."
   },
   {
    "id": 146,
    "tur": "html",
-   "tr": "Güvenli ödeme altyapısıyla kartınızdan ödemenizi tamamlayın. Kart bilginiz saklanmaz."
+   "tr": "Hazır olunca e-postanızda",
+   "hazir": "In your inbox when it's ready"
   },
   {
    "id": 147,
    "tur": "html",
-   "tr": "Hazır olunca e-postanızda"
+   "tr": "Uyum raporunuz size özel hazırlanır; hazır olduğunda PDF olarak e-postanıza gönderilir. Ömür boyu sizin.",
+   "hazir": "Your compatibility report is prepared just for you and sent to your inbox as a PDF when it’s ready. It’s yours for life."
   },
   {
    "id": 148,
    "tur": "html",
-   "tr": "Uyum raporunuz size özel hazırlanır; hazır olduğunda PDF olarak e-postanıza gönderilir. Ömür boyu sizin."
+   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=matrix_uyum\">✦ Uyum Raporumuzu Hazırlat — ₺400</a>\n  ",
+   "hazir": "\n    <a class=\"dh-btn\" href=\"order.html?type=matrix_uyum\">✦ Get Our Compatibility Report — {{PRICE:matrix_uyum}}</a>\n    "
   },
   {
    "id": 149,
-   "tur": "html",
-   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=matrix_uyum\">✦ Uyum Raporumuzu Hazırlat — ₺400</a>\n  "
-  },
-  {
-   "id": 150,
    "tur": "html",
    "tr": "Sıkça sorulan sorular",
    "hazir": "Frequently asked questions"
   },
   {
-   "id": 151,
+   "id": 150,
    "tur": "html",
-   "tr": "Aklınıza takılanların cevabı burada."
+   "tr": "Aklınıza takılanların cevabı burada.",
+   "hazir": "Answers to the questions on your mind."
   },
   {
-   "id": 152,
+   "id": 151,
    "tur": "html",
    "tr": "Satın almadan önce örnek rapor görebilir miyim?",
    "hazir": "Can I see a sample report before I buy?"
   },
   {
+   "id": 152,
+   "tur": "html",
+   "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu inceleyin” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsiniz. Örnekte raporun 3 sayfasını görürsünüz; sizin raporunuz ise tamamen size özel ve tam uzunlukta hazırlanır.",
+   "hazir": "Yes. With the “View the 3-page sample report” button on this page, you can open a 3-page sample version taken from a real report and prepared with “Sample Person” details. The sample shows you 3 pages of the report; your own report is written entirely for you, at full length."
+  },
+  {
    "id": 153,
    "tur": "html",
-   "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu inceleyin” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsiniz. Örnekte raporun 3 sayfasını görürsünüz; sizin raporunuz ise tamamen size özel ve tam uzunlukta hazırlanır."
+   "tr": "Uyum raporu astroloji mi?",
+   "hazir": "Is the compatibility report astrology?"
   },
   {
    "id": 154,
    "tur": "html",
-   "tr": "Uyum raporu astroloji mi?"
+   "tr": "Hayır. Kader Matrisi Uyum bir numeroloji sistemidir; gökyüzünü, gezegenleri ya da burçları kullanmaz. Her ikinizin doğum tarihindeki sayıları 22 Büyük Arkana'ya (Ladini yöntemi) indirgeyerek iki ayrı oktagram kurar ve bu iki oktagramı üst üste getirerek ortak enerjilerinizi okur.",
+   "hazir": "No. Destiny Matrix Compatibility is a numerology system; it doesn’t use the sky, planets or zodiac signs. It reduces the numbers in each of your birth dates to the 22 Major Arcana (Ladini method) to build two separate octagrams, then lays them over each other to read your shared energies."
   },
   {
    "id": 155,
    "tur": "html",
-   "tr": "Hayır. Kader Matrisi Uyum bir numeroloji sistemidir; gökyüzünü, gezegenleri ya da burçları kullanmaz. Her ikinizin doğum tarihindeki sayıları 22 Büyük Arkana'ya (Ladini yöntemi) indirgeyerek iki ayrı oktagram kurar ve bu iki oktagramı üst üste getirerek ortak enerjilerinizi okur."
+   "tr": "Doğum saati veya yeri gerekli mi?",
+   "hazir": "Do you need a birth time or place?"
   },
   {
    "id": 156,
    "tur": "html",
-   "tr": "Doğum saati veya yeri gerekli mi?"
+   "tr": "Hayır. Uyum raporu yalnızca her ikinizin doğum <b>tarihini</b> (gün, ay, yıl) kullanır. Doğum saati ya da doğum yeri gerekmez; bu bilgileri bilmeseniz de raporunuz eksiksiz hesaplanır.",
+   "hazir": "No. The compatibility report uses only each of your birth <b>dates</b> (day, month, year). No birth time or birthplace is needed; even if you don’t know them, your report is calculated in full."
   },
   {
    "id": 157,
    "tur": "html",
-   "tr": "Hayır. Uyum raporu yalnızca her ikinizin doğum <b>tarihini</b> (gün, ay, yıl) kullanır. Doğum saati ya da doğum yeri gerekmez; bu bilgileri bilmeseniz de raporunuz eksiksiz hesaplanır."
+   "tr": "\"Uyumsuzsunuz\" gibi bir sonuç mu çıkar?",
+   "hazir": "Will it say something like “you’re incompatible”?"
   },
   {
    "id": 158,
    "tur": "html",
-   "tr": "\"Uyumsuzsunuz\" gibi bir sonuç mu çıkar?"
+   "tr": "Hayır. Rapor sizi \"uyumlu ya da uyumsuz\" diye etiketlemez. Bunun yerine güçlendiğiniz alanları, birbirinizde tetiklediğiniz dönüşüm kapılarını ve bilinçli çabayla açılabilecek tıkanıklıkları birlikte haritalar. Uyum metrikleri de dürüsttür; her alan gerçek vurgulara göre farklı çıkar ve gerekçesiyle açıklanır — hepsi \"mükemmel\" gösterilmez.",
+   "hazir": "No. The report doesn’t label you “compatible or incompatible.” Instead, it maps the areas where you’re strong together, the doors to transformation you open in each other and the blocks that conscious effort can clear. The compatibility metrics are honest too; each area comes out differently based on the real emphases and is explained with its reasoning — they’re not all shown as “perfect.”"
   },
   {
    "id": 159,
    "tur": "html",
-   "tr": "Hayır. Rapor sizi \"uyumlu ya da uyumsuz\" diye etiketlemez. Bunun yerine güçlendiğiniz alanları, birbirinizde tetiklediğiniz dönüşüm kapılarını ve bilinçli çabayla açılabilecek tıkanıklıkları birlikte haritalar. Uyum metrikleri de dürüsttür; her alan gerçek vurgulara göre farklı çıkar ve gerekçesiyle açıklanır — hepsi \"mükemmel\" gösterilmez."
+   "tr": "İkimiz de mi almalıyız, tek rapor mu geliyor?",
+   "hazir": "Do we both need to buy one, or is it a single report?"
   },
   {
    "id": 160,
    "tur": "html",
-   "tr": "İkimiz de mi almalıyız, tek rapor mu geliyor?"
+   "tr": "Tek bir rapor geliyor ve bu rapor ikinizi birlikte ele alıyor. Her ikinizin bireysel enerji portresini ayrı ayrı çözer, sonra ilişkinizin ortak enerjilerine — merkez, aşk, para, karmik bağ ve bağlanma dinamiklerine — geçer. Yani rapor bir kişinin değil, ilişkinin raporudur.",
+   "hazir": "You get one report, and it covers the two of you together. It decodes each of your individual energy portraits separately, then moves on to your relationship’s shared energies — your center, love, money, karmic bond and attachment dynamics. In other words, it’s a report on the relationship, not on one person."
   },
   {
    "id": 161,
-   "tur": "html",
-   "tr": "Tek bir rapor geliyor ve bu rapor ikinizi birlikte ele alıyor. Her ikinizin bireysel enerji portresini ayrı ayrı çözer, sonra ilişkinizin ortak enerjilerine — merkez, aşk, para, karmik bağ ve bağlanma dinamiklerine — geçer. Yani rapor bir kişinin değil, ilişkinin raporudur."
-  },
-  {
-   "id": 162,
    "tur": "html",
    "tr": "Rapor hangi formatta ve ne kadar uzunlukta geliyor?",
    "hazir": "What format is the report, and how long is it?"
   },
   {
-   "id": 163,
+   "id": 162,
    "tur": "html",
-   "tr": "Rapor, e-postanıza PDF olarak gelir ve 30+ sayfadır (19 bölüm; matrislerinizin yoğunluğuna göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsiniz."
+   "tr": "Rapor, e-postanıza PDF olarak gelir ve 30+ sayfadır (19 bölüm; matrislerinizin yoğunluğuna göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsiniz.",
+   "hazir": "The report arrives in your inbox as a PDF and runs 30+ pages (19 sections; it may be a little longer depending on how dense your matrices are). You can read it comfortably on a computer, on your phone or in print, and keep it forever."
   },
   {
-   "id": 164,
+   "id": 163,
    "tur": "html",
    "tr": "Ödeme güvenli mi?",
    "hazir": "Is payment secure?"
   },
   {
-   "id": 165,
+   "id": 164,
    "tur": "html",
-   "tr": "Evet. Ödemeniz güvenli ödeme altyapısı üzerinden, SSL şifrelemeyle alınır; kart bilgileriniz tarafımızca saklanmaz. Doğum tarihleriniz yalnızca raporunuzu hazırlamak için kullanılır, üçüncü kişilerle paylaşılmaz."
+   "tr": "Evet. Ödemeniz güvenli ödeme altyapısı üzerinden, SSL şifrelemeyle alınır; kart bilgileriniz tarafımızca saklanmaz. Doğum tarihleriniz yalnızca raporunuzu hazırlamak için kullanılır, üçüncü kişilerle paylaşılmaz.",
+   "hazir": "Yes. Your payment is taken through secure checkout with SSL encryption, and we never store your card details. Your birth dates are used only to prepare your report and are never shared with third parties."
   },
   {
-   "id": 166,
+   "id": 165,
    "tur": "html",
    "tr": "İade veya iptal mümkün mü?",
    "hazir": "Can I get a refund or cancel?"
   },
   {
-   "id": 167,
+   "id": 166,
    "tur": "html",
-   "tr": "Raporlar size özel, üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporunuz üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>."
+   "tr": "Raporlar size özel, üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporunuz üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>.",
+   "hazir": "Reports are personalized digital products made just for you, so they can’t be refunded once they’ve been produced. But if a technical error means your report isn’t produced or doesn’t reach you, we’ll produce it again or refund you. Details are in our <a href=\"mesafeli-satis.html\">Distance Sales Agreement</a>."
   },
   {
-   "id": 168,
+   "id": 167,
    "tur": "attr",
    "tr": "Konuyu yakından tanı",
    "ad": "aria-label",
    "hazir": "Get to know the topic"
   },
   {
-   "id": 169,
+   "id": 168,
    "tur": "html",
    "tr": "Konuyu yakından tanı",
    "hazir": "Get to know the topic"
   },
   {
-   "id": 170,
+   "id": 169,
    "tur": "html",
    "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır.",
    "hazir": "Before you get your report, or while you read it, these guides and free tools explain the basics in plain language."
   },
   {
-   "id": 171,
+   "id": 170,
    "tur": "html",
-   "tr": "<a href=\"/kader-matrisi-nedir.html\">Kader Matrisi nedir?</a><a href=\"/arkanalar.html\">22 Majör Arkana</a><a href=\"/uyum-testi.html\">Burç uyum testi</a>"
+   "tr": "<a href=\"/kader-matrisi-nedir.html\">Kader Matrisi nedir?</a><a href=\"/arkanalar.html\">22 Majör Arkana</a><a href=\"/uyum-testi.html\">Burç uyum testi</a>",
+   "hazir": "<a href=\"/kader-matrisi-nedir.html\">What is the Destiny Matrix?</a><a href=\"/arkanalar.html\">The 22 Major Arcana</a><a href=\"/uyum-testi.html\">Zodiac compatibility test</a>"
   },
   {
-   "id": 172,
+   "id": 171,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 173,
+   "id": 172,
    "tur": "html",
    "tr": "Tamamlayıcı raporlar",
    "hazir": "Complementary reports"
   },
   {
-   "id": 174,
+   "id": 173,
    "tur": "html",
    "tr": "Bu raporla birlikte iyi gider",
    "hazir": "Pairs well with this report"
   },
   {
-   "id": 175,
+   "id": 174,
    "tur": "html",
    "tr": "<b>İlişki Haritası — Kompozit ve Davison</b><span>İlişkinin kendi haritası: özü, en güçlü yanı, en büyük sınavı ve önümüzdeki 15 ay.</span><em>14+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Relationship Chart — Composite &amp; Davison</b><span>The relationship’s own chart: its essence, its greatest strength, its biggest test and the next 15 months.</span><em>14+ page PDF · {{PRICE:iliski_haritasi}}</em>"
   },
   {
-   "id": 176,
+   "id": 175,
    "tur": "html",
    "tr": "<b>Sinastri (İlişki Uyumu)</b><span>İki haritanın karşılaştırması: duygusal, fiziksel, zihinsel uyum ve 12 aylık tarihli ilişki öngörüleri.</span><em>18+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Synastry (Relationship Compatibility)</b><span>A comparison of two charts: emotional, physical and mental compatibility, plus dated relationship forecasts for 12 months.</span><em>18+ page PDF · {{PRICE:sinastri}}</em>"
   },
   {
-   "id": 177,
+   "id": 176,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 177,
+   "tur": "html",
+   "tr": "İlişkinizin saklı haritası",
+   "hazir": "The hidden map of your relationship"
+  },
+  {
    "id": 178,
    "tur": "html",
-   "tr": "İlişkinizin saklı haritası"
+   "tr": "İki doğum tarihi, aranızdaki bağ hakkında düşündüğünüzden fazlasını söylüyor. Gelin, iki oktagramınızı birlikte okuyalım.",
+   "hazir": "Two birth dates say more about the bond between you than you might think. Let’s read your two octagrams together."
   },
   {
    "id": 179,
    "tur": "html",
-   "tr": "İki doğum tarihi, aranızdaki bağ hakkında düşündüğünüzden fazlasını söylüyor. Gelin, iki oktagramınızı birlikte okuyalım."
+   "tr": "<b>₺400</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:matrix_uyum}}</b> · one-time payment"
   },
   {
    "id": 180,
    "tur": "html",
-   "tr": "<b>₺400</b> · tek seferlik ödeme",
-   "hazir": "<b>{{PRICE:iliski_haritasi}}</b> · one-time payment"
+   "tr": "✦ Uyum Raporumuzu Hazırlat",
+   "hazir": "✦ Get Our Compatibility Report"
   },
   {
    "id": 181,
    "tur": "html",
-   "tr": "✦ Uyum Raporumuzu Hazırlat"
+   "tr": "Yalnızca iki doğum tarihi yeterli · Hazır olunca e-postanızda · PDF olarak ömür boyu sizin",
+   "hazir": "Just two birth dates · Delivered to your inbox when ready · Yours for life as a PDF"
   },
   {
    "id": 182,
-   "tur": "html",
-   "tr": "Yalnızca iki doğum tarihi yeterli · Hazır olunca e-postanızda · PDF olarak ömür boyu sizin"
-  },
-  {
-   "id": 183,
    "tur": "html",
    "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  ",
    "hazir": "\n    Astro Yuvam reports are meant for self-awareness and guidance. They don't make definite predictions and are not a substitute for medical, psychological, legal or financial advice. Your decisions are always your own.\n  "
   },
   {
-   "id": 184,
+   "id": 183,
    "tur": "html",
    "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n",
    "hazir": "\n  © 2026 Astro Yuvam — All rights reserved.<br>\n  <a href=\"/hakkimizda.html\">About Us</a> · <a href=\"/fiyatlar.html\">Prices</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Free Tools</a><br>\n  <a href=\"gizlilik-kvkk.html\">Privacy Policy</a> ·\n  <a href=\"mesafeli-satis.html\">Distance Sales Agreement</a>\n"
   },
   {
-   "id": 185,
+   "id": 184,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 186,
+   "id": 185,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 187,
+   "id": 186,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 188,
+   "id": 187,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

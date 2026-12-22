@@ -405,7 +405,7 @@
     s.onload = function(){ try{
       var A = window.Astronomy, d = new Date(), BN = ["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"];
       var ml = A.EclipticGeoMoon(d).lon, faz = A.MoonPhase(d), yuzde = Math.round((1 - Math.cos(faz*Math.PI/180))/2*100);
-      var ev = faz < 10 || faz > 350 ? "brand new" : faz < 170 ? "waxing" : faz <= 190 ? "dolunay" : "waning";
+      var ev = faz < 10 || faz > 350 ? "brand new" : faz < 170 ? "waxing" : faz <= 190 ? "full" : "waning";
       $("gokyuzuMetin").innerHTML = "Right now the Moon is in <b>" + BN[Math.floor(ml/30)] + "</b>, " + yuzde + "% lit and " + ev + ". Which of your houses is it in? Your panel will tell you.";
       $("gokyuzu").hidden = false;
     }catch(e){} };

@@ -172,7 +172,7 @@
     el.type = "hidden";
     var z = sar(el, vis, true), s = z.s;
     function bilgi(h, m) {
-      var dilim = h < 5 ? "gece" : h < 12 ? "sabah" : h < 17 ? "afternoon" : h < 21 ? "evening" : "gece";
+      var dilim = h < 5 ? "night" : h < 12 ? "morning" : h < 17 ? "afternoon" : h < 21 ? "evening" : "night";
       durum(s, "✓ " + dilim + " " + pad(h) + ":" + pad(m), "ok");
     }
     function goster() {

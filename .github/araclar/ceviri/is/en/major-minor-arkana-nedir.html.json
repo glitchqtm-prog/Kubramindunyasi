@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Majör ve Minör Arkana Nedir? Tarot ve Astroloji | Astro Yuvam"
+   "tr": "Majör ve Minör Arkana Nedir? Tarot ve Astroloji | Astro Yuvam",
+   "hazir": "Major and Minor Arcana Explained: Tarot and Astrology | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Majör ve Minör Arkana nedir, tarot ile astroloji nasıl kesişir? 22 Majör Arkana'nın gezegen ve burç karşılıkları, 4 seri ve elementleri dürüst bir dille.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "What are the Major and Minor Arcana, and where do tarot and astrology meet? The planet and sign of all 22 Major Arcana, plus the 4 suits and their elements."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Majör ve Minör Arkana Nedir? Tarot ile Astrolojinin Ortak Dili",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Major and Minor Arcana Explained: The Shared Language of Tarot and Astrology"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Majör ve Minör Arkana nedir, tarot ile astroloji nasıl kesişir? 22 Majör Arkana'nın gezegen ve burç karşılıkları, 4 seri ve elementleri dürüst bir dille.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "What are the Major and Minor Arcana, and where do tarot and astrology meet? The planet and sign of all 22 Major Arcana, plus the 4 suits and their elements."
   },
   {
    "id": 9,
@@ -60,6 +65,12 @@
    "tr": [
     "Majör ve Minör Arkana Nedir? Tarot ile Astrolojinin Ortak Dili",
     "Majör ve Minör Arkana nedir, tarot ile astroloji nasıl kesişir? 22 Majör Arkana'nın gezegen ve burç karşılıkları, 4 seri ve elementleri dürüst bir dille.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Major and Minor Arcana Explained: The Shared Language of Tarot and Astrology",
+    "What are the Major and Minor Arcana, and where do tarot and astrology meet? The planet and sign of all 22 Major Arcana, plus the 4 suits and their elements.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -74,6 +85,14 @@
     "Minör Arkana 56 karttan oluşur ve dört seriye ayrılır: Değnek, Kupa, Kılıç ve Tılsım. Her seri dört elementten biriyle ilişkilendirilir.",
     "Tarot ile astroloji aynı şey mi?",
     "Hayır, ikisi ayrı sistemlerdir; ama ortak bir sembolik dil paylaşırlar. Tarot kartları gezegen, burç ve elementlerle eşleştirilerek astrolojiyle birlikte okunabilir."
+   ],
+   "hazir": [
+    "What is the Major Arcana?",
+    "The Major Arcana are the 22 trump cards of the tarot deck, running from The Fool to The World. Each one represents one of life's big themes and turning points, and in astrology each is paired with a planet or a sign.",
+    "How many cards are in the Minor Arcana?",
+    "The Minor Arcana has 56 cards, divided into four suits: Wands, Cups, Swords and Pentacles. Each suit is linked with one of the four elements.",
+    "Are tarot and astrology the same thing?",
+    "No, they're separate systems, but they share a common symbolic language. Because tarot cards are paired with planets, signs and elements, they can be read together with astrology."
    ]
   },
   {
@@ -90,6 +109,11 @@
     "Astro Yuvam",
     "Yıldız Günlüğü",
     "Majör ve Minör Arkana Nedir?"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Star Journal",
+    "Major and Minor Arcana Explained"
    ]
   },
   {
@@ -145,582 +169,638 @@
   {
    "id": 21,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 22,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 23,
+   "id": 22,
    "tur": "attr",
    "tr": "Sayfa yolu",
    "ad": "aria-label",
    "hazir": "Breadcrumb"
   },
   {
-   "id": 24,
+   "id": 23,
    "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#numeroloji\">Numeroloji &amp; Arkana</a><span class=\"ay\">›</span><span aria-current=\"page\">Majör ve Minör Arkana Nedir?</span>"
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#numeroloji\">Numeroloji &amp; Arkana</a><span class=\"ay\">›</span><span aria-current=\"page\">Majör ve Minör Arkana Nedir?</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Star Journal</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#numeroloji\">Numerology &amp; Arcana</a><span class=\"ay\">›</span><span aria-current=\"page\">Major and Minor Arcana Explained</span>"
   },
   {
-   "id": 25,
+   "id": 24,
    "tur": "html",
    "tr": "Yıldız Günlüğü",
    "hazir": "Star Journal"
   },
   {
+   "id": 25,
+   "tur": "html",
+   "tr": "Majör ve Minör Arkana Nedir? Tarot ile Astrolojinin Ortak Dili",
+   "hazir": "Major and Minor Arcana Explained: The Shared Language of Tarot and Astrology"
+  },
+  {
    "id": 26,
    "tur": "html",
-   "tr": "Majör ve Minör Arkana Nedir? Tarot ile Astrolojinin Ortak Dili"
+   "tr": "19 Eylül 2026 · 8 dk okuma",
+   "hazir": "September 19, 2026 · 8 min read"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "19 Eylül 2026 · 8 dk okuma"
+   "tr": "<span>Tarot</span><span>Arkana</span><span>Astroloji</span>",
+   "hazir": "<span>Tarot</span><span>Arcana</span><span>Astrology</span>"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "<span>Tarot</span><span>Arkana</span><span>Astroloji</span>"
+   "tr": "Tarot ve astroloji uzaktan iki ayrı dünya gibi görünür; oysa aynı sembolik alfabeyi paylaşırlar. Kartların gezegenlerle ve burçlarla nasıl konuştuğunu birlikte görelim.",
+   "hazir": "From a distance, tarot and astrology look like two separate worlds, yet they share the same symbolic alphabet. Let's see how the cards talk to the planets and the signs."
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Tarot ve astroloji uzaktan iki ayrı dünya gibi görünür; oysa aynı sembolik alfabeyi paylaşırlar. Kartların gezegenlerle ve burçlarla nasıl konuştuğunu birlikte görelim."
+   "tr": "Tarot destesi 78 karttan oluşur ve iki büyük bölüme ayrılır: Majör Arkana ve Minör Arkana. \"Arkana\" sözcüğü Latince <em>arcanum</em>, yani \"sır\" kelimesinden gelir. Bu yazı, iki bölümün ne olduğunu açıklamanın yanı sıra tarotun astrolojiyle nasıl kesiştiğini de ele alır; çünkü klasik tarot geleneğinde her kartın bir gezegen, burç ya da elementle karşılığı vardır. Bu ortak dil, iki sistemi birlikte okumayı mümkün kılar.",
+   "hazir": "A tarot deck has 78 cards, split into two main parts: the Major Arcana and the Minor Arcana. The word \"arcana\" comes from the Latin <em>arcanum</em>, meaning \"secret.\" This article explains what the two parts are and also looks at where tarot meets astrology, because in the classic tarot tradition every card has a planet, sign or element that corresponds to it. That shared language makes it possible to read the two systems together."
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Tarot destesi 78 karttan oluşur ve iki büyük bölüme ayrılır: Majör Arkana ve Minör Arkana. \"Arkana\" sözcüğü Latince <em>arcanum</em>, yani \"sır\" kelimesinden gelir. Bu yazı, iki bölümün ne olduğunu açıklamanın yanı sıra tarotun astrolojiyle nasıl kesiştiğini de ele alır; çünkü klasik tarot geleneğinde her kartın bir gezegen, burç ya da elementle karşılığı vardır. Bu ortak dil, iki sistemi birlikte okumayı mümkün kılar."
+   "tr": "Majör Arkana Nedir?",
+   "hazir": "What Is the Major Arcana?"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Majör Arkana Nedir?"
+   "tr": "Majör Arkana, destenin Deli'den (0) Dünya'ya (XXI) uzanan 22 baş kartıdır. Bu kartlar günlük ayrıntılardan çok hayatın büyük temalarını ve dönüm noktalarını temsil eder: başlangıçlar, sınavlar, dönüşümler ve tamamlanmalar. Bir okumada Majör Arkana kartı çıktığında, çoğu zaman o anın önemli, arketipsel bir konuya dokunduğu söylenir. Bu 22 kartın yolculuğu, kimi zaman \"Deli'nin yolculuğu\" olarak, bir olgunlaşma hikâyesi gibi okunur.",
+   "hazir": "The Major Arcana are the 22 trump cards of the deck, running from The Fool (0) to The World (XXI). Rather than everyday details, these cards represent life's big themes and turning points: beginnings, tests, transformations and completions. When a Major Arcana card turns up in a reading, it's often said that the moment touches on an important, archetypal theme. The path through these 22 cards is sometimes read as \"the Fool's Journey,\" a story of growing up."
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Majör Arkana, destenin Deli'den (0) Dünya'ya (XXI) uzanan 22 baş kartıdır. Bu kartlar günlük ayrıntılardan çok hayatın büyük temalarını ve dönüm noktalarını temsil eder: başlangıçlar, sınavlar, dönüşümler ve tamamlanmalar. Bir okumada Majör Arkana kartı çıktığında, çoğu zaman o anın önemli, arketipsel bir konuya dokunduğu söylenir. Bu 22 kartın yolculuğu, kimi zaman \"Deli'nin yolculuğu\" olarak, bir olgunlaşma hikâyesi gibi okunur."
+   "tr": "Minör Arkana ve Dört Element",
+   "hazir": "The Minor Arcana and the Four Elements"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "Minör Arkana ve Dört Element"
+   "tr": "Minör Arkana ise 56 karttan oluşur ve günlük hayatın daha somut alanlarını anlatır. Dört seriye ayrılır ve her seri, astrolojinin dört elementinden biriyle eşleşir. Bu, tarot ile astrolojinin en net buluştuğu noktalardan biridir.",
+   "hazir": "The Minor Arcana has 56 cards and speaks about the more concrete areas of daily life. It's divided into four suits, and each suit matches one of astrology's four elements. This is one of the clearest places where tarot and astrology meet."
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Minör Arkana ise 56 karttan oluşur ve günlük hayatın daha somut alanlarını anlatır. Dört seriye ayrılır ve her seri, astrolojinin dört elementinden biriyle eşleşir. Bu, tarot ile astrolojinin en net buluştuğu noktalardan biridir."
+   "tr": "Minör Arkana serileri ve element karşılıkları",
+   "hazir": "The Minor Arcana suits and their elements"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "Minör Arkana serileri ve element karşılıkları"
+   "tr": "Seri",
+   "hazir": "Suit"
   },
   {
    "id": 36,
-   "tur": "html",
-   "tr": "Seri"
-  },
-  {
-   "id": 37,
    "tur": "html",
    "tr": "Element",
    "hazir": "Element"
   },
   {
+   "id": 37,
+   "tur": "html",
+   "tr": "Tema",
+   "hazir": "Theme"
+  },
+  {
    "id": 38,
    "tur": "html",
-   "tr": "Tema"
+   "tr": "Değnek (Asa)",
+   "hazir": "Wands (Rods)"
   },
   {
    "id": 39,
-   "tur": "html",
-   "tr": "Değnek (Asa)"
-  },
-  {
-   "id": 40,
    "tur": "html",
    "tr": "Ateş",
    "hazir": "Fire"
   },
   {
+   "id": 40,
+   "tur": "html",
+   "tr": "Tutku, irade, yaratıcılık, eylem",
+   "hazir": "Passion, will, creativity, action"
+  },
+  {
    "id": 41,
    "tur": "html",
-   "tr": "Tutku, irade, yaratıcılık, eylem"
+   "tr": "Kupa",
+   "hazir": "Cups"
   },
   {
    "id": 42,
-   "tur": "html",
-   "tr": "Kupa"
-  },
-  {
-   "id": 43,
    "tur": "html",
    "tr": "Su",
    "hazir": "Water"
   },
   {
+   "id": 43,
+   "tur": "html",
+   "tr": "Duygular, ilişkiler, sezgi, aşk",
+   "hazir": "Emotions, relationships, intuition, love"
+  },
+  {
    "id": 44,
    "tur": "html",
-   "tr": "Duygular, ilişkiler, sezgi, aşk"
+   "tr": "Kılıç",
+   "hazir": "Swords"
   },
   {
    "id": 45,
-   "tur": "html",
-   "tr": "Kılıç"
-  },
-  {
-   "id": 46,
    "tur": "html",
    "tr": "Hava",
    "hazir": "Air"
   },
   {
+   "id": 46,
+   "tur": "html",
+   "tr": "Zihin, düşünce, iletişim, kararlar",
+   "hazir": "The mind, thought, communication, decisions"
+  },
+  {
    "id": 47,
    "tur": "html",
-   "tr": "Zihin, düşünce, iletişim, kararlar"
+   "tr": "Tılsım (Pentagram)",
+   "hazir": "Pentacles (Coins)"
   },
   {
    "id": 48,
-   "tur": "html",
-   "tr": "Tılsım (Pentagram)"
-  },
-  {
-   "id": 49,
    "tur": "html",
    "tr": "Toprak",
    "hazir": "Earth"
   },
   {
+   "id": 49,
+   "tur": "html",
+   "tr": "Para, iş, beden, somut dünya",
+   "hazir": "Money, work, the body, the material world"
+  },
+  {
    "id": 50,
    "tur": "html",
-   "tr": "Para, iş, beden, somut dünya"
+   "tr": "Bu eşleşmeler tesadüf değildir: bir Kupa kartı gördüğünde su elementinin duygusal diliyle, bir Kılıç kartında ise hava elementinin zihinsel diliyle konuştuğunu bilmek, kartı astrolojik bir çerçeveye oturtmanı sağlar.",
+   "hazir": "These pairings aren't random. Knowing that a Cups card speaks in the emotional language of water, and a Swords card in the mental language of air, lets you place the card in an astrological frame."
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "Bu eşleşmeler tesadüf değildir: bir Kupa kartı gördüğünde su elementinin duygusal diliyle, bir Kılıç kartında ise hava elementinin zihinsel diliyle konuştuğunu bilmek, kartı astrolojik bir çerçeveye oturtmanı sağlar."
+   "tr": "Majör Arkana'nın Gezegen ve Burç Karşılıkları",
+   "hazir": "The Planets and Signs of the Major Arcana"
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "Majör Arkana'nın Gezegen ve Burç Karşılıkları"
+   "tr": "Majör Arkana kartlarının astrolojik karşılıkları, çoğunlukla 19. yüzyıl sonundaki Altın Şafak (Golden Dawn) ekolüne dayanır. Bu sistemde 22 kart; yedi klasik gezegen, on iki burç ve üç modern gezegen arasında paylaştırılır. Aşağıdaki tablo bu geleneksel eşleştirmeyi özetler.",
+   "hazir": "The astrological correspondences of the Major Arcana mostly come from the Hermetic Order of the Golden Dawn in the late 19th century. In this system the 22 cards are shared among the seven classical planets, the twelve signs and three modern planets. The table below sums up this traditional pairing."
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "Majör Arkana kartlarının astrolojik karşılıkları, çoğunlukla 19. yüzyıl sonundaki Altın Şafak (Golden Dawn) ekolüne dayanır. Bu sistemde 22 kart; yedi klasik gezegen, on iki burç ve üç modern gezegen arasında paylaştırılır. Aşağıdaki tablo bu geleneksel eşleştirmeyi özetler."
+   "tr": "Golden Dawn ekolüne göre Majör Arkana karşılıkları (sistemlere göre değişebilir)",
+   "hazir": "Major Arcana correspondences according to the Golden Dawn (may vary between systems)"
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "Golden Dawn ekolüne göre Majör Arkana karşılıkları (sistemlere göre değişebilir)"
+   "tr": "Kart",
+   "hazir": "Card"
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "Kart"
+   "tr": "Karşılık",
+   "hazir": "Correspondence"
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "Karşılık"
+   "tr": "0 — Deli",
+   "hazir": "0 — The Fool"
   },
   {
    "id": 57,
-   "tur": "html",
-   "tr": "0 — Deli"
-  },
-  {
-   "id": 58,
    "tur": "html",
    "tr": "Uranüs",
    "hazir": "Uranus"
   },
   {
-   "id": 59,
+   "id": 58,
    "tur": "html",
-   "tr": "I — Büyücü"
+   "tr": "I — Büyücü",
+   "hazir": "I — The Magician"
   },
   {
-   "id": 60,
+   "id": 59,
    "tur": "html",
    "tr": "Merkür",
    "hazir": "Mercury"
   },
   {
-   "id": 61,
+   "id": 60,
    "tur": "html",
-   "tr": "II — Yüksek Rahibe"
+   "tr": "II — Yüksek Rahibe",
+   "hazir": "II — The High Priestess"
   },
   {
-   "id": 62,
+   "id": 61,
    "tur": "html",
    "tr": "Ay",
    "hazir": "The Moon"
   },
   {
-   "id": 63,
+   "id": 62,
    "tur": "html",
-   "tr": "III — İmparatoriçe"
+   "tr": "III — İmparatoriçe",
+   "hazir": "III — The Empress"
   },
   {
-   "id": 64,
+   "id": 63,
    "tur": "html",
    "tr": "Venüs",
    "hazir": "Venus"
   },
   {
-   "id": 65,
+   "id": 64,
    "tur": "html",
-   "tr": "IV — İmparator"
+   "tr": "IV — İmparator",
+   "hazir": "IV — The Emperor"
   },
   {
-   "id": 66,
+   "id": 65,
    "tur": "html",
    "tr": "Koç",
    "hazir": "Aries"
   },
   {
-   "id": 67,
+   "id": 66,
    "tur": "html",
-   "tr": "V — Aziz"
+   "tr": "V — Aziz",
+   "hazir": "V — The Hierophant"
   },
   {
-   "id": 68,
+   "id": 67,
    "tur": "html",
    "tr": "Boğa",
    "hazir": "Taurus"
   },
   {
-   "id": 69,
+   "id": 68,
    "tur": "html",
-   "tr": "VI — Aşıklar"
+   "tr": "VI — Aşıklar",
+   "hazir": "VI — The Lovers"
   },
   {
-   "id": 70,
+   "id": 69,
    "tur": "html",
    "tr": "İkizler",
    "hazir": "Gemini"
   },
   {
-   "id": 71,
+   "id": 70,
    "tur": "html",
-   "tr": "VII — Savaş Arabası"
+   "tr": "VII — Savaş Arabası",
+   "hazir": "VII — The Chariot"
   },
   {
-   "id": 72,
+   "id": 71,
    "tur": "html",
    "tr": "Yengeç",
    "hazir": "Cancer"
   },
   {
-   "id": 73,
+   "id": 72,
    "tur": "html",
-   "tr": "VIII — Güç"
+   "tr": "VIII — Güç",
+   "hazir": "VIII — Strength"
   },
   {
-   "id": 74,
+   "id": 73,
    "tur": "html",
    "tr": "Aslan",
    "hazir": "Leo"
   },
   {
-   "id": 75,
+   "id": 74,
    "tur": "html",
-   "tr": "IX — Ermiş"
+   "tr": "IX — Ermiş",
+   "hazir": "IX — The Hermit"
   },
   {
-   "id": 76,
+   "id": 75,
    "tur": "html",
    "tr": "Başak",
    "hazir": "Virgo"
   },
   {
-   "id": 77,
+   "id": 76,
    "tur": "html",
-   "tr": "X — Kader Çarkı"
+   "tr": "X — Kader Çarkı",
+   "hazir": "X — Wheel of Fortune"
   },
   {
-   "id": 78,
+   "id": 77,
    "tur": "html",
    "tr": "Jüpiter",
    "hazir": "Jupiter"
   },
   {
-   "id": 79,
+   "id": 78,
    "tur": "html",
-   "tr": "XI — Adalet"
+   "tr": "XI — Adalet",
+   "hazir": "XI — Justice"
   },
   {
-   "id": 80,
+   "id": 79,
    "tur": "html",
    "tr": "Terazi",
    "hazir": "Libra"
   },
   {
-   "id": 81,
+   "id": 80,
    "tur": "html",
-   "tr": "XII — Asılan Adam"
+   "tr": "XII — Asılan Adam",
+   "hazir": "XII — The Hanged Man"
   },
   {
-   "id": 82,
+   "id": 81,
    "tur": "html",
    "tr": "Neptün",
    "hazir": "Neptune"
   },
   {
-   "id": 83,
+   "id": 82,
    "tur": "html",
-   "tr": "XIII — Ölüm"
+   "tr": "XIII — Ölüm",
+   "hazir": "XIII — Death"
   },
   {
-   "id": 84,
+   "id": 83,
    "tur": "html",
    "tr": "Akrep",
    "hazir": "Scorpio"
   },
   {
-   "id": 85,
+   "id": 84,
    "tur": "html",
-   "tr": "XIV — Denge"
+   "tr": "XIV — Denge",
+   "hazir": "XIV — Temperance"
   },
   {
-   "id": 86,
+   "id": 85,
    "tur": "html",
    "tr": "Yay",
    "hazir": "Sagittarius"
   },
   {
-   "id": 87,
+   "id": 86,
    "tur": "html",
-   "tr": "XV — Şeytan"
+   "tr": "XV — Şeytan",
+   "hazir": "XV — The Devil"
   },
   {
-   "id": 88,
+   "id": 87,
    "tur": "html",
    "tr": "Oğlak",
    "hazir": "Capricorn"
   },
   {
-   "id": 89,
+   "id": 88,
    "tur": "html",
-   "tr": "XVI — Kule"
+   "tr": "XVI — Kule",
+   "hazir": "XVI — The Tower"
   },
   {
-   "id": 90,
+   "id": 89,
    "tur": "html",
    "tr": "Mars",
    "hazir": "Mars"
   },
   {
-   "id": 91,
+   "id": 90,
    "tur": "html",
-   "tr": "XVII — Yıldız"
+   "tr": "XVII — Yıldız",
+   "hazir": "XVII — The Star"
   },
   {
-   "id": 92,
+   "id": 91,
    "tur": "html",
    "tr": "Kova",
    "hazir": "Aquarius"
   },
   {
-   "id": 93,
+   "id": 92,
    "tur": "html",
-   "tr": "XVIII — Ay"
+   "tr": "XVIII — Ay",
+   "hazir": "XVIII — The Moon"
   },
   {
-   "id": 94,
+   "id": 93,
    "tur": "html",
    "tr": "Balık",
    "hazir": "Pisces"
   },
   {
-   "id": 95,
+   "id": 94,
    "tur": "html",
-   "tr": "XIX — Güneş"
+   "tr": "XIX — Güneş",
+   "hazir": "XIX — The Sun"
   },
   {
-   "id": 96,
+   "id": 95,
    "tur": "html",
    "tr": "Güneş",
    "hazir": "Sun"
   },
   {
-   "id": 97,
+   "id": 96,
    "tur": "html",
-   "tr": "XX — Mahkeme"
+   "tr": "XX — Mahkeme",
+   "hazir": "XX — Judgement"
   },
   {
-   "id": 98,
+   "id": 97,
    "tur": "html",
    "tr": "Plüton",
    "hazir": "Pluto"
   },
   {
-   "id": 99,
+   "id": 98,
    "tur": "html",
-   "tr": "XXI — Dünya"
+   "tr": "XXI — Dünya",
+   "hazir": "XXI — The World"
   },
   {
-   "id": 100,
+   "id": 99,
    "tur": "html",
    "tr": "Satürn",
    "hazir": "Saturn"
   },
   {
+   "id": 100,
+   "tur": "html",
+   "tr": "Bu tablonun tek ve mutlak bir doğrusu yoktur; farklı tarot ekolleri bazı kartları farklı gezegenlere bağlar. Önemli olan, kartların soyut birer resim değil, astrolojinin de kullandığı arketiplerle örülü bir dil olduğunu görmektir. Her kartı daha yakından tanımak istersen <a href=\"/arkanalar.html\">Arkana profilleri</a> sayfası iyi bir başlangıçtır.",
+   "hazir": "There's no single, absolute right answer for this table; different tarot traditions link some cards to different planets. What matters is seeing that the cards aren't abstract pictures but a language woven from the same archetypes astrology uses. If you'd like to get to know each card more closely, the <a href=\"/arkanalar.html\">Arcana profiles</a> page is a good place to start."
+  },
+  {
    "id": 101,
    "tur": "html",
-   "tr": "Bu tablonun tek ve mutlak bir doğrusu yoktur; farklı tarot ekolleri bazı kartları farklı gezegenlere bağlar. Önemli olan, kartların soyut birer resim değil, astrolojinin de kullandığı arketiplerle örülü bir dil olduğunu görmektir. Her kartı daha yakından tanımak istersen <a href=\"/arkanalar.html\">Arkana profilleri</a> sayfası iyi bir başlangıçtır."
+   "tr": "Tarot ve Kader Matrisi",
+   "hazir": "Tarot and the Destiny Matrix"
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "Tarot ve Kader Matrisi"
+   "tr": "Bu ortak dilin en somut örneklerinden biri Kader Matrisi'dir. Kader Matrisi, doğum tarihinden 22 Majör Arkana enerjisiyle çıkarılan sembolik bir kişilik ve yaşam haritasıdır; yani tarotun 22 baş kartını numerolojik bir sistemle senin doğum gününe bağlar. <a href=\"/kader-matrisi-nedir.html\">Kader Matrisi nedir</a> yazısı bu köprüyü ayrıntısıyla anlatır. Her güne özel bir kart çekmek istersen <a href=\"/gunun-kartin.html\">Günün Kartın</a> aracını da deneyebilirsin.",
+   "hazir": "One of the most concrete examples of this shared language is the Destiny Matrix. The Destiny Matrix is a symbolic map of personality and life drawn from your birth date with the energies of the 22 Major Arcana; in other words, it links the 22 trump cards of the tarot to your birthday through a numerological system. Our <a href=\"/kader-matrisi-nedir.html\">What Is the Destiny Matrix?</a> guide explains this bridge in detail. And if you'd like to draw a card for each day, try our <a href=\"/gunun-kartin.html\">Card of the Day</a> tool."
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Bu ortak dilin en somut örneklerinden biri Kader Matrisi'dir. Kader Matrisi, doğum tarihinden 22 Majör Arkana enerjisiyle çıkarılan sembolik bir kişilik ve yaşam haritasıdır; yani tarotun 22 baş kartını numerolojik bir sistemle senin doğum gününe bağlar. <a href=\"/kader-matrisi-nedir.html\">Kader Matrisi nedir</a> yazısı bu köprüyü ayrıntısıyla anlatır. Her güne özel bir kart çekmek istersen <a href=\"/gunun-kartin.html\">Günün Kartın</a> aracını da deneyebilirsin."
+   "tr": "Tarot'u Nasıl Kullanmalı?",
+   "hazir": "How Should You Use Tarot?"
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "Tarot'u Nasıl Kullanmalı?"
+   "tr": "Tarot da astroloji de yüzyıllardır süren, derin sembolik geleneklerdir. Kartları sabit bir kader söyleyen bir araç gibi değil, bir durumu farklı açılardan görmeni ve iç sesini duymanı sağlayan bir ayna gibi kullanmak en verimlisidir. Karar her zaman senindir; kartlar yalnızca sana kendi içgörünü hatırlatır.",
+   "hazir": "Tarot and astrology are both deep symbolic traditions that go back centuries. You'll get the most from the cards by using them not as a tool that announces a fixed destiny, but as a mirror that helps you see a situation from different angles and hear your inner voice. The decision is always yours; the cards simply remind you of your own insight."
   },
   {
    "id": 105,
-   "tur": "html",
-   "tr": "Tarot da astroloji de yüzyıllardır süren, derin sembolik geleneklerdir. Kartları sabit bir kader söyleyen bir araç gibi değil, bir durumu farklı açılardan görmeni ve iç sesini duymanı sağlayan bir ayna gibi kullanmak en verimlisidir. Karar her zaman senindir; kartlar yalnızca sana kendi içgörünü hatırlatır."
-  },
-  {
-   "id": 106,
    "tur": "html",
    "tr": "Sıkça Sorulan Sorular",
    "hazir": "Frequently Asked Questions"
   },
   {
+   "id": 106,
+   "tur": "html",
+   "tr": "Majör Arkana nedir?",
+   "hazir": "What is the Major Arcana?"
+  },
+  {
    "id": 107,
    "tur": "html",
-   "tr": "Majör Arkana nedir?"
+   "tr": "Tarot destesinin Deli'den Dünya'ya uzanan 22 baş kartıdır. Her biri hayatın büyük temalarını ve dönüm noktalarını temsil eder ve astrolojide bir gezegen ya da burçla eşleştirilir.",
+   "hazir": "The Major Arcana are the 22 trump cards of the tarot deck, running from The Fool to The World. Each one represents one of life's big themes and turning points, and in astrology each is paired with a planet or a sign."
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "Tarot destesinin Deli'den Dünya'ya uzanan 22 baş kartıdır. Her biri hayatın büyük temalarını ve dönüm noktalarını temsil eder ve astrolojide bir gezegen ya da burçla eşleştirilir."
+   "tr": "Minör Arkana kaç karttan oluşur?",
+   "hazir": "How many cards are in the Minor Arcana?"
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Minör Arkana kaç karttan oluşur?"
+   "tr": "Minör Arkana 56 karttan oluşur ve dört seriye ayrılır: Değnek, Kupa, Kılıç ve Tılsım. Her seri dört elementten biriyle ilişkilendirilir.",
+   "hazir": "The Minor Arcana has 56 cards, divided into four suits: Wands, Cups, Swords and Pentacles. Each suit is linked with one of the four elements."
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "Minör Arkana 56 karttan oluşur ve dört seriye ayrılır: Değnek, Kupa, Kılıç ve Tılsım. Her seri dört elementten biriyle ilişkilendirilir."
+   "tr": "Tarot ile astroloji aynı şey mi?",
+   "hazir": "Are tarot and astrology the same thing?"
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "Tarot ile astroloji aynı şey mi?"
+   "tr": "Hayır, ikisi ayrı sistemlerdir; ama ortak bir sembolik dil paylaşırlar. Tarot kartları gezegen, burç ve elementlerle eşleştirilerek astrolojiyle birlikte okunabilir.",
+   "hazir": "No, they're separate systems, but they share a common symbolic language. Because tarot cards are paired with planets, signs and elements, they can be read together with astrology."
   },
   {
    "id": 112,
    "tur": "html",
-   "tr": "Hayır, ikisi ayrı sistemlerdir; ama ortak bir sembolik dil paylaşırlar. Tarot kartları gezegen, burç ve elementlerle eşleştirilerek astrolojiyle birlikte okunabilir."
+   "tr": "Tarot ve astroloji, aynı sembolik alfabenin iki farklı lehçesi gibidir. Birini tanımak diğerini daha derin anlamana yardım eder. Doğum tarihinin bu dildeki karşılığını merak ediyorsan, Kader Matrisi raporun güzel bir kapı aralar.",
+   "hazir": "Tarot and astrology are like two dialects of the same symbolic alphabet. Getting to know one helps you understand the other more deeply. If you're curious what your birth date says in this language, your Destiny Matrix Report is a lovely place to start."
   },
   {
    "id": 113,
-   "tur": "html",
-   "tr": "Tarot ve astroloji, aynı sembolik alfabenin iki farklı lehçesi gibidir. Birini tanımak diğerini daha derin anlamana yardım eder. Doğum tarihinin bu dildeki karşılığını merak ediyorsan, Kader Matrisi raporun güzel bir kapı aralar."
-  },
-  {
-   "id": 114,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 115,
+   "id": 114,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 116,
+   "id": 115,
    "tur": "html",
    "tr": "Kader Matrisi'ni doğum tarihinle çöz",
    "hazir": "Decode your Destiny Matrix with your birth date"
   },
   {
-   "id": 117,
+   "id": 116,
    "tur": "html",
    "tr": "<b>Kader Matrisi</b><span>22 Büyük Arkana oktagramı: karmik kuyruk, aşk-para-yetenek hatları, çakralar, blokajlar ve yaş dönemleri.</span><em>24+ sayfa PDF · ₺300</em>",
    "hazir": "<b>Destiny Matrix</b><span>The 22 Major Arcana octagram: karmic tail, love, money and talent lines, chakras, blocks and age periods.</span><em>24+ page PDF · {{PRICE:matrix}}</em>"
   },
   {
-   "id": 118,
+   "id": 117,
    "tur": "html",
    "tr": "<b>Kişisel Numeroloji</b><span>Yaşam Yolu, İfade, Ruh Güdüsü, karmik borçlar, 4 zirve ve bu yılın kişisel sayıları (Pisagor).</span><em>13+ sayfa PDF · ₺250</em>",
    "hazir": "<b>Personal Numerology</b><span>Life Path, Expression, Soul Urge, karmic debts, the 4 pinnacles and this year’s personal numbers (Pythagorean).</span><em>13+ page PDF · {{PRICE:numeroloji}}</em>"
   },
   {
-   "id": 119,
+   "id": 118,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 120,
+   "id": 119,
    "tur": "html",
    "tr": "İlgili İçerikler",
    "hazir": "Related Reading"
   },
   {
-   "id": 121,
+   "id": 120,
    "tur": "html",
-   "tr": "<a href=\"/kader-matrisi-nedir.html\">Kader Matrisi nedir?</a><a href=\"/arkanalar.html\">22 Arkana profili</a><a href=\"/gunun-kartin.html\">Günün Kartın'ı çek</a><!--AYBAG:ilgili--><a href=\"/kader-matrisi-analizi.html\">Kader Matrisi</a><a href=\"/numeroloji-analizi.html\">Kişisel Numeroloji</a><!--/AYBAG:ilgili-->"
+   "tr": "<a href=\"/kader-matrisi-nedir.html\">Kader Matrisi nedir?</a><a href=\"/arkanalar.html\">22 Arkana profili</a><a href=\"/gunun-kartin.html\">Günün Kartın'ı çek</a><!--AYBAG:ilgili--><a href=\"/kader-matrisi-analizi.html\">Kader Matrisi</a><a href=\"/numeroloji-analizi.html\">Kişisel Numeroloji</a><!--/AYBAG:ilgili-->",
+   "hazir": "<a href=\"/kader-matrisi-nedir.html\">What is the Destiny Matrix?</a><a href=\"/arkanalar.html\">The 22 Arcana profiles</a><a href=\"/gunun-kartin.html\">Draw your Card of the Day</a><!--AYBAG:ilgili--><a href=\"/kader-matrisi-analizi.html\">Destiny Matrix</a><a href=\"/numeroloji-analizi.html\">Personal Numerology</a><!--/AYBAG:ilgili-->"
   },
   {
-   "id": 122,
+   "id": 121,
    "tur": "html",
    "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz. Kararlar her zaman senindir.",
    "hazir": "Astro Yuvam content is meant for self-awareness and guidance; it is not a definitive prediction. The decisions are always yours."
   },
   {
-   "id": 123,
+   "id": 122,
    "tur": "html",
    "tr": "← Tüm yazılar: Yıldız Günlüğü",
    "hazir": "← All articles: Star Journal"
   },
   {
-   "id": 124,
+   "id": 123,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 125,
+   "id": 124,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 126,
+   "id": 125,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 127,
+   "id": 126,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

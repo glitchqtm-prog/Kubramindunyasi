@@ -7,7 +7,7 @@
   "use strict";
   var AYL = ["January","February","March","April","May","June","July","August","September","October","November","December"];
   var BN = ["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"];
-  var DURUM = { gerceklesti: ["🌕", "It came true"], yolda: ["🌓", "On its way"], vazgectim: ["🍃", "I don't want it anymore"] };
+  var DURUM = { gerceklesti: ["🌕", "Came true"], yolda: ["🌓", "On its way"], vazgectim: ["🍃", "I’ve let it go"] };
   var C = null, L = [];
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -71,28 +71,28 @@
     var sol;
     if (bu && D.bugun < bu.ac_tarih) {
       var kalan = gunFark(D.bugun, bu.ac_tarih);
-      sol = '<div class="zk-kart"><div class="zk-muhur">' + muhurSVG(false) + '<div><h3>Your capsule is sealed</h3><p class="zk-alt" style="margin:0">It opens at the Full Moon on ' + tr(bu.ac_tarih) + '.</p><div class="zk-geri">' + kalan + '<span style="font-size:15px;color:var(--muted)"> days left</span></div></div></div>' +
+      sol = '<div class="zk-kart"><div class="zk-muhur">' + muhurSVG(false) + '<div><h3>Your capsule is sealed</h3><p class="zk-alt" style="margin:0">It opens at the full moon on ' + tr(bu.ac_tarih) + '.</p><div class="zk-geri">' + kalan + '<span style="font-size:15px;color:var(--muted)"> days to go</span></div></div></div>' +
         '<div class="zk-gizli" aria-label="Sealed note">✦ ✦ ✦  sealed  ✦ ✦ ✦</div>' +
-        '<p class="zk-alt" style="margin:10px 0 0">' + (bu.bildirim ? "We'll remind you by email on the morning of the Full Moon." : "It will be open when you visit your panel on the day of the Full Moon.") + '</p></div>';
+        '<p class="zk-alt" style="margin:10px 0 0">' + (bu.bildirim ? "We’ll send you an email reminder on the morning of the full moon." : "It will be open when you visit your panel on the day of the full moon.") + '</p></div>';
     } else if (bu) {
-      sol = '<div class="zk-kart"><div class="zk-muhur">' + muhurSVG(true) + '<div><h3>Your capsule is open 🌕</h3><p class="zk-alt" style="margin:0">At the New Moon on ' + tr(bu.yeniay) + ', you wrote this to yourself:</p></div></div>' +
+      sol = '<div class="zk-kart"><div class="zk-muhur">' + muhurSVG(true) + '<div><h3>Your capsule is open 🌕</h3><p class="zk-alt" style="margin:0">At the new moon on ' + tr(bu.yeniay) + ', you wrote this to yourself:</p></div></div>' +
         '<div class="zk-not">“' + esc(bu.niyet) + '”</div><p class="zk-alt" style="margin:0">So, what happened?</p>' +
         '<div class="zk-sec" id="zkSec">' + Object.keys(DURUM).map(function (d) { return '<button type="button" data-d="' + d + '"' + (bu.durum === d ? ' class="on"' : "") + '>' + DURUM[d][0] + " " + DURUM[d][1] + '</button>'; }).join("") + '</div>' +
         '<div class="zk-durum" id="zkDurum"></div>' +
-        '<p class="zk-alt" style="margin:12px 0 0">The next New Moon is on ' + tr(D.sonraki) + '; you can seal a new capsule that day.</p></div>';
+        '<p class="zk-alt" style="margin:12px 0 0">The next new moon is on ' + tr(D.sonraki) + '; you can seal a new capsule that day.</p></div>';
     } else if (buyuyor) {
-      sol = '<div class="zk-kart"><h3>This New Moon\'s intention</h3><p class="zk-alt">The New Moon fell on ' + tr(D.yeniay) + ' in ' + D.burc + ', in house ' + D.ev + ' of your chart. Leave yourself a note for this cycle, and your capsule will open at the Full Moon on ' + tr(D.dolunay) + '.</p>' +
-        '<textarea id="zkNiyet" maxlength="280" placeholder="e.g. This month I\'ll walk for 10 minutes every morning. / I\'ll tell them how I really feel." aria-label="Your intention"></textarea>' +
-        '<div class="zk-sat"><label><input type="checkbox" id="zkBil" checked> Remind me by email on the morning of the Full Moon</label><button class="btn" type="button" id="zkMuhurle">🌑 Seal the capsule</button></div>' +
+      sol = '<div class="zk-kart"><h3>This new moon’s intention</h3><p class="zk-alt">On ' + tr(D.yeniay) + ', the new moon fell in ' + D.burc + ', in house ' + D.ev + ' of your chart. Leave yourself a note for this cycle; your capsule will open at the full moon on ' + tr(D.dolunay) + '.</p>' +
+        '<textarea id="zkNiyet" maxlength="280" placeholder="E.g. This month I’ll walk for 10 minutes every morning. / I’ll tell them how I really feel." aria-label="Your intention"></textarea>' +
+        '<div class="zk-sat"><label><input type="checkbox" id="zkBil" checked> Email me a reminder on the morning of the full moon</label><button class="btn" type="button" id="zkMuhurle">🌑 Seal the capsule</button></div>' +
         '<div class="zk-durum" id="zkDurum"></div></div>';
     } else {
-      sol = '<div class="zk-kart"><h3>Next capsule: ' + tr(D.sonraki) + '</h3><p class="zk-alt">The Moon is waning right now; this is a time for letting go and regrouping. At the New Moon on ' + tr(D.sonraki) + ', you can write a new intention and seal your capsule.</p><div class="zk-geri">' + gunFark(D.bugun, D.sonraki) + '<span style="font-size:15px;color:var(--muted)"> days to go</span></div></div>';
+      sol = '<div class="zk-kart"><h3>Next capsule: ' + tr(D.sonraki) + '</h3><p class="zk-alt">The Moon is waning right now; this is a time for letting go and regrouping. At the new moon on ' + tr(D.sonraki) + ', you can write a new intention and seal your capsule.</p><div class="zk-geri">' + gunFark(D.bugun, D.sonraki) + '<span style="font-size:15px;color:var(--muted)"> days to go</span></div></div>';
     }
     var gecmis = L.filter(function (x) { return x.yeniay !== D.yeniay && x.ac_tarih <= D.bugun; }).slice(0, 6);
     var sag = '<div class="zk-kart"><h3 style="font-size:18px">Your past capsules</h3>' + (gecmis.length ? '<ul class="zk-gecmis">' + gecmis.map(function (x) {
-      return '<li><time>' + tr(x.yeniay) + '</time><div><em>“' + esc(x.niyet) + '”</em><small>' + (x.durum ? DURUM[x.durum][0] + " " + DURUM[x.durum][1] : "not marked") + '</small></div></li>'; }).join("") + '</ul>'
-      : '<p class="zk-alt" style="margin:0">Every New Moon is a new capsule. Over time, this becomes an archive of your intentions and of what came true.</p>') + '</div>';
-    k.innerHTML = '<div class="bolum-b"><h2>Cosmic Time Capsule</h2><span>Seal your intention at the New Moon and open it at the Full Moon</span></div><div class="zk">' + sol + sag + '</div>';
+      return '<li><time>' + tr(x.yeniay) + '</time><div><em>“' + esc(x.niyet) + '”</em><small>' + (x.durum ? DURUM[x.durum][0] + " " + DURUM[x.durum][1] : "not marked yet") + '</small></div></li>'; }).join("") + '</ul>'
+      : '<p class="zk-alt" style="margin:0">Every new moon is a capsule. Over time, this becomes an archive of your intentions and of what came true.</p>') + '</div>';
+    k.innerHTML = '<div class="bolum-b"><h2>Cosmic Time Capsule</h2><span>Seal your intention at the new moon; open it at the full moon</span></div><div class="zk">' + sol + sag + '</div>';
     k.classList.remove("gizli");
     bagla(D, bu);
     if (/^#(zkBolum|kapsul)$/.test(location.hash) && !ciz.kaydi) { ciz.kaydi = 1; setTimeout(function () { k.scrollIntoView({ behavior: "smooth", block: "start" }); }, 300); }
@@ -104,17 +104,17 @@
       if (n.length < 3) { $("zkDurum").textContent = "Write a short intention first."; return; }
       b.disabled = true; $("zkDurum").textContent = "Sealing…";
       C.sb.from("zaman_kapsulu").insert({ user_id: C.kullanici.id, yeniay: D.yeniay, ac_tarih: D.dolunay, niyet: n.slice(0, 280), bildirim: $("zkBil").checked }).then(function (r) {
-        if (r.error) { b.disabled = false; $("zkDurum").textContent = "Couldn't seal it. Could you try again?"; return; }
+        if (r.error) { b.disabled = false; $("zkDurum").textContent = "Couldn’t seal it. Try again?"; return; }
         if (window.gtag) gtag("event", "zaman_kapsulu_muhur");
         return yukle().then(ciz);
       });
     };
     if ($("zkSec")) $("zkSec").onclick = function (ev) {
       var b = ev.target.closest("button[data-d]"); if (!b || !bu) return; var d = b.getAttribute("data-d");
-      $("zkDurum").textContent = "Kaydediliyor…";
+      $("zkDurum").textContent = "Saving…";
       C.sb.from("zaman_kapsulu").update({ durum: d }).eq("id", bu.id).then(function (r) {
-        if (r.error) { $("zkDurum").textContent = "Couldn't save. Could you try again?"; return; }
-        bu.durum = d; ciz(); $("zkDurum").textContent = d === "gerceklesti" ? "How wonderful! Celebrate it ✦" : d === "yolda" ? "Being on your way is a step too. You can keep going at the next New Moon." : "Letting go is a decision too. Write down what should take its place at the next New Moon.";
+        if (r.error) { $("zkDurum").textContent = "Couldn’t save it. Try again?"; return; }
+        bu.durum = d; ciz(); $("zkDurum").textContent = d === "gerceklesti" ? "Wonderful! Celebrate this ✦" : d === "yolda" ? "Being on the way is a step too. You can keep going at the next new moon." : "Letting go is a decision too. At the next new moon, write what you’d like in its place.";
       });
     };
   }

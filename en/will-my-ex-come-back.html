@@ -272,10 +272,10 @@
   function ciz(){
     var d=VERI, h="";
     $("ozet").textContent=(d.isim?d.isim+", ":"")+"this is how your chart describes the comebacks in your life"+(d.yer?" ("+d.yer+")":"")+".";
-    $("ozetk").innerHTML = d.ozet ? '<div class="ozetk"><span class="rozet">Your strongest door for a comeback</span><p>'+d.ozet.ikon+' '+esc(d.ozet.metin)+'</p></div>' : "";
-    if(!d.saatVar) h+='<p class="saatnot">Since there’s no birth time, only the sign-based indicators were calculated. Add your time to also see which area a return comes from and where Venus retrograde falls in your chart.</p>';
+    $("ozetk").innerHTML = d.ozet ? '<div class="ozetk"><span class="rozet">Strongest way back</span><p>'+d.ozet.ikon+' '+esc(d.ozet.metin)+'</p></div>' : "";
+    if(!d.saatVar) h+='<p class="saatnot">Since there’s no birth time, only the sign-based indicators were calculated. Add your time to also see which area of life a comeback would come from and where Venus retrograde falls in your chart.</p>';
     d.kartlar.forEach(function(k,i){
-      h+='<div class="kart'+(i===0?' ilk':'')+'">'+'<h3>'+k.ikon+' '+esc(k.baslik)+'</h3><div class="alt">'+esc(k.alt)+'</div>'+(k.yer?'<div class="yer">'+esc(k.yer)+'</div>':'')+'<p>'+esc(k.metin)+'</p>'+(k.evMetni?'<p class="evm"><b>In which area: </b>'+esc(k.evMetni)+'</p>':'')+'<details><summary>What is this indicator?</summary><p>'+esc(k.aciklama)+'</p></details></div>';
+      h+='<div class="kart'+(i===0?' ilk':'')+'">'+'<h3>'+k.ikon+' '+esc(k.baslik)+'</h3><div class="alt">'+esc(k.alt)+'</div>'+(k.yer?'<div class="yer">'+esc(k.yer)+'</div>':'')+'<p>'+esc(k.metin)+'</p>'+(k.evMetni?'<p class="evm"><b>Area of life: </b>'+esc(k.evMetni)+'</p>':'')+'<details><summary>What is this indicator?</summary><p>'+esc(k.aciklama)+'</p></details></div>';
     });
     $("kartlar").innerHTML=h;
   }
@@ -284,16 +284,16 @@
     var d=VERI||{kartlar:[]}, s=[], by={};
     d.kartlar.forEach(function(k){ by[k.tur]=k; });
     function ilk(t){ return kucuk(t.split(".")[0]); }
-    if(by.odysseus) s.push("⛵ how a return comes: "+kucuk(by.odysseus.yer||ilk(by.odysseus.metin)));
+    if(by.odysseus) s.push("⛵ how the comeback happens: "+kucuk(by.odysseus.yer||ilk(by.odysseus.metin)));
     if(by.penelope) s.push("🧵 how I wait: "+kucuk(by.penelope.yer||ilk(by.penelope.metin)));
     if(by.nostalgia) s.push("📷 what pulls me back to the past: "+kucuk(by.nostalgia.yer||ilk(by.nostalgia.metin)));
     if(by.venus) s.push("♀ ex season: "+by.venus.yer);
-    return "I checked my chart to see how exes come back 👀\n"+s.join("\n")+"\n\ncheck yours 👉 "+URL_S;
+    return "checked my chart to see how an ex comes back 👀\n"+s.join("\n")+"\n\ncheck yours 👉 "+URL_S;
   }
   function toast(t){ $("toast").textContent=t; setTimeout(function(){ $("toast").textContent=""; },2200); }
   function gonder(t){ if(navigator.share){ navigator.share({ text:t }).catch(function(){}); return; } window.open("https://wa.me/?text="+encodeURIComponent(t),"_blank","noopener"); }
   $("paylas").onclick=function(){ gonder(metin()); };
-  $("kopyala").onclick=function(){ var t=metin(); if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function(){ toast("✓ Copied"); },function(){ toast("Couldn’t copy"); }); else toast("Couldn’t copy"); };
+  $("kopyala").onclick=function(){ var t=metin(); if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function(){ toast("✓ Copied"); },function(){ toast("Couldn't copy"); }); else toast("Couldn't copy"); };
   $("tekrar").onclick=function(){ ["aad","atarih","asaat","ayer"].forEach(function(id){ var e=$(id); e.value=""; try{ e.dispatchEvent(new Event("input",{bubbles:true})); e.dispatchEvent(new Event("change",{bubbles:true})); }catch(x){} }); $("asaatyok").checked=false; $("asaat").disabled=false; $("sonuc").hidden=true; window.scrollTo({top:0,behavior:"smooth"}); };
   $("hesapla").addEventListener("click",function(){
     hata(""); var A={ name:$("aad").value.trim(), birthDate:$("atarih").value, birthPlace:$("ayer").value.trim() }, er=[];
@@ -305,9 +305,9 @@
     fetch(API,{ method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(A) })
       .then(function(r){ return r.json(); })
       .then(function(j){ btn.disabled=false; btn.textContent=ETIKET;
-        if(!j||!j.ok) return hata((j&&j.errors&&j.errors.join("<br>"))||(j&&j.mesaj)||"We couldn’t calculate this right now. Please try again in a moment.");
+        if(!j||!j.ok) return hata((j&&j.errors&&j.errors.join("<br>"))||(j&&j.mesaj)||"We couldn't calculate this right now. Please try again in a moment.");
         VERI=j; ciz(); $("sonuc").hidden=false; if($("sonuc").scrollIntoView) $("sonuc").scrollIntoView({behavior:"smooth",block:"start"}); })
-      .catch(function(){ btn.disabled=false; btn.textContent=ETIKET; hata("Couldn’t connect. Could you check your internet connection and try again?"); });
+      .catch(function(){ btn.disabled=false; btn.textContent=ETIKET; hata("Couldn't connect. Could you check your internet and try again?"); });
   });
 })();
 </script>

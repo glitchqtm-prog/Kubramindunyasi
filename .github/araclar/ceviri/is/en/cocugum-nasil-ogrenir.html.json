@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Çocuğum Nasıl Öğrenir? Doğum Haritasına Göre Öğrenme Stili ve Ders Çalışma | Astro Yuvam"
+   "tr": "Çocuğum Nasıl Öğrenir? Doğum Haritasına Göre Öğrenme Stili ve Ders Çalışma | Astro Yuvam",
+   "hazir": "How Does My Child Learn? Learning Style by Birth Chart | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Çocuğum neden ders çalışmıyor, nasıl daha iyi öğrenir? Doğum haritasında Merkür, Ay ve 3. ev çocuğun öğrenme stilini nasıl anlatır; 4 element için ebeveyne pratik öneriler ve kişiye özel Çocuğunu Tanı raporu.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Why won’t my child study, and how can they learn better? How Mercury, the Moon and the 3rd house describe a child’s learning style, with practical tips for each element."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Çocuğum Nasıl Öğrenir?",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "How Does My Child Learn?"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Çocuğum neden ders çalışmıyor, nasıl daha iyi öğrenir? Doğum haritasında Merkür, Ay ve 3. ev çocuğun öğrenme stilini nasıl anlatır; 4 element için ebeveyne pratik öneriler ve kişiye özel Çocuğunu Tanı raporu.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Why won’t my child study, and how can they learn better? How Mercury, the Moon and the 3rd house describe a child’s learning style, with practical tips for each element."
   },
   {
    "id": 9,
@@ -60,6 +65,16 @@
    "tr": [
     "Çocuğum Nasıl Öğrenir?",
     "Çocuğum neden ders çalışmıyor, nasıl daha iyi öğrenir? Doğum haritasında Merkür, Ay ve 3. ev çocuğun öğrenme stilini nasıl anlatır; 4 element için ebeveyne pratik öneriler ve kişiye özel Çocuğunu Tanı raporu.",
+    "Astro Yuvam",
+    "Astro Yuvam",
+    "AstroYuvam",
+    "astroyuvam.com",
+    "TR",
+    "tr"
+   ],
+   "hazir": [
+    "How Does My Child Learn?",
+    "Why won’t my child study, and how can they learn better? How Mercury, the Moon and the 3rd house in the birth chart describe a child’s learning style, practical tips for parents for each of the 4 elements, and the personalized Child Astrology Report.",
     "Astro Yuvam",
     "Astro Yuvam",
     "AstroYuvam",
@@ -80,6 +95,16 @@
     "Harita, çocuğun doğal ilgi alanlarını ve öğrenme biçimini gösterir; başarıyı belirleyen tek şey değildir. Doğru yöntem ve destekle çocuk her alanda gelişebilir. Harita, ona en kolay gelen yolu bulmanıza yardım eder.",
     "Çocuğunu Tanı raporu kaç yaş için uygun?",
     "Rapor çocuğun yaşına göre yazılır; bebeklikten ergenliğe kadar her yaş bandında o dönemin gelişim temaları öne çıkarılır ve sonunda ebeveyne özel bir uygulama rehberi sunulur."
+   ],
+   "hazir": [
+    "Where in the birth chart can you see a child’s learning style?",
+    "Mercury describes the way of learning and thinking more than anything else; its sign and element show how the child processes information. The Moon describes the need for emotional security, the 3rd house early education and the school environment, and the 9th house higher education and areas of curiosity.",
+    "How do I find my child’s Mercury sign?",
+    "Mercury’s sign depends on the date of birth; when you enter your child’s birth details in our free birth chart tool, you can see Mercury’s sign and house.",
+    "Can astrology tell which subjects my child will do well in?",
+    "The chart shows a child’s natural interests and way of learning; it isn’t the only thing that decides success. With the right method and support, a child can grow in every area. The chart helps you find the path that comes most easily to them.",
+    "What age is the Child Astrology Report for?",
+    "The report is written for your child’s age; for every age band from infancy to adolescence, it highlights the developmental themes of that stage, and it ends with a practical guide just for parents."
    ]
   },
   {
@@ -96,6 +121,11 @@
     "Astro Yuvam",
     "Yıldız Günlüğü",
     "Çocuğum Nasıl Öğrenir?"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Star Journal",
+    "How Does My Child Learn?"
    ]
   },
   {
@@ -151,110 +181,123 @@
   {
    "id": 21,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 22,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 23,
+   "id": 22,
    "tur": "attr",
    "tr": "Sayfa yolu",
    "ad": "aria-label",
    "hazir": "Breadcrumb"
   },
   {
-   "id": 24,
+   "id": 23,
    "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#hesaplamalar\">Hesaplamalar</a><span class=\"ay\">›</span><span aria-current=\"page\">Çocuğum Nasıl Öğrenir?</span>"
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#hesaplamalar\">Hesaplamalar</a><span class=\"ay\">›</span><span aria-current=\"page\">Çocuğum Nasıl Öğrenir?</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Star Journal</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#hesaplamalar\">Calculations</a><span class=\"ay\">›</span><span aria-current=\"page\">How Does My Child Learn?</span>"
   },
   {
-   "id": 25,
+   "id": 24,
    "tur": "html",
    "tr": "Hayat Soruları",
    "hazir": "Life Questions"
   },
   {
-   "id": 26,
+   "id": 25,
    "tur": "html",
-   "tr": "Çocuğum Nasıl Öğrenir?"
+   "tr": "Çocuğum Nasıl Öğrenir?",
+   "hazir": "How Does My Child Learn?"
   },
   {
-   "id": 27,
+   "id": 26,
    "tur": "html",
    "tr": "Güncelleme: 29 Eylül 2026",
    "hazir": "Updated: September 29, 2026"
   },
   {
+   "id": 27,
+   "tur": "html",
+   "tr": "Bir çocuk resimlerle, bir başkası konuşarak, bir diğeri hareket ederek öğrenir. Doğum haritası, çocuğunun zihninin hangi dilde konuştuğunu anlamana yardım eder.",
+   "hazir": "One child learns through pictures, another by talking, another by moving. The birth chart helps you understand what language your child’s mind speaks."
+  },
+  {
    "id": 28,
    "tur": "html",
-   "tr": "Bir çocuk resimlerle, bir başkası konuşarak, bir diğeri hareket ederek öğrenir. Doğum haritası, çocuğunun zihninin hangi dilde konuştuğunu anlamana yardım eder."
+   "tr": "<b>Kısa cevap:</b> Doğum haritasında çocuğun öğrenme stilini en çok <b>Merkür</b> anlatır: ateş elementindeki Merkür hareketle ve heyecanla, toprak adım adım ve somut örneklerle, hava konuşarak ve soru sorarak, su ise duygusal bağ kurarak öğrenir. <b>Ay</b> duygusal güvenlik ihtiyacını, <b>3. ev</b> okul ortamını gösterir. Aşağıdan çocuğunun Merkür elementini seç.",
+   "hazir": "<b>Short answer:</b> In the birth chart, <b>Mercury</b> describes a child’s learning style more than anything else: a fire Mercury learns through movement and excitement, earth step by step with concrete examples, air by talking and asking questions, and water through emotional connection. The <b>Moon</b> shows the need for emotional security, and the <b>3rd house</b> the school environment. Pick your child’s Mercury element below."
   },
   {
    "id": 29,
-   "tur": "html",
-   "tr": "<b>Kısa cevap:</b> Doğum haritasında çocuğun öğrenme stilini en çok <b>Merkür</b> anlatır: ateş elementindeki Merkür hareketle ve heyecanla, toprak adım adım ve somut örneklerle, hava konuşarak ve soru sorarak, su ise duygusal bağ kurarak öğrenir. <b>Ay</b> duygusal güvenlik ihtiyacını, <b>3. ev</b> okul ortamını gösterir. Aşağıdan çocuğunun Merkür elementini seç."
-  },
-  {
-   "id": 30,
    "tur": "html",
    "tr": "Etkileşimli rehber",
    "hazir": "Interactive guide"
   },
   {
+   "id": 30,
+   "tur": "html",
+   "tr": "Çocuğunun Merkür'ü hangi elementte?",
+   "hazir": "Which element is your child’s Mercury in?"
+  },
+  {
    "id": 31,
    "tur": "html",
-   "tr": "Çocuğunun Merkür'ü hangi elementte?"
+   "tr": "Ateş: Koç, Aslan, Yay",
+   "hazir": "Fire: Aries, Leo, Sagittarius"
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Ateş: Koç, Aslan, Yay"
+   "tr": "Toprak: Boğa, Başak, Oğlak",
+   "hazir": "Earth: Taurus, Virgo, Capricorn"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "Toprak: Boğa, Başak, Oğlak"
+   "tr": "Hava: İkizler, Terazi, Kova",
+   "hazir": "Air: Gemini, Libra, Aquarius"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Hava: İkizler, Terazi, Kova"
+   "tr": "Su: Yengeç, Akrep, Balık",
+   "hazir": "Water: Cancer, Scorpio, Pisces"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "Su: Yengeç, Akrep, Balık"
+   "tr": "Merkür Ateş: Koç, Aslan, Yay",
+   "hazir": "Mercury in Fire: Aries, Leo, Sagittarius"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "Merkür Ateş: Koç, Aslan, Yay"
+   "tr": "Hızlı, hareketli ve heyecanla öğrenir. Uzun oturmaktan sıkılır; yarışma, oyun ve kısa, enerjik çalışma blokları işe yarar.",
+   "hazir": "Learns fast, on the move and with excitement. Gets bored sitting still for long; contests, games and short, energetic study blocks work well."
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Hızlı, hareketli ve heyecanla öğrenir. Uzun oturmaktan sıkılır; yarışma, oyun ve kısa, enerjik çalışma blokları işe yarar."
+   "tr": "<b>Ebeveyn için:</b> Ders sürelerini kısa tut, küçük hedefler ve ödüller koy; öğrendiğini anlatmasına izin ver.",
+   "hazir": "<b>For parents:</b> Keep study sessions short, set small goals and rewards, and let them explain what they’ve learned."
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "<b>Ebeveyn için:</b> Ders sürelerini kısa tut, küçük hedefler ve ödüller koy; öğrendiğini anlatmasına izin ver."
+   "tr": "Merkür burcunu bilmiyorsan çocuğunun <a href=\"/dogum-haritasi-hesaplama.html\">ücretsiz doğum haritasını</a> çıkar; Merkür satırında yazar.",
+   "hazir": "If you don’t know the Mercury sign, cast your child’s <a href=\"/dogum-haritasi-hesaplama.html\">free birth chart</a>; it’s listed on the Mercury line."
   },
   {
    "id": 39,
-   "tur": "html",
-   "tr": "Merkür burcunu bilmiyorsan çocuğunun <a href=\"/dogum-haritasi-hesaplama.html\">ücretsiz doğum haritasını</a> çıkar; Merkür satırında yazar."
+   "tur": "js",
+   "tr": "\"<p class=\\\"hy-bs\\\">Merkür Ateş: Koç, Aslan, Yay</p><p>Hızlı, hareketli ve heyecanla öğrenir. Uzun oturmaktan sıkılır; yarışma, oyun ve kısa, enerjik çalışma blokları işe yarar.</p><p class=\\\"iyi\\\"><b>Ebeveyn için:</b> Ders sürelerini kısa tut, küçük hedefler ve ödüller koy; öğrendiğini anlatmasına izin ver.</p>\"",
+   "baglam": "(function(){var V={\"ates\": \"<p class=\\\"hy-bs\\\">Merkür Ateş: Koç, Aslan, Yay</p><p>Hızlı, hareketli ve heyecanla öğrenir. Uzun oturmaktan sıkılır; yarışma, oyun ve kısa, enerjik çalışma blokları işe yarar.</p><p class=\\\"iyi\\\"><b>Ebeveyn için:</b> Ders sürelerini kısa tut, küçük hedefler ve ödüller koy; öğrendiğini anlatmasına izin ver.</p>\", \"toprak\": \"<p class=\\\"hy-bs\\\">Merkür Toprak: Boğa, Başak, Oğlak</p><p>Somut, a"
   },
   {
    "id": 40,
    "tur": "js",
-   "tr": "\"<p class=\\\"hy-bs\\\">Merkür Ateş: Koç, Aslan, Yay</p><p>Hızlı, hareketli ve heyecanla öğrenir. Uzun oturmaktan sıkılır; yarışma, oyun ve kısa, enerjik çalışma blokları işe yarar.</p><p class=\\\"iyi\\\"><b>Ebeveyn için:</b> Ders sürelerini kısa tut, küçük hedefler ve ödüller koy; öğrendiğini anlatmasına izin ver.</p>\"",
-   "baglam": "(function(){var V={\"ates\": \"<p class=\\\"hy-bs\\\">Merkür Ateş: Koç, Aslan, Yay</p><p>Hızlı, hareketli ve heyecanla öğrenir. Uzun oturmaktan sıkılır; yarışma, oyun ve kısa, enerjik çalışma blokları işe yarar.</p><p class=\\\"iyi\\\"><b>Ebeveyn için:</b> Ders sürelerini kısa tut, küçük hedefler ve ödüller koy; öğrendiğini anlatmasına izin ver.</p>\", \"toprak\": \"<p class=\\\"hy-bs\\\">Merkür Toprak: Boğa, Başak, Oğlak</p><p>Somut, a"
+   "tr": "\"toprak\"",
+   "baglam": ".</p><p class=\\\"iyi\\\"><b>Ebeveyn için:</b> Ders sürelerini kısa tut, küçük hedefler ve ödüller koy; öğrendiğini anlatmasına izin ver.</p>\", \"toprak\": \"<p class=\\\"hy-bs\\\">Merkür Toprak: Boğa, Başak, Oğlak</p><p>Somut, adım adım v"
   },
   {
    "id": 41,
@@ -265,186 +308,211 @@
   {
    "id": 42,
    "tur": "js",
+   "tr": "\"hava\"",
+   "baglam": "ter.</p><p class=\\\"iyi\\\"><b>Ebeveyn için:</b> Aynı saatte çalışma rutini kur, konuyu gerçek hayattan örneklerle bağla, acele ettirme.</p>\", \"hava\": \"<p class=\\\"hy-bs\\\">Merkür Hava: İkizler, Terazi, Kova</p><p>Konuşarak, soru s"
+  },
+  {
+   "id": 43,
+   "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">Merkür Hava: İkizler, Terazi, Kova</p><p>Konuşarak, soru sorarak ve fikir alışverişiyle öğrenir. Merakı yüksektir; çeşitlilik ve tartışma sever.</p><p class=\\\"iyi\\\"><b>Ebeveyn için:</b> Birlikte konuşarak çalışın, ‘neden?’ sorularını cesaretlendir, konuları küçük parçalara ve farklı kaynaklara böl.</p>\"",
    "baglam": "<p class=\\\"iyi\\\"><b>Ebeveyn için:</b> Aynı saatte çalışma rutini kur, konuyu gerçek hayattan örneklerle bağla, acele ettirme.</p>\", \"hava\": \"<p class=\\\"hy-bs\\\">Merkür Hava: İkizler, Terazi, Kova</p><p>Konuşarak, soru sorarak ve fikir alışverişiyle öğrenir. Merakı yüksektir; çeşitlilik ve tartışma sever.</p><p class=\\\"iyi\\\"><b>Ebeveyn için:</b> Birlikte konuşarak çalışın, ‘neden?’ sorularını cesaretlendir, konuları küçük parçalara ve farklı kaynaklara böl.</p>\", \"su\": \"<p class=\\\"hy-bs\\\">Merkür Su: Yengeç, Akrep, Balık</p><p>Duygu ve bağ k"
   },
   {
-   "id": 43,
+   "id": 44,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">Merkür Su: Yengeç, Akrep, Balık</p><p>Duygu ve bağ kurarak öğrenir. Öğretmeni ya da konuyu sevdiğinde parlar; hikâye, müzik ve görsel hafıza güçlüdür.</p><p class=\\\"iyi\\\"><b>Ebeveyn için:</b> Güvenli ve sakin bir ortam sağla, konuları hikâyeyle anlat, başarısızlık korkusunu değil çabayı öv.</p>\"",
    "baglam": "eyn için:</b> Birlikte konuşarak çalışın, ‘neden?’ sorularını cesaretlendir, konuları küçük parçalara ve farklı kaynaklara böl.</p>\", \"su\": \"<p class=\\\"hy-bs\\\">Merkür Su: Yengeç, Akrep, Balık</p><p>Duygu ve bağ kurarak öğrenir. Öğretmeni ya da konuyu sevdiğinde parlar; hikâye, müzik ve görsel hafıza güçlüdür.</p><p class=\\\"iyi\\\"><b>Ebeveyn için:</b> Güvenli ve sakin bir ortam sağla, konuları hikâyeyle anlat, başarısızlık korkusunu değil çabayı öv.</p>\"},k=document.getElementById(\"merkur\"),s=k.querySelector(\".hy-sonuc\");k.querySele"
   },
   {
-   "id": 44,
-   "tur": "html",
-   "tr": "Öğrenmenin dört katmanı"
-  },
-  {
    "id": 45,
    "tur": "html",
-   "tr": "<b>Merkür · Nasıl düşünür?</b><span>Bilgiyi nasıl aldığı, işlediği ve anlattığı.</span>"
+   "tr": "Öğrenmenin dört katmanı",
+   "hazir": "The four layers of learning"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "<b>Ay · Ne zaman rahat öğrenir?</b><span>Kendini güvende hissettiği ortam ve duygusal ihtiyaçları.</span>"
+   "tr": "<b>Merkür · Nasıl düşünür?</b><span>Bilgiyi nasıl aldığı, işlediği ve anlattığı.</span>",
+   "hazir": "<b>Mercury · How do they think?</b><span>How they take in, process and explain information.</span>"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "<b>3. ev · Okul ve kardeşler</b><span>Temel eğitim, yakın çevre ve günlük öğrenme deneyimi.</span>"
+   "tr": "<b>Ay · Ne zaman rahat öğrenir?</b><span>Kendini güvende hissettiği ortam ve duygusal ihtiyaçları.</span>",
+   "hazir": "<b>Moon · When do they learn comfortably?</b><span>The setting where they feel safe, and their emotional needs.</span>"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "<b>Satürn · Disiplin</b><span>Sınırlarla ilişkisi, sorumluluk alma biçimi ve zorlandığı alanlar.</span>"
+   "tr": "<b>3. ev · Okul ve kardeşler</b><span>Temel eğitim, yakın çevre ve günlük öğrenme deneyimi.</span>",
+   "hazir": "<b>3rd house · School and siblings</b><span>Early education, their close circle and everyday learning.</span>"
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "“Çocuğum ders çalışmıyor” derken"
+   "tr": "<b>Satürn · Disiplin</b><span>Sınırlarla ilişkisi, sorumluluk alma biçimi ve zorlandığı alanlar.</span>",
+   "hazir": "<b>Saturn · Discipline</b><span>Their relationship with limits, how they take responsibility and where they struggle.</span>"
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Çoğu zaman sorun isteksizlik değil, yöntem uyumsuzluğudur. Ateş Merkür'lü bir çocuğu iki saat masada tutmak, su Merkür'lü bir çocuğa baskıyla ders çalıştırmak ya da hava Merkür'lü bir çocuğa sessiz ezber yaptırmak onu yorar. Çocuğun zihninin dilini bildiğinde aynı konu çok daha kolay öğrenilir ve ev içindeki gerilim azalır."
+   "tr": "“Çocuğum ders çalışmıyor” derken",
+   "hazir": "When you say “My child won’t study”"
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "Çocuğunu Tanı raporu"
+   "tr": "Çoğu zaman sorun isteksizlik değil, yöntem uyumsuzluğudur. Ateş Merkür'lü bir çocuğu iki saat masada tutmak, su Merkür'lü bir çocuğa baskıyla ders çalıştırmak ya da hava Merkür'lü bir çocuğa sessiz ezber yaptırmak onu yorar. Çocuğun zihninin dilini bildiğinde aynı konu çok daha kolay öğrenilir ve ev içindeki gerilim azalır.",
+   "hazir": "Most of the time the problem isn’t unwillingness; it’s a mismatch of method. Keeping a fire-Mercury child at a desk for two hours, pushing a water-Mercury child to study under pressure or making an air-Mercury child memorize in silence wears them out. Once you know the language of your child’s mind, the same topic is learned much more easily and the tension at home eases."
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "<a href=\"/cocugunu-tani-analizi.html\">Çocuğunu Tanı raporu</a>, çocuğunun doğum haritasını yaşına göre yorumlar: zihinsel yapısı ve öğrenme biçimi, dersler ve akademik eğilimler, dikkat ve motivasyon, duygusal güvenlik, arkadaşlıklar, öğretmenle ilişki, özgüven, yaratıcılık ve sınır ihtiyacı. Sonunda ebeveyne özel, pratik bir uygulama rehberi sunar. İsim seçimi aşamasındaysan <a href=\"/bebek-ismi-numeroloji.html\">Bebeğime hangi ismi koymalıyım?</a> rehberine de bak."
+   "tr": "Çocuğunu Tanı raporu",
+   "hazir": "The Child Astrology Report"
   },
   {
    "id": 53,
+   "tur": "html",
+   "tr": "<a href=\"/cocugunu-tani-analizi.html\">Çocuğunu Tanı raporu</a>, çocuğunun doğum haritasını yaşına göre yorumlar: zihinsel yapısı ve öğrenme biçimi, dersler ve akademik eğilimler, dikkat ve motivasyon, duygusal güvenlik, arkadaşlıklar, öğretmenle ilişki, özgüven, yaratıcılık ve sınır ihtiyacı. Sonunda ebeveyne özel, pratik bir uygulama rehberi sunar. İsim seçimi aşamasındaysan <a href=\"/bebek-ismi-numeroloji.html\">Bebeğime hangi ismi koymalıyım?</a> rehberine de bak.",
+   "hazir": "The <a href=\"/cocugunu-tani-analizi.html\">Child Astrology Report</a> interprets your child’s birth chart for their age: their mental makeup and way of learning, school subjects and academic leanings, attention and motivation, emotional security, friendships, their relationship with teachers, self-confidence, creativity and their need for boundaries. It ends with a practical guide just for parents. If you’re still choosing a name, see our <a href=\"/bebek-ismi-numeroloji.html\">What should I name my baby?</a> guide too."
+  },
+  {
+   "id": 54,
    "tur": "html",
    "tr": "Sıkça sorulan sorular",
    "hazir": "Frequently asked questions"
   },
   {
-   "id": 54,
-   "tur": "html",
-   "tr": "Doğum haritasında çocuğun öğrenme stili nereden anlaşılır?"
-  },
-  {
    "id": 55,
    "tur": "html",
-   "tr": "Öğrenme ve düşünme biçimini en çok Merkür anlatır; burcu ve elementi çocuğun bilgiyi nasıl işlediğini gösterir. Ay duygusal güvenlik ihtiyacını, 3. ev temel eğitim ve okul ortamını, 9. ev ise ileri eğitim ve merak alanlarını anlatır."
+   "tr": "Doğum haritasında çocuğun öğrenme stili nereden anlaşılır?",
+   "hazir": "Where in the birth chart can you see a child’s learning style?"
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "Çocuğumun Merkür burcunu nasıl öğrenirim?"
+   "tr": "Öğrenme ve düşünme biçimini en çok Merkür anlatır; burcu ve elementi çocuğun bilgiyi nasıl işlediğini gösterir. Ay duygusal güvenlik ihtiyacını, 3. ev temel eğitim ve okul ortamını, 9. ev ise ileri eğitim ve merak alanlarını anlatır.",
+   "hazir": "Mercury describes the way of learning and thinking more than anything else; its sign and element show how the child processes information. The Moon describes the need for emotional security, the 3rd house early education and the school environment, and the 9th house higher education and areas of curiosity."
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "Merkür burcu doğum tarihine göre belirlenir; ücretsiz doğum haritası aracımızda çocuğunun doğum bilgilerini girdiğinde Merkür'ün burcunu ve evini görebilirsin."
+   "tr": "Çocuğumun Merkür burcunu nasıl öğrenirim?",
+   "hazir": "How do I find my child’s Mercury sign?"
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "Astroloji çocuğumun hangi derslerde başarılı olacağını söyler mi?"
+   "tr": "Merkür burcu doğum tarihine göre belirlenir; ücretsiz doğum haritası aracımızda çocuğunun doğum bilgilerini girdiğinde Merkür'ün burcunu ve evini görebilirsin.",
+   "hazir": "Mercury’s sign depends on the date of birth; when you enter your child’s birth details in our free birth chart tool, you can see Mercury’s sign and house."
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "Harita, çocuğun doğal ilgi alanlarını ve öğrenme biçimini gösterir; başarıyı belirleyen tek şey değildir. Doğru yöntem ve destekle çocuk her alanda gelişebilir. Harita, ona en kolay gelen yolu bulmanıza yardım eder."
+   "tr": "Astroloji çocuğumun hangi derslerde başarılı olacağını söyler mi?",
+   "hazir": "Can astrology tell which subjects my child will do well in?"
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "Çocuğunu Tanı raporu kaç yaş için uygun?"
+   "tr": "Harita, çocuğun doğal ilgi alanlarını ve öğrenme biçimini gösterir; başarıyı belirleyen tek şey değildir. Doğru yöntem ve destekle çocuk her alanda gelişebilir. Harita, ona en kolay gelen yolu bulmanıza yardım eder.",
+   "hazir": "The chart shows a child’s natural interests and way of learning; it isn’t the only thing that decides success. With the right method and support, a child can grow in every area. The chart helps you find the path that comes most easily to them."
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "Rapor çocuğun yaşına göre yazılır; bebeklikten ergenliğe kadar her yaş bandında o dönemin gelişim temaları öne çıkarılır ve sonunda ebeveyne özel bir uygulama rehberi sunulur."
+   "tr": "Çocuğunu Tanı raporu kaç yaş için uygun?",
+   "hazir": "What age is the Child Astrology Report for?"
   },
   {
    "id": 62,
+   "tur": "html",
+   "tr": "Rapor çocuğun yaşına göre yazılır; bebeklikten ergenliğe kadar her yaş bandında o dönemin gelişim temaları öne çıkarılır ve sonunda ebeveyne özel bir uygulama rehberi sunulur.",
+   "hazir": "The report is written for your child’s age; for every age band from infancy to adolescence, it highlights the developmental themes of that stage, and it ends with a practical guide just for parents."
+  },
+  {
+   "id": 63,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 63,
+   "id": 64,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 64,
+   "id": 65,
    "tur": "html",
-   "tr": "Çocuğunu haritasıyla tanı"
+   "tr": "Çocuğunu haritasıyla tanı",
+   "hazir": "Get to know your child through their chart"
   },
   {
-   "id": 65,
+   "id": 66,
    "tur": "html",
    "tr": "<b>Çocuğunu Tanı — Gelişim ve Eğitim</b><span>Yaşa göre öğrenme stili, dersler, dikkat, duygusal ihtiyaçlar, sosyal gelişim ve ebeveyne uygulama rehberi.</span><em>14+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Child Astrology Report — Growth and Learning</b><span>Learning style by age, school subjects, focus, emotional needs, social development and a practical guide for parents.</span><em>14+ page PDF · {{PRICE:cocuk}}</em>"
   },
   {
-   "id": 66,
+   "id": 67,
    "tur": "html",
    "tr": "<b>Kişisel Numeroloji</b><span>Yaşam Yolu, İfade, Ruh Güdüsü, karmik borçlar, 4 zirve ve bu yılın kişisel sayıları (Pisagor).</span><em>13+ sayfa PDF · ₺250</em>",
    "hazir": "<b>Personal Numerology</b><span>Life Path, Expression, Soul Urge, karmic debts, the 4 pinnacles and this year’s personal numbers (Pythagorean).</span><em>13+ page PDF · {{PRICE:numeroloji}}</em>"
   },
   {
-   "id": 67,
+   "id": 68,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 68,
+   "id": 69,
    "tur": "html",
    "tr": "İlgili İçerikler",
    "hazir": "Related Reading"
   },
   {
-   "id": 69,
+   "id": 70,
    "tur": "html",
-   "tr": "<a href=\"/dogum-haritasinda-kardesler.html\">Haritada kardeşler (3. ev)</a><a href=\"/ay-burcu-nedir.html\">Ay burcu nedir?</a><a href=\"/astrolojide-evler.html\">Astrolojide 12 ev</a><a href=\"/dogum-haritasi-hesaplama.html\">Ücretsiz doğum haritası</a><!--AYBAG:ilgili--><a href=\"/cocugunu-tani-analizi.html\">Çocuğunu Tanı — Gelişim ve Eğitim</a><a href=\"/numeroloji-analizi.html\">Kişisel Numeroloji</a><!--/AYBAG:ilgili-->"
+   "tr": "<a href=\"/dogum-haritasinda-kardesler.html\">Haritada kardeşler (3. ev)</a><a href=\"/ay-burcu-nedir.html\">Ay burcu nedir?</a><a href=\"/astrolojide-evler.html\">Astrolojide 12 ev</a><a href=\"/dogum-haritasi-hesaplama.html\">Ücretsiz doğum haritası</a><!--AYBAG:ilgili--><a href=\"/cocugunu-tani-analizi.html\">Çocuğunu Tanı — Gelişim ve Eğitim</a><a href=\"/numeroloji-analizi.html\">Kişisel Numeroloji</a><!--/AYBAG:ilgili-->",
+   "hazir": "<a href=\"/dogum-haritasinda-kardesler.html\">Siblings in the birth chart (3rd house)</a><a href=\"/ay-burcu-nedir.html\">What is a Moon sign?</a><a href=\"/astrolojide-evler.html\">The 12 houses in astrology</a><a href=\"/dogum-haritasi-hesaplama.html\">Free birth chart</a><!--AYBAG:ilgili--><a href=\"/cocugunu-tani-analizi.html\">Child Astrology Report — Development and Learning</a><a href=\"/numeroloji-analizi.html\">Personal Numerology</a><!--/AYBAG:ilgili-->"
   },
   {
-   "id": 70,
+   "id": 71,
    "tur": "html",
    "tr": "Astro Yuvam raporları ve araçları öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlar her zaman senindir.",
    "hazir": "Astro Yuvam reports and tools are meant for self-awareness and guidance. They are not definitive predictions and are not a substitute for medical, psychological, legal or financial advice. The decisions are always yours."
   },
   {
-   "id": 71,
+   "id": 72,
    "tur": "html",
    "tr": "<a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Rapor fiyatları</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz araçlar</a> · <a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a>",
    "hazir": "<a href=\"/hakkimizda.html\">About Us</a> · <a href=\"/fiyatlar.html\">Report prices</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Free tools</a> · <a href=\"/yildiz-gunlugu.html\">Star Journal</a>"
   },
   {
-   "id": 72,
+   "id": 73,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 73,
+   "id": 74,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 74,
+   "id": 75,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 75,
+   "id": 76,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

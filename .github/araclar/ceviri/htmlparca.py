@@ -8,7 +8,7 @@ Parça türleri
   jsonld: JSON-LD içindeki metin değerleri
   js    : satır içi betiklerdeki dize sabitleri (bağlamıyla)
 """
-import re, json
+import re, json, os, subprocess
 
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
 BLOK = {"address", "article", "aside", "blockquote", "body", "button", "caption", "dd", "details", "dialog", "div", "dl", "dt",
@@ -129,21 +129,70 @@ def hepsi(d):
 
 JS_DIZE = re.compile(r"""(?<![\w$\\])('(?:[^'\\\n]|\\.)*'|"(?:[^"\\\n]|\\.)*"|`(?:[^`\\]|\\.)*`)""", re.S)
 TR_KELIME = re.compile(r"\b(ve|bir|bu|için|ile|de|da|ne|mi|gün|ay|yıl|saat|burç|harita|doğum|sen|senin|seç|gir|yaz|bul|göster|hesapla|rapor|örn|lütfen)\b", re.I)
+_SOZ = None
+KOD_KELIME = set("""a an and as at be by do go if in is it me my no of on or so to up us we id px em rem vh vw js css html http https www com net org none auto block flex grid inline hidden visible absolute relative fixed static solid dashed bold normal italic left right top bottom center middle start end true false null undefined function return var let const new this window document div span svg img src href alt type text data value name class style width height color background border margin padding font size line display position opacity transform transition click change input submit load error ok yes""".split())
+def tr_sozluk():
+    """Sitenin Türkçe sayfalarındaki görünen metinden kelime listesi (yalnız harfli, 2+ harf)."""
+    global _SOZ
+    if _SOZ is None:
+        import glob, html as _h
+        kok = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", ".."))
+        soz = set()
+        for f in glob.glob(os.path.join(kok, "*.html")):
+            t = open(f, encoding="utf-8").read()
+            t = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", t, flags=re.S)
+            t = _h.unescape(re.sub(r"<[^>]+>", " ", t))
+            soz.update(w.lower() for w in re.findall(r"[A-Za-zÇĞİÖŞÜçğıöşüÂâÎîÛû]{2,}", t))
+        ing = set()
+        for f in glob.glob(os.path.join(kok, "en", "*.html")):
+            t = open(f, encoding="utf-8").read()
+            t = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", t, flags=re.S)
+            t = _h.unescape(re.sub(r"<[^>]+>", " ", t))
+            ing.update(w.lower() for w in re.findall(r"[A-Za-z]{2,}", t))
+        _SOZ = soz - KOD_KELIME - ing
+    return _SOZ
+
+class _Esl:
+    def __init__(s, a, b): s.a, s.b = a, b
+    def start(s): return s.a
+    def end(s): return s.b
+
+ACORN = os.environ.get("ACORN") or "/home/claude/tools/node_modules/acorn"
+def acorn_araliklari(kod):
+    """acorn ile dize konumları (düzenli ifadelerdeki tırnaklar karışmasın). Node/acorn yoksa None."""
+    try:
+        r = subprocess.run(["node", os.path.join(os.path.dirname(os.path.abspath(__file__)), "jsdize.cjs")],
+                           input=json.dumps([kod]), capture_output=True, text=True, env=dict(os.environ, ACORN=ACORN), timeout=60)
+        if r.returncode: return None
+        return json.loads(r.stdout)[0]
+    except Exception:
+        return None
+
 def js_dizeleri(kod, taban):
     """Kullanıcıya görünmesi olası dize sabitleri (konum, ham, bağlam)."""
     out = []
     # yorumları atla
     temiz = re.sub(r"/\*.*?\*/", lambda m: " " * len(m.group(0)), kod, flags=re.S)
     temiz = re.sub(r"(?<![:\\\"'`])//[^\n]*", lambda m: " " * len(m.group(0)), temiz)
-    for m in JS_DIZE.finditer(temiz):
+    araliklar = acorn_araliklari(kod)
+    eslesmeler = [(a, b) for a, b in araliklar] if araliklar is not None else [(m.start(), m.end()) for m in JS_DIZE.finditer(temiz)]
+    for bas, son in eslesmeler:
+        m = _Esl(bas, son)
         ham = kod[m.start():m.end()]
         ic = ham[1:-1]
         if len(ic) < 2 or not HARF.search(ic): continue
         turkce = bool(re.search(r"[çğıöşüÇĞİÖŞÜ]", ic)) or bool(TR_KELIME.search(ic))
-        cumle = (" " in ic.strip() and re.search(r"[A-Za-z]{2}", ic)) or turkce or bool(re.fullmatch(r"[A-ZÇĞİÖŞÜ][a-zçğıöşü]{2,}[.!?:]?", ic))
-        if not cumle: continue
         kelime = bool(re.fullmatch(r"[A-ZÇĞİÖŞÜ][a-zçğıöşü]{2,}[.!?:]?", ic))
-        if re.fullmatch(r"[\w\-./:#?=&%]+", ic) and not turkce and not kelime: continue   # adres / anahtar
+        duz = re.sub(r"<[^>]+>|\$\{[^}]*\}|&[a-z#0-9]+;", " ", ic)
+        kel = re.findall(r"[A-Za-zÇĞİÖŞÜçğıöşüÂâÎîÛû]{2,}", duz)
+        kodumsu = bool(re.search(r"[A-Z][a-z]+[A-Z]|_|^[a-z0-9]+(-[a-z0-9]+)+$|^[.#][\w-]+", duz.strip()))
+        sozde = bool(kel) and not kodumsu and any(k.lower() in tr_sozluk() for k in kel)
+        cumle = turkce or kelime or sozde
+        if not cumle: continue
+        if re.fullmatch(r"[\w./-]+\.(css|js|json|html|png|webp|svg|jpg|woff2)|[\w-]+/|[a-z]{2}", ic): continue   # dosya yolu, dil kodu
+        if not turkce and re.search(r"[{};]\s*[\w-]+\s*:", ic): continue          # css
+        if not turkce and not kelime and re.search(r"\w+=[\"']", ic) and not re.search(r">[^<]*[A-Za-zÇĞİÖŞÜçğıöşü]{3,}", ic): continue  # öznitelik parçası
+        if re.fullmatch(r"[\w\-./:#?=&%]+", ic) and not (turkce or kelime or sozde): continue   # adres / anahtar
         if re.match(r"^(https?:|/|#|data:|mailto:)", ic) and " " not in ic: continue
         if re.fullmatch(r"[\s\w\-:;.,#()%!]+", ic) and re.search(r"\b(px|rem|em|rgba?|solid|flex|none|auto|absolute|relative)\b", ic) and not turkce: continue  # css
         satir_bas = kod.rfind("\n", 0, m.start()) + 1

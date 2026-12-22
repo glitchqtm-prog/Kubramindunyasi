@@ -536,7 +536,7 @@ function kartIndir(){
 async function kartPaylasImg(){
   if(!kartBlob) return;
   const f=new File([kartBlob],kartMeta.name,{type:"image/png"});
-  const metin=sonKart?`${sonKart.ad}’s cosmic twin: ${sonKart.twin} — "${sonKart.epithet}" ✦ astroyuvam.com`:"";
+  const metin=sonKart?`${sonKart.ad}'s cosmic twin: ${sonKart.twin} — "${sonKart.epithet}" ✦ astroyuvam.com`:"";
   try{ await navigator.share({files:[f], title:"Astro Yuvam", text:kartMeta.text}); }catch(e){}
 }
 function kartKapat(){ $("#kartOverlay").hidden=true; document.body.style.overflow=''; }
@@ -553,29 +553,29 @@ $("#kartOverlay").addEventListener("click", e=>{ if(e.target===$("#kartOverlay")
 
 /* ========== ÇİFTLER MODU ========== */
 const OZ = [
-  "the daring of a brave rescuer","an unshakable, loyal strength","an undying bond of brotherhood",
-  "a loyalty that never gives up","an invincible, majestic pride","a justice that withdrew to the sky",
-  "a balance that weighs everything","a deep, transforming power","a quest aimed at the horizon",
-  "a mind that climbs patiently to the top","an inspiration that flows generously","a bound, unconditional love"
+  "the daring of a brave rescuer","an unshakable, loyal strength","an undying bond of kinship",
+  "a loyalty that never gives up","an unbeatable, majestic pride","a sense of justice raised to the skies",
+  "a balance that weighs everything","a deep, transforming power","a search that always faces the horizon",
+  "a mind that patiently climbs to the summit","an inspiration that flows freely","a bound, unconditional love"
 ];
 const DINAMIK = {
-  "ates|ates":"You both carry fire: passion, courage and vitality. Together you make a bright flame, always pushing each other forward, and you don’t burn out easily, as long as you remember to share the flame.",
-  "ates|toprak":"Fire and earth: one of you is the spark, the other solid ground. When fire’s excitement meets earth’s patience, dreams become real; one inspires, the other puts down roots.",
-  "ates|hava":"Fire and air: air feeds the fire, and fire gives air direction. Together you build a lively, inspiring bond full of ideas and excitement; neither the conversation nor the passion ever runs out.",
-  "ates|su":"Fire and water: one is a flame, the other a deep sea. When passion meets emotion, an intense bond is born; sometimes steam, sometimes balance, and you grow the more you try to understand each other.",
-  "toprak|toprak":"You’re both earth: steadiness, loyalty and trust. You build a bond without rushing, on solid foundations, one that stands the test of years.",
-  "hava|toprak":"Earth and air: one is the idea in the sky, the other the action on the ground. When dreams meet practicality, air’s inspiration becomes something real on earth; you balance each other beautifully.",
-  "su|toprak":"Earth and water: water nourishes the earth, and the earth gives water a bed. When compassion meets trust, a warm, nurturing and peaceful bond is born; you become each other’s safe harbor.",
-  "hava|hava":"You’re both air: ideas, curiosity and freedom. Your conversations never end and you feed each other’s minds; your bond is light, fun and full of inspiration.",
+  "ates|ates":"You both carry fire: passion, courage and vitality. Together you make a bright flame, always pushing each other forward, and you don't burn out easily — as long as you remember to share the flame.",
+  "ates|toprak":"Fire and earth: one of you is the spark, the other solid ground. When fire's excitement meets earth's patience, dreams turn into reality; one inspires, the other puts down roots.",
+  "ates|hava":"Fire and air: air feeds the fire, fire gives air direction. Together you build a lively, inspiring bond full of ideas and excitement — your conversations never run dry, and neither does your passion.",
+  "ates|su":"Fire and water: one is a flame, the other a deep sea. When passion meets emotion, an intense bond is born; sometimes steam, sometimes balance — you grow the more you try to understand each other.",
+  "toprak|toprak":"You're both earth: stability, loyalty and trust. Yours is a bond built slowly on solid foundations, one that stands up to the years.",
+  "hava|toprak":"Earth and air: one is the idea up in the sky, the other the action on the ground. When dreams meet practicality, air's inspiration becomes something real on earth; you balance each other beautifully.",
+  "su|toprak":"Earth and water: water nourishes the earth, earth gives water a riverbed. When tenderness meets trust, a warm, nurturing and peaceful bond is born — you become each other's safe harbor.",
+  "hava|hava":"You're both air: ideas, curiosity and freedom. Your conversations never end and you feed each other's minds; yours is a light, fun bond full of inspiration.",
   "hava|su":"Air and water: one is thought, the other feeling. When ideas meet emotions, an imaginative, poetic bond is born; you build a bridge between words and the heart.",
-  "su|su":"You’re both water: deep emotions and strong intuition. You understand each other without words and meet at the same depth; your bond is compassionate, intuitive and deep."
+  "su|su":"You're both water: deep feelings, strong intuition. You understand each other without words and meet at the same depth — yours is a tender, intuitive and deep bond."
 };
 function dinamikBul(e1,e2){ return DINAMIK[[e1,e2].sort().join("|")]; }
 const CIFTMUHUR = [
   "Two separate legends met in a single sky.",
-  "The stars made you two lines of the same story.",
-  "This isn’t fate; it’s the beginning of a legend you’ll write together.",
-  "The sky whispers a myth to everyone; to the two of you, it whispered at the same time."
+  "The stars have made you two lines of the same story.",
+  "This isn't fate; it's the beginning of a legend you'll write together.",
+  "The sky whispers a myth to everyone; it whispered to you both at the same moment."
 ];
 function kKalp(g,x,y,s,col){ g.save(); g.translate(x,y); g.fillStyle=col; g.beginPath(); g.moveTo(0,s*0.35); g.bezierCurveTo(-s,-s*0.5,-s*0.55,-s,0,-s*0.32); g.bezierCurveTo(s*0.55,-s,s,-s*0.5,0,s*0.35); g.closePath(); g.fill(); g.restore(); }
 
@@ -594,7 +594,7 @@ function ciftKartCiz(d, img1, img2){
   g.strokeStyle='rgba(217,185,106,.16)'; g.lineWidth=1; kRoundRect(g,60,60,W-120,H-120,24); g.stroke();
   g.textAlign='center'; g.textBaseline='alphabetic';
   g.fillStyle=goldS; g.font='600 30px "Segoe UI",system-ui,sans-serif'; g.fillText('✦   A S T R O   Y U V A M   ✦', cx, 150);
-  g.fillStyle=muted; g.font='26px "Segoe UI",system-ui,sans-serif'; g.fillText('Y O U R   S H A R E D   L E G E N D', cx, 226);
+  g.fillStyle=muted; g.font='26px "Segoe UI",system-ui,sans-serif'; g.fillText('Y O U R   L E G E N D', cx, 226);
   const ey=442, er=150, off=205;
   const drawP=(img,pcx,glif)=>{
     if(img && img.naturalWidth>0){
@@ -617,44 +617,44 @@ function ciftKartCiz(d, img1, img2){
   let y=874;
   g.fillStyle='#e9dff5'; g.font='30px Georgia,serif';
   kWrap(g, d.ciftEfsane, 884).forEach(ln=>{ g.fillText(ln, cx, y); y+=44; });
-  y+=30; g.fillStyle=goldS; g.font='600 25px "Segoe UI",system-ui,sans-serif'; g.fillText('T H E   D Y N A M I C   B E T W E E N   Y O U', cx, y); y+=48;
+  y+=30; g.fillStyle=goldS; g.font='600 25px "Segoe UI",system-ui,sans-serif'; g.fillText('Y O U R   D Y N A M I C', cx, y); y+=48;
   g.fillStyle=cream; g.font='italic 29px Georgia,serif';
   kWrap(g, d.dinamik, 884).forEach(ln=>{ g.fillText(ln, cx, y); y+=42; });
   y+=26; g.fillStyle=muted; g.font='italic 26px Georgia,serif';
   kWrap(g, d.muhur, 860).forEach(ln=>{ g.fillText(ln, cx, y); y+=38; });
   g.fillStyle=goldS; g.font='30px Georgia,serif'; g.fillText('✦', cx, 1772);
   g.fillStyle=gold; g.font='600 34px "Segoe UI",system-ui,sans-serif'; g.fillText('astroyuvam.com', cx, 1826);
-  g.fillStyle=muted; g.font='23px "Segoe UI",system-ui,sans-serif'; g.fillText('Astro Twin · Your Shared Legend', cx, 1864);
+  g.fillStyle=muted; g.font='23px "Segoe UI",system-ui,sans-serif'; g.fillText('Astro Twin · Your Legend Together', cx, 1864);
   return cv;
 }
 
 function ciftKartOlustur(){
   if(!sonCift) return;
-  const btn=$("#ciftKartBtn"); const eski=btn.textContent; btn.textContent="Getting it ready…"; btn.disabled=true;
+  const btn=$("#ciftKartBtn"); const eski=btn.textContent; btn.textContent="Preparing…"; btn.disabled=true;
   const done=(im1,im2)=>{
     try{
       const cv=ciftKartCiz(sonCift, im1, im2);
       cv.toBlob(b=>{
         btn.textContent=eski; btn.disabled=false;
-        if(!b){ $("#ciftToast").textContent="Couldn’t create the image. Please try again."; return; }
+        if(!b){ $("#ciftToast").textContent="Couldn't create the image, please try again."; return; }
         if(kartURL) URL.revokeObjectURL(kartURL);
         kartBlob=b; kartURL=URL.createObjectURL(b);
-        kartMeta={name:"ikinizin-efsanesi.png", text:`${sonCift.ad1} & ${sonCift.ad2}’s cosmic legend ✦ astroyuvam.com`};
+        kartMeta={name:"ikinizin-efsanesi.png", text:`${sonCift.ad1} & ${sonCift.ad2}'s cosmic legend ✦ astroyuvam.com`};
         $("#kartImg").src=kartURL;
         $("#kartOverlay").hidden=false; document.body.style.overflow='hidden';
         const f=new File([b],kartMeta.name,{type:"image/png"});
         $("#kartPaylasImg").hidden = !(navigator.canShare && navigator.canShare({files:[f]}));
       },'image/png');
-    }catch(e){ btn.textContent=eski; btn.disabled=false; $("#ciftToast").textContent="Couldn’t create the image. Please try again."; }
+    }catch(e){ btn.textContent=eski; btn.disabled=false; $("#ciftToast").textContent="Couldn't create the image, please try again."; }
   };
   const yukle=(src)=>new Promise(res=>{ const im=new Image(); im.onload=()=>res(im); im.onerror=()=>res(null); im.src=src; });
   Promise.all([yukle(sonCift.portre1), yukle(sonCift.portre2)]).then(([a,b])=>done(a,b));
 }
 
 async function ciftPaylas(){
-  const metin=sonCift?`${sonCift.ad1} & ${sonCift.ad2}’s cosmic legend ✦ Find yours:`:"";
+  const metin=sonCift?`${sonCift.ad1} & ${sonCift.ad2}'s cosmic legend ✦ Find yours:`:"";
   const url=location.origin+"/en/astro-twin.html", toast=$("#ciftToast");
-  if(navigator.share){ try{ await navigator.share({title:"Your Shared Legend — Astro Yuvam",text:metin,url}); return; }catch(e){} }
+  if(navigator.share){ try{ await navigator.share({title:"Your Legend Together — Astro Yuvam",text:metin,url}); return; }catch(e){} }
   try{ await navigator.clipboard.writeText(metin+" "+url); toast.textContent="Copied! Ready to share. ✦"; setTimeout(()=>toast.textContent="",4000); }
   catch(e){ toast.textContent="Link: "+url; }
 }
@@ -670,7 +670,7 @@ function ciftHesapla(){
   const b1=BURC[i1], b2=BURC[i2], ef1=EFSANE[i1], ef2=EFSANE[i2];
   const h=hash((ad1+"|"+t1+"|"+ad2+"|"+t2).toLocaleLowerCase("tr"));
   const efAd1=ef1.ad.split("—")[0].trim(), efAd2=ef2.ad.split("—")[0].trim();
-  const ciftEfsane=`${ad1} carries the star of ${b1.ad}, and in its legend lives ${OZ[i1]}. ${ad2}, meanwhile, was born under ${b2.ad}, carrying ${OZ[i2]}. The sky brought these two ancient stories together on the same night: ${efAd1} and ${efAd2} shine side by side.`;
+  const ciftEfsane=`${ad1} carries the star of ${b1.ad}, a sign whose legend holds ${OZ[i1]}. ${ad2} is ${b2.ad}, holding ${OZ[i2]}. The sky has brought these two ancient stories together on the same night: ${efAd1} and ${efAd2} shine side by side.`;
   const dinamik=dinamikBul(b1.el,b2.el);
   const muhur=CIFTMUHUR[h%CIFTMUHUR.length];
   $("#introCift").textContent=`${ad1} & ${ad2}, your cosmic legend…`;

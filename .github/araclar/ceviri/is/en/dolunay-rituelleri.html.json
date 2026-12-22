@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Dolunay Ritüelleri: Niyet, Şükran ve Bırakma | Astro Yuvam"
+   "tr": "Dolunay Ritüelleri: Niyet, Şükran ve Bırakma | Astro Yuvam",
+   "hazir": "Full Moon Rituals: Intention, Gratitude and Release | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Dolunay ritüeli nedir, nasıl yapılır? Dolunayın sembolik anlamı, niyet-şükran-bırakma temaları ve basit ritüel önerileri — dürüst, öz-farkındalık odaklı bir rehber.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "What is a full moon ritual and how do you do one? The full moon's symbolism, its themes of intention, gratitude and release, and simple rituals to try."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Dolunay Ritüelleri: Niyet, Şükran ve Bırakma",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Full Moon Rituals: Intention, Gratitude and Release"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Dolunay ritüeli nedir, nasıl yapılır? Dolunayın sembolik anlamı, niyet-şükran-bırakma temaları ve basit ritüel önerileri — dürüst, öz-farkındalık odaklı bir rehber.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "What is a full moon ritual and how do you do one? The full moon's symbolism, its themes of intention, gratitude and release, and simple rituals to try."
   },
   {
    "id": 9,
@@ -60,6 +65,12 @@
    "tr": [
     "Dolunay Ritüelleri: Niyet, Şükran ve Bırakma",
     "Dolunay ritüeli nedir, nasıl yapılır? Dolunayın sembolik anlamı, niyet-şükran-bırakma temaları ve basit ritüel önerileri — dürüst, öz-farkındalık odaklı bir rehber.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Full Moon Rituals: Intention, Gratitude and Release",
+    "What is a full moon ritual and how do you do one? The full moon's symbolism, its themes of intention, gratitude and release, and simple rituals to try.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -78,6 +89,11 @@
     "Astro Yuvam",
     "Yıldız Günlüğü",
     "Dolunay Ritüelleri"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Star Journal",
+    "Full Moon Rituals"
    ]
   },
   {
@@ -133,177 +149,194 @@
   {
    "id": 20,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 21,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 22,
+   "id": 21,
    "tur": "attr",
    "tr": "Sayfa yolu",
-   "ad": "aria-label"
+   "ad": "aria-label",
+   "hazir": "Breadcrumb"
+  },
+  {
+   "id": 22,
+   "tur": "html",
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#gezegenler\">Gezegenler &amp; Ay</a><span class=\"ay\">›</span><span aria-current=\"page\">Dolunay Ritüelleri</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Star Journal</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#gezegenler\">Planets &amp; the Moon</a><span class=\"ay\">›</span><span aria-current=\"page\">Full Moon Rituals</span>"
   },
   {
    "id": 23,
-   "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#gezegenler\">Gezegenler &amp; Ay</a><span class=\"ay\">›</span><span aria-current=\"page\">Dolunay Ritüelleri</span>"
-  },
-  {
-   "id": 24,
    "tur": "html",
    "tr": "Yıldız Günlüğü",
    "hazir": "Star Journal"
   },
   {
+   "id": 24,
+   "tur": "html",
+   "tr": "Dolunay Ritüelleri: Niyet, Şükran ve Bırakma",
+   "hazir": "Full Moon Rituals: Intention, Gratitude and Release"
+  },
+  {
    "id": 25,
    "tur": "html",
-   "tr": "Dolunay Ritüelleri: Niyet, Şükran ve Bırakma"
+   "tr": "4 Ağustos 2026 · 4 dk okuma",
+   "hazir": "August 4, 2026 · 4 min read"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "4 Ağustos 2026 · 4 dk okuma"
+   "tr": "<span>Ay</span><span>Ritüel</span>",
+   "hazir": "<span>Moon</span><span>Ritual</span>"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "<span>Ay</span><span>Ritüel</span>"
+   "tr": "Dolunay, ay döngüsünün doruk noktasıdır. Bu dönemde yapılan sembolik ritüeller; kutlama, şükran ve bırakma niyetine eşlik eder. Dürüst bir rehber.",
+   "hazir": "The full moon is the peak of the lunar cycle. The symbolic rituals done at this time go hand in hand with celebration, gratitude and the intention to let go. An honest guide."
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "Dolunay, ay döngüsünün doruk noktasıdır. Bu dönemde yapılan sembolik ritüeller; kutlama, şükran ve bırakma niyetine eşlik eder. Dürüst bir rehber."
+   "tr": "Dolunay geldiğinde birçok kişi durup nefes alır, bir mum yakar ya da niyet yazar. Bu ritüeller sihirli bir güç taşımasa da, döngüsel olarak durup kendine dönmek için anlamlı bir bahane sunar. Dolunayın sembolizmini ve ona eşlik eden basit ritüelleri konuşalım.",
+   "hazir": "When the full moon comes around, many people stop to breathe, light a candle or write down an intention. These rituals aren't magic, but they offer a meaningful reason to pause and turn back to yourself, cycle after cycle. Let's talk about the full moon's symbolism and the simple rituals that go with it."
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Dolunay geldiğinde birçok kişi durup nefes alır, bir mum yakar ya da niyet yazar. Bu ritüeller sihirli bir güç taşımasa da, döngüsel olarak durup kendine dönmek için anlamlı bir bahane sunar. Dolunayın sembolizmini ve ona eşlik eden basit ritüelleri konuşalım."
+   "tr": "Dolunay Ne Anlama Gelir?",
+   "hazir": "What Does the Full Moon Mean?"
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Dolunay Ne Anlama Gelir?"
+   "tr": "Dolunay, Ay'ın tümüyle aydınlandığı, döngünün doruk noktasıdır. Yeni Ay'da ekilen niyetlerin olgunlaştığı bu evre; sembolik olarak kutlama, farkındalık, şükran ve artık taşınmak istenmeyeni bırakma temalarıyla ilişkilendirilir. Duyguların yoğunlaştığı, berraklaştığı bir an gibi düşünülür.",
+   "hazir": "The full moon is the peak of the cycle, when the Moon is fully lit. In this phase, when the intentions planted at the new moon come to fruition, it's symbolically linked with celebration, awareness, gratitude and letting go of what you no longer want to carry. Think of it as a moment when feelings grow stronger and clearer."
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Dolunay, Ay'ın tümüyle aydınlandığı, döngünün doruk noktasıdır. Yeni Ay'da ekilen niyetlerin olgunlaştığı bu evre; sembolik olarak kutlama, farkındalık, şükran ve artık taşınmak istenmeyeni bırakma temalarıyla ilişkilendirilir. Duyguların yoğunlaştığı, berraklaştığı bir an gibi düşünülür."
+   "tr": "Bir Dolunay Ritüeli Nasıl Yapılır?",
+   "hazir": "How to Do a Full Moon Ritual"
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Bir Dolunay Ritüeli Nasıl Yapılır?"
+   "tr": "Karmaşık olmasına gerek yok. Sakin bir an ayır; son döngüde başardıklarını ve minnet duyduklarını yaz. Ardından bırakmak istediğin bir düşünceyi, alışkanlığı ya da yükü kâğıda dök ve sembolik olarak (yırtarak, nefesle) serbest bırak. Bir mum, sakin bir müzik ya da açık havada Ay'a bakmak bu ana eşlik edebilir.",
+   "hazir": "It doesn't need to be complicated. Set aside a quiet moment and write down what you achieved and what you're grateful for over the last cycle. Then put on paper a thought, habit or burden you want to let go of, and release it symbolically (by tearing it up, or with your breath). A candle, some calm music or looking up at the Moon outdoors can keep you company in that moment."
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "Karmaşık olmasına gerek yok. Sakin bir an ayır; son döngüde başardıklarını ve minnet duyduklarını yaz. Ardından bırakmak istediğin bir düşünceyi, alışkanlığı ya da yükü kâğıda dök ve sembolik olarak (yırtarak, nefesle) serbest bırak. Bir mum, sakin bir müzik ya da açık havada Ay'a bakmak bu ana eşlik edebilir."
+   "tr": "Şükran ve Bırakma Neden Bir Arada?",
+   "hazir": "Why Do Gratitude and Release Go Together?"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Şükran ve Bırakma Neden Bir Arada?"
+   "tr": "Dolunay, hem doluluğu hem de azalmanın başlangıcını temsil eder. Bu yüzden ritüelleri iki yönlüdür: Önce sahip olduklarına ve gelinen yola şükretmek, sonra yeni döngüye hafif girebilmek için artık gerekmeyeni bırakmak. Bu ikili ritim, hayatın doğal akışını yansıtır.",
+   "hazir": "The full moon represents both fullness and the start of the waning. That's why its rituals work in two directions: first giving thanks for what you have and how far you've come, then letting go of what you no longer need so you can enter the new cycle feeling light. This double rhythm mirrors the natural flow of life."
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "Dolunay, hem doluluğu hem de azalmanın başlangıcını temsil eder. Bu yüzden ritüelleri iki yönlüdür: Önce sahip olduklarına ve gelinen yola şükretmek, sonra yeni döngüye hafif girebilmek için artık gerekmeyeni bırakmak. Bu ikili ritim, hayatın doğal akışını yansıtır."
+   "tr": "Ritüellerin Gerçek Değeri",
+   "hazir": "The Real Value of Rituals"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "Ritüellerin Gerçek Değeri"
+   "tr": "Dolunay, Ay döngüsünün doruk noktasıdır; binlerce yıldır hasatların, kutlamaların ve tamamlanışların zamanı olarak görülür. Dolunay ritüelinin gücü, sana kazandırdığı duraklamada, niyet netliğinde ve farkındalıktadır. Her dolunayda durup \"neye minnettarım, neyi bırakmalıyım?\" diye sormak, hayatına düzenli ve derin bir ritim katar.",
+   "hazir": "The full moon is the peak of the lunar cycle, and for thousands of years it has been seen as a time of harvests, celebrations and completion. The power of a full moon ritual lies in the pause it gives you, the clarity of intention and the awareness. Stopping at every full moon to ask \"What am I grateful for, and what should I let go of?\" brings a steady, deep rhythm to your life."
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Dolunay, Ay döngüsünün doruk noktasıdır; binlerce yıldır hasatların, kutlamaların ve tamamlanışların zamanı olarak görülür. Dolunay ritüelinin gücü, sana kazandırdığı duraklamada, niyet netliğinde ve farkındalıktadır. Her dolunayda durup \"neye minnettarım, neyi bırakmalıyım?\" diye sormak, hayatına düzenli ve derin bir ritim katar."
+   "tr": "Dolunay ritüeli, gökyüzünü bahane ederek kendine dönmenin nazik bir yoludur. İster bir mumla ister sadece birkaç satır yazarak; önemli olan o an kendinle kurduğun içten bağdır.",
+   "hazir": "A full moon ritual is a gentle way to turn back to yourself, with the sky as your reason. Whether you light a candle or just write a few lines, what matters is the honest connection you make with yourself in that moment."
   },
   {
    "id": 38,
-   "tur": "html",
-   "tr": "Dolunay ritüeli, gökyüzünü bahane ederek kendine dönmenin nazik bir yoludur. İster bir mumla ister sadece birkaç satır yazarak; önemli olan o an kendinle kurduğun içten bağdır."
-  },
-  {
-   "id": 39,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 40,
+   "id": 39,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
+   "id": 40,
+   "tur": "html",
+   "tr": "Bu ayın duygusal haritasını gör",
+   "hazir": "See this month's emotional map"
+  },
+  {
    "id": 41,
    "tur": "html",
-   "tr": "Bu ayın duygusal haritasını gör"
+   "tr": "<b>Lunar Return (Aylık Duygusal Harita)</b><span>Ay&#x27;ın her ay doğum derecene döndüğü an: bu ayın duygusal döngüsü.</span><em>12+ sayfa PDF · ₺120</em>",
+   "hazir": "<b>Lunar Return Report</b><span>The moment the Moon returns to your birth degree each month: your emotional cycle for the month ahead.</span><em>12+ page PDF · {{PRICE:lunar_return}}</em>"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "<b>Lunar Return (Aylık Duygusal Harita)</b><span>Ay&#x27;ın her ay doğum derecene döndüğü an: bu ayın duygusal döngüsü.</span><em>12+ sayfa PDF · ₺120</em>"
+   "tr": "<b>Seçim Astrolojisi — En Uygun Gün ve Saat</b><span>Nikâh, açılış, sözleşme, taşınma için aralıktaki her günü 10 dakikalık adımlarla tarayıp en uygun pencereyi verir.</span><em>9+ sayfa PDF · ₺450</em>",
+   "hazir": "<b>Electional Astrology — The Best Date and Time</b><span>For a wedding, an opening, a contract or a move, it scans every day in your range in 10-minute steps and gives you the best window.</span><em>9+ page PDF · {{PRICE:secim}}</em>"
   },
   {
    "id": 43,
-   "tur": "html",
-   "tr": "<b>Seçim Astrolojisi — En Uygun Gün ve Saat</b><span>Nikâh, açılış, sözleşme, taşınma için aralıktaki her günü 10 dakikalık adımlarla tarayıp en uygun pencereyi verir.</span><em>9+ sayfa PDF · ₺450</em>"
-  },
-  {
-   "id": 44,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 44,
+   "tur": "html",
+   "tr": "İlgili İçerikler",
+   "hazir": "Related Reading"
+  },
+  {
    "id": 45,
    "tur": "html",
-   "tr": "İlgili İçerikler"
+   "tr": "<a href=\"/ay-takvimi.html\">Bugünün ay evresini Ay Takvimi'nde gör</a><a href=\"/yildizlara-sor.html\">Ay hakkında merak ettiğini sor</a><!--AYBAG:ilgili--><a href=\"/lunar-return-analizi.html\">Lunar Return (Aylık Duygusal Harita)</a><a href=\"/secim-astrolojisi-analizi.html\">Seçim Astrolojisi — En Uygun Gün ve Saat</a><a href=\"/bugun-gokyuzu.html\">Bugün gökyüzü (günlük veri)</a><!--/AYBAG:ilgili-->",
+   "hazir": "<a href=\"/ay-takvimi.html\">See today's moon phase in the Moon Calendar</a><a href=\"/yildizlara-sor.html\">Ask anything about the Moon</a><!--AYBAG:ilgili--><a href=\"/lunar-return-analizi.html\">Lunar Return Report</a><a href=\"/secim-astrolojisi-analizi.html\">Electional Astrology — The Best Date and Time</a><a href=\"/bugun-gokyuzu.html\">Today's sky (daily data)</a><!--/AYBAG:ilgili-->"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "<a href=\"/ay-takvimi.html\">Bugünün ay evresini Ay Takvimi'nde gör</a><a href=\"/yildizlara-sor.html\">Ay hakkında merak ettiğini sor</a><!--AYBAG:ilgili--><a href=\"/lunar-return-analizi.html\">Lunar Return (Aylık Duygusal Harita)</a><a href=\"/secim-astrolojisi-analizi.html\">Seçim Astrolojisi — En Uygun Gün ve Saat</a><a href=\"/bugun-gokyuzu.html\">Bugün gökyüzü (günlük veri)</a><!--/AYBAG:ilgili-->"
+   "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz. Kararlar her zaman senindir.",
+   "hazir": "Astro Yuvam content is meant for self-awareness and guidance; it is not a definitive prediction. The decisions are always yours."
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz. Kararlar her zaman senindir."
+   "tr": "← Tüm yazılar: Yıldız Günlüğü",
+   "hazir": "← All articles: Star Journal"
   },
   {
    "id": 48,
-   "tur": "html",
-   "tr": "← Tüm yazılar: Yıldız Günlüğü"
-  },
-  {
-   "id": 49,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 50,
+   "id": 49,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 51,
+   "id": 50,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 52,
+   "id": 51,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

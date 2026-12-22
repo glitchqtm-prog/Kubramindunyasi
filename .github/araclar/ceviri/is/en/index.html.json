@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,18 +35,25 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Astro Yuvam — Ücretsiz Doğum Haritası Hesaplama & Kişiye Özel Astroloji Raporları"
+   "tr": "Astro Yuvam — Ücretsiz Doğum Haritası Hesaplama & Kişiye Özel Astroloji Raporları",
+   "hazir": "Free Birth Chart Calculator & Personalized Astrology Reports | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Ücretsiz doğum haritası hesaplama, yükselen burç ve Lilith hesaplayıcıları, haftalık burç yorumları ve gerçek gezegen konumlarıyla hazırlanan kişiye özel astroloji, numeroloji ve kader matrisi raporları — Astro Yuvam.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Get your free birth chart with houses, aspects and rising sign, plus weekly horoscopes and personalized astrology, numerology and Destiny Matrix reports."
   },
   {
    "id": 7,
    "tur": "jsonld",
    "tr": [
+    "Astro Yuvam",
+    "AstroYuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
     "Astro Yuvam",
     "AstroYuvam",
     "Astro Yuvam"
@@ -59,6 +67,14 @@
     "AstroYuvam",
     "astroyuvam.com",
     "Türkiye'ye yönelik Türkçe astroloji ve numeroloji sitesi: gerçek gezegen konumlarıyla hesaplanan 24 çeşit kişiye özel PDF rapor (120 TL'den başlayan tek seferlik fiyatlarla; doğum haritası analizi 400 TL, 20+ sayfa) ve üyelik gerektirmeyen 34 ücretsiz astroloji aracı.",
+    "TR",
+    "tr"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "AstroYuvam",
+    "astroyuvam.com",
+    "Astrology and numerology website in English and Turkish: 24 personalized PDF reports calculated from real planetary positions (one-time prices starting at {{PRICE:lunar_return}}; the 20+ page birth chart report is {{PRICE:natal}}) and 34 free astrology tools that don’t require an account.",
     "TR",
     "tr"
    ]
@@ -84,19 +100,33 @@
     "Evet. Doğum saatiniz yoksa varsayılan olarak 12:00 kullanılır. Bu durumda gezegen konumları ve burçlar doğru hesaplanır; yalnızca yükselen burç ve ev konumları saate bağlı olduğu için tam kesinlik taşımayabilir. Saatinizi biliyorsanız girmeniz raporu daha isabetli kılar.",
     "Raporum ne kadar sürede gelir?",
     "Siparişinizden sonra raporunuz size özel hazırlanır ve hazır olduğunda PDF olarak e-postanıza gönderilir. Gelen kutunuzda göremezseniz spam/gereksiz klasörünü kontrol etmeyi unutmayın."
+   ],
+   "hazir": [
+    "What is Astro Yuvam?",
+    "Astro Yuvam is an astrology and numerology website, available in English and Turkish. It offers 24 kinds of personalized PDF reports, calculated from the real planetary positions at the moment you were born, and 34 free tools that don’t require an account. You’ll find the details on our About Us page.",
+    "How much do the reports cost?",
+    "Reports range from {{PRICE:lunar_return}} to {{PRICE:astrokartografi}}, paid once, with no subscription. The personalized birth chart reading costs {{PRICE:natal}} and is delivered to your inbox as a 20+ page PDF. The full list is on our Prices page.",
+    "Can I see a sample report before I buy?",
+    "Yes. All 18 reports outside the Compass Series have a free 3-page sample PDF, taken from a real report, on their detail pages.",
+    "I don’t know my birth time. Can I still get a report?",
+    "Yes. If you don’t have your birth time, 12:00 noon is used by default. Your planet positions and signs are still calculated correctly; only your rising sign and house placements depend on the time, so those may not be fully precise. If you know your birth time, entering it makes the report more accurate.",
+    "How soon will I get my report?",
+    "After you order, your report is prepared just for you and sent to your inbox as a PDF as soon as it’s ready. If you can’t find it in your inbox, remember to check your spam or junk folder."
    ]
   },
   {
    "id": 11,
    "tur": "attr",
    "tr": "Astro Yuvam — Ücretsiz Doğum Haritası Hesaplama & Kişiye Özel Astroloji Raporları",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Free Birth Chart Calculator & Personalized Astrology Reports"
   },
   {
    "id": 12,
    "tur": "attr",
    "tr": "Ücretsiz doğum haritası hesaplama, yükselen burç ve Lilith hesaplayıcıları, haftalık burç yorumları ve gerçek gezegen konumlarıyla hazırlanan kişiye özel astroloji, numeroloji ve kader matrisi raporları — Astro Yuvam.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Get your free birth chart with houses, aspects and rising sign, plus weekly horoscopes and personalized astrology, numerology and Destiny Matrix reports."
   },
   {
    "id": 13,
@@ -151,933 +181,1063 @@
   {
    "id": 21,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 22,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 23,
+   "id": 22,
    "tur": "attr",
    "tr": "Astro Yuvam",
    "ad": "aria-label",
    "hazir": "Astro Yuvam"
   },
   {
+   "id": 23,
+   "tur": "html",
+   "tr": "Astroloji ve numeroloji",
+   "hazir": "Astrology and numerology"
+  },
+  {
    "id": 24,
    "tur": "html",
-   "tr": "Astroloji ve numeroloji"
+   "tr": "<span>Doğduğun anın</span><span>gökyüzü,</span><span><em>senin haritan.</em></span>",
+   "hazir": "<span>The sky</span><span>at your birth.</span><span><em>Your chart.</em></span>"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "<span>Doğduğun anın</span><span>gökyüzü,</span><span><em>senin haritan.</em></span>"
+   "tr": "Astro Yuvam, doğduğun andaki gerçek gezegen konumlarını hesaplar. Haritanı ücretsiz çıkar; istersen sana özel yazılan raporunu al.",
+   "hazir": "Astro Yuvam calculates the real planetary positions at the moment you were born. Get your chart for free, and if you’d like, a report written just for you."
   },
   {
    "id": 26,
-   "tur": "html",
-   "tr": "Astro Yuvam, doğduğun andaki gerçek gezegen konumlarını hesaplar. Haritanı ücretsiz çıkar; istersen sana özel yazılan raporunu al."
+   "tur": "text",
+   "tr": "Haritanı ücretsiz çıkar",
+   "hazir": "Get your free chart"
   },
   {
    "id": 27,
-   "tur": "text",
-   "tr": "Haritanı ücretsiz çıkar"
+   "tur": "html",
+   "tr": "Raporları incele",
+   "hazir": "Browse reports"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "Raporları incele"
+   "tr": "24 kişiye özel rapor · 34 ücretsiz araç · üyelik gerekmez",
+   "hazir": "24 personalized reports · 34 free tools · no sign-up needed"
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "24 kişiye özel rapor · 34 ücretsiz araç · üyelik gerekmez"
+   "tr": "Doğduğun an gökyüzü <em>bir kez</em> öyle dizildi.",
+   "hazir": "When you were born, the sky was arranged that way <em>just once</em>."
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Doğduğun an gökyüzü <em>bir kez</em> öyle dizildi."
+   "tr": "Her gezegen bir burçta, bir evde, <em>kendi yerindeydi.</em>",
+   "hazir": "Every planet stood in a sign, in a house, <em>in its own place.</em>"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Her gezegen bir burçta, bir evde, <em>kendi yerindeydi.</em>"
+   "tr": "O anı hesaplıyor, sana <em>anlaşılır bir dille</em> anlatıyoruz.",
+   "hazir": "We calculate that moment and explain it to you <em>in plain language</em>."
   },
   {
    "id": 32,
-   "tur": "html",
-   "tr": "O anı hesaplıyor, sana <em>anlaşılır bir dille</em> anlatıyoruz."
+   "tur": "text",
+   "tr": "Haritanı ücretsiz çıkar",
+   "hazir": "Get your free chart"
   },
   {
    "id": 33,
-   "tur": "text",
-   "tr": "Haritanı ücretsiz çıkar"
+   "tur": "html",
+   "tr": "Raporları incele",
+   "hazir": "Browse reports"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Raporları incele"
+   "tr": "Kaydır",
+   "hazir": "Scroll"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "Kaydır"
+   "tr": "<i>01</i>Burçlar",
+   "hazir": "<i>01</i>Zodiac signs"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "<i>01</i>Burçlar"
+   "tr": "On iki burç, <em>seninki hangisi?</em>",
+   "hazir": "Twelve signs. <em>Which one is yours?</em>"
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "On iki burç, <em>seninki hangisi?</em>"
+   "tr": "Burcuna dokun; karakterini, aşk ve kariyer eğilimlerini, elementini ve uyumunu oku.",
+   "hazir": "Tap your sign to read about its personality, its love and career tendencies, its element and its compatibility."
   },
   {
    "id": 38,
-   "tur": "html",
-   "tr": "Burcuna dokun; karakterini, aşk ve kariyer eğilimlerini, elementini ve uyumunu oku."
-  },
-  {
-   "id": 39,
    "tur": "html",
    "tr": "Koç",
    "hazir": "Aries"
   },
   {
-   "id": 40,
+   "id": 39,
    "tur": "html",
-   "tr": "21 Mar – 19 Nis"
+   "tr": "21 Mar – 19 Nis",
+   "hazir": "Mar 21 – Apr 19"
   },
   {
-   "id": 41,
+   "id": 40,
    "tur": "html",
    "tr": "Boğa",
    "hazir": "Taurus"
   },
   {
-   "id": 42,
+   "id": 41,
    "tur": "html",
-   "tr": "20 Nis – 20 May"
+   "tr": "20 Nis – 20 May",
+   "hazir": "Apr 20 – May 20"
   },
   {
-   "id": 43,
+   "id": 42,
    "tur": "html",
    "tr": "İkizler",
    "hazir": "Gemini"
   },
   {
-   "id": 44,
+   "id": 43,
    "tur": "html",
-   "tr": "21 May – 20 Haz"
+   "tr": "21 May – 20 Haz",
+   "hazir": "May 21 – Jun 20"
   },
   {
-   "id": 45,
+   "id": 44,
    "tur": "html",
    "tr": "Yengeç",
    "hazir": "Cancer"
   },
   {
-   "id": 46,
+   "id": 45,
    "tur": "html",
-   "tr": "21 Haz – 22 Tem"
+   "tr": "21 Haz – 22 Tem",
+   "hazir": "Jun 21 – Jul 22"
   },
   {
-   "id": 47,
+   "id": 46,
    "tur": "html",
    "tr": "Aslan",
    "hazir": "Leo"
   },
   {
-   "id": 48,
+   "id": 47,
    "tur": "html",
-   "tr": "23 Tem – 22 Ağu"
+   "tr": "23 Tem – 22 Ağu",
+   "hazir": "Jul 23 – Aug 22"
   },
   {
-   "id": 49,
+   "id": 48,
    "tur": "html",
    "tr": "Başak",
    "hazir": "Virgo"
   },
   {
-   "id": 50,
+   "id": 49,
    "tur": "html",
-   "tr": "23 Ağu – 22 Eyl"
+   "tr": "23 Ağu – 22 Eyl",
+   "hazir": "Aug 23 – Sep 22"
   },
   {
-   "id": 51,
+   "id": 50,
    "tur": "html",
    "tr": "Terazi",
    "hazir": "Libra"
   },
   {
-   "id": 52,
+   "id": 51,
    "tur": "html",
-   "tr": "23 Eyl – 22 Eki"
+   "tr": "23 Eyl – 22 Eki",
+   "hazir": "Sep 23 – Oct 22"
   },
   {
-   "id": 53,
+   "id": 52,
    "tur": "html",
    "tr": "Akrep",
    "hazir": "Scorpio"
   },
   {
-   "id": 54,
+   "id": 53,
    "tur": "html",
-   "tr": "23 Eki – 21 Kas"
+   "tr": "23 Eki – 21 Kas",
+   "hazir": "Oct 23 – Nov 21"
   },
   {
-   "id": 55,
+   "id": 54,
    "tur": "html",
    "tr": "Yay",
    "hazir": "Sagittarius"
   },
   {
-   "id": 56,
+   "id": 55,
    "tur": "html",
-   "tr": "22 Kas – 21 Ara"
+   "tr": "22 Kas – 21 Ara",
+   "hazir": "Nov 22 – Dec 21"
   },
   {
-   "id": 57,
+   "id": 56,
    "tur": "html",
    "tr": "Oğlak",
    "hazir": "Capricorn"
   },
   {
-   "id": 58,
+   "id": 57,
    "tur": "html",
-   "tr": "22 Ara – 19 Oca"
+   "tr": "22 Ara – 19 Oca",
+   "hazir": "Dec 22 – Jan 19"
   },
   {
-   "id": 59,
+   "id": 58,
    "tur": "html",
    "tr": "Kova",
    "hazir": "Aquarius"
   },
   {
-   "id": 60,
+   "id": 59,
    "tur": "html",
-   "tr": "20 Oca – 18 Şub"
+   "tr": "20 Oca – 18 Şub",
+   "hazir": "Jan 20 – Feb 18"
   },
   {
-   "id": 61,
+   "id": 60,
    "tur": "html",
    "tr": "Balık",
    "hazir": "Pisces"
   },
   {
-   "id": 62,
+   "id": 61,
    "tur": "html",
-   "tr": "19 Şub – 20 Mar"
+   "tr": "19 Şub – 20 Mar",
+   "hazir": "Feb 19 – Mar 20"
+  },
+  {
+   "id": 62,
+   "tur": "text",
+   "tr": "Haftalık Burç Yorumları",
+   "hazir": "Weekly Horoscopes"
   },
   {
    "id": 63,
    "tur": "text",
-   "tr": "Haftalık Burç Yorumları"
+   "tr": "2027 Burç Yorumları",
+   "hazir": "2027 Horoscopes"
   },
   {
    "id": 64,
-   "tur": "text",
-   "tr": "2027 Burç Yorumları"
+   "tur": "html",
+   "tr": "<i>02</i>Ücretsiz araçlar",
+   "hazir": "<i>02</i>Free tools"
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "<i>02</i>Ücretsiz araçlar"
+   "tr": "Önce kendin dene, <em>ücretsiz.</em>",
+   "hazir": "Try it yourself first, <em>for free.</em>"
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "Önce kendin dene, <em>ücretsiz.</em>"
+   "tr": "34 araç, üyelik gerekmez. Rapor almadan önce gökyüzünü, sayıları ve sembolleri kendin keşfet.",
+   "hazir": "34 tools, no sign-up needed. Explore the sky, numbers and symbols on your own before you get a report."
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "34 araç, üyelik gerekmez. Rapor almadan önce gökyüzünü, sayıları ve sembolleri kendin keşfet."
+   "tr": "Doğum tarihini seç, <em>ikisini hemen öğren.</em>",
+   "hazir": "Pick your birth date and <em>find out two things now.</em>"
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "Doğum tarihini seç, <em>ikisini hemen öğren.</em>"
+   "tr": "Güneş burcun ve yaşam yolu sayın. İkisi de yalnızca doğum tarihinden hesaplanır.",
+   "hazir": "Your Sun sign and your Life Path Number. Both come from your birth date alone."
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "Güneş burcun ve yaşam yolu sayın. İkisi de yalnızca doğum tarihinden hesaplanır."
+   "tr": "Gün",
+   "hazir": "Day"
   },
   {
    "id": 70,
-   "tur": "html",
-   "tr": "Gün"
-  },
-  {
-   "id": 71,
    "tur": "html",
    "tr": "Ay",
    "hazir": "The Moon"
   },
   {
-   "id": 72,
+   "id": 71,
    "tur": "html",
-   "tr": "Yıl"
+   "tr": "Yıl",
+   "hazir": "Year"
+  },
+  {
+   "id": 72,
+   "tur": "text",
+   "tr": "Göster",
+   "hazir": "Show"
   },
   {
    "id": 73,
-   "tur": "text",
-   "tr": "Göster"
-  },
-  {
-   "id": 74,
    "tur": "html",
    "tr": "Ücretsiz Doğum Haritası Hesaplama",
    "hazir": "Free Birth Chart Calculator"
   },
   {
+   "id": 74,
+   "tur": "html",
+   "tr": "Etkileşimli çark, ev sistemleri ve tüm açılar",
+   "hazir": "Interactive wheel, house systems and every aspect"
+  },
+  {
    "id": 75,
    "tur": "html",
-   "tr": "Etkileşimli çark, ev sistemleri ve tüm açılar"
+   "tr": "Yükselen Burç Hesaplama",
+   "hazir": "Rising Sign Calculator"
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "Yükselen Burç Hesaplama"
+   "tr": "Yükselenin doğum saatine göre nasıl değiştiğini canlı gör",
+   "hazir": "Watch your rising sign shift with your birth time, live"
   },
   {
    "id": 77,
    "tur": "html",
-   "tr": "Yükselenin doğum saatine göre nasıl değiştiğini canlı gör"
+   "tr": "Burç Uyum Testi",
+   "hazir": "Zodiac Compatibility Test"
   },
   {
    "id": 78,
    "tur": "html",
-   "tr": "Burç Uyum Testi"
+   "tr": "İki doğum tarihiyle iletişim, tutku ve güven uyumu",
+   "hazir": "Communication, passion and trust compatibility from two birth dates"
   },
   {
    "id": 79,
    "tur": "html",
-   "tr": "İki doğum tarihiyle iletişim, tutku ve güven uyumu"
+   "tr": "Gökyüzü Zaman Makinesi",
+   "hazir": "Sky Time Machine"
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "Gökyüzü Zaman Makinesi"
+   "tr": "İlk buluşma, düğün, doğum günü: o günün gökyüzü",
+   "hazir": "A first date, a wedding, a birthday: the sky on that day"
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "İlk buluşma, düğün, doğum günü: o günün gökyüzü"
+   "tr": "Lilith Burcu Hesaplama",
+   "hazir": "Black Moon Lilith Calculator"
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "Lilith Burcu Hesaplama"
+   "tr": "Kara Ay Lilith hangi burçta, hangi evde?",
+   "hazir": "Which sign and house is your Black Moon Lilith in?"
   },
   {
    "id": 83,
-   "tur": "html",
-   "tr": "Kara Ay Lilith hangi burçta, hangi evde?"
-  },
-  {
-   "id": 84,
    "tur": "html",
    "tr": "Ay Takvimi",
    "hazir": "Moon Calendar"
   },
   {
+   "id": 84,
+   "tur": "html",
+   "tr": "Bugünün ay evresi ve evreye özel niyet",
+   "hazir": "Today’s moon phase and an intention to match it"
+  },
+  {
    "id": 85,
    "tur": "html",
-   "tr": "Bugünün ay evresi ve evreye özel niyet"
+   "tr": "\n          <a href=\"yaz-saati-dogum-saati.html\">Yaz Saati Kontrolü</a><a href=\"dugun-tarihi-hesaplama.html\">Düğün Tarihi Hesaplama</a><a href=\"asterna.html\">Asterna</a><a href=\"gokyuzu.html\">Şu An Gökyüzü</a><a href=\"hangi-burcsun.html\">Hangi Burçsun?</a><a href=\"yasam-yolu.html\">Yaşam Yolu Sayın</a><a href=\"isim-titresimi.html\">İsminin Titreşimi</a><a href=\"ruya-sembolu.html\">Rüya Sembolü</a><a href=\"yildizlara-sor.html\">Yıldızlara Sor</a><a href=\"burclar.html\">Burç Profilleri</a><a href=\"arkanalar.html\">Arkana Profilleri</a>\n        ",
+   "hazir": "\n          <a href=\"yaz-saati-dogum-saati.html\">Daylight Saving Time Check</a><a href=\"dugun-tarihi-hesaplama.html\">Wedding Date Calculator</a><a href=\"asterna.html\">Asterna</a><a href=\"gokyuzu.html\">The Sky Right Now</a><a href=\"hangi-burcsun.html\">What’s My Sign?</a><a href=\"yasam-yolu.html\">Your Life Path Number</a><a href=\"isim-titresimi.html\">Your Name’s Vibration</a><a href=\"ruya-sembolu.html\">Dream Symbols</a><a href=\"yildizlara-sor.html\">Ask the Stars</a><a href=\"burclar.html\">Zodiac Sign Profiles</a><a href=\"arkanalar.html\">Arcana Profiles</a>\n        "
   },
   {
    "id": 86,
-   "tur": "html",
-   "tr": "\n          <a href=\"yaz-saati-dogum-saati.html\">Yaz Saati Kontrolü</a><a href=\"dugun-tarihi-hesaplama.html\">Düğün Tarihi Hesaplama</a><a href=\"asterna.html\">Asterna</a><a href=\"gokyuzu.html\">Şu An Gökyüzü</a><a href=\"hangi-burcsun.html\">Hangi Burçsun?</a><a href=\"yasam-yolu.html\">Yaşam Yolu Sayın</a><a href=\"isim-titresimi.html\">İsminin Titreşimi</a><a href=\"ruya-sembolu.html\">Rüya Sembolü</a><a href=\"yildizlara-sor.html\">Yıldızlara Sor</a><a href=\"burclar.html\">Burç Profilleri</a><a href=\"arkanalar.html\">Arkana Profilleri</a>\n        "
+   "tur": "text",
+   "tr": "34 aracın tamamını gör",
+   "hazir": "See all 34 tools"
   },
   {
    "id": 87,
-   "tur": "text",
-   "tr": "34 aracın tamamını gör"
+   "tur": "html",
+   "tr": "<i>03</i>Raporlar",
+   "hazir": "<i>03</i>Reports"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "<i>03</i>Raporlar"
+   "tr": "Sana özel yazılan <em>24 rapor.</em>",
+   "hazir": "Written just for you: <em>24 reports.</em>"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "Sana özel yazılan <em>24 rapor.</em>"
+   "tr": "Her rapor doğduğun andaki gerçek gezegen konumlarından hesaplanır, sana özel yazılır ve PDF olarak e-postana gelir. 18 raporun üç sayfalık örneğini satın almadan görebilirsin.",
+   "hazir": "Every report is calculated from the real planetary positions at the moment you were born, written just for you and delivered to your inbox as a PDF. For 18 of them, you can see a three-page sample before you buy."
   },
   {
    "id": 90,
-   "tur": "html",
-   "tr": "Her rapor doğduğun andaki gerçek gezegen konumlarından hesaplanır, sana özel yazılır ve PDF olarak e-postana gelir. 18 raporun üç sayfalık örneğini satın almadan görebilirsin."
+   "tur": "attr",
+   "tr": "Rapor grupları",
+   "ad": "aria-label",
+   "hazir": "Report groups"
   },
   {
    "id": 91,
-   "tur": "attr",
-   "tr": "Rapor grupları",
-   "ad": "aria-label"
+   "tur": "html",
+   "tr": "Kişisel Haritalar<small>7</small>",
+   "hazir": "Personal Charts<small>7</small>"
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Kişisel Haritalar<small>7</small>"
+   "tr": "Zaman ve Öngörü<small>5</small>",
+   "hazir": "Timing and Forecasts<small>5</small>"
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "Zaman ve Öngörü<small>5</small>"
+   "tr": "İlişki Raporları<small>3</small>",
+   "hazir": "Relationship Reports<small>3</small>"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "İlişki Raporları<small>3</small>"
+   "tr": "Numeroloji ve Soru Astrolojisi<small>3</small>",
+   "hazir": "Numerology and Horary Astrology<small>3</small>"
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "Numeroloji ve Soru Astrolojisi<small>3</small>"
+   "tr": "Pusula Serisi<small>6</small>",
+   "hazir": "The Compass Series<small>6</small>"
   },
   {
    "id": 96,
-   "tur": "html",
-   "tr": "Pusula Serisi<small>6</small>"
+   "tur": "attr",
+   "tr": "Seçili gruptaki raporlar",
+   "ad": "aria-label",
+   "hazir": "Reports in the selected group"
   },
   {
    "id": 97,
-   "tur": "attr",
-   "tr": "Seçili gruptaki raporlar",
-   "ad": "aria-label"
+   "tur": "html",
+   "tr": "<b id=\"rpAd\">Kişisel Haritalar</b><span id=\"rpAlt\">Kendi doğum haritan ve hayatının alanları</span>",
+   "hazir": "<b id=\"rpAd\">Personal Charts</b><span id=\"rpAlt\">Your own birth chart and the areas of your life</span>"
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "<b id=\"rpAd\">Kişisel Haritalar</b><span id=\"rpAlt\">Kendi doğum haritan ve hayatının alanları</span>"
+   "tr": "Raporlar yükleniyor. Tüm liste aşağıda da var.",
+   "hazir": "Loading reports. The full list is also below."
   },
   {
    "id": 99,
-   "tur": "html",
-   "tr": "Raporlar yükleniyor. Tüm liste aşağıda da var."
-  },
-  {
-   "id": 100,
    "tur": "html",
    "tr": "Nasıl çalışır?",
    "hazir": "How does it work?"
   },
   {
+   "id": 100,
+   "tur": "html",
+   "tr": "Dört basit adımda kişisel raporun e-postanda.",
+   "hazir": "Your personal report in your inbox, in four simple steps."
+  },
+  {
    "id": 101,
    "tur": "html",
-   "tr": "Dört basit adımda kişisel raporun e-postanda."
+   "tr": "Raporunu seç",
+   "hazir": "Choose your report"
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "Raporunu seç"
+   "tr": "İhtiyacına uygun rapor türünü seç.",
+   "hazir": "Pick the type of report that fits what you need."
   },
   {
    "id": 103,
-   "tur": "html",
-   "tr": "İhtiyacına uygun rapor türünü seç."
-  },
-  {
-   "id": 104,
    "tur": "html",
    "tr": "Bilgilerini gir",
    "hazir": "Enter your details"
   },
   {
-   "id": 105,
+   "id": 104,
    "tur": "html",
-   "tr": "Doğum tarihi, yeri ve birkaç detay yeterli."
+   "tr": "Doğum tarihi, yeri ve birkaç detay yeterli.",
+   "hazir": "Your birth date, birthplace and a few details are all it takes."
   },
   {
-   "id": 106,
+   "id": 105,
    "tur": "html",
    "tr": "Güvenle öde",
    "hazir": "Pay securely"
   },
   {
+   "id": 106,
+   "tur": "html",
+   "tr": "Güvenli ödeme altyapısıyla ödemeni tamamla.",
+   "hazir": "Complete your payment through secure checkout."
+  },
+  {
    "id": 107,
    "tur": "html",
-   "tr": "Güvenli ödeme altyapısıyla ödemeni tamamla."
+   "tr": "E-postana gelsin",
+   "hazir": "Get it by email"
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "E-postana gelsin"
+   "tr": "Raporun hazır olduğunda PDF olarak e-postanda.",
+   "hazir": "When your report is ready, it arrives in your inbox as a PDF."
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Raporun hazır olduğunda PDF olarak e-postanda."
+   "tr": "Tüm Raporlar ve Fiyatları",
+   "hazir": "All Reports and Prices"
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "Tüm Raporlar ve Fiyatları"
+   "tr": "24 kişiye özel PDF rapor · tek seferlik ödeme · 18 raporun 3 sayfalık örneği ücretsiz",
+   "hazir": "24 personalized PDF reports · one-time payment · free 3-page samples for 18 reports"
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "24 kişiye özel PDF rapor · tek seferlik ödeme · 18 raporun 3 sayfalık örneği ücretsiz"
+   "tr": "<a href=\"pusula-serisi.html\"><span class=\"fl-ad\">Pusula Serisi (İş, Aşk, Para, Yetenek, Yaşam) ve Altın Pusula</span><span class=\"fl-fy\">kişiye özel plan · <b>590 TL</b>'den</span></a>",
+   "hazir": "<a href=\"pusula-serisi.html\"><span class=\"fl-ad\">The Compass Series (Career, Love, Money, Skills, Life) and Gold Compass</span><span class=\"fl-fy\">personal plan · from <b>{{PRICE:pusula_is}}</b></span></a>"
   },
   {
    "id": 112,
    "tur": "html",
-   "tr": "<a href=\"pusula-serisi.html\"><span class=\"fl-ad\">Pusula Serisi (İş, Aşk, Para, Yetenek, Yaşam) ve Altın Pusula</span><span class=\"fl-fy\">kişiye özel plan · <b>590 TL</b>'den</span></a>"
+   "tr": "<a href=\"dogum-haritasi-analizi.html\"><span class=\"fl-ad\">Doğum Haritası Analizi (Haritanı Tanı)</span><span class=\"fl-fy\">20+ sayfa · <b>400 TL</b></span></a>",
+   "hazir": "<a href=\"dogum-haritasi-analizi.html\"><span class=\"fl-ad\">Birth Chart Report</span><span class=\"fl-fy\">20+ pages · <b>{{PRICE:natal}}</b></span></a>"
   },
   {
    "id": 113,
    "tur": "html",
-   "tr": "<a href=\"dogum-haritasi-analizi.html\"><span class=\"fl-ad\">Doğum Haritası Analizi (Haritanı Tanı)</span><span class=\"fl-fy\">20+ sayfa · <b>400 TL</b></span></a>"
+   "tr": "<a href=\"cocugunu-tani-analizi.html\"><span class=\"fl-ad\">Çocuğunu Tanı — Gelişim ve Eğitim</span><span class=\"fl-fy\">14+ sayfa · <b>400 TL</b></span></a>",
+   "hazir": "<a href=\"cocugunu-tani-analizi.html\"><span class=\"fl-ad\">Child Astrology Report — Development and Learning</span><span class=\"fl-fy\">14+ pages · <b>{{PRICE:cocuk}}</b></span></a>"
   },
   {
    "id": 114,
    "tur": "html",
-   "tr": "<a href=\"cocugunu-tani-analizi.html\"><span class=\"fl-ad\">Çocuğunu Tanı — Gelişim ve Eğitim</span><span class=\"fl-fy\">14+ sayfa · <b>400 TL</b></span></a>"
+   "tr": "<a href=\"kariyer-haritasi-analizi.html\"><span class=\"fl-ad\">Kariyer ve Meslek Haritası</span><span class=\"fl-fy\">14+ sayfa · <b>350 TL</b></span></a>",
+   "hazir": "<a href=\"kariyer-haritasi-analizi.html\"><span class=\"fl-ad\">Career &amp; Vocation Chart</span><span class=\"fl-fy\">14+ pages · <b>{{PRICE:kariyer}}</b></span></a>"
   },
   {
    "id": 115,
    "tur": "html",
-   "tr": "<a href=\"kariyer-haritasi-analizi.html\"><span class=\"fl-ad\">Kariyer ve Meslek Haritası</span><span class=\"fl-fy\">14+ sayfa · <b>350 TL</b></span></a>"
+   "tr": "<a href=\"ask-haritasi-analizi.html\"><span class=\"fl-ad\">Aşk Haritası</span><span class=\"fl-fy\">11+ sayfa · <b>350 TL</b></span></a>",
+   "hazir": "<a href=\"ask-haritasi-analizi.html\"><span class=\"fl-ad\">Love Chart</span><span class=\"fl-fy\">11+ pages · <b>{{PRICE:ask}}</b></span></a>"
   },
   {
    "id": 116,
    "tur": "html",
-   "tr": "<a href=\"ask-haritasi-analizi.html\"><span class=\"fl-ad\">Aşk Haritası</span><span class=\"fl-fy\">11+ sayfa · <b>350 TL</b></span></a>"
+   "tr": "<a href=\"karmik-harita-analizi.html\"><span class=\"fl-ad\">Karmik Harita</span><span class=\"fl-fy\">13+ sayfa · <b>300 TL</b></span></a>",
+   "hazir": "<a href=\"karmik-harita-analizi.html\"><span class=\"fl-ad\">Karmic Chart</span><span class=\"fl-fy\">13+ pages · <b>{{PRICE:karmik}}</b></span></a>"
   },
   {
    "id": 117,
    "tur": "html",
-   "tr": "<a href=\"karmik-harita-analizi.html\"><span class=\"fl-ad\">Karmik Harita</span><span class=\"fl-fy\">13+ sayfa · <b>300 TL</b></span></a>"
+   "tr": "<a href=\"vedik-harita-analizi.html\"><span class=\"fl-ad\">Vedik Doğum Haritası (Jyotiṣa)</span><span class=\"fl-fy\">12+ sayfa · <b>350 TL</b></span></a>",
+   "hazir": "<a href=\"vedik-harita-analizi.html\"><span class=\"fl-ad\">Vedic Birth Chart (Jyotiṣa)</span><span class=\"fl-fy\">12+ pages · <b>{{PRICE:vedik}}</b></span></a>"
   },
   {
    "id": 118,
    "tur": "html",
-   "tr": "<a href=\"vedik-harita-analizi.html\"><span class=\"fl-ad\">Vedik Doğum Haritası (Jyotiṣa)</span><span class=\"fl-fy\">12+ sayfa · <b>350 TL</b></span></a>"
+   "tr": "<a href=\"astrokartografi-analizi.html\"><span class=\"fl-ad\">Astrokartografi — Dünyada Senin Yerin</span><span class=\"fl-fy\">13+ sayfa · <b>450 TL</b></span></a>",
+   "hazir": "<a href=\"astrokartografi-analizi.html\"><span class=\"fl-ad\">Astrocartography — Your Place in the World</span><span class=\"fl-fy\">13+ pages · <b>{{PRICE:astrokartografi}}</b></span></a>"
   },
   {
    "id": 119,
    "tur": "html",
-   "tr": "<a href=\"astrokartografi-analizi.html\"><span class=\"fl-ad\">Astrokartografi — Dünyada Senin Yerin</span><span class=\"fl-fy\">13+ sayfa · <b>450 TL</b></span></a>"
+   "tr": "<a href=\"transit-analizi.html\"><span class=\"fl-ad\">Transit Raporu (12 Aylık Öngörü)</span><span class=\"fl-fy\">11+ sayfa · <b>250 TL</b></span></a>",
+   "hazir": "<a href=\"transit-analizi.html\"><span class=\"fl-ad\">Transit Report (12-Month Forecast)</span><span class=\"fl-fy\">11+ pages · <b>{{PRICE:transit}}</b></span></a>"
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "<a href=\"transit-analizi.html\"><span class=\"fl-ad\">Transit Raporu (12 Aylık Öngörü)</span><span class=\"fl-fy\">11+ sayfa · <b>250 TL</b></span></a>"
+   "tr": "<a href=\"solar-return-analizi.html\"><span class=\"fl-ad\">Solar Return (Kişisel Yıl Haritası)</span><span class=\"fl-fy\">14+ sayfa · <b>200 TL</b></span></a>",
+   "hazir": "<a href=\"solar-return-analizi.html\"><span class=\"fl-ad\">Solar Return (Your Personal Year Chart)</span><span class=\"fl-fy\">14+ pages · <b>{{PRICE:solar_return}}</b></span></a>"
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "<a href=\"solar-return-analizi.html\"><span class=\"fl-ad\">Solar Return (Kişisel Yıl Haritası)</span><span class=\"fl-fy\">14+ sayfa · <b>200 TL</b></span></a>"
+   "tr": "<a href=\"lunar-return-analizi.html\"><span class=\"fl-ad\">Lunar Return (Aylık Duygusal Harita)</span><span class=\"fl-fy\">12+ sayfa · <b>120 TL</b></span></a>",
+   "hazir": "<a href=\"lunar-return-analizi.html\"><span class=\"fl-ad\">Lunar Return (Your Monthly Emotional Chart)</span><span class=\"fl-fy\">12+ pages · <b>{{PRICE:lunar_return}}</b></span></a>"
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "<a href=\"lunar-return-analizi.html\"><span class=\"fl-ad\">Lunar Return (Aylık Duygusal Harita)</span><span class=\"fl-fy\">12+ sayfa · <b>120 TL</b></span></a>"
+   "tr": "<a href=\"progresyon-analizi.html\"><span class=\"fl-ad\">Progresyon — Ruhsal Olgunlaşma Haritası</span><span class=\"fl-fy\">12+ sayfa · <b>300 TL</b></span></a>",
+   "hazir": "<a href=\"progresyon-analizi.html\"><span class=\"fl-ad\">Progressions — Your Inner Growth Chart</span><span class=\"fl-fy\">12+ pages · <b>{{PRICE:progresyon}}</b></span></a>"
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "<a href=\"progresyon-analizi.html\"><span class=\"fl-ad\">Progresyon — Ruhsal Olgunlaşma Haritası</span><span class=\"fl-fy\">12+ sayfa · <b>300 TL</b></span></a>"
+   "tr": "<a href=\"secim-astrolojisi-analizi.html\"><span class=\"fl-ad\">Seçim Astrolojisi — En Uygun Gün ve Saat</span><span class=\"fl-fy\">9+ sayfa · <b>450 TL</b></span></a>",
+   "hazir": "<a href=\"secim-astrolojisi-analizi.html\"><span class=\"fl-ad\">Electional Astrology — The Best Date and Time</span><span class=\"fl-fy\">9+ pages · <b>{{PRICE:secim}}</b></span></a>"
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "<a href=\"secim-astrolojisi-analizi.html\"><span class=\"fl-ad\">Seçim Astrolojisi — En Uygun Gün ve Saat</span><span class=\"fl-fy\">9+ sayfa · <b>450 TL</b></span></a>"
+   "tr": "<a href=\"sinastri-uyum-analizi.html\"><span class=\"fl-ad\">Sinastri (İlişki Uyumu)</span><span class=\"fl-fy\">18+ sayfa · <b>400 TL</b></span></a>",
+   "hazir": "<a href=\"sinastri-uyum-analizi.html\"><span class=\"fl-ad\">Synastry (Relationship Compatibility)</span><span class=\"fl-fy\">18+ pages · <b>{{PRICE:sinastri}}</b></span></a>"
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "<a href=\"sinastri-uyum-analizi.html\"><span class=\"fl-ad\">Sinastri (İlişki Uyumu)</span><span class=\"fl-fy\">18+ sayfa · <b>400 TL</b></span></a>"
+   "tr": "<a href=\"iliski-haritasi-analizi.html\"><span class=\"fl-ad\">İlişki Haritası — Kompozit ve Davison</span><span class=\"fl-fy\">14+ sayfa · <b>400 TL</b></span></a>",
+   "hazir": "<a href=\"iliski-haritasi-analizi.html\"><span class=\"fl-ad\">Relationship Chart — Composite &amp; Davison</span><span class=\"fl-fy\">14+ pages · <b>{{PRICE:iliski_haritasi}}</b></span></a>"
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "<a href=\"iliski-haritasi-analizi.html\"><span class=\"fl-ad\">İlişki Haritası — Kompozit ve Davison</span><span class=\"fl-fy\">14+ sayfa · <b>400 TL</b></span></a>"
+   "tr": "<a href=\"kader-matrisi-analizi.html\"><span class=\"fl-ad\">Kader Matrisi</span><span class=\"fl-fy\">24+ sayfa · <b>300 TL</b></span></a>",
+   "hazir": "<a href=\"kader-matrisi-analizi.html\"><span class=\"fl-ad\">Destiny Matrix</span><span class=\"fl-fy\">24+ pages · <b>{{PRICE:matrix}}</b></span></a>"
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "<a href=\"kader-matrisi-analizi.html\"><span class=\"fl-ad\">Kader Matrisi</span><span class=\"fl-fy\">24+ sayfa · <b>300 TL</b></span></a>"
+   "tr": "<a href=\"kader-matrisi-uyum-analizi.html\"><span class=\"fl-ad\">Kader Matrisi Uyum</span><span class=\"fl-fy\">30+ sayfa · <b>400 TL</b></span></a>",
+   "hazir": "<a href=\"kader-matrisi-uyum-analizi.html\"><span class=\"fl-ad\">Destiny Matrix Compatibility</span><span class=\"fl-fy\">30+ pages · <b>{{PRICE:matrix_uyum}}</b></span></a>"
   },
   {
    "id": 128,
    "tur": "html",
-   "tr": "<a href=\"kader-matrisi-uyum-analizi.html\"><span class=\"fl-ad\">Kader Matrisi Uyum</span><span class=\"fl-fy\">30+ sayfa · <b>400 TL</b></span></a>"
+   "tr": "<a href=\"numeroloji-analizi.html\"><span class=\"fl-ad\">Kişisel Numeroloji</span><span class=\"fl-fy\">13+ sayfa · <b>250 TL</b></span></a>",
+   "hazir": "<a href=\"numeroloji-analizi.html\"><span class=\"fl-ad\">Personal Numerology</span><span class=\"fl-fy\">13+ pages · <b>{{PRICE:numeroloji}}</b></span></a>"
   },
   {
    "id": 129,
    "tur": "html",
-   "tr": "<a href=\"numeroloji-analizi.html\"><span class=\"fl-ad\">Kişisel Numeroloji</span><span class=\"fl-fy\">13+ sayfa · <b>250 TL</b></span></a>"
+   "tr": "<a href=\"soru-astrolojisi-analizi.html\"><span class=\"fl-ad\">Soru Astrolojisi (Horary)</span><span class=\"fl-fy\">3–4 sayfa · <b>350 TL</b></span></a>",
+   "hazir": "<a href=\"soru-astrolojisi-analizi.html\"><span class=\"fl-ad\">Horary Astrology</span><span class=\"fl-fy\">3–4 pages · <b>{{PRICE:horary}}</b></span></a>"
   },
   {
    "id": 130,
    "tur": "html",
-   "tr": "<a href=\"soru-astrolojisi-analizi.html\"><span class=\"fl-ad\">Soru Astrolojisi (Horary)</span><span class=\"fl-fy\">3–4 sayfa · <b>350 TL</b></span></a>"
+   "tr": "<a href=\"fiyatlar.html\">Fiyatların ayrıntısı ve karşılaştırma →</a> · <a href=\"ucretsiz-astroloji-araclari.html\">34 ücretsiz araç →</a> · <a href=\"hakkimizda.html\">Astro Yuvam nedir? →</a>",
+   "hazir": "<a href=\"fiyatlar.html\">Price details and comparison →</a> · <a href=\"ucretsiz-astroloji-araclari.html\">34 free tools →</a> · <a href=\"hakkimizda.html\">What is Astro Yuvam? →</a>"
   },
   {
    "id": 131,
    "tur": "html",
-   "tr": "<a href=\"fiyatlar.html\">Fiyatların ayrıntısı ve karşılaştırma →</a> · <a href=\"ucretsiz-astroloji-araclari.html\">34 ücretsiz araç →</a> · <a href=\"hakkimizda.html\">Astro Yuvam nedir? →</a>"
+   "tr": "<i>04</i>Yıldız Günlüğü",
+   "hazir": "<i>04</i>Star Journal"
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "<i>04</i>Yıldız Günlüğü"
+   "tr": "Merak ettiklerin, <em>sade bir dille.</em>",
+   "hazir": "The things you’ve wondered about, <em>in plain words.</em>"
   },
   {
    "id": 133,
    "tur": "html",
-   "tr": "Merak ettiklerin, <em>sade bir dille.</em>"
+   "tr": "48 yazı: doğum haritasından numerolojiye, aşktan hesaplamalara.",
+   "hazir": "48 articles: from birth charts to numerology, from love to calculations."
   },
   {
    "id": 134,
    "tur": "html",
-   "tr": "48 yazı: doğum haritasından numerolojiye, aşktan hesaplamalara."
+   "tr": "<a href=\"sekt-gunduz-gece-haritasi.html\"><small>24 Kasım 2026 · 18 dk okuma</small><b>Sekt (Sect) Nedir? Gündüz Haritası mı, Gece Haritası mı Olduğunu Nasıl Anlarsın?</b></a><a href=\"2027-burc-yorumlari.html\"><small>27 Eylül 2026 · 38 dk okuma</small><b>2027 Burç Yorumları: 12 Burç İçin Yıllık Rehber</b></a><a href=\"yukselen-burc-nedir.html\"><small>24 Eylül 2026 · 9 dk okuma</small><b>Yükselen Burç Nedir ve Nasıl Hesaplanır?</b></a>",
+   "hazir": "<a href=\"sekt-gunduz-gece-haritasi.html\"><small>November 24, 2026 · 18 min read</small><b>What Is Sect in Astrology? How to Tell If You Have a Day or Night Chart</b></a><a href=\"2027-burc-yorumlari.html\"><small>September 27, 2026 · 38 min read</small><b>2027 Horoscope: A Yearly Guide for All 12 Signs</b></a><a href=\"yukselen-burc-nedir.html\"><small>September 24, 2026 · 9 min read</small><b>What Is a Rising Sign and How Do You Calculate It?</b></a>"
   },
   {
    "id": 135,
-   "tur": "html",
-   "tr": "<a href=\"sekt-gunduz-gece-haritasi.html\"><small>24 Kasım 2026 · 18 dk okuma</small><b>Sekt (Sect) Nedir? Gündüz Haritası mı, Gece Haritası mı Olduğunu Nasıl Anlarsın?</b></a><a href=\"2027-burc-yorumlari.html\"><small>27 Eylül 2026 · 38 dk okuma</small><b>2027 Burç Yorumları: 12 Burç İçin Yıllık Rehber</b></a><a href=\"yukselen-burc-nedir.html\"><small>24 Eylül 2026 · 9 dk okuma</small><b>Yükselen Burç Nedir ve Nasıl Hesaplanır?</b></a>"
+   "tur": "text",
+   "tr": "Tüm yazılar",
+   "hazir": "All articles"
   },
   {
    "id": 136,
-   "tur": "text",
-   "tr": "Tüm yazılar"
-  },
-  {
-   "id": 137,
    "tur": "html",
    "tr": "Ücretsiz üyelik",
    "hazir": "Free membership"
   },
   {
-   "id": 138,
+   "id": 137,
    "tur": "html",
    "tr": "Gökyüzün, <em>her gün</em> seninle.",
    "hazir": "Your sky, with you <em>every day</em>."
   },
   {
+   "id": 138,
+   "tur": "html",
+   "tr": "Bir kez doğum bilgini gir; Astro Yuvam her sabah o günü senin haritana göre okusun. Üyelere özel:",
+   "hazir": "Enter your birth details once, and every morning Astro Yuvam reads the day against your own chart. For members only:"
+  },
+  {
    "id": 139,
    "tur": "html",
-   "tr": "Bir kez doğum bilgini gir; Astro Yuvam her sabah o günü senin haritana göre okusun. Üyelere özel:"
+   "tr": "Ücretsiz üye ol",
+   "hazir": "Sign up free"
   },
   {
    "id": 140,
    "tur": "html",
-   "tr": "Ücretsiz üye ol"
+   "tr": "Kredi kartı gerekmez · 30 saniye · Zaten üye misin? <a href=\"giris.html?mod=giris&amp;geri=%2Fpanelim.html\">Giriş yap</a>",
+   "hazir": "No credit card needed · 30 seconds · Already a member? <a href=\"giris.html?mod=giris&amp;geri=%2Fpanelim.html\">Log in</a>"
   },
   {
    "id": 141,
    "tur": "html",
-   "tr": "Kredi kartı gerekmez · 30 saniye · Zaten üye misin? <a href=\"giris.html?mod=giris&amp;geri=%2Fpanelim.html\">Giriş yap</a>"
+   "tr": "<b><a href=\"panelim.html\">Kozmik Panelim</a></b>Ay bugün hangi evinde, bu hafta hangi gün ne için uygun, kişisel gün sayın ve haritana dokunan açılar.",
+   "hazir": "<b><a href=\"panelim.html\">My Cosmic Panel</a></b>Which of your houses the Moon is in today, which days this week are good for what, your personal day number and the aspects touching your chart."
   },
   {
    "id": 142,
    "tur": "html",
-   "tr": "<b><a href=\"panelim.html\">Kozmik Panelim</a></b>Ay bugün hangi evinde, bu hafta hangi gün ne için uygun, kişisel gün sayın ve haritana dokunan açılar."
+   "tr": "<b>Sana özel günlük yorum</b>Doğum haritan ve bugünün gökyüzüyle yazılır.",
+   "hazir": "<b>A daily reading just for you</b>Written from your birth chart and today’s sky."
   },
   {
    "id": 143,
    "tur": "html",
-   "tr": "<b>Sana özel günlük yorum</b>Doğum haritan ve bugünün gökyüzüyle yazılır."
+   "tr": "<b>30 günlük kişisel takvim</b>Sana özel tarihler, tek tıkla telefon takvimine.",
+   "hazir": "<b>A 30-day personal calendar</b>Your own key dates, added to your phone’s calendar in one tap."
   },
   {
    "id": 144,
-   "tur": "html",
-   "tr": "<b>30 günlük kişisel takvim</b>Sana özel tarihler, tek tıkla telefon takvimine."
-  },
-  {
-   "id": 145,
    "tur": "js",
    "tr": "\"Bugüne özel\"",
    "baglam": "document.getElementById(\"uvRozet\").textContent=\"Bugüne özel\";"
   },
   {
-   "id": 146,
+   "id": 145,
    "tur": "js",
    "tr": "\"Panelin <em>bugünle</em> hazır.\"",
    "baglam": "document.getElementById(\"uvBaslik\").innerHTML=\"Panelin <em>bugünle</em> hazır.\";"
   },
   {
-   "id": 147,
+   "id": 146,
    "tur": "js",
    "tr": "\"Ay bugün senin hangi evinde, kişisel gün sayın ne ve bugün haritana hangi gezegenler dokunuyor? Hepsi Kozmik Panelinde.\"",
    "baglam": "document.getElementById(\"uvAlt\").textContent=\"Ay bugün senin hangi evinde, kişisel gün sayın ne ve bugün haritana hangi gezegenler dokunuyor? Hepsi Kozmik Panelinde.\";"
   },
   {
-   "id": 148,
+   "id": 147,
    "tur": "js",
    "tr": "\"Kozmik Panelime git\"",
    "baglam": "var b=document.getElementById(\"uvBtn\"); b.textContent=\"Kozmik Panelime git\"; b.setAttribute(\"href\",\"panelim.html\");"
   },
   {
-   "id": 149,
+   "id": 148,
    "tur": "js",
    "tr": "'Sana özel günlük yorumun da hazır: <a href=\"gunluk-yorumum.html\">Günlük yorumum →</a>'",
    "baglam": "document.getElementById(\"uvNot\").innerHTML='Sana özel günlük yorumun da hazır: <a href=\"gunluk-yorumum.html\">Günlük yorumum →</a>';"
   },
   {
-   "id": 150,
+   "id": 149,
    "tur": "html",
-   "tr": "Sorular"
+   "tr": "Sorular",
+   "hazir": "Questions"
   },
   {
-   "id": 151,
+   "id": 150,
    "tur": "html",
    "tr": "Sıkça Sorulan Sorular",
    "hazir": "Frequently Asked Questions"
   },
   {
-   "id": 152,
+   "id": 151,
    "tur": "html",
    "tr": "Aklına takılanların cevabı burada.",
    "hazir": "Answers to the questions on your mind."
   },
   {
-   "id": 153,
+   "id": 152,
    "tur": "html",
    "tr": "Astro Yuvam nedir?",
    "hazir": "What is Astro Yuvam?"
   },
   {
+   "id": 153,
+   "tur": "html",
+   "tr": "Astro Yuvam, Türkiye'ye yönelik Türkçe bir astroloji ve numeroloji sitesidir. Doğduğun andaki gerçek gezegen konumlarıyla hesaplanan 24 çeşit kişiye özel PDF rapor ve üyelik gerektirmeyen 34 ücretsiz araç sunar. Ayrıntılar <a href=\"hakkimizda.html\" style=\"color:var(--ay-gold)\">Hakkımızda</a> sayfasında.",
+   "hazir": "Astro Yuvam is an astrology and numerology website, available in English and Turkish. It offers 24 kinds of personalized PDF reports, calculated from the real planetary positions at the moment you were born, and 34 free tools that don’t require an account. You’ll find the details on our <a href=\"hakkimizda.html\" style=\"color:var(--ay-gold)\">About Us</a> page."
+  },
+  {
    "id": 154,
    "tur": "html",
-   "tr": "Astro Yuvam, Türkiye'ye yönelik Türkçe bir astroloji ve numeroloji sitesidir. Doğduğun andaki gerçek gezegen konumlarıyla hesaplanan 24 çeşit kişiye özel PDF rapor ve üyelik gerektirmeyen 34 ücretsiz araç sunar. Ayrıntılar <a href=\"hakkimizda.html\" style=\"color:var(--ay-gold)\">Hakkımızda</a> sayfasında."
+   "tr": "Rapor fiyatları ne kadar?",
+   "hazir": "How much do the reports cost?"
   },
   {
    "id": 155,
    "tur": "html",
-   "tr": "Rapor fiyatları ne kadar?"
+   "tr": "Raporlar 120 TL ile 450 TL arasındadır ve tek seferlik ödenir; abonelik yoktur. Kişiye özel doğum haritası analizi 400 TL'dir ve 20+ sayfalık PDF olarak e-postana gelir. Tüm liste <a href=\"fiyatlar.html\" style=\"color:var(--ay-gold)\">Fiyatlar</a> sayfasında.",
+   "hazir": "Reports range from {{PRICE:lunar_return}} to {{PRICE:astrokartografi}}, paid once, with no subscription. The personalized birth chart reading costs {{PRICE:natal}} and is delivered to your inbox as a 20+ page PDF. The full list is on our <a href=\"fiyatlar.html\" style=\"color:var(--ay-gold)\">Prices</a> page."
   },
   {
    "id": 156,
-   "tur": "html",
-   "tr": "Raporlar 120 TL ile 450 TL arasındadır ve tek seferlik ödenir; abonelik yoktur. Kişiye özel doğum haritası analizi 400 TL'dir ve 20+ sayfalık PDF olarak e-postana gelir. Tüm liste <a href=\"fiyatlar.html\" style=\"color:var(--ay-gold)\">Fiyatlar</a> sayfasında."
-  },
-  {
-   "id": 157,
    "tur": "html",
    "tr": "Satın almadan önce örnek rapor görebilir miyim?",
    "hazir": "Can I see a sample report before I buy?"
   },
   {
+   "id": 157,
+   "tur": "html",
+   "tr": "Evet. Pusula Serisi dışındaki 18 raporun her birinin detay sayfasında, gerçek bir rapordan hazırlanmış 3 sayfalık örnek PDF'i ücretsiz inceleyebilirsin.",
+   "hazir": "Yes. All 18 reports outside the Compass Series have a free 3-page sample PDF, taken from a real report, on their detail pages."
+  },
+  {
    "id": 158,
    "tur": "html",
-   "tr": "Evet. Pusula Serisi dışındaki 18 raporun her birinin detay sayfasında, gerçek bir rapordan hazırlanmış 3 sayfalık örnek PDF'i ücretsiz inceleyebilirsin."
+   "tr": "Doğum saatimi bilmiyorum, yine de rapor alabilir miyim?",
+   "hazir": "I don’t know my birth time. Can I still get a report?"
   },
   {
    "id": 159,
    "tur": "html",
-   "tr": "Doğum saatimi bilmiyorum, yine de rapor alabilir miyim?"
+   "tr": "Evet. Doğum saatiniz yoksa varsayılan olarak 12:00 kullanılır. Bu durumda gezegen konumları ve burçlar doğru hesaplanır; yalnızca yükselen burç ve ev konumları saate bağlı olduğu için tam kesinlik taşımayabilir. Saatinizi biliyorsanız girmeniz raporu daha isabetli kılar.",
+   "hazir": "Yes. If you don’t have your birth time, 12:00 noon is used by default. Your planet positions and signs are still calculated correctly; only your rising sign and house placements depend on the time, so those may not be fully precise. If you know your birth time, entering it makes the report more accurate."
   },
   {
    "id": 160,
-   "tur": "html",
-   "tr": "Evet. Doğum saatiniz yoksa varsayılan olarak 12:00 kullanılır. Bu durumda gezegen konumları ve burçlar doğru hesaplanır; yalnızca yükselen burç ve ev konumları saate bağlı olduğu için tam kesinlik taşımayabilir. Saatinizi biliyorsanız girmeniz raporu daha isabetli kılar."
-  },
-  {
-   "id": 161,
    "tur": "html",
    "tr": "Raporum ne kadar sürede gelir?",
    "hazir": "How soon will I get my report?"
   },
   {
-   "id": 162,
+   "id": 161,
    "tur": "html",
-   "tr": "Siparişinizden sonra raporunuz size özel hazırlanır ve hazır olduğunda PDF olarak e-postanıza gönderilir. Gelen kutunuzda göremezseniz spam/gereksiz klasörünü kontrol etmeyi unutmayın."
+   "tr": "Siparişinizden sonra raporunuz size özel hazırlanır ve hazır olduğunda PDF olarak e-postanıza gönderilir. Gelen kutunuzda göremezseniz spam/gereksiz klasörünü kontrol etmeyi unutmayın.",
+   "hazir": "After you order, your report is prepared just for you and sent to your inbox as a PDF as soon as it’s ready. If you can’t find it in your inbox, remember to check your spam or junk folder."
   },
   {
-   "id": 163,
+   "id": 162,
    "tur": "html",
    "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  ",
    "hazir": "\n    Astro Yuvam reports are meant for self-awareness and guidance. They don't make definite predictions and are not a substitute for medical, psychological, legal or financial advice. Your decisions are always your own.\n  "
   },
   {
+   "id": 163,
+   "tur": "html",
+   "tr": "Önce <em>haritana</em> bak.",
+   "hazir": "Start with <em>your chart</em>."
+  },
+  {
    "id": 164,
    "tur": "html",
-   "tr": "Önce <em>haritana</em> bak."
+   "tr": "Doğum tarihin, saatin ve doğduğun yer yeterli. Haritanı ücretsiz çıkar; daha derine inmek istediğinde sana özel yazılan raporlar burada.",
+   "hazir": "All you need is your birth date, birth time and birthplace. Get your chart for free; when you want to go deeper, the reports written just for you are right here."
   },
   {
    "id": 165,
-   "tur": "html",
-   "tr": "Doğum tarihin, saatin ve doğduğun yer yeterli. Haritanı ücretsiz çıkar; daha derine inmek istediğinde sana özel yazılan raporlar burada."
+   "tur": "text",
+   "tr": "Haritanı ücretsiz çıkar",
+   "hazir": "Get your free chart"
   },
   {
    "id": 166,
-   "tur": "text",
-   "tr": "Haritanı ücretsiz çıkar"
+   "tur": "html",
+   "tr": "Raporları incele",
+   "hazir": "Browse reports"
   },
   {
    "id": 167,
-   "tur": "html",
-   "tr": "Raporları incele"
-  },
-  {
-   "id": 168,
    "tur": "html",
    "tr": "✦ ASTRO YUVAM",
    "hazir": "✦ ASTRO YUVAM"
   },
   {
-   "id": 169,
+   "id": 168,
    "tur": "html",
-   "tr": "Astroloji ve numeroloji: ücretsiz araçlar, haftalık burç yorumları ve kişiye özel raporlar."
+   "tr": "Astroloji ve numeroloji: ücretsiz araçlar, haftalık burç yorumları ve kişiye özel raporlar.",
+   "hazir": "Astrology and numerology: free tools, weekly horoscopes and personalized reports."
+  },
+  {
+   "id": 169,
+   "tur": "attr",
+   "tr": "Astro Yuvam Instagram",
+   "ad": "aria-label",
+   "hazir": "Astro Yuvam on Instagram"
   },
   {
    "id": 170,
-   "tur": "attr",
-   "tr": "Astro Yuvam Instagram",
-   "ad": "aria-label"
+   "tur": "text",
+   "tr": "Instagram",
+   "hazir": "Instagram"
   },
   {
    "id": 171,
-   "tur": "text",
-   "tr": "Instagram"
-  },
-  {
-   "id": 172,
    "tur": "html",
    "tr": "Astro Yuvam",
    "hazir": "Astro Yuvam"
   },
   {
+   "id": 172,
+   "tur": "html",
+   "tr": "<a href=\"hakkimizda.html\">Hakkımızda</a>",
+   "hazir": "<a href=\"hakkimizda.html\">About Us</a>"
+  },
+  {
    "id": 173,
    "tur": "html",
-   "tr": "<a href=\"hakkimizda.html\">Hakkımızda</a>"
+   "tr": "<a href=\"fiyatlar.html\">Fiyatlar</a>",
+   "hazir": "<a href=\"fiyatlar.html\">Prices</a>"
   },
   {
    "id": 174,
    "tur": "html",
-   "tr": "<a href=\"fiyatlar.html\">Fiyatlar</a>"
+   "tr": "<a href=\"ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a>",
+   "hazir": "<a href=\"ucretsiz-astroloji-araclari.html\">Free Tools</a>"
   },
   {
    "id": 175,
    "tur": "html",
-   "tr": "<a href=\"ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a>"
+   "tr": "<a href=\"astroloji-uygulamasi.html\">Uygulama</a>",
+   "hazir": "<a href=\"astroloji-uygulamasi.html\">App</a>"
   },
   {
    "id": 176,
    "tur": "html",
-   "tr": "<a href=\"astroloji-uygulamasi.html\">Uygulama</a>"
+   "tr": "Keşfet",
+   "hazir": "Explore"
   },
   {
    "id": 177,
    "tur": "html",
-   "tr": "Keşfet"
+   "tr": "<a href=\"dogum-haritasi-hesaplama.html\">Doğum Haritası</a>",
+   "hazir": "<a href=\"dogum-haritasi-hesaplama.html\">Birth Chart</a>"
   },
   {
    "id": 178,
    "tur": "html",
-   "tr": "<a href=\"dogum-haritasi-hesaplama.html\">Doğum Haritası</a>"
+   "tr": "<a href=\"haftalik-burc-yorumlari.html\">Haftalık Burç Yorumları</a>",
+   "hazir": "<a href=\"haftalik-burc-yorumlari.html\">Weekly Horoscopes</a>"
   },
   {
    "id": 179,
    "tur": "html",
-   "tr": "<a href=\"haftalik-burc-yorumlari.html\">Haftalık Burç Yorumları</a>"
+   "tr": "<a href=\"yildiz-gunlugu.html\">Yıldız Günlüğü</a>",
+   "hazir": "<a href=\"yildiz-gunlugu.html\">Star Journal</a>"
   },
   {
    "id": 180,
    "tur": "html",
-   "tr": "<a href=\"yildiz-gunlugu.html\">Yıldız Günlüğü</a>"
+   "tr": "<a href=\"#sss\">Sıkça Sorulanlar</a>",
+   "hazir": "<a href=\"#sss\">FAQ</a>"
   },
   {
    "id": 181,
    "tur": "html",
-   "tr": "<a href=\"#sss\">Sıkça Sorulanlar</a>"
+   "tr": "Yasal",
+   "hazir": "Legal"
   },
   {
    "id": 182,
    "tur": "html",
-   "tr": "Yasal"
+   "tr": "<a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a>",
+   "hazir": "<a href=\"gizlilik-kvkk.html\">Privacy Policy</a>"
   },
   {
    "id": 183,
    "tur": "html",
-   "tr": "<a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a>"
+   "tr": "<a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>",
+   "hazir": "<a href=\"mesafeli-satis.html\">Distance Sales Agreement</a>"
   },
   {
    "id": 184,
    "tur": "html",
-   "tr": "<a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>"
+   "tr": "<a href=\"kullanim-kosullari.html\">Kullanım Koşulları</a>",
+   "hazir": "<a href=\"kullanim-kosullari.html\">Terms of Use</a>"
   },
   {
    "id": 185,
    "tur": "html",
-   "tr": "<a href=\"kullanim-kosullari.html\">Kullanım Koşulları</a>"
+   "tr": "<span>© 2026 Astro Yuvam — Tüm hakları saklıdır.</span><span>astroyuvam.com</span>",
+   "hazir": "<span>© 2026 Astro Yuvam — All rights reserved.</span><span>astroyuvam.com</span>"
   },
   {
    "id": 186,
-   "tur": "html",
-   "tr": "<span>© 2026 Astro Yuvam — Tüm hakları saklıdır.</span><span>astroyuvam.com</span>"
-  },
-  {
-   "id": 187,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 188,
+   "id": 187,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 189,
+   "id": 188,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 190,
+   "id": 189,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"
   },
   {
-   "id": 191,
-   "tur": "js",
-   "tr": "\"use strict\"",
-   "baglam": "\"use strict\";"
-  },
-  {
-   "id": 192,
-   "tur": "js",
-   "tr": "\"600px 0px\"",
-   "baglam": "rn}var o=new IntersectionObserver(function(e){for(var i=0;i<e.length;i++)if(e[i].isIntersecting){o.disconnect();fn();break}},{rootMargin:m||\"600px 0px\"});o.observe(el)}"
-  },
-  {
-   "id": 193,
+   "id": 190,
    "tur": "js",
    "tr": "\"ay-cerez-kabul\"",
    "baglam": "D.addEventListener(\"click\",function(e){var t=e.target;if(t&&t.classList&&t.classList.contains(\"ay-cerez-kabul\"))D.documentElement.classList.remove(\"cz\")});"
   },
   {
-   "id": 194,
-   "tur": "js",
-   "tr": "\"0px 0px -8% 0px\"",
-   "baglam": "ectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add(\"in\");ro.unobserve(e.target)}})},{rootMargin:\"0px 0px -8% 0px\"});$$(\".rv\").forEach(function(e){ro.observe(e)})}else $$(\".rv\").forEach(function"
-  },
-  {
-   "id": 195,
+   "id": 191,
    "tur": "js",
    "tr": "\"Kişisel Haritalar\"",
    "baglam": " {ad:\"Kişisel Haritalar\",alt:\"Kendi doğum haritan ve hayatının alanları\",g:\"kisisel\",ids:[\"natal\",\"cocuk"
   },
   {
-   "id": 196,
+   "id": 192,
    "tur": "js",
    "tr": "\"Kendi doğum haritan ve hayatının alanları\"",
    "baglam": " {ad:\"Kişisel Haritalar\",alt:\"Kendi doğum haritan ve hayatının alanları\",g:\"kisisel\",ids:[\"natal\",\"cocuk\",\"kariyer\",\"ask\",\"karmik\",\"vedik\",\"astrokartogr"
+  },
+  {
+   "id": 193,
+   "tur": "js",
+   "tr": "\"kariyer\"",
+   "baglam": " {ad:\"Kişisel Haritalar\",alt:\"Kendi doğum haritan ve hayatının alanları\",g:\"kisisel\",ids:[\"natal\",\"cocuk\",\"kariyer\",\"ask\",\"karmik\",\"vedik\",\"astrokartografi\"]},"
+  },
+  {
+   "id": 194,
+   "tur": "js",
+   "tr": "\"karmik\"",
+   "baglam": " {ad:\"Kişisel Haritalar\",alt:\"Kendi doğum haritan ve hayatının alanları\",g:\"kisisel\",ids:[\"natal\",\"cocuk\",\"kariyer\",\"ask\",\"karmik\",\"vedik\",\"astrokartografi\"]},"
+  },
+  {
+   "id": 195,
+   "tur": "js",
+   "tr": "\"vedik\"",
+   "baglam": " {ad:\"Kişisel Haritalar\",alt:\"Kendi doğum haritan ve hayatının alanları\",g:\"kisisel\",ids:[\"natal\",\"cocuk\",\"kariyer\",\"ask\",\"karmik\",\"vedik\",\"astrokartografi\"]},"
+  },
+  {
+   "id": 196,
+   "tur": "js",
+   "tr": "\"astrokartografi\"",
+   "baglam": " {ad:\"Kişisel Haritalar\",alt:\"Kendi doğum haritan ve hayatının alanları\",g:\"kisisel\",ids:[\"natal\",\"cocuk\",\"kariyer\",\"ask\",\"karmik\",\"vedik\",\"astrokartografi\"]},"
   },
   {
    "id": 197,
@@ -1094,1052 +1254,1130 @@
   {
    "id": 199,
    "tur": "js",
+   "tr": "\"zaman\"",
+   "baglam": " {ad:\"Zaman ve Öngörü\",alt:\"Önündeki dönemler ve doğru anı seçmek\",g:\"zaman\",ids:[\"transit\",\"solar_return\",\"lunar_return\",\"progresyon\",\"secim\"]},"
+  },
+  {
+   "id": 200,
+   "tur": "js",
+   "tr": "\"progresyon\"",
+   "baglam": " {ad:\"Zaman ve Öngörü\",alt:\"Önündeki dönemler ve doğru anı seçmek\",g:\"zaman\",ids:[\"transit\",\"solar_return\",\"lunar_return\",\"progresyon\",\"secim\"]},"
+  },
+  {
+   "id": 201,
+   "tur": "js",
    "tr": "\"İlişki Raporları\"",
    "baglam": " {ad:\"İlişki Raporları\",alt:\"İki kişinin uyumu ve ilişki dinamiği\",g:\"iliski\",ids:[\"sinastri\",\"iliski_h"
   },
   {
-   "id": 200,
+   "id": 202,
    "tur": "js",
    "tr": "\"İki kişinin uyumu ve ilişki dinamiği\"",
    "baglam": " {ad:\"İlişki Raporları\",alt:\"İki kişinin uyumu ve ilişki dinamiği\",g:\"iliski\",ids:[\"sinastri\",\"iliski_haritasi\",\"matrix_uyum\"]},"
   },
   {
-   "id": 201,
+   "id": 203,
+   "tur": "js",
+   "tr": "\"sinastri\"",
+   "baglam": " {ad:\"İlişki Raporları\",alt:\"İki kişinin uyumu ve ilişki dinamiği\",g:\"iliski\",ids:[\"sinastri\",\"iliski_haritasi\",\"matrix_uyum\"]},"
+  },
+  {
+   "id": 204,
    "tur": "js",
    "tr": "\"Numeroloji ve Soru Astrolojisi\"",
    "baglam": " {ad:\"Numeroloji ve Soru Astrolojisi\",alt:\"Sayıların dili ve tek soruna anlık yanıt\",g:\"numero\",ids:[\"matrix\",\"numero"
   },
   {
-   "id": 202,
+   "id": 205,
    "tur": "js",
    "tr": "\"Sayıların dili ve tek soruna anlık yanıt\"",
    "baglam": " {ad:\"Numeroloji ve Soru Astrolojisi\",alt:\"Sayıların dili ve tek soruna anlık yanıt\",g:\"numero\",ids:[\"matrix\",\"numeroloji\",\"horary\"]},"
   },
   {
-   "id": 203,
+   "id": 206,
+   "tur": "js",
+   "tr": "\"numeroloji\"",
+   "baglam": " {ad:\"Numeroloji ve Soru Astrolojisi\",alt:\"Sayıların dili ve tek soruna anlık yanıt\",g:\"numero\",ids:[\"matrix\",\"numeroloji\",\"horary\"]},"
+  },
+  {
+   "id": 207,
    "tur": "js",
    "tr": "\"Pusula Serisi\"",
    "baglam": " {ad:\"Pusula Serisi\",alt:\"Astro Yuvam'a özgü: haritanın bütününden çıkan yollar ve bugünün koşulları"
   },
   {
-   "id": 204,
+   "id": 208,
    "tur": "js",
    "tr": "\"Astro Yuvam'a özgü: haritanın bütününden çıkan yollar ve bugünün koşullarıyla adım adım planı\"",
    "baglam": " {ad:\"Pusula Serisi\",alt:\"Astro Yuvam'a özgü: haritanın bütününden çıkan yollar ve bugünün koşullarıyla adım adım planı\",g:\"pusula\",ids:[\"pusula_butun\",\"pusula_is\",\"pusula_ask\",\"pusula_para\",\"pusula_b"
   },
   {
-   "id": 205,
+   "id": 209,
+   "tur": "js",
+   "tr": "\"pusula\"",
+   "baglam": " {ad:\"Pusula Serisi\",alt:\"Astro Yuvam'a özgü: haritanın bütününden çıkan yollar ve bugünün koşullarıyla adım adım planı\",g:\"pusula\",ids:[\"pusula_butun\",\"pusula_is\",\"pusula_ask\",\"pusula_para\",\"pusula_beceri\",\"pus"
+  },
+  {
+   "id": 210,
    "tur": "js",
    "tr": "\"Doğum tarihi, saati, yeri\"",
    "baglam": "var EK={\"natal\":{\"s\":\"20+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-dogum-haritasi-raporu.pdf\",\"k\":\"Güneş-Ay-Yükselen, 12 evin tek tek y"
   },
   {
-   "id": 206,
+   "id": 211,
+   "tur": "js",
+   "tr": "\"ornek-dogum-haritasi-raporu.pdf\"",
+   "baglam": "var EK={\"natal\":{\"s\":\"20+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-dogum-haritasi-raporu.pdf\",\"k\":\"Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı"
+  },
+  {
+   "id": 212,
    "tur": "js",
    "tr": "\"Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.\"",
    "baglam": "var EK={\"natal\":{\"s\":\"20+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-dogum-haritasi-raporu.pdf\",\"k\":\"Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.\"},\"cocuk\":{\"s\":\"14+\",\"g\":\"Çocuğun doğum tarihi, saati, yeri\",\"o\":\"ornek-cocugunu"
   },
   {
-   "id": 207,
+   "id": 213,
    "tur": "js",
    "tr": "\"Çocuğun doğum tarihi, saati, yeri\"",
    "baglam": ":\"Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.\"},\"cocuk\":{\"s\":\"14+\",\"g\":\"Çocuğun doğum tarihi, saati, yeri\",\"o\":\"ornek-cocugunu-tani-raporu.pdf\",\"k\":\"Yaşa göre öğrenme stili, dersler, dik"
   },
   {
-   "id": 208,
+   "id": 214,
+   "tur": "js",
+   "tr": "\"ornek-cocugunu-tani-raporu.pdf\"",
+   "baglam": "umu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.\"},\"cocuk\":{\"s\":\"14+\",\"g\":\"Çocuğun doğum tarihi, saati, yeri\",\"o\":\"ornek-cocugunu-tani-raporu.pdf\",\"k\":\"Yaşa göre öğrenme stili, dersler, dikkat, duygusal ihtiyaçlar, sosyal geli"
+  },
+  {
+   "id": 215,
    "tur": "js",
    "tr": "\"Yaşa göre öğrenme stili, dersler, dikkat, duygusal ihtiyaçlar, sosyal gelişim ve ebeveyne uygulama rehberi.\"",
    "baglam": "ve önündeki 12 aya tarihli öngörüler.\"},\"cocuk\":{\"s\":\"14+\",\"g\":\"Çocuğun doğum tarihi, saati, yeri\",\"o\":\"ornek-cocugunu-tani-raporu.pdf\",\"k\":\"Yaşa göre öğrenme stili, dersler, dikkat, duygusal ihtiyaçlar, sosyal gelişim ve ebeveyne uygulama rehberi.\"},\"kariyer\":{\"s\":\"14+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-kariyer-harita"
   },
   {
-   "id": 209,
+   "id": 216,
+   "tur": "js",
+   "tr": "\"kariyer\"",
+   "baglam": "ocugunu-tani-raporu.pdf\",\"k\":\"Yaşa göre öğrenme stili, dersler, dikkat, duygusal ihtiyaçlar, sosyal gelişim ve ebeveyne uygulama rehberi.\"},\"kariyer\":{\"s\":\"14+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-kariyer-haritasi-raporu.p"
+  },
+  {
+   "id": 217,
    "tur": "js",
    "tr": "\"Doğum tarihi, saati, yeri\"",
    "baglam": "\"k\":\"Yaşa göre öğrenme stili, dersler, dikkat, duygusal ihtiyaçlar, sosyal gelişim ve ebeveyne uygulama rehberi.\"},\"kariyer\":{\"s\":\"14+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-kariyer-haritasi-raporu.pdf\",\"k\":\"Sana uygun 3 meslek alanı, çalışma"
   },
   {
-   "id": 210,
+   "id": 218,
+   "tur": "js",
+   "tr": "\"ornek-kariyer-haritasi-raporu.pdf\"",
+   "baglam": "rsler, dikkat, duygusal ihtiyaçlar, sosyal gelişim ve ebeveyne uygulama rehberi.\"},\"kariyer\":{\"s\":\"14+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-kariyer-haritasi-raporu.pdf\",\"k\":\"Sana uygun 3 meslek alanı, çalışma tarzı, para kazanma yolu ve önümüzdeki "
+  },
+  {
+   "id": 219,
    "tur": "js",
    "tr": "\"Sana uygun 3 meslek alanı, çalışma tarzı, para kazanma yolu ve önümüzdeki 24 ayın kariyer dönemleri.\"",
    "baglam": "al gelişim ve ebeveyne uygulama rehberi.\"},\"kariyer\":{\"s\":\"14+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-kariyer-haritasi-raporu.pdf\",\"k\":\"Sana uygun 3 meslek alanı, çalışma tarzı, para kazanma yolu ve önümüzdeki 24 ayın kariyer dönemleri.\"},\"ask\":{\"s\":\"11+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-ask-haritasi-rapor"
   },
   {
-   "id": 211,
+   "id": 220,
    "tur": "js",
    "tr": "\"Doğum tarihi, saati, yeri\"",
    "baglam": "aporu.pdf\",\"k\":\"Sana uygun 3 meslek alanı, çalışma tarzı, para kazanma yolu ve önümüzdeki 24 ayın kariyer dönemleri.\"},\"ask\":{\"s\":\"11+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-ask-haritasi-raporu.pdf\",\"k\":\"Aşk dilin, partner profilin, tanışma o"
   },
   {
-   "id": 212,
+   "id": 221,
+   "tur": "js",
+   "tr": "\"ornek-ask-haritasi-raporu.pdf\"",
+   "baglam": "lek alanı, çalışma tarzı, para kazanma yolu ve önümüzdeki 24 ayın kariyer dönemleri.\"},\"ask\":{\"s\":\"11+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-ask-haritasi-raporu.pdf\",\"k\":\"Aşk dilin, partner profilin, tanışma ortamları ve önümüzdeki 24 ayın aşk d"
+  },
+  {
+   "id": 222,
    "tur": "js",
    "tr": "\"Aşk dilin, partner profilin, tanışma ortamları ve önümüzdeki 24 ayın aşk dönemleri.\"",
    "baglam": "ma yolu ve önümüzdeki 24 ayın kariyer dönemleri.\"},\"ask\":{\"s\":\"11+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-ask-haritasi-raporu.pdf\",\"k\":\"Aşk dilin, partner profilin, tanışma ortamları ve önümüzdeki 24 ayın aşk dönemleri.\"},\"karmik\":{\"s\":\"13+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-karmik-harita-r"
   },
   {
-   "id": 213,
+   "id": 223,
+   "tur": "js",
+   "tr": "\"karmik\"",
+   "baglam": "saati, yeri\",\"o\":\"ornek-ask-haritasi-raporu.pdf\",\"k\":\"Aşk dilin, partner profilin, tanışma ortamları ve önümüzdeki 24 ayın aşk dönemleri.\"},\"karmik\":{\"s\":\"13+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-karmik-harita-raporu.pdf\""
+  },
+  {
+   "id": 224,
    "tur": "js",
    "tr": "\"Doğum tarihi, saati, yeri\"",
    "baglam": "ask-haritasi-raporu.pdf\",\"k\":\"Aşk dilin, partner profilin, tanışma ortamları ve önümüzdeki 24 ayın aşk dönemleri.\"},\"karmik\":{\"s\":\"13+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-karmik-harita-raporu.pdf\",\"k\":\"Ay Düğümleri, Satürn, Chiron ve 12. e"
   },
   {
-   "id": 214,
+   "id": 225,
    "tur": "js",
    "tr": "\"ornek-karmik-harita-raporu.pdf\"",
    "baglam": "k dilin, partner profilin, tanışma ortamları ve önümüzdeki 24 ayın aşk dönemleri.\"},\"karmik\":{\"s\":\"13+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-karmik-harita-raporu.pdf\",\"k\":\"Ay Düğümleri, Satürn, Chiron ve 12. ev ile ruh görevin; karmik eşiklerin y"
   },
   {
-   "id": 215,
+   "id": 226,
    "tur": "js",
    "tr": "\"Ay Düğümleri, Satürn, Chiron ve 12. ev ile ruh görevin; karmik eşiklerin yaşlarıyla birlikte.\"",
    "baglam": "tamları ve önümüzdeki 24 ayın aşk dönemleri.\"},\"karmik\":{\"s\":\"13+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-karmik-harita-raporu.pdf\",\"k\":\"Ay Düğümleri, Satürn, Chiron ve 12. ev ile ruh görevin; karmik eşiklerin yaşlarıyla birlikte.\"},\"vedik\":{\"s\":\"12+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-vedik-harita-rap"
   },
   {
-   "id": 216,
+   "id": 227,
+   "tur": "js",
+   "tr": "\"vedik\"",
+   "baglam": "\",\"o\":\"ornek-karmik-harita-raporu.pdf\",\"k\":\"Ay Düğümleri, Satürn, Chiron ve 12. ev ile ruh görevin; karmik eşiklerin yaşlarıyla birlikte.\"},\"vedik\":{\"s\":\"12+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-vedik-harita-raporu.pdf\","
+  },
+  {
+   "id": 228,
    "tur": "js",
    "tr": "\"Doğum tarihi, saati, yeri\"",
    "baglam": "ita-raporu.pdf\",\"k\":\"Ay Düğümleri, Satürn, Chiron ve 12. ev ile ruh görevin; karmik eşiklerin yaşlarıyla birlikte.\"},\"vedik\":{\"s\":\"12+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-vedik-harita-raporu.pdf\",\"k\":\"Lagna, nakşatra, Rasi ve Navamşa, yoga"
   },
   {
-   "id": 217,
+   "id": 229,
    "tur": "js",
    "tr": "\"ornek-vedik-harita-raporu.pdf\"",
    "baglam": "i, Satürn, Chiron ve 12. ev ile ruh görevin; karmik eşiklerin yaşlarıyla birlikte.\"},\"vedik\":{\"s\":\"12+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-vedik-harita-raporu.pdf\",\"k\":\"Lagna, nakşatra, Rasi ve Navamşa, yogalar, Mangal doşa, Sade Sati ve gerçe"
   },
   {
-   "id": 218,
+   "id": 230,
    "tur": "js",
    "tr": "\"Lagna, nakşatra, Rasi ve Navamşa, yogalar, Mangal doşa, Sade Sati ve gerçek tarihli daşa dönemleri.\"",
    "baglam": "görevin; karmik eşiklerin yaşlarıyla birlikte.\"},\"vedik\":{\"s\":\"12+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-vedik-harita-raporu.pdf\",\"k\":\"Lagna, nakşatra, Rasi ve Navamşa, yogalar, Mangal doşa, Sade Sati ve gerçek tarihli daşa dönemleri.\"},\"astrokartografi\":{\"s\":\"13+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-astrok"
   },
   {
-   "id": 219,
+   "id": 231,
+   "tur": "js",
+   "tr": "\"astrokartografi\"",
+   "baglam": ":\"ornek-vedik-harita-raporu.pdf\",\"k\":\"Lagna, nakşatra, Rasi ve Navamşa, yogalar, Mangal doşa, Sade Sati ve gerçek tarihli daşa dönemleri.\"},\"astrokartografi\":{\"s\":\"13+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-astrokartografi-raporu.pd"
+  },
+  {
+   "id": 232,
    "tur": "js",
    "tr": "\"Doğum tarihi, saati, yeri\"",
    "baglam": "\"k\":\"Lagna, nakşatra, Rasi ve Navamşa, yogalar, Mangal doşa, Sade Sati ve gerçek tarihli daşa dönemleri.\"},\"astrokartografi\":{\"s\":\"13+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-astrokartografi-raporu.pdf\",\"k\":\"40 gezegen hattı; 81 il ve 170 düny"
   },
   {
-   "id": 220,
+   "id": 233,
+   "tur": "js",
+   "tr": "\"ornek-astrokartografi-raporu.pdf\"",
+   "baglam": "vamşa, yogalar, Mangal doşa, Sade Sati ve gerçek tarihli daşa dönemleri.\"},\"astrokartografi\":{\"s\":\"13+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-astrokartografi-raporu.pdf\",\"k\":\"40 gezegen hattı; 81 il ve 170 dünya şehri tarama; aşk, kariyer, para ve h"
+  },
+  {
+   "id": 234,
    "tur": "js",
    "tr": "\"40 gezegen hattı; 81 il ve 170 dünya şehri tarama; aşk, kariyer, para ve huzur için en iyi şehirler.\"",
    "baglam": "ve gerçek tarihli daşa dönemleri.\"},\"astrokartografi\":{\"s\":\"13+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-astrokartografi-raporu.pdf\",\"k\":\"40 gezegen hattı; 81 il ve 170 dünya şehri tarama; aşk, kariyer, para ve huzur için en iyi şehirler.\"},\"transit\":{\"s\":\"11+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-transit-raporu"
   },
   {
-   "id": 221,
+   "id": 235,
    "tur": "js",
    "tr": "\"Doğum tarihi, saati, yeri\"",
    "baglam": "u.pdf\",\"k\":\"40 gezegen hattı; 81 il ve 170 dünya şehri tarama; aşk, kariyer, para ve huzur için en iyi şehirler.\"},\"transit\":{\"s\":\"11+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-transit-raporu.pdf\",\"k\":\"Önümüzdeki 12 ayı ev geçişleri ve açılarla "
   },
   {
-   "id": 222,
+   "id": 236,
+   "tur": "js",
+   "tr": "\"ornek-transit-raporu.pdf\"",
+   "baglam": " il ve 170 dünya şehri tarama; aşk, kariyer, para ve huzur için en iyi şehirler.\"},\"transit\":{\"s\":\"11+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-transit-raporu.pdf\",\"k\":\"Önümüzdeki 12 ayı ev geçişleri ve açılarla tarih tarih anlatan öngörü rapo"
+  },
+  {
+   "id": 237,
    "tur": "js",
    "tr": "\"Önümüzdeki 12 ayı ev geçişleri ve açılarla tarih tarih anlatan öngörü raporu.\"",
    "baglam": "aşk, kariyer, para ve huzur için en iyi şehirler.\"},\"transit\":{\"s\":\"11+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-transit-raporu.pdf\",\"k\":\"Önümüzdeki 12 ayı ev geçişleri ve açılarla tarih tarih anlatan öngörü raporu.\"},\"solar_return\":{\"s\":\"14+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-solar-ret"
   },
   {
-   "id": 223,
+   "id": 238,
    "tur": "js",
    "tr": "\"Doğum tarihi, saati, yeri\"",
    "baglam": "rnek-transit-raporu.pdf\",\"k\":\"Önümüzdeki 12 ayı ev geçişleri ve açılarla tarih tarih anlatan öngörü raporu.\"},\"solar_return\":{\"s\":\"14+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-solar-return-raporu.pdf\",\"k\":\"Doğum gününden doğum gününe kişisel ye"
   },
   {
-   "id": 224,
+   "id": 239,
+   "tur": "js",
+   "tr": "\"ornek-solar-return-raporu.pdf\"",
+   "baglam": "ümüzdeki 12 ayı ev geçişleri ve açılarla tarih tarih anlatan öngörü raporu.\"},\"solar_return\":{\"s\":\"14+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-solar-return-raporu.pdf\",\"k\":\"Doğum gününden doğum gününe kişisel yeni yılının haritası ve temaları.\"},\""
+  },
+  {
+   "id": 240,
    "tur": "js",
    "tr": "\"Doğum gününden doğum gününe kişisel yeni yılının haritası ve temaları.\"",
    "baglam": "arla tarih tarih anlatan öngörü raporu.\"},\"solar_return\":{\"s\":\"14+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-solar-return-raporu.pdf\",\"k\":\"Doğum gününden doğum gününe kişisel yeni yılının haritası ve temaları.\"},\"lunar_return\":{\"s\":\"12+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-lunar-ret"
   },
   {
-   "id": 225,
+   "id": 241,
    "tur": "js",
    "tr": "\"Doğum tarihi, saati, yeri\"",
    "baglam": "\"ornek-solar-return-raporu.pdf\",\"k\":\"Doğum gününden doğum gününe kişisel yeni yılının haritası ve temaları.\"},\"lunar_return\":{\"s\":\"12+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-lunar-return-raporu.pdf\",\"k\":\"Ay'ın her ay doğum derecene döndüğü an"
   },
   {
-   "id": 226,
+   "id": 242,
+   "tur": "js",
+   "tr": "\"ornek-lunar-return-raporu.pdf\"",
+   "baglam": "\"k\":\"Doğum gününden doğum gününe kişisel yeni yılının haritası ve temaları.\"},\"lunar_return\":{\"s\":\"12+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-lunar-return-raporu.pdf\",\"k\":\"Ay'ın her ay doğum derecene döndüğü an: bu ayın duygusal döngüsü.\"},\"progr"
+  },
+  {
+   "id": 243,
    "tur": "js",
    "tr": "\"Ay'ın her ay doğum derecene döndüğü an: bu ayın duygusal döngüsü.\"",
    "baglam": "isel yeni yılının haritası ve temaları.\"},\"lunar_return\":{\"s\":\"12+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-lunar-return-raporu.pdf\",\"k\":\"Ay'ın her ay doğum derecene döndüğü an: bu ayın duygusal döngüsü.\"},\"progresyon\":{\"s\":\"12+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-progresyon-"
   },
   {
-   "id": 227,
+   "id": 244,
+   "tur": "js",
+   "tr": "\"progresyon\"",
+   "baglam": "g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-lunar-return-raporu.pdf\",\"k\":\"Ay'ın her ay doğum derecene döndüğü an: bu ayın duygusal döngüsü.\"},\"progresyon\":{\"s\":\"12+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-progresyon-raporu.pdf\",\"k"
+  },
+  {
+   "id": 245,
    "tur": "js",
    "tr": "\"Doğum tarihi, saati, yeri\"",
    "baglam": "i\",\"o\":\"ornek-lunar-return-raporu.pdf\",\"k\":\"Ay'ın her ay doğum derecene döndüğü an: bu ayın duygusal döngüsü.\"},\"progresyon\":{\"s\":\"12+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-progresyon-raporu.pdf\",\"k\":\"Hayat döngündeki evren, progres Ay'ın 3 "
   },
   {
-   "id": 228,
+   "id": 246,
+   "tur": "js",
+   "tr": "\"ornek-progresyon-raporu.pdf\"",
+   "baglam": "u.pdf\",\"k\":\"Ay'ın her ay doğum derecene döndüğü an: bu ayın duygusal döngüsü.\"},\"progresyon\":{\"s\":\"12+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-progresyon-raporu.pdf\",\"k\":\"Hayat döngündeki evren, progres Ay'ın 3 yıllık takvimi ve yaklaşan dönüm n"
+  },
+  {
+   "id": 247,
    "tur": "js",
    "tr": "\"Hayat döngündeki evren, progres Ay'ın 3 yıllık takvimi ve yaklaşan dönüm noktaları.\"",
    "baglam": "ecene döndüğü an: bu ayın duygusal döngüsü.\"},\"progresyon\":{\"s\":\"12+\",\"g\":\"Doğum tarihi, saati, yeri\",\"o\":\"ornek-progresyon-raporu.pdf\",\"k\":\"Hayat döngündeki evren, progres Ay'ın 3 yıllık takvimi ve yaklaşan dönüm noktaları.\"},\"secim\":{\"s\":\"9+\",\"g\":\"Doğum bilgisi, amaç, tarih aralığı\",\"o\":\"ornek-secim-as"
   },
   {
-   "id": 229,
+   "id": 248,
    "tur": "js",
    "tr": "\"Doğum bilgisi, amaç, tarih aralığı\"",
    "baglam": "nek-progresyon-raporu.pdf\",\"k\":\"Hayat döngündeki evren, progres Ay'ın 3 yıllık takvimi ve yaklaşan dönüm noktaları.\"},\"secim\":{\"s\":\"9+\",\"g\":\"Doğum bilgisi, amaç, tarih aralığı\",\"o\":\"ornek-secim-astrolojisi-raporu.pdf\",\"k\":\"Nikâh, açılış, sözleşme, taşınma "
   },
   {
-   "id": 230,
+   "id": 249,
+   "tur": "js",
+   "tr": "\"ornek-secim-astrolojisi-raporu.pdf\"",
+   "baglam": "gündeki evren, progres Ay'ın 3 yıllık takvimi ve yaklaşan dönüm noktaları.\"},\"secim\":{\"s\":\"9+\",\"g\":\"Doğum bilgisi, amaç, tarih aralığı\",\"o\":\"ornek-secim-astrolojisi-raporu.pdf\",\"k\":\"Nikâh, açılış, sözleşme, taşınma için aralıktaki her günü 10 dakikalık adı"
+  },
+  {
+   "id": 250,
    "tur": "js",
    "tr": "\"Nikâh, açılış, sözleşme, taşınma için aralıktaki her günü 10 dakikalık adımlarla tarayıp en uygun pencereyi verir.\"",
    "baglam": "vimi ve yaklaşan dönüm noktaları.\"},\"secim\":{\"s\":\"9+\",\"g\":\"Doğum bilgisi, amaç, tarih aralığı\",\"o\":\"ornek-secim-astrolojisi-raporu.pdf\",\"k\":\"Nikâh, açılış, sözleşme, taşınma için aralıktaki her günü 10 dakikalık adımlarla tarayıp en uygun pencereyi verir.\"},\"sinastri\":{\"s\":\"18+\",\"g\":\"İki kişinin doğum bilgileri\",\"o\":\"ornek-sinastri-ra"
   },
   {
-   "id": 231,
+   "id": 251,
+   "tur": "js",
+   "tr": "\"sinastri\"",
+   "baglam": "ojisi-raporu.pdf\",\"k\":\"Nikâh, açılış, sözleşme, taşınma için aralıktaki her günü 10 dakikalık adımlarla tarayıp en uygun pencereyi verir.\"},\"sinastri\":{\"s\":\"18+\",\"g\":\"İki kişinin doğum bilgileri\",\"o\":\"ornek-sinastri-raporu.pdf\",\"k"
+  },
+  {
+   "id": 252,
    "tur": "js",
    "tr": "\"İki kişinin doğum bilgileri\"",
    "baglam": "âh, açılış, sözleşme, taşınma için aralıktaki her günü 10 dakikalık adımlarla tarayıp en uygun pencereyi verir.\"},\"sinastri\":{\"s\":\"18+\",\"g\":\"İki kişinin doğum bilgileri\",\"o\":\"ornek-sinastri-raporu.pdf\",\"k\":\"İki haritanın karşılaştırması: duygusal, f"
   },
   {
-   "id": 232,
+   "id": 253,
+   "tur": "js",
+   "tr": "\"ornek-sinastri-raporu.pdf\"",
+   "baglam": " aralıktaki her günü 10 dakikalık adımlarla tarayıp en uygun pencereyi verir.\"},\"sinastri\":{\"s\":\"18+\",\"g\":\"İki kişinin doğum bilgileri\",\"o\":\"ornek-sinastri-raporu.pdf\",\"k\":\"İki haritanın karşılaştırması: duygusal, fiziksel, zihinsel uyum ve 12 ayl"
+  },
+  {
+   "id": 254,
    "tur": "js",
    "tr": "\"İki haritanın karşılaştırması: duygusal, fiziksel, zihinsel uyum ve 12 aylık tarihli ilişki öngörüleri.\"",
    "baglam": "k adımlarla tarayıp en uygun pencereyi verir.\"},\"sinastri\":{\"s\":\"18+\",\"g\":\"İki kişinin doğum bilgileri\",\"o\":\"ornek-sinastri-raporu.pdf\",\"k\":\"İki haritanın karşılaştırması: duygusal, fiziksel, zihinsel uyum ve 12 aylık tarihli ilişki öngörüleri.\"},\"iliski_haritasi\":{\"s\":\"14+\",\"g\":\"İki kişinin doğum bilgileri\",\"o\":\"ornek-ilis"
   },
   {
-   "id": 233,
+   "id": 255,
    "tur": "js",
    "tr": "\"İki kişinin doğum bilgileri\"",
    "baglam": "\"İki haritanın karşılaştırması: duygusal, fiziksel, zihinsel uyum ve 12 aylık tarihli ilişki öngörüleri.\"},\"iliski_haritasi\":{\"s\":\"14+\",\"g\":\"İki kişinin doğum bilgileri\",\"o\":\"ornek-iliski-haritasi-raporu.pdf\",\"k\":\"İlişkinin kendi haritası: özü, en g"
   },
   {
-   "id": 234,
+   "id": 256,
+   "tur": "js",
+   "tr": "\"ornek-iliski-haritasi-raporu.pdf\"",
+   "baglam": "ygusal, fiziksel, zihinsel uyum ve 12 aylık tarihli ilişki öngörüleri.\"},\"iliski_haritasi\":{\"s\":\"14+\",\"g\":\"İki kişinin doğum bilgileri\",\"o\":\"ornek-iliski-haritasi-raporu.pdf\",\"k\":\"İlişkinin kendi haritası: özü, en güçlü yanı, en büyük sınavı ve önümüzdek"
+  },
+  {
+   "id": 257,
    "tur": "js",
    "tr": "\"İlişkinin kendi haritası: özü, en güçlü yanı, en büyük sınavı ve önümüzdeki 15 ay.\"",
    "baglam": "ylık tarihli ilişki öngörüleri.\"},\"iliski_haritasi\":{\"s\":\"14+\",\"g\":\"İki kişinin doğum bilgileri\",\"o\":\"ornek-iliski-haritasi-raporu.pdf\",\"k\":\"İlişkinin kendi haritası: özü, en güçlü yanı, en büyük sınavı ve önümüzdeki 15 ay.\"},\"matrix\":{\"s\":\"24+\",\"g\":\"Yalnızca doğum tarihi\",\"o\":\"ornek-kader-matrisi-rapor"
   },
   {
-   "id": 235,
+   "id": 258,
    "tur": "js",
    "tr": "\"Yalnızca doğum tarihi\"",
    "baglam": "iski-haritasi-raporu.pdf\",\"k\":\"İlişkinin kendi haritası: özü, en güçlü yanı, en büyük sınavı ve önümüzdeki 15 ay.\"},\"matrix\":{\"s\":\"24+\",\"g\":\"Yalnızca doğum tarihi\",\"o\":\"ornek-kader-matrisi-raporu.pdf\",\"k\":\"22 Büyük Arkana oktagramı: karmik kuy"
   },
   {
-   "id": 236,
+   "id": 259,
+   "tur": "js",
+   "tr": "\"ornek-kader-matrisi-raporu.pdf\"",
+   "baglam": "\":\"İlişkinin kendi haritası: özü, en güçlü yanı, en büyük sınavı ve önümüzdeki 15 ay.\"},\"matrix\":{\"s\":\"24+\",\"g\":\"Yalnızca doğum tarihi\",\"o\":\"ornek-kader-matrisi-raporu.pdf\",\"k\":\"22 Büyük Arkana oktagramı: karmik kuyruk, aşk-para-yetenek hatları, çakral"
+  },
+  {
+   "id": 260,
    "tur": "js",
    "tr": "\"22 Büyük Arkana oktagramı: karmik kuyruk, aşk-para-yetenek hatları, çakralar, blokajlar ve yaş dönemleri.\"",
    "baglam": "güçlü yanı, en büyük sınavı ve önümüzdeki 15 ay.\"},\"matrix\":{\"s\":\"24+\",\"g\":\"Yalnızca doğum tarihi\",\"o\":\"ornek-kader-matrisi-raporu.pdf\",\"k\":\"22 Büyük Arkana oktagramı: karmik kuyruk, aşk-para-yetenek hatları, çakralar, blokajlar ve yaş dönemleri.\"},\"matrix_uyum\":{\"s\":\"30+\",\"g\":\"İki kişinin doğum tarihi\",\"o\":\"ornek-kader-matri"
   },
   {
-   "id": 237,
+   "id": 261,
    "tur": "js",
    "tr": "\"İki kişinin doğum tarihi\"",
    "baglam": "\":\"22 Büyük Arkana oktagramı: karmik kuyruk, aşk-para-yetenek hatları, çakralar, blokajlar ve yaş dönemleri.\"},\"matrix_uyum\":{\"s\":\"30+\",\"g\":\"İki kişinin doğum tarihi\",\"o\":\"ornek-kader-matrisi-uyum-raporu.pdf\",\"k\":\"İki oktagramın birleşimi: ortak "
   },
   {
-   "id": 238,
+   "id": 262,
+   "tur": "js",
+   "tr": "\"ornek-kader-matrisi-uyum-raporu.pdf\"",
+   "baglam": "armik kuyruk, aşk-para-yetenek hatları, çakralar, blokajlar ve yaş dönemleri.\"},\"matrix_uyum\":{\"s\":\"30+\",\"g\":\"İki kişinin doğum tarihi\",\"o\":\"ornek-kader-matrisi-uyum-raporu.pdf\",\"k\":\"İki oktagramın birleşimi: ortak enerjiler, ilişki-para-karmik bağ blokajla"
+  },
+  {
+   "id": 263,
    "tur": "js",
    "tr": "\"İki oktagramın birleşimi: ortak enerjiler, ilişki-para-karmik bağ blokajları ve kriz-çözüm rehberi.\"",
    "baglam": "kralar, blokajlar ve yaş dönemleri.\"},\"matrix_uyum\":{\"s\":\"30+\",\"g\":\"İki kişinin doğum tarihi\",\"o\":\"ornek-kader-matrisi-uyum-raporu.pdf\",\"k\":\"İki oktagramın birleşimi: ortak enerjiler, ilişki-para-karmik bağ blokajları ve kriz-çözüm rehberi.\"},\"numeroloji\":{\"s\":\"13+\",\"g\":\"Doğumdaki tam ad + doğum tarihi\",\"o\":\"ornek-numer"
   },
   {
-   "id": 239,
+   "id": 264,
+   "tur": "js",
+   "tr": "\"numeroloji\"",
+   "baglam": "k-kader-matrisi-uyum-raporu.pdf\",\"k\":\"İki oktagramın birleşimi: ortak enerjiler, ilişki-para-karmik bağ blokajları ve kriz-çözüm rehberi.\"},\"numeroloji\":{\"s\":\"13+\",\"g\":\"Doğumdaki tam ad + doğum tarihi\",\"o\":\"ornek-numeroloji-raporu.p"
+  },
+  {
+   "id": 265,
    "tur": "js",
    "tr": "\"Doğumdaki tam ad + doğum tarihi\"",
    "baglam": "pdf\",\"k\":\"İki oktagramın birleşimi: ortak enerjiler, ilişki-para-karmik bağ blokajları ve kriz-çözüm rehberi.\"},\"numeroloji\":{\"s\":\"13+\",\"g\":\"Doğumdaki tam ad + doğum tarihi\",\"o\":\"ornek-numeroloji-raporu.pdf\",\"k\":\"Yaşam Yolu, İfade, Ruh Güdüsü, karmik bo"
   },
   {
-   "id": 240,
+   "id": 266,
+   "tur": "js",
+   "tr": "\"ornek-numeroloji-raporu.pdf\"",
+   "baglam": "tak enerjiler, ilişki-para-karmik bağ blokajları ve kriz-çözüm rehberi.\"},\"numeroloji\":{\"s\":\"13+\",\"g\":\"Doğumdaki tam ad + doğum tarihi\",\"o\":\"ornek-numeroloji-raporu.pdf\",\"k\":\"Yaşam Yolu, İfade, Ruh Güdüsü, karmik borçlar, 4 zirve ve bu yılın kişisel"
+  },
+  {
+   "id": 267,
    "tur": "js",
    "tr": "\"Yaşam Yolu, İfade, Ruh Güdüsü, karmik borçlar, 4 zirve ve bu yılın kişisel sayıları (Pisagor).\"",
    "baglam": "bağ blokajları ve kriz-çözüm rehberi.\"},\"numeroloji\":{\"s\":\"13+\",\"g\":\"Doğumdaki tam ad + doğum tarihi\",\"o\":\"ornek-numeroloji-raporu.pdf\",\"k\":\"Yaşam Yolu, İfade, Ruh Güdüsü, karmik borçlar, 4 zirve ve bu yılın kişisel sayıları (Pisagor).\"},\"horary\":{\"s\":\"3–4\",\"g\":\"Yalnızca net bir soru\",\"o\":\"ornek-soru-astrolojisi-ra"
   },
   {
-   "id": 241,
+   "id": 268,
    "tur": "js",
    "tr": "\"Yalnızca net bir soru\"",
    "baglam": "i-raporu.pdf\",\"k\":\"Yaşam Yolu, İfade, Ruh Güdüsü, karmik borçlar, 4 zirve ve bu yılın kişisel sayıları (Pisagor).\"},\"horary\":{\"s\":\"3–4\",\"g\":\"Yalnızca net bir soru\",\"o\":\"ornek-soru-astrolojisi-raporu.pdf\",\"k\":\"Aklındaki tek somut soruya, sorunu"
   },
   {
-   "id": 242,
+   "id": 269,
+   "tur": "js",
+   "tr": "\"ornek-soru-astrolojisi-raporu.pdf\"",
+   "baglam": "u, İfade, Ruh Güdüsü, karmik borçlar, 4 zirve ve bu yılın kişisel sayıları (Pisagor).\"},\"horary\":{\"s\":\"3–4\",\"g\":\"Yalnızca net bir soru\",\"o\":\"ornek-soru-astrolojisi-raporu.pdf\",\"k\":\"Aklındaki tek somut soruya, sorunun sorulduğu anın gökyüzünden en başta ne"
+  },
+  {
+   "id": 270,
    "tur": "js",
    "tr": "\"Aklındaki tek somut soruya, sorunun sorulduğu anın gökyüzünden en başta net bir cevapla başlayan okuma.\"",
    "baglam": "zirve ve bu yılın kişisel sayıları (Pisagor).\"},\"horary\":{\"s\":\"3–4\",\"g\":\"Yalnızca net bir soru\",\"o\":\"ornek-soru-astrolojisi-raporu.pdf\",\"k\":\"Aklındaki tek somut soruya, sorunun sorulduğu anın gökyüzünden en başta net bir cevapla başlayan okuma.\"},\"pusula_butun\":{\"g\":\"Doğum tarihi, saati, yeri + durumunu anlatan kısa sorular"
   },
   {
-   "id": 243,
+   "id": 271,
    "tur": "js",
    "tr": "\"Doğum tarihi, saati, yeri + durumunu anlatan kısa sorular\"",
    "baglam": "oru.pdf\",\"k\":\"Aklındaki tek somut soruya, sorunun sorulduğu anın gökyüzünden en başta net bir cevapla başlayan okuma.\"},\"pusula_butun\":{\"g\":\"Doğum tarihi, saati, yeri + durumunu anlatan kısa sorular\",\"k\":\"Hayatının beş alanı tek seferde: iş, aşk, para, yetenek ve yaşam düzeni. H"
   },
   {
-   "id": 244,
+   "id": 272,
    "tur": "js",
    "tr": "\"Hayatının beş alanı tek seferde: iş, aşk, para, yetenek ve yaşam düzeni. Hepsi aynı haritadan, birbirine bağlanarak çıkar; her önerinin güncel fiyatlarla planı, birleşik 12 aylık takvimin ve sana özel izleme listen dahil.\"",
    "baglam": " gökyüzünden en başta net bir cevapla başlayan okuma.\"},\"pusula_butun\":{\"g\":\"Doğum tarihi, saati, yeri + durumunu anlatan kısa sorular\",\"k\":\"Hayatının beş alanı tek seferde: iş, aşk, para, yetenek ve yaşam düzeni. Hepsi aynı haritadan, birbirine bağlanarak çıkar; her önerinin güncel fiyatlarla planı, birleşik 12 aylık takvimin ve sana özel izleme listen dahil.\"},\"pusula_is\":{\"g\":\"Doğum tarihi, saati, yeri + durumunu anlatan kısa sorular\",\""
   },
   {
-   "id": 245,
+   "id": 273,
    "tur": "js",
    "tr": "\"Doğum tarihi, saati, yeri + durumunu anlatan kısa sorular\"",
    "baglam": "ine bağlanarak çıkar; her önerinin güncel fiyatlarla planı, birleşik 12 aylık takvimin ve sana özel izleme listen dahil.\"},\"pusula_is\":{\"g\":\"Doğum tarihi, saati, yeri + durumunu anlatan kısa sorular\",\"k\":\"Ne iş yapmalıyım, nereden başlamalıyım? Haritanın bütününden çıkan 2–3 iş "
   },
   {
-   "id": 246,
+   "id": 274,
    "tur": "js",
    "tr": "\"Ne iş yapmalıyım, nereden başlamalıyım? Haritanın bütününden çıkan 2–3 iş yolu; her biri kalem kalem güncel maliyeti, araçları, 7-30-90 gün takvimi ve kazanç hesabıyla.\"",
    "baglam": "eşik 12 aylık takvimin ve sana özel izleme listen dahil.\"},\"pusula_is\":{\"g\":\"Doğum tarihi, saati, yeri + durumunu anlatan kısa sorular\",\"k\":\"Ne iş yapmalıyım, nereden başlamalıyım? Haritanın bütününden çıkan 2–3 iş yolu; her biri kalem kalem güncel maliyeti, araçları, 7-30-90 gün takvimi ve kazanç hesabıyla.\"},\"pusula_ask\":{\"g\":\"Doğum tarihi, saati, yeri + durumunu anlatan kısa sorular\","
   },
   {
-   "id": 247,
+   "id": 275,
    "tur": "js",
    "tr": "\"Doğum tarihi, saati, yeri + durumunu anlatan kısa sorular\"",
    "baglam": " bütününden çıkan 2–3 iş yolu; her biri kalem kalem güncel maliyeti, araçları, 7-30-90 gün takvimi ve kazanç hesabıyla.\"},\"pusula_ask\":{\"g\":\"Doğum tarihi, saati, yeri + durumunu anlatan kısa sorular\",\"k\":\"Neden hep aynı yere varıyorum? Sana uyan ilişki biçimi, tekrar eden düğümü"
   },
   {
-   "id": 248,
+   "id": 276,
    "tur": "js",
    "tr": "\"Neden hep aynı yere varıyorum? Sana uyan ilişki biçimi, tekrar eden düğümün ve çıkış yolu; şehrinde sana uyan tanışma zeminleri, hazır cümleler ve 90 günlük adımlar.\"",
    "baglam": "eti, araçları, 7-30-90 gün takvimi ve kazanç hesabıyla.\"},\"pusula_ask\":{\"g\":\"Doğum tarihi, saati, yeri + durumunu anlatan kısa sorular\",\"k\":\"Neden hep aynı yere varıyorum? Sana uyan ilişki biçimi, tekrar eden düğümün ve çıkış yolu; şehrinde sana uyan tanışma zeminleri, hazır cümleler ve 90 günlük adımlar.\"},\"pusula_para\":{\"g\":\"Doğum tarihi, saati, yeri + durumunu anlatan kısa sorular\""
   },
   {
-   "id": 249,
+   "id": 277,
    "tur": "js",
    "tr": "\"Doğum tarihi, saati, yeri + durumunu anlatan kısa sorular\"",
    "baglam": " biçimi, tekrar eden düğümün ve çıkış yolu; şehrinde sana uyan tanışma zeminleri, hazır cümleler ve 90 günlük adımlar.\"},\"pusula_para\":{\"g\":\"Doğum tarihi, saati, yeri + durumunu anlatan kısa sorular\",\"k\":\"Param neden elimde durmuyor? Para düğümün, sana uyan birikim düzeni ve ger"
   },
   {
-   "id": 250,
+   "id": 278,
    "tur": "js",
    "tr": "\"Param neden elimde durmuyor? Para düğümün, sana uyan birikim düzeni ve gerçekçi bir ek gelir yolu; bugün kurulacak adımlar ve 6 aylık takvimle. Yatırım tavsiyesi değildir.\"",
    "baglam": "anışma zeminleri, hazır cümleler ve 90 günlük adımlar.\"},\"pusula_para\":{\"g\":\"Doğum tarihi, saati, yeri + durumunu anlatan kısa sorular\",\"k\":\"Param neden elimde durmuyor? Para düğümün, sana uyan birikim düzeni ve gerçekçi bir ek gelir yolu; bugün kurulacak adımlar ve 6 aylık takvimle. Yatırım tavsiyesi değildir.\"},\"pusula_beceri\":{\"g\":\"Doğum tarihi, saati, yeri + durumunu anlatan kısa sorula"
   },
   {
-   "id": 251,
+   "id": 279,
    "tur": "js",
    "tr": "\"Doğum tarihi, saati, yeri + durumunu anlatan kısa sorular\"",
    "baglam": "rikim düzeni ve gerçekçi bir ek gelir yolu; bugün kurulacak adımlar ve 6 aylık takvimle. Yatırım tavsiyesi değildir.\"},\"pusula_beceri\":{\"g\":\"Doğum tarihi, saati, yeri + durumunu anlatan kısa sorular\",\"k\":\"Neyi öğrenirsem karşılığını alırım? Sana en çok değecek 2–3 beceri, sana u"
   },
   {
-   "id": 252,
+   "id": 280,
    "tur": "js",
    "tr": "\"Neyi öğrenirsem karşılığını alırım? Sana en çok değecek 2–3 beceri, sana uyan öğrenme biçimi, güncel kaynaklar ve hafta hafta 12 haftalık program.\"",
    "baglam": "lar ve 6 aylık takvimle. Yatırım tavsiyesi değildir.\"},\"pusula_beceri\":{\"g\":\"Doğum tarihi, saati, yeri + durumunu anlatan kısa sorular\",\"k\":\"Neyi öğrenirsem karşılığını alırım? Sana en çok değecek 2–3 beceri, sana uyan öğrenme biçimi, güncel kaynaklar ve hafta hafta 12 haftalık program.\"},\"pusula_yasam\":{\"g\":\"Doğum tarihi, saati, yeri + durumunu anlatan kısa sorular"
   },
   {
-   "id": 253,
+   "id": 281,
    "tur": "js",
    "tr": "\"Doğum tarihi, saati, yeri + durumunu anlatan kısa sorular\"",
    "baglam": "lırım? Sana en çok değecek 2–3 beceri, sana uyan öğrenme biçimi, güncel kaynaklar ve hafta hafta 12 haftalık program.\"},\"pusula_yasam\":{\"g\":\"Doğum tarihi, saati, yeri + durumunu anlatan kısa sorular\",\"k\":\"Nasıl bir düzen bana iyi gelir? Sana uyan günlük ritim, yaşaman gereken or"
   },
   {
-   "id": 254,
+   "id": 282,
    "tur": "js",
    "tr": "\"Nasıl bir düzen bana iyi gelir? Sana uyan günlük ritim, yaşaman gereken ortam ve enerjini tüketen alışkanlık; 30 günlük yeni düzen planıyla.\"",
    "baglam": " güncel kaynaklar ve hafta hafta 12 haftalık program.\"},\"pusula_yasam\":{\"g\":\"Doğum tarihi, saati, yeri + durumunu anlatan kısa sorular\",\"k\":\"Nasıl bir düzen bana iyi gelir? Sana uyan günlük ritim, yaşaman gereken ortam ve enerjini tüketen alışkanlık; 30 günlük yeni düzen planıyla.\"}};"
   },
   {
-   "id": 255,
+   "id": 283,
    "tur": "js",
    "tr": "\"Başlangıç için önerilen\"",
    "baglam": "var ONERI={natal:\"Başlangıç için önerilen\",pusula_butun:\"En kapsamlısı\"};"
   },
   {
-   "id": 256,
+   "id": 284,
    "tur": "js",
    "tr": "\"En kapsamlısı\"",
    "baglam": "var ONERI={natal:\"Başlangıç için önerilen\",pusula_butun:\"En kapsamlısı\"};"
   },
   {
-   "id": 257,
+   "id": 285,
    "tur": "js",
    "tr": "\"tanıtım fiyatı · sonra \"",
    "baglam": "  var fy=tl(r.liste&&!td?r.liste:r.price),alt=td?\"tanıtım fiyatı · sonra \"+tl(r.liste)+\" TL\":\"tek seferlik · e-postana gelir\";"
   },
   {
-   "id": 258,
+   "id": 286,
+   "tur": "js",
+   "tr": "\" TL\"",
+   "baglam": "  var fy=tl(r.liste&&!td?r.liste:r.price),alt=td?\"tanıtım fiyatı · sonra \"+tl(r.liste)+\" TL\":\"tek seferlik · e-postana gelir\";"
+  },
+  {
+   "id": 287,
    "tur": "js",
    "tr": "\"tek seferlik · e-postana gelir\"",
    "baglam": "  var fy=tl(r.liste&&!td?r.liste:r.price),alt=td?\"tanıtım fiyatı · sonra \"+tl(r.liste)+\" TL\":\"tek seferlik · e-postana gelir\";"
   },
   {
-   "id": 259,
-   "tur": "js",
-   "tr": "'<article class=\"rk\">'",
-   "baglam": "  return '<article class=\"rk\">'+(ONERI[r.id]?'<span class=\"rk-o\">'+ONERI[r.id]+\"</span>\":\"\")+\"<h3>\"+esc(r.title"
-  },
-  {
-   "id": 260,
-   "tur": "js",
-   "tr": "'<span class=\"rk-o\">'",
-   "baglam": "  return '<article class=\"rk\">'+(ONERI[r.id]?'<span class=\"rk-o\">'+ONERI[r.id]+\"</span>\":\"\")+\"<h3>\"+esc(r.title)+\"</h3>\"+(e.s?'<div class=\"rk-s\">'"
-  },
-  {
-   "id": 261,
-   "tur": "js",
-   "tr": "'<div class=\"rk-s\">'",
-   "baglam": "  return '<article class=\"rk\">'+(ONERI[r.id]?'<span class=\"rk-o\">'+ONERI[r.id]+\"</span>\":\"\")+\"<h3>\"+esc(r.title)+\"</h3>\"+(e.s?'<div class=\"rk-s\">'+e.s+\" sayfa · PDF</div>\":'<div class=\"rk-s\">Kişiye özel plan · PDF</div>')+\"<p>"
-  },
-  {
-   "id": 262,
+   "id": 288,
    "tur": "js",
    "tr": "\" sayfa · PDF</div>\"",
    "baglam": "article class=\"rk\">'+(ONERI[r.id]?'<span class=\"rk-o\">'+ONERI[r.id]+\"</span>\":\"\")+\"<h3>\"+esc(r.title)+\"</h3>\"+(e.s?'<div class=\"rk-s\">'+e.s+\" sayfa · PDF</div>\":'<div class=\"rk-s\">Kişiye özel plan · PDF</div>')+\"<p>\"+(e.k||esc(r.short))+\"</"
   },
   {
-   "id": 263,
+   "id": 289,
    "tur": "js",
    "tr": "'<div class=\"rk-s\">Kişiye özel plan · PDF</div>'",
    "baglam": "(ONERI[r.id]?'<span class=\"rk-o\">'+ONERI[r.id]+\"</span>\":\"\")+\"<h3>\"+esc(r.title)+\"</h3>\"+(e.s?'<div class=\"rk-s\">'+e.s+\" sayfa · PDF</div>\":'<div class=\"rk-s\">Kişiye özel plan · PDF</div>')+\"<p>\"+(e.k||esc(r.short))+\"</p><ul>\"+(g?\"<li>Gerekenler: \"+g+\"</li>\":\"\")+(e.o?"
   },
   {
-   "id": 264,
+   "id": 290,
    "tur": "js",
-   "tr": "'<li><a href=\"'",
-   "baglam": " PDF</div>\":'<div class=\"rk-s\">Kişiye özel plan · PDF</div>')+\"<p>\"+(e.k||esc(r.short))+\"</p><ul>\"+(g?\"<li>Gerekenler: \"+g+\"</li>\":\"\")+(e.o?'<li><a href=\"'+e.o+'\" target=\"_blank\" rel=\"noopener\">Ücretsiz 3 sayfalık örneği gör<span style"
+   "tr": "\"<li>Gerekenler: \"",
+   "baglam": "e.s?'<div class=\"rk-s\">'+e.s+\" sayfa · PDF</div>\":'<div class=\"rk-s\">Kişiye özel plan · PDF</div>')+\"<p>\"+(e.k||esc(r.short))+\"</p><ul>\"+(g?\"<li>Gerekenler: \"+g+\"</li>\":\"\")+(e.o?'<li><a href=\"'+e.o+'\" target=\"_blank\" rel=\"noopener\">Ücrets"
   },
   {
-   "id": 265,
+   "id": 291,
    "tur": "js",
    "tr": "'\" target=\"_blank\" rel=\"noopener\">Ücretsiz 3 sayfalık örneği gör<span style=\"position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)\"> ('",
    "baglam": "ass=\"rk-s\">Kişiye özel plan · PDF</div>')+\"<p>\"+(e.k||esc(r.short))+\"</p><ul>\"+(g?\"<li>Gerekenler: \"+g+\"</li>\":\"\")+(e.o?'<li><a href=\"'+e.o+'\" target=\"_blank\" rel=\"noopener\">Ücretsiz 3 sayfalık örneği gör<span style=\"position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)\"> ('+esc(r.title)+\")</span></a></li>\":\"\")+'</ul><div class=\"rk-f\"><div><b>'+fy+\" TL<"
   },
   {
-   "id": 266,
+   "id": 292,
    "tur": "js",
-   "tr": "'</ul><div class=\"rk-f\"><div><b>'",
-   "baglam": " örneği gör<span style=\"position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)\"> ('+esc(r.title)+\")</span></a></li>\":\"\")+'</ul><div class=\"rk-f\"><div><b>'+fy+\" TL</b><span>\"+alt+'</span></div><a class=\"rk-b\" href=\"'+href+'\" aria-label"
+   "tr": "\" TL</b><span>\"",
+   "baglam": "lute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)\"> ('+esc(r.title)+\")</span></a></li>\":\"\")+'</ul><div class=\"rk-f\"><div><b>'+fy+\" TL</b><span>\"+alt+'</span></div><a class=\"rk-b\" href=\"'+href+'\" aria-label=\"İncele: '+esc(r.t"
   },
   {
-   "id": 267,
-   "tur": "js",
-   "tr": "'</span></div><a class=\"rk-b\" href=\"'",
-   "baglam": "t:1px;overflow:hidden;clip:rect(0 0 0 0)\"> ('+esc(r.title)+\")</span></a></li>\":\"\")+'</ul><div class=\"rk-f\"><div><b>'+fy+\" TL</b><span>\"+alt+'</span></div><a class=\"rk-b\" href=\"'+href+'\" aria-label=\"İncele: '+esc(r.title)+'\">İncele <svg aria-hidden=\"true\"><u"
-  },
-  {
-   "id": 268,
+   "id": 293,
    "tur": "js",
    "tr": "'\" aria-label=\"İncele: '",
    "baglam": "('+esc(r.title)+\")</span></a></li>\":\"\")+'</ul><div class=\"rk-f\"><div><b>'+fy+\" TL</b><span>\"+alt+'</span></div><a class=\"rk-b\" href=\"'+href+'\" aria-label=\"İncele: '+esc(r.title)+'\">İncele <svg aria-hidden=\"true\"><use href=\"#ok\"/></svg></a></div"
   },
   {
-   "id": 269,
+   "id": 294,
    "tur": "js",
    "tr": "'\">İncele <svg aria-hidden=\"true\"><use href=\"#ok\"/></svg></a></div></article>'",
    "baglam": ")+'</ul><div class=\"rk-f\"><div><b>'+fy+\" TL</b><span>\"+alt+'</span></div><a class=\"rk-b\" href=\"'+href+'\" aria-label=\"İncele: '+esc(r.title)+'\">İncele <svg aria-hidden=\"true\"><use href=\"#ok\"/></svg></a></div></article>'"
   },
   {
-   "id": 270,
-   "tur": "js",
-   "tr": "\"#rpTabs .tab\"",
-   "baglam": "  $$(\"#rpTabs .tab\").forEach(function(t,i){var s=i===k;t.setAttribute(\"aria-selected\",s?\"true\":\"fal"
-  },
-  {
-   "id": 271,
-   "tur": "js",
-   "tr": "\"(min-width:960px) 40vw, 100vw\"",
-   "baglam": "  if(!img){img=new Image();img.alt=\"\";img.decoding=\"async\";img.setAttribute(\"data-g\",K.g);img.width=1200;img.height=805;img.sizes=\"(min-width:960px) 40vw, 100vw\";img.srcset=\"ay-kat-\"+K.g+\"-720.webp 720w, ay-kat-\"+K.g+\"-1200.webp 1200w\";img.s"
-  },
-  {
-   "id": 272,
+   "id": 295,
    "tur": "js",
    "tr": "\"ay-kat-\"",
    "baglam": "t=\"\";img.decoding=\"async\";img.setAttribute(\"data-g\",K.g);img.width=1200;img.height=805;img.sizes=\"(min-width:960px) 40vw, 100vw\";img.srcset=\"ay-kat-\"+K.g+\"-720.webp 720w, ay-kat-\"+K.g+\"-1200.webp 1200w\";img.src=\"ay-kat-\"+K.g+\"-72"
   },
   {
-   "id": 273,
+   "id": 296,
    "tur": "js",
    "tr": "\"-720.webp 720w, ay-kat-\"",
    "baglam": "ing=\"async\";img.setAttribute(\"data-g\",K.g);img.width=1200;img.height=805;img.sizes=\"(min-width:960px) 40vw, 100vw\";img.srcset=\"ay-kat-\"+K.g+\"-720.webp 720w, ay-kat-\"+K.g+\"-1200.webp 1200w\";img.src=\"ay-kat-\"+K.g+\"-720.webp\";kat.insertBefore(img,k"
   },
   {
-   "id": 274,
-   "tur": "js",
-   "tr": "\"-1200.webp 1200w\"",
-   "baglam": "data-g\",K.g);img.width=1200;img.height=805;img.sizes=\"(min-width:960px) 40vw, 100vw\";img.srcset=\"ay-kat-\"+K.g+\"-720.webp 720w, ay-kat-\"+K.g+\"-1200.webp 1200w\";img.src=\"ay-kat-\"+K.g+\"-720.webp\";kat.insertBefore(img,kat.firstChild)}"
-  },
-  {
-   "id": 275,
+   "id": 297,
    "tur": "js",
    "tr": "\"ay-kat-\"",
    "baglam": ";img.height=805;img.sizes=\"(min-width:960px) 40vw, 100vw\";img.srcset=\"ay-kat-\"+K.g+\"-720.webp 720w, ay-kat-\"+K.g+\"-1200.webp 1200w\";img.src=\"ay-kat-\"+K.g+\"-720.webp\";kat.insertBefore(img,kat.firstChild)}"
   },
   {
-   "id": 276,
-   "tur": "js",
-   "tr": "\"#rpTabs .tab\"",
-   "baglam": "  var tabs=$$(\"#rpTabs .tab\");"
-  },
-  {
-   "id": 277,
-   "tur": "js",
-   "tr": "\"900px 0px\"",
-   "baglam": "  onNear($(\"#cards\"),function(){katGoster(rpAktif)},\"900px 0px\");"
-  },
-  {
-   "id": 278,
+   "id": 298,
    "tur": "js",
    "tr": "\"Koç\"",
    "baglam": "var BURC=[\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\""
   },
   {
-   "id": 279,
+   "id": 299,
    "tur": "js",
    "tr": "\"Boğa\"",
    "baglam": "var BURC=[\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık"
   },
   {
-   "id": 280,
+   "id": 300,
    "tur": "js",
    "tr": "\"İkizler\"",
    "baglam": "var BURC=[\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
   },
   {
-   "id": 281,
+   "id": 301,
    "tur": "js",
    "tr": "\"Yengeç\"",
    "baglam": "var BURC=[\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
   },
   {
-   "id": 282,
+   "id": 302,
    "tur": "js",
    "tr": "\"Aslan\"",
    "baglam": "var BURC=[\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
   },
   {
-   "id": 283,
+   "id": 303,
    "tur": "js",
    "tr": "\"Başak\"",
    "baglam": "var BURC=[\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
   },
   {
-   "id": 284,
+   "id": 304,
    "tur": "js",
    "tr": "\"Terazi\"",
    "baglam": "var BURC=[\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
   },
   {
-   "id": 285,
+   "id": 305,
    "tur": "js",
    "tr": "\"Akrep\"",
    "baglam": "var BURC=[\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
   },
   {
-   "id": 286,
+   "id": 306,
    "tur": "js",
    "tr": "\"Yay\"",
    "baglam": "var BURC=[\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
   },
   {
-   "id": 287,
+   "id": 307,
    "tur": "js",
    "tr": "\"Oğlak\"",
    "baglam": "var BURC=[\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
   },
   {
-   "id": 288,
+   "id": 308,
    "tur": "js",
    "tr": "\"Kova\"",
    "baglam": "var BURC=[\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
   },
   {
-   "id": 289,
+   "id": 309,
    "tur": "js",
    "tr": "\"Balık\"",
    "baglam": "var BURC=[\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
   },
   {
-   "id": 290,
+   "id": 310,
+   "tur": "js",
+   "tr": "\"ikizler\"",
+   "baglam": "var SLUG=[\"koc\",\"boga\",\"ikizler\",\"yengec\",\"aslan\",\"basak\",\"terazi\",\"akrep\",\"yay\",\"oglak\",\"kova\",\"balik\"];"
+  },
+  {
+   "id": 311,
    "tur": "js",
    "tr": "\"Güneş\"",
    "baglam": "var GZ={\"Güneş\":\"gunes\",\"Ay\":\"ay\",\"Merkür\":\"merkur\",\"Venüs\":\"venus\",\"Mars\":\"mars\",\"Jüpiter\":\"ju"
   },
   {
-   "id": 291,
+   "id": 312,
    "tur": "js",
    "tr": "\"Ay\"",
    "baglam": "var GZ={\"Güneş\":\"gunes\",\"Ay\":\"ay\",\"Merkür\":\"merkur\",\"Venüs\":\"venus\",\"Mars\":\"mars\",\"Jüpiter\":\"jupiter\",\"Satür"
   },
   {
-   "id": 292,
-   "tur": "js",
-   "tr": "\"ay\"",
-   "baglam": "var GZ={\"Güneş\":\"gunes\",\"Ay\":\"ay\",\"Merkür\":\"merkur\",\"Venüs\":\"venus\",\"Mars\":\"mars\",\"Jüpiter\":\"jupiter\",\"Satürn\":\"s"
-  },
-  {
-   "id": 293,
+   "id": 313,
    "tur": "js",
    "tr": "\"Merkür\"",
    "baglam": "var GZ={\"Güneş\":\"gunes\",\"Ay\":\"ay\",\"Merkür\":\"merkur\",\"Venüs\":\"venus\",\"Mars\":\"mars\",\"Jüpiter\":\"jupiter\",\"Satürn\":\"saturn\",\"U"
   },
   {
-   "id": 294,
+   "id": 314,
    "tur": "js",
    "tr": "\"Venüs\"",
    "baglam": "var GZ={\"Güneş\":\"gunes\",\"Ay\":\"ay\",\"Merkür\":\"merkur\",\"Venüs\":\"venus\",\"Mars\":\"mars\",\"Jüpiter\":\"jupiter\",\"Satürn\":\"saturn\",\"Uranüs\":\"uranus\",\""
   },
   {
-   "id": 295,
+   "id": 315,
    "tur": "js",
    "tr": "\"Mars\"",
    "baglam": "var GZ={\"Güneş\":\"gunes\",\"Ay\":\"ay\",\"Merkür\":\"merkur\",\"Venüs\":\"venus\",\"Mars\":\"mars\",\"Jüpiter\":\"jupiter\",\"Satürn\":\"saturn\",\"Uranüs\":\"uranus\",\"Neptün\":\"neptun"
   },
   {
-   "id": 296,
+   "id": 316,
    "tur": "js",
    "tr": "\"Jüpiter\"",
    "baglam": "var GZ={\"Güneş\":\"gunes\",\"Ay\":\"ay\",\"Merkür\":\"merkur\",\"Venüs\":\"venus\",\"Mars\":\"mars\",\"Jüpiter\":\"jupiter\",\"Satürn\":\"saturn\",\"Uranüs\":\"uranus\",\"Neptün\":\"neptun\",\"Plüton\":\"pluto"
   },
   {
-   "id": 297,
+   "id": 317,
    "tur": "js",
    "tr": "\"Satürn\"",
    "baglam": "var GZ={\"Güneş\":\"gunes\",\"Ay\":\"ay\",\"Merkür\":\"merkur\",\"Venüs\":\"venus\",\"Mars\":\"mars\",\"Jüpiter\":\"jupiter\",\"Satürn\":\"saturn\",\"Uranüs\":\"uranus\",\"Neptün\":\"neptun\",\"Plüton\":\"pluton\"};"
   },
   {
-   "id": 298,
+   "id": 318,
    "tur": "js",
    "tr": "\"Uranüs\"",
    "baglam": "var GZ={\"Güneş\":\"gunes\",\"Ay\":\"ay\",\"Merkür\":\"merkur\",\"Venüs\":\"venus\",\"Mars\":\"mars\",\"Jüpiter\":\"jupiter\",\"Satürn\":\"saturn\",\"Uranüs\":\"uranus\",\"Neptün\":\"neptun\",\"Plüton\":\"pluton\"};"
   },
   {
-   "id": 299,
+   "id": 319,
    "tur": "js",
    "tr": "\"Neptün\"",
    "baglam": "var GZ={\"Güneş\":\"gunes\",\"Ay\":\"ay\",\"Merkür\":\"merkur\",\"Venüs\":\"venus\",\"Mars\":\"mars\",\"Jüpiter\":\"jupiter\",\"Satürn\":\"saturn\",\"Uranüs\":\"uranus\",\"Neptün\":\"neptun\",\"Plüton\":\"pluton\"};"
   },
   {
-   "id": 300,
+   "id": 320,
    "tur": "js",
    "tr": "\"Plüton\"",
    "baglam": "\"gunes\",\"Ay\":\"ay\",\"Merkür\":\"merkur\",\"Venüs\":\"venus\",\"Mars\":\"mars\",\"Jüpiter\":\"jupiter\",\"Satürn\":\"saturn\",\"Uranüs\":\"uranus\",\"Neptün\":\"neptun\",\"Plüton\":\"pluton\"};"
   },
   {
-   "id": 301,
+   "id": 321,
    "tur": "js",
    "tr": "\"Ocak\"",
    "baglam": "var AYLAR=[\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kas"
   },
   {
-   "id": 302,
+   "id": 322,
    "tur": "js",
    "tr": "\"Şubat\"",
    "baglam": "var AYLAR=[\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Ara"
   },
   {
-   "id": 303,
+   "id": 323,
    "tur": "js",
    "tr": "\"Mart\"",
    "baglam": "var AYLAR=[\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
   },
   {
-   "id": 304,
+   "id": 324,
    "tur": "js",
    "tr": "\"Nisan\"",
    "baglam": "var AYLAR=[\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
   },
   {
-   "id": 305,
+   "id": 325,
    "tur": "js",
    "tr": "\"Mayıs\"",
    "baglam": "var AYLAR=[\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
   },
   {
-   "id": 306,
+   "id": 326,
    "tur": "js",
    "tr": "\"Haziran\"",
    "baglam": "var AYLAR=[\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
   },
   {
-   "id": 307,
+   "id": 327,
    "tur": "js",
    "tr": "\"Temmuz\"",
    "baglam": "var AYLAR=[\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
   },
   {
-   "id": 308,
+   "id": 328,
    "tur": "js",
    "tr": "\"Ağustos\"",
    "baglam": "var AYLAR=[\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
   },
   {
-   "id": 309,
+   "id": 329,
    "tur": "js",
    "tr": "\"Eylül\"",
    "baglam": "var AYLAR=[\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
   },
   {
-   "id": 310,
+   "id": 330,
    "tur": "js",
    "tr": "\"Ekim\"",
    "baglam": "var AYLAR=[\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
   },
   {
-   "id": 311,
+   "id": 331,
    "tur": "js",
    "tr": "\"Kasım\"",
    "baglam": "var AYLAR=[\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
   },
   {
-   "id": 312,
+   "id": 332,
    "tur": "js",
    "tr": "\"Aralık\"",
    "baglam": "var AYLAR=[\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
   },
   {
-   "id": 313,
-   "tur": "js",
-   "tr": "\"gk-l fd\"",
-   "baglam": "      mk(\"line\",{x1:d0[0].toFixed(1),y1:d0[1].toFixed(1),x2:d1[0].toFixed(1),y2:d1[1].toFixed(1),\"class\":\"gk-l fd\",\"stroke-width\":\".7\"});"
-  },
-  {
-   "id": 314,
-   "tur": "js",
-   "tr": "\"gk-d fd\"",
-   "baglam": "      mk(\"circle\",{cx:d0[0].toFixed(1),cy:d0[1].toFixed(1),r:\"2.6\",\"class\":\"gk-d fd\"});"
-  },
-  {
-   "id": 315,
-   "tur": "js",
-   "tr": "\"gk-p fd\"",
-   "baglam": "      var u=mk(\"use\",{href:\"#g-\"+GZ[p.g.ad],x:(gp[0]-10).toFixed(1),y:(gp[1]-10).toFixed(1),width:\"20\",height:\"20\",\"class\":\"gk-p fd\"});"
-  },
-  {
-   "id": 316,
+   "id": 333,
    "tur": "js",
    "tr": "\" (geri hareket)\"",
    "baglam": "      var ti=D.createElementNS(NS,\"title\");ti.textContent=p.g.ad+\": \"+p.g.burc+\" \"+p.g.derece+(p.g.retro?\" (geri hareket)\":\"\");u.appendChild(ti);"
   },
   {
-   "id": 317,
-   "tur": "js",
-   "tr": "\"gk-g fd\"",
-   "baglam": "    if(p.g.retro){var rp=xy(100,p.t),tx=mk(\"text\",{x:rp[0].toFixed(1),y:(rp[1]+3).toFixed(1),\"text-anchor\":\"middle\",\"font-size\":\"8\",\"class\":\"gk-g fd\"});tx.textContent=\"R\"}"
-  },
-  {
-   "id": 318,
+   "id": 334,
    "tur": "js",
    "tr": "\"Güneş\"",
    "baglam": "    var gu=bul(\"Güneş\"),ay=bul(\"Ay\"),L=$(\"#gkL\"),rows=[];"
   },
   {
-   "id": 319,
+   "id": 335,
    "tur": "js",
    "tr": "\"Ay\"",
    "baglam": "    var gu=bul(\"Güneş\"),ay=bul(\"Ay\"),L=$(\"#gkL\"),rows=[];"
   },
   {
-   "id": 320,
-   "tur": "js",
-   "tr": "\";var p=new Intl.DateTimeFormat(\"",
-   "baglam": "    function trh(iso){var t=new Date(iso);if(isNaN(t))return\"\";var p=new Intl.DateTimeFormat(\"tr-TR\",{day:\"numeric\",month:\"long\",timeZone:\"Europe/Istanbul\"}).format(t);return"
-  },
-  {
-   "id": 321,
+   "id": 336,
    "tur": "js",
    "tr": "\"Tarih\"",
    "baglam": "    if(d.tarih){var tp=d.tarih.split(\"-\");rows.push([\"Tarih\",(+tp[2])+\" \"+AYLAR[+tp[1]-1]+\" \"+tp[0]+\" · 12:00 TSİ\"])}"
   },
   {
-   "id": 322,
+   "id": 337,
    "tur": "js",
    "tr": "\" · 12:00 TSİ\"",
    "baglam": "    if(d.tarih){var tp=d.tarih.split(\"-\");rows.push([\"Tarih\",(+tp[2])+\" \"+AYLAR[+tp[1]-1]+\" \"+tp[0]+\" · 12:00 TSİ\"])}"
   },
   {
-   "id": 323,
+   "id": 338,
    "tur": "js",
    "tr": "\"Güneş\"",
    "baglam": "    if(gu)rows.push([\"Güneş\",gu.burc+\" \"+gu.derece]);"
   },
   {
-   "id": 324,
+   "id": 339,
    "tur": "js",
    "tr": "\"Ay\"",
    "baglam": "    if(ay)rows.push([\"Ay\",ay.burc+\" \"+ay.derece]);"
   },
   {
-   "id": 325,
+   "id": 340,
    "tur": "js",
    "tr": "\"Geri giden gezegenler\"",
    "baglam": "    rows.push([\"Geri giden gezegenler\",rt.length?rt.join(\", \"):\"Yok\"]);"
   },
   {
-   "id": 326,
+   "id": 341,
    "tur": "js",
    "tr": "\"Yok\"",
    "baglam": "    rows.push([\"Geri giden gezegenler\",rt.length?rt.join(\", \"):\"Yok\"]);"
   },
   {
-   "id": 327,
+   "id": 342,
    "tur": "js",
    "tr": "\"Ay\"",
    "baglam": "    var now=Date.now(),sn=null;gs.forEach(function(g){if(g.sonrakiBurc&&g.sonrakiBurc.zaman&&g.ad!==\"Ay\"){var t=Date.parse(g.sonrakiBurc.zaman);if(t>now&&(!sn||t<sn.t))sn={t:t,g:g}}});"
   },
   {
-   "id": 328,
+   "id": 343,
    "tur": "js",
    "tr": "\"Sıradaki burç değişimi\"",
    "baglam": "    if(sn)rows.push([\"Sıradaki burç değişimi\",sn.g.ad+\" \"+sn.g.sonrakiBurc.burc+\" burcuna, \"+trh(sn.g.sonrakiBurc.zaman)]);"
   },
   {
-   "id": 329,
+   "id": 344,
+   "tur": "js",
+   "tr": "\" burcuna, \"",
+   "baglam": "    if(sn)rows.push([\"Sıradaki burç değişimi\",sn.g.ad+\" \"+sn.g.sonrakiBurc.burc+\" burcuna, \"+trh(sn.g.sonrakiBurc.zaman)]);"
+  },
+  {
+   "id": 345,
    "tur": "js",
    "tr": "\"Ay · \"",
    "baglam": "    if(d.ay&&d.ay.evre){$(\"#gkEvre\").textContent=d.ay.evre;$(\"#gkAy\").innerHTML=\"Ay · \"+esc(d.ay.burc)+(typeof d.ay.aydinlanmaYuzde===\"number\"?\"<br>%\"+d.ay.aydinlanmaY"
   },
   {
-   "id": 330,
+   "id": 346,
    "tur": "js",
    "tr": "\" aydınlık\"",
    "baglam": "re\").textContent=d.ay.evre;$(\"#gkAy\").innerHTML=\"Ay · \"+esc(d.ay.burc)+(typeof d.ay.aydinlanmaYuzde===\"number\"?\"<br>%\"+d.ay.aydinlanmaYuzde+\" aydınlık\":\"\")}"
   },
   {
-   "id": 331,
-   "tur": "js",
-   "tr": "\"500px 0px\"",
-   "baglam": "},\"500px 0px\");"
-  },
-  {
-   "id": 332,
+   "id": 347,
    "tur": "js",
    "tr": "\"Gün\"",
    "baglam": "  op(G,\"\",\"Gün\");for(var i=1;i<=31;i++)op(G,i,i);"
   },
   {
-   "id": 333,
+   "id": 348,
    "tur": "js",
    "tr": "\"Ay\"",
    "baglam": "  op(A,\"\",\"Ay\");AYLAR.forEach(function(a,i){op(A,i+1,a)});"
   },
   {
-   "id": 334,
+   "id": 349,
    "tur": "js",
    "tr": "\"Yıl\"",
    "baglam": "  op(Y,\"\",\"Yıl\");for(var y=new Date().getFullYear();y>=1925;y--)op(Y,y,y);"
   },
   {
-   "id": 335,
+   "id": 350,
    "tur": "js",
    "tr": "\"Ateş\"",
    "baglam": "  var EL=[\"Ateş\",\"Toprak\",\"Hava\",\"Su\"],NT=[\"Öncü\",\"Sabit\",\"Değişken\"];"
   },
   {
-   "id": 336,
+   "id": 351,
    "tur": "js",
    "tr": "\"Toprak\"",
    "baglam": "  var EL=[\"Ateş\",\"Toprak\",\"Hava\",\"Su\"],NT=[\"Öncü\",\"Sabit\",\"Değişken\"];"
   },
   {
-   "id": 337,
+   "id": 352,
    "tur": "js",
    "tr": "\"Hava\"",
    "baglam": "  var EL=[\"Ateş\",\"Toprak\",\"Hava\",\"Su\"],NT=[\"Öncü\",\"Sabit\",\"Değişken\"];"
   },
   {
-   "id": 338,
+   "id": 353,
    "tur": "js",
    "tr": "\"Öncü\"",
    "baglam": "  var EL=[\"Ateş\",\"Toprak\",\"Hava\",\"Su\"],NT=[\"Öncü\",\"Sabit\",\"Değişken\"];"
   },
   {
-   "id": 339,
+   "id": 354,
    "tur": "js",
    "tr": "\"Sabit\"",
    "baglam": "  var EL=[\"Ateş\",\"Toprak\",\"Hava\",\"Su\"],NT=[\"Öncü\",\"Sabit\",\"Değişken\"];"
   },
   {
-   "id": 340,
+   "id": 355,
    "tur": "js",
    "tr": "\"Değişken\"",
    "baglam": "  var EL=[\"Ateş\",\"Toprak\",\"Hava\",\"Su\"],NT=[\"Öncü\",\"Sabit\",\"Değişken\"];"
   },
   {
-   "id": 341,
+   "id": 356,
    "tur": "js",
    "tr": "\"21 Mart – 19 Nisan\"",
    "baglam": "  var TRH=[\"21 Mart – 19 Nisan\",\"20 Nisan – 20 Mayıs\",\"21 Mayıs – 20 Haziran\",\"21 Haziran – 22 Temmuz\",\"23 Temm"
   },
   {
-   "id": 342,
+   "id": 357,
    "tur": "js",
    "tr": "\"20 Nisan – 20 Mayıs\"",
    "baglam": "  var TRH=[\"21 Mart – 19 Nisan\",\"20 Nisan – 20 Mayıs\",\"21 Mayıs – 20 Haziran\",\"21 Haziran – 22 Temmuz\",\"23 Temmuz – 22 Ağustos\",\"23 A"
   },
   {
-   "id": 343,
+   "id": 358,
    "tur": "js",
    "tr": "\"21 Mayıs – 20 Haziran\"",
    "baglam": "  var TRH=[\"21 Mart – 19 Nisan\",\"20 Nisan – 20 Mayıs\",\"21 Mayıs – 20 Haziran\",\"21 Haziran – 22 Temmuz\",\"23 Temmuz – 22 Ağustos\",\"23 Ağustos – 22 Eylül\",\"23 E"
   },
   {
-   "id": 344,
+   "id": 359,
    "tur": "js",
    "tr": "\"21 Haziran – 22 Temmuz\"",
    "baglam": "  var TRH=[\"21 Mart – 19 Nisan\",\"20 Nisan – 20 Mayıs\",\"21 Mayıs – 20 Haziran\",\"21 Haziran – 22 Temmuz\",\"23 Temmuz – 22 Ağustos\",\"23 Ağustos – 22 Eylül\",\"23 Eylül – 22 Ekim\",\"23 Ekim "
   },
   {
-   "id": 345,
+   "id": 360,
    "tur": "js",
    "tr": "\"23 Temmuz – 22 Ağustos\"",
    "baglam": "  var TRH=[\"21 Mart – 19 Nisan\",\"20 Nisan – 20 Mayıs\",\"21 Mayıs – 20 Haziran\",\"21 Haziran – 22 Temmuz\",\"23 Temmuz – 22 Ağustos\",\"23 Ağustos – 22 Eylül\",\"23 Eylül – 22 Ekim\",\"23 Ekim – 21 Kasım\",\"22 Kasım – 2"
   },
   {
-   "id": 346,
+   "id": 361,
    "tur": "js",
    "tr": "\"23 Ağustos – 22 Eylül\"",
    "baglam": "  var TRH=[\"21 Mart – 19 Nisan\",\"20 Nisan – 20 Mayıs\",\"21 Mayıs – 20 Haziran\",\"21 Haziran – 22 Temmuz\",\"23 Temmuz – 22 Ağustos\",\"23 Ağustos – 22 Eylül\",\"23 Eylül – 22 Ekim\",\"23 Ekim – 21 Kasım\",\"22 Kasım – 21 Aralık\",\"22 Aralık – 1"
   },
   {
-   "id": 347,
+   "id": 362,
    "tur": "js",
    "tr": "\"23 Eylül – 22 Ekim\"",
    "baglam": "21 Mart – 19 Nisan\",\"20 Nisan – 20 Mayıs\",\"21 Mayıs – 20 Haziran\",\"21 Haziran – 22 Temmuz\",\"23 Temmuz – 22 Ağustos\",\"23 Ağustos – 22 Eylül\",\"23 Eylül – 22 Ekim\",\"23 Ekim – 21 Kasım\",\"22 Kasım – 21 Aralık\",\"22 Aralık – 19 Ocak\",\"20 Ocak – 18"
   },
   {
-   "id": 348,
+   "id": 363,
    "tur": "js",
    "tr": "\"23 Ekim – 21 Kasım\"",
    "baglam": "20 Nisan – 20 Mayıs\",\"21 Mayıs – 20 Haziran\",\"21 Haziran – 22 Temmuz\",\"23 Temmuz – 22 Ağustos\",\"23 Ağustos – 22 Eylül\",\"23 Eylül – 22 Ekim\",\"23 Ekim – 21 Kasım\",\"22 Kasım – 21 Aralık\",\"22 Aralık – 19 Ocak\",\"20 Ocak – 18 Şubat\",\"19 Şubat – 2"
   },
   {
-   "id": 349,
+   "id": 364,
    "tur": "js",
    "tr": "\"22 Kasım – 21 Aralık\"",
    "baglam": "\"21 Mayıs – 20 Haziran\",\"21 Haziran – 22 Temmuz\",\"23 Temmuz – 22 Ağustos\",\"23 Ağustos – 22 Eylül\",\"23 Eylül – 22 Ekim\",\"23 Ekim – 21 Kasım\",\"22 Kasım – 21 Aralık\",\"22 Aralık – 19 Ocak\",\"20 Ocak – 18 Şubat\",\"19 Şubat – 20 Mart\"];"
   },
   {
-   "id": 350,
+   "id": 365,
    "tur": "js",
    "tr": "\"22 Aralık – 19 Ocak\"",
    "baglam": ",\"21 Haziran – 22 Temmuz\",\"23 Temmuz – 22 Ağustos\",\"23 Ağustos – 22 Eylül\",\"23 Eylül – 22 Ekim\",\"23 Ekim – 21 Kasım\",\"22 Kasım – 21 Aralık\",\"22 Aralık – 19 Ocak\",\"20 Ocak – 18 Şubat\",\"19 Şubat – 20 Mart\"];"
   },
   {
-   "id": 351,
+   "id": 366,
    "tur": "js",
    "tr": "\"20 Ocak – 18 Şubat\"",
    "baglam": "uz\",\"23 Temmuz – 22 Ağustos\",\"23 Ağustos – 22 Eylül\",\"23 Eylül – 22 Ekim\",\"23 Ekim – 21 Kasım\",\"22 Kasım – 21 Aralık\",\"22 Aralık – 19 Ocak\",\"20 Ocak – 18 Şubat\",\"19 Şubat – 20 Mart\"];"
   },
   {
-   "id": 352,
+   "id": 367,
    "tur": "js",
    "tr": "\"19 Şubat – 20 Mart\"",
    "baglam": "ğustos\",\"23 Ağustos – 22 Eylül\",\"23 Eylül – 22 Ekim\",\"23 Ekim – 21 Kasım\",\"22 Kasım – 21 Aralık\",\"22 Aralık – 19 Ocak\",\"20 Ocak – 18 Şubat\",\"19 Şubat – 20 Mart\"];"
   },
   {
-   "id": 353,
+   "id": 368,
    "tur": "js",
    "tr": "\"Öncü\"",
    "baglam": "  var TEMA={1:\"Öncü\",2:\"Uyumcu\",3:\"Yaratıcı\",4:\"Kurucu\",5:\"Özgür Ruh\",6:\"Şefkatli\",7:\"Arayışçı\",8:\"İ"
   },
   {
-   "id": 354,
+   "id": 369,
    "tur": "js",
    "tr": "\"Uyumcu\"",
    "baglam": "  var TEMA={1:\"Öncü\",2:\"Uyumcu\",3:\"Yaratıcı\",4:\"Kurucu\",5:\"Özgür Ruh\",6:\"Şefkatli\",7:\"Arayışçı\",8:\"İnşa Eden Gü"
   },
   {
-   "id": 355,
+   "id": 370,
    "tur": "js",
    "tr": "\"Yaratıcı\"",
    "baglam": "  var TEMA={1:\"Öncü\",2:\"Uyumcu\",3:\"Yaratıcı\",4:\"Kurucu\",5:\"Özgür Ruh\",6:\"Şefkatli\",7:\"Arayışçı\",8:\"İnşa Eden Güç\",9:\"İnsancı"
   },
   {
-   "id": 356,
+   "id": 371,
    "tur": "js",
    "tr": "\"Kurucu\"",
    "baglam": "  var TEMA={1:\"Öncü\",2:\"Uyumcu\",3:\"Yaratıcı\",4:\"Kurucu\",5:\"Özgür Ruh\",6:\"Şefkatli\",7:\"Arayışçı\",8:\"İnşa Eden Güç\",9:\"İnsancıl\",11:\"Usta"
   },
   {
-   "id": 357,
+   "id": 372,
    "tur": "js",
    "tr": "\"Özgür Ruh\"",
    "baglam": "  var TEMA={1:\"Öncü\",2:\"Uyumcu\",3:\"Yaratıcı\",4:\"Kurucu\",5:\"Özgür Ruh\",6:\"Şefkatli\",7:\"Arayışçı\",8:\"İnşa Eden Güç\",9:\"İnsancıl\",11:\"Usta Sezgi\",22:\"Us"
   },
   {
-   "id": 358,
+   "id": 373,
    "tur": "js",
    "tr": "\"Şefkatli\"",
    "baglam": "  var TEMA={1:\"Öncü\",2:\"Uyumcu\",3:\"Yaratıcı\",4:\"Kurucu\",5:\"Özgür Ruh\",6:\"Şefkatli\",7:\"Arayışçı\",8:\"İnşa Eden Güç\",9:\"İnsancıl\",11:\"Usta Sezgi\",22:\"Usta Kurucu\",33"
   },
   {
-   "id": 359,
+   "id": 374,
    "tur": "js",
    "tr": "\"Arayışçı\"",
    "baglam": "  var TEMA={1:\"Öncü\",2:\"Uyumcu\",3:\"Yaratıcı\",4:\"Kurucu\",5:\"Özgür Ruh\",6:\"Şefkatli\",7:\"Arayışçı\",8:\"İnşa Eden Güç\",9:\"İnsancıl\",11:\"Usta Sezgi\",22:\"Usta Kurucu\",33:\"Usta Öğretm"
   },
   {
-   "id": 360,
+   "id": 375,
    "tur": "js",
    "tr": "\"İnşa Eden Güç\"",
    "baglam": "  var TEMA={1:\"Öncü\",2:\"Uyumcu\",3:\"Yaratıcı\",4:\"Kurucu\",5:\"Özgür Ruh\",6:\"Şefkatli\",7:\"Arayışçı\",8:\"İnşa Eden Güç\",9:\"İnsancıl\",11:\"Usta Sezgi\",22:\"Usta Kurucu\",33:\"Usta Öğretmen\"};"
   },
   {
-   "id": 361,
+   "id": 376,
    "tur": "js",
    "tr": "\"İnsancıl\"",
    "baglam": "  var TEMA={1:\"Öncü\",2:\"Uyumcu\",3:\"Yaratıcı\",4:\"Kurucu\",5:\"Özgür Ruh\",6:\"Şefkatli\",7:\"Arayışçı\",8:\"İnşa Eden Güç\",9:\"İnsancıl\",11:\"Usta Sezgi\",22:\"Usta Kurucu\",33:\"Usta Öğretmen\"};"
   },
   {
-   "id": 362,
+   "id": 377,
    "tur": "js",
    "tr": "\"Usta Sezgi\"",
    "baglam": "  var TEMA={1:\"Öncü\",2:\"Uyumcu\",3:\"Yaratıcı\",4:\"Kurucu\",5:\"Özgür Ruh\",6:\"Şefkatli\",7:\"Arayışçı\",8:\"İnşa Eden Güç\",9:\"İnsancıl\",11:\"Usta Sezgi\",22:\"Usta Kurucu\",33:\"Usta Öğretmen\"};"
   },
   {
-   "id": 363,
+   "id": 378,
    "tur": "js",
    "tr": "\"Usta Kurucu\"",
    "baglam": "TEMA={1:\"Öncü\",2:\"Uyumcu\",3:\"Yaratıcı\",4:\"Kurucu\",5:\"Özgür Ruh\",6:\"Şefkatli\",7:\"Arayışçı\",8:\"İnşa Eden Güç\",9:\"İnsancıl\",11:\"Usta Sezgi\",22:\"Usta Kurucu\",33:\"Usta Öğretmen\"};"
   },
   {
-   "id": 364,
+   "id": 379,
    "tur": "js",
    "tr": "\"Usta Öğretmen\"",
    "baglam": "\"Uyumcu\",3:\"Yaratıcı\",4:\"Kurucu\",5:\"Özgür Ruh\",6:\"Şefkatli\",7:\"Arayışçı\",8:\"İnşa Eden Güç\",9:\"İnsancıl\",11:\"Usta Sezgi\",22:\"Usta Kurucu\",33:\"Usta Öğretmen\"};"
   },
   {
-   "id": 365,
+   "id": 380,
    "tur": "js",
    "tr": "\"Gün, ay ve yılı seç.\"",
    "baglam": "    if(!g||!a||!y){E.textContent=\"Gün, ay ve yılı seç.\";R.hidden=true;return}"
   },
   {
-   "id": 366,
+   "id": 381,
    "tur": "js",
    "tr": "\"Bu tarih takvimde yok. Günü kontrol et.\"",
    "baglam": "    var dt=new Date(y,a-1,g);if(dt.getMonth()!==a-1||dt.getDate()!==g){E.textContent=\"Bu tarih takvimde yok. Günü kontrol et.\";R.hidden=true;return}"
   },
   {
-   "id": 367,
-   "tur": "js",
-   "tr": "'<a class=\"mt-k\" href=\"'",
-   "baglam": "    R.innerHTML='<a class=\"mt-k\" href=\"'+SLUG[bi]+'-burcu.html\"><small>Güneş burcun</small><b><svg aria-hidden=\"true\"><u"
-  },
-  {
-   "id": 368,
+   "id": 382,
    "tur": "js",
    "tr": "'-burcu.html\"><small>Güneş burcun</small><b><svg aria-hidden=\"true\"><use href=\"#g-'",
    "baglam": "    R.innerHTML='<a class=\"mt-k\" href=\"'+SLUG[bi]+'-burcu.html\"><small>Güneş burcun</small><b><svg aria-hidden=\"true\"><use href=\"#g-'+SLUG[bi]+'\"/></svg>'+BURC[bi]+\"</b><span>\"+EL[bi%4]+\" · \"+NT[bi%3]+\" · \"+TRH[bi"
   },
   {
-   "id": 369,
+   "id": 383,
    "tur": "js",
    "tr": "'</span></a><a class=\"mt-k\" href=\"yasam-yolu.html\"><small>Yaşam yolu sayın</small><b>'",
    "baglam": "ş burcun</small><b><svg aria-hidden=\"true\"><use href=\"#g-'+SLUG[bi]+'\"/></svg>'+BURC[bi]+\"</b><span>\"+EL[bi%4]+\" · \"+NT[bi%3]+\" · \"+TRH[bi]+'</span></a><a class=\"mt-k\" href=\"yasam-yolu.html\"><small>Yaşam yolu sayın</small><b>'+yy+\"</b><span>\"+TEMA[yy]+(usta?\" · usta sayı\":\"\")+\"</span></a>\"+(sinir?'<p clas"
   },
   {
-   "id": 370,
+   "id": 384,
    "tur": "js",
    "tr": "\" · usta sayı\"",
    "baglam": "T[bi%3]+\" · \"+TRH[bi]+'</span></a><a class=\"mt-k\" href=\"yasam-yolu.html\"><small>Yaşam yolu sayın</small><b>'+yy+\"</b><span>\"+TEMA[yy]+(usta?\" · usta sayı\":\"\")+\"</span></a>\"+(sinir?'<p class=\"mt-n\">Burç değişim günlerine yakın doğdun. "
   },
   {
-   "id": 371,
+   "id": 385,
    "tur": "js",
    "tr": "'<p class=\"mt-n\">Burç değişim günlerine yakın doğdun. Güneş\\'in burç değiştirdiği saat yıldan yıla oynar; kesin burcunu doğum haritanda görürsün.</p>'",
    "baglam": "ss=\"mt-k\" href=\"yasam-yolu.html\"><small>Yaşam yolu sayın</small><b>'+yy+\"</b><span>\"+TEMA[yy]+(usta?\" · usta sayı\":\"\")+\"</span></a>\"+(sinir?'<p class=\"mt-n\">Burç değişim günlerine yakın doğdun. Güneş\\'in burç değiştirdiği saat yıldan yıla oynar; kesin burcunu doğum haritanda görürsün.</p>':\"\")+'<div class=\"mt-c\"><p>Yükselen burcun ve Ay burcun için doğum saatin ve doğ"
   },
   {
-   "id": 372,
+   "id": 386,
    "tur": "js",
    "tr": "'<div class=\"mt-c\"><p>Yükselen burcun ve Ay burcun için doğum saatin ve doğduğun yer de gerekir.</p><a class=\"btn b2\" href=\"dogum-haritasi-hesaplama.html\">Tüm haritanı ücretsiz çıkar <svg aria-hidden=\"true\"><use href=\"#ok\"/></svg></a></div>'",
    "baglam": "\">Burç değişim günlerine yakın doğdun. Güneş\\'in burç değiştirdiği saat yıldan yıla oynar; kesin burcunu doğum haritanda görürsün.</p>':\"\")+'<div class=\"mt-c\"><p>Yükselen burcun ve Ay burcun için doğum saatin ve doğduğun yer de gerekir.</p><a class=\"btn b2\" href=\"dogum-haritasi-hesaplama.html\">Tüm haritanı ücretsiz çıkar <svg aria-hidden=\"true\"><use href=\"#ok\"/></svg></a></div>';"
-  },
-  {
-   "id": 373,
-   "tur": "js",
-   "tr": "\"300px 0px\"",
-   "baglam": "w IntersectionObserver(function(e){if(e[0].isIntersecting){var q=v.play();if(q&&q.catch)q.catch(function(){})}else v.pause()}).observe(v)}},\"300px 0px\")})();"
   }
  ]
 }

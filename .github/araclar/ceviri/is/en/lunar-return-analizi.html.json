@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Lunar Return Raporu – Bu Ayın Duygusal Haritası (12+ Sayfa) | Astro Yuvam"
+   "tr": "Lunar Return Raporu – Bu Ayın Duygusal Haritası (12+ Sayfa) | Astro Yuvam",
+   "hazir": "Lunar Return Report: Your Monthly Emotional Chart | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Ay'ın her ay doğum derecene döndüğü an: kişisel duygusal ay döngün. 12+ sayfalık Lunar Return raporu önündeki bir ayın duygusal iklimini, ilişki ve motivasyon temalarını okur. Gün içinde e-postanda PDF.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Each month the Moon returns to its birth degree and starts your personal lunar cycle. This 12+ page Lunar Return report reads your month's emotional climate."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Lunar Return Raporu – Bu Ayın Duygusal Haritası | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Lunar Return Report – This Month's Emotional Chart | Astro Yuvam"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Ay'ın doğum derecene döndüğü anla hazırlanan 12+ sayfalık aylık duygu raporu. 8 bölüm ve 12 ev panoraması.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "A 12+ page monthly emotional report cast for the moment the Moon returns to its birth degree. 8 sections and a 12-house overview."
   },
   {
    "id": 9,
@@ -60,6 +65,11 @@
    "tr": [
     "Lunar Return (Aylık Duygu) Raporu",
     "Ay'ın doğum derecene döndüğü anla hazırlanan, kişisel ay döngünü okuyan 12+ sayfalık Lunar Return raporu. 8 bölüm ve 12 ev panoraması: duygusal iklim, ilişkiler, motivasyon, hassas günler, fırsatlar ve öz-bakım. Swiss Ephemeris + Placidus.",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Lunar Return (Monthly Emotional) Report",
+    "A 12+ page Lunar Return report cast for the moment the Moon returns to its birth degree, reading your personal monthly cycle. 8 sections and a 12-house overview: emotional climate, relationships, motivation, sensitive days, opportunities and self-care. Swiss Ephemeris + Placidus.",
     "Astro Yuvam"
    ]
   },
@@ -123,861 +133,1016 @@
   {
    "id": 19,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 20,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 20,
+   "tur": "html",
+   "tr": "Lunar Return · Aylık Duygu Raporu",
+   "hazir": "Lunar Return · Monthly Emotional Report"
+  },
+  {
    "id": 21,
    "tur": "html",
-   "tr": "Lunar Return · Aylık Duygu Raporu"
+   "tr": "Bu ayın <em>duygusal haritası</em>",
+   "hazir": "This month's <em>emotional chart</em>"
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "Bu ayın <em>duygusal haritası</em>"
+   "tr": "Ay, yaklaşık her 27 günde bir doğduğun andaki dereceye geri döner — işte o an, senin <b style=\"color:var(--dh-ink)\">kişisel duygusal ay döngünün</b> başlangıcıdır. Lunar Return haritası, önündeki bir ayın duygusal iklimini; ilişki, motivasyon ve öz-bakım temalarını gösterir. Kaderini çizmez — ayının pusulasını verir.",
+   "hazir": "About every 27 days, the Moon returns to the exact degree it held when you were born — and that moment is the start of your <b style=\"color:var(--dh-ink)\">personal emotional lunar cycle</b>. The Lunar Return chart shows the emotional climate of the month ahead, along with its themes of relationships, motivation and self-care. It doesn't write your fate — it gives you a compass for your month."
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "Ay, yaklaşık her 27 günde bir doğduğun andaki dereceye geri döner — işte o an, senin <b style=\"color:var(--dh-ink)\">kişisel duygusal ay döngünün</b> başlangıcıdır. Lunar Return haritası, önündeki bir ayın duygusal iklimini; ilişki, motivasyon ve öz-bakım temalarını gösterir. Kaderini çizmez — ayının pusulasını verir."
+   "tr": "\n    <span><b>12+</b> sayfa</span>\n    <span><b>8</b> ana bölüm</span>\n    <span><b>12</b> ev panoraması</span>\n    <span>Her ay <b>yenilenir</b></span>\n    <span>E-postana <b>PDF</b></span>\n    <span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  ",
+   "hazir": "\n    <span><b>12+</b> pages</span>\n    <span><b>8</b> main sections</span>\n    <span><b>12</b>-house overview</span>\n    <span><b>Renewed</b> every month</span>\n    <span><b>PDF</b> to your inbox</span>\n    <span>📄 <b>3</b>-page sample version</span>\n  "
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "\n    <span><b>12+</b> sayfa</span>\n    <span><b>8</b> ana bölüm</span>\n    <span><b>12</b> ev panoraması</span>\n    <span>Her ay <b>yenilenir</b></span>\n    <span>E-postana <b>PDF</b></span>\n    <span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  "
+   "tr": "<b>₺120</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:lunar_return}}</b> · one-time payment"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "<b>₺120</b> · tek seferlik ödeme"
+   "tr": "✦ Ay Raporumu Hazırlat",
+   "hazir": "✦ Get My Lunar Return Report"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "✦ Ay Raporumu Hazırlat"
+   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin",
+   "hazir": "Delivered to your inbox when ready · a PDF that’s yours to keep"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin"
+   "tr": "Aylık duygu haritası",
+   "hazir": "Monthly emotional chart"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "Aylık duygu haritası"
+   "tr": "Ay'ın doğum derecene döndüğü an",
+   "hazir": "The moment the Moon returns to your birth degree"
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Ay'ın doğum derecene döndüğü an"
+   "tr": "Ev ev panorama",
+   "hazir": "House-by-house overview"
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Ev ev panorama"
+   "tr": "Ayın 12 alanını tek tek okur",
+   "hazir": "Reads the month's 12 areas one by one"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Ayın 12 alanını tek tek okur"
+   "tr": "E-postana PDF",
+   "hazir": "PDF to your inbox"
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "E-postana PDF"
+   "tr": "Hazır olduğunda e-postana gönderilir",
+   "hazir": "Sent to your inbox as soon as it’s ready"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "Hazır olduğunda e-postana gönderilir"
+   "tr": "Güvenli ödeme",
+   "hazir": "Secure checkout"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Güvenli ödeme"
+   "tr": "SSL şifreli · kart bilgisi saklanmaz",
+   "hazir": "SSL encrypted · card details never stored"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "SSL şifreli · kart bilgisi saklanmaz"
+   "tr": "Lunar Return nedir?",
+   "hazir": "What is a Lunar Return?"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "Lunar Return nedir?"
+   "tr": "Ay, yaklaşık her 27,3 günde bir doğumundaki tam dereceye geri döner. İşte o anın gökyüzü, o ayının \"duygusal fotoğrafıdır\" — önündeki dönemin ruh halini, ilişki ve motivasyon temalarını anlatır.",
+   "hazir": "About every 27.3 days, the Moon returns to the exact degree it held at your birth. The sky at that moment is the \"emotional snapshot\" of your month — it describes the mood of the period ahead and its themes of relationships and motivation."
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Ay, yaklaşık her 27,3 günde bir doğumundaki tam dereceye geri döner. İşte o anın gökyüzü, o ayının \"duygusal fotoğrafıdır\" — önündeki dönemin ruh halini, ilişki ve motivasyon temalarını anlatır."
+   "tr": "İşin özel yanı şu: Lunar Return haritanda Ay <b style=\"color:var(--dh-ink)\">her zaman doğum haritandaki aynı derecededir</b> — ama her ay farklı bir <b style=\"color:var(--dh-ink)\">eve</b> düşer. Bu ayı ötekinden ayıran, işte bu ev değişimidir: duygusal odağın bu ay nereye kayıyor, hangi hayat alanı öne çıkıyor?",
+   "hazir": "Here's what makes it special: in your Lunar Return chart the Moon is <b style=\"color:var(--dh-ink)\">always at the same degree as in your birth chart</b> — but each month it falls in a different <b style=\"color:var(--dh-ink)\">house</b>. That change of house is what sets one month apart from another: where is your emotional focus shifting this month, and which area of life is stepping forward?"
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "İşin özel yanı şu: Lunar Return haritanda Ay <b style=\"color:var(--dh-ink)\">her zaman doğum haritandaki aynı derecededir</b> — ama her ay farklı bir <b style=\"color:var(--dh-ink)\">eve</b> düşer. Bu ayı ötekinden ayıran, işte bu ev değişimidir: duygusal odağın bu ay nereye kayıyor, hangi hayat alanı öne çıkıyor?"
+   "tr": "Solar Return bütün bir yılı okur; Lunar Return ise onun içindeki tek bir ayı yakın plana alır. Yoğun bir dönemden geçiyorsan, ayına yön vermek istiyorsan ideal bir pusuladır.",
+   "hazir": "A Solar Return reads a whole year; a Lunar Return zooms in on a single month within it. It's an ideal compass if you're going through an intense time or want to give your month some direction."
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "Solar Return bütün bir yılı okur; Lunar Return ise onun içindeki tek bir ayı yakın plana alır. Yoğun bir dönemden geçiyorsan, ayına yön vermek istiyorsan ideal bir pusuladır."
+   "tr": "Tam olarak ne alıyorsun?",
+   "hazir": "What exactly do you get?"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "Tam olarak ne alıyorsun?"
+   "tr": "Belirsizlik yok. Raporundaki her bölümü satın almadan önce burada görüyorsun. Ayının duygusal iklimi, ilişkileri, motivasyonu ve öz-bakımı — her biri kendi başlığı altında.",
+   "hazir": "No guesswork. You see every section of your report here before you buy: your month's emotional climate, relationships, motivation and self-care, each under its own heading."
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Belirsizlik yok. Raporundaki her bölümü satın almadan önce burada görüyorsun. Ayının duygusal iklimi, ilişkileri, motivasyonu ve öz-bakımı — her biri kendi başlığı altında."
+   "tr": "sayfa",
+   "hazir": "pages"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "sayfa"
+   "tr": "ana bölüm",
+   "hazir": "main sections"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "ana bölüm"
+   "tr": "evin panoraması",
+   "hazir": "-house overview"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "evin panoraması"
+   "tr": "Gün içinde",
+   "hazir": "Same day"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Gün içinde"
+   "tr": "PDF e-postanda",
+   "hazir": "PDF in your inbox"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "PDF e-postanda"
+   "tr": "I",
+   "hazir": "I"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "I"
+   "tr": "Bu Ayın Duygusal İklimi",
+   "hazir": "This Month's Emotional Climate"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Bu Ayın Duygusal İklimi"
+   "tr": "Ayın genel ruhu ve duygusal odağın nereye kaydığı — ayın çatısı bu bölümde kuruluyor.",
+   "hazir": "The general mood of the month and where your emotional focus is shifting — this section sets up the frame for the month."
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "Ayın genel ruhu ve duygusal odağın nereye kaydığı — ayın çatısı bu bölümde kuruluyor."
+   "tr": "LR Yükselen — ayın genel tonu",
+   "hazir": "LR Ascendant — the month's overall tone"
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "LR Yükselen — ayın genel tonu"
+   "tr": "LR Ay'ın düştüğü ev — ayın duygusal merkezi",
+   "hazir": "The house of the LR Moon — the month's emotional center"
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "LR Ay'ın düştüğü ev — ayın duygusal merkezi"
+   "tr": "Ay'ın natal evinden bu ayki eve kayışın anlamı",
+   "hazir": "What the shift from the Moon's natal house to this month's house means"
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "Ay'ın natal evinden bu ayki eve kayışın anlamı"
+   "tr": "\"Şu olaylar yaşanabilir…\" — somut senaryolar",
+   "hazir": "“What may happen…” — concrete scenarios"
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "\"Şu olaylar yaşanabilir…\" — somut senaryolar"
+   "tr": "Element ve nitelik dengesi (bu ay ↔ natal)",
+   "hazir": "Element and modality balance (this month ↔ natal)"
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "Element ve nitelik dengesi (bu ay ↔ natal)"
+   "tr": "II",
+   "hazir": "II"
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "II"
+   "tr": "İlişkiler ve Kalp Meseleleri",
+   "hazir": "Relationships and Matters of the Heart"
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "İlişkiler ve Kalp Meseleleri"
+   "tr": "Bu ay ilişkilerinde ve kalp konularında hangi enerjinin öne çıktığı.",
+   "hazir": "Which energy comes forward in your relationships and matters of the heart this month."
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "Bu ay ilişkilerinde ve kalp konularında hangi enerjinin öne çıktığı."
+   "tr": "LR Venüs'ün konumu ve anlamı",
+   "hazir": "The position of LR Venus and what it means"
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "LR Venüs'ün konumu ve anlamı"
+   "tr": "Ayın en kritik ilişki açıları",
+   "hazir": "The month's most critical relationship aspects"
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "Ayın en kritik ilişki açıları"
+   "tr": "Doğum haritanla kurulan karmik bağlar",
+   "hazir": "Karmic ties with your birth chart"
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "Doğum haritanla kurulan karmik bağlar"
+   "tr": "Olası senaryolar + çözüm önerileri",
+   "hazir": "Possible scenarios + ways forward"
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "Olası senaryolar + çözüm önerileri"
+   "tr": "III",
+   "hazir": "III"
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "III"
+   "tr": "Enerji, İş ve Motivasyon",
+   "hazir": "Energy, Work and Motivation"
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "Enerji, İş ve Motivasyon"
+   "tr": "Bu ay seni neyin harekete geçirdiği; iş, motivasyon ve iç dürtülerin.",
+   "hazir": "What gets you moving this month: work, motivation and your inner drives."
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "Bu ay seni neyin harekete geçirdiği; iş, motivasyon ve iç dürtülerin."
+   "tr": "LR Güneş — ayın enerji odağı",
+   "hazir": "LR Sun — the month's energy focus"
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "LR Güneş — ayın enerji odağı"
+   "tr": "LR Mars — motivasyon ve eylem gücü",
+   "hazir": "LR Mars — motivation and the power to act"
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "LR Mars — motivasyon ve eylem gücü"
+   "tr": "LR Satürn — sorumluluk ve sınırlar",
+   "hazir": "LR Saturn — responsibilities and limits"
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "LR Satürn — sorumluluk ve sınırlar"
+   "tr": "İş ve motivasyon senaryoları",
+   "hazir": "Work and motivation scenarios"
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "İş ve motivasyon senaryoları"
+   "tr": "IV",
+   "hazir": "IV"
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "IV"
+   "tr": "Ayın Hassas Günleri ve Sınavları",
+   "hazir": "The Month's Sensitive Days and Tests"
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Ayın Hassas Günleri ve Sınavları"
+   "tr": "Ayın en dar orblu, en yüklü açıları — ayın ruhsal sınavlarını belirleyen gerilim noktaları.",
+   "hazir": "The month's tightest, most loaded aspects — the pressure points that shape its emotional tests."
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "Ayın en dar orblu, en yüklü açıları — ayın ruhsal sınavlarını belirleyen gerilim noktaları."
+   "tr": "En dar orblu zorlu açılar tek tek",
+   "hazir": "The tightest challenging aspects, one by one"
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "En dar orblu zorlu açılar tek tek"
+   "tr": "Her biri için \"yaşanabilir / sorun / ders / çözüm\"",
+   "hazir": "For each: \"what could happen / the problem / the lesson / the solution\""
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "Her biri için \"yaşanabilir / sorun / ders / çözüm\""
+   "tr": "Ayın dikkat gerektiren dönemleri",
+   "hazir": "The periods this month that need care"
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "Ayın dikkat gerektiren dönemleri"
+   "tr": "V",
+   "hazir": "V"
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "V"
+   "tr": "Ayın Fırsat Pencereleri",
+   "hazir": "The Month's Windows of Opportunity"
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "Ayın Fırsat Pencereleri"
+   "tr": "Bu ayın en parlak, en akışkan enerjileri — nerede rüzgârın arkanda olduğu.",
+   "hazir": "This month's brightest, most flowing energies — where the wind is at your back."
   },
   {
    "id": 77,
    "tur": "html",
-   "tr": "Bu ayın en parlak, en akışkan enerjileri — nerede rüzgârın arkanda olduğu."
+   "tr": "Ayın en uyumlu, en besleyici açıları",
+   "hazir": "The month's most harmonious, most nourishing aspects"
   },
   {
    "id": 78,
    "tur": "html",
-   "tr": "Ayın en uyumlu, en besleyici açıları"
+   "tr": "Öğrenme, büyüme ve genişleme kapıları",
+   "hazir": "Doors to learning, growth and expansion"
   },
   {
    "id": 79,
    "tur": "html",
-   "tr": "Öğrenme, büyüme ve genişleme kapıları"
+   "tr": "Bu ay değerlendirilmesi gereken fırsatlar",
+   "hazir": "Opportunities worth seizing this month"
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "Bu ay değerlendirilmesi gereken fırsatlar"
+   "tr": "VI",
+   "hazir": "VI"
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "VI"
+   "tr": "12 Ev Panoraması — Ayın Her Alanı",
+   "hazir": "12-House Overview — Every Area of Your Month"
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "12 Ev Panoraması — Ayın Her Alanı"
+   "tr": "Hayatının 12 alanını temsil eden 12 evi tek tek geziyoruz — bu ay her evin hangi enerjiyle çalıştığını, ev ucu ve içindeki gezegenlerle birlikte.",
+   "hazir": "We walk through the 12 houses that represent the 12 areas of your life one by one — what energy each house is working with this month, along with its cusp and the planets inside it."
   },
   {
    "id": 83,
    "tur": "html",
-   "tr": "Hayatının 12 alanını temsil eden 12 evi tek tek geziyoruz — bu ay her evin hangi enerjiyle çalıştığını, ev ucu ve içindeki gezegenlerle birlikte."
+   "tr": "1. Ev — Ayın kişisel duruşu ve enerjisi",
+   "hazir": "1st House — your personal stance and energy this month"
   },
   {
    "id": 84,
    "tur": "html",
-   "tr": "1. Ev — Ayın kişisel duruşu ve enerjisi"
+   "tr": "2. Ev — Para, değerler ve öz-değer",
+   "hazir": "2nd House — money, values and self-worth"
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "2. Ev — Para, değerler ve öz-değer"
+   "tr": "3. Ev — İletişim, zihin ve yakın çevre",
+   "hazir": "3rd House — communication, mind and close circle"
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "3. Ev — İletişim, zihin ve yakın çevre"
+   "tr": "4. Ev — Ev, aile ve iç güvenlik",
+   "hazir": "4th House — home, family and inner security"
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "4. Ev — Ev, aile ve iç güvenlik"
+   "tr": "5. Ev — Yaratıcılık, aşk ve oyun",
+   "hazir": "5th House — creativity, love and play"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "5. Ev — Yaratıcılık, aşk ve oyun"
+   "tr": "6. Ev — Sağlık, rutin ve hizmet",
+   "hazir": "6th House — health, routine and service"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "6. Ev — Sağlık, rutin ve hizmet"
+   "tr": "7. Ev — İlişkiler ve ortaklıklar",
+   "hazir": "7th House — relationships and partnerships"
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "7. Ev — İlişkiler ve ortaklıklar"
+   "tr": "8. Ev — Dönüşüm ve paylaşılan kaynaklar",
+   "hazir": "8th House — transformation and shared resources"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "8. Ev — Dönüşüm ve paylaşılan kaynaklar"
+   "tr": "9. Ev — Anlam, öğrenme ve ufuk",
+   "hazir": "9th House — meaning, learning and horizons"
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "9. Ev — Anlam, öğrenme ve ufuk"
+   "tr": "10. Ev — Kariyer ve kamusal kimlik",
+   "hazir": "10th House — career and public identity"
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "10. Ev — Kariyer ve kamusal kimlik"
+   "tr": "11. Ev — Topluluk, arkadaşlık ve hayaller",
+   "hazir": "11th House — community, friendship and dreams"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "11. Ev — Topluluk, arkadaşlık ve hayaller"
+   "tr": "12. Ev — Bilinçdışı ve ruhsal derinlik",
+   "hazir": "12th House — the unconscious and spiritual depth"
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "12. Ev — Bilinçdışı ve ruhsal derinlik"
+   "tr": "VII",
+   "hazir": "VII"
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "VII"
+   "tr": "Öz Bakım ve Ritüel Önerileri",
+   "hazir": "Self-Care and Ritual Suggestions"
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "Öz Bakım ve Ritüel Önerileri"
+   "tr": "Ayın enerjisini en verimli kullanmanın somut yolları — havada bırakmayan, uygulanabilir öneriler.",
+   "hazir": "Concrete ways to make the most of the month's energy — practical suggestions, not vague ones."
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "Ayın enerjisini en verimli kullanmanın somut yolları — havada bırakmayan, uygulanabilir öneriler."
+   "tr": "Beden ritüelleri (LR Ay'ın evine göre)",
+   "hazir": "Body rituals (based on the house of the LR Moon)"
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "Beden ritüelleri (LR Ay'ın evine göre)"
+   "tr": "Zihinsel ve duygusal öz-bakım",
+   "hazir": "Mental and emotional self-care"
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "Zihinsel ve duygusal öz-bakım"
+   "tr": "İlişki ve sosyal öz-bakım",
+   "hazir": "Relationship and social self-care"
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "İlişki ve sosyal öz-bakım"
+   "tr": "Ruhsal ve sembolik ritüeller",
+   "hazir": "Spiritual and symbolic rituals"
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "Ruhsal ve sembolik ritüeller"
+   "tr": "VIII",
+   "hazir": "VIII"
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "VIII"
+   "tr": "Kapanış, Aylık Niyet ve Rehber Cümle",
+   "hazir": "Closing, Monthly Intention and Guiding Sentence"
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "Kapanış, Aylık Niyet ve Rehber Cümle"
+   "tr": "Ayı bütünleştiren kapanış — bu ay için niyet cümleleri, tema tablosu ve teknik ek.",
+   "hazir": "A closing that brings the month together — intention sentences for this month, a theme table and a technical appendix."
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "Ayı bütünleştiren kapanış — bu ay için niyet cümleleri, tema tablosu ve teknik ek."
+   "tr": "Bu ayın genel özeti",
+   "hazir": "This month's overall summary"
   },
   {
    "id": 106,
    "tur": "html",
-   "tr": "Bu ayın genel özeti"
+   "tr": "Bu ay için niyet cümleleri",
+   "hazir": "Intention sentences for this month"
   },
   {
    "id": 107,
    "tur": "html",
-   "tr": "Bu ay için niyet cümleleri"
+   "tr": "Güçlü / dikkat tema tablosu",
+   "hazir": "Strengths / watch-outs theme table"
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "Güçlü / dikkat tema tablosu"
+   "tr": "Teknik ek: konumlar ve ev çizgileri",
+   "hazir": "Technical appendix: positions and house cusps"
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Teknik ek: konumlar ve ev çizgileri"
+   "tr": "Her raporda, o aya ait <b style=\"color:var(--dh-ink)\">Lunar Return çarkın</b> da yer alır.",
+   "hazir": "Every report also includes your <b style=\"color:var(--dh-ink)\">Lunar Return wheel</b> for that month."
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "Her raporda, o aya ait <b style=\"color:var(--dh-ink)\">Lunar Return çarkın</b> da yer alır."
+   "tr": "Satın almadan önce gör",
+   "hazir": "See it before you buy"
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "Satın almadan önce gör"
+   "tr": "Ne aldığını merak etmene gerek yok. İşte raporun dilinden gerçek bir bölüm — her yerleşim, o ay sana ne söylediği ve ne yapabileceğinle birlikte anlatılıyor.",
+   "hazir": "No need to wonder what you're getting. Here's a real passage in the report's own voice — every placement comes with what it tells you that month and what you can do with it."
   },
   {
    "id": 112,
    "tur": "html",
-   "tr": "Ne aldığını merak etmene gerek yok. İşte raporun dilinden gerçek bir bölüm — her yerleşim, o ay sana ne söylediği ve ne yapabileceğinle birlikte anlatılıyor."
+   "tr": "Rapordan bir bölüm",
+   "hazir": "An excerpt from the report"
   },
   {
    "id": 113,
    "tur": "html",
-   "tr": "Rapordan bir bölüm"
+   "tr": "LR Ay — Bu Ay 6. Evde",
+   "hazir": "LR Moon — in the 6th House This Month"
   },
   {
    "id": 114,
    "tur": "html",
-   "tr": "LR Ay — Bu Ay 6. Evde"
+   "tr": "Bu ayın en belirleyici unsuru: Ay, doğum haritanda 9. evdeyken bu ay 6. eve taşınmış. Bu, duygusal odağının felsefe ve anlam arayışından bedensel ritme, günlük düzene, sağlığa ve hizmete kaydığını gösterir. Bir gün düzenli uyuduğunda ve küçük ritüellere sadık kaldığında kendini olağanüstü sakin hissedebilirken; her şeyi bıraktığında bedenin sana duygusal bir fatura çıkarabilir. Bu ayın en kadim dersi: rutinin içinde anlam bulmak…",
+   "hazir": "The defining feature of this month: while the Moon is in the 9th house of your birth chart, this month it has moved into the 6th. This shows your emotional focus shifting from philosophy and the search for meaning to your body's rhythm, daily routine, health and service. On days you sleep well and stick to small rituals you may feel remarkably calm, while letting everything slide could leave your body sending you an emotional bill. This month's oldest lesson: finding meaning inside the routine…"
   },
   {
    "id": 115,
    "tur": "html",
-   "tr": "Bu ayın en belirleyici unsuru: Ay, doğum haritanda 9. evdeyken bu ay 6. eve taşınmış. Bu, duygusal odağının felsefe ve anlam arayışından bedensel ritme, günlük düzene, sağlığa ve hizmete kaydığını gösterir. Bir gün düzenli uyuduğunda ve küçük ritüellere sadık kaldığında kendini olağanüstü sakin hissedebilirken; her şeyi bıraktığında bedenin sana duygusal bir fatura çıkarabilir. Bu ayın en kadim dersi: rutinin içinde anlam bulmak…"
+   "tr": "\n      <span class=\"pill\">🔮 Şu olaylar yaşanabilir…</span>\n      <span class=\"pill\">⚠️ Sorun ne olabilir…</span>\n      <span class=\"pill\">🌱 Bu sana ne öğretmek istiyor…</span>\n      <span class=\"pill\">✅ Çözüm ne olabilir…</span>\n    ",
+   "hazir": "\n      <span class=\"pill\">🔮 What may happen…</span>\n      <span class=\"pill\">⚠️ What the problem may be…</span>\n      <span class=\"pill\">🌱 What this wants to teach you…</span>\n      <span class=\"pill\">✅ What the solution may be…</span>\n    "
   },
   {
    "id": 116,
    "tur": "html",
-   "tr": "\n      <span class=\"pill\">🔮 Şu olaylar yaşanabilir…</span>\n      <span class=\"pill\">⚠️ Sorun ne olabilir…</span>\n      <span class=\"pill\">🌱 Bu sana ne öğretmek istiyor…</span>\n      <span class=\"pill\">✅ Çözüm ne olabilir…</span>\n    "
+   "tr": "📄 3 sayfalık örnek raporu incele",
+   "hazir": "📄 See the 3-page sample report"
   },
   {
    "id": 117,
    "tur": "html",
-   "tr": "📄 3 sayfalık örnek raporu incele"
+   "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle",
+   "hazir": "A 3-page sample version · taken from a real report, using “Sample Person” details"
   },
   {
    "id": 118,
    "tur": "html",
-   "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle"
+   "tr": "Peki bu rapor neye dayanıyor?",
+   "hazir": "So what is this report based on?"
   },
   {
    "id": 119,
    "tur": "html",
-   "tr": "Peki bu rapor neye dayanıyor?"
+   "tr": "Yorumun güvenilir olması için önce hesabın doğru olması gerekir. Raporun, tahminle değil; Ay'ın doğum derecene döndüğü tam anın gerçek gökyüzüyle hazırlanır.",
+   "hazir": "For an interpretation to be trustworthy, the calculation has to be right first. Your report is prepared not from guesswork but from the real sky at the exact moment the Moon returns to your birth degree."
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "Yorumun güvenilir olması için önce hesabın doğru olması gerekir. Raporun, tahminle değil; Ay'ın doğum derecene döndüğü tam anın gerçek gökyüzüyle hazırlanır."
+   "tr": "Gerçek astronomik veri",
+   "hazir": "Real astronomical data"
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "Gerçek astronomik veri"
+   "tr": "Gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile, yüksek hassasiyetle hesaplanır. Tahmin yok.",
+   "hazir": "Planet positions are calculated with high precision using the <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b>, the standard in professional astrology software. No guesswork."
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "Gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile, yüksek hassasiyetle hesaplanır. Tahmin yok."
+   "tr": "Lunar Return anı",
+   "hazir": "The Lunar Return moment"
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "Lunar Return anı"
+   "tr": "Ay'ın, doğduğun andaki dereceye <b style=\"color:var(--dh-ink)\">tam olarak geri döndüğü an</b> hesaplanır — kişisel ay döngünün başladığı gerçek an. Rapor bu haritayı okur.",
+   "hazir": "We calculate the moment the Moon <b style=\"color:var(--dh-ink)\">returns exactly</b> to the degree it held when you were born — the real moment your personal lunar cycle begins. The report reads this chart."
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "Ay'ın, doğduğun andaki dereceye <b style=\"color:var(--dh-ink)\">tam olarak geri döndüğü an</b> hesaplanır — kişisel ay döngünün başladığı gerçek an. Rapor bu haritayı okur."
+   "tr": "En yaygın kullanılan yöntem",
+   "hazir": "The most widely used method"
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "En yaygın kullanılan yöntem"
+   "tr": "Harita, dünya genelinde astrologların en çok tercih ettiği <b style=\"color:var(--dh-ink)\">Placidus ev sistemi</b> ve tropikal zodyak ile kurulur.",
+   "hazir": "The chart is set up with the <b style=\"color:var(--dh-ink)\">Placidus house system</b>, the one astrologers around the world use most, and the tropical zodiac."
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "Harita, dünya genelinde astrologların en çok tercih ettiği <b style=\"color:var(--dh-ink)\">Placidus ev sistemi</b> ve tropikal zodyak ile kurulur."
+   "tr": "Doğum haritanla birlikte",
+   "hazir": "Together with your birth chart"
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "Doğum haritanla birlikte"
+   "tr": "Lunar Return haritan, <b style=\"color:var(--dh-ink)\">doğum haritanla karşılaştırmalı</b> okunur — bu ayki enerjilerin senin çekirdeğine nasıl dokunduğunu görürsün.",
+   "hazir": "Your Lunar Return chart is read <b style=\"color:var(--dh-ink)\">alongside your birth chart</b> — so you see how this month's energies touch your core."
   },
   {
    "id": 128,
    "tur": "html",
-   "tr": "Lunar Return haritan, <b style=\"color:var(--dh-ink)\">doğum haritanla karşılaştırmalı</b> okunur — bu ayki enerjilerin senin çekirdeğine nasıl dokunduğunu görürsün."
+   "tr": "Sadece metin değil — görsel bir bütün",
+   "hazir": "Not just text — a visual whole"
   },
   {
    "id": 129,
    "tur": "html",
-   "tr": "Sadece metin değil — görsel bir bütün"
+   "tr": "Raporda, o ayın vurgularını tek bakışta gösteren kişisel potansiyel göstergelerin yer alır. (Aşağıdaki değerler örnektir; seninkiler haritana göre hesaplanır.)",
+   "hazir": "The report includes personal potential indicators that show the month's emphases at a glance. (The values below are examples; yours are calculated from your chart.)"
   },
   {
    "id": 130,
    "tur": "html",
-   "tr": "Raporda, o ayın vurgularını tek bakışta gösteren kişisel potansiyel göstergelerin yer alır. (Aşağıdaki değerler örnektir; seninkiler haritana göre hesaplanır.)"
+   "tr": "Dönüşüm Kapasitesi<small>Ayın derin değişim gücü</small>",
+   "hazir": "Capacity for Transformation<small>The month's power for deep change</small>"
   },
   {
    "id": 131,
    "tur": "html",
-   "tr": "Dönüşüm Kapasitesi<small>Ayın derin değişim gücü</small>"
+   "tr": "Kariyer Yönelim Netliği<small>İş ve hedef netliği</small>",
+   "hazir": "Career Clarity<small>Clarity about work and goals</small>"
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "Kariyer Yönelim Netliği<small>İş ve hedef netliği</small>"
+   "tr": "Duygusal Derinlik<small>Ay'ın hissiyat tonu</small>",
+   "hazir": "Emotional Depth<small>The Moon's emotional tone</small>"
   },
   {
    "id": 133,
    "tur": "html",
-   "tr": "Duygusal Derinlik<small>Ay'ın hissiyat tonu</small>"
+   "tr": "İlişki Büyüme Alanı<small>Bu ay öne çıkan alan</small>",
+   "hazir": "Relationship Growth Area<small>The area highlighted this month</small>"
   },
   {
    "id": 134,
    "tur": "html",
-   "tr": "İlişki Büyüme Alanı<small>Bu ay öne çıkan alan</small>"
+   "tr": "Bu oranlar bir ölçüm değil; haritandaki vurguları görselleştiren sembolik göstergelerdir.",
+   "hazir": "These percentages aren't a measurement; they're symbolic indicators that visualize the emphases in your chart."
   },
   {
    "id": 135,
    "tur": "html",
-   "tr": "Bu oranlar bir ölçüm değil; haritandaki vurguları görselleştiren sembolik göstergelerdir."
+   "tr": "Kimler için?",
+   "hazir": "Who is it for?"
   },
   {
    "id": 136,
    "tur": "html",
-   "tr": "Kimler için?"
+   "tr": "Ayına yön vermek isteyen",
+   "hazir": "Wanting to steer your month"
   },
   {
    "id": 137,
    "tur": "html",
-   "tr": "Ayına yön vermek isteyen"
+   "tr": "Önündeki bir ayın duygusal iklimini önceden görmek isteyenler için.",
+   "hazir": "For anyone who wants to see the emotional climate of the month ahead in advance."
   },
   {
    "id": 138,
    "tur": "html",
-   "tr": "Önündeki bir ayın duygusal iklimini önceden görmek isteyenler için."
+   "tr": "Döngüsünü takip eden",
+   "hazir": "Tracking your cycle"
   },
   {
    "id": 139,
    "tur": "html",
-   "tr": "Döngüsünü takip eden"
+   "tr": "Her ay yenileyip kendi duygusal ritmini izlemek isteyenlere.",
+   "hazir": "For anyone who wants to renew it every month and follow their own emotional rhythm."
   },
   {
    "id": 140,
    "tur": "html",
-   "tr": "Her ay yenileyip kendi duygusal ritmini izlemek isteyenlere."
+   "tr": "Yoğun bir dönemden geçen",
+   "hazir": "Going through an intense time"
   },
   {
    "id": 141,
    "tur": "html",
-   "tr": "Yoğun bir dönemden geçen"
+   "tr": "Kararların, ilişkilerin ya da işlerin yoğunlaştığı bir ayda pusula arayanlara.",
+   "hazir": "For anyone looking for a compass in a month when decisions, relationships or work are piling up."
   },
   {
    "id": 142,
    "tur": "html",
-   "tr": "Kararların, ilişkilerin ya da işlerin yoğunlaştığı bir ayda pusula arayanlara."
+   "tr": "Nasıl çalışır?",
+   "hazir": "How does it work?"
   },
   {
    "id": 143,
    "tur": "html",
-   "tr": "Nasıl çalışır?"
+   "tr": "Üç adımda raporun e-postanda.",
+   "hazir": "Your report in your inbox in three steps."
   },
   {
    "id": 144,
    "tur": "html",
-   "tr": "Üç adımda raporun e-postanda."
+   "tr": "Bilgilerini gir",
+   "hazir": "Enter your details"
   },
   {
    "id": 145,
    "tur": "html",
-   "tr": "Bilgilerini gir"
+   "tr": "Doğum tarihi, saati ve yerin — 30 saniye sürer. Saatini bilmiyorsan da alabilirsin.",
+   "hazir": "Your birth date, time and place — it takes 30 seconds. You can order even if you don’t know your birth time."
   },
   {
    "id": 146,
    "tur": "html",
-   "tr": "Doğum tarihi, saati ve yerin — 30 saniye sürer. Saatini bilmiyorsan da alabilirsin."
+   "tr": "Güvenle öde",
+   "hazir": "Pay securely"
   },
   {
    "id": 147,
    "tur": "html",
-   "tr": "Güvenle öde"
+   "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz.",
+   "hazir": "Complete your payment by card through our secure checkout. Your card details are never stored."
   },
   {
    "id": 148,
    "tur": "html",
-   "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz."
+   "tr": "Hazır olunca e-postanda",
+   "hazir": "In your inbox when it’s ready"
   },
   {
    "id": 149,
    "tur": "html",
-   "tr": "Hazır olunca e-postanda"
+   "tr": "Raporun sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin.",
+   "hazir": "Your report is prepared just for you and sent to your inbox as a PDF when it’s ready. It’s yours to keep."
   },
   {
    "id": 150,
    "tur": "html",
-   "tr": "Raporun sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin."
+   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=lunar_return\">✦ Ay Raporumu Hazırlat — ₺120</a>\n  ",
+   "hazir": "\n    <a class=\"dh-btn\" href=\"order.html?type=lunar_return\">✦ Get My Lunar Return Report — {{PRICE:lunar_return}}</a>\n  "
   },
   {
    "id": 151,
-   "tur": "html",
-   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=lunar_return\">✦ Ay Raporumu Hazırlat — ₺120</a>\n  "
-  },
-  {
-   "id": 152,
    "tur": "html",
    "tr": "Sıkça sorulan sorular",
    "hazir": "Frequently asked questions"
   },
   {
+   "id": 152,
+   "tur": "html",
+   "tr": "Aklına takılanların cevabı burada.",
+   "hazir": "Answers to the questions on your mind."
+  },
+  {
    "id": 153,
    "tur": "html",
-   "tr": "Aklına takılanların cevabı burada."
+   "tr": "Satın almadan önce örnek rapor görebilir miyim?",
+   "hazir": "Can I see a sample report before I buy?"
   },
   {
    "id": 154,
    "tur": "html",
-   "tr": "Satın almadan önce örnek rapor görebilir miyim?"
+   "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır.",
+   "hazir": "Yes. Use the “See the 3-page sample report” button on this page to open a 3-page sample version taken from a real report, using “Sample Person” details. The sample shows you 3 pages of the report; yours is fully personalized and prepared at full length."
   },
   {
    "id": 155,
    "tur": "html",
-   "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır."
+   "tr": "Lunar Return raporu hangi dönemi kapsıyor?",
+   "hazir": "What period does the Lunar Return report cover?"
   },
   {
    "id": 156,
    "tur": "html",
-   "tr": "Lunar Return raporu hangi dönemi kapsıyor?"
+   "tr": "Ay'ın doğum derecene döndüğü andan, bir sonraki dönüşüne kadar olan yaklaşık bir aylık dönemi (yaklaşık 27,3 gün). Rapor, içinde bulunduğun ay döngüsünün duygusal haritasını okur.",
+   "hazir": "The roughly one-month period from the moment the Moon returns to your birth degree until its next return (about 27.3 days). The report reads the emotional chart of the lunar cycle you're in."
   },
   {
    "id": 157,
    "tur": "html",
-   "tr": "Ay'ın doğum derecene döndüğü andan, bir sonraki dönüşüne kadar olan yaklaşık bir aylık dönemi (yaklaşık 27,3 gün). Rapor, içinde bulunduğun ay döngüsünün duygusal haritasını okur."
+   "tr": "Solar Return raporundan farkı ne?",
+   "hazir": "How is it different from the Solar Return report?"
   },
   {
    "id": 158,
    "tur": "html",
-   "tr": "Solar Return raporundan farkı ne?"
+   "tr": "Solar Return bütün bir yılı (Güneş'in dönüşü) okur; Lunar Return ise onun içindeki tek bir ayı (Ay'ın dönüşü) yakın plana alır. Biri büyük resim, diğeri o resmin bu ayki karesi. İkisi birbirini tamamlar.",
+   "hazir": "A Solar Return reads a whole year (the Sun's return); a Lunar Return zooms in on a single month within it (the Moon's return). One is the big picture, the other is this month's frame of that picture. The two complement each other."
   },
   {
    "id": 159,
    "tur": "html",
-   "tr": "Solar Return bütün bir yılı (Güneş'in dönüşü) okur; Lunar Return ise onun içindeki tek bir ayı (Ay'ın dönüşü) yakın plana alır. Biri büyük resim, diğeri o resmin bu ayki karesi. İkisi birbirini tamamlar."
+   "tr": "Ay hep aynı yerde çıkıyorsa her ay ne değişiyor?",
+   "hazir": "If the Moon always lands in the same place, what changes each month?"
   },
   {
    "id": 160,
    "tur": "html",
-   "tr": "Ay hep aynı yerde çıkıyorsa her ay ne değişiyor?"
+   "tr": "Güzel soru. Lunar Return'de Ay her zaman doğum haritandaki aynı derecededir — ama her ay farklı bir eve düşer ve etrafındaki tüm gezegenler, yükselen, açılar değişir. Bu ayı ötekinden ayıran işte bu tablodur; her ay bambaşka bir duygusal hikâye anlatır.",
+   "hazir": "Good question. In a Lunar Return the Moon is always at the same degree as in your birth chart — but each month it falls in a different house, and all the planets around it, the Ascendant and the aspects change. That picture is what sets one month apart from another; each month tells a completely different emotional story."
   },
   {
    "id": 161,
    "tur": "html",
-   "tr": "Güzel soru. Lunar Return'de Ay her zaman doğum haritandaki aynı derecededir — ama her ay farklı bir eve düşer ve etrafındaki tüm gezegenler, yükselen, açılar değişir. Bu ayı ötekinden ayıran işte bu tablodur; her ay bambaşka bir duygusal hikâye anlatır."
+   "tr": "Doğum saatimi bilmiyorum, yine de alabilir miyim?",
+   "hazir": "I don’t know my birth time. Can I still order?"
   },
   {
    "id": 162,
    "tur": "html",
-   "tr": "Doğum saatimi bilmiyorum, yine de alabilir miyim?"
+   "tr": "Alabilirsin. Saatini bilmiyorsan varsayılan olarak 12:00 kullanılır; gezegen konumların doğru hesaplanır. Yalnızca yükselen ve ev konumları saate bağlı olduğu için tam kesinlik taşımayabilir. Saatini biliyorsan girmen raporu belirgin şekilde isabetli kılar.",
+   "hazir": "Yes. If you don't know your birth time, 12:00 noon is used by default and your planet positions are still calculated correctly. Only the rising sign and house positions depend on the time, so they may not be fully precise. If you do know your time, entering it makes the report noticeably more accurate."
   },
   {
    "id": 163,
    "tur": "html",
-   "tr": "Alabilirsin. Saatini bilmiyorsan varsayılan olarak 12:00 kullanılır; gezegen konumların doğru hesaplanır. Yalnızca yükselen ve ev konumları saate bağlı olduğu için tam kesinlik taşımayabilir. Saatini biliyorsan girmen raporu belirgin şekilde isabetli kılar."
+   "tr": "Raporum ne kadar sürede ve hangi formatta gelir?",
+   "hazir": "How soon will my report arrive, and in what format?"
   },
   {
    "id": 164,
    "tur": "html",
-   "tr": "Raporum ne kadar sürede ve hangi formatta gelir?"
+   "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir (12+ sayfa). Gelen kutunda göremezsen spam / gereksiz klasörünü kontrol etmeyi unutma.",
+   "hazir": "Once your payment is confirmed, your report is prepared just for you and emailed as a PDF as soon as it's ready (12+ pages). If you don't see it in your inbox, check your spam/junk folder."
   },
   {
    "id": 165,
    "tur": "html",
-   "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir (12+ sayfa). Gelen kutunda göremezsen spam / gereksiz klasörünü kontrol etmeyi unutma."
+   "tr": "İade veya iptal mümkün mü?",
+   "hazir": "Can I get a refund or cancel?"
   },
   {
    "id": 166,
    "tur": "html",
-   "tr": "İade veya iptal mümkün mü?"
+   "tr": "Raporlar sana özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>.",
+   "hazir": "Reports are personalized digital products created on demand, so they can't be refunded once they've been generated. But if a technical error means your report isn't generated or doesn't reach you, we'll generate it again or refund you. You'll find the details in our <a href=\"mesafeli-satis.html\">Terms of Sale</a>."
   },
   {
    "id": 167,
-   "tur": "html",
-   "tr": "Raporlar sana özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>."
+   "tur": "attr",
+   "tr": "Konuyu yakından tanı",
+   "ad": "aria-label",
+   "hazir": "Get to know the topic"
   },
   {
    "id": 168,
-   "tur": "attr",
+   "tur": "html",
    "tr": "Konuyu yakından tanı",
-   "ad": "aria-label"
+   "hazir": "Get to know the topic"
   },
   {
    "id": 169,
    "tur": "html",
-   "tr": "Konuyu yakından tanı"
+   "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır.",
+   "hazir": "Before you get your report, or while you read it, these guides and free tools explain the basics in plain language."
   },
   {
    "id": 170,
    "tur": "html",
-   "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır."
+   "tr": "<a href=\"/ay-burcu-nedir.html\">Ay burcu nedir?</a><a href=\"/dolunay-yeni-ay-ay-dongusu.html\">Ay döngüsü rehberi</a><a href=\"/bugun-gokyuzu.html\">Bugün gökyüzü (günlük veri)</a><a href=\"/ay-takvimi.html\">Ay takvimi</a>",
+   "hazir": "<a href=\"/ay-burcu-nedir.html\">What is a Moon sign?</a><a href=\"/dolunay-yeni-ay-ay-dongusu.html\">Lunar cycle guide</a><a href=\"/bugun-gokyuzu.html\">Today's sky (daily data)</a><a href=\"/ay-takvimi.html\">Moon calendar</a>"
   },
   {
    "id": 171,
-   "tur": "html",
-   "tr": "<a href=\"/ay-burcu-nedir.html\">Ay burcu nedir?</a><a href=\"/dolunay-yeni-ay-ay-dongusu.html\">Ay döngüsü rehberi</a><a href=\"/bugun-gokyuzu.html\">Bugün gökyüzü (günlük veri)</a><a href=\"/ay-takvimi.html\">Ay takvimi</a>"
-  },
-  {
-   "id": 172,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
+   "id": 172,
+   "tur": "html",
+   "tr": "Tamamlayıcı raporlar",
+   "hazir": "Complementary reports"
+  },
+  {
    "id": 173,
    "tur": "html",
-   "tr": "Tamamlayıcı raporlar"
+   "tr": "Bu raporla birlikte iyi gider",
+   "hazir": "Pairs well with this report"
   },
   {
    "id": 174,
    "tur": "html",
-   "tr": "Bu raporla birlikte iyi gider"
+   "tr": "<b>Progresyon — Ruhsal Olgunlaşma Haritası</b><span>Hayat döngündeki evren, progres Ay&#x27;ın 3 yıllık takvimi ve yaklaşan dönüm noktaları.</span><em>12+ sayfa PDF · ₺300</em>",
+   "hazir": "<b>Progressions — Your Inner Growth Chart</b><span>The stage you’re at in your life cycle, a 3-year calendar of your progressed Moon and the turning points coming up.</span><em>12+ page PDF · {{PRICE:progresyon}}</em>"
   },
   {
    "id": 175,
    "tur": "html",
-   "tr": "<b>Progresyon — Ruhsal Olgunlaşma Haritası</b><span>Hayat döngündeki evren, progres Ay&#x27;ın 3 yıllık takvimi ve yaklaşan dönüm noktaları.</span><em>12+ sayfa PDF · ₺300</em>"
+   "tr": "<b>Solar Return (Kişisel Yıl Haritası)</b><span>Doğum gününden doğum gününe kişisel yeni yılının haritası ve temaları.</span><em>14+ sayfa PDF · ₺200</em>",
+   "hazir": "<b>Solar Return (Your Personal Year Chart)</b><span>The chart and themes of your personal new year, from one birthday to the next.</span><em>14+ page PDF · {{PRICE:solar_return}}</em>"
   },
   {
    "id": 176,
-   "tur": "html",
-   "tr": "<b>Solar Return (Kişisel Yıl Haritası)</b><span>Doğum gününden doğum gününe kişisel yeni yılının haritası ve temaları.</span><em>14+ sayfa PDF · ₺200</em>"
-  },
-  {
-   "id": 177,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 177,
+   "tur": "html",
+   "tr": "Bu ayı bilinçli yaşa",
+   "hazir": "Live this month with intention"
+  },
+  {
    "id": 178,
    "tur": "html",
-   "tr": "Bu ayı bilinçli yaşa"
+   "tr": "Ay'ın doğum derecene döndüğü an, önündeki bir ayın tohumunu taşıyor. Gel, birlikte okuyalım.",
+   "hazir": "The moment the Moon returns to your birth degree carries the seed of the month ahead. Come, let's read it together."
   },
   {
    "id": 179,
    "tur": "html",
-   "tr": "Ay'ın doğum derecene döndüğü an, önündeki bir ayın tohumunu taşıyor. Gel, birlikte okuyalım."
+   "tr": "<b>₺120</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:lunar_return}}</b> · one-time payment"
   },
   {
    "id": 180,
    "tur": "html",
-   "tr": "<b>₺120</b> · tek seferlik ödeme"
+   "tr": "✦ Ay Raporumu Hazırlat",
+   "hazir": "✦ Get My Lunar Return Report"
   },
   {
    "id": 181,
    "tur": "html",
-   "tr": "✦ Ay Raporumu Hazırlat"
+   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin",
+   "hazir": "Delivered to your inbox when ready · a PDF that’s yours to keep"
   },
   {
    "id": 182,
    "tur": "html",
-   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin"
+   "tr": "\n    Bu rapor öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  ",
+   "hazir": "\n    This report is meant for self-awareness and guidance. It is not a definitive prediction and is not a substitute for medical, psychological, legal or financial advice. Your decisions are always your own.\n  "
   },
   {
    "id": 183,
    "tur": "html",
-   "tr": "\n    Bu rapor öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  "
+   "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n",
+   "hazir": "\n  © 2026 Astro Yuvam — All rights reserved.<br>\n  <a href=\"/hakkimizda.html\">About Us</a> · <a href=\"/fiyatlar.html\">Prices</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Free Tools</a><br>\n  <a href=\"gizlilik-kvkk.html\">Privacy Policy</a> ·\n  <a href=\"mesafeli-satis.html\">Distance Sales Agreement</a>\n"
   },
   {
    "id": 184,
-   "tur": "html",
-   "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n"
-  },
-  {
-   "id": 185,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 186,
+   "id": 185,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 187,
+   "id": 186,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 188,
+   "id": 187,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

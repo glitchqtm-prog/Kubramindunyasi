@@ -272,7 +272,7 @@ async function fisilti(){
     const paras = temiz.split(/\n{2,}|\n/).map(s => s.trim()).filter(Boolean);
     $("#w-text").innerHTML = paras.map(p => `<p>${escapeHtml(p)}</p>`).join("") || "<p>—</p>";
   }catch(e){
-    $("#w-text").innerHTML = `<p class="error">Today's sky couldn't be loaded right now.<br><button onclick="fisilti()">Try again</button></p>` || `<p class="error">Bugünün göğü şu an okunamadı.<br><button onclick="fisilti()">Tekrar dene</button></p>`;
+    $("#w-text").innerHTML = `<p class="error">Today's sky can't be read right now.<br><button onclick="fisilti()">Try again</button></p>`;
   }
 }
 
@@ -284,7 +284,7 @@ async function gokyuzu(){
     if(!d.ok) throw new Error();
 
     // Çark
-    $("#wheel").innerHTML = d["svg"] || "";
+    $("#wheel").innerHTML = d.svg || "";
     $("#wheel-cap").textContent = "Updated: " + (d.guncellenme||"");
 
     // Ay evresi
@@ -331,7 +331,7 @@ async function gokyuzu(){
       $("#el-panel").hidden = false;
     }
   }catch(e){
-    $("#wheel").innerHTML = `<p class="error">The sky couldn't be calculated right now.<br><button onclick="gokyuzu()">Try again</button></p>` || `<p class="error">Gökyüzü şu an hesaplanamadı.<br><button onclick="gokyuzu()">Tekrar dene</button></p>`;
+    $("#wheel").innerHTML = `<p class="error">The sky can't be calculated right now.<br><button onclick="gokyuzu()">Try again</button></p>`;
   }
 }
 

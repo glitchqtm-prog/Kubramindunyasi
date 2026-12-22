@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Kariyer ve Meslek Haritası Raporu – Sana Uygun Meslekler, 14+ Sayfa PDF | Astro Yuvam"
+   "tr": "Kariyer ve Meslek Haritası Raporu – Sana Uygun Meslekler, 14+ Sayfa PDF | Astro Yuvam",
+   "hazir": "Career Astrology Report: Best Careers for Your Birth Chart | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Doğum haritandaki kariyer göstergelerinden sana en uygun 3 meslek alanını, çalışma tarzını, para kazanma yolunu ve önümüzdeki 24 ayın fırsat dönemlerini tarihleriyle veren kişiye özel kariyer raporu.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "A personal career astrology report: the 3 career fields that suit you best, your working style, how you earn money, and dated opportunities over 24 months."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Kariyer ve Meslek Haritası Raporu – Sana Uygun Meslekler, 14+ Sayfa PDF | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Career & Vocation Chart Report – Careers That Suit You, 14+ Page PDF | Astro Yuvam"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Doğum haritandaki kariyer göstergelerinden sana en uygun 3 meslek alanını, çalışma tarzını, para kazanma yolunu ve önümüzdeki 24 ayın fırsat dönemlerini tarihleriyle veren kişiye özel kariyer raporu.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "A personal career astrology report: the 3 career fields that suit you best, your working style, how you earn money, and dated opportunities over 24 months."
   },
   {
    "id": 9,
@@ -60,6 +65,11 @@
    "tr": [
     "Kişiye Özel Kariyer ve Meslek Haritası Raporu",
     "Doğum haritandaki kariyer göstergelerinden sana en uygun 3 meslek alanını, çalışma tarzını, para kazanma yolunu ve önümüzdeki 24 ayın fırsat dönemlerini tarihleriyle veren kişiye özel kariyer raporu.",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Personal Career & Vocation Chart Report",
+    "A personal career astrology report: the 3 career fields that suit you best, your working style, how you earn money, and dated opportunities over 24 months.",
     "Astro Yuvam"
    ]
   },
@@ -123,759 +133,899 @@
   {
    "id": 19,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 20,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 20,
+   "tur": "html",
+   "tr": "Kariyer Haritası · PDF Rapor",
+   "hazir": "Career Chart · PDF Report"
+  },
+  {
    "id": 21,
    "tur": "html",
-   "tr": "Kariyer Haritası · PDF Rapor"
+   "tr": "Hangi işte <em>parlarsın?</em>",
+   "hazir": "What kind of work makes you <em>shine?</em>"
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "Hangi işte <em>parlarsın?</em>"
+   "tr": "Hangi işte parlarsın, paran nereden akar, ne zaman yükselirsin? Bu rapor doğum haritandaki <b style=\"color:var(--dh-ink)\">kariyer göstergelerini tek tek okuyarak</b> net cevaplar verir.",
+   "hazir": "What work makes you shine, where does your money flow from, when will you rise? This report gives clear answers by <b style=\"color:var(--dh-ink)\">reading the career indicators in your birth chart one by one</b>."
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "Hangi işte parlarsın, paran nereden akar, ne zaman yükselirsin? Bu rapor doğum haritandaki <b style=\"color:var(--dh-ink)\">kariyer göstergelerini tek tek okuyarak</b> net cevaplar verir."
+   "tr": "\n    <span><b>14+</b> sayfa</span><span><b>3</b> meslek alanı + somut meslekler</span><span><b>24</b> aylık kariyer takvimi</span><span>Para kazanma yolun</span><span>E-postana <b>PDF</b></span><span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  ",
+   "hazir": "\n    <span><b>14+</b> pages</span><span><b>3</b> career fields + concrete jobs</span><span><b>24</b>-month career calendar</span><span>How you earn money</span><span><b>PDF</b> to your inbox</span><span>📄 <b>3</b>-page sample version</span>\n  "
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "\n    <span><b>14+</b> sayfa</span><span><b>3</b> meslek alanı + somut meslekler</span><span><b>24</b> aylık kariyer takvimi</span><span>Para kazanma yolun</span><span>E-postana <b>PDF</b></span><span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  "
+   "tr": "<b>₺350</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:vedik}}</b> · one-time payment"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "<b>₺350</b> · tek seferlik ödeme"
+   "tr": "✦ Raporumu Hazırlat",
+   "hazir": "✦ Get My Report"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "✦ Raporumu Hazırlat"
+   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin",
+   "hazir": "Delivered to your inbox when ready · a PDF that’s yours to keep"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin"
+   "tr": "Tamamen kişiye özel",
+   "hazir": "Fully personalized"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "Tamamen kişiye özel"
+   "tr": "Senin gerçek verinle baştan hesaplanır",
+   "hazir": "Calculated from scratch with your real data"
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Senin gerçek verinle baştan hesaplanır"
+   "tr": "E-postana PDF",
+   "hazir": "PDF to your inbox"
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "E-postana PDF"
+   "tr": "Hazır olduğunda e-postana gönderilir",
+   "hazir": "Sent to your inbox as soon as it’s ready"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Hazır olduğunda e-postana gönderilir"
+   "tr": "Güvenli ödeme",
+   "hazir": "Secure checkout"
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Güvenli ödeme"
+   "tr": "SSL şifreli · kart bilgisi saklanmaz",
+   "hazir": "SSL encrypted · card details never stored"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "SSL şifreli · kart bilgisi saklanmaz"
+   "tr": "Ömür boyu erişim",
+   "hazir": "Lifetime access"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Ömür boyu erişim"
+   "tr": "PDF senin — istediğin zaman tekrar oku",
+   "hazir": "The PDF is yours — reread it any time"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "PDF senin — istediğin zaman tekrar oku"
+   "tr": "İlk sayfada net cevabın",
+   "hazir": "A clear answer on page one"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "İlk sayfada net cevabın"
+   "tr": "Raporun ilk sayfasında cevabın hazır: sana en uygun 3 alan, kariyerinin kaptanı, paranın en rahat aktığı kanal ve önümüzdeki en güçlü kariyer dönemin.",
+   "hazir": "Your answer is ready on the first page of your report: the 3 fields that suit you best, the captain of your career, the channel your money flows through most easily, and your strongest career period ahead."
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Raporun ilk sayfasında cevabın hazır: sana en uygun 3 alan, kariyerinin kaptanı, paranın en rahat aktığı kanal ve önümüzdeki en güçlü kariyer dönemin."
+   "tr": "Kısa ve net cevap",
+   "hazir": "The short answer"
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "Kısa ve net cevap"
+   "tr": "Kariyerinin kısa cevabı",
+   "hazir": "Your career's short answer"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "Kariyerinin kısa cevabı"
+   "tr": "Sana en uygun alanlar",
+   "hazir": "The fields that suit you best"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "Sana en uygun alanlar"
+   "tr": "İletişim ve medya · Eğitim ve danışmanlık · Finans",
+   "hazir": "Communication & media · Education & consulting · Finance"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "İletişim ve medya · Eğitim ve danışmanlık · Finans"
+   "tr": "Kariyerinin kaptanı",
+   "hazir": "The captain of your career"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "Kariyerinin kaptanı"
+   "tr": "Jüpiter — Yay burcunda, 10. evde",
+   "hazir": "Jupiter — in Sagittarius, in the 10th house"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "Jüpiter — Yay burcunda, 10. evde"
+   "tr": "En güçlü kariyer dönemin",
+   "hazir": "Your strongest career period"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "En güçlü kariyer dönemin"
+   "tr": "Eylül 2027 – Ekim 2027",
+   "hazir": "September 2027 – October 2027"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Eylül 2027 – Ekim 2027"
+   "tr": "Transit Jüpiter → MC üçgen",
+   "hazir": "Transit Jupiter → MC trine"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "Transit Jüpiter → MC üçgen"
+   "tr": "Para kazanma yolun",
+   "hazir": "How you earn money"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Para kazanma yolun"
+   "tr": "Kendi emeğin, yeteneğin ve birikimlerinle",
+   "hazir": "Through your own work, talent and savings"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Kendi emeğin, yeteneğin ve birikimlerinle"
+   "tr": "2. ev yöneticisi Venüs, Boğa burcunda ve 2. evde",
+   "hazir": "2nd house ruler Venus, in Taurus and in the 2nd house"
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "2. ev yöneticisi Venüs, Boğa burcunda ve 2. evde"
+   "tr": "Örnek görünüm — seninki kendi doğum bilgilerinden hesaplanır.",
+   "hazir": "Sample view — yours is calculated from your own birth details."
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Örnek görünüm — seninki kendi doğum bilgilerinden hesaplanır."
+   "tr": "Tam olarak ne alıyorsun?",
+   "hazir": "What exactly do you get?"
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "Tam olarak ne alıyorsun?"
+   "tr": "Raporun içindeki her bölümü satın almadan önce burada görüyorsun. Meslek alanlarından para yoluna, yeteneklerinden 24 aylık takvimine kadar.",
+   "hazir": "You see every section of the report here before you buy, from your career fields to your path to money, and from your talents to your 24-month calendar."
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "Raporun içindeki her bölümü satın almadan önce burada görüyorsun. Meslek alanlarından para yoluna, yeteneklerinden 24 aylık takvimine kadar."
+   "tr": "sayfa",
+   "hazir": "pages"
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "sayfa"
+   "tr": "meslek alanı taraması",
+   "hazir": "career fields scanned"
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "meslek alanı taraması"
+   "tr": "aylık takvim",
+   "hazir": "month calendar"
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "aylık takvim"
+   "tr": "ana bölüm",
+   "hazir": "main sections"
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "ana bölüm"
+   "tr": "I",
+   "hazir": "I"
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "I"
+   "tr": "Sana En Uygun Meslek Alanları",
+   "hazir": "The Career Fields That Suit You Best"
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "Sana En Uygun Meslek Alanları"
+   "tr": "Haritandaki kariyer göstergelerinin 12 meslek alanıyla eşleştirilmesinden çıkan en güçlü 3 alan; her biri için somut meslek ve rol örnekleri.",
+   "hazir": "The 3 strongest fields that come out of matching the career indicators in your chart against 12 career fields, with concrete job and role examples for each."
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "Haritandaki kariyer göstergelerinin 12 meslek alanıyla eşleştirilmesinden çıkan en güçlü 3 alan; her biri için somut meslek ve rol örnekleri."
+   "tr": "En uygun 3 alan ve haritadaki gerekçesi",
+   "hazir": "Your top 3 fields and the reasons in your chart"
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "En uygun 3 alan ve haritadaki gerekçesi"
+   "tr": "Her alan için 4–6 somut meslek/rol",
+   "hazir": "4–6 concrete jobs/roles for each field"
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "Her alan için 4–6 somut meslek/rol"
+   "tr": "Bu alanlarda nasıl öne çıkarsın",
+   "hazir": "How you stand out in these fields"
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "Bu alanlarda nasıl öne çıkarsın"
+   "tr": "Meslek alanı grafiği",
+   "hazir": "Career field chart"
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "Meslek alanı grafiği"
+   "tr": "II",
+   "hazir": "II"
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "II"
+   "tr": "Kariyerinin Kaptanı ve Tepe Noktan",
+   "hazir": "The Captain of Your Career and Your Midheaven"
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "Kariyerinin Kaptanı ve Tepe Noktan"
+   "tr": "MC (tepe noktası), MC'nin modern ve klasik yöneticisi, 10. evdeki gezegenler ve en yüksek gezegen.",
+   "hazir": "The MC (Midheaven), its modern and traditional rulers, planets in the 10th house and your most elevated planet."
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "MC (tepe noktası), MC'nin modern ve klasik yöneticisi, 10. evdeki gezegenler ve en yüksek gezegen."
+   "tr": "MC: toplumdaki rolün",
+   "hazir": "MC: your role in society"
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "MC: toplumdaki rolün"
+   "tr": "MC yöneticisi: kariyerin hangi alan üzerinden yürüyor",
+   "hazir": "MC ruler: the area your career runs through"
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "MC yöneticisi: kariyerin hangi alan üzerinden yürüyor"
+   "tr": "Köşelerdeki gezegenler: en görünür enerjin",
+   "hazir": "Planets on the angles: your most visible energy"
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "Köşelerdeki gezegenler: en görünür enerjin"
+   "tr": "Dışarıdan en çok görülen yanın",
+   "hazir": "The side of you others see most"
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Dışarıdan en çok görülen yanın"
+   "tr": "III",
+   "hazir": "III"
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "III"
+   "tr": "Çalışma Tarzın ve Para Yolun",
+   "hazir": "Your Working Style and Your Path to Money"
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "Çalışma Tarzın ve Para Yolun"
+   "tr": "6. ev, Mars ve Satürn ile ideal iş ortamın; 2. ev ve yöneticisiyle paranın en rahat aktığı kanal.",
+   "hazir": "Your ideal work environment, from the 6th house, Mars and Saturn; the channel your money flows through most easily, from the 2nd house and its ruler."
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "6. ev, Mars ve Satürn ile ideal iş ortamın; 2. ev ve yöneticisiyle paranın en rahat aktığı kanal."
+   "tr": "Tek başına mı ekip içinde mi, esnek mi düzenli mi",
+   "hazir": "Solo or in a team, flexible or structured"
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "Tek başına mı ekip içinde mi, esnek mi düzenli mi"
+   "tr": "Kaçınman gereken iş ortamı",
+   "hazir": "The work environment to avoid"
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "Kaçınman gereken iş ortamı"
+   "tr": "Para kazanma kanalın",
+   "hazir": "Your channel for earning money"
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "Para kazanma kanalın"
+   "tr": "Bolluk için pratik öneriler",
+   "hazir": "Practical tips for abundance"
   },
   {
    "id": 77,
    "tur": "html",
-   "tr": "Bolluk için pratik öneriler"
+   "tr": "IV",
+   "hazir": "IV"
   },
   {
    "id": 78,
    "tur": "html",
-   "tr": "IV"
+   "tr": "Yeteneklerin ve Kariyer Sınavların",
+   "hazir": "Your Talents and Your Career Tests"
   },
   {
    "id": 79,
    "tur": "html",
-   "tr": "Yeteneklerin ve Kariyer Sınavların"
+   "tr": "Kariyer süper gücün ve seni zorlayan tekrar eden iş kalıpları; nasıl aşılacağıyla.",
+   "hazir": "Your career superpower and the repeating work patterns that challenge you, with how to get past them."
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "Kariyer süper gücün ve seni zorlayan tekrar eden iş kalıpları; nasıl aşılacağıyla."
+   "tr": "Güçlü asaletli gezegenin ve MC açıları",
+   "hazir": "Your strongly dignified planet and MC aspects"
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "Güçlü asaletli gezegenin ve MC açıları"
+   "tr": "Kariyer süper gücün",
+   "hazir": "Your career superpower"
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "Kariyer süper gücün"
+   "tr": "Tekrar eden iş kalıpları",
+   "hazir": "Repeating work patterns"
   },
   {
    "id": 83,
    "tur": "html",
-   "tr": "Tekrar eden iş kalıpları"
+   "tr": "Sınavları fırsata çevirme yolları",
+   "hazir": "Ways to turn tests into opportunities"
   },
   {
    "id": 84,
    "tur": "html",
-   "tr": "Sınavları fırsata çevirme yolları"
+   "tr": "V",
+   "hazir": "V"
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "V"
+   "tr": "Önümüzdeki 24 Ay: Kariyer Takvimin",
+   "hazir": "The Next 24 Months: Your Career Calendar"
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "Önümüzdeki 24 Ay: Kariyer Takvimin"
+   "tr": "Gerçek gezegen hareketlerinden hesaplanan fırsat ve dikkat dönemleri — tarih tarih, somut senaryolarla.",
+   "hazir": "Opportunity periods and periods to watch, calculated from real planetary movements — date by date, with concrete scenarios."
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "Gerçek gezegen hareketlerinden hesaplanan fırsat ve dikkat dönemleri — tarih tarih, somut senaryolarla."
+   "tr": "Fırsat dönemleri (terfi, teklif, görünürlük)",
+   "hazir": "Opportunity periods (promotions, offers, visibility)"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "Fırsat dönemleri (terfi, teklif, görünürlük)"
+   "tr": "Dikkat dönemleri (sorumluluk, yeniden yapılanma)",
+   "hazir": "Periods to watch (responsibility, restructuring)"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "Dikkat dönemleri (sorumluluk, yeniden yapılanma)"
+   "tr": "Jüpiter ve Satürn'ün 10., 6. ve 2. ev geçişleri",
+   "hazir": "Jupiter's and Saturn's transits through your 10th, 6th and 2nd houses"
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "Jüpiter ve Satürn'ün 10., 6. ve 2. ev geçişleri"
+   "tr": "Zaman çizelgesi (görsel)",
+   "hazir": "Timeline (visual)"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "Zaman çizelgesi (görsel)"
+   "tr": "Sana özel kariyer stratejisi",
+   "hazir": "Your personal career strategy"
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Sana özel kariyer stratejisi"
+   "tr": "Teknik ek: hesaplanan tüm temaslar",
+   "hazir": "Technical appendix: every calculated contact"
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "Teknik ek: hesaplanan tüm temaslar"
+   "tr": "Satın almadan önce gör",
+   "hazir": "See it before you buy"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "Satın almadan önce gör"
+   "tr": "Raporun dilinden bir bölüm — hesaplanan her bulgu, sana ne söylediği ve ne yapabileceğinle birlikte anlatılıyor.",
+   "hazir": "A passage in the report's own voice: every calculated finding comes with what it tells you and what you can do with it."
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "Raporun dilinden bir bölüm — hesaplanan her bulgu, sana ne söylediği ve ne yapabileceğinle birlikte anlatılıyor."
+   "tr": "Rapordan bir bölüm",
+   "hazir": "An excerpt from the report"
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "Rapordan bir bölüm"
+   "tr": "Kariyerinin Kaptanı: 10. Evde Jüpiter",
+   "hazir": "The Captain of Your Career: Jupiter in the 10th House"
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "Kariyerinin Kaptanı: 10. Evde Jüpiter"
+   "tr": "MC'nin yöneticisi Jüpiter, kendi burcu Yay'da ve doğrudan 10. evde: kariyerin kaptanı hem güçlü hem de sahnenin tam ortasında. Bu, bir işte uzun süre “arka planda kalmayı” zorlaştıran bir yerleşimdir; bilgin, bakış açın ve öğretme becerin er ya da geç seni görünür bir konuma taşır.",
+   "hazir": "Jupiter, the ruler of your MC, is in its own sign of Sagittarius and right in the 10th house: the captain of your career is both strong and center stage. This placement makes it hard to “stay in the background” at work for long; sooner or later your knowledge, your perspective and your gift for teaching carry you into a visible position."
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "MC'nin yöneticisi Jüpiter, kendi burcu Yay'da ve doğrudan 10. evde: kariyerin kaptanı hem güçlü hem de sahnenin tam ortasında. Bu, bir işte uzun süre “arka planda kalmayı” zorlaştıran bir yerleşimdir; bilgin, bakış açın ve öğretme becerin er ya da geç seni görünür bir konuma taşır."
+   "tr": "Somut hayatta bu; eğitim veren, yol gösteren, bir alanın “bilen kişisi” olarak tanınan rollerde parlamak demek. Bir şirkette çalışıyorsan, ekip içi eğitimleri üstlenmek ya da bir projenin dışa dönük sunumunu yapmak, seni en hızlı yukarı taşıyacak adımlardır.",
+   "hazir": "In real life, this means shining in roles where you teach, guide and become known as the person who “knows” a field. If you work in a company, taking on in-house training or presenting a project to the outside world are the steps that will move you up fastest."
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "Somut hayatta bu; eğitim veren, yol gösteren, bir alanın “bilen kişisi” olarak tanınan rollerde parlamak demek. Bir şirkette çalışıyorsan, ekip içi eğitimleri üstlenmek ya da bir projenin dışa dönük sunumunu yapmak, seni en hızlı yukarı taşıyacak adımlardır."
+   "tr": "<span class=\"pill\">🧭 Haritadaki gerekçe</span><span class=\"pill\">💼 Somut meslekler</span><span class=\"pill\">📈 Nasıl öne çıkarsın</span>",
+   "hazir": "<span class=\"pill\">🧭 The reasons in your chart</span><span class=\"pill\">💼 Concrete jobs</span><span class=\"pill\">📈 How you stand out</span>"
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "<span class=\"pill\">🧭 Haritadaki gerekçe</span><span class=\"pill\">💼 Somut meslekler</span><span class=\"pill\">📈 Nasıl öne çıkarsın</span>"
+   "tr": "📄 3 sayfalık örnek raporu incele",
+   "hazir": "📄 See the 3-page sample report"
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "📄 3 sayfalık örnek raporu incele"
+   "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle",
+   "hazir": "A 3-page sample version · taken from a real report, using “Sample Person” details"
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle"
+   "tr": "Peki bu rapor neye dayanıyor?",
+   "hazir": "So what is this report based on?"
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Peki bu rapor neye dayanıyor?"
+   "tr": "Meslek astrolojisi haritadaki belirli göstergeleri bir arada okur. Bu rapor her göstergeyi ayrı hesaplar, sonra birlikte değerlendirir.",
+   "hazir": "Career astrology reads certain indicators in the chart together. This report calculates each indicator separately, then weighs them together."
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "Meslek astrolojisi haritadaki belirli göstergeleri bir arada okur. Bu rapor her göstergeyi ayrı hesaplar, sonra birlikte değerlendirir."
+   "tr": "Gerçek astronomik veri",
+   "hazir": "Real astronomical data"
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "Gerçek astronomik veri"
+   "tr": "Gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile yüksek hassasiyetle hesaplanır. Tahmin yok — gerçek gökyüzü.",
+   "hazir": "Planet positions are calculated with high precision using the <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b>, the standard in professional astrology software. No guesswork — the real sky."
   },
   {
    "id": 106,
    "tur": "html",
-   "tr": "Gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile yüksek hassasiyetle hesaplanır. Tahmin yok — gerçek gökyüzü."
+   "tr": "Placidus ev sistemi",
+   "hazir": "Placidus house system"
   },
   {
    "id": 107,
    "tur": "html",
-   "tr": "Placidus ev sistemi"
+   "tr": "Kariyer ekseni (MC) ve evler, dünyada en yaygın kullanılan Placidus ev sistemi ve tropikal zodyakla kurulur.",
+   "hazir": "Your career axis (MC) and houses are built with the Placidus house system, the most widely used in the world, and the tropical zodiac."
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "Kariyer ekseni (MC) ve evler, dünyada en yaygın kullanılan Placidus ev sistemi ve tropikal zodyakla kurulur."
+   "tr": "12 meslek alanı eşleştirmesi",
+   "hazir": "Matched against 12 career fields"
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "12 meslek alanı eşleştirmesi"
+   "tr": "MC burcu ve yöneticisi, 10. ve 6. evdeki gezegenler, en yüksek gezegen, Güneş ve güçlü asaletler 12 meslek alanıyla tek tek eşleştirilir.",
+   "hazir": "Your MC sign and its ruler, planets in the 10th and 6th houses, your most elevated planet, the Sun and strong dignities are each matched against 12 career fields."
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "MC burcu ve yöneticisi, 10. ve 6. evdeki gezegenler, en yüksek gezegen, Güneş ve güçlü asaletler 12 meslek alanıyla tek tek eşleştirilir."
+   "tr": "Üç teknikle zamanlama",
+   "hazir": "Timing with three techniques"
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "Üç teknikle zamanlama"
+   "tr": "Önümüzdeki 24 ay; transitler, Güneş yayı ve sekonder progresyonla hesaplanır. Retro nedeniyle tekrar eden temasların her tam tarihi ayrı verilir.",
+   "hazir": "The next 24 months are calculated with transits, solar arc directions and secondary progressions. When a contact repeats because of a retrograde, each exact date is listed separately."
   },
   {
    "id": 112,
    "tur": "html",
-   "tr": "Önümüzdeki 24 ay; transitler, Güneş yayı ve sekonder progresyonla hesaplanır. Retro nedeniyle tekrar eden temasların her tam tarihi ayrı verilir."
+   "tr": "Kimler için?",
+   "hazir": "Who is it for?"
   },
   {
    "id": 113,
    "tur": "html",
-   "tr": "Kimler için?"
+   "tr": "Meslek seçimi yapan",
+   "hazir": "Choosing a career"
   },
   {
    "id": 114,
    "tur": "html",
-   "tr": "Meslek seçimi yapan"
+   "tr": "Üniversite, bölüm ya da ilk iş kararında kendi eğilimini net görmek isteyenlere.",
+   "hazir": "For anyone who wants to see their own leanings clearly when choosing a university, a major or a first job."
   },
   {
    "id": 115,
    "tur": "html",
-   "tr": "Üniversite, bölüm ya da ilk iş kararında kendi eğilimini net görmek isteyenlere."
+   "tr": "Kariyer değiştirmek isteyen",
+   "hazir": "Wanting to change careers"
   },
   {
    "id": 116,
    "tur": "html",
-   "tr": "Kariyer değiştirmek isteyen"
+   "tr": "“Doğru yerde miyim?” sorusunu soran ve yön arayanlara.",
+   "hazir": "For anyone asking “Am I in the right place?” and looking for direction."
   },
   {
    "id": 117,
    "tur": "html",
-   "tr": "“Doğru yerde miyim?” sorusunu soran ve yön arayanlara."
+   "tr": "Yükselmek isteyen",
+   "hazir": "Wanting to move up"
   },
   {
    "id": 118,
    "tur": "html",
-   "tr": "Yükselmek isteyen"
+   "tr": "Terfi, teklif ya da girişim için en uygun dönemi bilmek isteyenlere.",
+   "hazir": "For anyone who wants to know the best time for a promotion, an offer or a new venture."
   },
   {
    "id": 119,
    "tur": "html",
-   "tr": "Terfi, teklif ya da girişim için en uygun dönemi bilmek isteyenlere."
+   "tr": "Nasıl çalışır?",
+   "hazir": "How does it work?"
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "Nasıl çalışır?"
+   "tr": "Üç adımda raporun e-postanda.",
+   "hazir": "Your report in your inbox in three steps."
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "Üç adımda raporun e-postanda."
+   "tr": "Bilgilerini gir",
+   "hazir": "Enter your details"
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "Bilgilerini gir"
+   "tr": "Doğum tarihi, saati ve yerin. Kariyer ekseni (MC) doğum saatine bağlı olduğu için doğum saati zorunludur.",
+   "hazir": "Your birth date, time and place. Your birth time is required, because the career axis (MC) depends on it."
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "Doğum tarihi, saati ve yerin. Kariyer ekseni (MC) doğum saatine bağlı olduğu için doğum saati zorunludur."
+   "tr": "Güvenle öde",
+   "hazir": "Pay securely"
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "Güvenle öde"
+   "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz.",
+   "hazir": "Complete your payment by card through our secure checkout. Your card details are never stored."
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz."
+   "tr": "Hazır olunca e-postanda",
+   "hazir": "In your inbox when it’s ready"
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "Hazır olunca e-postanda"
+   "tr": "Raporun sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin.",
+   "hazir": "Your report is prepared just for you and sent to your inbox as a PDF when it’s ready. It’s yours to keep."
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "Raporun sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin."
+   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=kariyer\">✦ Raporumu Hazırlat — ₺350</a>\n  ",
+   "hazir": "\n    <a class=\"dh-btn\" href=\"order.html?type=kariyer\">✦ Get My Report — {{PRICE:kariyer}}</a>\n  "
   },
   {
    "id": 128,
-   "tur": "html",
-   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=kariyer\">✦ Raporumu Hazırlat — ₺350</a>\n  "
-  },
-  {
-   "id": 129,
    "tur": "html",
    "tr": "Sıkça sorulan sorular",
    "hazir": "Frequently asked questions"
   },
   {
+   "id": 129,
+   "tur": "html",
+   "tr": "Aklına takılanların cevabı burada.",
+   "hazir": "Answers to the questions on your mind."
+  },
+  {
    "id": 130,
    "tur": "html",
-   "tr": "Aklına takılanların cevabı burada."
+   "tr": "Satın almadan önce örnek rapor görebilir miyim?",
+   "hazir": "Can I see a sample report before I buy?"
   },
   {
    "id": 131,
    "tur": "html",
-   "tr": "Satın almadan önce örnek rapor görebilir miyim?"
+   "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır.",
+   "hazir": "Yes. Use the “See the 3-page sample report” button on this page to open a 3-page sample version taken from a real report, using “Sample Person” details. The sample shows you 3 pages of the report; yours is fully personalized and prepared at full length."
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır."
+   "tr": "Doğum saatim olmadan alabilir miyim?",
+   "hazir": "Can I order without my birth time?"
   },
   {
    "id": 133,
    "tur": "html",
-   "tr": "Doğum saatim olmadan alabilir miyim?"
+   "tr": "Bu rapor için doğum saati zorunludur. MC (kariyer ekseni) ve evler doğum saatine bağlıdır; saat olmadan kariyer göstergelerinin çoğu doğru hesaplanamaz.",
+   "hazir": "Your birth time is required for this report. The MC (your career axis) and the houses depend on your birth time; without it, most career indicators can't be calculated correctly."
   },
   {
    "id": 134,
    "tur": "html",
-   "tr": "Bu rapor için doğum saati zorunludur. MC (kariyer ekseni) ve evler doğum saatine bağlıdır; saat olmadan kariyer göstergelerinin çoğu doğru hesaplanamaz."
+   "tr": "Meslek alanları nasıl belirleniyor?",
+   "hazir": "How are the career fields chosen?"
   },
   {
    "id": 135,
    "tur": "html",
-   "tr": "Meslek alanları nasıl belirleniyor?"
+   "tr": "Haritandaki kariyer göstergeleri (MC ve yöneticisi, 10. ve 6. ev, en yüksek gezegen, Güneş, güçlü asaletler) 12 meslek alanıyla tek tek eşleştirilir; en güçlü çıkan 3 alan somut meslek örnekleriyle anlatılır.",
+   "hazir": "The career indicators in your chart (the MC and its ruler, the 10th and 6th houses, your most elevated planet, the Sun, strong dignities) are each matched against 12 career fields; the 3 strongest are explained with concrete job examples."
   },
   {
    "id": 136,
    "tur": "html",
-   "tr": "Haritandaki kariyer göstergeleri (MC ve yöneticisi, 10. ve 6. ev, en yüksek gezegen, Güneş, güçlü asaletler) 12 meslek alanıyla tek tek eşleştirilir; en güçlü çıkan 3 alan somut meslek örnekleriyle anlatılır."
+   "tr": "Şu an çalışmıyorum ya da öğrenciyim, işime yarar mı?",
+   "hazir": "I'm not working right now, or I'm a student. Will it still help?"
   },
   {
    "id": 137,
    "tur": "html",
-   "tr": "Şu an çalışmıyorum ya da öğrenciyim, işime yarar mı?"
+   "tr": "Evet. Rapor yalnızca bugünkü işini değil, doğal yeteneklerini ve sana en uygun yönü anlatır; 24 aylık takvim de yeni bir başlangıç için en uygun dönemleri gösterir.",
+   "hazir": "Yes. The report doesn't just describe your current job; it describes your natural talents and the direction that suits you best, and the 24-month calendar shows the best times for a fresh start."
   },
   {
    "id": 138,
    "tur": "html",
-   "tr": "Evet. Rapor yalnızca bugünkü işini değil, doğal yeteneklerini ve sana en uygun yönü anlatır; 24 aylık takvim de yeni bir başlangıç için en uygun dönemleri gösterir."
+   "tr": "Raporum ne kadar sürede gelir?",
+   "hazir": "How soon will I get my report?"
   },
   {
    "id": 139,
    "tur": "html",
-   "tr": "Raporum ne kadar sürede gelir?"
+   "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir. Gelen kutunda göremezsen spam / gereksiz ya da \"Tanıtımlar\" klasörünü kontrol etmeyi unutma.",
+   "hazir": "Once your payment is confirmed, your report is prepared just for you and emailed as a PDF as soon as it's ready. If you don't see it in your inbox, check your spam/junk or \"Promotions\" folder."
   },
   {
    "id": 140,
    "tur": "html",
-   "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir. Gelen kutunda göremezsen spam / gereksiz ya da \"Tanıtımlar\" klasörünü kontrol etmeyi unutma."
+   "tr": "Rapor hangi formatta ve ne kadar uzunlukta geliyor?",
+   "hazir": "What format is the report, and how long is it?"
   },
   {
    "id": 141,
    "tur": "html",
-   "tr": "Rapor hangi formatta ve ne kadar uzunlukta geliyor?"
+   "tr": "Rapor e-postana PDF olarak gelir ve 14+ sayfadır (verinin yoğunluğuna göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsin.",
+   "hazir": "Your report is delivered to your inbox as a PDF and runs 14+ pages (it may be a little longer depending on how much your chart has to say). You can read it comfortably on a computer, on your phone or in print, and keep it forever."
   },
   {
    "id": 142,
    "tur": "html",
-   "tr": "Rapor e-postana PDF olarak gelir ve 14+ sayfadır (verinin yoğunluğuna göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsin."
+   "tr": "Ödeme güvenli mi?",
+   "hazir": "Is payment secure?"
   },
   {
    "id": 143,
    "tur": "html",
-   "tr": "Ödeme güvenli mi?"
+   "tr": "Evet. Ödemen güvenli ödeme altyapısı üzerinden, SSL şifrelemeyle alınır; kart bilgilerin tarafımızca saklanmaz. Bilgilerin yalnızca raporunu hazırlamak için kullanılır, üçüncü kişilerle paylaşılmaz.",
+   "hazir": "Yes. Payment goes through secure checkout with SSL encryption, and we never store your card details. Your information is used only to prepare your report and is never shared with third parties."
   },
   {
    "id": 144,
    "tur": "html",
-   "tr": "Evet. Ödemen güvenli ödeme altyapısı üzerinden, SSL şifrelemeyle alınır; kart bilgilerin tarafımızca saklanmaz. Bilgilerin yalnızca raporunu hazırlamak için kullanılır, üçüncü kişilerle paylaşılmaz."
+   "tr": "İade veya iptal mümkün mü?",
+   "hazir": "Can I get a refund or cancel?"
   },
   {
    "id": 145,
    "tur": "html",
-   "tr": "İade veya iptal mümkün mü?"
+   "tr": "Raporlar sana özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>.",
+   "hazir": "Reports are personalized digital products created on demand, so they can't be refunded once they've been generated. But if a technical error means your report isn't generated or doesn't reach you, we'll generate it again or refund you. You'll find the details in our <a href=\"mesafeli-satis.html\">Terms of Sale</a>."
   },
   {
    "id": 146,
-   "tur": "html",
-   "tr": "Raporlar sana özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>."
+   "tur": "attr",
+   "tr": "Konuyu yakından tanı",
+   "ad": "aria-label",
+   "hazir": "Get to know the topic"
   },
   {
    "id": 147,
-   "tur": "attr",
+   "tur": "html",
    "tr": "Konuyu yakından tanı",
-   "ad": "aria-label"
+   "hazir": "Get to know the topic"
   },
   {
    "id": 148,
    "tur": "html",
-   "tr": "Konuyu yakından tanı"
+   "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır.",
+   "hazir": "Before you get your report, or while you read it, these guides and free tools explain the basics in plain language."
   },
   {
    "id": 149,
    "tur": "html",
-   "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır."
+   "tr": "<a href=\"/hangi-meslegi-secmeliyim.html\">Hangi mesleği seçmeliyim?</a><a href=\"/astrolojide-evler.html\">Astrolojide 12 ev</a><a href=\"/saturn-astrolojide.html\">Satürn astrolojide</a><a href=\"/jupiter-astrolojide.html\">Jüpiter astrolojide</a><a href=\"/yukselen-burc-nedir.html\">Yükselen burç nedir?</a>",
+   "hazir": "<a href=\"/hangi-meslegi-secmeliyim.html\">Which career should I choose?</a><a href=\"/astrolojide-evler.html\">The 12 houses in astrology</a><a href=\"/saturn-astrolojide.html\">Saturn in astrology</a><a href=\"/jupiter-astrolojide.html\">Jupiter in astrology</a><a href=\"/yukselen-burc-nedir.html\">What is a rising sign?</a>"
   },
   {
    "id": 150,
-   "tur": "html",
-   "tr": "<a href=\"/hangi-meslegi-secmeliyim.html\">Hangi mesleği seçmeliyim?</a><a href=\"/astrolojide-evler.html\">Astrolojide 12 ev</a><a href=\"/saturn-astrolojide.html\">Satürn astrolojide</a><a href=\"/jupiter-astrolojide.html\">Jüpiter astrolojide</a><a href=\"/yukselen-burc-nedir.html\">Yükselen burç nedir?</a>"
-  },
-  {
-   "id": 151,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
+   "id": 151,
+   "tur": "html",
+   "tr": "Tamamlayıcı raporlar",
+   "hazir": "Complementary reports"
+  },
+  {
    "id": 152,
    "tur": "html",
-   "tr": "Tamamlayıcı raporlar"
+   "tr": "Bu raporla birlikte iyi gider",
+   "hazir": "Pairs well with this report"
   },
   {
    "id": 153,
    "tur": "html",
-   "tr": "Bu raporla birlikte iyi gider"
+   "tr": "<b>Transit Raporu (12 Aylık Öngörü)</b><span>Önümüzdeki 12 ayı ev geçişleri ve açılarla tarih tarih anlatan öngörü raporu.</span><em>11+ sayfa PDF · ₺250</em>",
+   "hazir": "<b>Transit Report (12-Month Forecast)</b><span>A forecast report that walks you through the next 12 months date by date, with house transits and aspects.</span><em>11+ page PDF · {{PRICE:transit}}</em>"
   },
   {
    "id": 154,
    "tur": "html",
-   "tr": "<b>Transit Raporu (12 Aylık Öngörü)</b><span>Önümüzdeki 12 ayı ev geçişleri ve açılarla tarih tarih anlatan öngörü raporu.</span><em>11+ sayfa PDF · ₺250</em>"
+   "tr": "<b>Astrokartografi — Dünyada Senin Yerin</b><span>40 gezegen hattı; 81 il ve 170 dünya şehri tarama; aşk, kariyer, para ve huzur için en iyi şehirler.</span><em>13+ sayfa PDF · ₺450</em>",
+   "hazir": "<b>Astrocartography — Your Place in the World</b><span>40 planetary lines; a scan of 81 Turkish provinces and 170 world cities; your best cities for love, career, money and peace.</span><em>13+ page PDF · {{PRICE:astrokartografi}}</em>"
   },
   {
    "id": 155,
-   "tur": "html",
-   "tr": "<b>Astrokartografi — Dünyada Senin Yerin</b><span>40 gezegen hattı; 81 il ve 170 dünya şehri tarama; aşk, kariyer, para ve huzur için en iyi şehirler.</span><em>13+ sayfa PDF · ₺450</em>"
-  },
-  {
-   "id": 156,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 156,
+   "tur": "html",
+   "tr": "Yeteneğin bir adrese sahip",
+   "hazir": "Your talent has an address"
+  },
+  {
    "id": 157,
    "tur": "html",
-   "tr": "Yeteneğin bir adrese sahip"
+   "tr": "Haritan, en çok nerede parladığını ve ne zaman yükseleceğini gösteriyor. Birlikte okuyalım.",
+   "hazir": "Your chart shows where you shine brightest and when you'll rise. Let's read it together."
   },
   {
    "id": 158,
    "tur": "html",
-   "tr": "Haritan, en çok nerede parladığını ve ne zaman yükseleceğini gösteriyor. Birlikte okuyalım."
+   "tr": "<b>₺350</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:vedik}}</b> · one-time payment"
   },
   {
    "id": 159,
    "tur": "html",
-   "tr": "<b>₺350</b> · tek seferlik ödeme"
+   "tr": "✦ Raporumu Hazırlat",
+   "hazir": "✦ Get My Report"
   },
   {
    "id": 160,
    "tur": "html",
-   "tr": "✦ Raporumu Hazırlat"
+   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin",
+   "hazir": "Delivered to your inbox when ready · a PDF that’s yours to keep"
   },
   {
    "id": 161,
    "tur": "html",
-   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin"
+   "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  ",
+   "hazir": "\n    Astro Yuvam reports are meant for self-awareness and guidance. They don't make definite predictions and are not a substitute for medical, psychological, legal or financial advice. Your decisions are always your own.\n  "
   },
   {
    "id": 162,
    "tur": "html",
-   "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  "
+   "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n",
+   "hazir": "\n  © 2026 Astro Yuvam — All rights reserved.<br>\n  <a href=\"/hakkimizda.html\">About Us</a> · <a href=\"/fiyatlar.html\">Prices</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Free Tools</a><br>\n  <a href=\"gizlilik-kvkk.html\">Privacy Policy</a> ·\n  <a href=\"mesafeli-satis.html\">Distance Sales Agreement</a>\n"
   },
   {
    "id": 163,
-   "tur": "html",
-   "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n"
-  },
-  {
-   "id": 164,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 165,
+   "id": 164,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 166,
+   "id": 165,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 167,
+   "id": 166,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"
+  },
+  {
+   "id": 167,
+   "tur": "js",
+   "tr": "\"ornek-kariyer-haritasi-raporu.pdf\"",
+   "baglam": "addEventListener(\"load\",function(){setTimeout(function(){try{fetch(\"ornek-kariyer-haritasi-raporu.pdf\",{method:\"HEAD\"}).then(function(r){if(r.ok)document.getElementById(\"ornek-pdf\")."
   }
  ]
 }

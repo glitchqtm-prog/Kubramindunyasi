@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,13 +35,15 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Başak Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu | Astro Yuvam"
+   "tr": "Başak Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu | Astro Yuvam",
+   "hazir": "Virgo Traits: Woman, Man, Dates, Element &amp; Compatibility | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Başak burcu özellikleri: karakteri, kadını ve erkeği, hangi ay/tarihleri, hangi element ve grup, sembolü, İngilizcesi (Virgo), aşk ve kariyer, uyumlu ve zorlu burçları, yükselen Başak. Etkileşimli kişilik radarı, zodyak matrisi ve uyum gezgini ile dürüst, sembolik bir rehber.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Virgo traits: dates (August 23 – September 22), earth element, symbol, the Virgo woman and man, love, career, rising sign and compatibility."
   },
   {
    "id": 7,
@@ -48,6 +51,12 @@
    "tr": [
     "Başak Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu",
     "Başak burcunun karakteri, kadını ve erkeği, hangi ay/tarihleri, elementi ve niteliği, sembolü, İngilizcesi, aşk ve kariyer hayatı, uyumlu ve zorlu burçları, yükselen Başak ve sık sorulan sorular.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Virgo Traits: Woman, Man, Dates, Element & Compatibility",
+    "The Virgo personality, the Virgo woman and man, dates and season, element and modality, symbol, name origin, love and career, best and most challenging matches, Virgo rising and frequently asked questions.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -72,6 +81,24 @@
     "Başak burcu erkeği çalışkan, güvenilir ve analitiktir.",
     "Başak burcu hangi burçlarla zorlanır?",
     "Başak; Yay ve İkizler ve benzeri farklı ritimli burçlarla daha çok sabır ve anlayış gerektiren bir dinamik yaşayabilir. Ancak astrolojide uyumsuzluk bir kader değil, farklı ritimlerin karşılaşmasıdır."
+   ],
+   "hazir": [
+    "What are the Virgo dates?",
+    "Virgo covers people born between August 23 and September 22. It falls in late summer, belongs to the earth element and the mutable modality, and is ruled by Mercury.",
+    "What element is Virgo?",
+    "Virgo is an earth sign. Earth stands for practicality, patience, reliability and productivity. The other earth signs are Taurus and Capricorn.",
+    "Is Virgo cardinal, fixed or mutable?",
+    "Virgo is a mutable sign. Mutable signs close one season and bridge it to the next; they carry the energy of flexibility, adaptation and transformation.",
+    "What does Virgo mean?",
+    "Virgo is Latin for “maiden,” and its symbol is ♍. In Turkish the sign is called Başak, meaning “ear of wheat.”",
+    "Who is Virgo most compatible with?",
+    "Virgo tends to get along naturally with Taurus, Capricorn, Scorpio and Cancer. Still, real compatibility depends on both people’s full birth charts, not just their Sun signs.",
+    "What is a Virgo woman like?",
+    "The Virgo woman is elegant, intelligent and meticulous.",
+    "What is a Virgo man like?",
+    "The Virgo man is hardworking, reliable and analytical.",
+    "Which signs are least compatible with Virgo?",
+    "With Sagittarius, Gemini and other signs that move at a different rhythm, Virgo may face a dynamic that calls for more patience and understanding. In astrology, though, incompatibility isn’t fate; it’s two different rhythms meeting."
    ]
   },
   {
@@ -85,13 +112,15 @@
    "id": 10,
    "tur": "attr",
    "tr": "Başak Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Virgo Traits: Woman, Man, Dates, Element & Compatibility | Astro Yuvam"
   },
   {
    "id": 11,
    "tur": "attr",
    "tr": "Başak burcu özellikleri: karakteri, kadını ve erkeği, hangi ay/tarihleri, hangi element ve grup, sembolü, İngilizcesi (Virgo), aşk ve kariyer, uyumlu ve zorlu burçları, yükselen Başak. Etkileşimli kişilik radarı, zodyak matrisi ve uyum gezgini ile dürüst, sembolik bir rehber.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Virgo traits: dates (August 23 – September 22), earth element, symbol, the Virgo woman and man, love, career, rising sign and compatibility."
   },
   {
    "id": 12,
@@ -146,927 +175,1035 @@
   {
    "id": 20,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 21,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 21,
+   "tur": "html",
+   "tr": "Başak Burcu",
+   "hazir": "Virgo"
+  },
+  {
    "id": 22,
    "tur": "html",
-   "tr": "Başak Burcu"
+   "tr": "<b>Toprak</b> · <b>Değişken</b> · Yönetici: <b>Merkür</b> · 23 Ağustos – 22 Eylül · <b>Virgo</b>",
+   "hazir": "<b>Earth</b> · <b>Mutable</b> · Ruler: <b>Mercury</b> · August 23 – September 22 · <b>The Maiden</b>"
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "<b>Toprak</b> · <b>Değişken</b> · Yönetici: <b>Merkür</b> · 23 Ağustos – 22 Eylül · <b>Virgo</b>"
+   "tr": "<span>Titiz</span><span>Analitik</span><span>Yardımsever</span><span>Pratik</span>",
+   "hazir": "<span>Meticulous</span><span>Analytical</span><span>Helpful</span><span>Practical</span>"
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "<span>Titiz</span><span>Analitik</span><span>Yardımsever</span><span>Pratik</span>"
+   "tr": "Başak, toprağın titiz ve şifacı zekâsıdır; Merkür tarafından yönetilir. Düzenin, hizmetin, analizin ve mükemmelleştirme arzusunun burcudur.",
+   "hazir": "Virgo is the meticulous, healing intelligence of earth, ruled by Mercury. It is the sign of order, service, analysis and the desire to perfect."
   },
   {
    "id": 25,
-   "tur": "html",
-   "tr": "Başak, toprağın titiz ve şifacı zekâsıdır; Merkür tarafından yönetilir. Düzenin, hizmetin, analizin ve mükemmelleştirme arzusunun burcudur."
-  },
-  {
-   "id": 26,
    "tur": "html",
    "tr": "<span class=\"bi-kicker\">✦ Burç İmzası</span><span class=\"bi-ipucu\">Çarktaki bir sembole dokun → o burcun künyesini ve element üçgenini gör</span>",
    "hazir": "<span class=\"bi-kicker\">✦ Sign Signature</span><span class=\"bi-ipucu\">Tap a symbol on the wheel → see that sign’s profile and its element triangle</span>"
   },
   {
-   "id": 27,
+   "id": 26,
    "tur": "attr",
    "tr": "Başak burcu ve Toprak element üçgeni",
-   "ad": "aria-label"
+   "ad": "aria-label",
+   "hazir": "Virgo and the earth element triangle"
   },
   {
-   "id": 28,
+   "id": 27,
    "tur": "attr",
    "tr": "Koç",
    "ad": "aria-label",
    "hazir": "Aries"
   },
   {
-   "id": 29,
+   "id": 28,
    "tur": "attr",
    "tr": "Boğa",
    "ad": "aria-label",
    "hazir": "Taurus"
   },
   {
-   "id": 30,
+   "id": 29,
    "tur": "attr",
    "tr": "İkizler",
    "ad": "aria-label",
    "hazir": "Gemini"
   },
   {
-   "id": 31,
+   "id": 30,
    "tur": "attr",
    "tr": "Yengeç",
    "ad": "aria-label",
    "hazir": "Cancer"
   },
   {
-   "id": 32,
+   "id": 31,
    "tur": "attr",
    "tr": "Aslan",
    "ad": "aria-label",
    "hazir": "Leo"
   },
   {
-   "id": 33,
+   "id": 32,
    "tur": "attr",
    "tr": "Başak",
    "ad": "aria-label",
    "hazir": "Virgo"
   },
   {
-   "id": 34,
+   "id": 33,
    "tur": "attr",
    "tr": "Terazi",
    "ad": "aria-label",
    "hazir": "Libra"
   },
   {
-   "id": 35,
+   "id": 34,
    "tur": "attr",
    "tr": "Akrep",
    "ad": "aria-label",
    "hazir": "Scorpio"
   },
   {
-   "id": 36,
+   "id": 35,
    "tur": "attr",
    "tr": "Yay",
    "ad": "aria-label",
    "hazir": "Sagittarius"
   },
   {
-   "id": 37,
+   "id": 36,
    "tur": "attr",
    "tr": "Oğlak",
    "ad": "aria-label",
    "hazir": "Capricorn"
   },
   {
-   "id": 38,
+   "id": 37,
    "tur": "attr",
    "tr": "Kova",
    "ad": "aria-label",
    "hazir": "Aquarius"
   },
   {
-   "id": 39,
+   "id": 38,
    "tur": "attr",
    "tr": "Balık",
    "ad": "aria-label",
    "hazir": "Pisces"
   },
   {
+   "id": 39,
+   "tur": "html",
+   "tr": "Başak",
+   "hazir": "Virgo"
+  },
+  {
    "id": 40,
    "tur": "html",
-   "tr": "Başak"
+   "tr": "Başak Burcu",
+   "hazir": "Virgo"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Başak Burcu"
+   "tr": "23 Ağustos – 22 Eylül",
+   "hazir": "August 23 – September 22"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "23 Ağustos – 22 Eylül"
+   "tr": "<span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:#8fb98a\"></span>Toprak</span>",
+   "hazir": "<span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:#8fb98a\"></span>Earth</span>"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "<span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:#8fb98a\"></span>Toprak</span>"
+   "tr": "<span class=\"bi-et\">Nitelik</span><span class=\"bi-vl\" id=\"bi-nit\">Değişken</span>",
+   "hazir": "<span class=\"bi-et\">Modality</span><span class=\"bi-vl\" id=\"bi-nit\">Mutable</span>"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "<span class=\"bi-et\">Nitelik</span><span class=\"bi-vl\" id=\"bi-nit\">Değişken</span>"
+   "tr": "<span class=\"bi-et\">Yönetici</span><span class=\"bi-vl\" id=\"bi-yon\">Merkür</span>",
+   "hazir": "<span class=\"bi-et\">Ruler</span><span class=\"bi-vl\" id=\"bi-yon\">Mercury</span>"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "<span class=\"bi-et\">Yönetici</span><span class=\"bi-vl\" id=\"bi-yon\">Merkür</span>"
+   "tr": "<span class=\"bi-et\">Kutup</span><span class=\"bi-vl\" id=\"bi-kut\">Negatif · dişil</span>",
+   "hazir": "<span class=\"bi-et\">Polarity</span><span class=\"bi-vl\" id=\"bi-kut\">Negative · feminine</span>"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "<span class=\"bi-et\">Kutup</span><span class=\"bi-vl\" id=\"bi-kut\">Negatif · dişil</span>"
+   "tr": "Element kardeşleri (Toprak üçgeni)",
+   "hazir": "Element siblings (earth triangle)"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Element kardeşleri (Toprak üçgeni)"
+   "tr": "<a class=\"bi-cip\" href=\"/boga-burcu.html\"><b style=\"color:#8fb98a\">♉︎</b> Boğa</a><a class=\"bi-cip\" href=\"/oglak-burcu.html\"><b style=\"color:#8fb98a\">♑︎</b> Oğlak</a>",
+   "hazir": "<a class=\"bi-cip\" href=\"/boga-burcu.html\"><b style=\"color:#8fb98a\">♉︎</b> Taurus</a><a class=\"bi-cip\" href=\"/oglak-burcu.html\"><b style=\"color:#8fb98a\">♑︎</b> Capricorn</a>"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "<a class=\"bi-cip\" href=\"/boga-burcu.html\"><b style=\"color:#8fb98a\">♉︎</b> Boğa</a><a class=\"bi-cip\" href=\"/oglak-burcu.html\"><b style=\"color:#8fb98a\">♑︎</b> Oğlak</a>"
+   "tr": "Başak burcu sayfası →",
+   "hazir": "Virgo sign page →"
   },
   {
    "id": 49,
-   "tur": "html",
-   "tr": "Başak burcu sayfası →"
-  },
-  {
-   "id": 50,
    "tur": "attr",
    "tr": "İçindekiler",
    "ad": "aria-label",
    "hazir": "Table of contents"
   },
   {
-   "id": 51,
+   "id": 50,
    "tur": "html",
    "tr": "İçindekiler",
    "hazir": "Contents"
   },
   {
+   "id": 51,
+   "tur": "html",
+   "tr": "<a href=\"#ozellikleri\">Başak Burcu Özellikleri</a>",
+   "hazir": "<a href=\"#ozellikleri\">Virgo Traits</a>"
+  },
+  {
    "id": 52,
    "tur": "html",
-   "tr": "<a href=\"#ozellikleri\">Başak Burcu Özellikleri</a>"
+   "tr": "<a href=\"#hangi-ay\">Hangi Ay? Tarihleri</a>",
+   "hazir": "<a href=\"#hangi-ay\">Cancer Dates</a>"
   },
   {
    "id": 53,
-   "tur": "html",
-   "tr": "<a href=\"#hangi-ay\">Hangi Ay? Tarihleri</a>",
-   "hazir": "<a href=\"#hangi-ay\">Aries Dates</a>"
-  },
-  {
-   "id": 54,
    "tur": "html",
    "tr": "<a href=\"#element\">Hangi Element?</a>",
    "hazir": "<a href=\"#element\">Element</a>"
   },
   {
-   "id": 55,
+   "id": 54,
    "tur": "html",
    "tr": "<a href=\"#grup\">Hangi Grup? (Nitelik)</a>",
    "hazir": "<a href=\"#grup\">Modality</a>"
   },
   {
-   "id": 56,
+   "id": 55,
    "tur": "html",
    "tr": "<a href=\"#sembol\">Sembolü ve Anlamı</a>",
    "hazir": "<a href=\"#sembol\">Symbol and Meaning</a>"
   },
   {
-   "id": 57,
+   "id": 56,
    "tur": "html",
    "tr": "<a href=\"#ingilizce\">İngilizcesi</a>",
    "hazir": "<a href=\"#ingilizce\">Name and Origin</a>"
   },
   {
-   "id": 58,
+   "id": 57,
    "tur": "html",
    "tr": "<a href=\"#radar\">Kişilik Radarı</a>",
    "hazir": "<a href=\"#radar\">Personality Radar</a>"
   },
   {
-   "id": 59,
+   "id": 58,
    "tur": "html",
    "tr": "<a href=\"#matris\">Zodyak Matrisi</a>",
    "hazir": "<a href=\"#matris\">Zodiac Matrix</a>"
   },
   {
+   "id": 59,
+   "tur": "html",
+   "tr": "<a href=\"#kadin\">Başak Burcu Kadını</a>",
+   "hazir": "<a href=\"#kadin\">The Virgo Woman</a>"
+  },
+  {
    "id": 60,
    "tur": "html",
-   "tr": "<a href=\"#kadin\">Başak Burcu Kadını</a>"
+   "tr": "<a href=\"#erkek\">Başak Burcu Erkeği</a>",
+   "hazir": "<a href=\"#erkek\">The Virgo Man</a>"
   },
   {
    "id": 61,
-   "tur": "html",
-   "tr": "<a href=\"#erkek\">Başak Burcu Erkeği</a>"
-  },
-  {
-   "id": 62,
    "tur": "html",
    "tr": "<a href=\"#ask\">Aşk ve İlişkiler</a>",
    "hazir": "<a href=\"#ask\">Love and Relationships</a>"
   },
   {
-   "id": 63,
+   "id": 62,
    "tur": "html",
    "tr": "<a href=\"#kariyer\">Kariyer ve Para</a>",
    "hazir": "<a href=\"#kariyer\">Career and Money</a>"
   },
   {
-   "id": 64,
+   "id": 63,
    "tur": "html",
-   "tr": "<a href=\"#yukselen\">Yükselen Başak</a>"
+   "tr": "<a href=\"#yukselen\">Yükselen Başak</a>",
+   "hazir": "<a href=\"#yukselen\">Virgo Rising</a>"
   },
   {
-   "id": 65,
+   "id": 64,
    "tur": "html",
    "tr": "<a href=\"#uyum\">Uyumlu &amp; Zorlu Burçlar</a>",
    "hazir": "<a href=\"#uyum\">Best &amp; Challenging Matches</a>"
   },
   {
-   "id": 66,
+   "id": 65,
    "tur": "html",
-   "tr": "<a href=\"#unluler\">Ünlü Başak Burçları</a>"
+   "tr": "<a href=\"#unluler\">Ünlü Başak Burçları</a>",
+   "hazir": "<a href=\"#unluler\">Famous Virgos</a>"
   },
   {
-   "id": 67,
+   "id": 66,
    "tur": "html",
    "tr": "<a href=\"#gunluk\">Günlük &amp; Haftalık Yorum</a>",
    "hazir": "<a href=\"#gunluk\">Weekly &amp; Yearly Horoscope</a>"
   },
   {
-   "id": 68,
+   "id": 67,
    "tur": "html",
    "tr": "<a href=\"#sss\">Sık Sorulan Sorular</a>",
    "hazir": "<a href=\"#sss\">FAQ</a>"
   },
   {
+   "id": 68,
+   "tur": "html",
+   "tr": "Başak Burcu Özellikleri ve Karakteri",
+   "hazir": "Virgo Traits and Personality"
+  },
+  {
    "id": 69,
    "tur": "html",
-   "tr": "Başak Burcu Özellikleri ve Karakteri"
+   "tr": "Başak enerjisi dikkatli, düzenli ve çözüm odaklıdır. Detayları görür, sistemi anlar ve her şeyi daha iyi hale getirmek ister. Sessiz ama son derece yetkin bir zekâsı vardır.",
+   "hazir": "Virgo energy is careful, orderly and solution-focused. It notices the details, understands the system and wants to make everything better. Its intelligence is quiet but extremely capable."
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Başak enerjisi dikkatli, düzenli ve çözüm odaklıdır. Detayları görür, sistemi anlar ve her şeyi daha iyi hale getirmek ister. Sessiz ama son derece yetkin bir zekâsı vardır."
+   "tr": "Yönetici gezegeni Merkür, Başak&#x27;a keskin bir analiz yeteneği, pratik bir akıl ve ince bir gözlem gücü kazandırır. Kaosun içinde düzen kurar; işleri toparlayan, tamamlayan kişidir.",
+   "hazir": "Its ruling planet, Mercury, gives Virgo a sharp analytical mind, practical intelligence and a keen eye for observation. It builds order out of chaos; it’s the one who pulls things together and finishes them."
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "Yönetici gezegeni Merkür, Başak&#x27;a keskin bir analiz yeteneği, pratik bir akıl ve ince bir gözlem gücü kazandırır. Kaosun içinde düzen kurar; işleri toparlayan, tamamlayan kişidir."
+   "tr": "En büyük gücü titizliği ve yardımseverliğidir; sevdiklerine somut, pratik yollarla hizmet eder. Zorlandığı nokta ise aşırı eleştiri ve kaygı — kusursuzluk arayışı bazen kendini ve çevresini yorabilir.",
+   "hazir": "Its greatest strengths are thoroughness and helpfulness: it serves the people it loves in concrete, practical ways. Where it struggles is overcriticism and worry. The pursuit of perfection can sometimes exhaust both Virgo and those around it."
   },
   {
    "id": 72,
-   "tur": "html",
-   "tr": "En büyük gücü titizliği ve yardımseverliğidir; sevdiklerine somut, pratik yollarla hizmet eder. Zorlandığı nokta ise aşırı eleştiri ve kaygı — kusursuzluk arayışı bazen kendini ve çevresini yorabilir."
-  },
-  {
-   "id": 73,
    "tur": "html",
    "tr": "Element",
    "hazir": "Element"
   },
   {
-   "id": 74,
+   "id": 73,
    "tur": "html",
-   "tr": "Toprak"
+   "tr": "Toprak",
+   "hazir": "Earth"
   },
   {
-   "id": 75,
+   "id": 74,
    "tur": "html",
    "tr": "Nitelik",
    "hazir": "Modality"
   },
   {
-   "id": 76,
+   "id": 75,
    "tur": "html",
-   "tr": "Değişken"
+   "tr": "Değişken",
+   "hazir": "Mutable"
   },
   {
-   "id": 77,
+   "id": 76,
    "tur": "html",
    "tr": "Yönetici",
    "hazir": "Ruler"
   },
   {
-   "id": 78,
+   "id": 77,
    "tur": "html",
-   "tr": "Merkür"
+   "tr": "Merkür",
+   "hazir": "Mercury"
   },
   {
-   "id": 79,
+   "id": 78,
    "tur": "html",
    "tr": "Tarihler",
    "hazir": "Dates"
   },
   {
-   "id": 80,
+   "id": 79,
    "tur": "html",
-   "tr": "23 Ağustos – 22 Eylül"
+   "tr": "23 Ağustos – 22 Eylül",
+   "hazir": "August 23 – September 22"
   },
   {
-   "id": 81,
+   "id": 80,
    "tur": "html",
    "tr": "Sembol",
    "hazir": "Symbol"
   },
   {
-   "id": 82,
+   "id": 81,
    "tur": "html",
-   "tr": "♍︎ Başak"
+   "tr": "♍︎ Başak",
+   "hazir": "♍︎ Virgo"
   },
   {
-   "id": 83,
+   "id": 82,
    "tur": "html",
    "tr": "İngilizce",
    "hazir": "Latin name"
   },
   {
+   "id": 83,
+   "tur": "html",
+   "tr": "Virgo",
+   "hazir": "Virgo"
+  },
+  {
    "id": 84,
    "tur": "html",
-   "tr": "Virgo"
+   "tr": "Başak Burcu Hangi Ay? Tarihleri ve Mevsimi",
+   "hazir": "Virgo Dates: When Is Virgo Season?"
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "Başak Burcu Hangi Ay? Tarihleri ve Mevsimi"
+   "tr": "<b>Başak burcu 23 Ağustos – 22 Eylül</b> tarihleri arasında doğanları kapsar ve <b>Yazın sonu</b>na denk gelir.",
+   "hazir": "<b>Virgo runs from August 23 to September 22</b> and falls in <b>late summer</b>."
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "<b>Başak burcu 23 Ağustos – 22 Eylül</b> tarihleri arasında doğanları kapsar ve <b>Yazın sonu</b>na denk gelir."
+   "tr": "Yazın sonu döneminde doğan Başak, toprak elementinin ve değişken niteliğin enerjisini taşır. Bu mevsimsel zemin, burcun temel karakterini besleyen ilk katmandır.",
+   "hazir": "Born in late summer, Virgo carries the energy of the earth element and the mutable modality. This seasonal backdrop is the first layer that shapes the sign’s core character."
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "Yazın sonu döneminde doğan Başak, toprak elementinin ve değişken niteliğin enerjisini taşır. Bu mevsimsel zemin, burcun temel karakterini besleyen ilk katmandır."
+   "tr": "Başak Burcu Hangi Element?",
+   "hazir": "What Element Is Virgo?"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "Başak Burcu Hangi Element?"
+   "tr": "Başak bir <b>toprak burcudur</b>. Toprak elementi somutluk, sabır, güven ve üretkenlik enerjisini temsil eder. Diğer toprak burçları <a href=\"/boga-burcu.html\">Boğa</a> ve <a href=\"/oglak-burcu.html\">Oğlak</a>'dır — bu üçü birlikte \"toprak üçgenini\" oluşturur.",
+   "hazir": "Virgo is an <b>earth sign</b>. The earth element stands for practicality, patience, reliability and productivity. The other earth signs are <a href=\"/boga-burcu.html\">Taurus</a> and <a href=\"/oglak-burcu.html\">Capricorn</a>, and together the three form the “earth triangle.”"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "Başak bir <b>toprak burcudur</b>. Toprak elementi somutluk, sabır, güven ve üretkenlik enerjisini temsil eder. Diğer toprak burçları <a href=\"/boga-burcu.html\">Boğa</a> ve <a href=\"/oglak-burcu.html\">Oğlak</a>'dır — bu üçü birlikte \"toprak üçgenini\" oluşturur."
+   "tr": "Toprak elementi Başak&#x27;a pratiklik, düzen ve gerçekçilik verir. Soyut fikirleri işe yarar, somut sonuçlara dönüştürür; ayakları yere basar, emeğe değer verir.",
+   "hazir": "Earth gives Virgo practicality, order and realism. It turns abstract ideas into useful, concrete results; it keeps its feet on the ground and values hard work."
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "Toprak elementi Başak&#x27;a pratiklik, düzen ve gerçekçilik verir. Soyut fikirleri işe yarar, somut sonuçlara dönüştürür; ayakları yere basar, emeğe değer verir."
+   "tr": "Başak Burcu Hangi Grup? (Nitelik)",
+   "hazir": "What Modality Is Virgo? (Mutable)"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "Başak Burcu Hangi Grup? (Nitelik)"
+   "tr": "Başak <b>değişken</b> gruptandır. Değişken burçlar bir mevsimi kapatıp diğerine bağlar; esneklik, uyum ve dönüştürme enerjisi taşır. Diğer değişken burçları <a href=\"/ikizler-burcu.html\">İkizler</a>, <a href=\"/yay-burcu.html\">Yay</a>, <a href=\"/balik-burcu.html\">Balık</a>'dır.",
+   "hazir": "Virgo is a <b>mutable</b> sign. Mutable signs close one season and bridge it to the next; they carry the energy of flexibility, adaptation and transformation. The other mutable signs are <a href=\"/ikizler-burcu.html\">Gemini</a>, <a href=\"/yay-burcu.html\">Sagittarius</a> and <a href=\"/balik-burcu.html\">Pisces</a>."
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Başak <b>değişken</b> gruptandır. Değişken burçlar bir mevsimi kapatıp diğerine bağlar; esneklik, uyum ve dönüştürme enerjisi taşır. Diğer değişken burçları <a href=\"/ikizler-burcu.html\">İkizler</a>, <a href=\"/yay-burcu.html\">Yay</a>, <a href=\"/balik-burcu.html\">Balık</a>'dır."
+   "tr": "Başak değişken bir burç olduğu için esnek, uyumlu ve dönüştürücüdür; işleri ince ayara getirir, geliştirir ve tamamlar. Bu esneklik onu becerikli kılar; ama aynı titizlik, kaygıya kayabilir. Aşağıdaki <b>Zodyak Konum Matrisi</b>'nde Başak'ın element ve niteliğe göre nerede durduğunu görebilirsin.",
+   "hazir": "As a mutable sign, Virgo is flexible, adaptable and transforming; it fine-tunes things, improves them and brings them to completion. That flexibility makes it resourceful, but the same attention to detail can slide into anxiety. In the <b>Zodiac Position Matrix</b> below, you can see where Virgo sits by element and modality."
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "Başak değişken bir burç olduğu için esnek, uyumlu ve dönüştürücüdür; işleri ince ayara getirir, geliştirir ve tamamlar. Bu esneklik onu becerikli kılar; ama aynı titizlik, kaygıya kayabilir. Aşağıdaki <b>Zodyak Konum Matrisi</b>'nde Başak'ın element ve niteliğe göre nerede durduğunu görebilirsin."
+   "tr": "Başak Burcu Sembolü ve Anlamı",
+   "hazir": "Virgo Symbol and Meaning"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "Başak Burcu Sembolü ve Anlamı"
+   "tr": "Başak burcunun sembolü, elinde başak (buğday demeti) tutan <b>bir bakireyi</b> temsil eder. Saflık, hasat, hizmet ve emeğin olgun meyvesinin simgesidir.",
+   "hazir": "The Virgo symbol represents <b>a maiden</b> holding an ear of wheat. It stands for purity, harvest, service and the ripe fruit of hard work."
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "Başak burcunun sembolü, elinde başak (buğday demeti) tutan <b>bir bakireyi</b> temsil eder. Saflık, hasat, hizmet ve emeğin olgun meyvesinin simgesidir."
+   "tr": "Başak Burcu İngilizce (Virgo)",
+   "hazir": "What Does Virgo Mean? Name and Origin"
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "Başak Burcu İngilizce (Virgo)"
+   "tr": "<b>Virgo</b><span>— \"başak/bakire\" anlamına gelir · sembolü ♍ · telaffuz: \"Virgo\"</span>",
+   "hazir": "<b>Virgo</b><span>— Latin for “maiden” · symbol ♍ · pronounced “VUR-go”</span>"
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "<b>Virgo</b><span>— \"başak/bakire\" anlamına gelir · sembolü ♍ · telaffuz: \"Virgo\"</span>"
+   "tr": "Başak burcu İngilizce <b>Virgo</b> olarak yazılır. Uluslararası astroloji kaynaklarında burcu bu adla arayabilirsin.",
+   "hazir": "The name <b>Virgo</b> is Latin for “maiden” or “virgin.” In Turkish, the sign is called Başak, meaning “ear of wheat,” after the grain the maiden holds."
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "Başak burcu İngilizce <b>Virgo</b> olarak yazılır. Uluslararası astroloji kaynaklarında burcu bu adla arayabilirsin."
+   "tr": "Başak Burcu Kişilik Radarı",
+   "hazir": "Virgo Personality Radar"
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "Başak Burcu Kişilik Radarı"
+   "tr": "Başak'ın baskın enerjilerini altı eksende görselleştirdik. Bu değerler kesin bir ölçüm değil; burcun arketip eğilimlerini gösteren sembolik bir haritadır.",
+   "hazir": "We’ve mapped the dominant energies of Virgo across six axes. These values aren’t a precise measurement; they’re a symbolic map of the sign’s archetypal tendencies."
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "Başak'ın baskın enerjilerini altı eksende görselleştirdik. Bu değerler kesin bir ölçüm değil; burcun arketip eğilimlerini gösteren sembolik bir haritadır."
+   "tr": "Zodyak Konum Matrisi — Başak Nerede?",
+   "hazir": "Zodiac Position Matrix — Where Does Virgo Sit?"
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "Zodyak Konum Matrisi — Başak Nerede?"
+   "tr": "Her burç bir element ve bir niteliğin kesişiminde tek bir kareye oturur. Aşağıdaki matriste herhangi bir kareye dokunarak o burcun sayfasına gidebilirsin.",
+   "hazir": "Every sign occupies a single square where one element meets one modality. Tap any square in the matrix below to go to that sign’s page."
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "Her burç bir element ve bir niteliğin kesişiminde tek bir kareye oturur. Aşağıdaki matriste herhangi bir kareye dokunarak o burcun sayfasına gidebilirsin."
+   "tr": "Başak Burcu Kadını",
+   "hazir": "The Virgo Woman"
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Başak Burcu Kadını"
+   "tr": "Başak burcu kadını zarif, zeki ve titizdir. Sakin bir yetkinlikle hareket eder; detayları görür, düzeni sever ve sevdiklerine pratik şefkatiyle destek olur.",
+   "hazir": "The Virgo woman is elegant, intelligent and meticulous. She moves with a calm competence; she notices details, loves order and supports the people she loves with practical care."
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "Başak burcu kadını zarif, zeki ve titizdir. Sakin bir yetkinlikle hareket eder; detayları görür, düzeni sever ve sevdiklerine pratik şefkatiyle destek olur."
+   "tr": "İlişkilerde sadık, özenli ve güvenilirdir; sevgisini büyük sözlerle değil, küçük ve anlamlı jestlerle gösterir. Ona minnet duyulan, emeğinin görüldüğü bir bağda en huzurlu halindedir.",
+   "hazir": "In relationships she is loyal, attentive and reliable. She shows her love through small, meaningful gestures rather than grand words, and she is most at peace in a bond where she is appreciated and her effort is seen."
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "İlişkilerde sadık, özenli ve güvenilirdir; sevgisini büyük sözlerle değil, küçük ve anlamlı jestlerle gösterir. Ona minnet duyulan, emeğinin görüldüğü bir bağda en huzurlu halindedir."
+   "tr": "Başak Burcu Erkeği",
+   "hazir": "The Virgo Man"
   },
   {
    "id": 106,
    "tur": "html",
-   "tr": "Başak Burcu Erkeği"
+   "tr": "Başak burcu erkeği çalışkan, güvenilir ve analitiktir. Sorumluluk almayı, işleri düzgün yapmayı ve sevdiklerine somut yollarla faydalı olmayı sever. Sakin ama derin bir zekâsı vardır.",
+   "hazir": "The Virgo man is hardworking, reliable and analytical. He likes taking responsibility, doing things properly and being genuinely useful to the people he loves. His intelligence is calm but deep."
   },
   {
    "id": 107,
    "tur": "html",
-   "tr": "Başak burcu erkeği çalışkan, güvenilir ve analitiktir. Sorumluluk almayı, işleri düzgün yapmayı ve sevdiklerine somut yollarla faydalı olmayı sever. Sakin ama derin bir zekâsı vardır."
+   "tr": "Aşkta temkinli ama sadıktır; güven kurulunca kendini adar. Sevgisini ilgi, özen ve pratik destekle gösterir. Aşırı eleştirelliği yumuşatabilirse çok besleyici bir partner olur.",
+   "hazir": "In love he is cautious but loyal; once trust is built, he commits fully. He shows his love through attention, care and practical support. If he can soften his critical streak, he becomes a deeply nurturing partner."
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "Aşkta temkinli ama sadıktır; güven kurulunca kendini adar. Sevgisini ilgi, özen ve pratik destekle gösterir. Aşırı eleştirelliği yumuşatabilirse çok besleyici bir partner olur."
+   "tr": "Aşk ve İlişkilerde Başak",
+   "hazir": "Virgo in Love and Relationships"
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Aşk ve İlişkilerde Başak"
+   "tr": "Aşkta Başak özenli, sadık ve hizmet odaklıdır. Sevgisini gösteriş yerine küçük, anlamlı davranışlarla ifade eder; partnerinin hayatını kolaylaştırmak onun sevgi dilidir. Güven ve tutarlılık arar.",
+   "hazir": "In love, Virgo is attentive, loyal and service-minded. It expresses love through small, meaningful acts rather than big displays; making a partner’s life easier is its love language. It looks for trust and consistency."
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "Aşkta Başak özenli, sadık ve hizmet odaklıdır. Sevgisini gösteriş yerine küçük, anlamlı davranışlarla ifade eder; partnerinin hayatını kolaylaştırmak onun sevgi dilidir. Güven ve tutarlılık arar."
+   "tr": "Aşırı eleştiri ve kaygı zaman zaman yakınlığı zorlayabilir. Ona minnet gösteren, emeğini fark eden ve sabırlı bir partnerle en açık, en sıcak ve en cömert halindedir.",
+   "hazir": "Overcriticism and worry can sometimes get in the way of closeness. With an appreciative, patient partner who notices its effort, Virgo is at its most open, warm and generous."
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "Aşırı eleştiri ve kaygı zaman zaman yakınlığı zorlayabilir. Ona minnet gösteren, emeğini fark eden ve sabırlı bir partnerle en açık, en sıcak ve en cömert halindedir."
+   "tr": "Kariyer ve Para Hayatında Başak",
+   "hazir": "Virgo Career and Money"
   },
   {
    "id": 112,
    "tur": "html",
-   "tr": "Kariyer ve Para Hayatında Başak"
+   "tr": "Başak; detay, düzen ve uzmanlık gerektiren alanlarda parlar. Sağlık, editörlük, analiz, muhasebe, mühendislik, araştırma ve hizmet sektörleri doğal alanlarıdır. İşi kusursuza yakın bitirir.",
+   "hazir": "Virgo shines in fields that call for detail, order and expertise. Healthcare, editing, analysis, accounting, engineering, research and service industries are its natural territory. It finishes work close to flawless."
   },
   {
    "id": 113,
    "tur": "html",
-   "tr": "Başak; detay, düzen ve uzmanlık gerektiren alanlarda parlar. Sağlık, editörlük, analiz, muhasebe, mühendislik, araştırma ve hizmet sektörleri doğal alanlarıdır. İşi kusursuza yakın bitirir."
+   "tr": "Dağınık, plansız ve özensiz ortamlarda zorlanabilir. En iyi, becerisini ve titizliğini kullanabildiği, işine değer verilen ortamlarda performans gösterir.",
+   "hazir": "It can struggle in messy, unplanned or careless settings. Virgo performs best where it can use its skill and precision and where its work is valued."
   },
   {
    "id": 114,
-   "tur": "html",
-   "tr": "Dağınık, plansız ve özensiz ortamlarda zorlanabilir. En iyi, becerisini ve titizliğini kullanabildiği, işine değer verilen ortamlarda performans gösterir."
-  },
-  {
-   "id": 115,
    "tur": "html",
    "tr": "Işık Yanı",
    "hazir": "Light Side"
   },
   {
-   "id": 116,
+   "id": 115,
    "tur": "html",
-   "tr": "Titizlik, zekâ, yardımseverlik, güvenilirlik, pratiklik, çalışkanlık, düzen"
+   "tr": "Titizlik, zekâ, yardımseverlik, güvenilirlik, pratiklik, çalışkanlık, düzen",
+   "hazir": "Thoroughness, intelligence, helpfulness, reliability, practicality, diligence, order"
   },
   {
-   "id": 117,
+   "id": 116,
    "tur": "html",
    "tr": "Gölge Yanı",
    "hazir": "Shadow Side"
   },
   {
+   "id": 117,
+   "tur": "html",
+   "tr": "Aşırı eleştiri, kaygı, mükemmeliyetçilik, kendini fazla eleştirme, detayda boğulma",
+   "hazir": "Overcriticism, worry, perfectionism, harsh self-criticism, getting lost in details"
+  },
+  {
    "id": 118,
    "tur": "html",
-   "tr": "Aşırı eleştiri, kaygı, mükemmeliyetçilik, kendini fazla eleştirme, detayda boğulma"
+   "tr": "Yükselen Başak",
+   "hazir": "Virgo Rising"
   },
   {
    "id": 119,
    "tur": "html",
-   "tr": "Yükselen Başak"
+   "tr": "Yükselen Başak olan kişiler düzenli, zarif ve dikkatli bir ilk izlenim bırakır. Sakin ve yetkin bir enerjileri vardır; abartısız ama güven veren bir duruş sergilerler.",
+   "hazir": "People with Virgo rising make a neat, graceful and attentive first impression. Their energy is calm and capable; they come across as understated but reassuring."
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "Yükselen Başak olan kişiler düzenli, zarif ve dikkatli bir ilk izlenim bırakır. Sakin ve yetkin bir enerjileri vardır; abartısız ama güven veren bir duruş sergilerler."
+   "tr": "Genellikle temiz, titiz ve mütevazı görünürler. Hayata pratik, analitik ve yardımsever bir tavırla yaklaşırlar.",
+   "hazir": "They usually look neat, meticulous and modest, and they approach life with a practical, analytical and helpful attitude."
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "Genellikle temiz, titiz ve mütevazı görünürler. Hayata pratik, analitik ve yardımsever bir tavırla yaklaşırlar."
+   "tr": "Not: Yükselen burç yalnızca doğum tarihinden hesaplanamaz; doğduğun saat ve yer de gerekir. Yükselenin hakkında daha fazlası için <a href=\"/yukselen-burc-nedir.html\">Yükselen Burç Nedir?</a> yazımıza göz atabilir, ücretsiz <a href=\"/dogum-haritasi-hesaplama.html\">doğum haritanı</a> çıkarabilirsin.",
+   "hazir": "Note: Your rising sign can’t be calculated from your birth date alone; you also need your time and place of birth. To learn more, read our <a href=\"/yukselen-burc-nedir.html\">What Is a Rising Sign?</a> guide, or calculate your free <a href=\"/dogum-haritasi-hesaplama.html\">birth chart</a>."
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "Not: Yükselen burç yalnızca doğum tarihinden hesaplanamaz; doğduğun saat ve yer de gerekir. Yükselenin hakkında daha fazlası için <a href=\"/yukselen-burc-nedir.html\">Yükselen Burç Nedir?</a> yazımıza göz atabilir, ücretsiz <a href=\"/dogum-haritasi-hesaplama.html\">doğum haritanı</a> çıkarabilirsin."
+   "tr": "Başak ile Uyumlu ve Zorlu Burçlar",
+   "hazir": "Virgo Compatibility: Best and Most Challenging Matches"
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "Başak ile Uyumlu ve Zorlu Burçlar"
+   "tr": "Astrolojide uyum, yalnızca güneş burcuna bakılarak kesin belirlenmez; iki kişinin tüm doğum haritası önemlidir. Yine de güneş burçları sembolik bir çerçeve sunar. Aşağıdaki <b>Uyum Gezgini</b> ile herhangi bir burca dokunup Başak ile uyumunu keşfedebilirsin.",
+   "hazir": "In astrology, compatibility can’t be settled by looking at Sun signs alone; both people’s full birth charts matter. Still, Sun signs offer a symbolic frame. With the <b>Compatibility Explorer</b> below, tap any sign to explore its compatibility with Virgo."
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "Astrolojide uyum, yalnızca güneş burcuna bakılarak kesin belirlenmez; iki kişinin tüm doğum haritası önemlidir. Yine de güneş burçları sembolik bir çerçeve sunar. Aşağıdaki <b>Uyum Gezgini</b> ile herhangi bir burca dokunup Başak ile uyumunu keşfedebilirsin."
+   "tr": "Başak ile Doğal Akan Burçlar",
+   "hazir": "Natural Matches for Virgo"
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "Başak ile Doğal Akan Burçlar"
+   "tr": "<span class=\"g\">♑︎</span><a href=\"/oglak-burcu.html\">Oğlak</a>",
+   "hazir": "<span class=\"g\">♑︎</span><a href=\"/oglak-burcu.html\">Capricorn</a>"
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "<span class=\"g\">♑︎</span><a href=\"/oglak-burcu.html\">Oğlak</a>"
+   "tr": "İkisi de toprak burcu — Başak ve Oğlak aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır.",
+   "hazir": "Both are earth signs, so Virgo and Capricorn speak the same language. The pairing leans toward a natural flow, a shared rhythm and a warm, easy harmony."
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "İkisi de toprak burcu — Başak ve Oğlak aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır."
+   "tr": "<span class=\"g\">♉︎</span><a href=\"/boga-burcu.html\">Boğa</a>",
+   "hazir": "<span class=\"g\">♉︎</span><a href=\"/boga-burcu.html\">Taurus</a>"
   },
   {
    "id": 128,
    "tur": "html",
-   "tr": "<span class=\"g\">♉︎</span><a href=\"/boga-burcu.html\">Boğa</a>"
+   "tr": "İkisi de toprak burcu — Başak ve Boğa aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır.",
+   "hazir": "Both are earth signs, so Virgo and Taurus speak the same language. The pairing leans toward a natural flow, a shared rhythm and a warm, easy harmony."
   },
   {
    "id": 129,
    "tur": "html",
-   "tr": "İkisi de toprak burcu — Başak ve Boğa aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır."
+   "tr": "<span class=\"g\">♏︎</span><a href=\"/akrep-burcu.html\">Akrep</a>",
+   "hazir": "<span class=\"g\">♏︎</span><a href=\"/akrep-burcu.html\">Scorpio</a>"
   },
   {
    "id": 130,
    "tur": "html",
-   "tr": "<span class=\"g\">♏︎</span><a href=\"/akrep-burcu.html\">Akrep</a>"
+   "tr": "Toprak ve Su birbirini körükler; Başak ile Akrep arasında kolay iletişim ve destekleyici, canlı bir çekim doğar.",
+   "hazir": "Earth and water feed each other: between Virgo and Scorpio there’s easy communication and a lively, supportive attraction."
   },
   {
    "id": 131,
    "tur": "html",
-   "tr": "Toprak ve Su birbirini körükler; Başak ile Akrep arasında kolay iletişim ve destekleyici, canlı bir çekim doğar."
+   "tr": "<span class=\"g\">♋︎</span><a href=\"/yengec-burcu.html\">Yengeç</a>",
+   "hazir": "<span class=\"g\">♋︎</span><a href=\"/yengec-burcu.html\">Cancer</a>"
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "<span class=\"g\">♋︎</span><a href=\"/yengec-burcu.html\">Yengeç</a>"
+   "tr": "Toprak ve Su birbirini körükler; Başak ile Yengeç arasında kolay iletişim ve destekleyici, canlı bir çekim doğar.",
+   "hazir": "Earth and water feed each other: between Virgo and Cancer there’s easy communication and a lively, supportive attraction."
   },
   {
    "id": 133,
    "tur": "html",
-   "tr": "Toprak ve Su birbirini körükler; Başak ile Yengeç arasında kolay iletişim ve destekleyici, canlı bir çekim doğar."
+   "tr": "<span class=\"g\">♓︎</span><a href=\"/balik-burcu.html\">Balık</a>",
+   "hazir": "<span class=\"g\">♓︎</span><a href=\"/balik-burcu.html\">Pisces</a>"
   },
   {
    "id": 134,
    "tur": "html",
-   "tr": "<span class=\"g\">♓︎</span><a href=\"/balik-burcu.html\">Balık</a>"
+   "tr": "Zodyağın karşıt uçları: Başak ile Balık birbirini hem güçlü biçimde çeker hem dengeler; farklarını kabul ederlerse birbirini tamamlar.",
+   "hazir": "Opposite ends of the zodiac: Virgo and Pisces pull strongly toward each other and balance each other too. If they accept their differences, they complete each other."
   },
   {
    "id": 135,
    "tur": "html",
-   "tr": "Zodyağın karşıt uçları: Başak ile Balık birbirini hem güçlü biçimde çeker hem dengeler; farklarını kabul ederlerse birbirini tamamlar."
+   "tr": "Başak'ın Sabır İsteyeceği Burçlar",
+   "hazir": "Signs That Test Virgo’s Patience"
   },
   {
    "id": 136,
-   "tur": "html",
-   "tr": "Başak'ın Sabır İsteyeceği Burçlar"
-  },
-  {
-   "id": 137,
    "tur": "html",
    "tr": "Zorlu eşleşmeler çoğu zaman en çok büyüme getiren ilişkilerdir; emek ve anlayışla, gerilim bir öğretmene dönüşebilir.",
    "hazir": "Challenging matches are often the relationships that bring the most growth. With effort and understanding, tension can become a teacher."
   },
   {
+   "id": 137,
+   "tur": "html",
+   "tr": "<span class=\"g\">♐︎</span><a href=\"/yay-burcu.html\">Yay</a>",
+   "hazir": "<span class=\"g\">♐︎</span><a href=\"/yay-burcu.html\">Sagittarius</a>"
+  },
+  {
    "id": 138,
    "tur": "html",
-   "tr": "<span class=\"g\">♐︎</span><a href=\"/yay-burcu.html\">Yay</a>"
+   "tr": "Başak ve Yay farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir.",
+   "hazir": "Virgo and Sagittarius move at different rhythms. It’s a spark-filled bond that helps both grow, and it gets stronger with patience and mutual understanding."
   },
   {
    "id": 139,
    "tur": "html",
-   "tr": "Başak ve Yay farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir."
+   "tr": "<span class=\"g\">♊︎</span><a href=\"/ikizler-burcu.html\">İkizler</a>",
+   "hazir": "<span class=\"g\">♊︎</span><a href=\"/ikizler-burcu.html\">Gemini</a>"
   },
   {
    "id": 140,
    "tur": "html",
-   "tr": "<span class=\"g\">♊︎</span><a href=\"/ikizler-burcu.html\">İkizler</a>"
+   "tr": "Başak ve İkizler farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir.",
+   "hazir": "Virgo and Gemini move at different rhythms. It’s a spark-filled bond that helps both grow, and it gets stronger with patience and mutual understanding."
   },
   {
    "id": 141,
    "tur": "html",
-   "tr": "Başak ve İkizler farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir."
+   "tr": "<span class=\"g\">♒︎</span><a href=\"/kova-burcu.html\">Kova</a>",
+   "hazir": "<span class=\"g\">♒︎</span><a href=\"/kova-burcu.html\">Aquarius</a>"
   },
   {
    "id": 142,
    "tur": "html",
-   "tr": "<span class=\"g\">♒︎</span><a href=\"/kova-burcu.html\">Kova</a>"
+   "tr": "Başak ile Kova farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler.",
+   "hazir": "Virgo and Aquarius speak different languages. Getting in sync takes some fine-tuning, but they can teach each other a lot."
   },
   {
    "id": 143,
    "tur": "html",
-   "tr": "Başak ile Kova farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler."
+   "tr": "<span class=\"g\">♈︎</span><a href=\"/koc-burcu.html\">Koç</a>",
+   "hazir": "<span class=\"g\">♈︎</span><a href=\"/koc-burcu.html\">Aries</a>"
   },
   {
    "id": 144,
    "tur": "html",
-   "tr": "<span class=\"g\">♈︎</span><a href=\"/koc-burcu.html\">Koç</a>"
+   "tr": "Başak ile Koç farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler.",
+   "hazir": "Virgo and Aries speak different languages. Getting in sync takes some fine-tuning, but they can teach each other a lot."
   },
   {
    "id": 145,
    "tur": "html",
-   "tr": "Başak ile Koç farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler."
+   "tr": "<span class=\"g\">♎︎</span><a href=\"/terazi-burcu.html\">Terazi</a>",
+   "hazir": "<span class=\"g\">♎︎</span><a href=\"/terazi-burcu.html\">Libra</a>"
   },
   {
    "id": 146,
    "tur": "html",
-   "tr": "<span class=\"g\">♎︎</span><a href=\"/terazi-burcu.html\">Terazi</a>"
+   "tr": "Komşu burçlar Başak ve Terazi: tanıdık ama farklı enerjiler; küçük ayarlarla yumuşayan, öğretici bir bağ.",
+   "hazir": "Neighboring signs Virgo and Libra: familiar yet different energies. It’s a bond that softens with small adjustments and teaches them both something."
   },
   {
    "id": 147,
-   "tur": "html",
-   "tr": "Komşu burçlar Başak ve Terazi: tanıdık ama farklı enerjiler; küçük ayarlarla yumuşayan, öğretici bir bağ."
-  },
-  {
-   "id": 148,
    "tur": "html",
    "tr": "İkinizin uyumunu merak mı ediyorsun?",
    "hazir": "Curious how compatible you two are?"
   },
   {
-   "id": 149,
+   "id": 148,
    "tur": "html",
    "tr": "İki isim ve iki doğum tarihiyle sembolik uyum yorumunu hemen keşfet — ya da tüm haritayı kapsayan detaylı sinastri raporunu al.",
    "hazir": "Get a symbolic compatibility reading right away with two names and two birth dates, or order a detailed synastry report that covers both full charts."
   },
   {
-   "id": 150,
+   "id": 149,
    "tur": "html",
    "tr": "Ücretsiz Uyum Testi'ni dene →",
    "hazir": "Try the free Compatibility Test →"
   },
   {
-   "id": 151,
+   "id": 150,
    "tur": "html",
    "tr": "Detaylı Sinastri (İlişki) Raporu →",
    "hazir": "Detailed Synastry Report →"
   },
   {
+   "id": 151,
+   "tur": "html",
+   "tr": "Ünlü Başak Burçları",
+   "hazir": "Famous Virgos"
+  },
+  {
    "id": 152,
    "tur": "html",
-   "tr": "Ünlü Başak Burçları"
+   "tr": "Başak burcunun karakterini taşıyan tanınmış isimlerden bazıları:",
+   "hazir": "Some well-known people who carry the Virgo character:"
   },
   {
    "id": 153,
    "tur": "html",
-   "tr": "Başak burcunun karakterini taşıyan tanınmış isimlerden bazıları:"
+   "tr": "<span><b>Aziz Sancar</b> · 8 Eylül</span><span><b>Serdar Ortaç</b> · 25 Ağustos</span><span><b>Sıla</b> · 29 Ağustos</span><span><b>Beyoncé</b> · 4 Eylül</span><span><b>Michael Jackson</b> · 29 Ağustos</span><span><b>Keanu Reeves</b> · 2 Eylül</span>",
+   "hazir": "<span><b>Freddie Mercury</b> · September 5</span><span><b>Zendaya</b> · September 1</span><span><b>Agatha Christie</b> · September 15</span><span><b>Beyoncé</b> · September 4</span><span><b>Michael Jackson</b> · August 29</span><span><b>Keanu Reeves</b> · September 2</span>"
   },
   {
    "id": 154,
    "tur": "html",
-   "tr": "<span><b>Aziz Sancar</b> · 8 Eylül</span><span><b>Serdar Ortaç</b> · 25 Ağustos</span><span><b>Sıla</b> · 29 Ağustos</span><span><b>Beyoncé</b> · 4 Eylül</span><span><b>Michael Jackson</b> · 29 Ağustos</span><span><b>Keanu Reeves</b> · 2 Eylül</span>"
+   "tr": "Başak Burcu Günlük ve Haftalık Yorum",
+   "hazir": "Virgo Weekly and Yearly Horoscope"
   },
   {
    "id": 155,
    "tur": "html",
-   "tr": "Başak Burcu Günlük ve Haftalık Yorum"
+   "tr": "Başak'ın genel karakteri kalıcıdır; ama gökyüzü her gün değişir. Bu haftanın ve önümüzdeki yılın enerjisini gerçek gökyüzüne dayalı okumak istersen:",
+   "hazir": "The core Virgo character stays the same, but the sky changes every day. If you want a reading of this week’s energy and the year ahead, based on the real sky:"
   },
   {
    "id": 156,
    "tur": "html",
-   "tr": "Başak'ın genel karakteri kalıcıdır; ama gökyüzü her gün değişir. Bu haftanın ve önümüzdeki yılın enerjisini gerçek gökyüzüne dayalı okumak istersen:"
+   "tr": "<a href=\"/haftalik-burc-yorumlari/basak.html\"><b>Başak Haftalık Yorum →</b><small>Başak için bu haftanın enerjisi</small></a><a href=\"/2027-burc-yorumlari.html\"><b>2027 Burç Yorumları →</b><small>12 burç için yıl boyu rehber</small></a>",
+   "hazir": "<a href=\"/haftalik-burc-yorumlari/basak.html\"><b>Virgo Weekly Horoscope →</b><small>This week’s energy for Virgo</small></a><a href=\"/2027-burc-yorumlari.html\"><b>2027 Horoscopes →</b><small>A year-long guide for all 12 signs</small></a>"
   },
   {
    "id": 157,
    "tur": "html",
-   "tr": "<a href=\"/haftalik-burc-yorumlari/basak.html\"><b>Başak Haftalık Yorum →</b><small>Başak için bu haftanın enerjisi</small></a><a href=\"/2027-burc-yorumlari.html\"><b>2027 Burç Yorumları →</b><small>12 burç için yıl boyu rehber</small></a>"
+   "tr": "Başak Burcu Hakkında Sık Sorulan Sorular",
+   "hazir": "Frequently Asked Questions About Virgo"
   },
   {
    "id": 158,
    "tur": "html",
-   "tr": "Başak Burcu Hakkında Sık Sorulan Sorular"
+   "tr": "Başak burcu hangi tarihler arasıdır?",
+   "hazir": "What are the Virgo dates?"
   },
   {
    "id": 159,
    "tur": "html",
-   "tr": "Başak burcu hangi tarihler arasıdır?"
+   "tr": "Başak burcu 23 Ağustos – 22 Eylül tarihleri arasında doğanları kapsar. Yazın sonu&#x27;na denk gelir; toprak elementine ve değişken niteliğe bağlıdır, yöneticisi Merkür.",
+   "hazir": "Virgo covers people born between August 23 and September 22. It falls in late summer, belongs to the earth element and the mutable modality, and is ruled by Mercury."
   },
   {
    "id": 160,
    "tur": "html",
-   "tr": "Başak burcu 23 Ağustos – 22 Eylül tarihleri arasında doğanları kapsar. Yazın sonu&#x27;na denk gelir; toprak elementine ve değişken niteliğe bağlıdır, yöneticisi Merkür."
+   "tr": "Başak burcu hangi element?",
+   "hazir": "What element is Virgo?"
   },
   {
    "id": 161,
    "tur": "html",
-   "tr": "Başak burcu hangi element?"
+   "tr": "Başak bir toprak burcudur. Toprak elementi somutluk, sabır, güven ve üretkenlik enerjisini temsil eder. Diğer toprak burçları Boğa ve Oğlak&#x27;dır.",
+   "hazir": "Virgo is an earth sign. Earth stands for practicality, patience, reliability and productivity. The other earth signs are Taurus and Capricorn."
   },
   {
    "id": 162,
    "tur": "html",
-   "tr": "Başak bir toprak burcudur. Toprak elementi somutluk, sabır, güven ve üretkenlik enerjisini temsil eder. Diğer toprak burçları Boğa ve Oğlak&#x27;dır."
+   "tr": "Başak burcu hangi grup? (nitelik)",
+   "hazir": "Is Virgo cardinal, fixed or mutable?"
   },
   {
    "id": 163,
    "tur": "html",
-   "tr": "Başak burcu hangi grup? (nitelik)"
+   "tr": "Başak değişken (kardinal/sabit/değişken) gruptandır. Değişken burçlar bir mevsimi kapatıp diğerine bağlar; esneklik, uyum ve dönüştürme enerjisi taşır.",
+   "hazir": "Virgo is a mutable sign. Mutable signs close one season and bridge it to the next; they carry the energy of flexibility, adaptation and transformation."
   },
   {
    "id": 164,
    "tur": "html",
-   "tr": "Başak değişken (kardinal/sabit/değişken) gruptandır. Değişken burçlar bir mevsimi kapatıp diğerine bağlar; esneklik, uyum ve dönüştürme enerjisi taşır."
+   "tr": "Başak burcu İngilizce nasıl yazılır?",
+   "hazir": "What does Virgo mean?"
   },
   {
    "id": 165,
    "tur": "html",
-   "tr": "Başak burcu İngilizce nasıl yazılır?"
+   "tr": "Başak burcu İngilizce &quot;Virgo&quot; olarak yazılır; sembolü ♍&#x27;dir.",
+   "hazir": "Virgo is Latin for “maiden,” and its symbol is ♍. In Turkish the sign is called Başak, meaning “ear of wheat.”"
   },
   {
    "id": 166,
    "tur": "html",
-   "tr": "Başak burcu İngilizce &quot;Virgo&quot; olarak yazılır; sembolü ♍&#x27;dir."
+   "tr": "Başak burcu hangi burçla anlaşır?",
+   "hazir": "Who is Virgo most compatible with?"
   },
   {
    "id": 167,
    "tur": "html",
-   "tr": "Başak burcu hangi burçla anlaşır?"
+   "tr": "Başak; özellikle Boğa, Oğlak, Akrep, Yengeç ile doğal bir uyum eğilimi taşır. Yine de gerçek uyum yalnızca güneş burcuna değil, iki kişinin tüm doğum haritasına bağlıdır.",
+   "hazir": "Virgo tends to get along naturally with Taurus, Capricorn, Scorpio and Cancer. Still, real compatibility depends on both people’s full birth charts, not just their Sun signs."
   },
   {
    "id": 168,
    "tur": "html",
-   "tr": "Başak; özellikle Boğa, Oğlak, Akrep, Yengeç ile doğal bir uyum eğilimi taşır. Yine de gerçek uyum yalnızca güneş burcuna değil, iki kişinin tüm doğum haritasına bağlıdır."
+   "tr": "Başak burcu kadını nasıldır?",
+   "hazir": "What is a Virgo woman like?"
   },
   {
    "id": 169,
    "tur": "html",
-   "tr": "Başak burcu kadını nasıldır?"
+   "tr": "Başak burcu kadını zarif, zeki ve titizdir.",
+   "hazir": "The Virgo woman is elegant, intelligent and meticulous."
   },
   {
    "id": 170,
    "tur": "html",
-   "tr": "Başak burcu kadını zarif, zeki ve titizdir."
+   "tr": "Başak burcu erkeği nasıldır?",
+   "hazir": "What is a Virgo man like?"
   },
   {
    "id": 171,
    "tur": "html",
-   "tr": "Başak burcu erkeği nasıldır?"
+   "tr": "Başak burcu erkeği çalışkan, güvenilir ve analitiktir.",
+   "hazir": "The Virgo man is hardworking, reliable and analytical."
   },
   {
    "id": 172,
    "tur": "html",
-   "tr": "Başak burcu erkeği çalışkan, güvenilir ve analitiktir."
+   "tr": "Başak burcu hangi burçlarla zorlanır?",
+   "hazir": "Which signs are least compatible with Virgo?"
   },
   {
    "id": 173,
    "tur": "html",
-   "tr": "Başak burcu hangi burçlarla zorlanır?"
+   "tr": "Başak; Yay ve İkizler ve benzeri farklı ritimli burçlarla daha çok sabır ve anlayış gerektiren bir dinamik yaşayabilir. Ancak astrolojide uyumsuzluk bir kader değil, farklı ritimlerin karşılaşmasıdır.",
+   "hazir": "With Sagittarius, Gemini and other signs that move at a different rhythm, Virgo may face a dynamic that calls for more patience and understanding. In astrology, though, incompatibility isn’t fate; it’s two different rhythms meeting."
   },
   {
    "id": 174,
-   "tur": "html",
-   "tr": "Başak; Yay ve İkizler ve benzeri farklı ritimli burçlarla daha çok sabır ve anlayış gerektiren bir dinamik yaşayabilir. Ancak astrolojide uyumsuzluk bir kader değil, farklı ritimlerin karşılaşmasıdır."
-  },
-  {
-   "id": 175,
    "tur": "html",
    "tr": "Peki ya senin haritan?",
    "hazir": "What about your own chart?"
   },
   {
-   "id": 176,
+   "id": 175,
    "tur": "html",
    "tr": "Güneş burcun buzdağının yalnızca görünen ucu. Ay'ın, yükselenin ve tüm gezegenlerin senin için ne söylüyor?",
    "hazir": "Your Sun sign is only the tip of the iceberg. What do your Moon, your rising sign and all your planets say about you?"
   },
   {
-   "id": 177,
+   "id": 176,
    "tur": "html",
    "tr": "Kişiye özel doğum haritası raporunu al →",
    "hazir": "Get your personal birth chart report →"
   },
   {
-   "id": 178,
+   "id": 177,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 179,
+   "id": 178,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 180,
+   "id": 179,
    "tur": "html",
    "tr": "Kendi haritanın tamamını okumak ister misin?",
    "hazir": "Want a reading of your whole chart?"
   },
   {
-   "id": 181,
+   "id": 180,
    "tur": "html",
    "tr": "<b>Doğum Haritası Analizi (Haritanı Tanı)</b><span>Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.</span><em>20+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Birth Chart Report</b><span>Sun, Moon and rising sign, a reading of each of the 12 houses, love, career, money, life purpose and dated forecasts for the next 12 months.</span><em>20+ page PDF · {{PRICE:natal}}</em>"
   },
   {
-   "id": 182,
+   "id": 181,
    "tur": "html",
    "tr": "<b>Aşk Haritası</b><span>Aşk dilin, partner profilin, tanışma ortamları ve önümüzdeki 24 ayın aşk dönemleri.</span><em>11+ sayfa PDF · ₺350</em>",
    "hazir": "<b>Love Chart</b><span>Your love language, your partner profile, where you’re likely to meet, and your love periods over the next 24 months.</span><em>11+ page PDF · {{PRICE:ask}}</em>"
   },
   {
-   "id": 183,
+   "id": 182,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 184,
+   "id": 183,
    "tur": "html",
    "tr": "Astroloji binlerce yıllık sembolik bir gelenektir; kesin bir kader iddiası değil, öz-farkındalık aracıdır.",
    "hazir": "Astrology is a symbolic tradition thousands of years old. It doesn’t claim to predict a fixed fate; it’s a tool for self-awareness."
   },
   {
-   "id": 185,
+   "id": 184,
    "tur": "html",
    "tr": "Tüm Burçlar",
    "hazir": "All Zodiac Signs"
   },
   {
-   "id": 186,
+   "id": 185,
    "tur": "html",
-   "tr": "<a href=\"/koc-burcu.html\"><span class=\"g\">♈︎</span>Koç</a><a href=\"/boga-burcu.html\"><span class=\"g\">♉︎</span>Boğa</a><a href=\"/ikizler-burcu.html\"><span class=\"g\">♊︎</span>İkizler</a><a href=\"/yengec-burcu.html\"><span class=\"g\">♋︎</span>Yengeç</a><a href=\"/aslan-burcu.html\"><span class=\"g\">♌︎</span>Aslan</a><a href=\"/basak-burcu.html\" class=\"aktif\"><span class=\"g\">♍︎</span>Başak</a><a href=\"/terazi-burcu.html\"><span class=\"g\">♎︎</span>Terazi</a><a href=\"/akrep-burcu.html\"><span class=\"g\">♏︎</span>Akrep</a><a href=\"/yay-burcu.html\"><span class=\"g\">♐︎</span>Yay</a><a href=\"/oglak-burcu.html\"><span class=\"g\">♑︎</span>Oğlak</a><a href=\"/kova-burcu.html\"><span class=\"g\">♒︎</span>Kova</a><a href=\"/balik-burcu.html\"><span class=\"g\">♓︎</span>Balık</a>"
+   "tr": "<a href=\"/koc-burcu.html\"><span class=\"g\">♈︎</span>Koç</a><a href=\"/boga-burcu.html\"><span class=\"g\">♉︎</span>Boğa</a><a href=\"/ikizler-burcu.html\"><span class=\"g\">♊︎</span>İkizler</a><a href=\"/yengec-burcu.html\"><span class=\"g\">♋︎</span>Yengeç</a><a href=\"/aslan-burcu.html\"><span class=\"g\">♌︎</span>Aslan</a><a href=\"/basak-burcu.html\" class=\"aktif\"><span class=\"g\">♍︎</span>Başak</a><a href=\"/terazi-burcu.html\"><span class=\"g\">♎︎</span>Terazi</a><a href=\"/akrep-burcu.html\"><span class=\"g\">♏︎</span>Akrep</a><a href=\"/yay-burcu.html\"><span class=\"g\">♐︎</span>Yay</a><a href=\"/oglak-burcu.html\"><span class=\"g\">♑︎</span>Oğlak</a><a href=\"/kova-burcu.html\"><span class=\"g\">♒︎</span>Kova</a><a href=\"/balik-burcu.html\"><span class=\"g\">♓︎</span>Balık</a>",
+   "hazir": "<a href=\"/koc-burcu.html\"><span class=\"g\">♈︎</span>Aries</a><a href=\"/boga-burcu.html\"><span class=\"g\">♉︎</span>Taurus</a><a href=\"/ikizler-burcu.html\"><span class=\"g\">♊︎</span>Gemini</a><a href=\"/yengec-burcu.html\"><span class=\"g\">♋︎</span>Cancer</a><a href=\"/aslan-burcu.html\"><span class=\"g\">♌︎</span>Leo</a><a href=\"/basak-burcu.html\" class=\"aktif\"><span class=\"g\">♍︎</span>Virgo</a><a href=\"/terazi-burcu.html\"><span class=\"g\">♎︎</span>Libra</a><a href=\"/akrep-burcu.html\"><span class=\"g\">♏︎</span>Scorpio</a><a href=\"/yay-burcu.html\"><span class=\"g\">♐︎</span>Sagittarius</a><a href=\"/oglak-burcu.html\"><span class=\"g\">♑︎</span>Capricorn</a><a href=\"/kova-burcu.html\"><span class=\"g\">♒︎</span>Aquarius</a><a href=\"/balik-burcu.html\"><span class=\"g\">♓︎</span>Pisces</a>"
   },
   {
-   "id": 187,
+   "id": 186,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 188,
+   "id": 187,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 189,
+   "id": 188,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 190,
+   "id": 189,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

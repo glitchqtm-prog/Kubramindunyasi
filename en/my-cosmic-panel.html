@@ -324,7 +324,7 @@
   var AYL = ["January","February","March","April","May","June","July","August","September","October","November","December"];
   var GUN = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
   var EV = ["","You and your look","Money and shopping","Messages and your close circle","Home and family","Love and fun","Daily routine and health","Relationships and marriage","Trust and intimacy","Travel and learning","Goals and effort","Friends","Rest and your inner world"];
-  var EVK = ["","kimlik","money and self-worth","communication and learning","home and family","love and creativity","work routine and health","relationships","shared resources","travel and education","kariyer","friendship and community","your inner world"];
+  var EVK = ["","identity","money and self-worth","communication and learning","home and family","love and creativity","work routine and health","relationships","shared resources","travel and education","career","friendship and community","your inner world"];
   var AY_EV = ["",
     "Your feelings show on your face today. Taking care of yourself, wearing something you love or doing your hair feels good.",
     "Your mind may be on money and comfort today. A quick look at your spending or a small touch at home puts you at ease.",
@@ -340,7 +340,7 @@
     "A day to pull back a little. Resting, going to bed early and having some time alone without explaining yourself to anyone does you good."];
   // Evlerin gündelik karşılığı (takvim ve haftalık şerit için)
   var EVS = ["","your look, your style and time for yourself","your money, spending and shopping","your messages, calls, siblings and neighbors","your home and family","your love life, fun and hobbies","your daily routine, pace and health","your partner or spouse and close relationships","trust, intimacy and shared money","your travels, school and the things you’re learning","your goals, responsibilities and getting your work seen","your friends, your friend group and your dreams for the future","your inner world, sleep and need for rest"];
-  var GUNET = ["","self-care","money and shopping","messages, chats","home and family","love and fun","daily routine","relationship, togetherness","deep talks","new places, learning","goals and effort","friends","dinlenme"];
+  var GUNET = ["","self-care","money and shopping","messages, chats","home and family","love and fun","daily routine","relationship, togetherness","deep talks","new places, learning","goals and effort","friends","rest"];
   var GS = [null,["Day of beginnings","Take the first step on something new and take the initiative. What you start today gains momentum."],["Cooperation and patience","Listen, meet halfway and don’t rush. Small kindnesses make a big difference in relationships."],["Expression and joy","Write, talk, share and get social. An ideal day to create something."],["Order and effort","Plan, lay solid foundations and mind the details. Today’s discipline makes tomorrow easier."],["Change and movement","Open up to something new and stay flexible. A small adventure or a change of route does you good."],["Love and responsibility","Make time for the people you love and make your home lovely. Kindness comes back to you today."],["Reflection and depth","Research, rest and listen to your intuition. The answers come in the quiet."],["Power and results","Focus on money and goals, and make decisions. Don’t hesitate to ask for what your work is worth."],["Completion and release","Close what’s finished, forgive and make room. A day for clearing space for a new cycle."]];
   var YS = [null,"a year of new beginnings","a year of relationships and patience","a year of expression and socializing","a year of effort and foundations","a year of change and freedom","a year of family and responsibility","a year of reflection and wisdom","a year of power and gain","a year of completion"];
   var PL = [["Güneş","Sun","☉"],["Ay","Moon","☽"],["Merkür","Mercury","☿"],["Venüs","Venus","♀"],["Mars","Mars","♂"],["Jüpiter","Jupiter","♃"],["Satürn","Saturn","♄"],["Uranüs","Uranus","♅"],["Neptün","Neptune","♆"],["Plüton","Pluto","♇"]];
@@ -406,7 +406,7 @@
     var ml = lon("Moon", d), faz = A.MoonPhase(d), yuzde = Math.round((1 - Math.cos(faz * Math.PI / 180)) / 2 * 100), ev = evBul(N, ml);
     var evre = faz < 10 || faz > 350 ? "New Moon" : faz < 80 ? "Waxing crescent" : faz < 100 ? "First quarter" : faz < 170 ? "Waxing gibbous" : faz <= 190 ? "Full Moon" : faz < 260 ? "Waning gibbous" : faz < 280 ? "Last quarter" : "Waning crescent";
     $("ayCiz").innerHTML = ayCiz(faz);
-    $("ayBurc").innerHTML = '<span class="sym">' + GL[Math.floor(ml / 30)] + VS + "</span> " + BN[Math.floor(ml / 30)] + " burcunda";
+    $("ayBurc").innerHTML = '<span class="sym">' + GL[Math.floor(ml / 30)] + VS + "</span> " + BN[Math.floor(ml / 30)] + "";
     $("ayFaz").textContent = evre + " · %" + yuzde + " illuminated";
     $("ayEv").textContent = "Your house " + ev + " · " + EV[ev];
     $("ayYorum").textContent = AY_EV[ev];
@@ -429,10 +429,10 @@
     $("enler").innerHTML = ENLER.map(function(e){ var g = null; e[2].some(function(h){ g = gunler.filter(function(x){ return x.ev === h; })[0]; return !!g; });
       return g ? '<span>' + e[0] + ' ' + e[1] + ': <b>' + (iso(g.d) === iso(bugunD) ? "today" : GUN[g.d.getDay()]) + '</b></span>' : ""; }).join("");
     $("hafta").innerHTML = gunler.map(function(g, i){
-      return '<button type="button" role="tab" data-i="' + i + '"' + (i === 0 ? ' class="on" aria-selected="true"' : ' aria-selected="false"') + '><span class="hg">' + (i === 0 ? "Today" : i === 1 ? "Tomorrow" : ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"][g.d.getDay()]) + '</span><span class="hn">' + g.n + '</span><div class="ht">' + g.d.getDate() + " " + AYL[g.d.getMonth()].slice(0,3) + '</div><span class="hb"><span class="sym">' + GL[Math.floor(g.ml / 30)] + VS + '</span> Moon in house ' + g.ev + '</span><span class="he">' + GUNET[g.ev] + '</span>' + (g.olay.length ? '<i class="hd" title="' + esc(g.olay.map(function(o){ return o.b; }).join(" · ")) + '"></i>' : "") + '</button>';
+      return '<button type="button" role="tab" data-i="' + i + '"' + (i === 0 ? ' class="on" aria-selected="true"' : ' aria-selected="false"') + '><span class="hg">' + (i === 0 ? "Today" : i === 1 ? "Tomorrow" : ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"][g.d.getDay()]) + '</span><span class="hn">' + g.n + '</span><div class="ht">' + g.d.getDate() + " " + AYL[g.d.getMonth()].slice(0,3) + '</div><span class="hb"><span class="sym">' + GL[Math.floor(g.ml / 30)] + VS + '</span> Moon in house ' + g.ev + '. evinde</span><span class="he">' + GUNET[g.ev] + '</span>' + (g.olay.length ? '<i class="hd" title="' + esc(g.olay.map(function(o){ return o.b; }).join(" · ")) + '"></i>' : "") + '</button>';
     }).join("");
     function detay(i){ var g = gunler[i];
-      $("gunDetay").innerHTML = '<h3>' + (i === 0 ? "Today" : i === 1 ? "Tomorrow" : GUN[g.d.getDay()]) + ', ' + g.d.getDate() + " " + AYL[g.d.getMonth()] + '</h3><div class="kucuk">Moon in ' + BN[Math.floor(g.ml / 30)] + ', your house ' + g.ev + ' · personal day number ' + g.n + ' (' + GS[g.n][0].toLocaleLowerCase("tr") + ')</div><p>' + AY_EV[g.ev] + '</p>' + g.olay.map(function(o){ return '<div class="olay">✦ ' + esc(o.b) + ': ' + esc(o.a) + '</div>'; }).join("");
+      $("gunDetay").innerHTML = '<h3>' + (i === 0 ? "Today" : i === 1 ? "Tomorrow" : GUN[g.d.getDay()]) + ', ' + g.d.getDate() + " " + AYL[g.d.getMonth()] + '</h3><div class="kucuk">Moon in ' + BN[Math.floor(g.ml / 30)] + ', house ' + g.ev + ' of your chart · your personal day number ' + g.n + ' (' + GS[g.n][0].toLocaleLowerCase("tr") + ')</div><p>' + AY_EV[g.ev] + '</p>' + g.olay.map(function(o){ return '<div class="olay">✦ ' + esc(o.b) + ': ' + esc(o.a) + '</div>'; }).join("");
     }
     $("hafta").onclick = function(ev){ var b = ev.target.closest("button"); if (!b) return; this.querySelectorAll("button").forEach(function(x){ x.classList.toggle("on", x === b); x.setAttribute("aria-selected", x === b ? "true" : "false"); }); detay(+b.dataset.i); if (window.gtag) gtag("event", "panel_hafta_gun"); };
     detay(0);
@@ -478,11 +478,11 @@
     l.sort(function(a,b){ return a.agirlik - b.agirlik; });
     SON_ACI = l;
     var k = $("acilar");
-    if (!l.length) { k.innerHTML = '<div class="bos">No planet is making a tight aspect to your chart today; a calm day at your own pace. Checking which house the Moon is in is enough.</div>'; return; }
+    if (!l.length) { k.innerHTML = '<div class="bos">No planet is making a tight aspect to your chart today, so it’s a calm day at your own pace. Just check which house the Moon is in.</div>'; return; }
     k.innerHTML = l.slice(0, 6).map(function(x){
       var tur = x.a[3], ipTur = tur === "kav" ? (["Güneş","Merkür","Venüs","Jüpiter"].indexOf(x.tp[0]) >= 0 ? "uyum" : "zor") : tur;
       var npAd = x.np === "Yükselen" || x.np === "MC" ? x.np : "natal " + x.np;
-      return '<div class="aci ' + tur + '"><div class="ab"><span class="sym">' + x.tp[2] + VS + '</span>' + x.tp[0] + ' <span class="sym">' + x.a[2] + VS + '</span> ' + npAd + '<em>' + x.a[1] + ' · ' + x.orb.toFixed(1) + '° · ' + (x.yak ? "getting stronger" : "fading") + '</em></div>' +
+      return '<div class="aci ' + tur + '"><div class="ab"><span class="sym">' + x.tp[2] + VS + '</span>' + x.tp[0] + ' <span class="sym">' + x.a[2] + VS + '</span> ' + npAd + '<em>' + x.a[1] + ' · ' + x.orb.toFixed(1) + '° · ' + (x.yak ? "building" : "fading") + '</em></div>' +
         '<p>' + TP[x.tp[0]] + ' ' + NP[x.np] + ' ' + x.a[4] + '</p><div class="ip">✦ ' + IPUCU[ipTur][x.tp[0]] + '</div></div>';
     }).join("");
   }
@@ -491,8 +491,8 @@
   var OLAYLAR = [];
   function takvim(N){
     var bas = new Date(); bas.setHours(12, 0, 0, 0); var E = [];
-    var GECIS = {"Güneş":"This may be what keeps you busiest over the coming month: {k}.","Merkür":"For a few weeks, the topic you’ll talk and text about most: {k}.","Venüs":"The part of life getting sweeter: {k}. A lovely date or a nice surprise may come from here.","Mars":"Where your energy and impatience flow: {k}. Taking action is easy, and so is arguing.","Jüpiter":"Where your opportunities grow over the coming months: {k}.","Satürn":"The area that will ask for long effort and patience: {k}."};
-    var RETRO = {"Merkür":["For about three weeks, the past may come back and plans may stall: {k}. Old messages, old acquaintances and unfinished business may resurface.","Stalled messages and plans get back on track: {k}."],"Venüs":["For about six weeks, the past may resurface in love and money: {k}. It could be an ex, an unfinished matter or a purchase you’re rethinking.","Pending matters in love and money become clearer: {k}."],"Mars":["Your energy turns inward and things slow down: {k}. Time to finish what’s half done, not start new fights.","Things that slowed down pick up speed again: {k}."],"Jüpiter":["A long-term plan is up for review: {k}.","A stalled opportunity starts moving again: {k}."],"Satürn":["A responsibility comes back to you: {k}. Time to shore up the foundations you skipped.","Something that felt heavy starts to lighten: {k}."]};
+    var GECIS = {"Güneş":"Over the next month, this may be what keeps you busiest: {k}.","Merkür":"For a few weeks, this is what you’ll talk and message about most: {k}.","Venüs":"The part of life that gets sweeter: {k}. A lovely meeting or a nice surprise may come from here.","Mars":"Where your energy and impatience flow: {k}. It’s easy to take action, and just as easy to start an argument.","Jüpiter":"Where opportunities grow over the coming months: {k}.","Satürn":"The area that will ask for effort and patience for a long while: {k}."};
+    var RETRO = {"Merkür":["For about three weeks the past may come back and plans may stall: {k}. Old messages, old acquaintances and unfinished business may resurface.","Stalled messages and plans get back on track: {k}."],"Venüs":["For about six weeks the past may resurface in love and money: {k}. It could be an ex, an unfinished matter or a purchase you’re rethinking.","Pending matters in love and money become clearer: {k}."],"Mars":["Your energy turns inward and things slow down: {k}. A time to finish what’s half-done, not to start new fights.","Things that slowed down pick up speed again: {k}."],"Jüpiter":["A long-term plan is being reviewed: {k}.","An opportunity that was on hold starts moving again: {k}."],"Satürn":["A responsibility comes back to you: {k}. Time to firm up the foundation that was left unfinished.","Something that felt heavy starts to lighten: {k}."]};
     var hedef = ["Güneş","Ay","Venüs","Yükselen"].filter(function(k){ return N.noktalar[k]; });
     // f(t) işaret değiştirdiği anı saat hassasiyetinde bul
     function kes(f, t0, t1){ var a = t0, b = t1, fa = f(a); for (var i = 0; i < 14; i++) { var m = new Date((a.getTime() + b.getTime()) / 2), fm = f(m); if ((fm < 0) === (fa < 0)) { a = m; fa = fm; } else b = m; } return new Date((a.getTime() + b.getTime()) / 2); }
@@ -506,14 +506,14 @@
         if (GECIS[p[0]] && Math.floor(l0 / 30) !== Math.floor(l1 / 30)) {
           var sinir = (hiz(b, t0) >= 0 ? Math.floor(l1 / 30) : Math.floor(l0 / 30)) * 30;
           var tg = kes(function(t){ var x = norm(lon(b, t) - sinir); return x > 180 ? x - 360 : x; }, t0, t1), sn = Math.floor(lon(b, new Date(tg.getTime() + 3600e3)) / 30), ev = evBul(N, sn * 30 + 1);
-          E.push({ d: tg, tip: "gecis", b: p[0] + " " + BN[sn] + " ingress", a: "Your house " + ev + ". " + GECIS[p[0]].replace("{k}", EVS[ev]) });
+          E.push({ d: tg, tip: "gecis", b: p[0] + " " + BN[sn] + " ingress", a: "House " + ev + " of your chart. " + GECIS[p[0]].replace("{k}", EVS[ev]) });
         }
         // retro istasyonu
         if (["Merkür","Venüs","Mars","Jüpiter","Satürn"].indexOf(p[0]) >= 0) {
           var h0 = hiz(b, t0), h1 = hiz(b, t1);
           if ((h0 >= 0) !== (h1 >= 0)) {
             var ts = kes(function(t){ return hiz(b, t); }, t0, t1), ls = lon(b, ts), e2 = evBul(N, ls);
-            E.push({ d: ts, tip: "retro", b: p[0] + (h1 < 0 ? " stations retrograde" : " stations direct"), a: BN[Math.floor(ls / 30)] + ", in your house " + e2 + ". " + RETRO[p[0]][h1 < 0 ? 0 : 1].replace("{k}", EVS[e2]) });
+            E.push({ d: ts, tip: "retro", b: p[0] + (h1 < 0 ? " turns retrograde" : " turns direct"), a: BN[Math.floor(ls / 30)] + " · house " + e2 + " of your chart. " + RETRO[p[0]][h1 < 0 ? 0 : 1].replace("{k}", EVS[e2]) });
           }
         }
         // natal noktalara tam açılar
@@ -526,7 +526,7 @@
                 var f = function(t){ return norm(lon(b, t) - nl - tt + 180) - 180; }, a0 = f(t0), a1 = f(t1);
                 if ((a0 < 0) !== (a1 < 0) && Math.abs(a0 - a1) < 20) {
                   var A_ = ASP.filter(function(z){ return z[0] === asp; })[0];
-                  E.push({ d: kes(f, t0, t1), tip: "aci", b: p[0] + " " + A_[2] + VS + " " + (hn === "Yükselen" ? "Yükselen" : "natal " + hn) + " · " + A_[1], a: TP[p[0]] + " " + NP[hn] + " " + A_[4] });
+                  E.push({ d: kes(f, t0, t1), tip: "aci", b: p[0] + " " + A_[2] + VS + " " + (hn === "Yükselen" ? "Ascendant" : "natal " + hn) + " · " + A_[1], a: TP[p[0]] + " " + NP[hn] + " " + A_[4] });
                 }
               });
             });
@@ -539,21 +539,21 @@
       var t = A.SearchMoonPhase(z[0], new Date(bas.getTime() - 12 * 3600e3), 32);
       while (t && t.date - bas < 30.5 * 864e5) {
         var ml = lon("Moon", t.date), ev = evBul(N, ml);
-        E.push({ d: t.date, tip: "ay", b: z[1] + " · " + BN[Math.floor(ml / 30)] + " burcunda", a: "In your house " + ev + ": " + EVS[ev] + ". " + (z[0] === 0 ? "A good day to start something new here or set an intention." : "Something here may come to a head and feelings may run high; time to let go of what needs to end.") });
+        E.push({ d: t.date, tip: "ay", b: z[1] + " · " + BN[Math.floor(ml / 30)] + "", a: "House " + ev + " of your chart: " + EVS[ev] + ". " + (z[0] === 0 ? "A good day to start something new in this area or set an intention." : "Something here may come to a head and feelings may run high; time to let go of what needs to end.") });
         t = A.SearchMoonPhase(z[0], new Date(t.date.getTime() + 5 * 864e5), 32);
       }
     });
     // tutulmalar
     try {
-      var gs = A.SearchGlobalSolarEclipse(bas); if (gs.peak.date - bas < 31 * 864e5) { var sl = lon("Sun", gs.peak.date), e1 = evBul(N, sl); E.push({ d: gs.peak.date, tip: "tut", b: "Solar eclipse · " + BN[Math.floor(sl / 30)] + " burcunda", a: "In your house " + e1 + ": " + EVS[e1] + ". A new page is turning here; hold off on big decisions for a few days." }); }
-      var ls = A.SearchLunarEclipse(bas); if (ls.peak.date - bas < 31 * 864e5) { var l2 = lon("Moon", ls.peak.date), e2 = evBul(N, l2); E.push({ d: ls.peak.date, tip: "tut", b: "Lunar eclipse · " + BN[Math.floor(l2 / 30)] + " burcunda", a: "In your house " + e2 + ": " + EVS[e2] + ". A chapter is closing here; emotions may run high." }); }
+      var gs = A.SearchGlobalSolarEclipse(bas); if (gs.peak.date - bas < 31 * 864e5) { var sl = lon("Sun", gs.peak.date), e1 = evBul(N, sl); E.push({ d: gs.peak.date, tip: "tut", b: "Solar eclipse · " + BN[Math.floor(sl / 30)] + "", a: "House " + e1 + " of your chart: " + EVS[e1] + ". A new chapter opens in this area; hold off on big decisions for a few days." }); }
+      var ls = A.SearchLunarEclipse(bas); if (ls.peak.date - bas < 31 * 864e5) { var l2 = lon("Moon", ls.peak.date), e2 = evBul(N, l2); E.push({ d: ls.peak.date, tip: "tut", b: "Lunar eclipse · " + BN[Math.floor(l2 / 30)] + "", a: "House " + e2 + " of your chart: " + EVS[e2] + ". A chapter closes in this area; feelings may run high." }); }
     } catch(e){}
     E.sort(function(a,b){ return a.d - b.d; });
     OLAYLAR = E; takvimCiz("hepsi");
   }
   function takvimCiz(f){
     var l = OLAYLAR.filter(function(e){ return f === "hepsi" || e.tip === f || (f === "retro" && e.tip === "tut"); });
-    $("takvim").innerHTML = l.length ? l.map(function(e){ return '<li><time datetime="' + iso(e.d) + '">' + e.d.getDate() + " " + AYL[e.d.getMonth()].slice(0,3) + "<small>" + ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"][e.d.getDay()] + '</small></time><i class="nk ' + (e.tip === "aci" ? "nk-aci" : e.tip) + '"></i><div><b>' + esc(e.b) + "</b><span>" + esc(e.a) + "</span></div></li>"; }).join("") : '<li><span></span><span></span><div class="bos">Nothing for this filter in the next 30 days.</div></li>';
+    $("takvim").innerHTML = l.length ? l.map(function(e){ return '<li><time datetime="' + iso(e.d) + '">' + e.d.getDate() + " " + AYL[e.d.getMonth()].slice(0,3) + "<small>" + ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"][e.d.getDay()] + '</small></time><i class="nk ' + (e.tip === "aci" ? "nk-aci" : e.tip) + '"></i><div><b>' + esc(e.b) + "</b><span>" + esc(e.a) + "</span></div></li>"; }).join("") : '<li><span></span><span></span><div class="bos">No events in this filter over the next 30 days.</div></li>';
   }
   $("filtre").addEventListener("click", function(ev){ var b = ev.target.closest("button"); if (!b) return; this.querySelectorAll("button").forEach(function(x){ x.classList.toggle("on", x === b); }); takvimCiz(b.dataset.f); });
   $("icsBtn").onclick = function(){
@@ -585,7 +585,7 @@
     h += '<text x="' + C + '" y="' + (C - 6) + '" fill="#e7cf95" font-size="12" font-family="Segoe UI,sans-serif">today</text><text x="' + C + '" y="' + (C + 12) + '" fill="#a39db6" font-size="11" font-family="Segoe UI,sans-serif">' + d.getDate() + " " + AYL[d.getMonth()] + '</text></svg>';
     $("cark").innerHTML = h;
     var uc = [["Güneş","Sun"],["Ay","Moon"],["Yükselen","Rising"]];
-    $("ucbuyuk").innerHTML = uc.map(function(u){ var p = N.noktalar[u[0]]; return '<div><b><span class="sym">' + (p ? GL[Math.floor(p.lon / 30)] + VS : "?") + '</span> ' + (p ? BN[Math.floor(p.lon / 30)] : "Birth time needed") + '</b><span>' + u[1] + '</span></div>'; }).join("");
+    $("ucbuyuk").innerHTML = uc.map(function(u){ var p = N.noktalar[u[0]]; return '<div><b><span class="sym">' + (p ? GL[Math.floor(p.lon / 30)] + VS : "?") + '</span> ' + (p ? BN[Math.floor(p.lon / 30)] : "Needs birth time") + '</b><span>' + u[1] + '</span></div>'; }).join("");
     $("gTablo").innerHTML = "<tr><th>Planet</th><th>At birth</th><th>Today</th></tr>" + PL.map(function(p){ var n = N.noktalar[p[0]], t = norm(lon(p[1], d));
       return "<tr><td><span class='sym'>" + p[2] + VS + "</span> " + p[0] + "</td><td>" + (n ? BN[Math.floor(n.lon / 30)] + " " + Math.floor(n.lon % 30) + "°" + (n.ev ? " · " + n.ev + "H" : "") : "–") + "</td><td>" + BN[Math.floor(t / 30)] + " · " + evBul(N, t) + "H</td></tr>"; }).join("");
   }
@@ -605,17 +605,17 @@
     SON_ACI.slice(0, 6).forEach(function(x){ var t = x.a[3]; if (t === "uyum") u++; else if (t === "zor") z++; else o++; });
     var b, a;
     if (!(u + z + o)) { b = "A calm sky"; a = "No planet is making a tight aspect to your chart today. The house the Moon is in sets the tone of the day."; }
-    else if (u > z) { b = "An easy-flowing day"; a = "Most of the aspects touching your chart are supportive. A good time to move up something you’ve been putting off."; }
-    else if (z > u) { b = "A day that takes effort"; a = "Most of the aspects touching your chart are challenging. Taking things one at a time works better than rushing decisions."; }
-    else { b = "A day that cuts both ways"; a = "Supportive and challenging aspects are in balance. The aspects below show where you can relax and where to be careful."; }
-    k.innerHTML = '<div class="k">Today’s flow</div><b>' + b + '</b><p>' + a + '</p>' + ((u + z + o) ? '<div class="cub"><i class="u" style="flex:' + u + '"></i><i class="o" style="flex:' + o + '"></i><i class="z" style="flex:' + z + '"></i></div><div class="lej"><span>' + u + ' destekleyen</span><span>' + o + ' conjunctions</span><span>' + z + ' zorlayan</span></div>' : '');
+    else if (u > z) { b = "An easy-flowing day"; a = "Most of the aspects touching your chart are supportive. A good time to bring forward something you’ve been putting off."; }
+    else if (z > u) { b = "A day that takes effort"; a = "Most of the aspects touching your chart are challenging. Taking things one at a time will serve you better than rushing into decisions."; }
+    else { b = "A two-sided day"; a = "Supportive and challenging aspects are in balance. The aspects below show where you can relax and where to tread carefully."; }
+    k.innerHTML = '<div class="k">Today’s flow</div><b>' + b + '</b><p>' + a + '</p>' + ((u + z + o) ? '<div class="cub"><i class="u" style="flex:' + u + '"></i><i class="o" style="flex:' + o + '"></i><i class="z" style="flex:' + z + '"></i></div><div class="lej"><span>' + u + ' supportive</span><span>' + o + ' neutral</span><span>' + z + ' challenging</span></div>' : '');
   }
   var ELM = [
-    ["Fire","You can’t settle until you’re moving. When you believe in something, you start fast and pull the people around you along.","Instead of waiting for the urge to start something, setting a small first step works well for you."],
-    ["Earth","You want results you can hold. You’re patient and you keep your word; for you, trust is built on solid things.","Putting plans into action and keeping a routine may not come naturally to you; a calendar and a list make it easier."],
-    ["Air","You think by talking, asking and connecting. You get bored quickly where there’s no exchange of ideas.","Putting feelings into words and seeing things from the outside may take you time; writing or talking to someone helps you balance."],
-    ["Su","You sense the mood of a room before anyone else. You don’t easily let go of the people and places you bond with.","Noticing and showing your feelings may take you time; making a quiet space for yourself helps you balance."]];
-  var NIT = [["Cardinal","you’re often the one who starts things"],["Fixed","you’re the one who sees things through to the end"],["Mutable","changing direction as things change comes easily to you"]];
+    ["Fire","You can’t rest until you act. When you believe in something, you jump in fast and pull the people around you along.","Instead of waiting for an inner spark before you start something, it helps to set yourself one small first step."],
+    ["Earth","You want results you can touch. You’re patient and keep your word; for you, trust is built on concrete things.","Putting a plan into action and keeping things in order may not come naturally; a calendar and a to-do list make it easier."],
+    ["Air","You think by talking, asking and connecting. You get bored fast where there’s no exchange of ideas.","Putting your feelings into words and seeing things from the outside may take you time; writing or talking it through with someone helps."],
+    ["Su","You read the mood of a room before anyone else. You don’t easily let go of the people and places you bond with.","Noticing and showing your feelings may take you time; giving yourself a calm space helps."]];
+  var NIT = [["Cardinal","you’re usually the one who gets things started"],["Fixed","you’re the one who sees things through to the end"],["Mutable","changing course as things shift comes easily to you"]];
   function element(N){
     var k = $("pnElem"); if (!k) return; var ad = ["Güneş","Ay","Merkür","Venüs","Mars","Jüpiter","Satürn"]; if (N.saat) ad.push("Yükselen");
     var E = [0,0,0,0], M = [0,0,0], kim = [[],[],[],[]], top = 0;
@@ -626,10 +626,10 @@
     $("pnElemBolum").classList.remove("gizli");
     k.innerHTML = '<div class="kart"><div class="pn-el">' + ELM.map(function(e, j){
         return '<div class="sat"><b>' + e[0] + '</b><i><u style="width:' + Math.round(E[j] / mx * 100) + '%"></u></i><em>' + E[j] + '</em>' + (kim[j].length ? '<div class="kim">' + kim[j].join(" · ") + '</div>' : '') + '</div>'; }).join("") + '</div></div>' +
-      '<div class="kart pn-ely"><b>Your strongest element: ' + ELM[enb][0] + '</b><p>' + ELM[enb][1] + '</p>' + (tekEnk && enk !== enb ? '<b>Your weakest element: ' + ELM[enk][0] + '</b><p>' + ELM[enk][2] + '</p>' : '') +
-      '<div class="pn-mod">' + NIT.map(function(m, j){ return '<span' + (j === mb ? ' class="on"' : '') + '>' + m[0] + ' ' + M[j] + '</span>'; }).join("") + '</div><small style="margin-top:12px">Your modalities lean toward ' + NIT[mb][0].toLowerCase() + ' signs: ' + NIT[mb][1] + '.</small></div>';
+      '<div class="kart pn-ely"><b>Your strongest element: ' + ELM[enb][0] + '</b><p>' + ELM[enb][1] + '</p>' + (tekEnk && enk !== enb ? '<b>Least present: ' + ELM[enk][0] + '</b><p>' + ELM[enk][2] + '</p>' : '') +
+      '<div class="pn-mod">' + NIT.map(function(m, j){ return '<span' + (j === mb ? ' class="on"' : '') + '>' + m[0] + ' ' + M[j] + '</span>'; }).join("") + '</div><small style="margin-top:12px">Most of your placements are in ' + NIT[mb][0].toLowerCase() + ' signs: ' + NIT[mb][1] + '.</small></div>';
   }
-  var RTM = {"Merkür":"It pays to double-check messages, plans and contracts.","Venüs":"Old issues may come back up in relationships and spending.","Mars":"Finishing what’s half done goes more smoothly than starting something new.","Jüpiter":"A time to review your plan in the area where you want to grow.","Satürn":"A time to strengthen the foundations where you’ve taken on responsibility.","Uranüs":"Your wish for change is ripening inside; a time to prepare rather than make sudden moves.","Neptün":"Telling dreams from reality gets easier; a time to weigh your expectations again.","Plüton":"A time to absorb a change that’s been running deep."};
+  var RTM = {"Merkür":"It pays to double-check messages, plans and contracts.","Venüs":"Old matters in relationships and spending may come up again.","Mars":"Finishing what’s half-done goes more smoothly than starting something new.","Jüpiter":"A time to review your plans in the area where you want to grow.","Satürn":"A time to firm up the foundations in the area you’ve taken responsibility for.","Uranüs":"Your wish for change is ripening inside; a time to prepare rather than make sudden moves.","Neptün":"Telling dreams from reality gets easier; a time to reweigh your expectations.","Plüton":"A time to absorb a deep change that’s still unfolding."};
   function retro(N){
     var k = $("pnRetro"); if (!k) return; var d = new Date(), G = 864e5, geri = [], sira = [];
     function hz(body, t){ var x = norm(lon(body, new Date(t.getTime() + G / 4)) - lon(body, new Date(t.getTime() - G / 4))); return x > 180 ? x - 360 : x; }
@@ -641,7 +641,7 @@
     });
     $("pnRetroBolum").classList.remove("gizli");
     k.innerHTML = (geri.length ? '<div class="pn-rt">' + geri.map(function(x){
-        return '<div class="r"><div class="ad"><i class="sym">' + x.p[2] + VS + '</i>' + x.p[0] + '</div><div class="ne">Retrograde' + (x.t ? ' · ends ' + trh(x.t) : '') + '</div><p>' + RTM[x.p[0]] + ' In your chart: <b>house ' + x.ev + '</b>: ' + EVK[x.ev] + '.</p></div>'; }).join("") + '</div>'
+        return '<div class="r"><div class="ad"><i class="sym">' + x.p[2] + VS + '</i>' + x.p[0] + '</div><div class="ne">Retrograde' + (x.t ? ' · ends ' + trh(x.t) : '') + '</div><p>' + RTM[x.p[0]] + ' In your chart it’s in <b>house ' + x.ev + '</b>: ' + EVK[x.ev] + '.</p></div>'; }).join("") + '</div>'
       : '<div class="bos">No planets are retrograde right now; they’re all moving forward.</div>') +
       (sira.length ? '<div class="pn-sira">' + sira.sort(function(a, b){ return a.t - b.t; }).map(function(x){ return '<span>Next ' + x.p[0] + ' retrograde: <b>' + trh(x.t) + '</b></span>'; }).join("") + '</div>' : '');
   }
@@ -682,7 +682,7 @@
   $("dogumForm").addEventListener("submit", async function(e){
     e.preventDefault(); var t = $("dTarih").value, s = $("dSaat").value, y = $("dYer").value.trim();
     if (!t || !y) { $("dMsg").textContent = "Birth date and place are required."; return; }
-    $("dKaydet").disabled = true; $("dMsg").textContent = "Kaydediliyor…";
+    $("dKaydet").disabled = true; $("dMsg").textContent = "Saving…";
     var m = (kullanici && kullanici.user_metadata) || {};
     var r = await sb.auth.updateUser({ data: { full_name: m.full_name || "", birth_date: t, birth_time: s || "", birth_place: y } });
     $("dKaydet").disabled = false;
@@ -692,7 +692,7 @@
   function genelGok(){
     try { var d = new Date(), ml = lon("Moon", d), faz = A.MoonPhase(d), yuzde = Math.round((1 - Math.cos(faz * Math.PI / 180)) / 2 * 100);
       var ug = indir(String(d.getDate()) .split("").concat(String(d.getMonth()+1).split(""), String(d.getFullYear()).split("")).reduce(function(a,b){ return a + +b; }, 0));
-      $("genelGok").innerHTML = "Right now the Moon is in <b>" + BN[Math.floor(ml / 30)] + "</b>, " + yuzde + "% illuminated; today’s universal number is <b>" + ug + "</b>. But which of your houses is the Moon in, and what’s your personal day number? The Cosmic Panel reads that against your chart every morning. Sign up free; it’s ready in 30 seconds."; } catch(e){}
+      $("genelGok").innerHTML = "Right now the Moon is in <b>" + BN[Math.floor(ml / 30)] + "</b> and " + yuzde + "% lit; today’s universal number is <b>" + ug + "</b>. So which of your houses is the Moon in, and what’s your personal day number? My Cosmic Panel reads that from your own chart every morning. Sign up free and it’s ready in 30 seconds."; } catch(e){}
   }
   (async function init(){
     try {

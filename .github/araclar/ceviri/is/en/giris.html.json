@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,13 +35,15 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Üye Ol / Giriş Yap · Astro Yuvam"
+   "tr": "Üye Ol / Giriş Yap · Astro Yuvam",
+   "hazir": "Sign Up / Log In · Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Astro Yuvam'a ücretsiz üye ol: her gün sana özel Kozmik Panel, kişisel günlük yorum, 30 günlük kişisel gökyüzü takvimi, kayıtlı haritalar ve Asterna ile rapor sohbeti.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Join Astro Yuvam free: your own Cosmic Panel every day, a personal daily horoscope, a 30-day personal sky calendar, saved charts and report chats with Asterna."
   },
   {
    "id": 7,
@@ -53,13 +56,15 @@
    "id": 8,
    "tur": "attr",
    "tr": "Üye Ol / Giriş Yap · Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Sign Up / Log In · Astro Yuvam"
   },
   {
    "id": 9,
    "tur": "attr",
    "tr": "Astro Yuvam'a ücretsiz üye ol: her gün sana özel Kozmik Panel, kişisel günlük yorum, 30 günlük kişisel gökyüzü takvimi, kayıtlı haritalar ve Asterna ile rapor sohbeti.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Join Astro Yuvam free: your own Cosmic Panel every day, a personal daily horoscope, a 30-day personal sky calendar, saved charts and report chats with Asterna."
   },
   {
    "id": 10,
@@ -114,722 +119,765 @@
   {
    "id": 18,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 19,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 20,
+   "id": 19,
    "tur": "attr",
    "tr": "Üyelik ayrıcalıkları",
-   "ad": "aria-label"
+   "ad": "aria-label",
+   "hazir": "Member benefits"
+  },
+  {
+   "id": 20,
+   "tur": "html",
+   "tr": "Ücretsiz üyelik",
+   "hazir": "Free membership"
   },
   {
    "id": 21,
    "tur": "html",
-   "tr": "Ücretsiz üyelik"
+   "tr": "Gökyüzün, <em>her gün</em> seninle.",
+   "hazir": "Your sky, with you <em>every day</em>."
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "Gökyüzün, <em>her gün</em> seninle."
+   "tr": "Bir kez doğum bilgini gir; Astro Yuvam her sabah o günü senin haritana göre okusun. Ücretsiz, kredi kartı gerekmez, 30 saniye sürer.",
+   "hazir": "Enter your birth details once, and Astro Yuvam will read each day against your chart every morning. It’s free, no credit card needed, and it takes 30 seconds."
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "Bir kez doğum bilgini gir; Astro Yuvam her sabah o günü senin haritana göre okusun. Ücretsiz, kredi kartı gerekmez, 30 saniye sürer."
+   "tr": "<b>Kozmik Panelim <span class=\"yeni\">Yeni</span></b><span>Her gün: Ay bugün hangi evinde, bu hafta hangi gün aşk, iş ya da dinlenmek için uygun, kişisel gün sayın ve haritana dokunan açılar. Tek ekranda.</span>",
+   "hazir": "<b>My Cosmic Panel <span class=\"yeni\">New</span></b><span>Every day: which of your houses the Moon is in today, which days this week suit love, work or rest, your personal day number and the aspects touching your chart. All on one screen.</span>"
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "<b>Kozmik Panelim <span class=\"yeni\">Yeni</span></b><span>Her gün: Ay bugün hangi evinde, bu hafta hangi gün aşk, iş ya da dinlenmek için uygun, kişisel gün sayın ve haritana dokunan açılar. Tek ekranda.</span>"
+   "tr": "<b>Sana özel günlük yorum</b><span>Doğum haritan ve bugünün gökyüzüne göre yazılan, sadece senin için hazırlanan yorum.</span>",
+   "hazir": "<b>Your own daily horoscope</b><span>Written from your birth chart and today’s sky, prepared just for you.</span>"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "<b>Sana özel günlük yorum</b><span>Doğum haritan ve bugünün gökyüzüne göre yazılan, sadece senin için hazırlanan yorum.</span>"
+   "tr": "<b>30 günlük kişisel gökyüzü takvimi <span class=\"yeni\">Yeni</span></b><span>Senin evlerine düşen Yeni Ay'lar, retrolar ve açılar. Tek tıkla telefon takvimine, bir gün önce hatırlatmayla.</span>",
+   "hazir": "<b>30-day personal sky calendar <span class=\"yeni\">New</span></b><span>The new moons, retrogrades and aspects that land in your houses. Add them to your phone calendar in one tap, with a reminder the day before.</span>"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "<b>30 günlük kişisel gökyüzü takvimi <span class=\"yeni\">Yeni</span></b><span>Senin evlerine düşen Yeni Ay'lar, retrolar ve açılar. Tek tıkla telefon takvimine, bir gün önce hatırlatmayla.</span>"
+   "tr": "<b>Hayatının dönüm yılları <span class=\"yeni\">Yeni</span></b><span>Satürn dönüşün, Jüpiter yılların, Chiron dönüşün: hayatının yön değiştirdiği yıllar, tarihleriyle. Bir de haritandan çıkan “ben buyum” hikâye kartın.</span>",
+   "hazir": "<b>The turning points of your life <span class=\"yeni\">New</span></b><span>Your Saturn return, your Jupiter years, your Chiron return: the years your life changes direction, with dates. Plus a “this is me” story card drawn from your chart.</span>"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "<b>Hayatının dönüm yılları <span class=\"yeni\">Yeni</span></b><span>Satürn dönüşün, Jüpiter yılların, Chiron dönüşün: hayatının yön değiştirdiği yıllar, tarihleriyle. Bir de haritandan çıkan “ben buyum” hikâye kartın.</span>"
+   "tr": "<b>Doğum haritan her zaman hazır</b><span>Bir kez gir, çarkın ve gezegen tablon her girişte seni beklesin.</span>",
+   "hazir": "<b>Your birth chart, always ready</b><span>Enter it once, and your wheel and planet table will be waiting every time you log in.</span>"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "<b>Doğum haritan her zaman hazır</b><span>Bir kez gir, çarkın ve gezegen tablon her girişte seni beklesin.</span>"
+   "tr": "<b>Sevdiklerini kaydet</b><span>Partnerinin, çocuğunun, ailenin doğum bilgilerini sakla; rapor alırken tekrar tekrar girme.</span>",
+   "hazir": "<b>Save the people you love</b><span>Store the birth details of your partner, your child and your family, so you don’t have to enter them again every time you order a report.</span>"
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "<b>Sevdiklerini kaydet</b><span>Partnerinin, çocuğunun, ailenin doğum bilgilerini sakla; rapor alırken tekrar tekrar girme.</span>"
+   "tr": "<b>Asterna ile raporunu konuş</b><span>Bizden aldığın raporu Asterna'yla satır satır incele, aklına takılanı sor.</span>",
+   "hazir": "<b>Talk through your report with Asterna</b><span>Go through the report you ordered from us line by line with Asterna, and ask about anything on your mind.</span>"
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "<b>Asterna ile raporunu konuş</b><span>Bizden aldığın raporu Asterna'yla satır satır incele, aklına takılanı sor.</span>"
+   "tr": "Aramıza hoş geldin",
+   "hazir": "Welcome"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Aramıza hoş geldin"
+   "tr": "Üye ol ya da hesabına giriş yap.",
+   "hazir": "Sign up or log in to your account."
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Üye ol ya da hesabına giriş yap."
+   "tr": "<span>✦ Ücretsiz</span><span>✦ Kart gerekmez</span><span>✦ KVKK uyumlu</span>",
+   "hazir": "<span>✦ Free</span><span>✦ No card needed</span><span>✦ Your data protected</span>"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "<span>✦ Ücretsiz</span><span>✦ Kart gerekmez</span><span>✦ KVKK uyumlu</span>"
+   "tr": "Üye Ol",
+   "hazir": "Sign up"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Üye Ol"
+   "tr": "Giriş Yap",
+   "hazir": "Log in"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "Giriş Yap"
+   "tr": "Adın",
+   "hazir": "Your name"
   },
   {
    "id": 36,
-   "tur": "html",
-   "tr": "Adın"
+   "tur": "attr",
+   "tr": "Sana nasıl hitap edelim?",
+   "ad": "placeholder",
+   "hazir": "What should we call you?"
   },
   {
    "id": 37,
-   "tur": "attr",
-   "tr": "Sana nasıl hitap edelim?",
-   "ad": "placeholder"
+   "tur": "html",
+   "tr": "E-posta",
+   "hazir": "Email"
   },
   {
    "id": 38,
-   "tur": "html",
-   "tr": "E-posta"
+   "tur": "attr",
+   "tr": "ornek@eposta.com",
+   "ad": "placeholder",
+   "hazir": "you@example.com"
   },
   {
    "id": 39,
-   "tur": "attr",
-   "tr": "ornek@eposta.com",
-   "ad": "placeholder"
+   "tur": "html",
+   "tr": "Şifre",
+   "hazir": "Password"
   },
   {
    "id": 40,
-   "tur": "html",
-   "tr": "Şifre"
+   "tur": "attr",
+   "tr": "Şifreyi göster",
+   "ad": "aria-label",
+   "hazir": "Show password"
   },
   {
    "id": 41,
-   "tur": "attr",
-   "tr": "Şifreyi göster",
-   "ad": "aria-label"
+   "tur": "html",
+   "tr": "Şifremi unuttum",
+   "hazir": "Forgot my password"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "Şifremi unuttum"
+   "tr": "✦ Haritanı şimdi hazırlayalım <small>önerilir</small>",
+   "hazir": "✦ Let’s set up your chart now <small>recommended</small>"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "✦ Haritanı şimdi hazırlayalım <small>önerilir</small>"
+   "tr": "Doğum tarihi",
+   "hazir": "Birth date"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "Doğum tarihi"
+   "tr": "Doğum saati",
+   "hazir": "Birth time"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Doğum saati"
+   "tr": "Doğum yeri",
+   "hazir": "Birthplace"
   },
   {
    "id": 46,
-   "tur": "html",
-   "tr": "Doğum yeri"
+   "tur": "attr",
+   "tr": "Örn. Adana",
+   "ad": "placeholder",
+   "hazir": "e.g. London"
   },
   {
    "id": 47,
-   "tur": "attr",
-   "tr": "Örn. Adana",
-   "ad": "placeholder"
+   "tur": "html",
+   "tr": "Doğum bilgin, Kozmik Panelin ve kişisel yorumların için kullanılır; yalnızca sen görürsün. Saatini bilmiyorsan boş bırak, sonra profilinden ekleyebilirsin.",
+   "hazir": "Your birth details are used for your Cosmic Panel and personal readings, and only you can see them. If you don’t know your birth time, leave it blank; you can add it later from your profile."
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Doğum bilgin, Kozmik Panelin ve kişisel yorumların için kullanılır; yalnızca sen görürsün. Saatini bilmiyorsan boş bırak, sonra profilinden ekleyebilirsin."
+   "tr": "\n            <input type=\"checkbox\" id=\"consentCheck\">\n            <span><a href=\"/gizlilik-kvkk.html\" target=\"_blank\">Gizlilik &amp; KVKK</a> ve <a href=\"/mesafeli-satis.html\" target=\"_blank\">Kullanım Şartları</a> metnini okudum, kabul ediyorum.</span>\n          ",
+   "hazir": "\n            <input type=\"checkbox\" id=\"consentCheck\">\n            <span>I have read and accept the <a href=\"/gizlilik-kvkk.html\" target=\"_blank\">Privacy Policy</a> and <a href=\"/mesafeli-satis.html\" target=\"_blank\">Terms of Use</a>.</span>\n          "
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "\n            <input type=\"checkbox\" id=\"consentCheck\">\n            <span><a href=\"/gizlilik-kvkk.html\" target=\"_blank\">Gizlilik &amp; KVKK</a> ve <a href=\"/mesafeli-satis.html\" target=\"_blank\">Kullanım Şartları</a> metnini okudum, kabul ediyorum.</span>\n          "
+   "tr": "Giriş Yap",
+   "hazir": "Log in"
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Giriş Yap"
+   "tr": "Bilgilerin güvende; Avrupa'daki güvenli sunucularda saklanır ve yalnızca hesabın için kullanılır.<br><a href=\"/\">← Ana sayfaya dön</a>",
+   "hazir": "Your details are safe. They’re stored on secure servers in Europe and used only for your account.<br><a href=\"/\">← Back to home</a>"
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "Bilgilerin güvende; Avrupa'daki güvenli sunucularda saklanır ve yalnızca hesabın için kullanılır.<br><a href=\"/\">← Ana sayfaya dön</a>"
+   "tr": "Yeni şifreni belirle",
+   "hazir": "Set your new password"
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "Yeni şifreni belirle"
+   "tr": "Güçlü bir şifre seç; bir daha unutmaman için bir yere not et.",
+   "hazir": "Choose a strong password, and write it down somewhere so you don’t forget it again."
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "Güçlü bir şifre seç; bir daha unutmaman için bir yere not et."
+   "tr": "Yeni şifre",
+   "hazir": "New password"
   },
   {
    "id": 54,
-   "tur": "html",
-   "tr": "Yeni şifre"
+   "tur": "attr",
+   "tr": "En az 8 karakter",
+   "ad": "placeholder",
+   "hazir": "At least 8 characters"
   },
   {
    "id": 55,
-   "tur": "attr",
-   "tr": "En az 8 karakter",
-   "ad": "placeholder"
+   "tur": "html",
+   "tr": "Şifremi güncelle",
+   "hazir": "Update my password"
   },
   {
    "id": 56,
-   "tur": "html",
-   "tr": "Şifremi güncelle"
+   "tur": "attr",
+   "tr": "Asterna",
+   "ad": "alt",
+   "hazir": "Asterna"
   },
   {
    "id": 57,
-   "tur": "attr",
-   "tr": "Asterna",
-   "ad": "alt"
+   "tur": "html",
+   "tr": "Hoş geldin",
+   "hazir": "Welcome"
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "Hoş geldin"
+   "tr": "Gökyüzün hazır. Bugün seni neler bekliyor, birlikte bakalım.",
+   "hazir": "Your sky is ready. Let's see what today has in store for you."
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "Gökyüzün hazır. Bugün seni neler bekliyor, birlikte bakalım."
+   "tr": "✦ Kozmik Panelime git",
+   "hazir": "✦ Go to My Cosmic Panel"
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "✦ Kozmik Panelime git"
+   "tr": "\n          <a href=\"/gunluk-yorumum.html\">Günlük yorumum<small>Bugüne özel, sana özel</small></a>\n          <a href=\"/profil.html\">Profilim<small>Doğum bilgilerim ve kişilerim</small></a>\n          <a href=\"/dugun-tarihi-hesaplama.html\">Düğün tarihi<small>En uygun günü bul</small></a>\n          <a href=\"/2027-burc-yorumlari.html\">2027 yorumum<small>Yıl boyu rehber</small></a>\n        ",
+   "hazir": "\n          <a href=\"/gunluk-yorumum.html\">My daily horoscope<small>For today, just for you</small></a>\n          <a href=\"/profil.html\">My profile<small>My birth details and my people</small></a>\n          <a href=\"/dugun-tarihi-hesaplama.html\">Wedding date<small>Find the best day</small></a>\n          <a href=\"/2027-burc-yorumlari.html\">My 2027 horoscope<small>A year-long guide</small></a>\n        "
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "\n          <a href=\"/gunluk-yorumum.html\">Günlük yorumum<small>Bugüne özel, sana özel</small></a>\n          <a href=\"/profil.html\">Profilim<small>Doğum bilgilerim ve kişilerim</small></a>\n          <a href=\"/dugun-tarihi-hesaplama.html\">Düğün tarihi<small>En uygun günü bul</small></a>\n          <a href=\"/2027-burc-yorumlari.html\">2027 yorumum<small>Yıl boyu rehber</small></a>\n        "
+   "tr": "Çıkış yap",
+   "hazir": "Log out"
   },
   {
    "id": 62,
-   "tur": "html",
-   "tr": "Çıkış yap"
+   "tur": "js",
+   "tr": "\"geri\"",
+   "baglam": "  var GERI = (function(){ var g = params.get(\"geri\") || \"\"; return /^\\/[a-z0-9\\-\\/._#?=&]*$/i.test(g) ? g : \"\"; })();"
   },
   {
    "id": 63,
    "tur": "js",
-   "tr": "\"use strict\"",
-   "baglam": "  \"use strict\";"
+   "tr": "\"gizli\"",
+   "baglam": "    [\"nameGroup\",\"birthGroup\",\"consentGroup\"].forEach(function(id){ $(id).classList.toggle(\"gizli\", !s); });"
   },
   {
    "id": 64,
    "tur": "js",
-   "tr": "'<text x=\"'",
-   "baglam": "    for (var i = 0; i < 12; i++){ var a = (i*30 - 90) * Math.PI/180; h += '<text x=\"'+(125+105*Math.cos(a)).toFixed(1)+'\" y=\"'+(125+105*Math.sin(a)).toFixed(1)+'\">'+"
+   "tr": "\"gizli\"",
+   "baglam": "    $(\"unuttumBtn\").classList.toggle(\"gizli\", s);"
   },
   {
    "id": 65,
-   "tur": "js",
-   "tr": "\"msg show \"",
-   "baglam": "  function showMsg(el, html, type){ el.innerHTML = html; el.className = \"msg show \" + (type === \"ok\" ? \"ok\" : \"error\"); }"
-  },
-  {
-   "id": 66,
-   "tur": "js",
-   "tr": "\"]/g,function(c){return {\"",
-   "baglam": "  function esc(s){ return String(s).replace(/[&<>\"]/g,function(c){return {\"&\":\"&amp;\",\"<\":\"&lt;\",\">\":\"&gt;\",'\"':\"&quot;\"}[c];}); }"
-  },
-  {
-   "id": 67,
    "tur": "js",
    "tr": "\"En az 8 karakter\"",
    "baglam": "    $(\"password\").placeholder = s ? \"En az 8 karakter\" : \"••••••••\";"
   },
   {
-   "id": 68,
+   "id": 66,
    "tur": "js",
    "tr": "\"Ücretsiz üye ol\"",
    "baglam": "    $(\"submitBtn\").textContent = s ? \"Ücretsiz üye ol\" : \"Giriş yap\";"
   },
   {
-   "id": 69,
+   "id": 67,
    "tur": "js",
    "tr": "\"Giriş yap\"",
    "baglam": "    $(\"submitBtn\").textContent = s ? \"Ücretsiz üye ol\" : \"Giriş yap\";"
   },
   {
-   "id": 70,
+   "id": 68,
    "tur": "js",
    "tr": "\"Gökyüzün seni bekliyor\"",
    "baglam": "    $(\"baslik\").textContent = s ? \"Gökyüzün seni bekliyor\" : \"Tekrar hoş geldin\";"
   },
   {
-   "id": 71,
+   "id": 69,
    "tur": "js",
    "tr": "\"Tekrar hoş geldin\"",
    "baglam": "    $(\"baslik\").textContent = s ? \"Gökyüzün seni bekliyor\" : \"Tekrar hoş geldin\";"
   },
   {
-   "id": 72,
+   "id": 70,
    "tur": "js",
    "tr": "\"30 saniyede ücretsiz hesabını oluştur.\"",
    "baglam": "    $(\"altBaslik\").textContent = s ? \"30 saniyede ücretsiz hesabını oluştur.\" : \"Hesabına giriş yap, panelin hazır.\";"
   },
   {
-   "id": 73,
+   "id": 71,
    "tur": "js",
    "tr": "\"Hesabına giriş yap, panelin hazır.\"",
    "baglam": "    $(\"altBaslik\").textContent = s ? \"30 saniyede ücretsiz hesabını oluştur.\" : \"Hesabına giriş yap, panelin hazır.\";"
   },
   {
-   "id": 74,
+   "id": 72,
    "tur": "js",
    "tr": "\"Şifreyi gizle\"",
    "baglam": "k = function(){ var p = $(\"password\"); var g = p.type === \"password\"; p.type = g ? \"text\" : \"password\"; this.setAttribute(\"aria-label\", g ? \"Şifreyi gizle\" : \"Şifreyi göster\"); };"
   },
   {
-   "id": 75,
+   "id": 73,
    "tur": "js",
    "tr": "\"Şifreyi göster\"",
    "baglam": "r p = $(\"password\"); var g = p.type === \"password\"; p.type = g ? \"text\" : \"password\"; this.setAttribute(\"aria-label\", g ? \"Şifreyi gizle\" : \"Şifreyi göster\"); };"
   },
   {
-   "id": 76,
+   "id": 74,
    "tur": "js",
    "tr": "\"Çok zayıf\"",
    "baglam": "    var r = [\"#e98ea2\",\"#e98ea2\",\"#e7b36a\",\"#d9b96a\",\"#8fd8b0\",\"#8fd8b0\"], t = [\"Çok zayıf\",\"Zayıf\",\"İdare eder\",\"İyi\",\"Güçlü\",\"Çok güçlü\"];"
   },
   {
-   "id": 77,
+   "id": 75,
    "tur": "js",
    "tr": "\"Zayıf\"",
    "baglam": "    var r = [\"#e98ea2\",\"#e98ea2\",\"#e7b36a\",\"#d9b96a\",\"#8fd8b0\",\"#8fd8b0\"], t = [\"Çok zayıf\",\"Zayıf\",\"İdare eder\",\"İyi\",\"Güçlü\",\"Çok güçlü\"];"
   },
   {
-   "id": 78,
+   "id": 76,
    "tur": "js",
    "tr": "\"İdare eder\"",
    "baglam": "    var r = [\"#e98ea2\",\"#e98ea2\",\"#e7b36a\",\"#d9b96a\",\"#8fd8b0\",\"#8fd8b0\"], t = [\"Çok zayıf\",\"Zayıf\",\"İdare eder\",\"İyi\",\"Güçlü\",\"Çok güçlü\"];"
   },
   {
-   "id": 79,
+   "id": 77,
    "tur": "js",
    "tr": "\"İyi\"",
    "baglam": "    var r = [\"#e98ea2\",\"#e98ea2\",\"#e7b36a\",\"#d9b96a\",\"#8fd8b0\",\"#8fd8b0\"], t = [\"Çok zayıf\",\"Zayıf\",\"İdare eder\",\"İyi\",\"Güçlü\",\"Çok güçlü\"];"
   },
   {
-   "id": 80,
+   "id": 78,
    "tur": "js",
    "tr": "\"Güçlü\"",
    "baglam": "    var r = [\"#e98ea2\",\"#e98ea2\",\"#e7b36a\",\"#d9b96a\",\"#8fd8b0\",\"#8fd8b0\"], t = [\"Çok zayıf\",\"Zayıf\",\"İdare eder\",\"İyi\",\"Güçlü\",\"Çok güçlü\"];"
   },
   {
-   "id": 81,
+   "id": 79,
    "tur": "js",
    "tr": "\"Çok güçlü\"",
    "baglam": "    var r = [\"#e98ea2\",\"#e98ea2\",\"#e7b36a\",\"#d9b96a\",\"#8fd8b0\",\"#8fd8b0\"], t = [\"Çok zayıf\",\"Zayıf\",\"İdare eder\",\"İyi\",\"Güçlü\",\"Çok güçlü\"];"
   },
   {
-   "id": 82,
+   "id": 80,
    "tur": "js",
    "tr": "\"Şifre gücü: \"",
    "baglam": "firstChild.style.width = (v ? Math.max(12, p/5*100) : 0) + \"%\"; $(\"guc\").firstChild.style.background = r[i]; $(\"gucYazi\").textContent = v ? \"Şifre gücü: \" + t[i] : \"\";"
   },
   {
-   "id": 83,
-   "tur": "js",
-   "tr": "\"invalid login credentials\"",
-   "baglam": "    if(m.indexOf(\"invalid login credentials\") !== -1) return \"E-posta ya da şifre hatalı. Tekrar dener misin?\";"
-  },
-  {
-   "id": 84,
+   "id": 81,
    "tur": "js",
    "tr": "\"E-posta ya da şifre hatalı. Tekrar dener misin?\"",
    "baglam": "    if(m.indexOf(\"invalid login credentials\") !== -1) return \"E-posta ya da şifre hatalı. Tekrar dener misin?\";"
   },
   {
-   "id": 85,
-   "tur": "js",
-   "tr": "\"email not confirmed\"",
-   "baglam": "    if(m.indexOf(\"email not confirmed\") !== -1) return \"E-postanı henüz onaylamadın. Gelen kutunu ve spam klasörünü ko"
-  },
-  {
-   "id": 86,
+   "id": 82,
    "tur": "js",
    "tr": "\"E-postanı henüz onaylamadın. Gelen kutunu ve spam klasörünü kontrol et. <button type='button' data-tekrar>Onay e-postasını tekrar gönder</button>\"",
    "baglam": "    if(m.indexOf(\"email not confirmed\") !== -1) return \"E-postanı henüz onaylamadın. Gelen kutunu ve spam klasörünü kontrol et. <button type='button' data-tekrar>Onay e-postasını tekrar gönder</button>\";"
   },
   {
-   "id": 87,
-   "tur": "js",
-   "tr": "\"already registered\"",
-   "baglam": "    if(m.indexOf(\"already registered\") !== -1 || m.indexOf(\"already been registered\") !== -1) return \"Bu e-posta zate"
-  },
-  {
-   "id": 88,
-   "tur": "js",
-   "tr": "\"already been registered\"",
-   "baglam": "    if(m.indexOf(\"already registered\") !== -1 || m.indexOf(\"already been registered\") !== -1) return \"Bu e-posta zaten kayıtlı. Giriş yap sekmesinden devam edebilir"
-  },
-  {
-   "id": 89,
+   "id": 83,
    "tur": "js",
    "tr": "\"Bu e-posta zaten kayıtlı. Giriş yap sekmesinden devam edebilirsin.\"",
    "baglam": "    if(m.indexOf(\"already registered\") !== -1 || m.indexOf(\"already been registered\") !== -1) return \"Bu e-posta zaten kayıtlı. Giriş yap sekmesinden devam edebilirsin.\";"
   },
   {
-   "id": 90,
-   "tur": "js",
-   "tr": "\"password should be at least\"",
-   "baglam": "    if(m.indexOf(\"password should be at least\") !== -1) return \"Şifre en az 8 karakter olmalı.\";"
-  },
-  {
-   "id": 91,
+   "id": 84,
    "tur": "js",
    "tr": "\"Şifre en az 8 karakter olmalı.\"",
    "baglam": "    if(m.indexOf(\"password should be at least\") !== -1) return \"Şifre en az 8 karakter olmalı.\";"
   },
   {
-   "id": 92,
-   "tur": "js",
-   "tr": "\"invalid email\"",
-   "baglam": "    if(m.indexOf(\"invalid email\") !== -1 || m.indexOf(\"unable to validate email\") !== -1) return \"E-posta adresi"
-  },
-  {
-   "id": 93,
-   "tur": "js",
-   "tr": "\"unable to validate email\"",
-   "baglam": "    if(m.indexOf(\"invalid email\") !== -1 || m.indexOf(\"unable to validate email\") !== -1) return \"E-posta adresi geçersiz görünüyor.\";"
-  },
-  {
-   "id": 94,
+   "id": 85,
    "tur": "js",
    "tr": "\"E-posta adresi geçersiz görünüyor.\"",
    "baglam": "    if(m.indexOf(\"invalid email\") !== -1 || m.indexOf(\"unable to validate email\") !== -1) return \"E-posta adresi geçersiz görünüyor.\";"
   },
   {
-   "id": 95,
-   "tur": "js",
-   "tr": "\"rate limit\"",
-   "baglam": "    if(m.indexOf(\"rate limit\") !== -1 || m.indexOf(\"too many\") !== -1) return \"Çok fazla deneme yapıldı. Bira"
-  },
-  {
-   "id": 96,
-   "tur": "js",
-   "tr": "\"too many\"",
-   "baglam": "    if(m.indexOf(\"rate limit\") !== -1 || m.indexOf(\"too many\") !== -1) return \"Çok fazla deneme yapıldı. Biraz bekleyip tekrar dene.\";"
-  },
-  {
-   "id": 97,
+   "id": 86,
    "tur": "js",
    "tr": "\"Çok fazla deneme yapıldı. Biraz bekleyip tekrar dene.\"",
    "baglam": "    if(m.indexOf(\"rate limit\") !== -1 || m.indexOf(\"too many\") !== -1) return \"Çok fazla deneme yapıldı. Biraz bekleyip tekrar dene.\";"
   },
   {
-   "id": 98,
-   "tur": "js",
-   "tr": "\"for security purposes\"",
-   "baglam": "    if(m.indexOf(\"for security purposes\") !== -1) return \"Kısa süre önce denedin. Birkaç saniye bekleyip tekrar dene.\";"
-  },
-  {
-   "id": 99,
+   "id": 87,
    "tur": "js",
    "tr": "\"Kısa süre önce denedin. Birkaç saniye bekleyip tekrar dene.\"",
    "baglam": "    if(m.indexOf(\"for security purposes\") !== -1) return \"Kısa süre önce denedin. Birkaç saniye bekleyip tekrar dene.\";"
   },
   {
-   "id": 100,
-   "tur": "js",
-   "tr": "\"different from the old\"",
-   "baglam": "    if(m.indexOf(\"same_password\") !== -1 || m.indexOf(\"different from the old\") !== -1 || (m.indexOf(\"same\") !== -1 && m.indexOf(\"password\") !== -1)) return \""
-  },
-  {
-   "id": 101,
+   "id": 88,
    "tur": "js",
    "tr": "\"Bu şifre şu anki şifrenle aynı. Güvenliğin için lütfen farklı bir şifre belirle.\"",
    "baglam": "\"same_password\") !== -1 || m.indexOf(\"different from the old\") !== -1 || (m.indexOf(\"same\") !== -1 && m.indexOf(\"password\") !== -1)) return \"Bu şifre şu anki şifrenle aynı. Güvenliğin için lütfen farklı bir şifre belirle.\";"
   },
   {
-   "id": 102,
+   "id": 89,
    "tur": "js",
    "tr": "\"Bu şifre çok kolay tahmin edilebilir. Harf, rakam ve işaret karışık, daha güçlü bir şifre dene.\"",
    "baglam": "    if(m.indexOf(\"weak_password\") !== -1 || m.indexOf(\"weak\") !== -1 && m.indexOf(\"password\") !== -1) return \"Bu şifre çok kolay tahmin edilebilir. Harf, rakam ve işaret karışık, daha güçlü bir şifre dene.\";"
   },
   {
-   "id": 103,
-   "tur": "js",
-   "tr": "\"session missing\"",
-   "baglam": "    if(m.indexOf(\"session missing\") !== -1 || m.indexOf(\"session_not_found\") !== -1 || m.indexOf(\"otp_expired\") !="
-  },
-  {
-   "id": 104,
+   "id": 90,
    "tur": "js",
    "tr": "\"Şifre yenileme bağlantının süresi dolmuş. \\\"Şifremi unuttum\\\" ile yeni bir bağlantı isteyebilirsin.\"",
    "baglam": "session missing\") !== -1 || m.indexOf(\"session_not_found\") !== -1 || m.indexOf(\"otp_expired\") !== -1 || m.indexOf(\"expired\") !== -1) return \"Şifre yenileme bağlantının süresi dolmuş. \\\"Şifremi unuttum\\\" ile yeni bir bağlantı isteyebilirsin.\";"
   },
   {
-   "id": 105,
+   "id": 91,
    "tur": "js",
    "tr": "\"Bir şeyler ters gitti. Lütfen tekrar dene.\"",
    "baglam": "    return \"Bir şeyler ters gitti. Lütfen tekrar dene.\";"
   },
   {
-   "id": 106,
+   "id": 92,
+   "tur": "js",
+   "tr": "\"[data-tekrar]\"",
+   "baglam": "    var b = document.querySelector(\"[data-tekrar]\"); if (!b) return;"
+  },
+  {
+   "id": 93,
    "tur": "js",
    "tr": "\"Onay e-postasını tekrar gönderdik. Gelen kutunu ve spam klasörünü kontrol et.\"",
    "baglam": "      showMsg($(\"msg\"), r.error ? turkceHata(r.error.message) : \"Onay e-postasını tekrar gönderdik. Gelen kutunu ve spam klasörünü kontrol et.\", r.error ? \"error\" : \"ok\"); };"
   },
   {
-   "id": 107,
+   "id": 94,
    "tur": "js",
    "tr": "\"Lütfen bekle…\"",
    "baglam": "  function busy(on){ $(\"submitBtn\").disabled = on; $(\"submitBtn\").textContent = on ? \"Lütfen bekle…\" : (mode === \"signup\" ? \"Ücretsiz üye ol\" : \"Giriş yap\"); }"
   },
   {
-   "id": 108,
+   "id": 95,
    "tur": "js",
    "tr": "\"Ücretsiz üye ol\"",
    "baglam": "  function busy(on){ $(\"submitBtn\").disabled = on; $(\"submitBtn\").textContent = on ? \"Lütfen bekle…\" : (mode === \"signup\" ? \"Ücretsiz üye ol\" : \"Giriş yap\"); }"
   },
   {
-   "id": 109,
+   "id": 96,
    "tur": "js",
    "tr": "\"Giriş yap\"",
    "baglam": "nction busy(on){ $(\"submitBtn\").disabled = on; $(\"submitBtn\").textContent = on ? \"Lütfen bekle…\" : (mode === \"signup\" ? \"Ücretsiz üye ol\" : \"Giriş yap\"); }"
   },
   {
-   "id": 110,
+   "id": 97,
    "tur": "js",
    "tr": "\"E-posta adresini gir.\"",
    "baglam": "    if(!email){ showMsg($(\"msg\"), \"E-posta adresini gir.\", \"error\"); return; }"
   },
   {
-   "id": 111,
+   "id": 98,
    "tur": "js",
    "tr": "\"Şifreni gir.\"",
    "baglam": "    if(!password){ showMsg($(\"msg\"), \"Şifreni gir.\", \"error\"); return; }"
   },
   {
-   "id": 112,
+   "id": 99,
    "tur": "js",
    "tr": "\"Şifre en az 8 karakter olmalı.\"",
    "baglam": "      if(password.length < 8){ showMsg($(\"msg\"), \"Şifre en az 8 karakter olmalı.\", \"error\"); return; }"
   },
   {
-   "id": 113,
+   "id": 100,
    "tur": "js",
    "tr": "\"Devam etmek için Gizlilik &amp; KVKK ve Kullanım Şartları'nı onaylaman gerekiyor.\"",
    "baglam": "      if(!$(\"consentCheck\").checked){ showMsg($(\"msg\"), \"Devam etmek için Gizlilik &amp; KVKK ve Kullanım Şartları'nı onaylaman gerekiyor.\", \"error\"); return; }"
   },
   {
-   "id": 114,
+   "id": 101,
+   "tur": "js",
+   "tr": "\"?geri=\"",
+   "baglam": "          emailRedirectTo: \"https://astroyuvam.com/giris.html\" + (GERI ? \"?geri=\" + encodeURIComponent(GERI) : \"\") } });"
+  },
+  {
+   "id": 102,
    "tur": "js",
    "tr": "\"<b>Neredeyse tamam!</b> \"",
    "baglam": "          showMsg($(\"msg\"), \"<b>Neredeyse tamam!</b> \" + esc(email) + \" adresine bir onay bağlantısı gönderdik. Bağlantıya tıkladığınd"
   },
   {
-   "id": 115,
+   "id": 103,
    "tur": "js",
    "tr": "\" adresine bir onay bağlantısı gönderdik. Bağlantıya tıkladığında hesabın açılacak ve Kozmik Panelin seni bekliyor olacak. E-posta birkaç dakika gecikebilir; spam klasörüne de bak. <button type='button' data-tekrar>Tekrar gönder</button>\"",
    "baglam": "          showMsg($(\"msg\"), \"<b>Neredeyse tamam!</b> \" + esc(email) + \" adresine bir onay bağlantısı gönderdik. Bağlantıya tıkladığında hesabın açılacak ve Kozmik Panelin seni bekliyor olacak. E-posta birkaç dakika gecikebilir; spam klasörüne de bak. <button type='button' data-tekrar>Tekrar gönder</button>\", \"ok\");"
   },
   {
-   "id": 116,
+   "id": 104,
    "tur": "js",
    "tr": "\"Bağlantı kurulamadı. İnternetini kontrol edip tekrar dene.\"",
    "baglam": "    }catch(err){ showMsg($(\"msg\"), \"Bağlantı kurulamadı. İnternetini kontrol edip tekrar dene.\", \"error\"); }"
   },
   {
-   "id": 117,
+   "id": 105,
    "tur": "js",
    "tr": "\"Önce e-posta adresini yaz, sonra “Şifremi unuttum”a bas.\"",
    "baglam": "    if(!email){ showMsg($(\"msg\"), \"Önce e-posta adresini yaz, sonra “Şifremi unuttum”a bas.\", \"error\"); $(\"email\").focus(); return; }"
   },
   {
-   "id": 118,
+   "id": 106,
    "tur": "js",
    "tr": "\"Şifre yenileme bağlantısını \"",
    "baglam": "    showMsg($(\"msg\"), r.error ? turkceHata(r.error.message) : \"Şifre yenileme bağlantısını \" + esc(email) + \" adresine gönderdik. Bağlantıya tıklayınca yeni şifreni belirle"
   },
   {
-   "id": 119,
+   "id": 107,
    "tur": "js",
    "tr": "\" adresine gönderdik. Bağlantıya tıklayınca yeni şifreni belirleyebileceksin.\"",
    "baglam": "    showMsg($(\"msg\"), r.error ? turkceHata(r.error.message) : \"Şifre yenileme bağlantısını \" + esc(email) + \" adresine gönderdik. Bağlantıya tıklayınca yeni şifreni belirleyebileceksin.\", r.error ? \"error\" : \"ok\");"
   },
   {
-   "id": 120,
+   "id": 108,
    "tur": "js",
    "tr": "\"Şifre en az 8 karakter olmalı.\"",
    "baglam": "    if(p.length < 8){ showMsg($(\"yenileMsg\"), \"Şifre en az 8 karakter olmalı.\", \"error\"); return; }"
   },
   {
-   "id": 121,
+   "id": 109,
    "tur": "js",
    "tr": "\"Şifren güncellendi ✓ Seni paneline götürüyoruz…\"",
    "baglam": "    showMsg($(\"yenileMsg\"), \"Şifren güncellendi ✓ Seni paneline götürüyoruz…\", \"ok\");"
   },
   {
-   "id": 122,
+   "id": 110,
    "tur": "js",
    "tr": "\"Hoş geldin\"",
    "baglam": "    $(\"welcomeTitle\").textContent = \"Hoş geldin\" + (ad ? \", \" + ad : \"\") + \" ✦\";"
   },
   {
-   "id": 123,
+   "id": 111,
    "tur": "js",
    "tr": "\"Kozmik Panelin bugünün gökyüzüyle hazır. Bugün seni neler bekliyor, birlikte bakalım.\"",
    "baglam": "    $(\"welcomeText\").textContent = m.birth_date ? \"Kozmik Panelin bugünün gökyüzüyle hazır. Bugün seni neler bekliyor, birlikte bakalım.\" : \"Doğum bilgilerini eklersen Kozmik Panelin sana özel hale gelir. Hemen paneli"
   },
   {
-   "id": 124,
+   "id": 112,
    "tur": "js",
    "tr": "\"Doğum bilgilerini eklersen Kozmik Panelin sana özel hale gelir. Hemen paneline geç, birkaç saniye sürer.\"",
    "baglam": "    $(\"welcomeText\").textContent = m.birth_date ? \"Kozmik Panelin bugünün gökyüzüyle hazır. Bugün seni neler bekliyor, birlikte bakalım.\" : \"Doğum bilgilerini eklersen Kozmik Panelin sana özel hale gelir. Hemen paneline geç, birkaç saniye sürer.\";"
   },
   {
-   "id": 125,
+   "id": 113,
+   "tur": "js",
+   "tr": "\"gizli\"",
+   "baglam": "    $(\"authBody\").classList.add(\"gizli\"); $(\"yenileBody\").classList.add(\"gizli\"); $(\"welcome\").classList.remove(\"gizli\""
+  },
+  {
+   "id": 114,
+   "tur": "js",
+   "tr": "\"gizli\"",
+   "baglam": "    $(\"authBody\").classList.add(\"gizli\"); $(\"yenileBody\").classList.add(\"gizli\"); $(\"welcome\").classList.remove(\"gizli\");"
+  },
+  {
+   "id": 115,
+   "tur": "js",
+   "tr": "\"gizli\"",
+   "baglam": "    $(\"authBody\").classList.add(\"gizli\"); $(\"yenileBody\").classList.add(\"gizli\"); $(\"welcome\").classList.remove(\"gizli\");"
+  },
+  {
+   "id": 116,
+   "tur": "js",
+   "tr": "\"gizli\"",
+   "baglam": "    $(\"welcome\").classList.add(\"gizli\"); $(\"authBody\").classList.remove(\"gizli\"); $(\"authForm\").reset(); setMode(\"logi"
+  },
+  {
+   "id": 117,
+   "tur": "js",
+   "tr": "\"gizli\"",
+   "baglam": "    $(\"welcome\").classList.add(\"gizli\"); $(\"authBody\").classList.remove(\"gizli\"); $(\"authForm\").reset(); setMode(\"login\"); };"
+  },
+  {
+   "id": 118,
+   "tur": "js",
+   "tr": "\"gizli\"",
+   "baglam": "    if (ev === \"PASSWORD_RECOVERY\") { $(\"authBody\").classList.add(\"gizli\"); $(\"welcome\").classList.add(\"gizli\"); $(\"yenileBody\").classList.remove(\"gizli\""
+  },
+  {
+   "id": 119,
+   "tur": "js",
+   "tr": "\"gizli\"",
+   "baglam": "    if (ev === \"PASSWORD_RECOVERY\") { $(\"authBody\").classList.add(\"gizli\"); $(\"welcome\").classList.add(\"gizli\"); $(\"yenileBody\").classList.remove(\"gizli\"); }"
+  },
+  {
+   "id": 120,
+   "tur": "js",
+   "tr": "\"gizli\"",
+   "baglam": " (ev === \"PASSWORD_RECOVERY\") { $(\"authBody\").classList.add(\"gizli\"); $(\"welcome\").classList.add(\"gizli\"); $(\"yenileBody\").classList.remove(\"gizli\"); }"
+  },
+  {
+   "id": 121,
    "tur": "js",
    "tr": "\"Koç\"",
    "baglam": "      var A = window.Astronomy, d = new Date(), BN = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\""
   },
   {
-   "id": 126,
+   "id": 122,
    "tur": "js",
    "tr": "\"Boğa\"",
    "baglam": "      var A = window.Astronomy, d = new Date(), BN = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık"
   },
   {
-   "id": 127,
+   "id": 123,
    "tur": "js",
    "tr": "\"İkizler\"",
    "baglam": "      var A = window.Astronomy, d = new Date(), BN = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
   },
   {
-   "id": 128,
+   "id": 124,
    "tur": "js",
    "tr": "\"Yengeç\"",
    "baglam": "      var A = window.Astronomy, d = new Date(), BN = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
   },
   {
-   "id": 129,
+   "id": 125,
    "tur": "js",
    "tr": "\"Aslan\"",
    "baglam": "      var A = window.Astronomy, d = new Date(), BN = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
   },
   {
-   "id": 130,
+   "id": 126,
    "tur": "js",
    "tr": "\"Başak\"",
    "baglam": "      var A = window.Astronomy, d = new Date(), BN = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
   },
   {
-   "id": 131,
+   "id": 127,
    "tur": "js",
    "tr": "\"Terazi\"",
    "baglam": "      var A = window.Astronomy, d = new Date(), BN = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
   },
   {
-   "id": 132,
+   "id": 128,
    "tur": "js",
    "tr": "\"Akrep\"",
    "baglam": "      var A = window.Astronomy, d = new Date(), BN = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
   },
   {
-   "id": 133,
+   "id": 129,
    "tur": "js",
    "tr": "\"Yay\"",
    "baglam": "      var A = window.Astronomy, d = new Date(), BN = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
   },
   {
-   "id": 134,
+   "id": 130,
    "tur": "js",
    "tr": "\"Oğlak\"",
    "baglam": "      var A = window.Astronomy, d = new Date(), BN = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
   },
   {
-   "id": 135,
+   "id": 131,
    "tur": "js",
    "tr": "\"Kova\"",
    "baglam": "      var A = window.Astronomy, d = new Date(), BN = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
   },
   {
-   "id": 136,
+   "id": 132,
    "tur": "js",
    "tr": "\"Balık\"",
    "baglam": "      var A = window.Astronomy, d = new Date(), BN = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
   },
   {
-   "id": 137,
+   "id": 133,
    "tur": "js",
    "tr": "\"yeni ay\"",
    "baglam": "      var ev = faz < 10 || faz > 350 ? \"yeni ay\" : faz < 170 ? \"büyüyor\" : faz <= 190 ? \"dolunay\" : \"küçülüyor\";"
   },
   {
-   "id": 138,
+   "id": 134,
    "tur": "js",
    "tr": "\"büyüyor\"",
    "baglam": "      var ev = faz < 10 || faz > 350 ? \"yeni ay\" : faz < 170 ? \"büyüyor\" : faz <= 190 ? \"dolunay\" : \"küçülüyor\";"
   },
   {
-   "id": 139,
+   "id": 135,
+   "tur": "js",
+   "tr": "\"dolunay\"",
+   "baglam": "      var ev = faz < 10 || faz > 350 ? \"yeni ay\" : faz < 170 ? \"büyüyor\" : faz <= 190 ? \"dolunay\" : \"küçülüyor\";"
+  },
+  {
+   "id": 136,
    "tur": "js",
    "tr": "\"küçülüyor\"",
    "baglam": "      var ev = faz < 10 || faz > 350 ? \"yeni ay\" : faz < 170 ? \"büyüyor\" : faz <= 190 ? \"dolunay\" : \"küçülüyor\";"
   },
   {
-   "id": 140,
+   "id": 137,
    "tur": "js",
    "tr": "\"Şu an Ay <b>\"",
    "baglam": "      $(\"gokyuzuMetin\").innerHTML = \"Şu an Ay <b>\" + BN[Math.floor(ml/30)] + \"</b> burcunda, %\" + yuzde + \" aydınlık ve \" + ev + \""
   },
   {
-   "id": 141,
+   "id": 138,
    "tur": "js",
    "tr": "\"</b> burcunda, %\"",
    "baglam": "      $(\"gokyuzuMetin\").innerHTML = \"Şu an Ay <b>\" + BN[Math.floor(ml/30)] + \"</b> burcunda, %\" + yuzde + \" aydınlık ve \" + ev + \". Senin hangi evinde? Panelinde yazıyor.\";"
   },
   {
-   "id": 142,
+   "id": 139,
    "tur": "js",
    "tr": "\" aydınlık ve \"",
    "baglam": "      $(\"gokyuzuMetin\").innerHTML = \"Şu an Ay <b>\" + BN[Math.floor(ml/30)] + \"</b> burcunda, %\" + yuzde + \" aydınlık ve \" + ev + \". Senin hangi evinde? Panelinde yazıyor.\";"
   },
   {
-   "id": 143,
+   "id": 140,
    "tur": "js",
    "tr": "\". Senin hangi evinde? Panelinde yazıyor.\"",
    "baglam": "      $(\"gokyuzuMetin\").innerHTML = \"Şu an Ay <b>\" + BN[Math.floor(ml/30)] + \"</b> burcunda, %\" + yuzde + \" aydınlık ve \" + ev + \". Senin hangi evinde? Panelinde yazıyor.\";"
+  },
+  {
+   "id": 141,
+   "tur": "js",
+   "tr": "\"gokyuzu\"",
+   "baglam": "      $(\"gokyuzu\").hidden = false;"
+  },
+  {
+   "id": 142,
+   "tur": "js",
+   "tr": "\"gizli\"",
+   "baglam": "      if (params.get(\"yenile\") && sess && sess.data && sess.data.session) { $(\"authBody\").classList.add(\"gizli\"); $(\"yenileBody\").classList.remove(\"gizli\"); return; }"
+  },
+  {
+   "id": 143,
+   "tur": "js",
+   "tr": "\"gizli\"",
+   "baglam": "f (params.get(\"yenile\") && sess && sess.data && sess.data.session) { $(\"authBody\").classList.add(\"gizli\"); $(\"yenileBody\").classList.remove(\"gizli\"); return; }"
   },
   {
    "id": 144,

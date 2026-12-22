@@ -126,7 +126,7 @@
     if (saat) {
       var dsc = N.cusp[6], dB = BN[sg(dsc)], yon = T.yonetici[dB], mod = T.modern[dB], yp = N.p[yon];
       kartlar.push(kart("Your 7th house sign (Descendant)", konum(dsc), T.dsc[dB], "This sign describes what you look for in a partner, your relationship style and how you approach marriage."));
-      if (yp) kartlar.push(kart("Ruler of your 7th house", (PG[yon] || "") + VS + " " + yon + ", " + BN[sg(yp.lon)] + " burcunda, " + yp.ev + "", T.yon[yp.ev], "Shows where and how marriage comes into your life, and the setting in which you're likely to meet a partner." + (mod && N.p[mod] ? " Its modern ruler, " + mod + ", is in house " + N.p[mod].ev + "." : "")));
+      if (yp) kartlar.push(kart("Ruler of your 7th house", (PG[yon] || "") + VS + " " + yon + ", " + BN[sg(yp.lon)] + ", house " + yp.ev + "", T.yon[yp.ev], "Shows where and how marriage comes into your life, and the setting in which you're likely to meet a partner." + (mod && N.p[mod] ? " Its modern ruler, " + mod + ", is in house " + N.p[mod].ev + "." : "")));
       var ic = Object.keys(N.p).filter(function (a) { return N.p[a].ev === 7; });
       if (ic.length) ic.forEach(function (a) { if (T.gez7[a]) kartlar.push(kart("In your 7th house: " + a, (PG[a] || "") + VS + " " + konum(N.p[a].lon), T.gez7[a], "")); });
       else kartlar.push(kart("Planets in your 7th house", "Empty house", "An empty 7th house doesn't mean marriage is unimportant; in that case the sign on the house and its ruler are what count. Plenty of happy marriages show up in charts with an empty 7th house.", ""));

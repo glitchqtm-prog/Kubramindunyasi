@@ -259,9 +259,9 @@
     var d=VERI, h="";
     $("ozet").textContent=(d.isim?d.isim+", ":"")+"here’s how your chart describes the scene where you’ll meet the person you marry"+(d.yer?" ("+d.yer+")":"")+".";
     $("ozetk").innerHTML = d.ozet ? '<div class="ozetk"><span class="rozet">Strongest sign</span><p>'+d.ozet.ikon+' '+esc(d.ozet.metin)+'</p></div>' : "";
-    if(!d.saatVar) h+='<p class="saatnot">Without your birth time, only the sign-based indicators were calculated. Add your time to see your 7th house ruler, the Vertex and which area of life the meeting happens in.</p>';
+    if(!d.saatVar) h+='<p class="saatnot">Since there’s no birth time, only the sign-based indicators were calculated. Add your time to also see your 7th-house ruler, your Vertex and the area of life where the meeting will happen.</p>';
     d.kartlar.forEach(function(k,i){
-      h+='<div class="kart'+(i===0?' ilk':'')+'">'+'<h3>'+k.ikon+' '+esc(k.baslik)+'</h3><div class="alt">'+esc(k.alt)+'</div>'+(k.yer?'<div class="yer">'+esc(k.yer)+'</div>':'')+'<p>'+esc(k.metin)+'</p>'+(k.evMetni?'<p class="evm"><b>Which area of life: </b>'+esc(k.evMetni)+'</p>':'')+'<details><summary>What is this indicator?</summary><p>'+esc(k.aciklama)+'</p></details></div>';
+      h+='<div class="kart'+(i===0?' ilk':'')+'">'+'<h3>'+k.ikon+' '+esc(k.baslik)+'</h3><div class="alt">'+esc(k.alt)+'</div>'+(k.yer?'<div class="yer">'+esc(k.yer)+'</div>':'')+'<p>'+esc(k.metin)+'</p>'+(k.evMetni?'<p class="evm"><b>Area of life: </b>'+esc(k.evMetni)+'</p>':'')+'<details><summary>What is this indicator?</summary><p>'+esc(k.aciklama)+'</p></details></div>';
     });
     $("kartlar").innerHTML=h;
   }
@@ -269,30 +269,30 @@
   function metin(){
     var d=VERI||{kartlar:[]}, s=[], by={};
     d.kartlar.forEach(function(k){ by[k.tur]=k; });
-    if(by.serendip) s.push("📍 where I’ll meet them: "+kucuk(by.serendip.yer));
+    if(by.serendip) s.push("📍 where we meet: "+kucuk(by.serendip.yer));
     if(by.yedinci) s.push("💍 where I’ll find my spouse: "+kucuk(by.yedinci.yer));
-    if(by.vertex) s.push("✨ the mood of the moment: "+kucuk(by.vertex.metin.split(".")[0]));
+    if(by.vertex) s.push("✨ the mood of that moment: "+kucuk(by.vertex.metin.split(".")[0]));
     if(by.groom) s.push("🤵 the person I’ll marry: "+kucuk(by.groom.metin.split(".")[0]));
-    return "I found out where I’ll meet the person I marry 😳\n"+s.join("\n")+"\n\nfind out where you’ll meet yours 👉 "+URL_S;
+    return "found out where I’ll meet the person I’m going to marry 😳\n"+s.join("\n")+"\n\nsee where you’ll meet yours 👉 "+URL_S;
   }
   function toast(t){ $("toast").textContent=t; setTimeout(function(){ $("toast").textContent=""; },2200); }
   function gonder(t){ if(navigator.share){ navigator.share({ text:t }).catch(function(){}); return; } window.open("https://wa.me/?text="+encodeURIComponent(t),"_blank","noopener"); }
   $("paylas").onclick=function(){ gonder(metin()); };
-  $("kopyala").onclick=function(){ var t=metin(); if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function(){ toast("✓ Copied"); },function(){ toast("Couldn’t copy"); }); else toast("Couldn’t copy"); };
+  $("kopyala").onclick=function(){ var t=metin(); if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function(){ toast("✓ Copied"); },function(){ toast("Couldn't copy"); }); else toast("Couldn't copy"); };
   $("tekrar").onclick=function(){ ["aad","atarih","asaat","ayer"].forEach(function(id){ var e=$(id); e.value=""; try{ e.dispatchEvent(new Event("input",{bubbles:true})); e.dispatchEvent(new Event("change",{bubbles:true})); }catch(x){} }); $("asaatyok").checked=false; $("asaat").disabled=false; $("sonuc").hidden=true; window.scrollTo({top:0,behavior:"smooth"}); };
   $("hesapla").addEventListener("click",function(){
     hata(""); var A={ name:$("aad").value.trim(), birthDate:$("atarih").value, birthPlace:$("ayer").value.trim() }, er=[];
     var st=($("asaat").value||"").slice(0,5); if(!$("asaatyok").checked && st) A.birthTime=st;
     if(!/^\d{4}-\d{2}-\d{2}$/.test(A.birthDate)) er.push("Enter your birth date as day.month.year (e.g. 14.03.1992).");
-    if(!A.birthPlace) er.push("Enter your birth place.");
+    if(!A.birthPlace) er.push("Enter your birthplace.");
     if(er.length) return hata(er.join("<br>"));
     var btn=$("hesapla"); btn.disabled=true; btn.textContent="Calculating the sky…";
     fetch(API,{ method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(A) })
       .then(function(r){ return r.json(); })
       .then(function(j){ btn.disabled=false; btn.textContent=ETIKET;
-        if(!j||!j.ok) return hata((j&&j.errors&&j.errors.join("<br>"))||(j&&j.mesaj)||"We couldn’t calculate it right now. Please try again in a moment.");
+        if(!j||!j.ok) return hata((j&&j.errors&&j.errors.join("<br>"))||(j&&j.mesaj)||"We couldn't calculate this right now. Please try again in a moment.");
         VERI=j; ciz(); $("sonuc").hidden=false; if($("sonuc").scrollIntoView) $("sonuc").scrollIntoView({behavior:"smooth",block:"start"}); })
-      .catch(function(){ btn.disabled=false; btn.textContent=ETIKET; hata("We couldn’t connect. Could you check your internet connection and try again?"); });
+      .catch(function(){ btn.disabled=false; btn.textContent=ETIKET; hata("Couldn't connect. Could you check your internet and try again?"); });
   });
 })();
 </script>

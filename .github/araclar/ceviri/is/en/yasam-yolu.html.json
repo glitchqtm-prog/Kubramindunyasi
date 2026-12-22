@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,13 +35,15 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Yaşam Yolu Sayısı Hesaplama (Ücretsiz) — Usta Sayılar Dahil | Astro Yuvam"
+   "tr": "Yaşam Yolu Sayısı Hesaplama (Ücretsiz) — Usta Sayılar Dahil | Astro Yuvam",
+   "hazir": "Life Path Number Calculator (Free) — Master Numbers Included | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Doğum tarihini gir, yaşam yolu sayını anında hesapla. Adım adım hesaplama örneği, 11-22-33 usta sayıları ve tüm yaşam yolu sayılarının anlamları tablosu.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Enter your birth date to calculate your Life Path Number instantly, with a step-by-step example, the 11, 22 and 33 master numbers and a table of their meanings."
   },
   {
    "id": 7,
@@ -53,13 +56,15 @@
    "id": 8,
    "tur": "attr",
    "tr": "Yaşam Yolu Sayısı Hesaplama (Ücretsiz) — Usta Sayılar Dahil | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Life Path Number Calculator (Free) — Master Numbers Included | Astro Yuvam"
   },
   {
    "id": 9,
    "tur": "attr",
    "tr": "Doğum tarihini gir, yaşam yolu sayını anında hesapla. Adım adım hesaplama örneği, 11-22-33 usta sayıları ve tüm yaşam yolu sayılarının anlamları tablosu.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Enter your birth date to calculate your Life Path Number instantly, with a step-by-step example, the 11, 22 and 33 master numbers and a table of their meanings."
   },
   {
    "id": 10,
@@ -114,784 +119,835 @@
   {
    "id": 18,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 19,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 19,
+   "tur": "html",
+   "tr": "Yaşam Yolu Sayısı Hesaplama",
+   "hazir": "Life Path Number Calculator"
+  },
+  {
    "id": 20,
    "tur": "html",
-   "tr": "Yaşam Yolu Sayısı Hesaplama"
+   "tr": "Numerolojinin en temel sayısı — doğum tarihin hangi temayı fısıldıyor?",
+   "hazir": "The most fundamental number in numerology: what theme is your birth date whispering?"
   },
   {
    "id": 21,
    "tur": "html",
-   "tr": "Numerolojinin en temel sayısı — doğum tarihin hangi temayı fısıldıyor?"
+   "tr": "Doğum Tarihini Gir",
+   "hazir": "Enter Your Date of Birth"
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "Doğum Tarihini Gir"
+   "tr": "Yaşam Yolu Sayın, doğum tarihindeki tüm rakamlardan hesaplanır.",
+   "hazir": "Your Life Path Number is calculated from all the digits in your date of birth."
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "Yaşam Yolu Sayın, doğum tarihindeki tüm rakamlardan hesaplanır."
+   "tr": "Hesapla ✦",
+   "hazir": "Calculate ✦"
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "Hesapla ✦"
+   "tr": "—<span class=\"usta\" id=\"usta\" hidden>Usta Sayı</span>",
+   "hazir": "—<span class=\"usta\" id=\"usta\" hidden>Master Number</span>"
   },
   {
    "id": 25,
-   "tur": "html",
-   "tr": "—<span class=\"usta\" id=\"usta\" hidden>Usta Sayı</span>"
-  },
-  {
-   "id": 26,
    "tur": "html",
    "tr": "Işık Yanı",
    "hazir": "Light Side"
   },
   {
-   "id": 27,
+   "id": 26,
    "tur": "html",
    "tr": "Gölge Yanı",
    "hazir": "Shadow Side"
   },
   {
+   "id": 27,
+   "tur": "html",
+   "tr": "Nasıl hesaplandı?",
+   "hazir": "How was it calculated?"
+  },
+  {
    "id": 28,
    "tur": "html",
-   "tr": "Nasıl hesaplandı?"
+   "tr": "Yaşam Yolu Sayısı Nasıl Hesaplanır?",
+   "hazir": "How to Calculate Your Life Path Number"
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Yaşam Yolu Sayısı Nasıl Hesaplanır?"
+   "tr": "Yaşam yolu sayısı, Pisagor numerolojisinde doğum tarihindeki rakamlardan elde edilen tek sayıdır ve kişinin genel yaşam temasını anlatan temel gösterge kabul edilir. Bu araç yaygın kullanılan <b>üç parça yöntemini</b> uygular: gün, ay ve yıl önce ayrı ayrı indirgenir, sonra toplanır.",
+   "hazir": "In Pythagorean numerology, the Life Path Number is the single number drawn from the digits of your date of birth, and it's considered the core indicator of your overall life theme. This tool uses the widely used <b>three-part method</b>: the day, month and year are each reduced separately first, then added together."
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Yaşam yolu sayısı, Pisagor numerolojisinde doğum tarihindeki rakamlardan elde edilen tek sayıdır ve kişinin genel yaşam temasını anlatan temel gösterge kabul edilir. Bu araç yaygın kullanılan <b>üç parça yöntemini</b> uygular: gün, ay ve yıl önce ayrı ayrı indirgenir, sonra toplanır."
+   "tr": "<b>Gün:</b> rakamlarını topla ve tek haneye indir (11 ve 22 gibi usta sayılar korunur).",
+   "hazir": "<b>Day:</b> add its digits and reduce to a single digit (master numbers such as 11 and 22 are kept)."
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "<b>Gün:</b> rakamlarını topla ve tek haneye indir (11 ve 22 gibi usta sayılar korunur)."
+   "tr": "<b>Ay:</b> aynı şekilde indir (Kasım = 11 olduğu için usta sayı olarak kalır).",
+   "hazir": "<b>Month:</b> reduce it the same way (November = 11, so it stays as a master number)."
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "<b>Ay:</b> aynı şekilde indir (Kasım = 11 olduğu için usta sayı olarak kalır)."
+   "tr": "<b>Yıl:</b> dört rakamı topla, sonucu tek haneye inene kadar topla.",
+   "hazir": "<b>Year:</b> add the four digits, then keep adding until you reach a single digit."
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "<b>Yıl:</b> dört rakamı topla, sonucu tek haneye inene kadar topla."
+   "tr": "<b>Toplam:</b> üç sonucu topla ve tek haneye indir. 11, 22 ya da 33'e ulaştıysan dur; usta sayılar indirgenmez.",
+   "hazir": "<b>Total:</b> add the three results and reduce to a single digit. If you land on 11, 22 or 33, stop there; master numbers aren't reduced."
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "<b>Toplam:</b> üç sonucu topla ve tek haneye indir. 11, 22 ya da 33'e ulaştıysan dur; usta sayılar indirgenmez."
+   "tr": "Örnek: 14 Ağustos 1992",
+   "hazir": "Example: August 14, 1992"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "Örnek: 14 Ağustos 1992"
+   "tr": "Gün 14 → 1+4 = 5 · Ay 8 → 8 · Yıl 1992 → 1+9+9+2 = 21 → 2+1 = 3 · Toplam 5+8+3 = 16 → 1+6 = <b>7</b>. Bu tarihte doğan birinin yaşam yolu sayısı 7'dir.",
+   "hazir": "Day 14 → 1+4 = 5 · Month 8 → 8 · Year 1992 → 1+9+9+2 = 21 → 2+1 = 3 · Total 5+8+3 = 16 → 1+6 = <b>7</b>. Someone born on this date has Life Path Number 7."
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "Gün 14 → 1+4 = 5 · Ay 8 → 8 · Yıl 1992 → 1+9+9+2 = 21 → 2+1 = 3 · Toplam 5+8+3 = 16 → 1+6 = <b>7</b>. Bu tarihte doğan birinin yaşam yolu sayısı 7'dir."
+   "tr": "Usta sayı örneği: 2 Nisan 1985",
+   "hazir": "Master number example: April 2, 1985"
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Usta sayı örneği: 2 Nisan 1985"
+   "tr": "Gün 2 · Ay 4 · Yıl 1985 → 1+9+8+5 = 23 → 5 · Toplam 2+4+5 = <b>11</b>. 11 bir usta sayıdır; 1+1 = 2'ye indirgenmez.",
+   "hazir": "Day 2 · Month 4 · Year 1985 → 1+9+8+5 = 23 → 5 · Total 2+4+5 = <b>11</b>. 11 is a master number, so it isn't reduced to 1+1 = 2."
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "Gün 2 · Ay 4 · Yıl 1985 → 1+9+8+5 = 23 → 5 · Toplam 2+4+5 = <b>11</b>. 11 bir usta sayıdır; 1+1 = 2'ye indirgenmez."
+   "tr": "Tüm rakamları tek seferde toplamak gibi farklı yöntemler tek haneli sonuçta hep aynı sayıya çıkar; fark yalnızca usta sayılarda görülebilir. Başka bir sitede 2 görürken burada 11 görüyorsan sebep budur.",
+   "hazir": "Other methods, such as adding all the digits in one go, always arrive at the same single-digit number; the difference only shows up with master numbers. That's why you might see 2 on another site and 11 here."
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "Tüm rakamları tek seferde toplamak gibi farklı yöntemler tek haneli sonuçta hep aynı sayıya çıkar; fark yalnızca usta sayılarda görülebilir. Başka bir sitede 2 görürken burada 11 görüyorsan sebep budur."
+   "tr": "Yaşam Yolu Sayılarının Anlamları",
+   "hazir": "Life Path Number Meanings"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "Yaşam Yolu Sayılarının Anlamları"
+   "tr": "Sayı",
+   "hazir": "Number"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Sayı"
+   "tr": "Tema",
+   "hazir": "Theme"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "Tema"
+   "tr": "Anahtar kelimeler",
+   "hazir": "Keywords"
   },
   {
    "id": 43,
-   "tur": "html",
-   "tr": "Anahtar kelimeler"
-  },
-  {
-   "id": 44,
    "tur": "html",
    "tr": "Öncü",
    "hazir": "Cardinal"
   },
   {
+   "id": 44,
+   "tur": "html",
+   "tr": "Bağımsızlık · Liderlik · Başlangıçlar",
+   "hazir": "Independence · Leadership · New beginnings"
+  },
+  {
    "id": 45,
    "tur": "html",
-   "tr": "Bağımsızlık · Liderlik · Başlangıçlar"
+   "tr": "Uyumcu",
+   "hazir": "Peacemaker"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "Uyumcu"
+   "tr": "İşbirliği · Denge · Duyarlılık",
+   "hazir": "Cooperation · Balance · Sensitivity"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "İşbirliği · Denge · Duyarlılık"
+   "tr": "Yaratıcı",
+   "hazir": "Creator"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Yaratıcı"
+   "tr": "İfade · Neşe · İletişim",
+   "hazir": "Expression · Joy · Communication"
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "İfade · Neşe · İletişim"
+   "tr": "Kurucu",
+   "hazir": "Builder"
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Kurucu"
+   "tr": "Düzen · Emek · Sağlamlık",
+   "hazir": "Order · Hard work · Stability"
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "Düzen · Emek · Sağlamlık"
+   "tr": "Özgür Ruh",
+   "hazir": "Free Spirit"
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "Özgür Ruh"
+   "tr": "Değişim · Macera · Merak",
+   "hazir": "Change · Adventure · Curiosity"
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "Değişim · Macera · Merak"
+   "tr": "Şefkatli",
+   "hazir": "Nurturer"
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "Şefkatli"
+   "tr": "Sorumluluk · Sevgi · Aile",
+   "hazir": "Responsibility · Love · Family"
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "Sorumluluk · Sevgi · Aile"
+   "tr": "Arayışçı",
+   "hazir": "Seeker"
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "Arayışçı"
+   "tr": "Bilgelik · İçe Bakış · Analiz",
+   "hazir": "Wisdom · Introspection · Analysis"
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "Bilgelik · İçe Bakış · Analiz"
+   "tr": "İnşa Eden Güç",
+   "hazir": "Powerhouse"
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "İnşa Eden Güç"
+   "tr": "Hedef · Bolluk · Yönetim",
+   "hazir": "Goals · Abundance · Leadership"
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "Hedef · Bolluk · Yönetim"
+   "tr": "İnsancıl",
+   "hazir": "Humanitarian"
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "İnsancıl"
+   "tr": "Şefkat · Tamamlanma · İdealizm",
+   "hazir": "Compassion · Completion · Idealism"
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "Şefkat · Tamamlanma · İdealizm"
+   "tr": "Usta Sezgi (usta sayı)",
+   "hazir": "Master Intuitive (master number)"
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "Usta Sezgi (usta sayı)"
+   "tr": "İlham · Farkındalık · Ruhsal Hassasiyet",
+   "hazir": "Inspiration · Awareness · Spiritual sensitivity"
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "İlham · Farkındalık · Ruhsal Hassasiyet"
+   "tr": "Usta Kurucu (usta sayı)",
+   "hazir": "Master Builder (master number)"
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "Usta Kurucu (usta sayı)"
+   "tr": "Büyük Vizyon · Somuta Dökme · Yapı",
+   "hazir": "Big vision · Making it real · Structure"
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "Büyük Vizyon · Somuta Dökme · Yapı"
+   "tr": "Usta Öğretmen (usta sayı)",
+   "hazir": "Master Teacher (master number)"
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "Usta Öğretmen (usta sayı)"
+   "tr": "Şefkatli Rehberlik · Hizmet · İyileştirme",
+   "hazir": "Compassionate guidance · Service · Healing"
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "Şefkatli Rehberlik · Hizmet · İyileştirme"
+   "tr": "Her sayının ışık ve gölge yanlarını, ilişki ve kariyer eğilimlerini <a href=\"/yasam-yolu-sayisi-nedir.html\">Yaşam Yolu Sayısı Nedir?</a> rehberinde ayrıntılı anlattık.",
+   "hazir": "We cover the light and shadow sides of every number, along with its relationship and career tendencies, in detail in our <a href=\"/yasam-yolu-sayisi-nedir.html\">What Is a Life Path Number?</a> guide."
   },
   {
    "id": 68,
-   "tur": "html",
-   "tr": "Her sayının ışık ve gölge yanlarını, ilişki ve kariyer eğilimlerini <a href=\"/yasam-yolu-sayisi-nedir.html\">Yaşam Yolu Sayısı Nedir?</a> rehberinde ayrıntılı anlattık."
-  },
-  {
-   "id": 69,
    "tur": "html",
    "tr": "Sık Sorulan Sorular",
    "hazir": "Frequently Asked Questions"
   },
   {
+   "id": 69,
+   "tur": "html",
+   "tr": "Usta sayı nedir?",
+   "hazir": "What is a master number?"
+  },
+  {
    "id": 70,
    "tur": "html",
-   "tr": "Usta sayı nedir?"
+   "tr": "11, 22 ve 33 numerolojide “usta sayı” olarak anılır ve tek haneye indirgenmez. Bazı numerologlar bunları iki katmanlı okur: 11/2, 22/4, 33/6. Yani 11 taşıyan biri 2'nin temalarını da içinde barındırır.",
+   "hazir": "In numerology, 11, 22 and 33 are known as “master numbers” and aren't reduced to a single digit. Some numerologists read them on two levels: 11/2, 22/4, 33/6. So someone with 11 also carries the themes of 2."
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "11, 22 ve 33 numerolojide “usta sayı” olarak anılır ve tek haneye indirgenmez. Bazı numerologlar bunları iki katmanlı okur: 11/2, 22/4, 33/6. Yani 11 taşıyan biri 2'nin temalarını da içinde barındırır."
+   "tr": "Doğum saati gerekir mi?",
+   "hazir": "Do I need my birth time?"
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "Doğum saati gerekir mi?"
+   "tr": "Hayır. Yaşam yolu sayısı yalnızca doğum tarihinden hesaplanır. Doğum saati ve yeri astrolojide, yani doğum haritasında gerekir; onu <a href=\"/dogum-haritasi-hesaplama.html\">ücretsiz doğum haritası hesaplama</a> aracıyla görebilirsin.",
+   "hazir": "No. The Life Path Number is calculated from your date of birth alone. Birth time and place are needed in astrology, for your birth chart; you can see that with our <a href=\"/dogum-haritasi-hesaplama.html\">free birth chart calculator</a>."
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "Hayır. Yaşam yolu sayısı yalnızca doğum tarihinden hesaplanır. Doğum saati ve yeri astrolojide, yani doğum haritasında gerekir; onu <a href=\"/dogum-haritasi-hesaplama.html\">ücretsiz doğum haritası hesaplama</a> aracıyla görebilirsin."
+   "tr": "Yaşam yolu sayısı zamanla değişir mi?",
+   "hazir": "Does your Life Path Number change over time?"
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "Yaşam yolu sayısı zamanla değişir mi?"
+   "tr": "Hayır, doğum tarihine bağlı olduğu için ömür boyu sabittir. Her yıl değişen sayı “kişisel yıl sayısı”dır; doğum günü ve ayının içinde bulunulan yılla toplanmasıyla bulunur.",
+   "hazir": "No. Because it's based on your date of birth, it stays the same for life. The number that changes every year is your “Personal Year Number,” found by adding your birth day and month to the current year."
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "Hayır, doğum tarihine bağlı olduğu için ömür boyu sabittir. Her yıl değişen sayı “kişisel yıl sayısı”dır; doğum günü ve ayının içinde bulunulan yılla toplanmasıyla bulunur."
+   "tr": "İsmimin sayısıyla farkı ne?",
+   "hazir": "How is it different from my name number?"
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "İsmimin sayısıyla farkı ne?"
+   "tr": "Yaşam yolu tarihten, ifade (kader) sayısı ise isimdeki harflerden hesaplanır. İsminin sayılarını <a href=\"/isim-numerolojisi.html\">isim numerolojisi</a> sayfasında bulabilirsin; bebek adı düşünüyorsan <a href=\"/bebek-ismi-numeroloji.html\">bebek ismi numerolojisi</a> rehberine bak.",
+   "hazir": "The Life Path comes from your date of birth, while the Expression (Destiny) Number comes from the letters of your name. You'll find your name numbers on our <a href=\"/isim-numerolojisi.html\">name numerology</a> page, and if you're thinking about a baby name, see our <a href=\"/bebek-ismi-numeroloji.html\">baby name numerology</a> guide."
   },
   {
    "id": 77,
    "tur": "html",
-   "tr": "Yaşam yolu tarihten, ifade (kader) sayısı ise isimdeki harflerden hesaplanır. İsminin sayılarını <a href=\"/isim-numerolojisi.html\">isim numerolojisi</a> sayfasında bulabilirsin; bebek adı düşünüyorsan <a href=\"/bebek-ismi-numeroloji.html\">bebek ismi numerolojisi</a> rehberine bak."
+   "tr": "\n    <a href=\"/numeroloji-nedir.html\">Numeroloji nedir?</a>\n    <a href=\"/numerolojide-sayilarin-anlami.html\">Numerolojide sayıların anlamı</a>\n    <a href=\"/kader-matrisi-nedir.html\">Kader matrisi nedir?</a>\n  ",
+   "hazir": "\n    <a href=\"/numeroloji-nedir.html\">What is numerology?</a>\n    <a href=\"/numerolojide-sayilarin-anlami.html\">Number meanings in numerology</a>\n    <a href=\"/kader-matrisi-nedir.html\">What is the Destiny Matrix?</a>\n  "
   },
   {
    "id": 78,
    "tur": "html",
-   "tr": "\n    <a href=\"/numeroloji-nedir.html\">Numeroloji nedir?</a>\n    <a href=\"/numerolojide-sayilarin-anlami.html\">Numerolojide sayıların anlamı</a>\n    <a href=\"/kader-matrisi-nedir.html\">Kader matrisi nedir?</a>\n  "
+   "tr": "Kaderinin tamamını gör — Kader Matrisi Raporu →",
+   "hazir": "See your whole destiny: Destiny Matrix Report →"
   },
   {
    "id": 79,
-   "tur": "html",
-   "tr": "Kaderinin tamamını gör — Kader Matrisi Raporu →"
-  },
-  {
-   "id": 80,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 81,
+   "id": 80,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 82,
+   "id": 81,
    "tur": "html",
    "tr": "Tüm sayılarını tek raporda gör",
    "hazir": "See all your numbers in one report"
   },
   {
-   "id": 83,
+   "id": 82,
    "tur": "html",
    "tr": "<b>Kişisel Numeroloji</b><span>Yaşam Yolu, İfade, Ruh Güdüsü, karmik borçlar, 4 zirve ve bu yılın kişisel sayıları (Pisagor).</span><em>13+ sayfa PDF · ₺250</em>",
    "hazir": "<b>Personal Numerology</b><span>Life Path, Expression, Soul Urge, karmic debts, the 4 pinnacles and this year’s personal numbers (Pythagorean).</span><em>13+ page PDF · {{PRICE:numeroloji}}</em>"
   },
   {
-   "id": 84,
+   "id": 83,
    "tur": "html",
    "tr": "<b>Kader Matrisi</b><span>22 Büyük Arkana oktagramı: karmik kuyruk, aşk-para-yetenek hatları, çakralar, blokajlar ve yaş dönemleri.</span><em>24+ sayfa PDF · ₺300</em>",
    "hazir": "<b>Destiny Matrix</b><span>The 22 Major Arcana octagram: karmic tail, love, money and talent lines, chakras, blocks and age periods.</span><em>24+ page PDF · {{PRICE:matrix}}</em>"
   },
   {
-   "id": 85,
+   "id": 84,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 86,
+   "id": 85,
    "tur": "html",
-   "tr": "\n      Yaşam Yolu Sayısı, numerolojinin <strong>genel</strong> bir göstergesidir; sembolik bir gelenektir, kesin kehanet değildir.\n      Kişiye özel derinlemesine analiz için tam raporlara göz atabilirsin. Kararlar her zaman senindir.\n    "
+   "tr": "\n      Yaşam Yolu Sayısı, numerolojinin <strong>genel</strong> bir göstergesidir; sembolik bir gelenektir, kesin kehanet değildir.\n      Kişiye özel derinlemesine analiz için tam raporlara göz atabilirsin. Kararlar her zaman senindir.\n    ",
+   "hazir": "\n      The Life Path Number is a <strong>general</strong> indicator in numerology; it's a symbolic tradition, not a definite prediction.\n      For an in-depth, personal analysis, take a look at our full reports. The decisions are always yours.\n    "
   },
   {
-   "id": 87,
+   "id": 86,
    "tur": "js",
    "tr": "\"Öncü\"",
    "baglam": "  1:{tema:\"Öncü\", anahtar:\"Bağımsızlık · Liderlik · Başlangıçlar\","
   },
   {
-   "id": 88,
+   "id": 87,
    "tur": "js",
    "tr": "\"Bağımsızlık · Liderlik · Başlangıçlar\"",
    "baglam": "  1:{tema:\"Öncü\", anahtar:\"Bağımsızlık · Liderlik · Başlangıçlar\","
   },
   {
-   "id": 89,
+   "id": 88,
    "tur": "js",
    "tr": "\"1 Yaşam Yolu, kendi ayakları üzerinde durma ve yeni yollar açma temasını taşır. Geleneksel olarak öncülük, girişim ve özgün irade ile ilişkilendirilir; kendi sesini bulmakla ilgili bir yolculuğu sembolize eder.\"",
    "baglam": "     yorum:\"1 Yaşam Yolu, kendi ayakları üzerinde durma ve yeni yollar açma temasını taşır. Geleneksel olarak öncülük, girişim ve özgün irade ile ilişkilendirilir; kendi sesini bulmakla ilgili bir yolculuğu sembolize eder.\","
   },
   {
-   "id": 90,
+   "id": 89,
    "tur": "js",
    "tr": "\"Cesaret, özgünlük, girişkenlik\"",
    "baglam": "     isik:\"Cesaret, özgünlük, girişkenlik\", golge:\"İnatçılık, yalnızlaşma, aşırı benmerkezcilik\"},"
   },
   {
-   "id": 91,
+   "id": 90,
    "tur": "js",
    "tr": "\"İnatçılık, yalnızlaşma, aşırı benmerkezcilik\"",
    "baglam": "     isik:\"Cesaret, özgünlük, girişkenlik\", golge:\"İnatçılık, yalnızlaşma, aşırı benmerkezcilik\"},"
   },
   {
-   "id": 92,
+   "id": 91,
    "tur": "js",
    "tr": "\"Uyumcu\"",
    "baglam": "  2:{tema:\"Uyumcu\", anahtar:\"İşbirliği · Denge · Duyarlılık\","
   },
   {
-   "id": 93,
+   "id": 92,
    "tur": "js",
    "tr": "\"İşbirliği · Denge · Duyarlılık\"",
    "baglam": "  2:{tema:\"Uyumcu\", anahtar:\"İşbirliği · Denge · Duyarlılık\","
   },
   {
-   "id": 94,
+   "id": 93,
    "tur": "js",
    "tr": "\"2 Yaşam Yolu, ilişki, uyum ve sezgi temasıyla ilişkilendirilir. Köprü kurmayı, incelikli bir denge duygusunu ve başkalarını anlama yeteneğini sembolize eder.\"",
    "baglam": "     yorum:\"2 Yaşam Yolu, ilişki, uyum ve sezgi temasıyla ilişkilendirilir. Köprü kurmayı, incelikli bir denge duygusunu ve başkalarını anlama yeteneğini sembolize eder.\","
   },
   {
-   "id": 95,
+   "id": 94,
    "tur": "js",
    "tr": "\"Diplomasi, sezgi, şefkat\"",
    "baglam": "     isik:\"Diplomasi, sezgi, şefkat\", golge:\"Kararsızlık, aşırı bağımlılık, çekingenlik\"},"
   },
   {
-   "id": 96,
+   "id": 95,
    "tur": "js",
    "tr": "\"Kararsızlık, aşırı bağımlılık, çekingenlik\"",
    "baglam": "     isik:\"Diplomasi, sezgi, şefkat\", golge:\"Kararsızlık, aşırı bağımlılık, çekingenlik\"},"
   },
   {
-   "id": 97,
+   "id": 96,
    "tur": "js",
    "tr": "\"Yaratıcı\"",
    "baglam": "  3:{tema:\"Yaratıcı\", anahtar:\"İfade · Neşe · İletişim\","
   },
   {
-   "id": 98,
+   "id": 97,
    "tur": "js",
    "tr": "\"İfade · Neşe · İletişim\"",
    "baglam": "  3:{tema:\"Yaratıcı\", anahtar:\"İfade · Neşe · İletişim\","
   },
   {
-   "id": 99,
+   "id": 98,
    "tur": "js",
    "tr": "\"3 Yaşam Yolu, yaratıcı ifade ve iletişim temasını taşır. Sözün, sanatın ve neşenin gücünü; kendini paylaşarak var olmayı sembolize eder.\"",
    "baglam": "     yorum:\"3 Yaşam Yolu, yaratıcı ifade ve iletişim temasını taşır. Sözün, sanatın ve neşenin gücünü; kendini paylaşarak var olmayı sembolize eder.\","
   },
   {
-   "id": 100,
+   "id": 99,
    "tur": "js",
    "tr": "\"Yaratıcılık, ilham, iyimserlik\"",
    "baglam": "     isik:\"Yaratıcılık, ilham, iyimserlik\", golge:\"Dağınıklık, yüzeysellik, odak kaybı\"},"
   },
   {
-   "id": 101,
+   "id": 100,
    "tur": "js",
    "tr": "\"Dağınıklık, yüzeysellik, odak kaybı\"",
    "baglam": "     isik:\"Yaratıcılık, ilham, iyimserlik\", golge:\"Dağınıklık, yüzeysellik, odak kaybı\"},"
   },
   {
-   "id": 102,
+   "id": 101,
    "tur": "js",
    "tr": "\"Kurucu\"",
    "baglam": "  4:{tema:\"Kurucu\", anahtar:\"Düzen · Emek · Sağlamlık\","
   },
   {
-   "id": 103,
+   "id": 102,
    "tur": "js",
    "tr": "\"Düzen · Emek · Sağlamlık\"",
    "baglam": "  4:{tema:\"Kurucu\", anahtar:\"Düzen · Emek · Sağlamlık\","
   },
   {
-   "id": 104,
+   "id": 103,
    "tur": "js",
    "tr": "\"4 Yaşam Yolu, sağlam temeller kurma temasıyla ilişkilendirilir. Sabır, emek ve güvenilirlik ile; taş taş üstüne koyarak inşa etmeyi sembolize eder.\"",
    "baglam": "     yorum:\"4 Yaşam Yolu, sağlam temeller kurma temasıyla ilişkilendirilir. Sabır, emek ve güvenilirlik ile; taş taş üstüne koyarak inşa etmeyi sembolize eder.\","
   },
   {
-   "id": 105,
+   "id": 104,
    "tur": "js",
    "tr": "\"Güvenilirlik, disiplin, kararlılık\"",
    "baglam": "     isik:\"Güvenilirlik, disiplin, kararlılık\", golge:\"Katılık, aşırı ihtiyat, değişime direnç\"},"
   },
   {
-   "id": 106,
+   "id": 105,
    "tur": "js",
    "tr": "\"Katılık, aşırı ihtiyat, değişime direnç\"",
    "baglam": "     isik:\"Güvenilirlik, disiplin, kararlılık\", golge:\"Katılık, aşırı ihtiyat, değişime direnç\"},"
   },
   {
-   "id": 107,
+   "id": 106,
    "tur": "js",
    "tr": "\"Özgür Ruh\"",
    "baglam": "  5:{tema:\"Özgür Ruh\", anahtar:\"Değişim · Macera · Merak\","
   },
   {
-   "id": 108,
+   "id": 107,
    "tur": "js",
    "tr": "\"Değişim · Macera · Merak\"",
    "baglam": "  5:{tema:\"Özgür Ruh\", anahtar:\"Değişim · Macera · Merak\","
   },
   {
-   "id": 109,
+   "id": 108,
    "tur": "js",
    "tr": "\"5 Yaşam Yolu, özgürlük ve deneyim temasını taşır. Değişimi, hareketi ve hayatı çok yönlü tatmayı; esnek kalmayı sembolize eder.\"",
    "baglam": "     yorum:\"5 Yaşam Yolu, özgürlük ve deneyim temasını taşır. Değişimi, hareketi ve hayatı çok yönlü tatmayı; esnek kalmayı sembolize eder.\","
   },
   {
-   "id": 110,
+   "id": 109,
    "tur": "js",
    "tr": "\"Uyum yeteneği, canlılık, merak\"",
    "baglam": "     isik:\"Uyum yeteneği, canlılık, merak\", golge:\"İstikrarsızlık, savrukluk, aşırılık\"},"
   },
   {
-   "id": 111,
+   "id": 110,
    "tur": "js",
    "tr": "\"İstikrarsızlık, savrukluk, aşırılık\"",
    "baglam": "     isik:\"Uyum yeteneği, canlılık, merak\", golge:\"İstikrarsızlık, savrukluk, aşırılık\"},"
   },
   {
-   "id": 112,
+   "id": 111,
    "tur": "js",
    "tr": "\"Şefkatli\"",
    "baglam": "  6:{tema:\"Şefkatli\", anahtar:\"Sorumluluk · Sevgi · Aile\","
   },
   {
-   "id": 113,
+   "id": 112,
    "tur": "js",
    "tr": "\"Sorumluluk · Sevgi · Aile\"",
    "baglam": "  6:{tema:\"Şefkatli\", anahtar:\"Sorumluluk · Sevgi · Aile\","
   },
   {
-   "id": 114,
+   "id": 113,
    "tur": "js",
    "tr": "\"6 Yaşam Yolu, sevgi, sorumluluk ve şefkat temasıyla ilişkilendirilir. Yuvayı, ilgiyi ve başkalarına destek olmayı; güzelliği önemsemeyi sembolize eder.\"",
    "baglam": "     yorum:\"6 Yaşam Yolu, sevgi, sorumluluk ve şefkat temasıyla ilişkilendirilir. Yuvayı, ilgiyi ve başkalarına destek olmayı; güzelliği önemsemeyi sembolize eder.\","
   },
   {
-   "id": 115,
+   "id": 114,
    "tur": "js",
    "tr": "\"Şefkat, uyum, koruyuculuk\"",
    "baglam": "     isik:\"Şefkat, uyum, koruyuculuk\", golge:\"Aşırı fedakârlık, kontrol etme, kendini ihmal\"},"
   },
   {
-   "id": 116,
+   "id": 115,
    "tur": "js",
    "tr": "\"Aşırı fedakârlık, kontrol etme, kendini ihmal\"",
    "baglam": "     isik:\"Şefkat, uyum, koruyuculuk\", golge:\"Aşırı fedakârlık, kontrol etme, kendini ihmal\"},"
   },
   {
-   "id": 117,
+   "id": 116,
    "tur": "js",
    "tr": "\"Arayışçı\"",
    "baglam": "  7:{tema:\"Arayışçı\", anahtar:\"Bilgelik · İçe Bakış · Analiz\","
   },
   {
-   "id": 118,
+   "id": 117,
    "tur": "js",
    "tr": "\"Bilgelik · İçe Bakış · Analiz\"",
    "baglam": "  7:{tema:\"Arayışçı\", anahtar:\"Bilgelik · İçe Bakış · Analiz\","
   },
   {
-   "id": 119,
+   "id": 118,
    "tur": "js",
    "tr": "\"7 Yaşam Yolu, bilgelik ve iç dünya temasını taşır. Sorgulamayı, derinleşmeyi ve görünenin ardındakini aramayı; sessizliğin gücünü sembolize eder.\"",
    "baglam": "     yorum:\"7 Yaşam Yolu, bilgelik ve iç dünya temasını taşır. Sorgulamayı, derinleşmeyi ve görünenin ardındakini aramayı; sessizliğin gücünü sembolize eder.\","
   },
   {
-   "id": 120,
+   "id": 119,
    "tur": "js",
    "tr": "\"Derinlik, sezgi, bilgelik\"",
    "baglam": "     isik:\"Derinlik, sezgi, bilgelik\", golge:\"İçe kapanma, aşırı kuşku, yalıtılmışlık\"},"
   },
   {
-   "id": 121,
+   "id": 120,
    "tur": "js",
    "tr": "\"İçe kapanma, aşırı kuşku, yalıtılmışlık\"",
    "baglam": "     isik:\"Derinlik, sezgi, bilgelik\", golge:\"İçe kapanma, aşırı kuşku, yalıtılmışlık\"},"
   },
   {
-   "id": 122,
+   "id": 121,
    "tur": "js",
    "tr": "\"İnşa Eden Güç\"",
    "baglam": "  8:{tema:\"İnşa Eden Güç\", anahtar:\"Hedef · Bolluk · Yönetim\","
   },
   {
-   "id": 123,
+   "id": 122,
    "tur": "js",
    "tr": "\"Hedef · Bolluk · Yönetim\"",
    "baglam": "  8:{tema:\"İnşa Eden Güç\", anahtar:\"Hedef · Bolluk · Yönetim\","
   },
   {
-   "id": 124,
+   "id": 123,
    "tur": "js",
    "tr": "\"8 Yaşam Yolu, güç, bolluk ve maddi dünyada ustalaşma temasıyla ilişkilendirilir. Hedefe yürümeyi, sorumluluğu ve dengeli bir güç kullanımını sembolize eder.\"",
    "baglam": "     yorum:\"8 Yaşam Yolu, güç, bolluk ve maddi dünyada ustalaşma temasıyla ilişkilendirilir. Hedefe yürümeyi, sorumluluğu ve dengeli bir güç kullanımını sembolize eder.\","
   },
   {
-   "id": 125,
+   "id": 124,
    "tur": "js",
    "tr": "\"Kararlılık, vizyon, organizasyon\"",
    "baglam": "     isik:\"Kararlılık, vizyon, organizasyon\", golge:\"İş-hayat dengesizliği, kontrol, aşırı hırs\"},"
   },
   {
-   "id": 126,
+   "id": 125,
    "tur": "js",
    "tr": "\"İş-hayat dengesizliği, kontrol, aşırı hırs\"",
    "baglam": "     isik:\"Kararlılık, vizyon, organizasyon\", golge:\"İş-hayat dengesizliği, kontrol, aşırı hırs\"},"
   },
   {
-   "id": 127,
+   "id": 126,
    "tur": "js",
    "tr": "\"İnsancıl\"",
    "baglam": "  9:{tema:\"İnsancıl\", anahtar:\"Şefkat · Tamamlanma · İdealizm\","
   },
   {
-   "id": 128,
+   "id": 127,
    "tur": "js",
    "tr": "\"Şefkat · Tamamlanma · İdealizm\"",
    "baglam": "  9:{tema:\"İnsancıl\", anahtar:\"Şefkat · Tamamlanma · İdealizm\","
   },
   {
-   "id": 129,
+   "id": 128,
    "tur": "js",
    "tr": "\"9 Yaşam Yolu, evrensel sevgi ve tamamlanma temasını taşır. Vermeyi, büyük resmi görmeyi ve geçmişi onurla geride bırakmayı sembolize eder.\"",
    "baglam": "     yorum:\"9 Yaşam Yolu, evrensel sevgi ve tamamlanma temasını taşır. Vermeyi, büyük resmi görmeyi ve geçmişi onurla geride bırakmayı sembolize eder.\","
   },
   {
-   "id": 130,
+   "id": 129,
    "tur": "js",
    "tr": "\"Cömertlik, bilgelik, idealizm\"",
    "baglam": "     isik:\"Cömertlik, bilgelik, idealizm\", golge:\"Geçmişi bırakamama, hayal kırıklığı, mesafe\"},"
   },
   {
-   "id": 131,
+   "id": 130,
    "tur": "js",
    "tr": "\"Geçmişi bırakamama, hayal kırıklığı, mesafe\"",
    "baglam": "     isik:\"Cömertlik, bilgelik, idealizm\", golge:\"Geçmişi bırakamama, hayal kırıklığı, mesafe\"},"
   },
   {
-   "id": 132,
+   "id": 131,
    "tur": "js",
    "tr": "\"Usta Sezgi\"",
    "baglam": "  11:{tema:\"Usta Sezgi\", usta:true, anahtar:\"İlham · Farkındalık · Ruhsal Hassasiyet\","
   },
   {
-   "id": 133,
+   "id": 132,
    "tur": "js",
    "tr": "\"İlham · Farkındalık · Ruhsal Hassasiyet\"",
    "baglam": "  11:{tema:\"Usta Sezgi\", usta:true, anahtar:\"İlham · Farkındalık · Ruhsal Hassasiyet\","
   },
   {
-   "id": 134,
+   "id": 133,
    "tur": "js",
    "tr": "\"11, bir usta sayıdır; yüksek sezgi ve ilham temasıyla ilişkilendirilir. İçsel farkındalığı ve başkalarına ilham verme potansiyelini sembolize eder — aynı zamanda hassas bir denge ister.\"",
    "baglam": "     yorum:\"11, bir usta sayıdır; yüksek sezgi ve ilham temasıyla ilişkilendirilir. İçsel farkındalığı ve başkalarına ilham verme potansiyelini sembolize eder — aynı zamanda hassas bir denge ister.\","
   },
   {
-   "id": 135,
+   "id": 134,
    "tur": "js",
    "tr": "\"İlham, sezgi, vizyon\"",
    "baglam": "     isik:\"İlham, sezgi, vizyon\", golge:\"Aşırı hassasiyet, gerginlik, dağınık enerji\"},"
   },
   {
-   "id": 136,
+   "id": 135,
    "tur": "js",
    "tr": "\"Aşırı hassasiyet, gerginlik, dağınık enerji\"",
    "baglam": "     isik:\"İlham, sezgi, vizyon\", golge:\"Aşırı hassasiyet, gerginlik, dağınık enerji\"},"
   },
   {
-   "id": 137,
+   "id": 136,
    "tur": "js",
    "tr": "\"Usta Kurucu\"",
    "baglam": "  22:{tema:\"Usta Kurucu\", usta:true, anahtar:\"Büyük Vizyon · Somuta Dökme · Yapı\","
   },
   {
-   "id": 138,
+   "id": 137,
    "tur": "js",
    "tr": "\"Büyük Vizyon · Somuta Dökme · Yapı\"",
    "baglam": "  22:{tema:\"Usta Kurucu\", usta:true, anahtar:\"Büyük Vizyon · Somuta Dökme · Yapı\","
   },
   {
-   "id": 139,
+   "id": 138,
    "tur": "js",
    "tr": "\"22, bir usta sayıdır; büyük hayalleri gerçeğe dönüştürme temasını taşır. Vizyon ile pratiği birleştirmeyi, kalıcı bir şey inşa etme potansiyelini sembolize eder.\"",
    "baglam": "     yorum:\"22, bir usta sayıdır; büyük hayalleri gerçeğe dönüştürme temasını taşır. Vizyon ile pratiği birleştirmeyi, kalıcı bir şey inşa etme potansiyelini sembolize eder.\","
   },
   {
-   "id": 140,
+   "id": 139,
    "tur": "js",
    "tr": "\"Vizyon, ustalık, kararlılık\"",
    "baglam": "     isik:\"Vizyon, ustalık, kararlılık\", golge:\"Baskı hissi, aşırı yük, mükemmeliyetçilik\"},"
   },
   {
-   "id": 141,
+   "id": 140,
    "tur": "js",
    "tr": "\"Baskı hissi, aşırı yük, mükemmeliyetçilik\"",
    "baglam": "     isik:\"Vizyon, ustalık, kararlılık\", golge:\"Baskı hissi, aşırı yük, mükemmeliyetçilik\"},"
   },
   {
-   "id": 142,
+   "id": 141,
    "tur": "js",
    "tr": "\"Usta Öğretmen\"",
    "baglam": "  33:{tema:\"Usta Öğretmen\", usta:true, anahtar:\"Şefkatli Rehberlik · Hizmet · İyileştirme\","
   },
   {
-   "id": 143,
+   "id": 142,
    "tur": "js",
    "tr": "\"Şefkatli Rehberlik · Hizmet · İyileştirme\"",
    "baglam": "  33:{tema:\"Usta Öğretmen\", usta:true, anahtar:\"Şefkatli Rehberlik · Hizmet · İyileştirme\","
   },
   {
-   "id": 144,
+   "id": 143,
    "tur": "js",
    "tr": "\"33, nadir bir usta sayıdır; şefkatli rehberlik ve hizmet temasıyla ilişkilendirilir. Sevgiyle yol gösterme ve iyileştirme potansiyelini sembolize eder.\"",
    "baglam": "     yorum:\"33, nadir bir usta sayıdır; şefkatli rehberlik ve hizmet temasıyla ilişkilendirilir. Sevgiyle yol gösterme ve iyileştirme potansiyelini sembolize eder.\","
   },
   {
-   "id": 145,
+   "id": 144,
    "tur": "js",
    "tr": "\"Şefkat, rehberlik, ilham\"",
    "baglam": "     isik:\"Şefkat, rehberlik, ilham\", golge:\"Aşırı sorumluluk, kendini tüketme\"}"
   },
   {
-   "id": 146,
+   "id": 145,
    "tur": "js",
    "tr": "\"Aşırı sorumluluk, kendini tüketme\"",
    "baglam": "     isik:\"Şefkat, rehberlik, ilham\", golge:\"Aşırı sorumluluk, kendini tüketme\"}"
   },
   {
-   "id": 147,
+   "id": 146,
    "tur": "js",
    "tr": "`Gün ${h.gun} → ${h.rg}<br>Ay ${h.ay} → ${h.ra}<br>Yıl ${h.yil} → ${h.ry}<br>`",
    "baglam": "    `Gün ${h.gun} → ${h.rg}<br>Ay ${h.ay} → ${h.ra}<br>Yıl ${h.yil} → ${h.ry}<br>` +"
   },
   {
-   "id": 148,
+   "id": 147,
    "tur": "js",
    "tr": "`Toplam: ${h.rg} + ${h.ra} + ${h.ry} = ${h.toplam} → <strong style=\"color:var(--gold)\">${h.sonuc}</strong>`",
    "baglam": "    `Toplam: ${h.rg} + ${h.ra} + ${h.ry} = ${h.toplam} → <strong style=\"color:var(--gold)\">${h.sonuc}</strong>` +"
   },
   {
-   "id": 149,
+   "id": 148,
    "tur": "js",
    "tr": "\" (usta sayı — tek haneye indirgenmez)\"",
    "baglam": "    (a.usta ? \" (usta sayı — tek haneye indirgenmez)\" : \"\");"
   },
   {
-   "id": 150,
+   "id": 149,
    "tur": "js",
    "tr": "\"Lütfen doğum tarihini seç.\"",
    "baglam": "  if(!v){ err.textContent = \"Lütfen doğum tarihini seç.\"; return; }"
   },
   {
-   "id": 151,
+   "id": 150,
    "tur": "js",
    "tr": "\"Geçerli bir tarih seç (1900–2025).\"",
    "baglam": "  if(!y || !m || !d || y<1900 || y>2025){ err.textContent = \"Geçerli bir tarih seç (1900–2025).\"; return; }"
   },
   {
-   "id": 152,
+   "id": 151,
    "tur": "js",
    "tr": "\"Enter\"",
    "baglam": "$(\"#tarih\").addEventListener(\"keydown\", e=>{ if(e.key===\"Enter\") calis(); });"
   },
   {
-   "id": 153,
+   "id": 152,
    "tur": "js",
    "tr": "\"Escape\"",
    "baglam": "document.addEventListener(\"keydown\", e=>{ if(e.key===\"Escape\") document.querySelectorAll(\".dropdown.open\").forEach(dd=>{ dd.classList.remove("
   },
   {
-   "id": 154,
+   "id": 153,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 155,
+   "id": 154,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 156,
+   "id": 155,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 157,
+   "id": 156,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

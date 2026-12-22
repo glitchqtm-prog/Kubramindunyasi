@@ -341,7 +341,7 @@
   profileForm.addEventListener("submit", async function(e){
     e.preventDefault();
     clr(msg);
-    saveBtn.disabled = true; saveBtn.textContent = "Kaydediliyor…";
+    saveBtn.disabled = true; saveBtn.textContent = "Saving…";
     try{
       var res = await sb.auth.updateUser({ data: {
         full_name: nameEl.value.trim(),
@@ -386,7 +386,7 @@
            +   '</div>'
            +   '<div class="person-actions">'
            +     '<button type="button" class="icon-btn" data-edit="'+r.id+'">Edit</button>'
-           +     '<button type="button" class="icon-btn danger" data-del="'+r.id+'">Sil</button>'
+           +     '<button type="button" class="icon-btn danger" data-del="'+r.id+'">Delete</button>'
            +   '</div>'
            + '</div>';
     }).join("");

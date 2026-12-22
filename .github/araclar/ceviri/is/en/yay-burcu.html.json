@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,13 +35,15 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Yay Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu | Astro Yuvam"
+   "tr": "Yay Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu | Astro Yuvam",
+   "hazir": "Sagittarius Traits: Woman, Man, Dates &amp; Compatibility | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Yay burcu özellikleri: karakteri, kadını ve erkeği, hangi ay/tarihleri, hangi element ve grup, sembolü, İngilizcesi (Sagittarius), aşk ve kariyer, uyumlu ve zorlu burçları, yükselen Yay. Etkileşimli kişilik radarı, zodyak matrisi ve uyum gezgini ile dürüst, sembolik bir rehber.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Sagittarius traits: dates (November 22 – December 21), fire element, symbol, the Sagittarius woman and man, love, career, rising sign and compatibility."
   },
   {
    "id": 7,
@@ -48,6 +51,12 @@
    "tr": [
     "Yay Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu",
     "Yay burcunun karakteri, kadını ve erkeği, hangi ay/tarihleri, elementi ve niteliği, sembolü, İngilizcesi, aşk ve kariyer hayatı, uyumlu ve zorlu burçları, yükselen Yay ve sık sorulan sorular.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Sagittarius Traits: Woman, Man, Dates, Element & Compatibility",
+    "The Sagittarius personality, the Sagittarius woman and man, dates and season, element and modality, symbol, name origin, love and career, best and most challenging matches, Sagittarius rising and frequently asked questions.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -72,6 +81,24 @@
     "Yay burcu erkeği maceracı, açık sözlü ve iyimserdir.",
     "Yay burcu hangi burçlarla zorlanır?",
     "Yay; Balık ve Başak ve benzeri farklı ritimli burçlarla daha çok sabır ve anlayış gerektiren bir dinamik yaşayabilir. Ancak astrolojide uyumsuzluk bir kader değil, farklı ritimlerin karşılaşmasıdır."
+   ],
+   "hazir": [
+    "What are the Sagittarius dates?",
+    "Sagittarius covers people born between November 22 and December 21. It falls at the end of autumn, belongs to the fire element and the mutable modality, and is ruled by Jupiter.",
+    "What element is Sagittarius?",
+    "Sagittarius is a fire sign. Fire stands for drive, courage, passion and the urge to act. The other fire signs are Aries and Leo.",
+    "Is Sagittarius cardinal, fixed or mutable?",
+    "Sagittarius is a mutable sign. Mutable signs close one season and lead into the next; they carry the energy of flexibility, adaptability and change.",
+    "What does Sagittarius mean?",
+    "Sagittarius is Latin for “archer,” and its symbol is ♐. In Turkish the sign is called Yay, which means bow.",
+    "Who is Sagittarius most compatible with?",
+    "Sagittarius tends to get along naturally with Aries, Leo, Aquarius and Libra. Still, real compatibility depends on both people’s full birth charts, not just their Sun signs.",
+    "What is a Sagittarius woman like?",
+    "The Sagittarius woman is free-spirited, lively and optimistic.",
+    "What is a Sagittarius man like?",
+    "The Sagittarius man is adventurous, outspoken and optimistic.",
+    "Which signs are least compatible with Sagittarius?",
+    "With Pisces, Virgo and other signs that move to a different rhythm, Sagittarius may face a dynamic that calls for more patience and understanding. In astrology, though, incompatibility isn’t fate; it’s two different rhythms meeting."
    ]
   },
   {
@@ -85,13 +112,15 @@
    "id": 10,
    "tur": "attr",
    "tr": "Yay Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Sagittarius Traits: Woman, Man, Dates & Compatibility | Astro Yuvam"
   },
   {
    "id": 11,
    "tur": "attr",
    "tr": "Yay burcu özellikleri: karakteri, kadını ve erkeği, hangi ay/tarihleri, hangi element ve grup, sembolü, İngilizcesi (Sagittarius), aşk ve kariyer, uyumlu ve zorlu burçları, yükselen Yay. Etkileşimli kişilik radarı, zodyak matrisi ve uyum gezgini ile dürüst, sembolik bir rehber.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Sagittarius traits: dates (November 22 – December 21), fire element, symbol, the Sagittarius woman and man, love, career, rising sign and compatibility."
   },
   {
    "id": 12,
@@ -146,931 +175,1035 @@
   {
    "id": 20,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 21,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 21,
+   "tur": "html",
+   "tr": "Yay Burcu",
+   "hazir": "Sagittarius"
+  },
+  {
    "id": 22,
    "tur": "html",
-   "tr": "Yay Burcu"
+   "tr": "<b>Ateş</b> · <b>Değişken</b> · Yönetici: <b>Jüpiter</b> · 22 Kasım – 21 Aralık · <b>Sagittarius</b>",
+   "hazir": "<b>Fire</b> · <b>Mutable</b> · Ruler: <b>Jupiter</b> · November 22 – December 21 · <b>The Archer</b>"
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "<b>Ateş</b> · <b>Değişken</b> · Yönetici: <b>Jüpiter</b> · 22 Kasım – 21 Aralık · <b>Sagittarius</b>"
+   "tr": "<span>Özgür</span><span>İyimser</span><span>Maceracı</span><span>Bilge</span>",
+   "hazir": "<span>Free</span><span>Optimistic</span><span>Adventurous</span><span>Wise</span>"
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "<span>Özgür</span><span>İyimser</span><span>Maceracı</span><span>Bilge</span>"
+   "tr": "Yay, ateşin özgür ve bilge gücüdür; Jüpiter tarafından yönetilir. Özgürlüğün, keşfin, anlamın ve sınırsız iyimserliğin burcudur.",
+   "hazir": "Sagittarius is the free, wise power of fire, ruled by Jupiter. It’s the sign of freedom, exploration, meaning and boundless optimism."
   },
   {
    "id": 25,
-   "tur": "html",
-   "tr": "Yay, ateşin özgür ve bilge gücüdür; Jüpiter tarafından yönetilir. Özgürlüğün, keşfin, anlamın ve sınırsız iyimserliğin burcudur."
-  },
-  {
-   "id": 26,
    "tur": "html",
    "tr": "<span class=\"bi-kicker\">✦ Burç İmzası</span><span class=\"bi-ipucu\">Çarktaki bir sembole dokun → o burcun künyesini ve element üçgenini gör</span>",
    "hazir": "<span class=\"bi-kicker\">✦ Sign Signature</span><span class=\"bi-ipucu\">Tap a symbol on the wheel → see that sign’s profile and its element triangle</span>"
   },
   {
-   "id": 27,
+   "id": 26,
    "tur": "attr",
    "tr": "Yay burcu ve Ateş element üçgeni",
-   "ad": "aria-label"
+   "ad": "aria-label",
+   "hazir": "Sagittarius and the fire element triangle"
   },
   {
-   "id": 28,
+   "id": 27,
    "tur": "attr",
    "tr": "Koç",
    "ad": "aria-label",
    "hazir": "Aries"
   },
   {
-   "id": 29,
+   "id": 28,
    "tur": "attr",
    "tr": "Boğa",
    "ad": "aria-label",
    "hazir": "Taurus"
   },
   {
-   "id": 30,
+   "id": 29,
    "tur": "attr",
    "tr": "İkizler",
    "ad": "aria-label",
    "hazir": "Gemini"
   },
   {
-   "id": 31,
+   "id": 30,
    "tur": "attr",
    "tr": "Yengeç",
    "ad": "aria-label",
    "hazir": "Cancer"
   },
   {
-   "id": 32,
+   "id": 31,
    "tur": "attr",
    "tr": "Aslan",
    "ad": "aria-label",
    "hazir": "Leo"
   },
   {
-   "id": 33,
+   "id": 32,
    "tur": "attr",
    "tr": "Başak",
    "ad": "aria-label",
    "hazir": "Virgo"
   },
   {
-   "id": 34,
+   "id": 33,
    "tur": "attr",
    "tr": "Terazi",
    "ad": "aria-label",
    "hazir": "Libra"
   },
   {
-   "id": 35,
+   "id": 34,
    "tur": "attr",
    "tr": "Akrep",
    "ad": "aria-label",
    "hazir": "Scorpio"
   },
   {
-   "id": 36,
+   "id": 35,
    "tur": "attr",
    "tr": "Yay",
    "ad": "aria-label",
    "hazir": "Sagittarius"
   },
   {
-   "id": 37,
+   "id": 36,
    "tur": "attr",
    "tr": "Oğlak",
    "ad": "aria-label",
    "hazir": "Capricorn"
   },
   {
-   "id": 38,
+   "id": 37,
    "tur": "attr",
    "tr": "Kova",
    "ad": "aria-label",
    "hazir": "Aquarius"
   },
   {
-   "id": 39,
+   "id": 38,
    "tur": "attr",
    "tr": "Balık",
    "ad": "aria-label",
    "hazir": "Pisces"
   },
   {
+   "id": 39,
+   "tur": "html",
+   "tr": "Yay",
+   "hazir": "Sagittarius"
+  },
+  {
    "id": 40,
    "tur": "html",
-   "tr": "Yay"
+   "tr": "Yay Burcu",
+   "hazir": "Sagittarius"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Yay Burcu"
+   "tr": "22 Kasım – 21 Aralık",
+   "hazir": "November 22 – December 21"
   },
   {
    "id": 42,
-   "tur": "html",
-   "tr": "22 Kasım – 21 Aralık"
-  },
-  {
-   "id": 43,
    "tur": "html",
    "tr": "<span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:#e0894e\"></span>Ateş</span>",
    "hazir": "<span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:#e0894e\"></span>Fire</span>"
   },
   {
+   "id": 43,
+   "tur": "html",
+   "tr": "<span class=\"bi-et\">Nitelik</span><span class=\"bi-vl\" id=\"bi-nit\">Değişken</span>",
+   "hazir": "<span class=\"bi-et\">Modality</span><span class=\"bi-vl\" id=\"bi-nit\">Mutable</span>"
+  },
+  {
    "id": 44,
    "tur": "html",
-   "tr": "<span class=\"bi-et\">Nitelik</span><span class=\"bi-vl\" id=\"bi-nit\">Değişken</span>"
+   "tr": "<span class=\"bi-et\">Yönetici</span><span class=\"bi-vl\" id=\"bi-yon\">Jüpiter</span>",
+   "hazir": "<span class=\"bi-et\">Ruler</span><span class=\"bi-vl\" id=\"bi-yon\">Jupiter</span>"
   },
   {
    "id": 45,
-   "tur": "html",
-   "tr": "<span class=\"bi-et\">Yönetici</span><span class=\"bi-vl\" id=\"bi-yon\">Jüpiter</span>"
-  },
-  {
-   "id": 46,
    "tur": "html",
    "tr": "<span class=\"bi-et\">Kutup</span><span class=\"bi-vl\" id=\"bi-kut\">Pozitif · eril</span>",
    "hazir": "<span class=\"bi-et\">Polarity</span><span class=\"bi-vl\" id=\"bi-kut\">Positive · masculine</span>"
   },
   {
-   "id": 47,
+   "id": 46,
    "tur": "html",
    "tr": "Element kardeşleri (Ateş üçgeni)",
    "hazir": "Element siblings (fire triangle)"
   },
   {
+   "id": 47,
+   "tur": "html",
+   "tr": "<a class=\"bi-cip\" href=\"/koc-burcu.html\"><b style=\"color:#e0894e\">♈︎</b> Koç</a><a class=\"bi-cip\" href=\"/aslan-burcu.html\"><b style=\"color:#e0894e\">♌︎</b> Aslan</a>",
+   "hazir": "<a class=\"bi-cip\" href=\"/koc-burcu.html\"><b style=\"color:#e0894e\">♈︎</b> Aries</a><a class=\"bi-cip\" href=\"/aslan-burcu.html\"><b style=\"color:#e0894e\">♌︎</b> Leo</a>"
+  },
+  {
    "id": 48,
    "tur": "html",
-   "tr": "<a class=\"bi-cip\" href=\"/koc-burcu.html\"><b style=\"color:#e0894e\">♈︎</b> Koç</a><a class=\"bi-cip\" href=\"/aslan-burcu.html\"><b style=\"color:#e0894e\">♌︎</b> Aslan</a>"
+   "tr": "Yay burcu sayfası →",
+   "hazir": "Sagittarius sign page →"
   },
   {
    "id": 49,
-   "tur": "html",
-   "tr": "Yay burcu sayfası →"
-  },
-  {
-   "id": 50,
    "tur": "attr",
    "tr": "İçindekiler",
    "ad": "aria-label",
    "hazir": "Table of contents"
   },
   {
-   "id": 51,
+   "id": 50,
    "tur": "html",
    "tr": "İçindekiler",
    "hazir": "Contents"
   },
   {
+   "id": 51,
+   "tur": "html",
+   "tr": "<a href=\"#ozellikleri\">Yay Burcu Özellikleri</a>",
+   "hazir": "<a href=\"#ozellikleri\">Sagittarius Traits</a>"
+  },
+  {
    "id": 52,
    "tur": "html",
-   "tr": "<a href=\"#ozellikleri\">Yay Burcu Özellikleri</a>"
+   "tr": "<a href=\"#hangi-ay\">Hangi Ay? Tarihleri</a>",
+   "hazir": "<a href=\"#hangi-ay\">Cancer Dates</a>"
   },
   {
    "id": 53,
-   "tur": "html",
-   "tr": "<a href=\"#hangi-ay\">Hangi Ay? Tarihleri</a>",
-   "hazir": "<a href=\"#hangi-ay\">Aries Dates</a>"
-  },
-  {
-   "id": 54,
    "tur": "html",
    "tr": "<a href=\"#element\">Hangi Element?</a>",
    "hazir": "<a href=\"#element\">Element</a>"
   },
   {
-   "id": 55,
+   "id": 54,
    "tur": "html",
    "tr": "<a href=\"#grup\">Hangi Grup? (Nitelik)</a>",
    "hazir": "<a href=\"#grup\">Modality</a>"
   },
   {
-   "id": 56,
+   "id": 55,
    "tur": "html",
    "tr": "<a href=\"#sembol\">Sembolü ve Anlamı</a>",
    "hazir": "<a href=\"#sembol\">Symbol and Meaning</a>"
   },
   {
-   "id": 57,
+   "id": 56,
    "tur": "html",
    "tr": "<a href=\"#ingilizce\">İngilizcesi</a>",
    "hazir": "<a href=\"#ingilizce\">Name and Origin</a>"
   },
   {
-   "id": 58,
+   "id": 57,
    "tur": "html",
    "tr": "<a href=\"#radar\">Kişilik Radarı</a>",
    "hazir": "<a href=\"#radar\">Personality Radar</a>"
   },
   {
-   "id": 59,
+   "id": 58,
    "tur": "html",
    "tr": "<a href=\"#matris\">Zodyak Matrisi</a>",
    "hazir": "<a href=\"#matris\">Zodiac Matrix</a>"
   },
   {
+   "id": 59,
+   "tur": "html",
+   "tr": "<a href=\"#kadin\">Yay Burcu Kadını</a>",
+   "hazir": "<a href=\"#kadin\">The Sagittarius Woman</a>"
+  },
+  {
    "id": 60,
    "tur": "html",
-   "tr": "<a href=\"#kadin\">Yay Burcu Kadını</a>"
+   "tr": "<a href=\"#erkek\">Yay Burcu Erkeği</a>",
+   "hazir": "<a href=\"#erkek\">The Sagittarius Man</a>"
   },
   {
    "id": 61,
-   "tur": "html",
-   "tr": "<a href=\"#erkek\">Yay Burcu Erkeği</a>"
-  },
-  {
-   "id": 62,
    "tur": "html",
    "tr": "<a href=\"#ask\">Aşk ve İlişkiler</a>",
    "hazir": "<a href=\"#ask\">Love and Relationships</a>"
   },
   {
-   "id": 63,
+   "id": 62,
    "tur": "html",
    "tr": "<a href=\"#kariyer\">Kariyer ve Para</a>",
    "hazir": "<a href=\"#kariyer\">Career and Money</a>"
   },
   {
-   "id": 64,
+   "id": 63,
    "tur": "html",
-   "tr": "<a href=\"#yukselen\">Yükselen Yay</a>"
+   "tr": "<a href=\"#yukselen\">Yükselen Yay</a>",
+   "hazir": "<a href=\"#yukselen\">Sagittarius Rising</a>"
   },
   {
-   "id": 65,
+   "id": 64,
    "tur": "html",
    "tr": "<a href=\"#uyum\">Uyumlu &amp; Zorlu Burçlar</a>",
    "hazir": "<a href=\"#uyum\">Best &amp; Challenging Matches</a>"
   },
   {
-   "id": 66,
+   "id": 65,
    "tur": "html",
-   "tr": "<a href=\"#unluler\">Ünlü Yay Burçları</a>"
+   "tr": "<a href=\"#unluler\">Ünlü Yay Burçları</a>",
+   "hazir": "<a href=\"#unluler\">Famous Sagittarians</a>"
   },
   {
-   "id": 67,
+   "id": 66,
    "tur": "html",
    "tr": "<a href=\"#gunluk\">Günlük &amp; Haftalık Yorum</a>",
    "hazir": "<a href=\"#gunluk\">Weekly &amp; Yearly Horoscope</a>"
   },
   {
-   "id": 68,
+   "id": 67,
    "tur": "html",
    "tr": "<a href=\"#sss\">Sık Sorulan Sorular</a>",
    "hazir": "<a href=\"#sss\">FAQ</a>"
   },
   {
+   "id": 68,
+   "tur": "html",
+   "tr": "Yay Burcu Özellikleri ve Karakteri",
+   "hazir": "Sagittarius Traits and Personality"
+  },
+  {
    "id": 69,
    "tur": "html",
-   "tr": "Yay Burcu Özellikleri ve Karakteri"
+   "tr": "Yay enerjisi coşkulu, özgür ve arayış içindedir. Ufkun ötesini merak eder; seyahat etmeyi, öğrenmeyi ve hayatın büyük anlamını keşfetmeyi sever. Doğuştan bir iyimserliği ve genişleme arzusu vardır.",
+   "hazir": "Sagittarius energy is enthusiastic, free and always searching. It wonders what lies beyond the horizon and loves to travel, to learn and to explore the bigger meaning of life. It has a natural optimism and a hunger to grow."
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Yay enerjisi coşkulu, özgür ve arayış içindedir. Ufkun ötesini merak eder; seyahat etmeyi, öğrenmeyi ve hayatın büyük anlamını keşfetmeyi sever. Doğuştan bir iyimserliği ve genişleme arzusu vardır."
+   "tr": "Yönetici gezegeni Jüpiter, Yay&#x27;a bolluk, şans, bilgelik ve büyüme enerjisi kazandırır. Fikirleri, inançları ve olasılıkları sever; hayatı büyük bir macera olarak görür.",
+   "hazir": "Its ruling planet, Jupiter, gives Sagittarius the energy of abundance, luck, wisdom and growth. It loves ideas, beliefs and possibilities, and it sees life as one big adventure."
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "Yönetici gezegeni Jüpiter, Yay&#x27;a bolluk, şans, bilgelik ve büyüme enerjisi kazandırır. Fikirleri, inançları ve olasılıkları sever; hayatı büyük bir macera olarak görür."
+   "tr": "En büyük gücü iyimserliği ve dürüstlüğüdür; içindekini olduğu gibi söyler, umudu yayar. Zorlandığı nokta ise sabırsızlık ve fazla söz verme — heyecanla başlar ama detaylara ve sınırlara katlanmak onu sıkabilir.",
+   "hazir": "Its greatest strengths are optimism and honesty: it says what it thinks and spreads hope. Where it struggles is impatience and overpromising. Sagittarius starts with excitement, but putting up with details and limits can bore it."
   },
   {
    "id": 72,
-   "tur": "html",
-   "tr": "En büyük gücü iyimserliği ve dürüstlüğüdür; içindekini olduğu gibi söyler, umudu yayar. Zorlandığı nokta ise sabırsızlık ve fazla söz verme — heyecanla başlar ama detaylara ve sınırlara katlanmak onu sıkabilir."
-  },
-  {
-   "id": 73,
    "tur": "html",
    "tr": "Element",
    "hazir": "Element"
   },
   {
-   "id": 74,
+   "id": 73,
    "tur": "html",
    "tr": "Ateş",
    "hazir": "Fire"
   },
   {
-   "id": 75,
+   "id": 74,
    "tur": "html",
    "tr": "Nitelik",
    "hazir": "Modality"
   },
   {
-   "id": 76,
+   "id": 75,
    "tur": "html",
-   "tr": "Değişken"
+   "tr": "Değişken",
+   "hazir": "Mutable"
   },
   {
-   "id": 77,
+   "id": 76,
    "tur": "html",
    "tr": "Yönetici",
    "hazir": "Ruler"
   },
   {
-   "id": 78,
+   "id": 77,
    "tur": "html",
-   "tr": "Jüpiter"
+   "tr": "Jüpiter",
+   "hazir": "Jupiter"
   },
   {
-   "id": 79,
+   "id": 78,
    "tur": "html",
    "tr": "Tarihler",
    "hazir": "Dates"
   },
   {
-   "id": 80,
+   "id": 79,
    "tur": "html",
-   "tr": "22 Kasım – 21 Aralık"
+   "tr": "22 Kasım – 21 Aralık",
+   "hazir": "November 22 – December 21"
   },
   {
-   "id": 81,
+   "id": 80,
    "tur": "html",
    "tr": "Sembol",
    "hazir": "Symbol"
   },
   {
-   "id": 82,
+   "id": 81,
    "tur": "html",
-   "tr": "♐︎ Yay"
+   "tr": "♐︎ Yay",
+   "hazir": "♐︎ The Archer"
   },
   {
-   "id": 83,
+   "id": 82,
    "tur": "html",
    "tr": "İngilizce",
    "hazir": "Latin name"
   },
   {
+   "id": 83,
+   "tur": "html",
+   "tr": "Sagittarius",
+   "hazir": "Sagittarius"
+  },
+  {
    "id": 84,
    "tur": "html",
-   "tr": "Sagittarius"
+   "tr": "Yay Burcu Hangi Ay? Tarihleri ve Mevsimi",
+   "hazir": "Sagittarius Dates: When Is Sagittarius Season?"
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "Yay Burcu Hangi Ay? Tarihleri ve Mevsimi"
+   "tr": "<b>Yay burcu 22 Kasım – 21 Aralık</b> tarihleri arasında doğanları kapsar ve <b>Sonbaharın sonu</b>na denk gelir.",
+   "hazir": "<b>Sagittarius runs from November 22 to December 21</b> and falls at <b>the end of autumn</b>."
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "<b>Yay burcu 22 Kasım – 21 Aralık</b> tarihleri arasında doğanları kapsar ve <b>Sonbaharın sonu</b>na denk gelir."
+   "tr": "Sonbaharın sonu döneminde doğan Yay, ateş elementinin ve değişken niteliğin enerjisini taşır. Bu mevsimsel zemin, burcun temel karakterini besleyen ilk katmandır.",
+   "hazir": "Born as autumn draws to a close, Sagittarius carries the energy of the fire element and the mutable modality. This seasonal backdrop is the first layer that feeds the sign’s core character."
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "Sonbaharın sonu döneminde doğan Yay, ateş elementinin ve değişken niteliğin enerjisini taşır. Bu mevsimsel zemin, burcun temel karakterini besleyen ilk katmandır."
+   "tr": "Yay Burcu Hangi Element?",
+   "hazir": "What Element Is Sagittarius?"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "Yay Burcu Hangi Element?"
+   "tr": "Yay bir <b>ateş burcudur</b>. Ateş elementi atılganlık, cesaret, tutku ve harekete geçme enerjisini temsil eder. Diğer ateş burçları <a href=\"/koc-burcu.html\">Koç</a> ve <a href=\"/aslan-burcu.html\">Aslan</a>'dır — bu üçü birlikte \"ateş üçgenini\" oluşturur.",
+   "hazir": "Sagittarius is a <b>fire sign</b>. The fire element stands for drive, courage, passion and the urge to act. The other fire signs are <a href=\"/koc-burcu.html\">Aries</a> and <a href=\"/aslan-burcu.html\">Leo</a>, and together the three form the “fire triangle.”"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "Yay bir <b>ateş burcudur</b>. Ateş elementi atılganlık, cesaret, tutku ve harekete geçme enerjisini temsil eder. Diğer ateş burçları <a href=\"/koc-burcu.html\">Koç</a> ve <a href=\"/aslan-burcu.html\">Aslan</a>'dır — bu üçü birlikte \"ateş üçgenini\" oluşturur."
+   "tr": "Ateş elementi Yay&#x27;a coşku, ilham ve hareket verir. Hayatı büyük bir keşif olarak yaşar; ilham verir, genişletir ve etrafına umut ve enerji yayar.",
+   "hazir": "Fire gives Sagittarius enthusiasm, inspiration and momentum. It lives life as one great exploration; it inspires, broadens horizons and spreads hope and energy all around."
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "Ateş elementi Yay&#x27;a coşku, ilham ve hareket verir. Hayatı büyük bir keşif olarak yaşar; ilham verir, genişletir ve etrafına umut ve enerji yayar."
+   "tr": "Yay Burcu Hangi Grup? (Nitelik)",
+   "hazir": "What Modality Is Sagittarius? (Mutable)"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "Yay Burcu Hangi Grup? (Nitelik)"
+   "tr": "Yay <b>değişken</b> gruptandır. Değişken burçlar bir mevsimi kapatıp diğerine bağlar; esneklik, uyum ve dönüştürme enerjisi taşır. Diğer değişken burçları <a href=\"/ikizler-burcu.html\">İkizler</a>, <a href=\"/basak-burcu.html\">Başak</a>, <a href=\"/balik-burcu.html\">Balık</a>'dır.",
+   "hazir": "Sagittarius is a <b>mutable</b> sign. Mutable signs close one season and lead into the next; they carry the energy of flexibility, adaptability and change. The other mutable signs are <a href=\"/ikizler-burcu.html\">Gemini</a>, <a href=\"/basak-burcu.html\">Virgo</a> and <a href=\"/balik-burcu.html\">Pisces</a>."
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Yay <b>değişken</b> gruptandır. Değişken burçlar bir mevsimi kapatıp diğerine bağlar; esneklik, uyum ve dönüştürme enerjisi taşır. Diğer değişken burçları <a href=\"/ikizler-burcu.html\">İkizler</a>, <a href=\"/basak-burcu.html\">Başak</a>, <a href=\"/balik-burcu.html\">Balık</a>'dır."
+   "tr": "Yay değişken bir burç olduğu için esnek, uyumlu ve arayış içindedir; fikirleri ve ufukları sürekli genişletir. Bu esneklik onu maceracı kılar; ama aynı akışkanlık, bir yerde durmayı ve bitirmeyi zorlaştırabilir. Aşağıdaki <b>Zodyak Konum Matrisi</b>'nde Yay'ın element ve niteliğe göre nerede durduğunu görebilirsin.",
+   "hazir": "As a mutable sign, Sagittarius is flexible, adaptable and always searching, forever stretching its ideas and horizons. That flexibility makes it adventurous, but the same restlessness can make it hard to settle in one place and finish things. In the <b>Zodiac Position Matrix</b> below, you can see where Sagittarius sits by element and modality."
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "Yay değişken bir burç olduğu için esnek, uyumlu ve arayış içindedir; fikirleri ve ufukları sürekli genişletir. Bu esneklik onu maceracı kılar; ama aynı akışkanlık, bir yerde durmayı ve bitirmeyi zorlaştırabilir. Aşağıdaki <b>Zodyak Konum Matrisi</b>'nde Yay'ın element ve niteliğe göre nerede durduğunu görebilirsin."
+   "tr": "Yay Burcu Sembolü ve Anlamı",
+   "hazir": "Sagittarius Symbol and Meaning"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "Yay Burcu Sembolü ve Anlamı"
+   "tr": "Yay burcunun sembolü, <b>gökyüzüne çevrili bir oku ve yayı</b> temsil eder. Yüksek hedefler, arayış, özgürlük ve ufkun ötesine uzanma arzusunun simgesidir.",
+   "hazir": "The Sagittarius symbol represents <b>an arrow and bow aimed at the sky</b>. It stands for high goals, the search for meaning, freedom and the urge to reach beyond the horizon."
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "Yay burcunun sembolü, <b>gökyüzüne çevrili bir oku ve yayı</b> temsil eder. Yüksek hedefler, arayış, özgürlük ve ufkun ötesine uzanma arzusunun simgesidir."
+   "tr": "Yay Burcu İngilizce (Sagittarius)",
+   "hazir": "What Does Sagittarius Mean? Name and Origin"
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "Yay Burcu İngilizce (Sagittarius)"
+   "tr": "<b>Sagittarius</b><span>— \"yay/okçu\" anlamına gelir · sembolü ♐ · telaffuz: \"Sacitariyus\"</span>",
+   "hazir": "<b>Sagittarius</b><span>— Latin for “archer” · symbol ♐ · pronounced “sa-juh-TAIR-ee-us”</span>"
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "<b>Sagittarius</b><span>— \"yay/okçu\" anlamına gelir · sembolü ♐ · telaffuz: \"Sacitariyus\"</span>"
+   "tr": "Yay burcu İngilizce <b>Sagittarius</b> olarak yazılır. Uluslararası astroloji kaynaklarında burcu bu adla arayabilirsin.",
+   "hazir": "The name <b>Sagittarius</b> comes from Latin and means “archer.” The sign is pictured as a centaur archer from Greek mythology, drawing his bow toward the sky. In Turkish, the sign is called Yay, which means bow."
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "Yay burcu İngilizce <b>Sagittarius</b> olarak yazılır. Uluslararası astroloji kaynaklarında burcu bu adla arayabilirsin."
+   "tr": "Yay Burcu Kişilik Radarı",
+   "hazir": "Sagittarius Personality Radar"
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "Yay Burcu Kişilik Radarı"
+   "tr": "Yay'ın baskın enerjilerini altı eksende görselleştirdik. Bu değerler kesin bir ölçüm değil; burcun arketip eğilimlerini gösteren sembolik bir haritadır.",
+   "hazir": "We’ve mapped the dominant energies of Sagittarius across six axes. These values aren’t a precise measurement; they’re a symbolic map of the sign’s archetypal tendencies."
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "Yay'ın baskın enerjilerini altı eksende görselleştirdik. Bu değerler kesin bir ölçüm değil; burcun arketip eğilimlerini gösteren sembolik bir haritadır."
+   "tr": "Zodyak Konum Matrisi — Yay Nerede?",
+   "hazir": "Zodiac Position Matrix — Where Does Sagittarius Sit?"
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "Zodyak Konum Matrisi — Yay Nerede?"
+   "tr": "Her burç bir element ve bir niteliğin kesişiminde tek bir kareye oturur. Aşağıdaki matriste herhangi bir kareye dokunarak o burcun sayfasına gidebilirsin.",
+   "hazir": "Every sign occupies a single square where one element meets one modality. Tap any square in the matrix below to go to that sign’s page."
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "Her burç bir element ve bir niteliğin kesişiminde tek bir kareye oturur. Aşağıdaki matriste herhangi bir kareye dokunarak o burcun sayfasına gidebilirsin."
+   "tr": "Yay Burcu Kadını",
+   "hazir": "The Sagittarius Woman"
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Yay Burcu Kadını"
+   "tr": "Yay burcu kadını özgür ruhlu, canlı ve iyimserdir. Maceraya, öğrenmeye ve yeni ufuklara açtır; enerjisi bulaşıcıdır, gülüşü ve dürüstlüğüyle çevresini aydınlatır.",
+   "hazir": "The Sagittarius woman is free-spirited, lively and optimistic. She is open to adventure, learning and new horizons. Her energy is contagious, and her laugh and honesty light up everyone around her."
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "Yay burcu kadını özgür ruhlu, canlı ve iyimserdir. Maceraya, öğrenmeye ve yeni ufuklara açtır; enerjisi bulaşıcıdır, gülüşü ve dürüstlüğüyle çevresini aydınlatır."
+   "tr": "İlişkilerde özgürlüğüne ve büyümesine değer verir; kafeslenmekten hoşlanmaz. Ona alan tanıyan, birlikte macera yaşayabileceği ve zihnini besleyen bir partnerle en mutlu ve en canlı halindedir.",
+   "hazir": "In relationships she values her freedom and her growth, and she doesn’t like feeling caged. She is happiest and most alive with a partner who gives her space, shares adventures with her and feeds her mind."
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "İlişkilerde özgürlüğüne ve büyümesine değer verir; kafeslenmekten hoşlanmaz. Ona alan tanıyan, birlikte macera yaşayabileceği ve zihnini besleyen bir partnerle en mutlu ve en canlı halindedir."
+   "tr": "Yay Burcu Erkeği",
+   "hazir": "The Sagittarius Man"
   },
   {
    "id": 106,
    "tur": "html",
-   "tr": "Yay Burcu Erkeği"
+   "tr": "Yay burcu erkeği maceracı, açık sözlü ve iyimserdir. Özgürlüğü, keşfi ve anlam arayışını sever; her yerde bir öğrenme ve genişleme fırsatı görür. Enerjik ve neşelidir.",
+   "hazir": "The Sagittarius man is adventurous, outspoken and optimistic. He loves freedom, discovery and the search for meaning, and he sees a chance to learn and grow everywhere. He is energetic and cheerful."
   },
   {
    "id": 107,
    "tur": "html",
-   "tr": "Yay burcu erkeği maceracı, açık sözlü ve iyimserdir. Özgürlüğü, keşfi ve anlam arayışını sever; her yerde bir öğrenme ve genişleme fırsatı görür. Enerjik ve neşelidir."
+   "tr": "Aşkta özgürlük ve heyecan ister; kısıtlanmaktan kaçar ama gerçek bir bağ kurduğunda sadık ve coşkuludur. Onunla büyüyebilen, maceraya ortak olan bir partnerle en parlak halindedir.",
+   "hazir": "In love he wants freedom and excitement. He runs from restrictions, but once he forms a real bond he is loyal and enthusiastic. He shines brightest with a partner who can grow with him and join him on the adventure."
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "Aşkta özgürlük ve heyecan ister; kısıtlanmaktan kaçar ama gerçek bir bağ kurduğunda sadık ve coşkuludur. Onunla büyüyebilen, maceraya ortak olan bir partnerle en parlak halindedir."
+   "tr": "Aşk ve İlişkilerde Yay",
+   "hazir": "Sagittarius in Love and Relationships"
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Aşk ve İlişkilerde Yay"
+   "tr": "Aşkta Yay coşkulu, özgür ve dürüsttür. İlişkiye macera, kahkaha ve büyüme katar; birlikte keşfetmeyi ve zihinsel olarak beslenmeyi sever. Özgürlüğe saygı onun için esastır.",
+   "hazir": "In love, Sagittarius is enthusiastic, free and honest. It brings adventure, laughter and growth to a relationship, and it loves exploring together and being fed intellectually. Respect for its freedom is non-negotiable."
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "Aşkta Yay coşkulu, özgür ve dürüsttür. İlişkiye macera, kahkaha ve büyüme katar; birlikte keşfetmeyi ve zihinsel olarak beslenmeyi sever. Özgürlüğe saygı onun için esastır."
+   "tr": "Sabırsızlığı ve bağlanmadan çekinmesi zaman zaman belirsizlik yaratabilir. Ona alan tanıyan, birlikte büyüyen bir partnerle en sadık, en neşeli ve en cömert halindedir.",
+   "hazir": "Its impatience and wariness of commitment can sometimes create uncertainty. With a partner who gives it space and grows alongside it, Sagittarius is at its most loyal, joyful and generous."
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "Sabırsızlığı ve bağlanmadan çekinmesi zaman zaman belirsizlik yaratabilir. Ona alan tanıyan, birlikte büyüyen bir partnerle en sadık, en neşeli ve en cömert halindedir."
+   "tr": "Kariyer ve Para Hayatında Yay",
+   "hazir": "Sagittarius Career and Money"
   },
   {
    "id": 112,
    "tur": "html",
-   "tr": "Kariyer ve Para Hayatında Yay"
+   "tr": "Yay; özgürlük, öğrenme ve genişleme gerektiren alanlarda parlar. Seyahat, akademi, yayıncılık, hukuk, spor, girişimcilik ve uluslararası işler doğal alanlarıdır. Vizyonu ve iyimserliği yol açar.",
+   "hazir": "Sagittarius shines in fields that call for freedom, learning and growth. Travel, academia, publishing, law, sports, entrepreneurship and international work are its natural territory. Its vision and optimism open doors."
   },
   {
    "id": 113,
    "tur": "html",
-   "tr": "Yay; özgürlük, öğrenme ve genişleme gerektiren alanlarda parlar. Seyahat, akademi, yayıncılık, hukuk, spor, girişimcilik ve uluslararası işler doğal alanlarıdır. Vizyonu ve iyimserliği yol açar."
+   "tr": "Dar, rutin ve fazla kuralcı ortamlarda sıkılabilir. En iyi, özgürce hareket edebildiği, öğrenip genişleyebildiği ve anlam bulabildiği işlerde performans gösterir.",
+   "hazir": "It can get bored in narrow, routine or overly rule-bound settings. Sagittarius performs best in jobs where it can move freely, keep learning and growing, and find meaning."
   },
   {
    "id": 114,
-   "tur": "html",
-   "tr": "Dar, rutin ve fazla kuralcı ortamlarda sıkılabilir. En iyi, özgürce hareket edebildiği, öğrenip genişleyebildiği ve anlam bulabildiği işlerde performans gösterir."
-  },
-  {
-   "id": 115,
    "tur": "html",
    "tr": "Işık Yanı",
    "hazir": "Light Side"
   },
   {
-   "id": 116,
+   "id": 115,
    "tur": "html",
-   "tr": "İyimserlik, özgürlük, dürüstlük, macera ruhu, bilgelik arayışı, cömertlik, coşku"
+   "tr": "İyimserlik, özgürlük, dürüstlük, macera ruhu, bilgelik arayışı, cömertlik, coşku",
+   "hazir": "Optimism, freedom, honesty, adventurous spirit, a thirst for wisdom, generosity, enthusiasm"
   },
   {
-   "id": 117,
+   "id": 116,
    "tur": "html",
    "tr": "Gölge Yanı",
    "hazir": "Shadow Side"
   },
   {
+   "id": 117,
+   "tur": "html",
+   "tr": "Sabırsızlık, fazla söz verme, patavatsızlık, dağınıklık, bağlanmaktan kaçınma",
+   "hazir": "Impatience, overpromising, tactlessness, scatteredness, fear of commitment"
+  },
+  {
    "id": 118,
    "tur": "html",
-   "tr": "Sabırsızlık, fazla söz verme, patavatsızlık, dağınıklık, bağlanmaktan kaçınma"
+   "tr": "Yükselen Yay",
+   "hazir": "Sagittarius Rising"
   },
   {
    "id": 119,
    "tur": "html",
-   "tr": "Yükselen Yay"
+   "tr": "Yükselen Yay olan kişiler canlı, açık ve iyimser bir ilk izlenim bırakır. Enerjik ve dürüst tavırlarıyla hemen sevilirler; özgür ruhları hissedilir.",
+   "hazir": "People with Sagittarius rising make a lively, open and optimistic first impression. Their energetic, honest manner makes them easy to like, and you can feel their free spirit."
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "Yükselen Yay olan kişiler canlı, açık ve iyimser bir ilk izlenim bırakır. Enerjik ve dürüst tavırlarıyla hemen sevilirler; özgür ruhları hissedilir."
+   "tr": "Genellikle neşeli, maceracı ve samimi görünürler. Hayata merakla, umutla ve geniş bir bakışla yaklaşırlar.",
+   "hazir": "They usually come across as cheerful, adventurous and genuine, and they meet life with curiosity, hope and a wide view."
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "Genellikle neşeli, maceracı ve samimi görünürler. Hayata merakla, umutla ve geniş bir bakışla yaklaşırlar."
+   "tr": "Not: Yükselen burç yalnızca doğum tarihinden hesaplanamaz; doğduğun saat ve yer de gerekir. Yükselenin hakkında daha fazlası için <a href=\"/yukselen-burc-nedir.html\">Yükselen Burç Nedir?</a> yazımıza göz atabilir, ücretsiz <a href=\"/dogum-haritasi-hesaplama.html\">doğum haritanı</a> çıkarabilirsin.",
+   "hazir": "Note: Your rising sign can’t be calculated from your birth date alone; you also need your time and place of birth. To learn more, read our <a href=\"/yukselen-burc-nedir.html\">What Is a Rising Sign?</a> guide, or calculate your free <a href=\"/dogum-haritasi-hesaplama.html\">birth chart</a>."
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "Not: Yükselen burç yalnızca doğum tarihinden hesaplanamaz; doğduğun saat ve yer de gerekir. Yükselenin hakkında daha fazlası için <a href=\"/yukselen-burc-nedir.html\">Yükselen Burç Nedir?</a> yazımıza göz atabilir, ücretsiz <a href=\"/dogum-haritasi-hesaplama.html\">doğum haritanı</a> çıkarabilirsin."
+   "tr": "Yay ile Uyumlu ve Zorlu Burçlar",
+   "hazir": "Sagittarius Compatibility: Best and Most Challenging Matches"
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "Yay ile Uyumlu ve Zorlu Burçlar"
+   "tr": "Astrolojide uyum, yalnızca güneş burcuna bakılarak kesin belirlenmez; iki kişinin tüm doğum haritası önemlidir. Yine de güneş burçları sembolik bir çerçeve sunar. Aşağıdaki <b>Uyum Gezgini</b> ile herhangi bir burca dokunup Yay ile uyumunu keşfedebilirsin.",
+   "hazir": "In astrology, compatibility can’t be settled by looking at Sun signs alone; both people’s full birth charts matter. Still, Sun signs offer a symbolic frame. With the <b>Compatibility Explorer</b> below, tap any sign to see how it matches with Sagittarius."
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "Astrolojide uyum, yalnızca güneş burcuna bakılarak kesin belirlenmez; iki kişinin tüm doğum haritası önemlidir. Yine de güneş burçları sembolik bir çerçeve sunar. Aşağıdaki <b>Uyum Gezgini</b> ile herhangi bir burca dokunup Yay ile uyumunu keşfedebilirsin."
+   "tr": "Yay ile Doğal Akan Burçlar",
+   "hazir": "Natural Matches for Sagittarius"
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "Yay ile Doğal Akan Burçlar"
+   "tr": "<span class=\"g\">♈︎</span><a href=\"/koc-burcu.html\">Koç</a>",
+   "hazir": "<span class=\"g\">♈︎</span><a href=\"/koc-burcu.html\">Aries</a>"
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "<span class=\"g\">♈︎</span><a href=\"/koc-burcu.html\">Koç</a>"
+   "tr": "İkisi de ateş burcu — Yay ve Koç aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır.",
+   "hazir": "Both are fire signs, so Sagittarius and Aries speak the same language. This pairing leans toward an easy flow, a shared rhythm and a warm, relaxed harmony."
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "İkisi de ateş burcu — Yay ve Koç aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır."
+   "tr": "<span class=\"g\">♌︎</span><a href=\"/aslan-burcu.html\">Aslan</a>",
+   "hazir": "<span class=\"g\">♌︎</span><a href=\"/aslan-burcu.html\">Leo</a>"
   },
   {
    "id": 128,
    "tur": "html",
-   "tr": "<span class=\"g\">♌︎</span><a href=\"/aslan-burcu.html\">Aslan</a>"
+   "tr": "İkisi de ateş burcu — Yay ve Aslan aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır.",
+   "hazir": "Both are fire signs, so Sagittarius and Leo speak the same language. This pairing leans toward an easy flow, a shared rhythm and a warm, relaxed harmony."
   },
   {
    "id": 129,
    "tur": "html",
-   "tr": "İkisi de ateş burcu — Yay ve Aslan aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır."
+   "tr": "<span class=\"g\">♒︎</span><a href=\"/kova-burcu.html\">Kova</a>",
+   "hazir": "<span class=\"g\">♒︎</span><a href=\"/kova-burcu.html\">Aquarius</a>"
   },
   {
    "id": 130,
    "tur": "html",
-   "tr": "<span class=\"g\">♒︎</span><a href=\"/kova-burcu.html\">Kova</a>"
+   "tr": "Ateş ve Hava birbirini körükler; Yay ile Kova arasında kolay iletişim ve destekleyici, canlı bir çekim doğar.",
+   "hazir": "Fire and air fan each other: Sagittarius and Aquarius communicate easily and share a lively, supportive attraction."
   },
   {
    "id": 131,
    "tur": "html",
-   "tr": "Ateş ve Hava birbirini körükler; Yay ile Kova arasında kolay iletişim ve destekleyici, canlı bir çekim doğar."
+   "tr": "<span class=\"g\">♎︎</span><a href=\"/terazi-burcu.html\">Terazi</a>",
+   "hazir": "<span class=\"g\">♎︎</span><a href=\"/terazi-burcu.html\">Libra</a>"
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "<span class=\"g\">♎︎</span><a href=\"/terazi-burcu.html\">Terazi</a>"
+   "tr": "Ateş ve Hava birbirini körükler; Yay ile Terazi arasında kolay iletişim ve destekleyici, canlı bir çekim doğar.",
+   "hazir": "Fire and air fan each other: Sagittarius and Libra communicate easily and share a lively, supportive attraction."
   },
   {
    "id": 133,
    "tur": "html",
-   "tr": "Ateş ve Hava birbirini körükler; Yay ile Terazi arasında kolay iletişim ve destekleyici, canlı bir çekim doğar."
+   "tr": "<span class=\"g\">♊︎</span><a href=\"/ikizler-burcu.html\">İkizler</a>",
+   "hazir": "<span class=\"g\">♊︎</span><a href=\"/ikizler-burcu.html\">Gemini</a>"
   },
   {
    "id": 134,
    "tur": "html",
-   "tr": "<span class=\"g\">♊︎</span><a href=\"/ikizler-burcu.html\">İkizler</a>"
+   "tr": "Zodyağın karşıt uçları: Yay ile İkizler birbirini hem güçlü biçimde çeker hem dengeler; farklarını kabul ederlerse birbirini tamamlar.",
+   "hazir": "Opposite ends of the zodiac: Sagittarius and Gemini pull each other strongly and balance each other too. If they accept their differences, they complete each other."
   },
   {
    "id": 135,
    "tur": "html",
-   "tr": "Zodyağın karşıt uçları: Yay ile İkizler birbirini hem güçlü biçimde çeker hem dengeler; farklarını kabul ederlerse birbirini tamamlar."
+   "tr": "Yay'ın Sabır İsteyeceği Burçlar",
+   "hazir": "Signs That Test Sagittarius’ Patience"
   },
   {
    "id": 136,
-   "tur": "html",
-   "tr": "Yay'ın Sabır İsteyeceği Burçlar"
-  },
-  {
-   "id": 137,
    "tur": "html",
    "tr": "Zorlu eşleşmeler çoğu zaman en çok büyüme getiren ilişkilerdir; emek ve anlayışla, gerilim bir öğretmene dönüşebilir.",
    "hazir": "Challenging matches are often the relationships that bring the most growth. With effort and understanding, tension can become a teacher."
   },
   {
+   "id": 137,
+   "tur": "html",
+   "tr": "<span class=\"g\">♓︎</span><a href=\"/balik-burcu.html\">Balık</a>",
+   "hazir": "<span class=\"g\">♓︎</span><a href=\"/balik-burcu.html\">Pisces</a>"
+  },
+  {
    "id": 138,
    "tur": "html",
-   "tr": "<span class=\"g\">♓︎</span><a href=\"/balik-burcu.html\">Balık</a>"
+   "tr": "Yay ve Balık farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir.",
+   "hazir": "Sagittarius and Pisces move to different rhythms. It’s a bond full of sparks that can help both grow, and it gets stronger with patience and mutual understanding."
   },
   {
    "id": 139,
    "tur": "html",
-   "tr": "Yay ve Balık farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir."
+   "tr": "<span class=\"g\">♍︎</span><a href=\"/basak-burcu.html\">Başak</a>",
+   "hazir": "<span class=\"g\">♍︎</span><a href=\"/basak-burcu.html\">Virgo</a>"
   },
   {
    "id": 140,
    "tur": "html",
-   "tr": "<span class=\"g\">♍︎</span><a href=\"/basak-burcu.html\">Başak</a>"
+   "tr": "Yay ve Başak farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir.",
+   "hazir": "Sagittarius and Virgo move to different rhythms. It’s a bond full of sparks that can help both grow, and it gets stronger with patience and mutual understanding."
   },
   {
    "id": 141,
    "tur": "html",
-   "tr": "Yay ve Başak farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir."
+   "tr": "<span class=\"g\">♉︎</span><a href=\"/boga-burcu.html\">Boğa</a>",
+   "hazir": "<span class=\"g\">♉︎</span><a href=\"/boga-burcu.html\">Taurus</a>"
   },
   {
    "id": 142,
    "tur": "html",
-   "tr": "<span class=\"g\">♉︎</span><a href=\"/boga-burcu.html\">Boğa</a>"
+   "tr": "Yay ile Boğa farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler.",
+   "hazir": "Sagittarius and Taurus speak different languages. Getting in sync takes some adjusting, but they can teach each other a lot."
   },
   {
    "id": 143,
    "tur": "html",
-   "tr": "Yay ile Boğa farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler."
+   "tr": "<span class=\"g\">♋︎</span><a href=\"/yengec-burcu.html\">Yengeç</a>",
+   "hazir": "<span class=\"g\">♋︎</span><a href=\"/yengec-burcu.html\">Cancer</a>"
   },
   {
    "id": 144,
    "tur": "html",
-   "tr": "<span class=\"g\">♋︎</span><a href=\"/yengec-burcu.html\">Yengeç</a>"
+   "tr": "Yay ile Yengeç farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler.",
+   "hazir": "Sagittarius and Cancer speak different languages. Getting in sync takes some adjusting, but they can teach each other a lot."
   },
   {
    "id": 145,
    "tur": "html",
-   "tr": "Yay ile Yengeç farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler."
+   "tr": "<span class=\"g\">♑︎</span><a href=\"/oglak-burcu.html\">Oğlak</a>",
+   "hazir": "<span class=\"g\">♑︎</span><a href=\"/oglak-burcu.html\">Capricorn</a>"
   },
   {
    "id": 146,
    "tur": "html",
-   "tr": "<span class=\"g\">♑︎</span><a href=\"/oglak-burcu.html\">Oğlak</a>"
+   "tr": "Komşu burçlar Yay ve Oğlak: tanıdık ama farklı enerjiler; küçük ayarlarla yumuşayan, öğretici bir bağ.",
+   "hazir": "Sagittarius and Capricorn are neighboring signs: familiar yet different energies. It’s a bond that softens with small adjustments and teaches both a lot."
   },
   {
    "id": 147,
-   "tur": "html",
-   "tr": "Komşu burçlar Yay ve Oğlak: tanıdık ama farklı enerjiler; küçük ayarlarla yumuşayan, öğretici bir bağ."
-  },
-  {
-   "id": 148,
    "tur": "html",
    "tr": "İkinizin uyumunu merak mı ediyorsun?",
    "hazir": "Curious how compatible you two are?"
   },
   {
-   "id": 149,
+   "id": 148,
    "tur": "html",
    "tr": "İki isim ve iki doğum tarihiyle sembolik uyum yorumunu hemen keşfet — ya da tüm haritayı kapsayan detaylı sinastri raporunu al.",
    "hazir": "Get a symbolic compatibility reading right away with two names and two birth dates, or order a detailed synastry report that covers both full charts."
   },
   {
-   "id": 150,
+   "id": 149,
    "tur": "html",
    "tr": "Ücretsiz Uyum Testi'ni dene →",
    "hazir": "Try the free Compatibility Test →"
   },
   {
-   "id": 151,
+   "id": 150,
    "tur": "html",
    "tr": "Detaylı Sinastri (İlişki) Raporu →",
    "hazir": "Detailed Synastry Report →"
   },
   {
+   "id": 151,
+   "tur": "html",
+   "tr": "Ünlü Yay Burçları",
+   "hazir": "Famous Sagittarians"
+  },
+  {
    "id": 152,
    "tur": "html",
-   "tr": "Ünlü Yay Burçları"
+   "tr": "Yay burcunun karakterini taşıyan tanınmış isimlerden bazıları:",
+   "hazir": "Some well-known people who carry the Sagittarius character:"
   },
   {
    "id": 153,
    "tur": "html",
-   "tr": "Yay burcunun karakterini taşıyan tanınmış isimlerden bazıları:"
+   "tr": "<span><b>Zeki Müren</b> · 6 Aralık</span><span><b>Hande Erçel</b> · 24 Kasım</span><span><b>Sertab Erener</b> · 4 Aralık</span><span><b>Taylor Swift</b> · 13 Aralık</span><span><b>Brad Pitt</b> · 18 Aralık</span><span><b>Walt Disney</b> · 5 Aralık</span>",
+   "hazir": "<span><b>Frank Sinatra</b> · December 12</span><span><b>Britney Spears</b> · December 2</span><span><b>Jimi Hendrix</b> · November 27</span><span><b>Taylor Swift</b> · December 13</span><span><b>Brad Pitt</b> · December 18</span><span><b>Walt Disney</b> · December 5</span>"
   },
   {
    "id": 154,
    "tur": "html",
-   "tr": "<span><b>Zeki Müren</b> · 6 Aralık</span><span><b>Hande Erçel</b> · 24 Kasım</span><span><b>Sertab Erener</b> · 4 Aralık</span><span><b>Taylor Swift</b> · 13 Aralık</span><span><b>Brad Pitt</b> · 18 Aralık</span><span><b>Walt Disney</b> · 5 Aralık</span>"
+   "tr": "Yay Burcu Günlük ve Haftalık Yorum",
+   "hazir": "Sagittarius Weekly and Yearly Horoscope"
   },
   {
    "id": 155,
    "tur": "html",
-   "tr": "Yay Burcu Günlük ve Haftalık Yorum"
+   "tr": "Yay'ın genel karakteri kalıcıdır; ama gökyüzü her gün değişir. Bu haftanın ve önümüzdeki yılın enerjisini gerçek gökyüzüne dayalı okumak istersen:",
+   "hazir": "The core Sagittarius character stays the same, but the sky changes every day. If you want a reading of this week’s energy and the year ahead, based on the real sky:"
   },
   {
    "id": 156,
    "tur": "html",
-   "tr": "Yay'ın genel karakteri kalıcıdır; ama gökyüzü her gün değişir. Bu haftanın ve önümüzdeki yılın enerjisini gerçek gökyüzüne dayalı okumak istersen:"
+   "tr": "<a href=\"/haftalik-burc-yorumlari/yay.html\"><b>Yay Haftalık Yorum →</b><small>Yay için bu haftanın enerjisi</small></a><a href=\"/2027-burc-yorumlari.html\"><b>2027 Burç Yorumları →</b><small>12 burç için yıl boyu rehber</small></a>",
+   "hazir": "<a href=\"/haftalik-burc-yorumlari/yay.html\"><b>Sagittarius Weekly Horoscope →</b><small>This week’s energy for Sagittarius</small></a><a href=\"/2027-burc-yorumlari.html\"><b>2027 Horoscopes →</b><small>A year-long guide for all 12 signs</small></a>"
   },
   {
    "id": 157,
    "tur": "html",
-   "tr": "<a href=\"/haftalik-burc-yorumlari/yay.html\"><b>Yay Haftalık Yorum →</b><small>Yay için bu haftanın enerjisi</small></a><a href=\"/2027-burc-yorumlari.html\"><b>2027 Burç Yorumları →</b><small>12 burç için yıl boyu rehber</small></a>"
+   "tr": "Yay Burcu Hakkında Sık Sorulan Sorular",
+   "hazir": "Frequently Asked Questions About Sagittarius"
   },
   {
    "id": 158,
    "tur": "html",
-   "tr": "Yay Burcu Hakkında Sık Sorulan Sorular"
+   "tr": "Yay burcu hangi tarihler arasıdır?",
+   "hazir": "What are the Sagittarius dates?"
   },
   {
    "id": 159,
    "tur": "html",
-   "tr": "Yay burcu hangi tarihler arasıdır?"
+   "tr": "Yay burcu 22 Kasım – 21 Aralık tarihleri arasında doğanları kapsar. Sonbaharın sonu&#x27;na denk gelir; ateş elementine ve değişken niteliğe bağlıdır, yöneticisi Jüpiter.",
+   "hazir": "Sagittarius covers people born between November 22 and December 21. It falls at the end of autumn, belongs to the fire element and the mutable modality, and is ruled by Jupiter."
   },
   {
    "id": 160,
    "tur": "html",
-   "tr": "Yay burcu 22 Kasım – 21 Aralık tarihleri arasında doğanları kapsar. Sonbaharın sonu&#x27;na denk gelir; ateş elementine ve değişken niteliğe bağlıdır, yöneticisi Jüpiter."
+   "tr": "Yay burcu hangi element?",
+   "hazir": "What element is Sagittarius?"
   },
   {
    "id": 161,
    "tur": "html",
-   "tr": "Yay burcu hangi element?"
+   "tr": "Yay bir ateş burcudur. Ateş elementi atılganlık, cesaret, tutku ve harekete geçme enerjisini temsil eder. Diğer ateş burçları Koç ve Aslan&#x27;dır.",
+   "hazir": "Sagittarius is a fire sign. Fire stands for drive, courage, passion and the urge to act. The other fire signs are Aries and Leo."
   },
   {
    "id": 162,
    "tur": "html",
-   "tr": "Yay bir ateş burcudur. Ateş elementi atılganlık, cesaret, tutku ve harekete geçme enerjisini temsil eder. Diğer ateş burçları Koç ve Aslan&#x27;dır."
+   "tr": "Yay burcu hangi grup? (nitelik)",
+   "hazir": "Is Sagittarius cardinal, fixed or mutable?"
   },
   {
    "id": 163,
    "tur": "html",
-   "tr": "Yay burcu hangi grup? (nitelik)"
+   "tr": "Yay değişken (kardinal/sabit/değişken) gruptandır. Değişken burçlar bir mevsimi kapatıp diğerine bağlar; esneklik, uyum ve dönüştürme enerjisi taşır.",
+   "hazir": "Sagittarius is a mutable sign. Mutable signs close one season and lead into the next; they carry the energy of flexibility, adaptability and change."
   },
   {
    "id": 164,
    "tur": "html",
-   "tr": "Yay değişken (kardinal/sabit/değişken) gruptandır. Değişken burçlar bir mevsimi kapatıp diğerine bağlar; esneklik, uyum ve dönüştürme enerjisi taşır."
+   "tr": "Yay burcu İngilizce nasıl yazılır?",
+   "hazir": "What does Sagittarius mean?"
   },
   {
    "id": 165,
    "tur": "html",
-   "tr": "Yay burcu İngilizce nasıl yazılır?"
+   "tr": "Yay burcu İngilizce &quot;Sagittarius&quot; olarak yazılır; sembolü ♐&#x27;dir.",
+   "hazir": "Sagittarius is Latin for “archer,” and its symbol is ♐. In Turkish the sign is called Yay, which means bow."
   },
   {
    "id": 166,
    "tur": "html",
-   "tr": "Yay burcu İngilizce &quot;Sagittarius&quot; olarak yazılır; sembolü ♐&#x27;dir."
+   "tr": "Yay burcu hangi burçla anlaşır?",
+   "hazir": "Who is Sagittarius most compatible with?"
   },
   {
    "id": 167,
    "tur": "html",
-   "tr": "Yay burcu hangi burçla anlaşır?"
+   "tr": "Yay; özellikle Koç, Aslan, Kova, Terazi ile doğal bir uyum eğilimi taşır. Yine de gerçek uyum yalnızca güneş burcuna değil, iki kişinin tüm doğum haritasına bağlıdır.",
+   "hazir": "Sagittarius tends to get along naturally with Aries, Leo, Aquarius and Libra. Still, real compatibility depends on both people’s full birth charts, not just their Sun signs."
   },
   {
    "id": 168,
    "tur": "html",
-   "tr": "Yay; özellikle Koç, Aslan, Kova, Terazi ile doğal bir uyum eğilimi taşır. Yine de gerçek uyum yalnızca güneş burcuna değil, iki kişinin tüm doğum haritasına bağlıdır."
+   "tr": "Yay burcu kadını nasıldır?",
+   "hazir": "What is a Sagittarius woman like?"
   },
   {
    "id": 169,
    "tur": "html",
-   "tr": "Yay burcu kadını nasıldır?"
+   "tr": "Yay burcu kadını özgür ruhlu, canlı ve iyimserdir.",
+   "hazir": "The Sagittarius woman is free-spirited, lively and optimistic."
   },
   {
    "id": 170,
    "tur": "html",
-   "tr": "Yay burcu kadını özgür ruhlu, canlı ve iyimserdir."
+   "tr": "Yay burcu erkeği nasıldır?",
+   "hazir": "What is a Sagittarius man like?"
   },
   {
    "id": 171,
    "tur": "html",
-   "tr": "Yay burcu erkeği nasıldır?"
+   "tr": "Yay burcu erkeği maceracı, açık sözlü ve iyimserdir.",
+   "hazir": "The Sagittarius man is adventurous, outspoken and optimistic."
   },
   {
    "id": 172,
    "tur": "html",
-   "tr": "Yay burcu erkeği maceracı, açık sözlü ve iyimserdir."
+   "tr": "Yay burcu hangi burçlarla zorlanır?",
+   "hazir": "Which signs are least compatible with Sagittarius?"
   },
   {
    "id": 173,
    "tur": "html",
-   "tr": "Yay burcu hangi burçlarla zorlanır?"
+   "tr": "Yay; Balık ve Başak ve benzeri farklı ritimli burçlarla daha çok sabır ve anlayış gerektiren bir dinamik yaşayabilir. Ancak astrolojide uyumsuzluk bir kader değil, farklı ritimlerin karşılaşmasıdır.",
+   "hazir": "With Pisces, Virgo and other signs that move to a different rhythm, Sagittarius may face a dynamic that calls for more patience and understanding. In astrology, though, incompatibility isn’t fate; it’s two different rhythms meeting."
   },
   {
    "id": 174,
-   "tur": "html",
-   "tr": "Yay; Balık ve Başak ve benzeri farklı ritimli burçlarla daha çok sabır ve anlayış gerektiren bir dinamik yaşayabilir. Ancak astrolojide uyumsuzluk bir kader değil, farklı ritimlerin karşılaşmasıdır."
-  },
-  {
-   "id": 175,
    "tur": "html",
    "tr": "Peki ya senin haritan?",
    "hazir": "What about your own chart?"
   },
   {
-   "id": 176,
+   "id": 175,
    "tur": "html",
    "tr": "Güneş burcun buzdağının yalnızca görünen ucu. Ay'ın, yükselenin ve tüm gezegenlerin senin için ne söylüyor?",
    "hazir": "Your Sun sign is only the tip of the iceberg. What do your Moon, your rising sign and all your planets say about you?"
   },
   {
-   "id": 177,
+   "id": 176,
    "tur": "html",
    "tr": "Kişiye özel doğum haritası raporunu al →",
    "hazir": "Get your personal birth chart report →"
   },
   {
-   "id": 178,
+   "id": 177,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 179,
+   "id": 178,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 180,
+   "id": 179,
    "tur": "html",
    "tr": "Kendi haritanın tamamını okumak ister misin?",
    "hazir": "Want a reading of your whole chart?"
   },
   {
-   "id": 181,
+   "id": 180,
    "tur": "html",
    "tr": "<b>Doğum Haritası Analizi (Haritanı Tanı)</b><span>Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.</span><em>20+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Birth Chart Report</b><span>Sun, Moon and rising sign, a reading of each of the 12 houses, love, career, money, life purpose and dated forecasts for the next 12 months.</span><em>20+ page PDF · {{PRICE:natal}}</em>"
   },
   {
-   "id": 182,
+   "id": 181,
    "tur": "html",
    "tr": "<b>Aşk Haritası</b><span>Aşk dilin, partner profilin, tanışma ortamları ve önümüzdeki 24 ayın aşk dönemleri.</span><em>11+ sayfa PDF · ₺350</em>",
    "hazir": "<b>Love Chart</b><span>Your love language, your partner profile, where you’re likely to meet, and your love periods over the next 24 months.</span><em>11+ page PDF · {{PRICE:ask}}</em>"
   },
   {
-   "id": 183,
+   "id": 182,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 184,
+   "id": 183,
    "tur": "html",
    "tr": "Astroloji binlerce yıllık sembolik bir gelenektir; kesin bir kader iddiası değil, öz-farkındalık aracıdır.",
    "hazir": "Astrology is a symbolic tradition thousands of years old. It doesn’t claim to predict a fixed fate; it’s a tool for self-awareness."
   },
   {
-   "id": 185,
+   "id": 184,
    "tur": "html",
    "tr": "Tüm Burçlar",
    "hazir": "All Zodiac Signs"
   },
   {
-   "id": 186,
+   "id": 185,
    "tur": "html",
-   "tr": "<a href=\"/koc-burcu.html\"><span class=\"g\">♈︎</span>Koç</a><a href=\"/boga-burcu.html\"><span class=\"g\">♉︎</span>Boğa</a><a href=\"/ikizler-burcu.html\"><span class=\"g\">♊︎</span>İkizler</a><a href=\"/yengec-burcu.html\"><span class=\"g\">♋︎</span>Yengeç</a><a href=\"/aslan-burcu.html\"><span class=\"g\">♌︎</span>Aslan</a><a href=\"/basak-burcu.html\"><span class=\"g\">♍︎</span>Başak</a><a href=\"/terazi-burcu.html\"><span class=\"g\">♎︎</span>Terazi</a><a href=\"/akrep-burcu.html\"><span class=\"g\">♏︎</span>Akrep</a><a href=\"/yay-burcu.html\" class=\"aktif\"><span class=\"g\">♐︎</span>Yay</a><a href=\"/oglak-burcu.html\"><span class=\"g\">♑︎</span>Oğlak</a><a href=\"/kova-burcu.html\"><span class=\"g\">♒︎</span>Kova</a><a href=\"/balik-burcu.html\"><span class=\"g\">♓︎</span>Balık</a>"
+   "tr": "<a href=\"/koc-burcu.html\"><span class=\"g\">♈︎</span>Koç</a><a href=\"/boga-burcu.html\"><span class=\"g\">♉︎</span>Boğa</a><a href=\"/ikizler-burcu.html\"><span class=\"g\">♊︎</span>İkizler</a><a href=\"/yengec-burcu.html\"><span class=\"g\">♋︎</span>Yengeç</a><a href=\"/aslan-burcu.html\"><span class=\"g\">♌︎</span>Aslan</a><a href=\"/basak-burcu.html\"><span class=\"g\">♍︎</span>Başak</a><a href=\"/terazi-burcu.html\"><span class=\"g\">♎︎</span>Terazi</a><a href=\"/akrep-burcu.html\"><span class=\"g\">♏︎</span>Akrep</a><a href=\"/yay-burcu.html\" class=\"aktif\"><span class=\"g\">♐︎</span>Yay</a><a href=\"/oglak-burcu.html\"><span class=\"g\">♑︎</span>Oğlak</a><a href=\"/kova-burcu.html\"><span class=\"g\">♒︎</span>Kova</a><a href=\"/balik-burcu.html\"><span class=\"g\">♓︎</span>Balık</a>",
+   "hazir": "<a href=\"/koc-burcu.html\"><span class=\"g\">♈︎</span>Aries</a><a href=\"/boga-burcu.html\"><span class=\"g\">♉︎</span>Taurus</a><a href=\"/ikizler-burcu.html\"><span class=\"g\">♊︎</span>Gemini</a><a href=\"/yengec-burcu.html\"><span class=\"g\">♋︎</span>Cancer</a><a href=\"/aslan-burcu.html\"><span class=\"g\">♌︎</span>Leo</a><a href=\"/basak-burcu.html\"><span class=\"g\">♍︎</span>Virgo</a><a href=\"/terazi-burcu.html\"><span class=\"g\">♎︎</span>Libra</a><a href=\"/akrep-burcu.html\"><span class=\"g\">♏︎</span>Scorpio</a><a href=\"/yay-burcu.html\" class=\"aktif\"><span class=\"g\">♐︎</span>Sagittarius</a><a href=\"/oglak-burcu.html\"><span class=\"g\">♑︎</span>Capricorn</a><a href=\"/kova-burcu.html\"><span class=\"g\">♒︎</span>Aquarius</a><a href=\"/balik-burcu.html\"><span class=\"g\">♓︎</span>Pisces</a>"
   },
   {
-   "id": 187,
+   "id": 186,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 188,
+   "id": 187,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 189,
+   "id": 188,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 190,
+   "id": 189,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

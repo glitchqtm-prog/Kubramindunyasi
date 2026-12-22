@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -67,7 +68,8 @@
   {
    "id": 11,
    "tur": "html",
-   "tr": "Yükleniyor…"
+   "tr": "Yükleniyor…",
+   "hazir": "Loading…"
   },
   {
    "id": 12,
@@ -94,371 +96,365 @@
   {
    "id": 16,
    "tur": "js",
-   "tr": "\"Solar Return\"",
-   "baglam": "  natal:\"Doğum Haritası\", cocuk:\"Çocuğunu Tanı\", solar_return:\"Solar Return\", lunar_return:\"Lunar Return\","
-  },
-  {
-   "id": 17,
-   "tur": "js",
-   "tr": "\"Lunar Return\"",
-   "baglam": "  natal:\"Doğum Haritası\", cocuk:\"Çocuğunu Tanı\", solar_return:\"Solar Return\", lunar_return:\"Lunar Return\","
-  },
-  {
-   "id": 18,
-   "tur": "js",
    "tr": "\"Sinastri Uyum\"",
    "baglam": "  sinastri:\"Sinastri Uyum\", matrix:\"Kader Matrisi\", matrix_uyum:\"Kader Matrisi Uyum\","
   },
   {
-   "id": 19,
+   "id": 17,
    "tur": "js",
    "tr": "\"Kader Matrisi\"",
    "baglam": "  sinastri:\"Sinastri Uyum\", matrix:\"Kader Matrisi\", matrix_uyum:\"Kader Matrisi Uyum\","
   },
   {
-   "id": 20,
+   "id": 18,
    "tur": "js",
    "tr": "\"Kader Matrisi Uyum\"",
    "baglam": "  sinastri:\"Sinastri Uyum\", matrix:\"Kader Matrisi\", matrix_uyum:\"Kader Matrisi Uyum\","
   },
   {
-   "id": 21,
+   "id": 19,
    "tur": "js",
    "tr": "\"Transit\"",
    "baglam": "  transit:\"Transit\", horary:\"Soru Astrolojisi (Horary)\""
   },
   {
-   "id": 22,
+   "id": 20,
    "tur": "js",
    "tr": "\"Soru Astrolojisi (Horary)\"",
    "baglam": "  transit:\"Transit\", horary:\"Soru Astrolojisi (Horary)\""
   },
   {
-   "id": 23,
+   "id": 21,
    "tur": "js",
    "tr": "\"Bekar\"",
    "baglam": "const TEKLI = [\"Bekar\",\"İlişkim var\",\"Nişanlı\",\"Evli\",\"Boşanmış\"];"
   },
   {
-   "id": 24,
+   "id": 22,
    "tur": "js",
    "tr": "\"İlişkim var\"",
    "baglam": "const TEKLI = [\"Bekar\",\"İlişkim var\",\"Nişanlı\",\"Evli\",\"Boşanmış\"];"
   },
   {
-   "id": 25,
+   "id": 23,
    "tur": "js",
    "tr": "\"Nişanlı\"",
    "baglam": "const TEKLI = [\"Bekar\",\"İlişkim var\",\"Nişanlı\",\"Evli\",\"Boşanmış\"];"
   },
   {
-   "id": 26,
+   "id": 24,
    "tur": "js",
    "tr": "\"Evli\"",
    "baglam": "const TEKLI = [\"Bekar\",\"İlişkim var\",\"Nişanlı\",\"Evli\",\"Boşanmış\"];"
   },
   {
-   "id": 27,
+   "id": 25,
    "tur": "js",
    "tr": "\"Boşanmış\"",
    "baglam": "const TEKLI = [\"Bekar\",\"İlişkim var\",\"Nişanlı\",\"Evli\",\"Boşanmış\"];"
   },
   {
-   "id": 28,
+   "id": 26,
    "tur": "js",
    "tr": "\"Yeni tanışıyoruz\"",
    "baglam": "const CIFT  = [\"Yeni tanışıyoruz\",\"Flört/İlişki\",\"Nişanlı\",\"Evli\"];"
   },
   {
-   "id": 29,
+   "id": 27,
    "tur": "js",
    "tr": "\"Flört/İlişki\"",
    "baglam": "const CIFT  = [\"Yeni tanışıyoruz\",\"Flört/İlişki\",\"Nişanlı\",\"Evli\"];"
   },
   {
-   "id": 30,
+   "id": 28,
    "tur": "js",
    "tr": "\"Nişanlı\"",
    "baglam": "const CIFT  = [\"Yeni tanışıyoruz\",\"Flört/İlişki\",\"Nişanlı\",\"Evli\"];"
   },
   {
-   "id": 31,
+   "id": 29,
    "tur": "js",
    "tr": "\"Evli\"",
    "baglam": "const CIFT  = [\"Yeni tanışıyoruz\",\"Flört/İlişki\",\"Nişanlı\",\"Evli\"];"
   },
   {
-   "id": 32,
+   "id": 30,
    "tur": "js",
    "tr": "\"Genel\"",
    "baglam": "const KONULAR = [\"Genel\",\"İş & Kariyer\",\"Aşk & İlişki\",\"Para\",\"Sağlık\",\"Kayıp Eşya\",\"Eğitim & Yurtdışı\","
   },
   {
-   "id": 33,
+   "id": 31,
    "tur": "js",
    "tr": "\"İş & Kariyer\"",
    "baglam": "const KONULAR = [\"Genel\",\"İş & Kariyer\",\"Aşk & İlişki\",\"Para\",\"Sağlık\",\"Kayıp Eşya\",\"Eğitim & Yurtdışı\",\"Hukuk & Dava\"]"
   },
   {
-   "id": 34,
+   "id": 32,
    "tur": "js",
    "tr": "\"Aşk & İlişki\"",
    "baglam": "const KONULAR = [\"Genel\",\"İş & Kariyer\",\"Aşk & İlişki\",\"Para\",\"Sağlık\",\"Kayıp Eşya\",\"Eğitim & Yurtdışı\",\"Hukuk & Dava\"];"
   },
   {
-   "id": 35,
+   "id": 33,
    "tur": "js",
    "tr": "\"Para\"",
    "baglam": "const KONULAR = [\"Genel\",\"İş & Kariyer\",\"Aşk & İlişki\",\"Para\",\"Sağlık\",\"Kayıp Eşya\",\"Eğitim & Yurtdışı\",\"Hukuk & Dava\"];"
   },
   {
-   "id": 36,
+   "id": 34,
    "tur": "js",
    "tr": "\"Sağlık\"",
    "baglam": "const KONULAR = [\"Genel\",\"İş & Kariyer\",\"Aşk & İlişki\",\"Para\",\"Sağlık\",\"Kayıp Eşya\",\"Eğitim & Yurtdışı\",\"Hukuk & Dava\"];"
   },
   {
-   "id": 37,
+   "id": 35,
    "tur": "js",
    "tr": "\"Kayıp Eşya\"",
    "baglam": "const KONULAR = [\"Genel\",\"İş & Kariyer\",\"Aşk & İlişki\",\"Para\",\"Sağlık\",\"Kayıp Eşya\",\"Eğitim & Yurtdışı\",\"Hukuk & Dava\"];"
   },
   {
-   "id": 38,
+   "id": 36,
    "tur": "js",
    "tr": "\"Eğitim & Yurtdışı\"",
    "baglam": "const KONULAR = [\"Genel\",\"İş & Kariyer\",\"Aşk & İlişki\",\"Para\",\"Sağlık\",\"Kayıp Eşya\",\"Eğitim & Yurtdışı\",\"Hukuk & Dava\"];"
   },
   {
-   "id": 39,
+   "id": 37,
    "tur": "js",
    "tr": "\"Hukuk & Dava\"",
    "baglam": "const KONULAR = [\"Genel\",\"İş & Kariyer\",\"Aşk & İlişki\",\"Para\",\"Sağlık\",\"Kayıp Eşya\",\"Eğitim & Yurtdışı\",\"Hukuk & Dava\"];"
   },
   {
-   "id": 40,
+   "id": 38,
    "tur": "js",
    "tr": "\"Genel\"",
    "baglam": "const state = { gender:\"\", relationship:\"\", konu:\"Genel\" };"
   },
   {
-   "id": 41,
+   "id": 39,
    "tur": "js",
-   "tr": "`[data-seg=\"${grup}\"] button`",
-   "baglam": "  document.querySelectorAll(`[data-seg=\"${grup}\"] button`).forEach(x=>x.classList.remove(\"active\"));"
+   "tr": "\"sinastri\"",
+   "baglam": "function needsPartner(t){ return t===\"sinastri\" || t===\"matrix_uyum\"; }"
   },
   {
-   "id": 42,
+   "id": 40,
    "tur": "js",
    "tr": "`<label>Konu</label><div class=\"seg\" data-seg=\"konu\">`",
    "baglam": "    h += `<label>Konu</label><div class=\"seg\" data-seg=\"konu\">` +"
   },
   {
-   "id": 43,
-   "tur": "js",
-   "tr": "`<button type=\"button\" onclick=\"segSec('konu','${k}',this)\"${i===0?' class=\"active\"':''}>${k}</button>`",
-   "baglam": "         KONULAR.map((k,i)=>`<button type=\"button\" onclick=\"segSec('konu','${k}',this)\"${i===0?' class=\"active\"':''}>${k}</button>`).join(\"\") + `</div>`;"
-  },
-  {
-   "id": 44,
+   "id": 41,
    "tur": "js",
    "tr": "`<label>Sorun</label><textarea id=\"soru\" placeholder=\"Net, tek bir soru yaz (ör. 'Bu işe girer miyim?')\"></textarea>\n          <div class=\"hint\">Horary tek ve net bir soruya en iyi cevabı verir.</div>`",
    "baglam": "    h += `<label>Sorun</label><textarea id=\"soru\" placeholder=\"Net, tek bir soru yaz (ör. 'Bu işe girer miyim?')\"></textarea>\n          <div class=\"hint\">Horary tek ve net bir soruya en iyi cevabı verir.</div>`;"
   },
   {
-   "id": 45,
+   "id": 42,
    "tur": "js",
    "tr": "`<label>Doğum Tarihi</label><input type=\"date\" id=\"birthDate\" data-dg min=\"1900-01-01\" max=\"2030-12-31\">`",
    "baglam": "    h += `<label>Doğum Tarihi</label><input type=\"date\" id=\"birthDate\" data-dg min=\"1900-01-01\" max=\"2030-12-31\">`;"
   },
   {
-   "id": 46,
+   "id": 43,
    "tur": "js",
    "tr": "`<label>Doğum Saati <span style=\"color:var(--muted);font-weight:normal\">(bilmiyorsan boş bırak)</span></label><input type=\"time\" id=\"birthTime\" data-dg>`",
    "baglam": "      h += `<label>Doğum Saati <span style=\"color:var(--muted);font-weight:normal\">(bilmiyorsan boş bırak)</span></label><input type=\"time\" id=\"birthTime\" data-dg>`;"
   },
   {
-   "id": 47,
+   "id": 44,
    "tur": "js",
    "tr": "`<label>Doğum Yeri</label><input type=\"text\" id=\"birthPlace\" data-yer placeholder=\"Şehir, Ülke (ör. İstanbul, Türkiye)\">`",
    "baglam": "      h += `<label>Doğum Yeri</label><input type=\"text\" id=\"birthPlace\" data-yer placeholder=\"Şehir, Ülke (ör. İstanbul, Türkiye)\">`;"
   },
   {
-   "id": 48,
+   "id": 45,
    "tur": "js",
    "tr": "\"Kız\"",
    "baglam": "    const gLabels = (type===\"cocuk\") ? [\"Kız\",\"Erkek\"] : [\"Kadın\",\"Erkek\"];"
   },
   {
-   "id": 49,
+   "id": 46,
    "tur": "js",
    "tr": "\"Erkek\"",
    "baglam": "    const gLabels = (type===\"cocuk\") ? [\"Kız\",\"Erkek\"] : [\"Kadın\",\"Erkek\"];"
   },
   {
-   "id": 50,
+   "id": 47,
    "tur": "js",
    "tr": "\"Kadın\"",
    "baglam": "    const gLabels = (type===\"cocuk\") ? [\"Kız\",\"Erkek\"] : [\"Kadın\",\"Erkek\"];"
   },
   {
-   "id": 51,
+   "id": 48,
    "tur": "js",
    "tr": "\"Erkek\"",
    "baglam": "    const gLabels = (type===\"cocuk\") ? [\"Kız\",\"Erkek\"] : [\"Kadın\",\"Erkek\"];"
   },
   {
-   "id": 52,
+   "id": 49,
    "tur": "js",
    "tr": "`<label>Cinsiyet</label><div class=\"seg\" data-seg=\"gender\">`",
    "baglam": "    h += `<label>Cinsiyet</label><div class=\"seg\" data-seg=\"gender\">` +"
   },
   {
-   "id": 53,
-   "tur": "js",
-   "tr": "`<button type=\"button\" onclick=\"segSec('gender','${g}',this)\">${g}</button>`",
-   "baglam": "         gLabels.map(g=>`<button type=\"button\" onclick=\"segSec('gender','${g}',this)\">${g}</button>`).join(\"\") + `</div>`;"
-  },
-  {
-   "id": 54,
+   "id": 50,
    "tur": "js",
    "tr": "`<label>İlişki Durumun</label><div class=\"seg\" data-seg=\"relationship\">`",
    "baglam": "      h += `<label>İlişki Durumun</label><div class=\"seg\" data-seg=\"relationship\">` +"
   },
   {
-   "id": 55,
-   "tur": "js",
-   "tr": "`<button type=\"button\" onclick=\"segSec('relationship','${o}',this)\">${o}</button>`",
-   "baglam": "           opts.map(o=>`<button type=\"button\" onclick=\"segSec('relationship','${o}',this)\">${o}</button>`).join(\"\") + `</div>`;"
-  },
-  {
-   "id": 56,
+   "id": 51,
    "tur": "js",
    "tr": "`<div class=\"partner\"><h3>Partner Bilgileri</h3>\n              <label>Partner Ad Soyad</label><input type=\"text\" id=\"pName\" placeholder=\"Partnerin adı\">\n              <label>Partner Doğum Tarihi</label><input type=\"date\" id=\"pDate\" data-dg min=\"1900-01-01\" max=\"2030-12-31\">`",
    "baglam": "      h += `<div class=\"partner\"><h3>Partner Bilgileri</h3>\n              <label>Partner Ad Soyad</label><input type=\"text\" id=\"pName\" placeholder=\"Partnerin adı\">\n              <label>Partner Doğum Tarihi</label><input type=\"date\" id=\"pDate\" data-dg min=\"1900-01-01\" max=\"2030-12-31\">`;"
   },
   {
-   "id": 57,
+   "id": 52,
    "tur": "js",
    "tr": "`<label>Partner Doğum Saati <span style=\"color:var(--muted);font-weight:normal\">(opsiyonel)</span></label><input type=\"time\" id=\"pTime\" data-dg>\n              <label>Partner Doğum Yeri</label><input type=\"text\" id=\"pPlace\" data-yer placeholder=\"Şehir, Ülke\">`",
    "baglam": "        h += `<label>Partner Doğum Saati <span style=\"color:var(--muted);font-weight:normal\">(opsiyonel)</span></label><input type=\"time\" id=\"pTime\" data-dg>\n              <label>Partner Doğum Yeri</label><input type=\"text\" id=\"pPlace\" data-yer placeholder=\"Şehir, Ülke\">`;"
   },
   {
-   "id": 58,
+   "id": 53,
+   "tur": "js",
+   "tr": "\"soru\"",
+   "baglam": "    body.konu = state.konu; body.soru = val(\"soru\");"
+  },
+  {
+   "id": 54,
    "tur": "js",
    "tr": "\"Lütfen sorunu yaz (en az 5 karakter).\"",
    "baglam": "    if(!body.soru || body.soru.length < 5){ return msg(\"Lütfen sorunu yaz (en az 5 karakter).\",\"err\"); }"
   },
   {
-   "id": 59,
+   "id": 55,
    "tur": "js",
    "tr": "\"Kız\"",
    "baglam": "    body.gender = state.gender || (type===\"cocuk\"?\"Kız\":\"belirtilmedi\");"
   },
   {
-   "id": 60,
+   "id": 56,
    "tur": "js",
    "tr": "\"Lütfen doğum tarihini gir.\"",
    "baglam": "    if(!/^\\d{4}-\\d{2}-\\d{2}$/.test(body.birthDate)){ return msg(\"Lütfen doğum tarihini gir.\",\"err\"); }"
   },
   {
-   "id": 61,
+   "id": 57,
    "tur": "js",
    "tr": "\"Lütfen doğum yerini gir.\"",
    "baglam": "      if(!body.birthPlace){ return msg(\"Lütfen doğum yerini gir.\",\"err\"); }"
   },
   {
-   "id": 62,
+   "id": 58,
    "tur": "js",
    "tr": "\"Lütfen ilişki durumunu seç.\"",
    "baglam": "    if(type !== \"cocuk\" && !state.relationship){ return msg(\"Lütfen ilişki durumunu seç.\",\"err\"); }"
   },
   {
-   "id": 63,
+   "id": 59,
    "tur": "js",
    "tr": "\"Lütfen partner ad ve doğum tarihini gir.\"",
    "baglam": "      if(!p.name || !/^\\d{4}-\\d{2}-\\d{2}$/.test(p.birthDate)){ return msg(\"Lütfen partner ad ve doğum tarihini gir.\",\"err\"); }"
   },
   {
-   "id": 64,
+   "id": 60,
+   "tur": "js",
+   "tr": "\"sinastri\"",
+   "baglam": "      if(type===\"sinastri\" && !p.birthPlace){ return msg(\"Lütfen partnerin doğum yerini gir.\",\"err\"); }"
+  },
+  {
+   "id": 61,
    "tur": "js",
    "tr": "\"Lütfen partnerin doğum yerini gir.\"",
    "baglam": "      if(type===\"sinastri\" && !p.birthPlace){ return msg(\"Lütfen partnerin doğum yerini gir.\",\"err\"); }"
   },
   {
-   "id": 65,
+   "id": 62,
    "tur": "js",
    "tr": "\"Gönderiliyor…\"",
    "baglam": "  go.disabled = true; msg(\"Gönderiliyor…\",\"ok\");"
   },
   {
-   "id": 66,
+   "id": 63,
+   "tur": "js",
+   "tr": "\"application/json\"",
+   "baglam": "      method:\"POST\", headers:{ \"Content-Type\":\"application/json\" }, body: JSON.stringify(body)"
+  },
+  {
+   "id": 64,
    "tur": "js",
    "tr": "\"Bilgilerin alındı! Raporun sana özel hazırlanıp aynı gün ya da en geç ertesi sabah e-postana gelecek. ✦\"",
    "baglam": "      msg(data.message || \"Bilgilerin alındı! Raporun sana özel hazırlanıp aynı gün ya da en geç ertesi sabah e-postana gelecek. ✦\",\"ok\");"
   },
   {
-   "id": 67,
+   "id": 65,
    "tur": "js",
    "tr": "\"Bir sorun oldu, lütfen tekrar dene.\"",
    "baglam": "      msg((data.errors && data.errors.join(\" \")) || \"Bir sorun oldu, lütfen tekrar dene.\",\"err\");"
   },
   {
-   "id": 68,
+   "id": 66,
    "tur": "js",
    "tr": "\"Bağlantı hatası. İnternetini kontrol edip tekrar dener misin?\"",
    "baglam": "    msg(\"Bağlantı hatası. İnternetini kontrol edip tekrar dener misin?\",\"err\");"
   },
   {
-   "id": 69,
+   "id": 67,
    "tur": "js",
    "tr": "\"Bağlantı Geçersiz\"",
    "baglam": "    document.getElementById(\"baslik\").textContent = \"Bağlantı Geçersiz\";"
   },
   {
-   "id": 70,
+   "id": 68,
    "tur": "js",
    "tr": "\"Bu bağlantı eksik görünüyor. Lütfen sana gönderdiğimiz e-postadaki bağlantıyı kullan ya da astroyuvam@gmail.com'a yaz.\"",
    "baglam": "    return msg(\"Bu bağlantı eksik görünüyor. Lütfen sana gönderdiğimiz e-postadaki bağlantıyı kullan ya da astroyuvam@gmail.com'a yaz.\",\"err\");"
   },
   {
-   "id": 71,
+   "id": 69,
    "tur": "js",
    "tr": "\"Bilgilerin Alınmıştı\"",
    "baglam": "          document.getElementById(\"baslik\").textContent = \"Bilgilerin Alınmıştı\";"
   },
   {
-   "id": 72,
+   "id": 70,
    "tur": "js",
    "tr": "\"Bu form için bilgilerin daha önce alınmış; raporun hazırlanıyor. ✦\"",
    "baglam": "          return msg(\"Bu form için bilgilerin daha önce alınmış; raporun hazırlanıyor. ✦\",\"ok\");"
   },
   {
-   "id": 73,
+   "id": 71,
    "tur": "js",
    "tr": "\"Bağlantı Geçersiz\"",
    "baglam": "        document.getElementById(\"baslik\").textContent = \"Bağlantı Geçersiz\";"
   },
   {
-   "id": 74,
+   "id": 72,
    "tur": "js",
    "tr": "\"Bu bağlantının süresi dolmuş olabilir (7 gün). Lütfen astroyuvam@gmail.com'a yaz, hemen yardımcı olalım.\"",
    "baglam": "        return msg(\"Bu bağlantının süresi dolmuş olabilir (7 gün). Lütfen astroyuvam@gmail.com'a yaz, hemen yardımcı olalım.\",\"err\");"
   },
   {
-   "id": 75,
+   "id": 73,
    "tur": "js",
    "tr": "\"Bağlantı Geçersiz\"",
    "baglam": "    document.getElementById(\"baslik\").textContent = \"Bağlantı Geçersiz\";"
   },
   {
-   "id": 76,
+   "id": 74,
    "tur": "js",
    "tr": "\"Rapor türü belirlenemedi. Lütfen astroyuvam@gmail.com'a yaz.\"",
    "baglam": "    return msg(\"Rapor türü belirlenemedi. Lütfen astroyuvam@gmail.com'a yaz.\",\"err\");"
   },
   {
-   "id": 77,
+   "id": 75,
+   "tur": "js",
+   "tr": "\" Raporun\"",
+   "baglam": "  document.getElementById(\"baslik\").textContent = RAPOR_ADI[type] + \" Raporun\";"
+  },
+  {
+   "id": 76,
    "tur": "js",
    "tr": "\"Ödemen bize ulaştı ✦ Raporu hazırlayabilmemiz için birkaç bilgini girmen yeterli.\"",
    "baglam": "  document.getElementById(\"lead\").textContent = \"Ödemen bize ulaştı ✦ Raporu hazırlayabilmemiz için birkaç bilgini girmen yeterli.\";"

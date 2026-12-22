@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Karmik Harita Raporu – Ay Düğümleri, Ruh Görevin ve Karmik Eşiklerin, 13+ Sayfa PDF | Astro Yuvam"
+   "tr": "Karmik Harita Raporu – Ay Düğümleri, Ruh Görevin ve Karmik Eşiklerin, 13+ Sayfa PDF | Astro Yuvam",
+   "hazir": "Karmic Astrology Report: Lunar Nodes & Soul Purpose | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Ay Düğümleri, Satürn, Plüton, Chiron ve 12. ev üzerinden ruh görevini, geçmişten getirdiğin armağanları ve hayatının ana dersini anlatan karmik harita raporu. Karmik eşiklerin yaşlarıyla, hassas tutulmalar tarihleriyle.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "A karmic chart report on your soul purpose, the gifts you carry from the past and your life's main lesson, read via the lunar nodes, Saturn, Pluto and Chiron."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Karmik Harita Raporu – Ay Düğümleri, Ruh Görevin ve Karmik Eşiklerin, 13+ Sayfa PDF | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Karmic Chart Report: Lunar Nodes, Your Soul Purpose & Karmic Thresholds, 13+ Page PDF | Astro Yuvam"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Ay Düğümleri, Satürn, Plüton, Chiron ve 12. ev üzerinden ruh görevini, geçmişten getirdiğin armağanları ve hayatının ana dersini anlatan karmik harita raporu. Karmik eşiklerin yaşlarıyla, hassas tutulmalar tarihleriyle.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "A karmic chart report on your soul purpose, the gifts you carry from the past and your life's main lesson, read via the lunar nodes, Saturn, Pluto and Chiron."
   },
   {
    "id": 9,
@@ -60,6 +65,11 @@
    "tr": [
     "Kişiye Özel Karmik Harita Raporu",
     "Ay Düğümleri, Satürn, Plüton, Chiron ve 12. ev üzerinden ruh görevini, geçmişten getirdiğin armağanları ve hayatının ana dersini anlatan karmik harita raporu. Karmik eşiklerin yaşlarıyla, hassas tutulmalar tarihleriyle.",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Personal Karmic Chart Report",
+    "A karmic chart report on your soul purpose, the gifts you carry from the past and your life's main lesson, read through the lunar nodes, Saturn, Pluto, Chiron and the 12th house. Your karmic thresholds with ages, and sensitive eclipses with dates.",
     "Astro Yuvam"
    ]
   },
@@ -123,822 +133,896 @@
   {
    "id": 19,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 20,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 20,
+   "tur": "html",
+   "tr": "Karmik Harita · PDF Rapor",
+   "hazir": "Karmic Chart · PDF Report"
+  },
+  {
    "id": 21,
    "tur": "html",
-   "tr": "Karmik Harita · PDF Rapor"
+   "tr": "Ruhunun <em>yolculuğu</em>",
+   "hazir": "Your soul's <em>path</em>"
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "Ruhunun <em>yolculuğu</em>"
+   "tr": "Bu hayata ne için geldin, neyi getirdin, neyi öğrenmen gerekiyor? Bu rapor <b style=\"color:var(--dh-ink)\">Ay Düğümleri, Satürn, Chiron ve 12. ev</b> üzerinden ruhunun yolculuğunu okur.",
+   "hazir": "Why did you come into this life, what did you bring with you, and what do you need to learn? This report reads your soul's path through <b style=\"color:var(--dh-ink)\">the lunar nodes, Saturn, Chiron and the 12th house</b>."
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "Bu hayata ne için geldin, neyi getirdin, neyi öğrenmen gerekiyor? Bu rapor <b style=\"color:var(--dh-ink)\">Ay Düğümleri, Satürn, Chiron ve 12. ev</b> üzerinden ruhunun yolculuğunu okur."
+   "tr": "\n    <span><b>13+</b> sayfa</span><span>Ruh görevin ve armağanın</span><span>Yaşam boyu karmik eşikler</span><span><b>3</b> yılın hassas tutulmaları</span><span>E-postana <b>PDF</b></span><span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  ",
+   "hazir": "\n    <span><b>13+</b> pages</span><span>Your soul purpose and your gift</span><span>Lifelong karmic thresholds</span><span>Sensitive eclipses for <b>3</b> years</span><span><b>PDF</b> to your inbox</span><span>📄 <b>3</b>-page sample version</span>\n  "
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "\n    <span><b>13+</b> sayfa</span><span>Ruh görevin ve armağanın</span><span>Yaşam boyu karmik eşikler</span><span><b>3</b> yılın hassas tutulmaları</span><span>E-postana <b>PDF</b></span><span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  "
+   "tr": "<b>₺300</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:progresyon}}</b> · one-time payment"
   },
   {
    "id": 25,
-   "tur": "html",
-   "tr": "<b>₺300</b> · tek seferlik ödeme"
-  },
-  {
-   "id": 26,
    "tur": "html",
    "tr": "✦ Raporumu Hazırlat",
    "hazir": "✦ Get My Report"
   },
   {
-   "id": 27,
+   "id": 26,
    "tur": "html",
    "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin",
    "hazir": "Delivered to your inbox when ready · a PDF that’s yours to keep"
   },
   {
-   "id": 28,
+   "id": 27,
    "tur": "html",
    "tr": "Tamamen kişiye özel",
    "hazir": "Fully personalized"
   },
   {
-   "id": 29,
+   "id": 28,
    "tur": "html",
    "tr": "Senin gerçek verinle baştan hesaplanır",
    "hazir": "Calculated from scratch with your real data"
   },
   {
-   "id": 30,
+   "id": 29,
    "tur": "html",
    "tr": "E-postana PDF",
    "hazir": "PDF to your inbox"
   },
   {
-   "id": 31,
+   "id": 30,
    "tur": "html",
    "tr": "Hazır olduğunda e-postana gönderilir",
    "hazir": "Sent to your inbox as soon as it’s ready"
   },
   {
-   "id": 32,
+   "id": 31,
    "tur": "html",
    "tr": "Güvenli ödeme",
    "hazir": "Secure checkout"
   },
   {
-   "id": 33,
+   "id": 32,
    "tur": "html",
    "tr": "SSL şifreli · kart bilgisi saklanmaz",
    "hazir": "SSL encrypted · card details never stored"
   },
   {
-   "id": 34,
+   "id": 33,
    "tur": "html",
    "tr": "Ömür boyu erişim",
    "hazir": "Lifetime access"
   },
   {
-   "id": 35,
+   "id": 34,
    "tur": "html",
    "tr": "PDF senin — istediğin zaman tekrar oku",
    "hazir": "The PDF is yours — reread it any time"
   },
   {
-   "id": 36,
+   "id": 35,
    "tur": "html",
    "tr": "İlk sayfada net cevabın",
    "hazir": "A clear answer on page one"
   },
   {
-   "id": 37,
+   "id": 36,
    "tur": "html",
-   "tr": "Raporun ilk sayfasında cevabın hazır: bu hayattaki ruh görevin, geçmişten getirdiğin armağan, hayatının ana dersi ve sıradaki karmik eşiğin."
+   "tr": "Raporun ilk sayfasında cevabın hazır: bu hayattaki ruh görevin, geçmişten getirdiğin armağan, hayatının ana dersi ve sıradaki karmik eşiğin.",
+   "hazir": "Your answer is ready on the first page of your report: your soul purpose in this life, the gift you bring from the past, your life's main lesson and your next karmic threshold."
   },
   {
-   "id": 38,
+   "id": 37,
    "tur": "html",
    "tr": "Kısa ve net cevap",
    "hazir": "The short answer"
   },
   {
+   "id": 38,
+   "tur": "html",
+   "tr": "Ruhunun kısa cevabı",
+   "hazir": "Your soul's short answer"
+  },
+  {
    "id": 39,
    "tur": "html",
-   "tr": "Ruhunun kısa cevabı"
+   "tr": "Bu hayattaki ruh görevin",
+   "hazir": "Your soul purpose in this life"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "Bu hayattaki ruh görevin"
+   "tr": "Kuzey Düğüm Yengeç · 7. ev",
+   "hazir": "North Node in Cancer · 7th house"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Kuzey Düğüm Yengeç · 7. ev"
+   "tr": "Ortaklık kurmayı, paylaşmayı ve “biz” olmayı öğrenmek",
+   "hazir": "Learning to partner, to share and to become “we”"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "Ortaklık kurmayı, paylaşmayı ve “biz” olmayı öğrenmek"
+   "tr": "Geçmişten getirdiğin armağan",
+   "hazir": "The gift you bring from the past"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "Geçmişten getirdiğin armağan"
+   "tr": "Güney Düğüm Oğlak · 1. ev",
+   "hazir": "South Node in Capricorn · 1st house"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "Güney Düğüm Oğlak · 1. ev"
+   "tr": "Güçlü bir bireysellik ve bağımsızlık",
+   "hazir": "A strong sense of self and independence"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Güçlü bir bireysellik ve bağımsızlık"
+   "tr": "Hayatının ana dersi",
+   "hazir": "Your life's main lesson"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "Hayatının ana dersi"
+   "tr": "Satürn Boğa · 11. ev",
+   "hazir": "Saturn in Taurus · 11th house"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Satürn Boğa · 11. ev"
+   "tr": "Arkadaşlar, topluluklar ve gelecek hayalleri",
+   "hazir": "Friends, communities and dreams for the future"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Arkadaşlar, topluluklar ve gelecek hayalleri"
+   "tr": "Sıradaki karmik eşiğin",
+   "hazir": "Your next karmic threshold"
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "Sıradaki karmik eşiğin"
+   "tr": "Nisan 2029",
+   "hazir": "April 2029"
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Nisan 2029"
+   "tr": "Satürn dönüşü (olgunluk sınavı) · 28.8 yaş",
+   "hazir": "Saturn return (the test of maturity) · age 28.8"
   },
   {
    "id": 51,
-   "tur": "html",
-   "tr": "Satürn dönüşü (olgunluk sınavı) · 28.8 yaş"
-  },
-  {
-   "id": 52,
    "tur": "html",
    "tr": "Örnek görünüm — seninki kendi doğum bilgilerinden hesaplanır.",
    "hazir": "Sample view — yours is calculated from your own birth details."
   },
   {
-   "id": 53,
+   "id": 52,
    "tur": "html",
    "tr": "Tam olarak ne alıyorsun?",
    "hazir": "What exactly do you get?"
   },
   {
-   "id": 54,
+   "id": 53,
    "tur": "html",
-   "tr": "Raporun içindeki her bölümü satın almadan önce burada görüyorsun. Karmik kavramlar sembolik ve zarif bir davet olarak anlatılır; geçmiş yaşam hikâyesi uydurulmaz."
+   "tr": "Raporun içindeki her bölümü satın almadan önce burada görüyorsun. Karmik kavramlar sembolik ve zarif bir davet olarak anlatılır; geçmiş yaşam hikâyesi uydurulmaz.",
+   "hazir": "You see every section of the report here before you buy. Karmic ideas are presented as a symbolic, gentle invitation; no past-life stories are made up."
   },
   {
-   "id": 55,
+   "id": 54,
    "tur": "html",
    "tr": "sayfa",
    "hazir": "pages"
   },
   {
-   "id": 56,
+   "id": 55,
    "tur": "html",
    "tr": "ana bölüm",
    "hazir": "main sections"
   },
   {
+   "id": 56,
+   "tur": "html",
+   "tr": "yıllık karmik takvim",
+   "hazir": "-year karmic calendar"
+  },
+  {
    "id": 57,
    "tur": "html",
-   "tr": "yıllık karmik takvim"
+   "tr": "yıllık tutulma taraması",
+   "hazir": "-year eclipse scan"
   },
   {
    "id": 58,
-   "tur": "html",
-   "tr": "yıllık tutulma taraması"
-  },
-  {
-   "id": 59,
    "tur": "html",
    "tr": "I",
    "hazir": "I"
   },
   {
+   "id": 59,
+   "tur": "html",
+   "tr": "Güney ve Kuzey Düğüm",
+   "hazir": "South and North Node"
+  },
+  {
    "id": 60,
    "tur": "html",
-   "tr": "Güney ve Kuzey Düğüm"
+   "tr": "Geçmişten getirdiğin hazır yetenekler ve bu hayatta büyümen gereken yön; aradaki denge.",
+   "hazir": "The ready-made talents you bring from the past, the direction you need to grow in this life, and the balance between the two."
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "Geçmişten getirdiğin hazır yetenekler ve bu hayatta büyümen gereken yön; aradaki denge."
+   "tr": "Güney Düğüm: armağanların ve konfor alanın",
+   "hazir": "South Node: your gifts and your comfort zone"
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "Güney Düğüm: armağanların ve konfor alanın"
+   "tr": "Kuzey Düğüm: ruh görevin",
+   "hazir": "North Node: your soul purpose"
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "Kuzey Düğüm: ruh görevin"
+   "tr": "Düğümlerin köşe temasları ve aynı burçtaki gezegenler",
+   "hazir": "Contacts between the nodes and the angles, and planets in the same sign"
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "Düğümlerin köşe temasları ve aynı burçtaki gezegenler"
+   "tr": "İki kutup arasında dengeyi bulmak",
+   "hazir": "Finding balance between the two poles"
   },
   {
    "id": 65,
-   "tur": "html",
-   "tr": "İki kutup arasında dengeyi bulmak"
-  },
-  {
-   "id": 66,
    "tur": "html",
    "tr": "II",
    "hazir": "II"
   },
   {
+   "id": 66,
+   "tur": "html",
+   "tr": "Hayatının Ana Dersi: Satürn",
+   "hazir": "Your Life's Main Lesson: Saturn"
+  },
+  {
    "id": 67,
    "tur": "html",
-   "tr": "Hayatının Ana Dersi: Satürn"
+   "tr": "Bu hayatın ana sınavı ve olgunluk alanı; Satürn'ün burç, ev ve açılarıyla.",
+   "hazir": "The main test of this life and your area of growing up, through Saturn's sign, house and aspects."
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "Bu hayatın ana sınavı ve olgunluk alanı; Satürn'ün burç, ev ve açılarıyla."
+   "tr": "Satürn'ün dersi ve alanı",
+   "hazir": "Saturn's lesson and its area"
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "Satürn'ün dersi ve alanı"
+   "tr": "Sınavı ustalığa çevirmek",
+   "hazir": "Turning the test into mastery"
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Sınavı ustalığa çevirmek"
+   "tr": "Satürn dönüşleri (yaşlarıyla)",
+   "hazir": "Saturn returns (with ages)"
   },
   {
    "id": 71,
-   "tur": "html",
-   "tr": "Satürn dönüşleri (yaşlarıyla)"
-  },
-  {
-   "id": 72,
    "tur": "html",
    "tr": "III",
    "hazir": "III"
   },
   {
+   "id": 72,
+   "tur": "html",
+   "tr": "Derin Dönüşüm ve Şifa",
+   "hazir": "Deep Transformation and Healing"
+  },
+  {
    "id": 73,
    "tur": "html",
-   "tr": "Derin Dönüşüm ve Şifa"
+   "tr": "Plüton'un dönüştürdüğü ve Chiron'un şifalandırdığı alanlar.",
+   "hazir": "The areas Pluto transforms and Chiron heals."
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "Plüton'un dönüştürdüğü ve Chiron'un şifalandırdığı alanlar."
+   "tr": "Plüton: derin dönüşüm alanın",
+   "hazir": "Pluto: your area of deep transformation"
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "Plüton: derin dönüşüm alanın"
+   "tr": "Chiron: yaralı şifacı",
+   "hazir": "Chiron: the wounded healer"
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "Chiron: yaralı şifacı"
+   "tr": "Yaranın bilgeliğe dönüşmesi",
+   "hazir": "Turning the wound into wisdom"
   },
   {
    "id": 77,
-   "tur": "html",
-   "tr": "Yaranın bilgeliğe dönüşmesi"
-  },
-  {
-   "id": 78,
    "tur": "html",
    "tr": "IV",
    "hazir": "IV"
   },
   {
+   "id": 78,
+   "tur": "html",
+   "tr": "Görünmeyen Alanlar ve Kader Karşılaşmaları",
+   "hazir": "Hidden Areas and Fated Encounters"
+  },
+  {
    "id": 79,
    "tur": "html",
-   "tr": "Görünmeyen Alanlar ve Kader Karşılaşmaları"
+   "tr": "12. ev, retro gezegenler, Lilith ve Vertex: bilinçdışı, içe dönük temalar ve hayatına dışarıdan giren karşılaşmalar.",
+   "hazir": "The 12th house, retrograde planets, Lilith and the Vertex: the unconscious, inward themes and the encounters that enter your life from outside."
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "12. ev, retro gezegenler, Lilith ve Vertex: bilinçdışı, içe dönük temalar ve hayatına dışarıdan giren karşılaşmalar."
+   "tr": "12. ev ve ruhsal hafıza",
+   "hazir": "The 12th house and soul memory"
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "12. ev ve ruhsal hafıza"
+   "tr": "Retro gezegenler: yeniden yapılacaklar",
+   "hazir": "Retrograde planets: what needs redoing"
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "Retro gezegenler: yeniden yapılacaklar"
+   "tr": "Lilith: bastırılmış güç",
+   "hazir": "Lilith: suppressed power"
   },
   {
    "id": 83,
    "tur": "html",
-   "tr": "Lilith: bastırılmış güç"
+   "tr": "Vertex: kader karşılaşmaların",
+   "hazir": "Vertex: your fated encounters"
   },
   {
    "id": 84,
-   "tur": "html",
-   "tr": "Vertex: kader karşılaşmaların"
-  },
-  {
-   "id": 85,
    "tur": "html",
    "tr": "V",
    "hazir": "V"
   },
   {
+   "id": 85,
+   "tur": "html",
+   "tr": "Karmik Takvimin",
+   "hazir": "Your Karmic Calendar"
+  },
+  {
    "id": 86,
    "tur": "html",
-   "tr": "Karmik Takvimin"
+   "tr": "Yaşam boyu karmik eşiklerin gerçek tarihleri ve önümüzdeki 3 yılın hassas temasları.",
+   "hazir": "The real dates of your lifelong karmic thresholds, and the sensitive themes of the next 3 years."
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "Yaşam boyu karmik eşiklerin gerçek tarihleri ve önümüzdeki 3 yılın hassas temasları."
+   "tr": "Düğüm dönüşleri ve terslenmeleri (yaşlarıyla)",
+   "hazir": "Nodal returns and reversals (with ages)"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "Düğüm dönüşleri ve terslenmeleri (yaşlarıyla)"
+   "tr": "Satürn ve Chiron dönüşleri",
+   "hazir": "Saturn and Chiron returns"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "Satürn ve Chiron dönüşleri"
+   "tr": "Yaşam çizgisi (görsel)",
+   "hazir": "Life line (visual)"
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "Yaşam çizgisi (görsel)"
+   "tr": "Önümüzdeki 3 yılın düğüm transitleri",
+   "hazir": "Nodal transits for the next 3 years"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "Önümüzdeki 3 yılın düğüm transitleri"
+   "tr": "Natal noktalarına dokunan tutulmalar",
+   "hazir": "Eclipses that touch your natal points"
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Natal noktalarına dokunan tutulmalar"
+   "tr": "Ruhun için pratik yol haritası",
+   "hazir": "A practical roadmap for your soul"
   },
   {
    "id": 93,
-   "tur": "html",
-   "tr": "Ruhun için pratik yol haritası"
-  },
-  {
-   "id": 94,
    "tur": "html",
    "tr": "Satın almadan önce gör",
    "hazir": "See it before you buy"
   },
   {
-   "id": 95,
+   "id": 94,
    "tur": "html",
    "tr": "Raporun dilinden bir bölüm — hesaplanan her bulgu, sana ne söylediği ve ne yapabileceğinle birlikte anlatılıyor.",
    "hazir": "A passage in the report's own voice: every calculated finding comes with what it tells you and what you can do with it."
   },
   {
-   "id": 96,
+   "id": 95,
    "tur": "html",
    "tr": "Rapordan bir bölüm",
    "hazir": "An excerpt from the report"
   },
   {
+   "id": 96,
+   "tur": "html",
+   "tr": "Geçmişten Getirdiklerin: Güney Düğüm",
+   "hazir": "What You Bring From the Past: The South Node"
+  },
+  {
    "id": 97,
    "tur": "html",
-   "tr": "Geçmişten Getirdiklerin: Güney Düğüm"
+   "tr": "Güney Düğüm'ün Oğlak burcunda ve 1. evde: bu hayata güçlü bir bireysellik, kendi ayakları üzerinde durma ve sorumluluk alma becerisiyle geldin. Kimse söylemeden işi üstlenmek, yalnız da olsa yürümek sana tanıdık gelir; bu senin hazır armağanın.",
+   "hazir": "Your South Node is in Capricorn and in the 1st house: you came into this life with a strong sense of self, the ability to stand on your own two feet and a readiness to take responsibility. Taking on the work before anyone asks, and walking on even when you're alone, feels familiar to you. This is your ready-made gift."
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "Güney Düğüm'ün Oğlak burcunda ve 1. evde: bu hayata güçlü bir bireysellik, kendi ayakları üzerinde durma ve sorumluluk alma becerisiyle geldin. Kimse söylemeden işi üstlenmek, yalnız da olsa yürümek sana tanıdık gelir; bu senin hazır armağanın."
+   "tr": "Ama ruhun bu hayatta aynı yolu tekrar yürümek için gelmedi. Kuzey Düğüm karşı uçta, 7. evde: büyümen, “ben hallederim” yerine “birlikte yapalım” diyebildiğinde başlıyor. Güney Düğüm'ün gücünü bırakmak gerekmiyor; onu bir ortaklığın hizmetine koymak yeterli.",
+   "hazir": "But your soul didn't come into this life to walk the same road again. The North Node sits at the opposite end, in the 7th house: your growth begins when you can say “let's do it together” instead of “I'll handle it.” You don't need to give up the strength of your South Node; it's enough to put it in the service of a partnership."
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "Ama ruhun bu hayatta aynı yolu tekrar yürümek için gelmedi. Kuzey Düğüm karşı uçta, 7. evde: büyümen, “ben hallederim” yerine “birlikte yapalım” diyebildiğinde başlıyor. Güney Düğüm'ün gücünü bırakmak gerekmiyor; onu bir ortaklığın hizmetine koymak yeterli."
+   "tr": "<span class=\"pill\">☋ Güney Düğüm</span><span class=\"pill\">☊ Kuzey Düğüm</span><span class=\"pill\">⚖️ Denge pratiği</span>",
+   "hazir": "<span class=\"pill\">☋ South Node</span><span class=\"pill\">☊ North Node</span><span class=\"pill\">⚖️ Balance practice</span>"
   },
   {
    "id": 100,
-   "tur": "html",
-   "tr": "<span class=\"pill\">☋ Güney Düğüm</span><span class=\"pill\">☊ Kuzey Düğüm</span><span class=\"pill\">⚖️ Denge pratiği</span>"
-  },
-  {
-   "id": 101,
    "tur": "html",
    "tr": "📄 3 sayfalık örnek raporu incele",
    "hazir": "📄 See the 3-page sample report"
   },
   {
-   "id": 102,
+   "id": 101,
    "tur": "html",
    "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle",
    "hazir": "A 3-page sample version · taken from a real report, using “Sample Person” details"
   },
   {
-   "id": 103,
+   "id": 102,
    "tur": "html",
    "tr": "Peki bu rapor neye dayanıyor?",
    "hazir": "So what is this report based on?"
   },
   {
-   "id": 104,
+   "id": 103,
    "tur": "html",
-   "tr": "Karmik astroloji haritadaki belirli noktaları ve yavaş döngüleri okur. Bu rapor her döngüyü ömür boyu, gerçek tarihleriyle hesaplar."
+   "tr": "Karmik astroloji haritadaki belirli noktaları ve yavaş döngüleri okur. Bu rapor her döngüyü ömür boyu, gerçek tarihleriyle hesaplar.",
+   "hazir": "Karmic astrology reads specific points in the chart and the slow cycles. This report calculates each cycle across your whole life, with real dates."
   },
   {
-   "id": 105,
+   "id": 104,
    "tur": "html",
    "tr": "Gerçek astronomik veri",
    "hazir": "Real astronomical data"
   },
   {
-   "id": 106,
+   "id": 105,
    "tur": "html",
    "tr": "Gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile yüksek hassasiyetle hesaplanır. Tahmin yok — gerçek gökyüzü.",
    "hazir": "Planet positions are calculated with high precision using the <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b>, the standard in professional astrology software. No guesswork — the real sky."
   },
   {
+   "id": 106,
+   "tur": "html",
+   "tr": "Ay Düğümleri ve Vertex",
+   "hazir": "The Lunar Nodes and the Vertex"
+  },
+  {
    "id": 107,
    "tur": "html",
-   "tr": "Ay Düğümleri ve Vertex"
+   "tr": "Kuzey ve Güney Düğüm, yöneticileri, açıları ve köşe temaslarıyla; Vertex klasik formülle hesaplanır.",
+   "hazir": "The North and South Nodes with their rulers, aspects and contacts with the angles; the Vertex is calculated with the classic formula."
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "Kuzey ve Güney Düğüm, yöneticileri, açıları ve köşe temaslarıyla; Vertex klasik formülle hesaplanır."
+   "tr": "Yaşam boyu döngüler",
+   "hazir": "Lifelong cycles"
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Yaşam boyu döngüler"
+   "tr": "Düğüm dönüşleri, düğüm terslenmeleri, Satürn dönüşleri ve Chiron dönüşü doğumundan itibaren 90 yıl boyunca taranır.",
+   "hazir": "Nodal returns, nodal reversals, Saturn returns and the Chiron return are scanned for 90 years from your birth."
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "Düğüm dönüşleri, düğüm terslenmeleri, Satürn dönüşleri ve Chiron dönüşü doğumundan itibaren 90 yıl boyunca taranır."
+   "tr": "Tutulmalar iki uçtan",
+   "hazir": "Eclipses from both ends"
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "Tutulmalar iki uçtan"
+   "tr": "Önümüzdeki 3 yılın tutulmaları hem tutulma noktası hem karşı noktasıyla natal noktalarına karşılaştırılır; tutulmanın türü (tam, parçalı, yarı gölge) belirtilir.",
+   "hazir": "The eclipses of the next 3 years are compared with your natal points through both the eclipse point and its opposite point, and the type of each eclipse (total, partial, penumbral) is given."
   },
   {
    "id": 112,
-   "tur": "html",
-   "tr": "Önümüzdeki 3 yılın tutulmaları hem tutulma noktası hem karşı noktasıyla natal noktalarına karşılaştırılır; tutulmanın türü (tam, parçalı, yarı gölge) belirtilir."
-  },
-  {
-   "id": 113,
    "tur": "html",
    "tr": "Kimler için?",
    "hazir": "Who is it for?"
   },
   {
+   "id": 113,
+   "tur": "html",
+   "tr": "Hayatının anlamını arayan",
+   "hazir": "Searching for life's meaning"
+  },
+  {
    "id": 114,
    "tur": "html",
-   "tr": "Hayatının anlamını arayan"
+   "tr": "“Bu hayata ne için geldim?” sorusunu soranlara.",
+   "hazir": "For anyone asking, “Why did I come into this life?”"
   },
   {
    "id": 115,
    "tur": "html",
-   "tr": "“Bu hayata ne için geldim?” sorusunu soranlara."
+   "tr": "Aynı derslerle karşılaşan",
+   "hazir": "Facing the same lessons"
   },
   {
    "id": 116,
    "tur": "html",
-   "tr": "Aynı derslerle karşılaşan"
+   "tr": "Hayatında tekrar eden temaların nedenini anlamak isteyenlere.",
+   "hazir": "For anyone who wants to understand why the same themes keep coming back in their life."
   },
   {
    "id": 117,
    "tur": "html",
-   "tr": "Hayatında tekrar eden temaların nedenini anlamak isteyenlere."
+   "tr": "Ruhsal yolda olan",
+   "hazir": "On a spiritual path"
   },
   {
    "id": 118,
    "tur": "html",
-   "tr": "Ruhsal yolda olan"
+   "tr": "Maneviyat, şifa ve iç dönüşüm üzerine derinleşmek isteyenlere.",
+   "hazir": "For anyone who wants to go deeper into spirituality, healing and inner transformation."
   },
   {
    "id": 119,
-   "tur": "html",
-   "tr": "Maneviyat, şifa ve iç dönüşüm üzerine derinleşmek isteyenlere."
-  },
-  {
-   "id": 120,
    "tur": "html",
    "tr": "Nasıl çalışır?",
    "hazir": "How does it work?"
   },
   {
-   "id": 121,
+   "id": 120,
    "tur": "html",
    "tr": "Üç adımda raporun e-postanda.",
    "hazir": "Your report in your inbox in three steps."
   },
   {
-   "id": 122,
+   "id": 121,
    "tur": "html",
    "tr": "Bilgilerini gir",
    "hazir": "Enter your details"
   },
   {
-   "id": 123,
+   "id": 122,
    "tur": "html",
-   "tr": "Doğum tarihi, saati ve yerin. Düğümlerin evleri, 12. ev ve Vertex doğum saatine bağlı olduğu için doğum saati zorunludur."
+   "tr": "Doğum tarihi, saati ve yerin. Düğümlerin evleri, 12. ev ve Vertex doğum saatine bağlı olduğu için doğum saati zorunludur.",
+   "hazir": "Your birth date, time and place. Your birth time is required, because the houses of the nodes, the 12th house and the Vertex depend on it."
   },
   {
-   "id": 124,
+   "id": 123,
    "tur": "html",
    "tr": "Güvenle öde",
    "hazir": "Pay securely"
   },
   {
-   "id": 125,
+   "id": 124,
    "tur": "html",
    "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz.",
    "hazir": "Complete your payment by card through our secure checkout. Your card details are never stored."
   },
   {
-   "id": 126,
+   "id": 125,
    "tur": "html",
    "tr": "Hazır olunca e-postanda",
    "hazir": "In your inbox when it’s ready"
   },
   {
-   "id": 127,
+   "id": 126,
    "tur": "html",
    "tr": "Raporun sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin.",
    "hazir": "Your report is prepared just for you and sent to your inbox as a PDF when it’s ready. It’s yours to keep."
   },
   {
-   "id": 128,
+   "id": 127,
    "tur": "html",
-   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=karmik\">✦ Raporumu Hazırlat — ₺300</a>\n  "
+   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=karmik\">✦ Raporumu Hazırlat — ₺300</a>\n  ",
+   "hazir": "\n    <a class=\"dh-btn\" href=\"order.html?type=karmik\">✦ Get My Report — {{PRICE:karmik}}</a>\n  "
   },
   {
-   "id": 129,
+   "id": 128,
    "tur": "html",
    "tr": "Sıkça sorulan sorular",
    "hazir": "Frequently asked questions"
   },
   {
-   "id": 130,
+   "id": 129,
    "tur": "html",
    "tr": "Aklına takılanların cevabı burada.",
    "hazir": "Answers to the questions on your mind."
   },
   {
-   "id": 131,
+   "id": 130,
    "tur": "html",
    "tr": "Satın almadan önce örnek rapor görebilir miyim?",
    "hazir": "Can I see a sample report before I buy?"
   },
   {
-   "id": 132,
+   "id": 131,
    "tur": "html",
    "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır.",
    "hazir": "Yes. Use the “See the 3-page sample report” button on this page to open a 3-page sample version taken from a real report, using “Sample Person” details. The sample shows you 3 pages of the report; yours is fully personalized and prepared at full length."
   },
   {
+   "id": 132,
+   "tur": "html",
+   "tr": "Geçmiş yaşamımı anlatıyor mu?",
+   "hazir": "Does it tell me about my past life?"
+  },
+  {
    "id": 133,
    "tur": "html",
-   "tr": "Geçmiş yaşamımı anlatıyor mu?"
+   "tr": "Rapor kesin bir geçmiş yaşam hikâyesi uydurmaz. Güney Düğüm ve 12. ev gibi göstergeleri, geçmişten getirdiğin eğilimler ve armağanlar olarak sembolik ve zarif bir dille anlatır.",
+   "hazir": "The report doesn't make up a definite past-life story. It describes indicators such as the South Node and the 12th house as tendencies and gifts you bring from the past, in symbolic, gentle language."
   },
   {
    "id": 134,
-   "tur": "html",
-   "tr": "Rapor kesin bir geçmiş yaşam hikâyesi uydurmaz. Güney Düğüm ve 12. ev gibi göstergeleri, geçmişten getirdiğin eğilimler ve armağanlar olarak sembolik ve zarif bir dille anlatır."
-  },
-  {
-   "id": 135,
    "tur": "html",
    "tr": "Doğum saatim olmadan alabilir miyim?",
    "hazir": "Can I order without my birth time?"
   },
   {
+   "id": 135,
+   "tur": "html",
+   "tr": "Bu rapor için doğum saati zorunludur. Düğümlerin evleri, 12. ev ve Vertex doğum saatine bağlıdır.",
+   "hazir": "Your birth time is required for this report. The houses of the nodes, the 12th house and the Vertex depend on your birth time."
+  },
+  {
    "id": 136,
    "tur": "html",
-   "tr": "Bu rapor için doğum saati zorunludur. Düğümlerin evleri, 12. ev ve Vertex doğum saatine bağlıdır."
+   "tr": "Karmik eşikler ne demek?",
+   "hazir": "What are karmic thresholds?"
   },
   {
    "id": 137,
    "tur": "html",
-   "tr": "Karmik eşikler ne demek?"
+   "tr": "Ay Düğümleri yaklaşık 18,6 yılda, Satürn yaklaşık 29,5 yılda, Chiron yaklaşık 50 yılda doğumdaki yerine döner. Bu dönüşler hayatında yeniden yön belirlediğin eşiklerdir; rapor hepsini yaşlarıyla birlikte verir.",
+   "hazir": "The lunar nodes return to their birth position about every 18.6 years, Saturn about every 29.5 years and Chiron about every 50 years. These returns are thresholds where you set a new direction in your life, and the report gives them all with your ages."
   },
   {
    "id": 138,
-   "tur": "html",
-   "tr": "Ay Düğümleri yaklaşık 18,6 yılda, Satürn yaklaşık 29,5 yılda, Chiron yaklaşık 50 yılda doğumdaki yerine döner. Bu dönüşler hayatında yeniden yön belirlediğin eşiklerdir; rapor hepsini yaşlarıyla birlikte verir."
-  },
-  {
-   "id": 139,
    "tur": "html",
    "tr": "Raporum ne kadar sürede gelir?",
    "hazir": "How soon will I get my report?"
   },
   {
-   "id": 140,
+   "id": 139,
    "tur": "html",
    "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir. Gelen kutunda göremezsen spam / gereksiz ya da \"Tanıtımlar\" klasörünü kontrol etmeyi unutma.",
    "hazir": "Once your payment is confirmed, your report is prepared just for you and emailed as a PDF as soon as it's ready. If you don't see it in your inbox, check your spam/junk or \"Promotions\" folder."
   },
   {
-   "id": 141,
+   "id": 140,
    "tur": "html",
    "tr": "Rapor hangi formatta ve ne kadar uzunlukta geliyor?",
    "hazir": "What format is the report, and how long is it?"
   },
   {
-   "id": 142,
+   "id": 141,
    "tur": "html",
    "tr": "Rapor e-postana PDF olarak gelir ve 13+ sayfadır (verinin yoğunluğuna göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsin.",
    "hazir": "Your report is delivered to your inbox as a PDF and runs 13+ pages (it may be a little longer depending on how much your chart has to say). You can read it comfortably on a computer, on your phone or in print, and keep it forever."
   },
   {
-   "id": 143,
+   "id": 142,
    "tur": "html",
    "tr": "Ödeme güvenli mi?",
    "hazir": "Is payment secure?"
   },
   {
-   "id": 144,
+   "id": 143,
    "tur": "html",
    "tr": "Evet. Ödemen güvenli ödeme altyapısı üzerinden, SSL şifrelemeyle alınır; kart bilgilerin tarafımızca saklanmaz. Bilgilerin yalnızca raporunu hazırlamak için kullanılır, üçüncü kişilerle paylaşılmaz.",
    "hazir": "Yes. Payment goes through secure checkout with SSL encryption, and we never store your card details. Your information is used only to prepare your report and is never shared with third parties."
   },
   {
-   "id": 145,
+   "id": 144,
    "tur": "html",
    "tr": "İade veya iptal mümkün mü?",
    "hazir": "Can I get a refund or cancel?"
   },
   {
-   "id": 146,
+   "id": 145,
    "tur": "html",
    "tr": "Raporlar sana özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>.",
    "hazir": "Reports are personalized digital products created on demand, so they can't be refunded once they've been generated. But if a technical error means your report isn't generated or doesn't reach you, we'll generate it again or refund you. You'll find the details in our <a href=\"mesafeli-satis.html\">Terms of Sale</a>."
   },
   {
-   "id": 147,
+   "id": 146,
    "tur": "attr",
    "tr": "Konuyu yakından tanı",
    "ad": "aria-label",
    "hazir": "Get to know the topic"
   },
   {
-   "id": 148,
+   "id": 147,
    "tur": "html",
    "tr": "Konuyu yakından tanı",
    "hazir": "Get to know the topic"
   },
   {
-   "id": 149,
+   "id": 148,
    "tur": "html",
    "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır.",
    "hazir": "Before you get your report, or while you read it, these guides and free tools explain the basics in plain language."
   },
   {
-   "id": 150,
+   "id": 149,
    "tur": "html",
-   "tr": "<a href=\"/saturn-astrolojide.html\">Satürn astrolojide</a><a href=\"/pluton-astrolojide.html\">Plüton astrolojide</a><a href=\"/lilith-burcu-hesaplama.html\">Lilith burcu hesaplama</a><a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir?</a>"
+   "tr": "<a href=\"/saturn-astrolojide.html\">Satürn astrolojide</a><a href=\"/pluton-astrolojide.html\">Plüton astrolojide</a><a href=\"/lilith-burcu-hesaplama.html\">Lilith burcu hesaplama</a><a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir?</a>",
+   "hazir": "<a href=\"/saturn-astrolojide.html\">Saturn in astrology</a><a href=\"/pluton-astrolojide.html\">Pluto in astrology</a><a href=\"/lilith-burcu-hesaplama.html\">Black Moon Lilith calculator</a><a href=\"/dogum-haritasi-nedir.html\">What is a birth chart?</a>"
   },
   {
-   "id": 151,
+   "id": 150,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 152,
+   "id": 151,
    "tur": "html",
    "tr": "Tamamlayıcı raporlar",
    "hazir": "Complementary reports"
   },
   {
-   "id": 153,
+   "id": 152,
    "tur": "html",
    "tr": "Bu raporla birlikte iyi gider",
    "hazir": "Pairs well with this report"
   },
   {
-   "id": 154,
+   "id": 153,
    "tur": "html",
    "tr": "<b>Progresyon — Ruhsal Olgunlaşma Haritası</b><span>Hayat döngündeki evren, progres Ay&#x27;ın 3 yıllık takvimi ve yaklaşan dönüm noktaları.</span><em>12+ sayfa PDF · ₺300</em>",
    "hazir": "<b>Progressions — Your Inner Growth Chart</b><span>The stage you’re at in your life cycle, a 3-year calendar of your progressed Moon and the turning points coming up.</span><em>12+ page PDF · {{PRICE:progresyon}}</em>"
   },
   {
-   "id": 155,
+   "id": 154,
    "tur": "html",
    "tr": "<b>Vedik Doğum Haritası (Jyotiṣa)</b><span>Lagna, nakşatra, Rasi ve Navamşa, yogalar, Mangal doşa, Sade Sati ve gerçek tarihli daşa dönemleri.</span><em>12+ sayfa PDF · ₺350</em>",
    "hazir": "<b>Vedic Birth Chart (Jyotiṣa)</b><span>Lagna, nakshatras, Rasi and Navamsa, yogas, Mangal dosha, Sade Sati and dasha periods with real dates.</span><em>12+ page PDF · {{PRICE:vedik}}</em>"
   },
   {
-   "id": 156,
+   "id": 155,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 156,
+   "tur": "html",
+   "tr": "Ruhunun bir pusulası var",
+   "hazir": "Your soul has a compass"
+  },
+  {
    "id": 157,
    "tur": "html",
-   "tr": "Ruhunun bir pusulası var"
+   "tr": "Nereden geldiğini ve nereye yürüdüğünü haritanın en derin noktalarından birlikte okuyalım.",
+   "hazir": "Let's read where you come from and where you're headed, together, from the deepest points of your chart."
   },
   {
    "id": 158,
    "tur": "html",
-   "tr": "Nereden geldiğini ve nereye yürüdüğünü haritanın en derin noktalarından birlikte okuyalım."
+   "tr": "<b>₺300</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:progresyon}}</b> · one-time payment"
   },
   {
    "id": 159,
-   "tur": "html",
-   "tr": "<b>₺300</b> · tek seferlik ödeme"
-  },
-  {
-   "id": 160,
    "tur": "html",
    "tr": "✦ Raporumu Hazırlat",
    "hazir": "✦ Get My Report"
   },
   {
-   "id": 161,
+   "id": 160,
    "tur": "html",
    "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin",
    "hazir": "Delivered to your inbox when ready · a PDF that’s yours to keep"
   },
   {
-   "id": 162,
+   "id": 161,
    "tur": "html",
    "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  ",
    "hazir": "\n    Astro Yuvam reports are meant for self-awareness and guidance. They don't make definite predictions and are not a substitute for medical, psychological, legal or financial advice. Your decisions are always your own.\n  "
   },
   {
-   "id": 163,
+   "id": 162,
    "tur": "html",
    "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n",
    "hazir": "\n  © 2026 Astro Yuvam — All rights reserved.<br>\n  <a href=\"/hakkimizda.html\">About Us</a> · <a href=\"/fiyatlar.html\">Prices</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Free Tools</a><br>\n  <a href=\"gizlilik-kvkk.html\">Privacy Policy</a> ·\n  <a href=\"mesafeli-satis.html\">Distance Sales Agreement</a>\n"
   },
   {
-   "id": 164,
+   "id": 163,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 165,
+   "id": 164,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 166,
+   "id": 165,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 167,
+   "id": 166,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"
   },
   {
-   "id": 168,
+   "id": 167,
    "tur": "js",
    "tr": "\"ornek-karmik-harita-raporu.pdf\"",
    "baglam": "addEventListener(\"load\",function(){setTimeout(function(){try{fetch(\"ornek-karmik-harita-raporu.pdf\",{method:\"HEAD\"}).then(function(r){if(r.ok)document.getElementById(\"ornek-pdf\")."

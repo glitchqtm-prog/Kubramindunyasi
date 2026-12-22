@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,13 +35,15 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Yengeç Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu | Astro Yuvam"
+   "tr": "Yengeç Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu | Astro Yuvam",
+   "hazir": "Cancer Traits: Woman, Man, Dates &amp; Compatibility | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Yengeç burcu özellikleri: karakteri, kadını ve erkeği, hangi ay/tarihleri, hangi element ve grup, sembolü, İngilizcesi (Cancer), aşk ve kariyer, uyumlu ve zorlu burçları, yükselen Yengeç. Etkileşimli kişilik radarı, zodyak matrisi ve uyum gezgini ile dürüst, sembolik bir rehber.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Cancer traits: dates (June 21 – July 22), water element, symbol, the Cancer woman and man, love, career, rising sign and compatibility, plus interactive tools."
   },
   {
    "id": 7,
@@ -48,6 +51,12 @@
    "tr": [
     "Yengeç Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu",
     "Yengeç burcunun karakteri, kadını ve erkeği, hangi ay/tarihleri, elementi ve niteliği, sembolü, İngilizcesi, aşk ve kariyer hayatı, uyumlu ve zorlu burçları, yükselen Yengeç ve sık sorulan sorular.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Cancer Traits: Woman, Man, Dates, Element & Compatibility",
+    "The Cancer personality, the Cancer woman and man, dates and season, element and modality, symbol, name origin, love and career, best and most challenging matches, Cancer rising and frequently asked questions.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -72,6 +81,24 @@
     "Yengeç burcu erkeği duygusal, koruyucu ve ailesine bağlıdır.",
     "Yengeç burcu hangi burçlarla zorlanır?",
     "Yengeç; Terazi ve Koç ve benzeri farklı ritimli burçlarla daha çok sabır ve anlayış gerektiren bir dinamik yaşayabilir. Ancak astrolojide uyumsuzluk bir kader değil, farklı ritimlerin karşılaşmasıdır."
+   ],
+   "hazir": [
+    "What are the Cancer dates?",
+    "Cancer covers people born between June 21 and July 22. It falls at the start of summer, belongs to the water element and the cardinal modality, and is ruled by the Moon.",
+    "What element is Cancer?",
+    "Cancer is a water sign. Water stands for emotion, intuition, empathy and depth. The other water signs are Scorpio and Pisces.",
+    "Is Cancer cardinal, fixed or mutable?",
+    "Cancer is a cardinal sign. Cardinal signs open a season and carry the energy of starting things, setting them in motion and taking the lead.",
+    "What does Cancer mean?",
+    "Cancer is Latin for “crab,” and its symbol is ♋. In Turkish the sign is called Yengeç, which also means crab.",
+    "Who is Cancer most compatible with?",
+    "Cancer tends to get along naturally with Scorpio, Pisces, Virgo and Taurus. Still, real compatibility depends on both people’s full birth charts, not just their Sun signs.",
+    "What is a Cancer woman like?",
+    "The Cancer woman is warm, caring and deeply intuitive.",
+    "What is a Cancer man like?",
+    "The Cancer man is emotional, protective and devoted to his family.",
+    "Which signs are least compatible with Cancer?",
+    "With Libra, Aries and other signs that move to a different rhythm, Cancer may face a dynamic that calls for more patience and understanding. In astrology, though, incompatibility isn’t fate; it’s two different rhythms meeting."
    ]
   },
   {
@@ -85,13 +112,15 @@
    "id": 10,
    "tur": "attr",
    "tr": "Yengeç Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Cancer Traits: Woman, Man, Dates & Compatibility | Astro Yuvam"
   },
   {
    "id": 11,
    "tur": "attr",
    "tr": "Yengeç burcu özellikleri: karakteri, kadını ve erkeği, hangi ay/tarihleri, hangi element ve grup, sembolü, İngilizcesi (Cancer), aşk ve kariyer, uyumlu ve zorlu burçları, yükselen Yengeç. Etkileşimli kişilik radarı, zodyak matrisi ve uyum gezgini ile dürüst, sembolik bir rehber.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Cancer traits: dates (June 21 – July 22), water element, symbol, the Cancer woman and man, love, career, rising sign and compatibility, plus interactive tools."
   },
   {
    "id": 12,
@@ -146,929 +175,1035 @@
   {
    "id": 20,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 21,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 21,
+   "tur": "html",
+   "tr": "Yengeç Burcu",
+   "hazir": "Cancer"
+  },
+  {
    "id": 22,
    "tur": "html",
-   "tr": "Yengeç Burcu"
+   "tr": "<b>Su</b> · <b>Öncü</b> · Yönetici: <b>Ay</b> · 21 Haziran – 22 Temmuz · <b>Cancer</b>",
+   "hazir": "<b>Water</b> · <b>Cardinal</b> · Ruler: <b>The Moon</b> · June 21 – July 22 · <b>The Crab</b>"
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "<b>Su</b> · <b>Öncü</b> · Yönetici: <b>Ay</b> · 21 Haziran – 22 Temmuz · <b>Cancer</b>"
+   "tr": "<span>Şefkatli</span><span>Sezgisel</span><span>Koruyucu</span><span>Sadık</span>",
+   "hazir": "<span>Caring</span><span>Intuitive</span><span>Protective</span><span>Loyal</span>"
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "<span>Şefkatli</span><span>Sezgisel</span><span>Koruyucu</span><span>Sadık</span>"
+   "tr": "Yengeç, suyun şefkatli ve koruyucu gücüdür; Ay tarafından yönetilir. Duygunun, sezginin, yuvanın ve derin bağların burcudur.",
+   "hazir": "Cancer is the caring, protective power of water, ruled by the Moon. It’s the sign of feeling, intuition, home and deep bonds."
   },
   {
    "id": 25,
-   "tur": "html",
-   "tr": "Yengeç, suyun şefkatli ve koruyucu gücüdür; Ay tarafından yönetilir. Duygunun, sezginin, yuvanın ve derin bağların burcudur."
-  },
-  {
-   "id": 26,
    "tur": "html",
    "tr": "<span class=\"bi-kicker\">✦ Burç İmzası</span><span class=\"bi-ipucu\">Çarktaki bir sembole dokun → o burcun künyesini ve element üçgenini gör</span>",
    "hazir": "<span class=\"bi-kicker\">✦ Sign Signature</span><span class=\"bi-ipucu\">Tap a symbol on the wheel → see that sign’s profile and its element triangle</span>"
   },
   {
-   "id": 27,
+   "id": 26,
    "tur": "attr",
    "tr": "Yengeç burcu ve Su element üçgeni",
-   "ad": "aria-label"
+   "ad": "aria-label",
+   "hazir": "Cancer and the water element triangle"
   },
   {
-   "id": 28,
+   "id": 27,
    "tur": "attr",
    "tr": "Koç",
    "ad": "aria-label",
    "hazir": "Aries"
   },
   {
-   "id": 29,
+   "id": 28,
    "tur": "attr",
    "tr": "Boğa",
    "ad": "aria-label",
    "hazir": "Taurus"
   },
   {
-   "id": 30,
+   "id": 29,
    "tur": "attr",
    "tr": "İkizler",
    "ad": "aria-label",
    "hazir": "Gemini"
   },
   {
-   "id": 31,
+   "id": 30,
    "tur": "attr",
    "tr": "Yengeç",
    "ad": "aria-label",
    "hazir": "Cancer"
   },
   {
-   "id": 32,
+   "id": 31,
    "tur": "attr",
    "tr": "Aslan",
    "ad": "aria-label",
    "hazir": "Leo"
   },
   {
-   "id": 33,
+   "id": 32,
    "tur": "attr",
    "tr": "Başak",
    "ad": "aria-label",
    "hazir": "Virgo"
   },
   {
-   "id": 34,
+   "id": 33,
    "tur": "attr",
    "tr": "Terazi",
    "ad": "aria-label",
    "hazir": "Libra"
   },
   {
-   "id": 35,
+   "id": 34,
    "tur": "attr",
    "tr": "Akrep",
    "ad": "aria-label",
    "hazir": "Scorpio"
   },
   {
-   "id": 36,
+   "id": 35,
    "tur": "attr",
    "tr": "Yay",
    "ad": "aria-label",
    "hazir": "Sagittarius"
   },
   {
-   "id": 37,
+   "id": 36,
    "tur": "attr",
    "tr": "Oğlak",
    "ad": "aria-label",
    "hazir": "Capricorn"
   },
   {
-   "id": 38,
+   "id": 37,
    "tur": "attr",
    "tr": "Kova",
    "ad": "aria-label",
    "hazir": "Aquarius"
   },
   {
-   "id": 39,
+   "id": 38,
    "tur": "attr",
    "tr": "Balık",
    "ad": "aria-label",
    "hazir": "Pisces"
   },
   {
+   "id": 39,
+   "tur": "html",
+   "tr": "Yengeç",
+   "hazir": "Cancer"
+  },
+  {
    "id": 40,
    "tur": "html",
-   "tr": "Yengeç"
+   "tr": "Yengeç Burcu",
+   "hazir": "Cancer"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Yengeç Burcu"
+   "tr": "21 Haziran – 22 Temmuz",
+   "hazir": "June 21 – July 22"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "21 Haziran – 22 Temmuz"
+   "tr": "<span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:#6fb3d9\"></span>Su</span>",
+   "hazir": "<span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:#6fb3d9\"></span>Water</span>"
   },
   {
    "id": 43,
-   "tur": "html",
-   "tr": "<span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:#6fb3d9\"></span>Su</span>"
-  },
-  {
-   "id": 44,
    "tur": "html",
    "tr": "<span class=\"bi-et\">Nitelik</span><span class=\"bi-vl\" id=\"bi-nit\">Öncü</span>",
    "hazir": "<span class=\"bi-et\">Modality</span><span class=\"bi-vl\" id=\"bi-nit\">Cardinal</span>"
   },
   {
+   "id": 44,
+   "tur": "html",
+   "tr": "<span class=\"bi-et\">Yönetici</span><span class=\"bi-vl\" id=\"bi-yon\">Ay</span>",
+   "hazir": "<span class=\"bi-et\">Ruler</span><span class=\"bi-vl\" id=\"bi-yon\">The Moon</span>"
+  },
+  {
    "id": 45,
    "tur": "html",
-   "tr": "<span class=\"bi-et\">Yönetici</span><span class=\"bi-vl\" id=\"bi-yon\">Ay</span>"
+   "tr": "<span class=\"bi-et\">Kutup</span><span class=\"bi-vl\" id=\"bi-kut\">Negatif · dişil</span>",
+   "hazir": "<span class=\"bi-et\">Polarity</span><span class=\"bi-vl\" id=\"bi-kut\">Negative · feminine</span>"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "<span class=\"bi-et\">Kutup</span><span class=\"bi-vl\" id=\"bi-kut\">Negatif · dişil</span>"
+   "tr": "Element kardeşleri (Su üçgeni)",
+   "hazir": "Element siblings (water triangle)"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Element kardeşleri (Su üçgeni)"
+   "tr": "<a class=\"bi-cip\" href=\"/akrep-burcu.html\"><b style=\"color:#6fb3d9\">♏︎</b> Akrep</a><a class=\"bi-cip\" href=\"/balik-burcu.html\"><b style=\"color:#6fb3d9\">♓︎</b> Balık</a>",
+   "hazir": "<a class=\"bi-cip\" href=\"/akrep-burcu.html\"><b style=\"color:#6fb3d9\">♏︎</b> Scorpio</a><a class=\"bi-cip\" href=\"/balik-burcu.html\"><b style=\"color:#6fb3d9\">♓︎</b> Pisces</a>"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "<a class=\"bi-cip\" href=\"/akrep-burcu.html\"><b style=\"color:#6fb3d9\">♏︎</b> Akrep</a><a class=\"bi-cip\" href=\"/balik-burcu.html\"><b style=\"color:#6fb3d9\">♓︎</b> Balık</a>"
+   "tr": "Yengeç burcu sayfası →",
+   "hazir": "Cancer sign page →"
   },
   {
    "id": 49,
-   "tur": "html",
-   "tr": "Yengeç burcu sayfası →"
-  },
-  {
-   "id": 50,
    "tur": "attr",
    "tr": "İçindekiler",
    "ad": "aria-label",
    "hazir": "Table of contents"
   },
   {
-   "id": 51,
+   "id": 50,
    "tur": "html",
    "tr": "İçindekiler",
    "hazir": "Contents"
   },
   {
+   "id": 51,
+   "tur": "html",
+   "tr": "<a href=\"#ozellikleri\">Yengeç Burcu Özellikleri</a>",
+   "hazir": "<a href=\"#ozellikleri\">Cancer Traits</a>"
+  },
+  {
    "id": 52,
    "tur": "html",
-   "tr": "<a href=\"#ozellikleri\">Yengeç Burcu Özellikleri</a>"
+   "tr": "<a href=\"#hangi-ay\">Hangi Ay? Tarihleri</a>",
+   "hazir": "<a href=\"#hangi-ay\">Cancer Dates</a>"
   },
   {
    "id": 53,
-   "tur": "html",
-   "tr": "<a href=\"#hangi-ay\">Hangi Ay? Tarihleri</a>",
-   "hazir": "<a href=\"#hangi-ay\">Aries Dates</a>"
-  },
-  {
-   "id": 54,
    "tur": "html",
    "tr": "<a href=\"#element\">Hangi Element?</a>",
    "hazir": "<a href=\"#element\">Element</a>"
   },
   {
-   "id": 55,
+   "id": 54,
    "tur": "html",
    "tr": "<a href=\"#grup\">Hangi Grup? (Nitelik)</a>",
    "hazir": "<a href=\"#grup\">Modality</a>"
   },
   {
-   "id": 56,
+   "id": 55,
    "tur": "html",
    "tr": "<a href=\"#sembol\">Sembolü ve Anlamı</a>",
    "hazir": "<a href=\"#sembol\">Symbol and Meaning</a>"
   },
   {
-   "id": 57,
+   "id": 56,
    "tur": "html",
    "tr": "<a href=\"#ingilizce\">İngilizcesi</a>",
    "hazir": "<a href=\"#ingilizce\">Name and Origin</a>"
   },
   {
-   "id": 58,
+   "id": 57,
    "tur": "html",
    "tr": "<a href=\"#radar\">Kişilik Radarı</a>",
    "hazir": "<a href=\"#radar\">Personality Radar</a>"
   },
   {
-   "id": 59,
+   "id": 58,
    "tur": "html",
    "tr": "<a href=\"#matris\">Zodyak Matrisi</a>",
    "hazir": "<a href=\"#matris\">Zodiac Matrix</a>"
   },
   {
+   "id": 59,
+   "tur": "html",
+   "tr": "<a href=\"#kadin\">Yengeç Burcu Kadını</a>",
+   "hazir": "<a href=\"#kadin\">The Cancer Woman</a>"
+  },
+  {
    "id": 60,
    "tur": "html",
-   "tr": "<a href=\"#kadin\">Yengeç Burcu Kadını</a>"
+   "tr": "<a href=\"#erkek\">Yengeç Burcu Erkeği</a>",
+   "hazir": "<a href=\"#erkek\">The Cancer Man</a>"
   },
   {
    "id": 61,
-   "tur": "html",
-   "tr": "<a href=\"#erkek\">Yengeç Burcu Erkeği</a>"
-  },
-  {
-   "id": 62,
    "tur": "html",
    "tr": "<a href=\"#ask\">Aşk ve İlişkiler</a>",
    "hazir": "<a href=\"#ask\">Love and Relationships</a>"
   },
   {
-   "id": 63,
+   "id": 62,
    "tur": "html",
    "tr": "<a href=\"#kariyer\">Kariyer ve Para</a>",
    "hazir": "<a href=\"#kariyer\">Career and Money</a>"
   },
   {
-   "id": 64,
+   "id": 63,
    "tur": "html",
-   "tr": "<a href=\"#yukselen\">Yükselen Yengeç</a>"
+   "tr": "<a href=\"#yukselen\">Yükselen Yengeç</a>",
+   "hazir": "<a href=\"#yukselen\">Cancer Rising</a>"
   },
   {
-   "id": 65,
+   "id": 64,
    "tur": "html",
    "tr": "<a href=\"#uyum\">Uyumlu &amp; Zorlu Burçlar</a>",
    "hazir": "<a href=\"#uyum\">Best &amp; Challenging Matches</a>"
   },
   {
-   "id": 66,
+   "id": 65,
    "tur": "html",
-   "tr": "<a href=\"#unluler\">Ünlü Yengeç Burçları</a>"
+   "tr": "<a href=\"#unluler\">Ünlü Yengeç Burçları</a>",
+   "hazir": "<a href=\"#unluler\">Famous Cancers</a>"
   },
   {
-   "id": 67,
+   "id": 66,
    "tur": "html",
    "tr": "<a href=\"#gunluk\">Günlük &amp; Haftalık Yorum</a>",
    "hazir": "<a href=\"#gunluk\">Weekly &amp; Yearly Horoscope</a>"
   },
   {
-   "id": 68,
+   "id": 67,
    "tur": "html",
    "tr": "<a href=\"#sss\">Sık Sorulan Sorular</a>",
    "hazir": "<a href=\"#sss\">FAQ</a>"
   },
   {
+   "id": 68,
+   "tur": "html",
+   "tr": "Yengeç Burcu Özellikleri ve Karakteri",
+   "hazir": "Cancer Traits and Personality"
+  },
+  {
    "id": 69,
    "tur": "html",
-   "tr": "Yengeç Burcu Özellikleri ve Karakteri"
+   "tr": "Yengeç enerjisi derin, duygusal ve koruyucudur. Sevdiklerine bağlıdır; onları kollar, besler ve bir yuva kurar. Kabuğunun altında son derece hassas ve sezgisel bir kalp taşır.",
+   "hazir": "Cancer energy is deep, emotional and protective. It is devoted to the people it loves; it watches over them, nurtures them and builds a home. Under its shell, it carries an extremely sensitive and intuitive heart."
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Yengeç enerjisi derin, duygusal ve koruyucudur. Sevdiklerine bağlıdır; onları kollar, besler ve bir yuva kurar. Kabuğunun altında son derece hassas ve sezgisel bir kalp taşır."
+   "tr": "Yönetici gökcismi Ay, Yengeç&#x27;e güçlü bir duygusal zenginlik, sezgi ve hafıza kazandırır. Ruh hali gökyüzündeki Ay gibi evreler halinde değişir; hisleri onun pusulasıdır.",
+   "hazir": "The Moon, Cancer’s ruler, gives it rich emotions, intuition and a strong memory. Its moods change in phases, like the Moon in the sky, and its feelings are its compass."
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "Yönetici gökcismi Ay, Yengeç&#x27;e güçlü bir duygusal zenginlik, sezgi ve hafıza kazandırır. Ruh hali gökyüzündeki Ay gibi evreler halinde değişir; hisleri onun pusulasıdır."
+   "tr": "En büyük gücü şefkati ve sadakatidir; sevdiği için her şeyi yapar. Zorlandığı nokta ise alınganlık ve geçmişe tutunmak — incindiğinde kabuğuna çekilir, eski kırgınlıkları bırakmak ona zaman alır.",
+   "hazir": "Its greatest strengths are compassion and loyalty: it will do anything for the people it loves. Where it struggles is touchiness and holding on to the past. When it gets hurt, it retreats into its shell, and letting go of old wounds takes time."
   },
   {
    "id": 72,
-   "tur": "html",
-   "tr": "En büyük gücü şefkati ve sadakatidir; sevdiği için her şeyi yapar. Zorlandığı nokta ise alınganlık ve geçmişe tutunmak — incindiğinde kabuğuna çekilir, eski kırgınlıkları bırakmak ona zaman alır."
-  },
-  {
-   "id": 73,
    "tur": "html",
    "tr": "Element",
    "hazir": "Element"
   },
   {
-   "id": 74,
+   "id": 73,
    "tur": "html",
-   "tr": "Su"
+   "tr": "Su",
+   "hazir": "Water"
   },
   {
-   "id": 75,
+   "id": 74,
    "tur": "html",
    "tr": "Nitelik",
    "hazir": "Modality"
   },
   {
-   "id": 76,
+   "id": 75,
    "tur": "html",
    "tr": "Öncü",
    "hazir": "Cardinal"
   },
   {
-   "id": 77,
+   "id": 76,
    "tur": "html",
    "tr": "Yönetici",
    "hazir": "Ruler"
   },
   {
-   "id": 78,
+   "id": 77,
    "tur": "html",
-   "tr": "Ay"
+   "tr": "Ay",
+   "hazir": "The Moon"
   },
   {
-   "id": 79,
+   "id": 78,
    "tur": "html",
    "tr": "Tarihler",
    "hazir": "Dates"
   },
   {
-   "id": 80,
+   "id": 79,
    "tur": "html",
-   "tr": "21 Haziran – 22 Temmuz"
+   "tr": "21 Haziran – 22 Temmuz",
+   "hazir": "June 21 – July 22"
   },
   {
-   "id": 81,
+   "id": 80,
    "tur": "html",
    "tr": "Sembol",
    "hazir": "Symbol"
   },
   {
-   "id": 82,
+   "id": 81,
    "tur": "html",
-   "tr": "♋︎ Yengeç"
+   "tr": "♋︎ Yengeç",
+   "hazir": "♋︎ The Crab"
   },
   {
-   "id": 83,
+   "id": 82,
    "tur": "html",
    "tr": "İngilizce",
    "hazir": "Latin name"
   },
   {
+   "id": 83,
+   "tur": "html",
+   "tr": "Cancer",
+   "hazir": "Cancer"
+  },
+  {
    "id": 84,
    "tur": "html",
-   "tr": "Cancer"
+   "tr": "Yengeç Burcu Hangi Ay? Tarihleri ve Mevsimi",
+   "hazir": "Cancer Dates: When Is Cancer Season?"
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "Yengeç Burcu Hangi Ay? Tarihleri ve Mevsimi"
+   "tr": "<b>Yengeç burcu 21 Haziran – 22 Temmuz</b> tarihleri arasında doğanları kapsar ve <b>Yazın başlangıcı</b>na denk gelir.",
+   "hazir": "<b>Cancer runs from June 21 to July 22</b> and falls at <b>the start of summer</b>."
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "<b>Yengeç burcu 21 Haziran – 22 Temmuz</b> tarihleri arasında doğanları kapsar ve <b>Yazın başlangıcı</b>na denk gelir."
+   "tr": "Yazın başlangıcı döneminde doğan Yengeç, su elementinin ve öncü niteliğin enerjisini taşır. Bu mevsimsel zemin, burcun temel karakterini besleyen ilk katmandır.",
+   "hazir": "Born as summer begins, Cancer carries the energy of the water element and the cardinal modality. This seasonal backdrop is the first layer that feeds the sign’s core character."
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "Yazın başlangıcı döneminde doğan Yengeç, su elementinin ve öncü niteliğin enerjisini taşır. Bu mevsimsel zemin, burcun temel karakterini besleyen ilk katmandır."
+   "tr": "Yengeç Burcu Hangi Element?",
+   "hazir": "What Element Is Cancer?"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "Yengeç Burcu Hangi Element?"
+   "tr": "Yengeç bir <b>su burcudur</b>. Su elementi duygu, sezgi, empati ve derinlik enerjisini temsil eder. Diğer su burçları <a href=\"/akrep-burcu.html\">Akrep</a> ve <a href=\"/balik-burcu.html\">Balık</a>'dır — bu üçü birlikte \"su üçgenini\" oluşturur.",
+   "hazir": "Cancer is a <b>water sign</b>. The water element stands for emotion, intuition, empathy and depth. The other water signs are <a href=\"/akrep-burcu.html\">Scorpio</a> and <a href=\"/balik-burcu.html\">Pisces</a>, and together the three form the “water triangle.”"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "Yengeç bir <b>su burcudur</b>. Su elementi duygu, sezgi, empati ve derinlik enerjisini temsil eder. Diğer su burçları <a href=\"/akrep-burcu.html\">Akrep</a> ve <a href=\"/balik-burcu.html\">Balık</a>'dır — bu üçü birlikte \"su üçgenini\" oluşturur."
+   "tr": "Su elementi Yengeç&#x27;e duygu, sezgi ve empati verir. Dünyayı hislerle okur; mantıktan önce kalbiyle anlar ve derin bir iç dünyaya sahiptir.",
+   "hazir": "Water gives Cancer emotion, intuition and empathy. It reads the world through feelings, understands with its heart before its head and has a rich inner world."
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "Su elementi Yengeç&#x27;e duygu, sezgi ve empati verir. Dünyayı hislerle okur; mantıktan önce kalbiyle anlar ve derin bir iç dünyaya sahiptir."
+   "tr": "Yengeç Burcu Hangi Grup? (Nitelik)",
+   "hazir": "What Modality Is Cancer? (Cardinal)"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "Yengeç Burcu Hangi Grup? (Nitelik)"
+   "tr": "Yengeç <b>öncü</b> gruptandır. Öncü burçlar bir mevsimi başlatır ve başlatma, harekete geçirme, liderlik enerjisi taşır. Diğer öncü burçları <a href=\"/koc-burcu.html\">Koç</a>, <a href=\"/terazi-burcu.html\">Terazi</a>, <a href=\"/oglak-burcu.html\">Oğlak</a>'dır.",
+   "hazir": "Cancer is a <b>cardinal</b> sign. Cardinal signs open a season and carry the energy of starting things, setting them in motion and taking the lead. The other cardinal signs are <a href=\"/koc-burcu.html\">Aries</a>, <a href=\"/terazi-burcu.html\">Libra</a> and <a href=\"/oglak-burcu.html\">Capricorn</a>."
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Yengeç <b>öncü</b> gruptandır. Öncü burçlar bir mevsimi başlatır ve başlatma, harekete geçirme, liderlik enerjisi taşır. Diğer öncü burçları <a href=\"/koc-burcu.html\">Koç</a>, <a href=\"/terazi-burcu.html\">Terazi</a>, <a href=\"/oglak-burcu.html\">Oğlak</a>'dır."
+   "tr": "Yengeç öncü bir burç olduğu için duygusal alanda başlatıcıdır; bir yuva, bir bağ, bir aile kurma enerjisi taşır. Şefkatiyle öncülük eder, sevgiyle harekete geçirir. Aşağıdaki <b>Zodyak Konum Matrisi</b>'nde Yengeç'ın element ve niteliğe göre nerede durduğunu görebilirsin.",
+   "hazir": "As a cardinal sign, Cancer is an initiator in the emotional realm, carrying the energy to build a home, a bond, a family. It leads with compassion and moves people with love. In the <b>Zodiac Position Matrix</b> below, you can see where Cancer sits by element and modality."
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "Yengeç öncü bir burç olduğu için duygusal alanda başlatıcıdır; bir yuva, bir bağ, bir aile kurma enerjisi taşır. Şefkatiyle öncülük eder, sevgiyle harekete geçirir. Aşağıdaki <b>Zodyak Konum Matrisi</b>'nde Yengeç'ın element ve niteliğe göre nerede durduğunu görebilirsin."
+   "tr": "Yengeç Burcu Sembolü ve Anlamı",
+   "hazir": "Cancer Symbol and Meaning"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "Yengeç Burcu Sembolü ve Anlamı"
+   "tr": "Yengeç burcunun sembolü, <b>yengecin kıskaçlarını</b> ya da içe kıvrılan iki dalgayı temsil eder. Koruyucu kabuk, şefkat ve duyguların gelgitini simgeler.",
+   "hazir": "The Cancer symbol represents <b>the claws of a crab</b>, or two waves curling inward. It stands for the protective shell, compassion and the ebb and flow of emotions."
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "Yengeç burcunun sembolü, <b>yengecin kıskaçlarını</b> ya da içe kıvrılan iki dalgayı temsil eder. Koruyucu kabuk, şefkat ve duyguların gelgitini simgeler."
+   "tr": "Yengeç Burcu İngilizce (Cancer)",
+   "hazir": "What Does Cancer Mean? Name and Origin"
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "Yengeç Burcu İngilizce (Cancer)"
+   "tr": "<b>Cancer</b><span>— \"yengeç\" anlamına gelir · sembolü ♋ · telaffuz: \"Kensır\"</span>",
+   "hazir": "<b>Cancer</b><span>— Latin for “crab” · symbol ♋ · pronounced “KAN-ser”</span>"
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "<b>Cancer</b><span>— \"yengeç\" anlamına gelir · sembolü ♋ · telaffuz: \"Kensır\"</span>"
+   "tr": "Yengeç burcu İngilizce <b>Cancer</b> olarak yazılır. Uluslararası astroloji kaynaklarında burcu bu adla arayabilirsin.",
+   "hazir": "The name <b>Cancer</b> comes from Latin and means “crab.” In Greek mythology, the crab is linked to Karkinos, the crab sent against Heracles. In Turkish, the sign is called Yengeç, which also means crab."
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "Yengeç burcu İngilizce <b>Cancer</b> olarak yazılır. Uluslararası astroloji kaynaklarında burcu bu adla arayabilirsin."
+   "tr": "Yengeç Burcu Kişilik Radarı",
+   "hazir": "Cancer Personality Radar"
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "Yengeç Burcu Kişilik Radarı"
+   "tr": "Yengeç'ın baskın enerjilerini altı eksende görselleştirdik. Bu değerler kesin bir ölçüm değil; burcun arketip eğilimlerini gösteren sembolik bir haritadır.",
+   "hazir": "We’ve mapped the dominant energies of Cancer across six axes. These values aren’t a precise measurement; they’re a symbolic map of the sign’s archetypal tendencies."
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "Yengeç'ın baskın enerjilerini altı eksende görselleştirdik. Bu değerler kesin bir ölçüm değil; burcun arketip eğilimlerini gösteren sembolik bir haritadır."
+   "tr": "Zodyak Konum Matrisi — Yengeç Nerede?",
+   "hazir": "Zodiac Position Matrix — Where Does Cancer Sit?"
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "Zodyak Konum Matrisi — Yengeç Nerede?"
+   "tr": "Her burç bir element ve bir niteliğin kesişiminde tek bir kareye oturur. Aşağıdaki matriste herhangi bir kareye dokunarak o burcun sayfasına gidebilirsin.",
+   "hazir": "Every sign occupies a single square where one element meets one modality. Tap any square in the matrix below to go to that sign’s page."
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "Her burç bir element ve bir niteliğin kesişiminde tek bir kareye oturur. Aşağıdaki matriste herhangi bir kareye dokunarak o burcun sayfasına gidebilirsin."
+   "tr": "Yengeç Burcu Kadını",
+   "hazir": "The Cancer Woman"
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Yengeç Burcu Kadını"
+   "tr": "Yengeç burcu kadını sıcak, şefkatli ve sezgisi güçlüdür. Sevdiklerini kanatları altına alır; derin bir duygusal zekâsı ve koruyucu bir kalbi vardır.",
+   "hazir": "The Cancer woman is warm, caring and deeply intuitive. She takes the people she loves under her wing, and she has deep emotional intelligence and a protective heart."
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "Yengeç burcu kadını sıcak, şefkatli ve sezgisi güçlüdür. Sevdiklerini kanatları altına alır; derin bir duygusal zekâsı ve koruyucu bir kalbi vardır."
+   "tr": "İlişkilerde güven, yakınlık ve duygusal derinlik arar. Kendini güvende hissettiğinde son derece sadık ve besleyicidir; ama incindiğinde kabuğuna çekilip kendini korumaya alır.",
+   "hazir": "In relationships she looks for trust, closeness and emotional depth. When she feels safe, she is extremely loyal and nurturing; when she gets hurt, she pulls back into her shell to protect herself."
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "İlişkilerde güven, yakınlık ve duygusal derinlik arar. Kendini güvende hissettiğinde son derece sadık ve besleyicidir; ama incindiğinde kabuğuna çekilip kendini korumaya alır."
+   "tr": "Yengeç Burcu Erkeği",
+   "hazir": "The Cancer Man"
   },
   {
    "id": 106,
    "tur": "html",
-   "tr": "Yengeç Burcu Erkeği"
+   "tr": "Yengeç burcu erkeği duygusal, koruyucu ve ailesine bağlıdır. Yumuşak kalbini bazen sert bir kabuğun altında saklar; ama sevdiğine karşı son derece şefkatli ve özenlidir.",
+   "hazir": "The Cancer man is emotional, protective and devoted to his family. He sometimes hides his soft heart under a tough shell, but with the people he loves he is extremely tender and attentive."
   },
   {
    "id": 107,
    "tur": "html",
-   "tr": "Yengeç burcu erkeği duygusal, koruyucu ve ailesine bağlıdır. Yumuşak kalbini bazen sert bir kabuğun altında saklar; ama sevdiğine karşı son derece şefkatli ve özenlidir."
+   "tr": "Aşkta güven ve yakınlık ister; duygusal bir bağ kurmadan kendini açmaz. Bir kez bağlandığında sadık, sıcak ve derinden ilgilidir; yuva onun için kutsaldır.",
+   "hazir": "In love he wants trust and closeness, and he doesn’t open up until there’s an emotional bond. Once he commits, he is loyal, warm and deeply caring; home is sacred to him."
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "Aşkta güven ve yakınlık ister; duygusal bir bağ kurmadan kendini açmaz. Bir kez bağlandığında sadık, sıcak ve derinden ilgilidir; yuva onun için kutsaldır."
+   "tr": "Aşk ve İlişkilerde Yengeç",
+   "hazir": "Cancer in Love and Relationships"
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Aşk ve İlişkilerde Yengeç"
+   "tr": "Aşkta Yengeç derin, şefkatli ve koruyucudur. Bağ kurmak için güvene ve duygusal yakınlığa ihtiyaç duyar; sevdiğini besler, kollar ve bir sığınak sunar. Sadakat onun için esastır.",
+   "hazir": "In love, Cancer is deep, caring and protective. It needs trust and emotional closeness to bond; it nurtures and looks after the person it loves and offers a safe harbor. Loyalty is non-negotiable."
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "Aşkta Yengeç derin, şefkatli ve koruyucudur. Bağ kurmak için güvene ve duygusal yakınlığa ihtiyaç duyar; sevdiğini besler, kollar ve bir sığınak sunar. Sadakat onun için esastır."
+   "tr": "Alınganlığı ve geçmişe tutunması zaman zaman ilişkiyi zorlayabilir. Ona güven veren, duygularına saygı gösteren bir partnerle en sıcak, en cömert ve en huzurlu halindedir.",
+   "hazir": "Its touchiness and tendency to hold on to the past can sometimes strain a relationship. With a partner who makes it feel safe and respects its feelings, Cancer is at its warmest, most generous and most at peace."
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "Alınganlığı ve geçmişe tutunması zaman zaman ilişkiyi zorlayabilir. Ona güven veren, duygularına saygı gösteren bir partnerle en sıcak, en cömert ve en huzurlu halindedir."
+   "tr": "Kariyer ve Para Hayatında Yengeç",
+   "hazir": "Cancer Career and Money"
   },
   {
    "id": 112,
    "tur": "html",
-   "tr": "Kariyer ve Para Hayatında Yengeç"
+   "tr": "Yengeç; şefkat, sezgi ve koruma gerektiren alanlarda parlar. Sağlık, bakım, eğitim, gastronomi, gayrimenkul, tarih ve aile odaklı işler doğal alanlarıdır. İnsanları gerçekten önemser.",
+   "hazir": "Cancer shines in fields that call for compassion, intuition and protection. Healthcare, caregiving, education, food and hospitality, real estate, history and family-focused work are its natural territory. It truly cares about people."
   },
   {
    "id": 113,
    "tur": "html",
-   "tr": "Yengeç; şefkat, sezgi ve koruma gerektiren alanlarda parlar. Sağlık, bakım, eğitim, gastronomi, gayrimenkul, tarih ve aile odaklı işler doğal alanlarıdır. İnsanları gerçekten önemser."
+   "tr": "Duygusal olarak soğuk, rekabetçi ve güvensiz ortamlarda zorlanabilir. En iyi, kendini güvende ve değerli hissettiği, insanlara dokunabildiği işlerde performans gösterir.",
+   "hazir": "It can struggle in emotionally cold, cutthroat or insecure settings. Cancer performs best in jobs where it feels safe and valued and can make a difference in people’s lives."
   },
   {
    "id": 114,
-   "tur": "html",
-   "tr": "Duygusal olarak soğuk, rekabetçi ve güvensiz ortamlarda zorlanabilir. En iyi, kendini güvende ve değerli hissettiği, insanlara dokunabildiği işlerde performans gösterir."
-  },
-  {
-   "id": 115,
    "tur": "html",
    "tr": "Işık Yanı",
    "hazir": "Light Side"
   },
   {
-   "id": 116,
+   "id": 115,
    "tur": "html",
-   "tr": "Şefkat, sezgi, sadakat, koruyuculuk, empati, hafıza, özveri"
+   "tr": "Şefkat, sezgi, sadakat, koruyuculuk, empati, hafıza, özveri",
+   "hazir": "Compassion, intuition, loyalty, protectiveness, empathy, memory, devotion"
   },
   {
-   "id": 117,
+   "id": 116,
    "tur": "html",
    "tr": "Gölge Yanı",
    "hazir": "Shadow Side"
   },
   {
+   "id": 117,
+   "tur": "html",
+   "tr": "Alınganlık, geçmişe tutunma, ruh hali dalgalanmaları, aşırı sahiplenme, içe kapanma",
+   "hazir": "Touchiness, holding on to the past, mood swings, possessiveness, withdrawal"
+  },
+  {
    "id": 118,
    "tur": "html",
-   "tr": "Alınganlık, geçmişe tutunma, ruh hali dalgalanmaları, aşırı sahiplenme, içe kapanma"
+   "tr": "Yükselen Yengeç",
+   "hazir": "Cancer Rising"
   },
   {
    "id": 119,
    "tur": "html",
-   "tr": "Yükselen Yengeç"
+   "tr": "Yükselen Yengeç olan kişiler sıcak, koruyucu ve yumuşak bir ilk izlenim bırakır. Empatik ve şefkatli enerjileri hemen hissedilir; karşısındakine güven verirler.",
+   "hazir": "People with Cancer rising make a warm, protective and gentle first impression. Their empathetic, caring energy is felt right away, and they make others feel safe."
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "Yükselen Yengeç olan kişiler sıcak, koruyucu ve yumuşak bir ilk izlenim bırakır. Empatik ve şefkatli enerjileri hemen hissedilir; karşısındakine güven verirler."
+   "tr": "Genellikle nazik, duygusal ve ilgili görünürler. Hayata hisleriyle ve koruyucu bir tavırla yaklaşırlar.",
+   "hazir": "They usually come across as kind, emotional and attentive, and they meet life through their feelings with a protective attitude."
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "Genellikle nazik, duygusal ve ilgili görünürler. Hayata hisleriyle ve koruyucu bir tavırla yaklaşırlar."
+   "tr": "Not: Yükselen burç yalnızca doğum tarihinden hesaplanamaz; doğduğun saat ve yer de gerekir. Yükselenin hakkında daha fazlası için <a href=\"/yukselen-burc-nedir.html\">Yükselen Burç Nedir?</a> yazımıza göz atabilir, ücretsiz <a href=\"/dogum-haritasi-hesaplama.html\">doğum haritanı</a> çıkarabilirsin.",
+   "hazir": "Note: Your rising sign can’t be calculated from your birth date alone; you also need your time and place of birth. To learn more, read our <a href=\"/yukselen-burc-nedir.html\">What Is a Rising Sign?</a> guide, or calculate your free <a href=\"/dogum-haritasi-hesaplama.html\">birth chart</a>."
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "Not: Yükselen burç yalnızca doğum tarihinden hesaplanamaz; doğduğun saat ve yer de gerekir. Yükselenin hakkında daha fazlası için <a href=\"/yukselen-burc-nedir.html\">Yükselen Burç Nedir?</a> yazımıza göz atabilir, ücretsiz <a href=\"/dogum-haritasi-hesaplama.html\">doğum haritanı</a> çıkarabilirsin."
+   "tr": "Yengeç ile Uyumlu ve Zorlu Burçlar",
+   "hazir": "Cancer Compatibility: Best and Most Challenging Matches"
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "Yengeç ile Uyumlu ve Zorlu Burçlar"
+   "tr": "Astrolojide uyum, yalnızca güneş burcuna bakılarak kesin belirlenmez; iki kişinin tüm doğum haritası önemlidir. Yine de güneş burçları sembolik bir çerçeve sunar. Aşağıdaki <b>Uyum Gezgini</b> ile herhangi bir burca dokunup Yengeç ile uyumunu keşfedebilirsin.",
+   "hazir": "In astrology, compatibility can’t be settled by looking at Sun signs alone; both people’s full birth charts matter. Still, Sun signs offer a symbolic frame. With the <b>Compatibility Explorer</b> below, tap any sign to see how it matches with Cancer."
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "Astrolojide uyum, yalnızca güneş burcuna bakılarak kesin belirlenmez; iki kişinin tüm doğum haritası önemlidir. Yine de güneş burçları sembolik bir çerçeve sunar. Aşağıdaki <b>Uyum Gezgini</b> ile herhangi bir burca dokunup Yengeç ile uyumunu keşfedebilirsin."
+   "tr": "Yengeç ile Doğal Akan Burçlar",
+   "hazir": "Natural Matches for Cancer"
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "Yengeç ile Doğal Akan Burçlar"
+   "tr": "<span class=\"g\">♏︎</span><a href=\"/akrep-burcu.html\">Akrep</a>",
+   "hazir": "<span class=\"g\">♏︎</span><a href=\"/akrep-burcu.html\">Scorpio</a>"
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "<span class=\"g\">♏︎</span><a href=\"/akrep-burcu.html\">Akrep</a>"
+   "tr": "İkisi de su burcu — Yengeç ve Akrep aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır.",
+   "hazir": "Both are water signs, so Cancer and Scorpio speak the same language. This pairing leans toward an easy flow, a shared rhythm and a warm, relaxed harmony."
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "İkisi de su burcu — Yengeç ve Akrep aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır."
+   "tr": "<span class=\"g\">♓︎</span><a href=\"/balik-burcu.html\">Balık</a>",
+   "hazir": "<span class=\"g\">♓︎</span><a href=\"/balik-burcu.html\">Pisces</a>"
   },
   {
    "id": 128,
    "tur": "html",
-   "tr": "<span class=\"g\">♓︎</span><a href=\"/balik-burcu.html\">Balık</a>"
+   "tr": "İkisi de su burcu — Yengeç ve Balık aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır.",
+   "hazir": "Both are water signs, so Cancer and Pisces speak the same language. This pairing leans toward an easy flow, a shared rhythm and a warm, relaxed harmony."
   },
   {
    "id": 129,
    "tur": "html",
-   "tr": "İkisi de su burcu — Yengeç ve Balık aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır."
+   "tr": "<span class=\"g\">♍︎</span><a href=\"/basak-burcu.html\">Başak</a>",
+   "hazir": "<span class=\"g\">♍︎</span><a href=\"/basak-burcu.html\">Virgo</a>"
   },
   {
    "id": 130,
    "tur": "html",
-   "tr": "<span class=\"g\">♍︎</span><a href=\"/basak-burcu.html\">Başak</a>"
+   "tr": "Su ve Toprak birbirini körükler; Yengeç ile Başak arasında kolay iletişim ve destekleyici, canlı bir çekim doğar.",
+   "hazir": "Water and earth nourish each other: Cancer and Virgo communicate easily and share a lively, supportive attraction."
   },
   {
    "id": 131,
    "tur": "html",
-   "tr": "Su ve Toprak birbirini körükler; Yengeç ile Başak arasında kolay iletişim ve destekleyici, canlı bir çekim doğar."
+   "tr": "<span class=\"g\">♉︎</span><a href=\"/boga-burcu.html\">Boğa</a>",
+   "hazir": "<span class=\"g\">♉︎</span><a href=\"/boga-burcu.html\">Taurus</a>"
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "<span class=\"g\">♉︎</span><a href=\"/boga-burcu.html\">Boğa</a>"
+   "tr": "Su ve Toprak birbirini körükler; Yengeç ile Boğa arasında kolay iletişim ve destekleyici, canlı bir çekim doğar.",
+   "hazir": "Water and earth nourish each other: Cancer and Taurus communicate easily and share a lively, supportive attraction."
   },
   {
    "id": 133,
    "tur": "html",
-   "tr": "Su ve Toprak birbirini körükler; Yengeç ile Boğa arasında kolay iletişim ve destekleyici, canlı bir çekim doğar."
+   "tr": "<span class=\"g\">♑︎</span><a href=\"/oglak-burcu.html\">Oğlak</a>",
+   "hazir": "<span class=\"g\">♑︎</span><a href=\"/oglak-burcu.html\">Capricorn</a>"
   },
   {
    "id": 134,
    "tur": "html",
-   "tr": "<span class=\"g\">♑︎</span><a href=\"/oglak-burcu.html\">Oğlak</a>"
+   "tr": "Zodyağın karşıt uçları: Yengeç ile Oğlak birbirini hem güçlü biçimde çeker hem dengeler; farklarını kabul ederlerse birbirini tamamlar.",
+   "hazir": "Opposite ends of the zodiac: Cancer and Capricorn pull each other strongly and balance each other too. If they accept their differences, they complete each other."
   },
   {
    "id": 135,
    "tur": "html",
-   "tr": "Zodyağın karşıt uçları: Yengeç ile Oğlak birbirini hem güçlü biçimde çeker hem dengeler; farklarını kabul ederlerse birbirini tamamlar."
+   "tr": "Yengeç'ın Sabır İsteyeceği Burçlar",
+   "hazir": "Signs That Test Cancer’s Patience"
   },
   {
    "id": 136,
-   "tur": "html",
-   "tr": "Yengeç'ın Sabır İsteyeceği Burçlar"
-  },
-  {
-   "id": 137,
    "tur": "html",
    "tr": "Zorlu eşleşmeler çoğu zaman en çok büyüme getiren ilişkilerdir; emek ve anlayışla, gerilim bir öğretmene dönüşebilir.",
    "hazir": "Challenging matches are often the relationships that bring the most growth. With effort and understanding, tension can become a teacher."
   },
   {
+   "id": 137,
+   "tur": "html",
+   "tr": "<span class=\"g\">♎︎</span><a href=\"/terazi-burcu.html\">Terazi</a>",
+   "hazir": "<span class=\"g\">♎︎</span><a href=\"/terazi-burcu.html\">Libra</a>"
+  },
+  {
    "id": 138,
    "tur": "html",
-   "tr": "<span class=\"g\">♎︎</span><a href=\"/terazi-burcu.html\">Terazi</a>"
+   "tr": "Yengeç ve Terazi farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir.",
+   "hazir": "Cancer and Libra move to different rhythms. It’s a bond full of sparks that can help both grow, and it gets stronger with patience and mutual understanding."
   },
   {
    "id": 139,
    "tur": "html",
-   "tr": "Yengeç ve Terazi farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir."
+   "tr": "<span class=\"g\">♈︎</span><a href=\"/koc-burcu.html\">Koç</a>",
+   "hazir": "<span class=\"g\">♈︎</span><a href=\"/koc-burcu.html\">Aries</a>"
   },
   {
    "id": 140,
    "tur": "html",
-   "tr": "<span class=\"g\">♈︎</span><a href=\"/koc-burcu.html\">Koç</a>"
+   "tr": "Yengeç ve Koç farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir.",
+   "hazir": "Cancer and Aries move to different rhythms. It’s a bond full of sparks that can help both grow, and it gets stronger with patience and mutual understanding."
   },
   {
    "id": 141,
    "tur": "html",
-   "tr": "Yengeç ve Koç farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir."
+   "tr": "<span class=\"g\">♐︎</span><a href=\"/yay-burcu.html\">Yay</a>",
+   "hazir": "<span class=\"g\">♐︎</span><a href=\"/yay-burcu.html\">Sagittarius</a>"
   },
   {
    "id": 142,
    "tur": "html",
-   "tr": "<span class=\"g\">♐︎</span><a href=\"/yay-burcu.html\">Yay</a>"
+   "tr": "Yengeç ile Yay farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler.",
+   "hazir": "Cancer and Sagittarius speak different languages. Getting in sync takes some adjusting, but they can teach each other a lot."
   },
   {
    "id": 143,
    "tur": "html",
-   "tr": "Yengeç ile Yay farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler."
+   "tr": "<span class=\"g\">♒︎</span><a href=\"/kova-burcu.html\">Kova</a>",
+   "hazir": "<span class=\"g\">♒︎</span><a href=\"/kova-burcu.html\">Aquarius</a>"
   },
   {
    "id": 144,
    "tur": "html",
-   "tr": "<span class=\"g\">♒︎</span><a href=\"/kova-burcu.html\">Kova</a>"
+   "tr": "Yengeç ile Kova farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler.",
+   "hazir": "Cancer and Aquarius speak different languages. Getting in sync takes some adjusting, but they can teach each other a lot."
   },
   {
    "id": 145,
    "tur": "html",
-   "tr": "Yengeç ile Kova farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler."
+   "tr": "<span class=\"g\">♌︎</span><a href=\"/aslan-burcu.html\">Aslan</a>",
+   "hazir": "<span class=\"g\">♌︎</span><a href=\"/aslan-burcu.html\">Leo</a>"
   },
   {
    "id": 146,
    "tur": "html",
-   "tr": "<span class=\"g\">♌︎</span><a href=\"/aslan-burcu.html\">Aslan</a>"
+   "tr": "Komşu burçlar Yengeç ve Aslan: tanıdık ama farklı enerjiler; küçük ayarlarla yumuşayan, öğretici bir bağ.",
+   "hazir": "Cancer and Leo are neighboring signs: familiar yet different energies. It’s a bond that softens with small adjustments and teaches both a lot."
   },
   {
    "id": 147,
-   "tur": "html",
-   "tr": "Komşu burçlar Yengeç ve Aslan: tanıdık ama farklı enerjiler; küçük ayarlarla yumuşayan, öğretici bir bağ."
-  },
-  {
-   "id": 148,
    "tur": "html",
    "tr": "İkinizin uyumunu merak mı ediyorsun?",
    "hazir": "Curious how compatible you two are?"
   },
   {
-   "id": 149,
+   "id": 148,
    "tur": "html",
    "tr": "İki isim ve iki doğum tarihiyle sembolik uyum yorumunu hemen keşfet — ya da tüm haritayı kapsayan detaylı sinastri raporunu al.",
    "hazir": "Get a symbolic compatibility reading right away with two names and two birth dates, or order a detailed synastry report that covers both full charts."
   },
   {
-   "id": 150,
+   "id": 149,
    "tur": "html",
    "tr": "Ücretsiz Uyum Testi'ni dene →",
    "hazir": "Try the free Compatibility Test →"
   },
   {
-   "id": 151,
+   "id": 150,
    "tur": "html",
    "tr": "Detaylı Sinastri (İlişki) Raporu →",
    "hazir": "Detailed Synastry Report →"
   },
   {
+   "id": 151,
+   "tur": "html",
+   "tr": "Ünlü Yengeç Burçları",
+   "hazir": "Famous Cancers"
+  },
+  {
    "id": 152,
    "tur": "html",
-   "tr": "Ünlü Yengeç Burçları"
+   "tr": "Yengeç burcunun karakterini taşıyan tanınmış isimlerden bazıları:",
+   "hazir": "Some well-known people who carry the Cancer character:"
   },
   {
    "id": 153,
    "tur": "html",
-   "tr": "Yengeç burcunun karakterini taşıyan tanınmış isimlerden bazıları:"
+   "tr": "<span><b>Sezen Aksu</b> · 13 Temmuz</span><span><b>Tuba Büyüküstün</b> · 5 Temmuz</span><span><b>Serenay Sarıkaya</b> · 1 Temmuz</span><span><b>Lionel Messi</b> · 24 Haziran</span><span><b>Tom Hanks</b> · 9 Temmuz</span><span><b>Ariana Grande</b> · 26 Haziran</span>",
+   "hazir": "<span><b>Nelson Mandela</b> · July 18</span><span><b>Tom Cruise</b> · July 3</span><span><b>Princess Diana</b> · July 1</span><span><b>Lionel Messi</b> · June 24</span><span><b>Tom Hanks</b> · July 9</span><span><b>Ariana Grande</b> · June 26</span>"
   },
   {
    "id": 154,
    "tur": "html",
-   "tr": "<span><b>Sezen Aksu</b> · 13 Temmuz</span><span><b>Tuba Büyüküstün</b> · 5 Temmuz</span><span><b>Serenay Sarıkaya</b> · 1 Temmuz</span><span><b>Lionel Messi</b> · 24 Haziran</span><span><b>Tom Hanks</b> · 9 Temmuz</span><span><b>Ariana Grande</b> · 26 Haziran</span>"
+   "tr": "Yengeç Burcu Günlük ve Haftalık Yorum",
+   "hazir": "Cancer Weekly and Yearly Horoscope"
   },
   {
    "id": 155,
    "tur": "html",
-   "tr": "Yengeç Burcu Günlük ve Haftalık Yorum"
+   "tr": "Yengeç'ın genel karakteri kalıcıdır; ama gökyüzü her gün değişir. Bu haftanın ve önümüzdeki yılın enerjisini gerçek gökyüzüne dayalı okumak istersen:",
+   "hazir": "The core Cancer character stays the same, but the sky changes every day. If you want a reading of this week’s energy and the year ahead, based on the real sky:"
   },
   {
    "id": 156,
    "tur": "html",
-   "tr": "Yengeç'ın genel karakteri kalıcıdır; ama gökyüzü her gün değişir. Bu haftanın ve önümüzdeki yılın enerjisini gerçek gökyüzüne dayalı okumak istersen:"
+   "tr": "<a href=\"/haftalik-burc-yorumlari/yengec.html\"><b>Yengeç Haftalık Yorum →</b><small>Yengeç için bu haftanın enerjisi</small></a><a href=\"/2027-burc-yorumlari.html\"><b>2027 Burç Yorumları →</b><small>12 burç için yıl boyu rehber</small></a>",
+   "hazir": "<a href=\"/haftalik-burc-yorumlari/yengec.html\"><b>Cancer Weekly Horoscope →</b><small>This week’s energy for Cancer</small></a><a href=\"/2027-burc-yorumlari.html\"><b>2027 Horoscopes →</b><small>A year-long guide for all 12 signs</small></a>"
   },
   {
    "id": 157,
    "tur": "html",
-   "tr": "<a href=\"/haftalik-burc-yorumlari/yengec.html\"><b>Yengeç Haftalık Yorum →</b><small>Yengeç için bu haftanın enerjisi</small></a><a href=\"/2027-burc-yorumlari.html\"><b>2027 Burç Yorumları →</b><small>12 burç için yıl boyu rehber</small></a>"
+   "tr": "Yengeç Burcu Hakkında Sık Sorulan Sorular",
+   "hazir": "Frequently Asked Questions About Cancer"
   },
   {
    "id": 158,
    "tur": "html",
-   "tr": "Yengeç Burcu Hakkında Sık Sorulan Sorular"
+   "tr": "Yengeç burcu hangi tarihler arasıdır?",
+   "hazir": "What are the Cancer dates?"
   },
   {
    "id": 159,
    "tur": "html",
-   "tr": "Yengeç burcu hangi tarihler arasıdır?"
+   "tr": "Yengeç burcu 21 Haziran – 22 Temmuz tarihleri arasında doğanları kapsar. Yazın başlangıcı&#x27;na denk gelir; su elementine ve öncü niteliğe bağlıdır, yöneticisi Ay.",
+   "hazir": "Cancer covers people born between June 21 and July 22. It falls at the start of summer, belongs to the water element and the cardinal modality, and is ruled by the Moon."
   },
   {
    "id": 160,
    "tur": "html",
-   "tr": "Yengeç burcu 21 Haziran – 22 Temmuz tarihleri arasında doğanları kapsar. Yazın başlangıcı&#x27;na denk gelir; su elementine ve öncü niteliğe bağlıdır, yöneticisi Ay."
+   "tr": "Yengeç burcu hangi element?",
+   "hazir": "What element is Cancer?"
   },
   {
    "id": 161,
    "tur": "html",
-   "tr": "Yengeç burcu hangi element?"
+   "tr": "Yengeç bir su burcudur. Su elementi duygu, sezgi, empati ve derinlik enerjisini temsil eder. Diğer su burçları Akrep ve Balık&#x27;dır.",
+   "hazir": "Cancer is a water sign. Water stands for emotion, intuition, empathy and depth. The other water signs are Scorpio and Pisces."
   },
   {
    "id": 162,
    "tur": "html",
-   "tr": "Yengeç bir su burcudur. Su elementi duygu, sezgi, empati ve derinlik enerjisini temsil eder. Diğer su burçları Akrep ve Balık&#x27;dır."
+   "tr": "Yengeç burcu hangi grup? (nitelik)",
+   "hazir": "Is Cancer cardinal, fixed or mutable?"
   },
   {
    "id": 163,
    "tur": "html",
-   "tr": "Yengeç burcu hangi grup? (nitelik)"
+   "tr": "Yengeç öncü (kardinal/sabit/değişken) gruptandır. Öncü burçlar bir mevsimi başlatır ve başlatma, harekete geçirme, liderlik enerjisi taşır.",
+   "hazir": "Cancer is a cardinal sign. Cardinal signs open a season and carry the energy of starting things, setting them in motion and taking the lead."
   },
   {
    "id": 164,
    "tur": "html",
-   "tr": "Yengeç öncü (kardinal/sabit/değişken) gruptandır. Öncü burçlar bir mevsimi başlatır ve başlatma, harekete geçirme, liderlik enerjisi taşır."
+   "tr": "Yengeç burcu İngilizce nasıl yazılır?",
+   "hazir": "What does Cancer mean?"
   },
   {
    "id": 165,
    "tur": "html",
-   "tr": "Yengeç burcu İngilizce nasıl yazılır?"
+   "tr": "Yengeç burcu İngilizce &quot;Cancer&quot; olarak yazılır; sembolü ♋&#x27;dir.",
+   "hazir": "Cancer is Latin for “crab,” and its symbol is ♋. In Turkish the sign is called Yengeç, which also means crab."
   },
   {
    "id": 166,
    "tur": "html",
-   "tr": "Yengeç burcu İngilizce &quot;Cancer&quot; olarak yazılır; sembolü ♋&#x27;dir."
+   "tr": "Yengeç burcu hangi burçla anlaşır?",
+   "hazir": "Who is Cancer most compatible with?"
   },
   {
    "id": 167,
    "tur": "html",
-   "tr": "Yengeç burcu hangi burçla anlaşır?"
+   "tr": "Yengeç; özellikle Akrep, Balık, Başak, Boğa ile doğal bir uyum eğilimi taşır. Yine de gerçek uyum yalnızca güneş burcuna değil, iki kişinin tüm doğum haritasına bağlıdır.",
+   "hazir": "Cancer tends to get along naturally with Scorpio, Pisces, Virgo and Taurus. Still, real compatibility depends on both people’s full birth charts, not just their Sun signs."
   },
   {
    "id": 168,
    "tur": "html",
-   "tr": "Yengeç; özellikle Akrep, Balık, Başak, Boğa ile doğal bir uyum eğilimi taşır. Yine de gerçek uyum yalnızca güneş burcuna değil, iki kişinin tüm doğum haritasına bağlıdır."
+   "tr": "Yengeç burcu kadını nasıldır?",
+   "hazir": "What is a Cancer woman like?"
   },
   {
    "id": 169,
    "tur": "html",
-   "tr": "Yengeç burcu kadını nasıldır?"
+   "tr": "Yengeç burcu kadını sıcak, şefkatli ve sezgisi güçlüdür.",
+   "hazir": "The Cancer woman is warm, caring and deeply intuitive."
   },
   {
    "id": 170,
    "tur": "html",
-   "tr": "Yengeç burcu kadını sıcak, şefkatli ve sezgisi güçlüdür."
+   "tr": "Yengeç burcu erkeği nasıldır?",
+   "hazir": "What is a Cancer man like?"
   },
   {
    "id": 171,
    "tur": "html",
-   "tr": "Yengeç burcu erkeği nasıldır?"
+   "tr": "Yengeç burcu erkeği duygusal, koruyucu ve ailesine bağlıdır.",
+   "hazir": "The Cancer man is emotional, protective and devoted to his family."
   },
   {
    "id": 172,
    "tur": "html",
-   "tr": "Yengeç burcu erkeği duygusal, koruyucu ve ailesine bağlıdır."
+   "tr": "Yengeç burcu hangi burçlarla zorlanır?",
+   "hazir": "Which signs are least compatible with Cancer?"
   },
   {
    "id": 173,
    "tur": "html",
-   "tr": "Yengeç burcu hangi burçlarla zorlanır?"
+   "tr": "Yengeç; Terazi ve Koç ve benzeri farklı ritimli burçlarla daha çok sabır ve anlayış gerektiren bir dinamik yaşayabilir. Ancak astrolojide uyumsuzluk bir kader değil, farklı ritimlerin karşılaşmasıdır.",
+   "hazir": "With Libra, Aries and other signs that move to a different rhythm, Cancer may face a dynamic that calls for more patience and understanding. In astrology, though, incompatibility isn’t fate; it’s two different rhythms meeting."
   },
   {
    "id": 174,
-   "tur": "html",
-   "tr": "Yengeç; Terazi ve Koç ve benzeri farklı ritimli burçlarla daha çok sabır ve anlayış gerektiren bir dinamik yaşayabilir. Ancak astrolojide uyumsuzluk bir kader değil, farklı ritimlerin karşılaşmasıdır."
-  },
-  {
-   "id": 175,
    "tur": "html",
    "tr": "Peki ya senin haritan?",
    "hazir": "What about your own chart?"
   },
   {
-   "id": 176,
+   "id": 175,
    "tur": "html",
    "tr": "Güneş burcun buzdağının yalnızca görünen ucu. Ay'ın, yükselenin ve tüm gezegenlerin senin için ne söylüyor?",
    "hazir": "Your Sun sign is only the tip of the iceberg. What do your Moon, your rising sign and all your planets say about you?"
   },
   {
-   "id": 177,
+   "id": 176,
    "tur": "html",
    "tr": "Kişiye özel doğum haritası raporunu al →",
    "hazir": "Get your personal birth chart report →"
   },
   {
-   "id": 178,
+   "id": 177,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 179,
+   "id": 178,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 180,
+   "id": 179,
    "tur": "html",
    "tr": "Kendi haritanın tamamını okumak ister misin?",
    "hazir": "Want a reading of your whole chart?"
   },
   {
-   "id": 181,
+   "id": 180,
    "tur": "html",
    "tr": "<b>Doğum Haritası Analizi (Haritanı Tanı)</b><span>Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.</span><em>20+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Birth Chart Report</b><span>Sun, Moon and rising sign, a reading of each of the 12 houses, love, career, money, life purpose and dated forecasts for the next 12 months.</span><em>20+ page PDF · {{PRICE:natal}}</em>"
   },
   {
-   "id": 182,
+   "id": 181,
    "tur": "html",
    "tr": "<b>Aşk Haritası</b><span>Aşk dilin, partner profilin, tanışma ortamları ve önümüzdeki 24 ayın aşk dönemleri.</span><em>11+ sayfa PDF · ₺350</em>",
    "hazir": "<b>Love Chart</b><span>Your love language, your partner profile, where you’re likely to meet, and your love periods over the next 24 months.</span><em>11+ page PDF · {{PRICE:ask}}</em>"
   },
   {
-   "id": 183,
+   "id": 182,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 184,
+   "id": 183,
    "tur": "html",
    "tr": "Astroloji binlerce yıllık sembolik bir gelenektir; kesin bir kader iddiası değil, öz-farkındalık aracıdır.",
    "hazir": "Astrology is a symbolic tradition thousands of years old. It doesn’t claim to predict a fixed fate; it’s a tool for self-awareness."
   },
   {
-   "id": 185,
+   "id": 184,
    "tur": "html",
    "tr": "Tüm Burçlar",
    "hazir": "All Zodiac Signs"
   },
   {
-   "id": 186,
+   "id": 185,
    "tur": "html",
-   "tr": "<a href=\"/koc-burcu.html\"><span class=\"g\">♈︎</span>Koç</a><a href=\"/boga-burcu.html\"><span class=\"g\">♉︎</span>Boğa</a><a href=\"/ikizler-burcu.html\"><span class=\"g\">♊︎</span>İkizler</a><a href=\"/yengec-burcu.html\" class=\"aktif\"><span class=\"g\">♋︎</span>Yengeç</a><a href=\"/aslan-burcu.html\"><span class=\"g\">♌︎</span>Aslan</a><a href=\"/basak-burcu.html\"><span class=\"g\">♍︎</span>Başak</a><a href=\"/terazi-burcu.html\"><span class=\"g\">♎︎</span>Terazi</a><a href=\"/akrep-burcu.html\"><span class=\"g\">♏︎</span>Akrep</a><a href=\"/yay-burcu.html\"><span class=\"g\">♐︎</span>Yay</a><a href=\"/oglak-burcu.html\"><span class=\"g\">♑︎</span>Oğlak</a><a href=\"/kova-burcu.html\"><span class=\"g\">♒︎</span>Kova</a><a href=\"/balik-burcu.html\"><span class=\"g\">♓︎</span>Balık</a>"
+   "tr": "<a href=\"/koc-burcu.html\"><span class=\"g\">♈︎</span>Koç</a><a href=\"/boga-burcu.html\"><span class=\"g\">♉︎</span>Boğa</a><a href=\"/ikizler-burcu.html\"><span class=\"g\">♊︎</span>İkizler</a><a href=\"/yengec-burcu.html\" class=\"aktif\"><span class=\"g\">♋︎</span>Yengeç</a><a href=\"/aslan-burcu.html\"><span class=\"g\">♌︎</span>Aslan</a><a href=\"/basak-burcu.html\"><span class=\"g\">♍︎</span>Başak</a><a href=\"/terazi-burcu.html\"><span class=\"g\">♎︎</span>Terazi</a><a href=\"/akrep-burcu.html\"><span class=\"g\">♏︎</span>Akrep</a><a href=\"/yay-burcu.html\"><span class=\"g\">♐︎</span>Yay</a><a href=\"/oglak-burcu.html\"><span class=\"g\">♑︎</span>Oğlak</a><a href=\"/kova-burcu.html\"><span class=\"g\">♒︎</span>Kova</a><a href=\"/balik-burcu.html\"><span class=\"g\">♓︎</span>Balık</a>",
+   "hazir": "<a href=\"/koc-burcu.html\"><span class=\"g\">♈︎</span>Aries</a><a href=\"/boga-burcu.html\"><span class=\"g\">♉︎</span>Taurus</a><a href=\"/ikizler-burcu.html\"><span class=\"g\">♊︎</span>Gemini</a><a href=\"/yengec-burcu.html\" class=\"aktif\"><span class=\"g\">♋︎</span>Cancer</a><a href=\"/aslan-burcu.html\"><span class=\"g\">♌︎</span>Leo</a><a href=\"/basak-burcu.html\"><span class=\"g\">♍︎</span>Virgo</a><a href=\"/terazi-burcu.html\"><span class=\"g\">♎︎</span>Libra</a><a href=\"/akrep-burcu.html\"><span class=\"g\">♏︎</span>Scorpio</a><a href=\"/yay-burcu.html\"><span class=\"g\">♐︎</span>Sagittarius</a><a href=\"/oglak-burcu.html\"><span class=\"g\">♑︎</span>Capricorn</a><a href=\"/kova-burcu.html\"><span class=\"g\">♒︎</span>Aquarius</a><a href=\"/balik-burcu.html\"><span class=\"g\">♓︎</span>Pisces</a>"
   },
   {
-   "id": 187,
+   "id": 186,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 188,
+   "id": 187,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 189,
+   "id": 188,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 190,
+   "id": 189,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

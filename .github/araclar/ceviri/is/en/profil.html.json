@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,13 +35,15 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Hesabım ve Ayarlar · Astro Yuvam"
+   "tr": "Hesabım ve Ayarlar · Astro Yuvam",
+   "hazir": "My Account &amp; Settings | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Astro Yuvam hesap bilgilerini görüntüle, doğum bilgilerini düzenle ve kayıtlı kişilerini yönet.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "View your Astro Yuvam account, edit your birth details and manage your saved people. Everything that powers your personal readings, kept in one place."
   },
   {
    "id": 7,
@@ -53,13 +56,15 @@
    "id": 8,
    "tur": "attr",
    "tr": "Profilim · Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "My Profile | Astro Yuvam"
   },
   {
    "id": 9,
    "tur": "attr",
    "tr": "Astro Yuvam hesap bilgilerini görüntüle, doğum bilgilerini düzenle ve kayıtlı kişilerini yönet.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "View your Astro Yuvam account, edit your birth details and manage your saved people. Everything that powers your personal readings, kept in one place."
   },
   {
    "id": 10,
@@ -114,508 +119,515 @@
   {
    "id": 18,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 19,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 19,
+   "tur": "html",
+   "tr": "Hesabım",
+   "hazir": "My Account"
+  },
+  {
    "id": 20,
    "tur": "html",
-   "tr": "Hesabım"
+   "tr": "Hesabım ve ayarlar",
+   "hazir": "My account and settings"
   },
   {
    "id": 21,
    "tur": "html",
-   "tr": "Hesabım ve ayarlar"
+   "tr": "Doğum bilgilerin, kayıtlı kişilerin ve hesabın tek yerde. Burada yaptığın değişiklik Kozmik Paneline ve kişisel yorumlarına yansır.",
+   "hazir": "Your birth details, saved people and account, all in one place. Changes you make here carry over to My Cosmic Panel and your personal readings."
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "Doğum bilgilerin, kayıtlı kişilerin ve hesabın tek yerde. Burada yaptığın değişiklik Kozmik Paneline ve kişisel yorumlarına yansır."
+   "tr": "Hesabım",
+   "hazir": "My Account"
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "Hesabım"
+   "tr": "Hoş geldin ✦",
+   "hazir": "Welcome ✦"
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "Hoş geldin ✦"
+   "tr": "Gökyüzün hazır. Bugün seni neler bekliyor, birlikte bakalım.",
+   "hazir": "Your sky is ready. Let's see what today has in store for you."
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "Gökyüzün hazır. Bugün seni neler bekliyor, birlikte bakalım."
+   "tr": "✦ Kozmik Panelime git",
+   "hazir": "✦ Go to My Cosmic Panel"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "✦ Kozmik Panelime git"
+   "tr": "\n        <a href=\"/gunluk-yorumum.html\">Günlük yorumum<small>Bugüne özel, sana özel</small></a>\n        <a href=\"/haritada-evlilik-gostergeleri.html\">Evlilik göstergelerim<small>7. ev, Juno ve Vertex</small></a>\n        <a href=\"/dugun-tarihi-hesaplama.html\">Düğün tarihi<small>En uygun günü bul</small></a>\n        <a href=\"/2027-burc-yorumlari.html\" id=\"hub2027\">2027 yorumum<small>Yıl boyu rehber</small></a>\n        <a href=\"#peopleCard\">Kayıtlı kişilerim<small>Partner, aile, çocuk</small></a>\n        <a href=\"/#cards\">Kişisel raporlar<small>Derin okumalar</small></a>\n      ",
+   "hazir": "\n        <a href=\"/gunluk-yorumum.html\">My daily reading<small>Just for today, just for you</small></a>\n        <a href=\"/haritada-evlilik-gostergeleri.html\">My marriage indicators<small>7th house, Juno and Vertex</small></a>\n        <a href=\"/dugun-tarihi-hesaplama.html\">Wedding date<small>Find the best day</small></a>\n        <a href=\"/2027-burc-yorumlari.html\" id=\"hub2027\">My 2027 horoscope<small>Your guide for the year</small></a>\n        <a href=\"#peopleCard\">My saved people<small>Partner, family, children</small></a>\n        <a href=\"/#cards\">Personal reports<small>In-depth readings</small></a>\n      "
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "\n        <a href=\"/gunluk-yorumum.html\">Günlük yorumum<small>Bugüne özel, sana özel</small></a>\n        <a href=\"/haritada-evlilik-gostergeleri.html\">Evlilik göstergelerim<small>7. ev, Juno ve Vertex</small></a>\n        <a href=\"/dugun-tarihi-hesaplama.html\">Düğün tarihi<small>En uygun günü bul</small></a>\n        <a href=\"/2027-burc-yorumlari.html\" id=\"hub2027\">2027 yorumum<small>Yıl boyu rehber</small></a>\n        <a href=\"#peopleCard\">Kayıtlı kişilerim<small>Partner, aile, çocuk</small></a>\n        <a href=\"/#cards\">Kişisel raporlar<small>Derin okumalar</small></a>\n      "
+   "tr": "Kozmik Panelinin sana özel çalışması için aşağıdan doğum tarihini ve yerini ekle. Saatini de eklersen evlerin ve yükselenin kesinleşir.",
+   "hazir": "Add your date and place of birth below so My Cosmic Panel can work just for you. Add your birth time too and your houses and rising sign will be exact."
   },
   {
    "id": 28,
-   "tur": "html",
-   "tr": "Kozmik Panelinin sana özel çalışması için aşağıdan doğum tarihini ve yerini ekle. Saatini de eklersen evlerin ve yükselenin kesinleşir."
-  },
-  {
-   "id": 29,
    "tur": "attr",
    "tr": "Astro Yuvam",
    "ad": "alt",
    "hazir": "Astro Yuvam"
   },
   {
+   "id": 29,
+   "tur": "html",
+   "tr": "Bilgilerim",
+   "hazir": "My Details"
+  },
+  {
    "id": 30,
    "tur": "html",
-   "tr": "Bilgilerim"
+   "tr": "Kendi bilgilerini görüntüle ve güncelle.",
+   "hazir": "View and update your own details."
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Kendi bilgilerini görüntüle ve güncelle."
+   "tr": "Yükleniyor…",
+   "hazir": "Loading…"
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Yükleniyor…"
+   "tr": "\n          Bu sayfayı görmek için giriş yapman gerekiyor.\n        ",
+   "hazir": "\n          You need to log in to see this page.\n        "
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "\n          Bu sayfayı görmek için giriş yapman gerekiyor.\n        "
+   "tr": "<a href=\"/giris.html\" class=\"gold-btn\">Giriş Yap</a>",
+   "hazir": "<a href=\"/giris.html\" class=\"gold-btn\">Log In</a>"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "<a href=\"/giris.html\" class=\"gold-btn\">Giriş Yap</a>"
+   "tr": "<a href=\"/\">← Ana sayfaya dön</a>",
+   "hazir": "<a href=\"/\">← Back to the home page</a>"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "<a href=\"/\">← Ana sayfaya dön</a>"
+   "tr": "E-posta",
+   "hazir": "Email"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "E-posta"
+   "tr": "Ad Soyad",
+   "hazir": "Full Name"
   },
   {
    "id": 37,
-   "tur": "html",
-   "tr": "Ad Soyad"
+   "tur": "attr",
+   "tr": "Adın soyadın",
+   "ad": "placeholder",
+   "hazir": "Your full name"
   },
   {
    "id": 38,
-   "tur": "attr",
-   "tr": "Adın soyadın",
-   "ad": "placeholder"
+   "tur": "html",
+   "tr": "Doğum Tarihi",
+   "hazir": "Date of Birth"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "Doğum Tarihi"
+   "tr": "Doğum Saati",
+   "hazir": "Time of Birth"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "Doğum Saati"
+   "tr": "Doğum Yeri",
+   "hazir": "Place of Birth"
   },
   {
    "id": 41,
-   "tur": "html",
-   "tr": "Doğum Yeri"
+   "tur": "attr",
+   "tr": "Örn. Adana, Türkiye",
+   "ad": "placeholder",
+   "hazir": "e.g. London, United Kingdom"
   },
   {
    "id": 42,
-   "tur": "attr",
-   "tr": "Örn. Adana, Türkiye",
-   "ad": "placeholder"
+   "tur": "html",
+   "tr": "Günlerin genelde nasıl geçiyor? <span style=\"opacity:.7\">(isteğe bağlı)</span>",
+   "hazir": "How do your days usually go? <span style=\"opacity:.7\">(optional)</span>"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "Günlerin genelde nasıl geçiyor? <span style=\"opacity:.7\">(isteğe bağlı)</span>"
+   "tr": "Belirtmek istemiyorum",
+   "hazir": "I'd rather not say"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "Belirtmek istemiyorum"
+   "tr": "Çalışıyorum",
+   "hazir": "I work"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Çalışıyorum"
+   "tr": "Okuyorum",
+   "hazir": "I'm a student"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "Okuyorum"
+   "tr": "Evdeyim, ev ve ailemle ilgileniyorum",
+   "hazir": "I'm at home, looking after my home and family"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Evdeyim, ev ve ailemle ilgileniyorum"
+   "tr": "Emekliyim",
+   "hazir": "I'm retired"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Emekliyim"
+   "tr": "İş arıyorum",
+   "hazir": "I'm looking for work"
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "İş arıyorum"
+   "tr": "\n            Bu bilgiler senin kendine özel günlük ve haftalık yorumların için kullanılacak. Günlerinin nasıl geçtiğini söylersen pazartesi e-postandaki notlar buna göre yazılır.\n          ",
+   "hazir": "\n            This information is used for your personal daily and weekly readings. If you tell us how your days usually go, the notes in your Monday email are written with that in mind.\n          "
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "\n            Bu bilgiler senin kendine özel günlük ve haftalık yorumların için kullanılacak. Günlerinin nasıl geçtiğini söylersen pazartesi e-postandaki notlar buna göre yazılır.\n          "
+   "tr": "Kaydet",
+   "hazir": "Save"
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "Kaydet"
+   "tr": "Çıkış Yap",
+   "hazir": "Log Out"
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "Çıkış Yap"
+   "tr": "<a href=\"/\">← Ana sayfaya dön</a>",
+   "hazir": "<a href=\"/\">← Back to the home page</a>"
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "<a href=\"/\">← Ana sayfaya dön</a>"
+   "tr": "Kayıtlı Kişilerim",
+   "hazir": "My Saved People"
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "Kayıtlı Kişilerim"
+   "tr": "Partner, aile ya da rapor almak istediğin kişileri kaydet. Rapor alırken tek tıkla seçebilirsin.",
+   "hazir": "Save your partner, family members or anyone you'd like to order a report for. You can pick them with one click when ordering."
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "Partner, aile ya da rapor almak istediğin kişileri kaydet. Rapor alırken tek tıkla seçebilirsin."
+   "tr": "Henüz kayıtlı kişin yok. Aşağıdan ekleyebilirsin.",
+   "hazir": "You haven't saved anyone yet. You can add someone below."
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "Henüz kayıtlı kişin yok. Aşağıdan ekleyebilirsin."
+   "tr": "Yeni kişi ekle",
+   "hazir": "Add a new person"
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "Yeni kişi ekle"
+   "tr": "Ad Soyad",
+   "hazir": "Full Name"
   },
   {
    "id": 58,
-   "tur": "html",
-   "tr": "Ad Soyad"
+   "tur": "attr",
+   "tr": "Örn. Ayşe Yılmaz",
+   "ad": "placeholder",
+   "hazir": "e.g. Emma Johnson"
   },
   {
    "id": 59,
-   "tur": "attr",
-   "tr": "Örn. Ayşe Yılmaz",
-   "ad": "placeholder"
+   "tur": "html",
+   "tr": "Doğum Tarihi",
+   "hazir": "Date of Birth"
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "Doğum Tarihi"
+   "tr": "Doğum Saati",
+   "hazir": "Time of Birth"
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "Doğum Saati"
+   "tr": "Doğum Yeri",
+   "hazir": "Place of Birth"
   },
   {
    "id": 62,
-   "tur": "html",
-   "tr": "Doğum Yeri"
+   "tur": "attr",
+   "tr": "Örn. İzmir, Türkiye",
+   "ad": "placeholder",
+   "hazir": "e.g. New York, USA"
   },
   {
    "id": 63,
-   "tur": "attr",
-   "tr": "Örn. İzmir, Türkiye",
-   "ad": "placeholder"
+   "tur": "html",
+   "tr": "Cinsiyet",
+   "hazir": "Gender"
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "Cinsiyet"
+   "tr": "Belirtilmemiş",
+   "hazir": "Not specified"
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "Belirtilmemiş"
+   "tr": "Kadın",
+   "hazir": "Female"
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "Kadın"
+   "tr": "Erkek",
+   "hazir": "Male"
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "Erkek"
+   "tr": "Ekle",
+   "hazir": "Add"
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "Ekle"
+   "tr": "Düzenlemeyi iptal et",
+   "hazir": "Cancel editing"
   },
   {
    "id": 69,
-   "tur": "html",
-   "tr": "Düzenlemeyi iptal et"
+   "tur": "js",
+   "tr": "\"Kaydediliyor…\"",
+   "baglam": "    saveBtn.disabled = true; saveBtn.textContent = \"Kaydediliyor…\";"
   },
   {
    "id": 70,
-   "tur": "js",
-   "tr": "\"use strict\"",
-   "baglam": "  \"use strict\";"
-  },
-  {
-   "id": 71,
-   "tur": "js",
-   "tr": "\"msg show \"",
-   "baglam": "  function setMsg(el, text, type){ el.textContent = text; el.className = \"msg show \" + (type === \"ok\" ? \"ok\" : \"error\"); }"
-  },
-  {
-   "id": 72,
-   "tur": "js",
-   "tr": "\"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','\"",
-   "baglam": "  function esc(s){ return String(s == null ? \"\" : s).replace(/[&<>\"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[c];}); }"
-  },
-  {
-   "id": 73,
    "tur": "js",
    "tr": "\"Kaydedilemedi. Lütfen tekrar dene.\"",
    "baglam": "      if(res.error){ setMsg(msg, \"Kaydedilemedi. Lütfen tekrar dene.\", \"error\"); }"
   },
   {
-   "id": 74,
+   "id": 71,
    "tur": "js",
    "tr": "\"Bilgilerin kaydedildi ✓\"",
    "baglam": "      else{ setMsg(msg, \"Bilgilerin kaydedildi ✓\", \"ok\"); }"
   },
   {
-   "id": 75,
+   "id": 72,
    "tur": "js",
    "tr": "\"Bağlantı kurulamadı. Tekrar dene.\"",
    "baglam": "    }catch(err){ setMsg(msg, \"Bağlantı kurulamadı. Tekrar dene.\", \"error\"); }"
   },
   {
-   "id": 76,
+   "id": 73,
    "tur": "js",
    "tr": "\"Kaydet\"",
    "baglam": "    finally{ saveBtn.disabled = false; saveBtn.textContent = \"Kaydet\"; }"
   },
   {
-   "id": 77,
+   "id": 74,
    "tur": "js",
    "tr": "\"Kişiler yüklenemedi.\"",
    "baglam": "      if(res.error){ peopleList.innerHTML = \"\"; peopleEmpty.style.display = \"block\"; peopleEmpty.textContent = \"Kişiler yüklenemedi.\"; return; }"
   },
   {
-   "id": 78,
+   "id": 75,
    "tur": "js",
    "tr": "\"Kişiler yüklenemedi.\"",
    "baglam": "    }catch(e){ peopleList.innerHTML = \"\"; peopleEmpty.style.display = \"block\"; peopleEmpty.textContent = \"Kişiler yüklenemedi.\"; }"
   },
   {
-   "id": 79,
+   "id": 76,
    "tur": "js",
    "tr": "\"Henüz kayıtlı kişin yok. Aşağıdan ekleyebilirsin.\"",
    "baglam": "    if(!rows.length){ peopleList.innerHTML = \"\"; peopleEmpty.style.display = \"block\"; peopleEmpty.textContent = \"Henüz kayıtlı kişin yok. Aşağıdan ekleyebilirsin.\"; return; }"
   },
   {
-   "id": 80,
-   "tur": "js",
-   "tr": "'<div class=\"person\">'",
-   "baglam": "      return '<div class=\"person\">'"
-  },
-  {
-   "id": 81,
-   "tur": "js",
-   "tr": "'<div class=\"person-info\"><div class=\"person-name\">'",
-   "baglam": "           +   '<div class=\"person-info\"><div class=\"person-name\">'+esc(r.name || \"İsimsiz\")+'</div>'"
-  },
-  {
-   "id": 82,
+   "id": 77,
    "tur": "js",
    "tr": "\"İsimsiz\"",
    "baglam": "           +   '<div class=\"person-info\"><div class=\"person-name\">'+esc(r.name || \"İsimsiz\")+'</div>'"
   },
   {
-   "id": 83,
-   "tur": "js",
-   "tr": "'<div class=\"person-meta\">'",
-   "baglam": "           +     (meta.length? '<div class=\"person-meta\">'+esc(meta.join(\" · \"))+'</div>' : '')"
-  },
-  {
-   "id": 84,
-   "tur": "js",
-   "tr": "'<div class=\"person-actions\">'",
-   "baglam": "           +   '<div class=\"person-actions\">'"
-  },
-  {
-   "id": 85,
-   "tur": "js",
-   "tr": "'<button type=\"button\" class=\"icon-btn\" data-edit=\"'",
-   "baglam": "           +     '<button type=\"button\" class=\"icon-btn\" data-edit=\"'+r.id+'\">Düzenle</button>'"
-  },
-  {
-   "id": 86,
+   "id": 78,
    "tur": "js",
    "tr": "'\">Düzenle</button>'",
    "baglam": "           +     '<button type=\"button\" class=\"icon-btn\" data-edit=\"'+r.id+'\">Düzenle</button>'"
   },
   {
-   "id": 87,
+   "id": 79,
    "tur": "js",
-   "tr": "'<button type=\"button\" class=\"icon-btn danger\" data-del=\"'",
+   "tr": "'\">Sil</button>'",
    "baglam": "           +     '<button type=\"button\" class=\"icon-btn danger\" data-del=\"'+r.id+'\">Sil</button>'"
   },
   {
-   "id": 88,
+   "id": 80,
    "tur": "js",
    "tr": "\"Yeni kişi ekle\"",
    "baglam": "    formTitle.textContent = \"Yeni kişi ekle\";"
   },
   {
-   "id": 89,
+   "id": 81,
    "tur": "js",
    "tr": "\"Ekle\"",
    "baglam": "    personSubmit.textContent = \"Ekle\";"
   },
   {
-   "id": 90,
+   "id": 82,
    "tur": "js",
    "tr": "\"Kişinin adını gir.\"",
    "baglam": "    if(!ad){ setMsg(personMsg, \"Kişinin adını gir.\", \"error\"); return; }"
   },
   {
-   "id": 91,
+   "id": 83,
    "tur": "js",
    "tr": "\"Güncelleniyor…\"",
    "baglam": "    personSubmit.disabled = true; personSubmit.textContent = editingId ? \"Güncelleniyor…\" : \"Ekleniyor…\";"
   },
   {
-   "id": 92,
+   "id": 84,
    "tur": "js",
    "tr": "\"Kaydedilemedi. Lütfen tekrar dene.\"",
    "baglam": "      if(res.error){ setMsg(personMsg, \"Kaydedilemedi. Lütfen tekrar dene.\", \"error\"); }"
   },
   {
-   "id": 93,
+   "id": 85,
    "tur": "js",
    "tr": "\"Kişi güncellendi ✓\"",
    "baglam": "        setMsg(personMsg, edilenId ? \"Kişi güncellendi ✓\" : \"Kişi eklendi ✓\", \"ok\");"
   },
   {
-   "id": 94,
+   "id": 86,
    "tur": "js",
    "tr": "\"Kişi eklendi ✓\"",
    "baglam": "        setMsg(personMsg, edilenId ? \"Kişi güncellendi ✓\" : \"Kişi eklendi ✓\", \"ok\");"
   },
   {
-   "id": 95,
+   "id": 87,
    "tur": "js",
    "tr": "\"Bağlantı kurulamadı. Tekrar dene.\"",
    "baglam": "    }catch(err){ setMsg(personMsg, \"Bağlantı kurulamadı. Tekrar dene.\", \"error\"); }"
   },
   {
-   "id": 96,
+   "id": 88,
    "tur": "js",
    "tr": "\"Güncelle\"",
    "baglam": "    finally{ personSubmit.disabled = false; personSubmit.textContent = editingId ? \"Güncelle\" : \"Ekle\"; }"
   },
   {
-   "id": 97,
+   "id": 89,
    "tur": "js",
    "tr": "\"Ekle\"",
    "baglam": "    finally{ personSubmit.disabled = false; personSubmit.textContent = editingId ? \"Güncelle\" : \"Ekle\"; }"
   },
   {
-   "id": 98,
+   "id": 90,
    "tur": "js",
    "tr": "\"Bu kişiyi silmek istediğine emin misin?\"",
    "baglam": "      if(!window.confirm(\"Bu kişiyi silmek istediğine emin misin?\")) return;"
   },
   {
-   "id": 99,
+   "id": 91,
    "tur": "js",
    "tr": "\"Silinemedi. Tekrar dene.\"",
    "baglam": "        if(res.error){ setMsg(personMsg, \"Silinemedi. Tekrar dene.\", \"error\"); t.disabled = false; return; }"
   },
   {
-   "id": 100,
+   "id": 92,
    "tur": "js",
    "tr": "\"Bağlantı kurulamadı. Tekrar dene.\"",
    "baglam": "      }catch(err){ setMsg(personMsg, \"Bağlantı kurulamadı. Tekrar dene.\", \"error\"); t.disabled = false; }"
   },
   {
-   "id": 101,
+   "id": 93,
    "tur": "js",
    "tr": "\"Kişi bilgisi alınamadı.\"",
    "baglam": "        if(r.error || !r.data){ setMsg(personMsg, \"Kişi bilgisi alınamadı.\", \"error\"); return; }"
   },
   {
-   "id": 102,
+   "id": 94,
    "tur": "js",
    "tr": "\"Kişiyi düzenle\"",
    "baglam": "        formTitle.textContent = \"Kişiyi düzenle\";"
   },
   {
-   "id": 103,
+   "id": 95,
    "tur": "js",
    "tr": "\"Güncelle\"",
    "baglam": "        personSubmit.textContent = \"Güncelle\";"
   },
   {
-   "id": 104,
+   "id": 96,
    "tur": "js",
    "tr": "\"Bağlantı kurulamadı. Tekrar dene.\"",
    "baglam": "      }catch(err){ setMsg(personMsg, \"Bağlantı kurulamadı. Tekrar dene.\", \"error\"); }"
   },
   {
-   "id": 105,
+   "id": 97,
    "tur": "js",
    "tr": "\"Hoş geldin\"",
    "baglam": "          document.getElementById(\"hubSelam\").textContent = \"Hoş geldin\" + (ad ? \", \" + ad : \"\") + \" ✦\";"
   },
   {
-   "id": 106,
+   "id": 98,
+   "tur": "js",
+   "tr": "\"ikizler\"",
+   "baglam": "            var C = [20,19,21,20,21,21,23,23,23,23,22,22], B = [\"kova\",\"balik\",\"koc\",\"boga\",\"ikizler\",\"yengec\",\"aslan\",\"basak\",\"terazi\",\"akrep\",\"yay\",\"oglak\"];"
+  },
+  {
+   "id": 99,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 107,
+   "id": 100,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 108,
+   "id": 101,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 109,
+   "id": 102,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

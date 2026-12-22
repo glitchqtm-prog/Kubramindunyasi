@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,13 +35,15 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Balık Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu | Astro Yuvam"
+   "tr": "Balık Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu | Astro Yuvam",
+   "hazir": "Pisces Traits: Woman, Man, Dates &amp; Compatibility | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Balık burcu özellikleri: karakteri, kadını ve erkeği, hangi ay/tarihleri, hangi element ve grup, sembolü, İngilizcesi (Pisces), aşk ve kariyer, uyumlu ve zorlu burçları, yükselen Balık. Etkileşimli kişilik radarı, zodyak matrisi ve uyum gezgini ile dürüst, sembolik bir rehber.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Pisces traits: dates (February 19 – March 20), water element, symbol, the Pisces woman and man, love, career, rising sign and compatibility."
   },
   {
    "id": 7,
@@ -48,6 +51,12 @@
    "tr": [
     "Balık Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu",
     "Balık burcunun karakteri, kadını ve erkeği, hangi ay/tarihleri, elementi ve niteliği, sembolü, İngilizcesi, aşk ve kariyer hayatı, uyumlu ve zorlu burçları, yükselen Balık ve sık sorulan sorular.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Pisces Traits: Woman, Man, Dates & Compatibility",
+    "The Pisces personality, the Pisces woman and man, dates and season, element and modality, symbol, name origin, love and career, best and most challenging matches, Pisces rising and frequently asked questions.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -72,6 +81,24 @@
     "Balık burcu erkeği hassas, şefkatli ve yaratıcıdır.",
     "Balık burcu hangi burçlarla zorlanır?",
     "Balık; İkizler ve Yay ve benzeri farklı ritimli burçlarla daha çok sabır ve anlayış gerektiren bir dinamik yaşayabilir. Ancak astrolojide uyumsuzluk bir kader değil, farklı ritimlerin karşılaşmasıdır."
+   ],
+   "hazir": [
+    "What are the Pisces dates?",
+    "Pisces covers people born between February 19 and March 20. It falls in late winter, belongs to the water element and the mutable modality, and is ruled by Jupiter and Neptune.",
+    "What element is Pisces?",
+    "Pisces is a water sign. Water stands for emotion, intuition, empathy and depth. The other water signs are Cancer and Scorpio.",
+    "Is Pisces cardinal, fixed or mutable?",
+    "Pisces is a mutable sign. Mutable signs close one season and bridge it to the next; they carry the energy of flexibility, adaptation and transformation.",
+    "What does Pisces mean?",
+    "Pisces is Latin for “fishes,” and its symbol is ♓. In Turkish the sign is called Balık, which means fish.",
+    "Who is Pisces most compatible with?",
+    "Pisces tends to get along naturally with Cancer, Scorpio, Taurus and Capricorn. Still, real compatibility depends on both people’s full birth charts, not just their Sun signs.",
+    "What is a Pisces woman like?",
+    "The Pisces woman is compassionate, intuitive and dreamy.",
+    "What is a Pisces man like?",
+    "The Pisces man is sensitive, compassionate and creative.",
+    "Which signs are least compatible with Pisces?",
+    "With Gemini, Sagittarius and other signs that move at a different rhythm, Pisces may face a dynamic that calls for more patience and understanding. In astrology, though, incompatibility isn’t fate; it’s two different rhythms meeting."
    ]
   },
   {
@@ -85,13 +112,15 @@
    "id": 10,
    "tur": "attr",
    "tr": "Balık Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Pisces Traits: Woman, Man, Dates & Compatibility | Astro Yuvam"
   },
   {
    "id": 11,
    "tur": "attr",
    "tr": "Balık burcu özellikleri: karakteri, kadını ve erkeği, hangi ay/tarihleri, hangi element ve grup, sembolü, İngilizcesi (Pisces), aşk ve kariyer, uyumlu ve zorlu burçları, yükselen Balık. Etkileşimli kişilik radarı, zodyak matrisi ve uyum gezgini ile dürüst, sembolik bir rehber.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Pisces traits: dates (February 19 – March 20), water element, symbol, the Pisces woman and man, love, career, rising sign and compatibility."
   },
   {
    "id": 12,
@@ -146,927 +175,1035 @@
   {
    "id": 20,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 21,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 21,
+   "tur": "html",
+   "tr": "Balık Burcu",
+   "hazir": "Pisces"
+  },
+  {
    "id": 22,
    "tur": "html",
-   "tr": "Balık Burcu"
+   "tr": "<b>Su</b> · <b>Değişken</b> · Yönetici: <b>Jüpiter / Neptün</b> · 19 Şubat – 20 Mart · <b>Pisces</b>",
+   "hazir": "<b>Water</b> · <b>Mutable</b> · Rulers: <b>Jupiter / Neptune</b> · February 19 – March 20 · <b>The Fish</b>"
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "<b>Su</b> · <b>Değişken</b> · Yönetici: <b>Jüpiter / Neptün</b> · 19 Şubat – 20 Mart · <b>Pisces</b>"
+   "tr": "<span>Şefkatli</span><span>Sezgisel</span><span>Hayalperest</span><span>Sanatsal</span>",
+   "hazir": "<span>Compassionate</span><span>Intuitive</span><span>Dreamy</span><span>Artistic</span>"
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "<span>Şefkatli</span><span>Sezgisel</span><span>Hayalperest</span><span>Sanatsal</span>"
+   "tr": "Balık, suyun sezgisel ve şefkatli gücüdür; Jüpiter ve Neptün tarafından yönetilir. Hayal gücünün, empatinin, ruhaniyetin ve sınırsız merhametin burcudur.",
+   "hazir": "Pisces is the intuitive, compassionate power of water, ruled by Jupiter and Neptune. It is the sign of imagination, empathy, spirituality and boundless compassion."
   },
   {
    "id": 25,
-   "tur": "html",
-   "tr": "Balık, suyun sezgisel ve şefkatli gücüdür; Jüpiter ve Neptün tarafından yönetilir. Hayal gücünün, empatinin, ruhaniyetin ve sınırsız merhametin burcudur."
-  },
-  {
-   "id": 26,
    "tur": "html",
    "tr": "<span class=\"bi-kicker\">✦ Burç İmzası</span><span class=\"bi-ipucu\">Çarktaki bir sembole dokun → o burcun künyesini ve element üçgenini gör</span>",
    "hazir": "<span class=\"bi-kicker\">✦ Sign Signature</span><span class=\"bi-ipucu\">Tap a symbol on the wheel → see that sign’s profile and its element triangle</span>"
   },
   {
-   "id": 27,
+   "id": 26,
    "tur": "attr",
    "tr": "Balık burcu ve Su element üçgeni",
-   "ad": "aria-label"
+   "ad": "aria-label",
+   "hazir": "Pisces and the water element triangle"
   },
   {
-   "id": 28,
+   "id": 27,
    "tur": "attr",
    "tr": "Koç",
    "ad": "aria-label",
    "hazir": "Aries"
   },
   {
-   "id": 29,
+   "id": 28,
    "tur": "attr",
    "tr": "Boğa",
    "ad": "aria-label",
    "hazir": "Taurus"
   },
   {
-   "id": 30,
+   "id": 29,
    "tur": "attr",
    "tr": "İkizler",
    "ad": "aria-label",
    "hazir": "Gemini"
   },
   {
-   "id": 31,
+   "id": 30,
    "tur": "attr",
    "tr": "Yengeç",
    "ad": "aria-label",
    "hazir": "Cancer"
   },
   {
-   "id": 32,
+   "id": 31,
    "tur": "attr",
    "tr": "Aslan",
    "ad": "aria-label",
    "hazir": "Leo"
   },
   {
-   "id": 33,
+   "id": 32,
    "tur": "attr",
    "tr": "Başak",
    "ad": "aria-label",
    "hazir": "Virgo"
   },
   {
-   "id": 34,
+   "id": 33,
    "tur": "attr",
    "tr": "Terazi",
    "ad": "aria-label",
    "hazir": "Libra"
   },
   {
-   "id": 35,
+   "id": 34,
    "tur": "attr",
    "tr": "Akrep",
    "ad": "aria-label",
    "hazir": "Scorpio"
   },
   {
-   "id": 36,
+   "id": 35,
    "tur": "attr",
    "tr": "Yay",
    "ad": "aria-label",
    "hazir": "Sagittarius"
   },
   {
-   "id": 37,
+   "id": 36,
    "tur": "attr",
    "tr": "Oğlak",
    "ad": "aria-label",
    "hazir": "Capricorn"
   },
   {
-   "id": 38,
+   "id": 37,
    "tur": "attr",
    "tr": "Kova",
    "ad": "aria-label",
    "hazir": "Aquarius"
   },
   {
-   "id": 39,
+   "id": 38,
    "tur": "attr",
    "tr": "Balık",
    "ad": "aria-label",
    "hazir": "Pisces"
   },
   {
+   "id": 39,
+   "tur": "html",
+   "tr": "Balık",
+   "hazir": "Pisces"
+  },
+  {
    "id": 40,
    "tur": "html",
-   "tr": "Balık"
+   "tr": "Balık Burcu",
+   "hazir": "Pisces"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Balık Burcu"
+   "tr": "19 Şubat – 20 Mart",
+   "hazir": "February 19 – March 20"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "19 Şubat – 20 Mart"
+   "tr": "<span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:#6fb3d9\"></span>Su</span>",
+   "hazir": "<span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:#6fb3d9\"></span>Water</span>"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "<span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:#6fb3d9\"></span>Su</span>"
+   "tr": "<span class=\"bi-et\">Nitelik</span><span class=\"bi-vl\" id=\"bi-nit\">Değişken</span>",
+   "hazir": "<span class=\"bi-et\">Modality</span><span class=\"bi-vl\" id=\"bi-nit\">Mutable</span>"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "<span class=\"bi-et\">Nitelik</span><span class=\"bi-vl\" id=\"bi-nit\">Değişken</span>"
+   "tr": "<span class=\"bi-et\">Yönetici</span><span class=\"bi-vl\" id=\"bi-yon\">Jüpiter / Neptün</span>",
+   "hazir": "<span class=\"bi-et\">Rulers</span><span class=\"bi-vl\" id=\"bi-yon\">Jupiter / Neptune</span>"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "<span class=\"bi-et\">Yönetici</span><span class=\"bi-vl\" id=\"bi-yon\">Jüpiter / Neptün</span>"
+   "tr": "<span class=\"bi-et\">Kutup</span><span class=\"bi-vl\" id=\"bi-kut\">Negatif · dişil</span>",
+   "hazir": "<span class=\"bi-et\">Polarity</span><span class=\"bi-vl\" id=\"bi-kut\">Negative · feminine</span>"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "<span class=\"bi-et\">Kutup</span><span class=\"bi-vl\" id=\"bi-kut\">Negatif · dişil</span>"
+   "tr": "Element kardeşleri (Su üçgeni)",
+   "hazir": "Element siblings (water triangle)"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Element kardeşleri (Su üçgeni)"
+   "tr": "<a class=\"bi-cip\" href=\"/yengec-burcu.html\"><b style=\"color:#6fb3d9\">♋︎</b> Yengeç</a><a class=\"bi-cip\" href=\"/akrep-burcu.html\"><b style=\"color:#6fb3d9\">♏︎</b> Akrep</a>",
+   "hazir": "<a class=\"bi-cip\" href=\"/yengec-burcu.html\"><b style=\"color:#6fb3d9\">♋︎</b> Cancer</a><a class=\"bi-cip\" href=\"/akrep-burcu.html\"><b style=\"color:#6fb3d9\">♏︎</b> Scorpio</a>"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "<a class=\"bi-cip\" href=\"/yengec-burcu.html\"><b style=\"color:#6fb3d9\">♋︎</b> Yengeç</a><a class=\"bi-cip\" href=\"/akrep-burcu.html\"><b style=\"color:#6fb3d9\">♏︎</b> Akrep</a>"
+   "tr": "Balık burcu sayfası →",
+   "hazir": "Pisces sign page →"
   },
   {
    "id": 49,
-   "tur": "html",
-   "tr": "Balık burcu sayfası →"
-  },
-  {
-   "id": 50,
    "tur": "attr",
    "tr": "İçindekiler",
    "ad": "aria-label",
    "hazir": "Table of contents"
   },
   {
-   "id": 51,
+   "id": 50,
    "tur": "html",
    "tr": "İçindekiler",
    "hazir": "Contents"
   },
   {
+   "id": 51,
+   "tur": "html",
+   "tr": "<a href=\"#ozellikleri\">Balık Burcu Özellikleri</a>",
+   "hazir": "<a href=\"#ozellikleri\">Pisces Traits</a>"
+  },
+  {
    "id": 52,
    "tur": "html",
-   "tr": "<a href=\"#ozellikleri\">Balık Burcu Özellikleri</a>"
+   "tr": "<a href=\"#hangi-ay\">Hangi Ay? Tarihleri</a>",
+   "hazir": "<a href=\"#hangi-ay\">Cancer Dates</a>"
   },
   {
    "id": 53,
-   "tur": "html",
-   "tr": "<a href=\"#hangi-ay\">Hangi Ay? Tarihleri</a>",
-   "hazir": "<a href=\"#hangi-ay\">Aries Dates</a>"
-  },
-  {
-   "id": 54,
    "tur": "html",
    "tr": "<a href=\"#element\">Hangi Element?</a>",
    "hazir": "<a href=\"#element\">Element</a>"
   },
   {
-   "id": 55,
+   "id": 54,
    "tur": "html",
    "tr": "<a href=\"#grup\">Hangi Grup? (Nitelik)</a>",
    "hazir": "<a href=\"#grup\">Modality</a>"
   },
   {
-   "id": 56,
+   "id": 55,
    "tur": "html",
    "tr": "<a href=\"#sembol\">Sembolü ve Anlamı</a>",
    "hazir": "<a href=\"#sembol\">Symbol and Meaning</a>"
   },
   {
-   "id": 57,
+   "id": 56,
    "tur": "html",
    "tr": "<a href=\"#ingilizce\">İngilizcesi</a>",
    "hazir": "<a href=\"#ingilizce\">Name and Origin</a>"
   },
   {
-   "id": 58,
+   "id": 57,
    "tur": "html",
    "tr": "<a href=\"#radar\">Kişilik Radarı</a>",
    "hazir": "<a href=\"#radar\">Personality Radar</a>"
   },
   {
-   "id": 59,
+   "id": 58,
    "tur": "html",
    "tr": "<a href=\"#matris\">Zodyak Matrisi</a>",
    "hazir": "<a href=\"#matris\">Zodiac Matrix</a>"
   },
   {
+   "id": 59,
+   "tur": "html",
+   "tr": "<a href=\"#kadin\">Balık Burcu Kadını</a>",
+   "hazir": "<a href=\"#kadin\">The Pisces Woman</a>"
+  },
+  {
    "id": 60,
    "tur": "html",
-   "tr": "<a href=\"#kadin\">Balık Burcu Kadını</a>"
+   "tr": "<a href=\"#erkek\">Balık Burcu Erkeği</a>",
+   "hazir": "<a href=\"#erkek\">The Pisces Man</a>"
   },
   {
    "id": 61,
-   "tur": "html",
-   "tr": "<a href=\"#erkek\">Balık Burcu Erkeği</a>"
-  },
-  {
-   "id": 62,
    "tur": "html",
    "tr": "<a href=\"#ask\">Aşk ve İlişkiler</a>",
    "hazir": "<a href=\"#ask\">Love and Relationships</a>"
   },
   {
-   "id": 63,
+   "id": 62,
    "tur": "html",
    "tr": "<a href=\"#kariyer\">Kariyer ve Para</a>",
    "hazir": "<a href=\"#kariyer\">Career and Money</a>"
   },
   {
-   "id": 64,
+   "id": 63,
    "tur": "html",
-   "tr": "<a href=\"#yukselen\">Yükselen Balık</a>"
+   "tr": "<a href=\"#yukselen\">Yükselen Balık</a>",
+   "hazir": "<a href=\"#yukselen\">Pisces Rising</a>"
   },
   {
-   "id": 65,
+   "id": 64,
    "tur": "html",
    "tr": "<a href=\"#uyum\">Uyumlu &amp; Zorlu Burçlar</a>",
    "hazir": "<a href=\"#uyum\">Best &amp; Challenging Matches</a>"
   },
   {
-   "id": 66,
+   "id": 65,
    "tur": "html",
-   "tr": "<a href=\"#unluler\">Ünlü Balık Burçları</a>"
+   "tr": "<a href=\"#unluler\">Ünlü Balık Burçları</a>",
+   "hazir": "<a href=\"#unluler\">Famous Pisces</a>"
   },
   {
-   "id": 67,
+   "id": 66,
    "tur": "html",
    "tr": "<a href=\"#gunluk\">Günlük &amp; Haftalık Yorum</a>",
    "hazir": "<a href=\"#gunluk\">Weekly &amp; Yearly Horoscope</a>"
   },
   {
-   "id": 68,
+   "id": 67,
    "tur": "html",
    "tr": "<a href=\"#sss\">Sık Sorulan Sorular</a>",
    "hazir": "<a href=\"#sss\">FAQ</a>"
   },
   {
+   "id": 68,
+   "tur": "html",
+   "tr": "Balık Burcu Özellikleri ve Karakteri",
+   "hazir": "Pisces Traits and Personality"
+  },
+  {
    "id": 69,
    "tur": "html",
-   "tr": "Balık Burcu Özellikleri ve Karakteri"
+   "tr": "Balık enerjisi hassas, sezgisel ve şefkatlidir; zodyağın en empatik burcudur. Duyguları derinden hisseder, sınırların ötesini sezer ve dünyayı bir hayal ve merhamet gözüyle görür.",
+   "hazir": "Pisces energy is sensitive, intuitive and compassionate; it’s the most empathetic sign of the zodiac. It feels emotions deeply, senses what lies beyond boundaries and sees the world through the eyes of imagination and kindness."
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Balık enerjisi hassas, sezgisel ve şefkatlidir; zodyağın en empatik burcudur. Duyguları derinden hisseder, sınırların ötesini sezer ve dünyayı bir hayal ve merhamet gözüyle görür."
+   "tr": "Yönetici gezegenleri Jüpiter ve Neptün, Balık&#x27;a hayal gücü, ruhaniyet ve sonsuz bir empati kazandırır. Sanata, rüyalara ve görünmeyene açıktır; kalbi tüm evreni kucaklayacak kadar geniştir.",
+   "hazir": "Its ruling planets, Jupiter and Neptune, give Pisces imagination, spirituality and endless empathy. It is open to art, dreams and the unseen, and its heart is big enough to embrace the whole universe."
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "Yönetici gezegenleri Jüpiter ve Neptün, Balık&#x27;a hayal gücü, ruhaniyet ve sonsuz bir empati kazandırır. Sanata, rüyalara ve görünmeyene açıktır; kalbi tüm evreni kucaklayacak kadar geniştir."
+   "tr": "En büyük gücü şefkati ve yaratıcılığıdır; koşulsuz sever, ilham verir. Zorlandığı nokta ise sınır koyamamak ve kaçış eğilimi — başkalarının duygularında kaybolmak ya da gerçeklerden hayale sığınmak onu yorabilir.",
+   "hazir": "Its greatest strengths are compassion and creativity: it loves unconditionally and inspires others. Where it struggles is setting boundaries and a tendency to escape. Getting lost in other people’s feelings, or retreating from reality into daydreams, can wear it out."
   },
   {
    "id": 72,
-   "tur": "html",
-   "tr": "En büyük gücü şefkati ve yaratıcılığıdır; koşulsuz sever, ilham verir. Zorlandığı nokta ise sınır koyamamak ve kaçış eğilimi — başkalarının duygularında kaybolmak ya da gerçeklerden hayale sığınmak onu yorabilir."
-  },
-  {
-   "id": 73,
    "tur": "html",
    "tr": "Element",
    "hazir": "Element"
   },
   {
-   "id": 74,
+   "id": 73,
    "tur": "html",
-   "tr": "Su"
+   "tr": "Su",
+   "hazir": "Water"
   },
   {
-   "id": 75,
+   "id": 74,
    "tur": "html",
    "tr": "Nitelik",
    "hazir": "Modality"
   },
   {
-   "id": 76,
+   "id": 75,
    "tur": "html",
-   "tr": "Değişken"
+   "tr": "Değişken",
+   "hazir": "Mutable"
   },
   {
-   "id": 77,
+   "id": 76,
    "tur": "html",
    "tr": "Yönetici",
    "hazir": "Ruler"
   },
   {
-   "id": 78,
+   "id": 77,
    "tur": "html",
-   "tr": "Jüpiter / Neptün"
+   "tr": "Jüpiter / Neptün",
+   "hazir": "Jupiter / Neptune"
   },
   {
-   "id": 79,
+   "id": 78,
    "tur": "html",
    "tr": "Tarihler",
    "hazir": "Dates"
   },
   {
-   "id": 80,
+   "id": 79,
    "tur": "html",
-   "tr": "19 Şubat – 20 Mart"
+   "tr": "19 Şubat – 20 Mart",
+   "hazir": "February 19 – March 20"
   },
   {
-   "id": 81,
+   "id": 80,
    "tur": "html",
    "tr": "Sembol",
    "hazir": "Symbol"
   },
   {
-   "id": 82,
+   "id": 81,
    "tur": "html",
-   "tr": "♓︎ Balık"
+   "tr": "♓︎ Balık",
+   "hazir": "♓︎ Pisces"
   },
   {
-   "id": 83,
+   "id": 82,
    "tur": "html",
    "tr": "İngilizce",
    "hazir": "Latin name"
   },
   {
+   "id": 83,
+   "tur": "html",
+   "tr": "Pisces",
+   "hazir": "Pisces"
+  },
+  {
    "id": 84,
    "tur": "html",
-   "tr": "Pisces"
+   "tr": "Balık Burcu Hangi Ay? Tarihleri ve Mevsimi",
+   "hazir": "Pisces Dates: When Is Pisces Season?"
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "Balık Burcu Hangi Ay? Tarihleri ve Mevsimi"
+   "tr": "<b>Balık burcu 19 Şubat – 20 Mart</b> tarihleri arasında doğanları kapsar ve <b>Kışın sonu</b>na denk gelir.",
+   "hazir": "<b>Pisces runs from February 19 to March 20</b> and falls in <b>late winter</b>."
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "<b>Balık burcu 19 Şubat – 20 Mart</b> tarihleri arasında doğanları kapsar ve <b>Kışın sonu</b>na denk gelir."
+   "tr": "Kışın sonu döneminde doğan Balık, su elementinin ve değişken niteliğin enerjisini taşır. Bu mevsimsel zemin, burcun temel karakterini besleyen ilk katmandır.",
+   "hazir": "Born in late winter, Pisces carries the energy of the water element and the mutable modality. This seasonal backdrop is the first layer that shapes the sign’s core character."
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "Kışın sonu döneminde doğan Balık, su elementinin ve değişken niteliğin enerjisini taşır. Bu mevsimsel zemin, burcun temel karakterini besleyen ilk katmandır."
+   "tr": "Balık Burcu Hangi Element?",
+   "hazir": "What Element Is Pisces?"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "Balık Burcu Hangi Element?"
+   "tr": "Balık bir <b>su burcudur</b>. Su elementi duygu, sezgi, empati ve derinlik enerjisini temsil eder. Diğer su burçları <a href=\"/yengec-burcu.html\">Yengeç</a> ve <a href=\"/akrep-burcu.html\">Akrep</a>'dır — bu üçü birlikte \"su üçgenini\" oluşturur.",
+   "hazir": "Pisces is a <b>water sign</b>. The water element stands for emotion, intuition, empathy and depth. The other water signs are <a href=\"/yengec-burcu.html\">Cancer</a> and <a href=\"/akrep-burcu.html\">Scorpio</a>, and together the three form the “water triangle.”"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "Balık bir <b>su burcudur</b>. Su elementi duygu, sezgi, empati ve derinlik enerjisini temsil eder. Diğer su burçları <a href=\"/yengec-burcu.html\">Yengeç</a> ve <a href=\"/akrep-burcu.html\">Akrep</a>'dır — bu üçü birlikte \"su üçgenini\" oluşturur."
+   "tr": "Su elementi Balık&#x27;ta en saf halindedir: duygu, sezgi ve empati onun özüdür. Dünyayı mantıkla değil, kalbiyle ve ruhuyla okur; hissettiğini çoğu zaman kelimelere bile dökemez.",
+   "hazir": "In Pisces, water is at its purest: emotion, intuition and empathy are its essence. It reads the world with its heart and soul rather than with logic, and often can’t even put what it feels into words."
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "Su elementi Balık&#x27;ta en saf halindedir: duygu, sezgi ve empati onun özüdür. Dünyayı mantıkla değil, kalbiyle ve ruhuyla okur; hissettiğini çoğu zaman kelimelere bile dökemez."
+   "tr": "Balık Burcu Hangi Grup? (Nitelik)",
+   "hazir": "What Modality Is Pisces? (Mutable)"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "Balık Burcu Hangi Grup? (Nitelik)"
+   "tr": "Balık <b>değişken</b> gruptandır. Değişken burçlar bir mevsimi kapatıp diğerine bağlar; esneklik, uyum ve dönüştürme enerjisi taşır. Diğer değişken burçları <a href=\"/ikizler-burcu.html\">İkizler</a>, <a href=\"/basak-burcu.html\">Başak</a>, <a href=\"/yay-burcu.html\">Yay</a>'dır.",
+   "hazir": "Pisces is a <b>mutable</b> sign. Mutable signs close one season and bridge it to the next; they carry the energy of flexibility, adaptation and transformation. The other mutable signs are <a href=\"/ikizler-burcu.html\">Gemini</a>, <a href=\"/basak-burcu.html\">Virgo</a> and <a href=\"/yay-burcu.html\">Sagittarius</a>."
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Balık <b>değişken</b> gruptandır. Değişken burçlar bir mevsimi kapatıp diğerine bağlar; esneklik, uyum ve dönüştürme enerjisi taşır. Diğer değişken burçları <a href=\"/ikizler-burcu.html\">İkizler</a>, <a href=\"/basak-burcu.html\">Başak</a>, <a href=\"/yay-burcu.html\">Yay</a>'dır."
+   "tr": "Balık değişken bir burç olduğu için son derece esnek, uyumlu ve akışkandır; her duyguya ve ortama uyum sağlar. Bu akışkanlık onu şefkatli kılar; ama aynı sınırsızlık, kendini kaybetmeye yol açabilir. Aşağıdaki <b>Zodyak Konum Matrisi</b>'nde Balık'ın element ve niteliğe göre nerede durduğunu görebilirsin.",
+   "hazir": "As a mutable sign, Pisces is extremely flexible, adaptable and fluid; it adjusts to every feeling and every setting. That fluidity makes it compassionate, but the same lack of limits can lead it to lose itself. In the <b>Zodiac Position Matrix</b> below, you can see where Pisces sits by element and modality."
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "Balık değişken bir burç olduğu için son derece esnek, uyumlu ve akışkandır; her duyguya ve ortama uyum sağlar. Bu akışkanlık onu şefkatli kılar; ama aynı sınırsızlık, kendini kaybetmeye yol açabilir. Aşağıdaki <b>Zodyak Konum Matrisi</b>'nde Balık'ın element ve niteliğe göre nerede durduğunu görebilirsin."
+   "tr": "Balık Burcu Sembolü ve Anlamı",
+   "hazir": "Pisces Symbol and Meaning"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "Balık Burcu Sembolü ve Anlamı"
+   "tr": "Balık burcunun sembolü, <b>ters yönlere yüzen iki balığı</b> temsil eder. Hayal ile gerçeklik, ruh ile madde arasındaki akış ve iki dünyayı birden hissetme yeteneğinin simgesidir.",
+   "hazir": "The Pisces symbol represents <b>two fish swimming in opposite directions</b>. It stands for the flow between dream and reality, spirit and matter, and the ability to feel two worlds at once."
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "Balık burcunun sembolü, <b>ters yönlere yüzen iki balığı</b> temsil eder. Hayal ile gerçeklik, ruh ile madde arasındaki akış ve iki dünyayı birden hissetme yeteneğinin simgesidir."
+   "tr": "Balık Burcu İngilizce (Pisces)",
+   "hazir": "What Does Pisces Mean? Name and Origin"
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "Balık Burcu İngilizce (Pisces)"
+   "tr": "<b>Pisces</b><span>— \"balıklar\" anlamına gelir · sembolü ♓ · telaffuz: \"Paysiz\"</span>",
+   "hazir": "<b>Pisces</b><span>— Latin for “fishes” · symbol ♓ · pronounced “PIE-seez”</span>"
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "<b>Pisces</b><span>— \"balıklar\" anlamına gelir · sembolü ♓ · telaffuz: \"Paysiz\"</span>"
+   "tr": "Balık burcu İngilizce <b>Pisces</b> olarak yazılır. Uluslararası astroloji kaynaklarında burcu bu adla arayabilirsin.",
+   "hazir": "The name <b>Pisces</b> is Latin for “fishes,” the plural of piscis. In Turkish, the sign is called Balık, which means fish."
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "Balık burcu İngilizce <b>Pisces</b> olarak yazılır. Uluslararası astroloji kaynaklarında burcu bu adla arayabilirsin."
+   "tr": "Balık Burcu Kişilik Radarı",
+   "hazir": "Pisces Personality Radar"
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "Balık Burcu Kişilik Radarı"
+   "tr": "Balık'ın baskın enerjilerini altı eksende görselleştirdik. Bu değerler kesin bir ölçüm değil; burcun arketip eğilimlerini gösteren sembolik bir haritadır.",
+   "hazir": "We’ve mapped the dominant energies of Pisces across six axes. These values aren’t a precise measurement; they’re a symbolic map of the sign’s archetypal tendencies."
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "Balık'ın baskın enerjilerini altı eksende görselleştirdik. Bu değerler kesin bir ölçüm değil; burcun arketip eğilimlerini gösteren sembolik bir haritadır."
+   "tr": "Zodyak Konum Matrisi — Balık Nerede?",
+   "hazir": "Zodiac Position Matrix — Where Does Pisces Sit?"
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "Zodyak Konum Matrisi — Balık Nerede?"
+   "tr": "Her burç bir element ve bir niteliğin kesişiminde tek bir kareye oturur. Aşağıdaki matriste herhangi bir kareye dokunarak o burcun sayfasına gidebilirsin.",
+   "hazir": "Every sign occupies a single square where one element meets one modality. Tap any square in the matrix below to go to that sign’s page."
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "Her burç bir element ve bir niteliğin kesişiminde tek bir kareye oturur. Aşağıdaki matriste herhangi bir kareye dokunarak o burcun sayfasına gidebilirsin."
+   "tr": "Balık Burcu Kadını",
+   "hazir": "The Pisces Woman"
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Balık Burcu Kadını"
+   "tr": "Balık burcu kadını şefkatli, sezgisel ve hayalperesttir. Yumuşak, sanatsal bir ruhu ve derin bir empatisi vardır; karşısındakinin hislerini kendi hisleri gibi duyar. Zarif ve rüya gibi bir çekiciliği vardır.",
+   "hazir": "The Pisces woman is compassionate, intuitive and dreamy. She has a gentle, artistic soul and deep empathy; she feels other people’s emotions as if they were her own. Her charm is graceful and dreamlike."
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "Balık burcu kadını şefkatli, sezgisel ve hayalperesttir. Yumuşak, sanatsal bir ruhu ve derin bir empatisi vardır; karşısındakinin hislerini kendi hisleri gibi duyar. Zarif ve rüya gibi bir çekiciliği vardır."
+   "tr": "İlişkilerde koşulsuz sever, derin duygusal ve ruhsal bir bağ arar; romantizmi ve inceliği önemser. Ona güven veren, hassasiyetine saygı gösteren ve onu koruyan bir partnerle en huzurlu halindedir.",
+   "hazir": "In relationships she loves unconditionally and looks for a deep emotional and spiritual bond; romance and tenderness matter to her. She is most at peace with a partner who makes her feel safe, respects her sensitivity and protects her."
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "İlişkilerde koşulsuz sever, derin duygusal ve ruhsal bir bağ arar; romantizmi ve inceliği önemser. Ona güven veren, hassasiyetine saygı gösteren ve onu koruyan bir partnerle en huzurlu halindedir."
+   "tr": "Balık Burcu Erkeği",
+   "hazir": "The Pisces Man"
   },
   {
    "id": 106,
    "tur": "html",
-   "tr": "Balık Burcu Erkeği"
+   "tr": "Balık burcu erkeği hassas, şefkatli ve yaratıcıdır. Derin bir iç dünyası, güçlü bir sezgisi ve sanatsal bir ruhu vardır; sevdiklerine karşı son derece anlayışlı ve fedakârdır.",
+   "hazir": "The Pisces man is sensitive, compassionate and creative. He has a rich inner world, strong intuition and an artistic soul, and he is remarkably understanding and selfless toward the people he loves."
   },
   {
    "id": 107,
    "tur": "html",
-   "tr": "Balık burcu erkeği hassas, şefkatli ve yaratıcıdır. Derin bir iç dünyası, güçlü bir sezgisi ve sanatsal bir ruhu vardır; sevdiklerine karşı son derece anlayışlı ve fedakârdır."
+   "tr": "Aşkta romantik ve fedakârdır; kalbini tümüyle verir, ruhsal bir yakınlık arar. Hassasiyeti bazen onu kırılgan kılar; ona güven ve şefkat veren bir partnerle en derin, en sadık halini yaşar.",
+   "hazir": "In love he is romantic and devoted. He gives his whole heart and looks for a spiritual closeness. His sensitivity can sometimes make him fragile; with a partner who offers trust and tenderness, he lives love at its deepest and most loyal."
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "Aşkta romantik ve fedakârdır; kalbini tümüyle verir, ruhsal bir yakınlık arar. Hassasiyeti bazen onu kırılgan kılar; ona güven ve şefkat veren bir partnerle en derin, en sadık halini yaşar."
+   "tr": "Aşk ve İlişkilerde Balık",
+   "hazir": "Pisces in Love and Relationships"
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Aşk ve İlişkilerde Balık"
+   "tr": "Aşkta Balık romantik, şefkatli ve ruhsaldır. Koşulsuz sever; derin duygusal ve manevi bir birleşme arar. Empatisi ve inceliğiyle partnerini gerçekten hisseder ve sarar.",
+   "hazir": "In love, Pisces is romantic, compassionate and spiritual. It loves unconditionally and seeks a deep emotional and spiritual union. With its empathy and tenderness, it truly feels its partner and wraps them in care."
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "Aşkta Balık romantik, şefkatli ve ruhsaldır. Koşulsuz sever; derin duygusal ve manevi bir birleşme arar. Empatisi ve inceliğiyle partnerini gerçekten hisseder ve sarar."
+   "tr": "Sınır koyamaması ve idealize etme eğilimi zaman zaman onu hayal kırıklığına açık bırakabilir. Ona güven veren, hassasiyetini koruyan bir partnerle en sevgi dolu ve en huzurlu halindedir.",
+   "hazir": "Its trouble setting boundaries and its tendency to idealize can sometimes leave it open to disappointment. With a partner who makes it feel safe and protects its sensitivity, Pisces is at its most loving and at peace."
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "Sınır koyamaması ve idealize etme eğilimi zaman zaman onu hayal kırıklığına açık bırakabilir. Ona güven veren, hassasiyetini koruyan bir partnerle en sevgi dolu ve en huzurlu halindedir."
+   "tr": "Kariyer ve Para Hayatında Balık",
+   "hazir": "Pisces Career and Money"
   },
   {
    "id": 112,
    "tur": "html",
-   "tr": "Kariyer ve Para Hayatında Balık"
+   "tr": "Balık; yaratıcılık, şefkat ve sezgi gerektiren alanlarda parlar. Sanat, müzik, sinema, terapi, sağlık, maneviyat ve yardım işleri doğal alanlarıdır. Hayal gücü ve empatisi eşsizdir.",
+   "hazir": "Pisces shines in fields that call for creativity, compassion and intuition. Art, music, film, therapy, healthcare, spirituality and helping professions are its natural territory. Its imagination and empathy are second to none."
   },
   {
    "id": 113,
    "tur": "html",
-   "tr": "Balık; yaratıcılık, şefkat ve sezgi gerektiren alanlarda parlar. Sanat, müzik, sinema, terapi, sağlık, maneviyat ve yardım işleri doğal alanlarıdır. Hayal gücü ve empatisi eşsizdir."
+   "tr": "Sert, rekabetçi ve duygusuz ortamlarda zorlanabilir. En iyi, yaratıcılığını ve şefkatini kullanabildiği, esnek ve ilham veren ortamlarda performans gösterir.",
+   "hazir": "It can struggle in harsh, competitive or emotionally cold settings. Pisces performs best in flexible, inspiring environments where it can use its creativity and compassion."
   },
   {
    "id": 114,
-   "tur": "html",
-   "tr": "Sert, rekabetçi ve duygusuz ortamlarda zorlanabilir. En iyi, yaratıcılığını ve şefkatini kullanabildiği, esnek ve ilham veren ortamlarda performans gösterir."
-  },
-  {
-   "id": 115,
    "tur": "html",
    "tr": "Işık Yanı",
    "hazir": "Light Side"
   },
   {
-   "id": 116,
+   "id": 115,
    "tur": "html",
-   "tr": "Şefkat, sezgi, hayal gücü, empati, yaratıcılık, fedakârlık, ruhsallık"
+   "tr": "Şefkat, sezgi, hayal gücü, empati, yaratıcılık, fedakârlık, ruhsallık",
+   "hazir": "Compassion, intuition, imagination, empathy, creativity, selflessness, spirituality"
   },
   {
-   "id": 117,
+   "id": 116,
    "tur": "html",
    "tr": "Gölge Yanı",
    "hazir": "Shadow Side"
   },
   {
+   "id": 117,
+   "tur": "html",
+   "tr": "Sınır koyamamak, kaçış eğilimi, idealize etme, aşırı hassasiyet, kendini kaybetme",
+   "hazir": "Trouble setting boundaries, escapism, idealizing, oversensitivity, losing itself"
+  },
+  {
    "id": 118,
    "tur": "html",
-   "tr": "Sınır koyamamak, kaçış eğilimi, idealize etme, aşırı hassasiyet, kendini kaybetme"
+   "tr": "Yükselen Balık",
+   "hazir": "Pisces Rising"
   },
   {
    "id": 119,
    "tur": "html",
-   "tr": "Yükselen Balık"
+   "tr": "Yükselen Balık olan kişiler yumuşak, sezgisel ve rüya gibi bir ilk izlenim bırakır. Şefkatli ve sanatsal enerjileri hissedilir; karşısındakini anlayan bir incelikleri vardır.",
+   "hazir": "People with Pisces rising make a soft, intuitive, dreamy first impression. Their compassionate, artistic energy is easy to feel, and they have a gentle way of understanding the person in front of them."
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "Yükselen Balık olan kişiler yumuşak, sezgisel ve rüya gibi bir ilk izlenim bırakır. Şefkatli ve sanatsal enerjileri hissedilir; karşısındakini anlayan bir incelikleri vardır."
+   "tr": "Genellikle nazik, hayalperest ve empatik görünürler. Hayata hisleriyle, şefkatle ve yaratıcı bir bakışla yaklaşırlar.",
+   "hazir": "They usually seem kind, dreamy and empathetic, and they approach life through their feelings, with compassion and a creative eye."
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "Genellikle nazik, hayalperest ve empatik görünürler. Hayata hisleriyle, şefkatle ve yaratıcı bir bakışla yaklaşırlar."
+   "tr": "Not: Yükselen burç yalnızca doğum tarihinden hesaplanamaz; doğduğun saat ve yer de gerekir. Yükselenin hakkında daha fazlası için <a href=\"/yukselen-burc-nedir.html\">Yükselen Burç Nedir?</a> yazımıza göz atabilir, ücretsiz <a href=\"/dogum-haritasi-hesaplama.html\">doğum haritanı</a> çıkarabilirsin.",
+   "hazir": "Note: Your rising sign can’t be calculated from your birth date alone; you also need your time and place of birth. To learn more, read our <a href=\"/yukselen-burc-nedir.html\">What Is a Rising Sign?</a> guide, or calculate your free <a href=\"/dogum-haritasi-hesaplama.html\">birth chart</a>."
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "Not: Yükselen burç yalnızca doğum tarihinden hesaplanamaz; doğduğun saat ve yer de gerekir. Yükselenin hakkında daha fazlası için <a href=\"/yukselen-burc-nedir.html\">Yükselen Burç Nedir?</a> yazımıza göz atabilir, ücretsiz <a href=\"/dogum-haritasi-hesaplama.html\">doğum haritanı</a> çıkarabilirsin."
+   "tr": "Balık ile Uyumlu ve Zorlu Burçlar",
+   "hazir": "Pisces Compatibility: Best and Most Challenging Matches"
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "Balık ile Uyumlu ve Zorlu Burçlar"
+   "tr": "Astrolojide uyum, yalnızca güneş burcuna bakılarak kesin belirlenmez; iki kişinin tüm doğum haritası önemlidir. Yine de güneş burçları sembolik bir çerçeve sunar. Aşağıdaki <b>Uyum Gezgini</b> ile herhangi bir burca dokunup Balık ile uyumunu keşfedebilirsin.",
+   "hazir": "In astrology, compatibility can’t be settled by looking at Sun signs alone; both people’s full birth charts matter. Still, Sun signs offer a symbolic frame. With the <b>Compatibility Explorer</b> below, tap any sign to explore its compatibility with Pisces."
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "Astrolojide uyum, yalnızca güneş burcuna bakılarak kesin belirlenmez; iki kişinin tüm doğum haritası önemlidir. Yine de güneş burçları sembolik bir çerçeve sunar. Aşağıdaki <b>Uyum Gezgini</b> ile herhangi bir burca dokunup Balık ile uyumunu keşfedebilirsin."
+   "tr": "Balık ile Doğal Akan Burçlar",
+   "hazir": "Natural Matches for Pisces"
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "Balık ile Doğal Akan Burçlar"
+   "tr": "<span class=\"g\">♋︎</span><a href=\"/yengec-burcu.html\">Yengeç</a>",
+   "hazir": "<span class=\"g\">♋︎</span><a href=\"/yengec-burcu.html\">Cancer</a>"
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "<span class=\"g\">♋︎</span><a href=\"/yengec-burcu.html\">Yengeç</a>"
+   "tr": "İkisi de su burcu — Balık ve Yengeç aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır.",
+   "hazir": "Both are water signs, so Pisces and Cancer speak the same language. The pairing leans toward a natural flow, a shared rhythm and a warm, easy harmony."
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "İkisi de su burcu — Balık ve Yengeç aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır."
+   "tr": "<span class=\"g\">♏︎</span><a href=\"/akrep-burcu.html\">Akrep</a>",
+   "hazir": "<span class=\"g\">♏︎</span><a href=\"/akrep-burcu.html\">Scorpio</a>"
   },
   {
    "id": 128,
    "tur": "html",
-   "tr": "<span class=\"g\">♏︎</span><a href=\"/akrep-burcu.html\">Akrep</a>"
+   "tr": "İkisi de su burcu — Balık ve Akrep aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır.",
+   "hazir": "Both are water signs, so Pisces and Scorpio speak the same language. The pairing leans toward a natural flow, a shared rhythm and a warm, easy harmony."
   },
   {
    "id": 129,
    "tur": "html",
-   "tr": "İkisi de su burcu — Balık ve Akrep aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır."
+   "tr": "<span class=\"g\">♉︎</span><a href=\"/boga-burcu.html\">Boğa</a>",
+   "hazir": "<span class=\"g\">♉︎</span><a href=\"/boga-burcu.html\">Taurus</a>"
   },
   {
    "id": 130,
    "tur": "html",
-   "tr": "<span class=\"g\">♉︎</span><a href=\"/boga-burcu.html\">Boğa</a>"
+   "tr": "Su ve Toprak birbirini körükler; Balık ile Boğa arasında kolay iletişim ve destekleyici, canlı bir çekim doğar.",
+   "hazir": "Water and earth feed each other: between Pisces and Taurus there’s easy communication and a lively, supportive attraction."
   },
   {
    "id": 131,
    "tur": "html",
-   "tr": "Su ve Toprak birbirini körükler; Balık ile Boğa arasında kolay iletişim ve destekleyici, canlı bir çekim doğar."
+   "tr": "<span class=\"g\">♑︎</span><a href=\"/oglak-burcu.html\">Oğlak</a>",
+   "hazir": "<span class=\"g\">♑︎</span><a href=\"/oglak-burcu.html\">Capricorn</a>"
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "<span class=\"g\">♑︎</span><a href=\"/oglak-burcu.html\">Oğlak</a>"
+   "tr": "Su ve Toprak birbirini körükler; Balık ile Oğlak arasında kolay iletişim ve destekleyici, canlı bir çekim doğar.",
+   "hazir": "Water and earth feed each other: between Pisces and Capricorn there’s easy communication and a lively, supportive attraction."
   },
   {
    "id": 133,
    "tur": "html",
-   "tr": "Su ve Toprak birbirini körükler; Balık ile Oğlak arasında kolay iletişim ve destekleyici, canlı bir çekim doğar."
+   "tr": "<span class=\"g\">♍︎</span><a href=\"/basak-burcu.html\">Başak</a>",
+   "hazir": "<span class=\"g\">♍︎</span><a href=\"/basak-burcu.html\">Virgo</a>"
   },
   {
    "id": 134,
    "tur": "html",
-   "tr": "<span class=\"g\">♍︎</span><a href=\"/basak-burcu.html\">Başak</a>"
+   "tr": "Zodyağın karşıt uçları: Balık ile Başak birbirini hem güçlü biçimde çeker hem dengeler; farklarını kabul ederlerse birbirini tamamlar.",
+   "hazir": "Opposite ends of the zodiac: Pisces and Virgo pull strongly toward each other and balance each other too. If they accept their differences, they complete each other."
   },
   {
    "id": 135,
    "tur": "html",
-   "tr": "Zodyağın karşıt uçları: Balık ile Başak birbirini hem güçlü biçimde çeker hem dengeler; farklarını kabul ederlerse birbirini tamamlar."
+   "tr": "Balık'ın Sabır İsteyeceği Burçlar",
+   "hazir": "Signs That Test Pisces’ Patience"
   },
   {
    "id": 136,
-   "tur": "html",
-   "tr": "Balık'ın Sabır İsteyeceği Burçlar"
-  },
-  {
-   "id": 137,
    "tur": "html",
    "tr": "Zorlu eşleşmeler çoğu zaman en çok büyüme getiren ilişkilerdir; emek ve anlayışla, gerilim bir öğretmene dönüşebilir.",
    "hazir": "Challenging matches are often the relationships that bring the most growth. With effort and understanding, tension can become a teacher."
   },
   {
+   "id": 137,
+   "tur": "html",
+   "tr": "<span class=\"g\">♊︎</span><a href=\"/ikizler-burcu.html\">İkizler</a>",
+   "hazir": "<span class=\"g\">♊︎</span><a href=\"/ikizler-burcu.html\">Gemini</a>"
+  },
+  {
    "id": 138,
    "tur": "html",
-   "tr": "<span class=\"g\">♊︎</span><a href=\"/ikizler-burcu.html\">İkizler</a>"
+   "tr": "Balık ve İkizler farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir.",
+   "hazir": "Pisces and Gemini move at different rhythms. It’s a spark-filled bond that helps both grow, and it gets stronger with patience and mutual understanding."
   },
   {
    "id": 139,
    "tur": "html",
-   "tr": "Balık ve İkizler farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir."
+   "tr": "<span class=\"g\">♐︎</span><a href=\"/yay-burcu.html\">Yay</a>",
+   "hazir": "<span class=\"g\">♐︎</span><a href=\"/yay-burcu.html\">Sagittarius</a>"
   },
   {
    "id": 140,
    "tur": "html",
-   "tr": "<span class=\"g\">♐︎</span><a href=\"/yay-burcu.html\">Yay</a>"
+   "tr": "Balık ve Yay farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir.",
+   "hazir": "Pisces and Sagittarius move at different rhythms. It’s a spark-filled bond that helps both grow, and it gets stronger with patience and mutual understanding."
   },
   {
    "id": 141,
    "tur": "html",
-   "tr": "Balık ve Yay farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir."
+   "tr": "<span class=\"g\">♌︎</span><a href=\"/aslan-burcu.html\">Aslan</a>",
+   "hazir": "<span class=\"g\">♌︎</span><a href=\"/aslan-burcu.html\">Leo</a>"
   },
   {
    "id": 142,
    "tur": "html",
-   "tr": "<span class=\"g\">♌︎</span><a href=\"/aslan-burcu.html\">Aslan</a>"
+   "tr": "Balık ile Aslan farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler.",
+   "hazir": "Pisces and Leo speak different languages. Getting in sync takes some fine-tuning, but they can teach each other a lot."
   },
   {
    "id": 143,
    "tur": "html",
-   "tr": "Balık ile Aslan farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler."
+   "tr": "<span class=\"g\">♎︎</span><a href=\"/terazi-burcu.html\">Terazi</a>",
+   "hazir": "<span class=\"g\">♎︎</span><a href=\"/terazi-burcu.html\">Libra</a>"
   },
   {
    "id": 144,
    "tur": "html",
-   "tr": "<span class=\"g\">♎︎</span><a href=\"/terazi-burcu.html\">Terazi</a>"
+   "tr": "Balık ile Terazi farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler.",
+   "hazir": "Pisces and Libra speak different languages. Getting in sync takes some fine-tuning, but they can teach each other a lot."
   },
   {
    "id": 145,
    "tur": "html",
-   "tr": "Balık ile Terazi farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler."
+   "tr": "<span class=\"g\">♈︎</span><a href=\"/koc-burcu.html\">Koç</a>",
+   "hazir": "<span class=\"g\">♈︎</span><a href=\"/koc-burcu.html\">Aries</a>"
   },
   {
    "id": 146,
    "tur": "html",
-   "tr": "<span class=\"g\">♈︎</span><a href=\"/koc-burcu.html\">Koç</a>"
+   "tr": "Komşu burçlar Balık ve Koç: tanıdık ama farklı enerjiler; küçük ayarlarla yumuşayan, öğretici bir bağ.",
+   "hazir": "Neighboring signs Pisces and Aries: familiar yet different energies. It’s a bond that softens with small adjustments and teaches them both something."
   },
   {
    "id": 147,
-   "tur": "html",
-   "tr": "Komşu burçlar Balık ve Koç: tanıdık ama farklı enerjiler; küçük ayarlarla yumuşayan, öğretici bir bağ."
-  },
-  {
-   "id": 148,
    "tur": "html",
    "tr": "İkinizin uyumunu merak mı ediyorsun?",
    "hazir": "Curious how compatible you two are?"
   },
   {
-   "id": 149,
+   "id": 148,
    "tur": "html",
    "tr": "İki isim ve iki doğum tarihiyle sembolik uyum yorumunu hemen keşfet — ya da tüm haritayı kapsayan detaylı sinastri raporunu al.",
    "hazir": "Get a symbolic compatibility reading right away with two names and two birth dates, or order a detailed synastry report that covers both full charts."
   },
   {
-   "id": 150,
+   "id": 149,
    "tur": "html",
    "tr": "Ücretsiz Uyum Testi'ni dene →",
    "hazir": "Try the free Compatibility Test →"
   },
   {
-   "id": 151,
+   "id": 150,
    "tur": "html",
    "tr": "Detaylı Sinastri (İlişki) Raporu →",
    "hazir": "Detailed Synastry Report →"
   },
   {
+   "id": 151,
+   "tur": "html",
+   "tr": "Ünlü Balık Burçları",
+   "hazir": "Famous Pisces"
+  },
+  {
    "id": 152,
    "tur": "html",
-   "tr": "Ünlü Balık Burçları"
+   "tr": "Balık burcunun karakterini taşıyan tanınmış isimlerden bazıları:",
+   "hazir": "Some well-known people who carry the Pisces character:"
   },
   {
    "id": 153,
    "tur": "html",
-   "tr": "Balık burcunun karakterini taşıyan tanınmış isimlerden bazıları:"
+   "tr": "<span><b>Beren Saat</b> · 26 Şubat</span><span><b>Murat Boz</b> · 7 Mart</span><span><b>Demet Özdemir</b> · 26 Şubat</span><span><b>Albert Einstein</b> · 14 Mart</span><span><b>Rihanna</b> · 20 Şubat</span><span><b>Steve Jobs</b> · 24 Şubat</span>",
+   "hazir": "<span><b>Justin Bieber</b> · March 1</span><span><b>Kurt Cobain</b> · February 20</span><span><b>Simone Biles</b> · March 14</span><span><b>Albert Einstein</b> · March 14</span><span><b>Rihanna</b> · February 20</span><span><b>Steve Jobs</b> · February 24</span>"
   },
   {
    "id": 154,
    "tur": "html",
-   "tr": "<span><b>Beren Saat</b> · 26 Şubat</span><span><b>Murat Boz</b> · 7 Mart</span><span><b>Demet Özdemir</b> · 26 Şubat</span><span><b>Albert Einstein</b> · 14 Mart</span><span><b>Rihanna</b> · 20 Şubat</span><span><b>Steve Jobs</b> · 24 Şubat</span>"
+   "tr": "Balık Burcu Günlük ve Haftalık Yorum",
+   "hazir": "Pisces Weekly and Yearly Horoscope"
   },
   {
    "id": 155,
    "tur": "html",
-   "tr": "Balık Burcu Günlük ve Haftalık Yorum"
+   "tr": "Balık'ın genel karakteri kalıcıdır; ama gökyüzü her gün değişir. Bu haftanın ve önümüzdeki yılın enerjisini gerçek gökyüzüne dayalı okumak istersen:",
+   "hazir": "The core Pisces character stays the same, but the sky changes every day. If you want a reading of this week’s energy and the year ahead, based on the real sky:"
   },
   {
    "id": 156,
    "tur": "html",
-   "tr": "Balık'ın genel karakteri kalıcıdır; ama gökyüzü her gün değişir. Bu haftanın ve önümüzdeki yılın enerjisini gerçek gökyüzüne dayalı okumak istersen:"
+   "tr": "<a href=\"/haftalik-burc-yorumlari/balik.html\"><b>Balık Haftalık Yorum →</b><small>Balık için bu haftanın enerjisi</small></a><a href=\"/2027-burc-yorumlari.html\"><b>2027 Burç Yorumları →</b><small>12 burç için yıl boyu rehber</small></a>",
+   "hazir": "<a href=\"/haftalik-burc-yorumlari/balik.html\"><b>Pisces Weekly Horoscope →</b><small>This week’s energy for Pisces</small></a><a href=\"/2027-burc-yorumlari.html\"><b>2027 Horoscopes →</b><small>A year-long guide for all 12 signs</small></a>"
   },
   {
    "id": 157,
    "tur": "html",
-   "tr": "<a href=\"/haftalik-burc-yorumlari/balik.html\"><b>Balık Haftalık Yorum →</b><small>Balık için bu haftanın enerjisi</small></a><a href=\"/2027-burc-yorumlari.html\"><b>2027 Burç Yorumları →</b><small>12 burç için yıl boyu rehber</small></a>"
+   "tr": "Balık Burcu Hakkında Sık Sorulan Sorular",
+   "hazir": "Frequently Asked Questions About Pisces"
   },
   {
    "id": 158,
    "tur": "html",
-   "tr": "Balık Burcu Hakkında Sık Sorulan Sorular"
+   "tr": "Balık burcu hangi tarihler arasıdır?",
+   "hazir": "What are the Pisces dates?"
   },
   {
    "id": 159,
    "tur": "html",
-   "tr": "Balık burcu hangi tarihler arasıdır?"
+   "tr": "Balık burcu 19 Şubat – 20 Mart tarihleri arasında doğanları kapsar. Kışın sonu&#x27;na denk gelir; su elementine ve değişken niteliğe bağlıdır, yöneticisi Jüpiter / Neptün.",
+   "hazir": "Pisces covers people born between February 19 and March 20. It falls in late winter, belongs to the water element and the mutable modality, and is ruled by Jupiter and Neptune."
   },
   {
    "id": 160,
    "tur": "html",
-   "tr": "Balık burcu 19 Şubat – 20 Mart tarihleri arasında doğanları kapsar. Kışın sonu&#x27;na denk gelir; su elementine ve değişken niteliğe bağlıdır, yöneticisi Jüpiter / Neptün."
+   "tr": "Balık burcu hangi element?",
+   "hazir": "What element is Pisces?"
   },
   {
    "id": 161,
    "tur": "html",
-   "tr": "Balık burcu hangi element?"
+   "tr": "Balık bir su burcudur. Su elementi duygu, sezgi, empati ve derinlik enerjisini temsil eder. Diğer su burçları Yengeç ve Akrep&#x27;dır.",
+   "hazir": "Pisces is a water sign. Water stands for emotion, intuition, empathy and depth. The other water signs are Cancer and Scorpio."
   },
   {
    "id": 162,
    "tur": "html",
-   "tr": "Balık bir su burcudur. Su elementi duygu, sezgi, empati ve derinlik enerjisini temsil eder. Diğer su burçları Yengeç ve Akrep&#x27;dır."
+   "tr": "Balık burcu hangi grup? (nitelik)",
+   "hazir": "Is Pisces cardinal, fixed or mutable?"
   },
   {
    "id": 163,
    "tur": "html",
-   "tr": "Balık burcu hangi grup? (nitelik)"
+   "tr": "Balık değişken (kardinal/sabit/değişken) gruptandır. Değişken burçlar bir mevsimi kapatıp diğerine bağlar; esneklik, uyum ve dönüştürme enerjisi taşır.",
+   "hazir": "Pisces is a mutable sign. Mutable signs close one season and bridge it to the next; they carry the energy of flexibility, adaptation and transformation."
   },
   {
    "id": 164,
    "tur": "html",
-   "tr": "Balık değişken (kardinal/sabit/değişken) gruptandır. Değişken burçlar bir mevsimi kapatıp diğerine bağlar; esneklik, uyum ve dönüştürme enerjisi taşır."
+   "tr": "Balık burcu İngilizce nasıl yazılır?",
+   "hazir": "What does Pisces mean?"
   },
   {
    "id": 165,
    "tur": "html",
-   "tr": "Balık burcu İngilizce nasıl yazılır?"
+   "tr": "Balık burcu İngilizce &quot;Pisces&quot; olarak yazılır; sembolü ♓&#x27;dir.",
+   "hazir": "Pisces is Latin for “fishes,” and its symbol is ♓. In Turkish the sign is called Balık, which means fish."
   },
   {
    "id": 166,
    "tur": "html",
-   "tr": "Balık burcu İngilizce &quot;Pisces&quot; olarak yazılır; sembolü ♓&#x27;dir."
+   "tr": "Balık burcu hangi burçla anlaşır?",
+   "hazir": "Who is Pisces most compatible with?"
   },
   {
    "id": 167,
    "tur": "html",
-   "tr": "Balık burcu hangi burçla anlaşır?"
+   "tr": "Balık; özellikle Yengeç, Akrep, Boğa, Oğlak ile doğal bir uyum eğilimi taşır. Yine de gerçek uyum yalnızca güneş burcuna değil, iki kişinin tüm doğum haritasına bağlıdır.",
+   "hazir": "Pisces tends to get along naturally with Cancer, Scorpio, Taurus and Capricorn. Still, real compatibility depends on both people’s full birth charts, not just their Sun signs."
   },
   {
    "id": 168,
    "tur": "html",
-   "tr": "Balık; özellikle Yengeç, Akrep, Boğa, Oğlak ile doğal bir uyum eğilimi taşır. Yine de gerçek uyum yalnızca güneş burcuna değil, iki kişinin tüm doğum haritasına bağlıdır."
+   "tr": "Balık burcu kadını nasıldır?",
+   "hazir": "What is a Pisces woman like?"
   },
   {
    "id": 169,
    "tur": "html",
-   "tr": "Balık burcu kadını nasıldır?"
+   "tr": "Balık burcu kadını şefkatli, sezgisel ve hayalperesttir.",
+   "hazir": "The Pisces woman is compassionate, intuitive and dreamy."
   },
   {
    "id": 170,
    "tur": "html",
-   "tr": "Balık burcu kadını şefkatli, sezgisel ve hayalperesttir."
+   "tr": "Balık burcu erkeği nasıldır?",
+   "hazir": "What is a Pisces man like?"
   },
   {
    "id": 171,
    "tur": "html",
-   "tr": "Balık burcu erkeği nasıldır?"
+   "tr": "Balık burcu erkeği hassas, şefkatli ve yaratıcıdır.",
+   "hazir": "The Pisces man is sensitive, compassionate and creative."
   },
   {
    "id": 172,
    "tur": "html",
-   "tr": "Balık burcu erkeği hassas, şefkatli ve yaratıcıdır."
+   "tr": "Balık burcu hangi burçlarla zorlanır?",
+   "hazir": "Which signs are least compatible with Pisces?"
   },
   {
    "id": 173,
    "tur": "html",
-   "tr": "Balık burcu hangi burçlarla zorlanır?"
+   "tr": "Balık; İkizler ve Yay ve benzeri farklı ritimli burçlarla daha çok sabır ve anlayış gerektiren bir dinamik yaşayabilir. Ancak astrolojide uyumsuzluk bir kader değil, farklı ritimlerin karşılaşmasıdır.",
+   "hazir": "With Gemini, Sagittarius and other signs that move at a different rhythm, Pisces may face a dynamic that calls for more patience and understanding. In astrology, though, incompatibility isn’t fate; it’s two different rhythms meeting."
   },
   {
    "id": 174,
-   "tur": "html",
-   "tr": "Balık; İkizler ve Yay ve benzeri farklı ritimli burçlarla daha çok sabır ve anlayış gerektiren bir dinamik yaşayabilir. Ancak astrolojide uyumsuzluk bir kader değil, farklı ritimlerin karşılaşmasıdır."
-  },
-  {
-   "id": 175,
    "tur": "html",
    "tr": "Peki ya senin haritan?",
    "hazir": "What about your own chart?"
   },
   {
-   "id": 176,
+   "id": 175,
    "tur": "html",
    "tr": "Güneş burcun buzdağının yalnızca görünen ucu. Ay'ın, yükselenin ve tüm gezegenlerin senin için ne söylüyor?",
    "hazir": "Your Sun sign is only the tip of the iceberg. What do your Moon, your rising sign and all your planets say about you?"
   },
   {
-   "id": 177,
+   "id": 176,
    "tur": "html",
    "tr": "Kişiye özel doğum haritası raporunu al →",
    "hazir": "Get your personal birth chart report →"
   },
   {
-   "id": 178,
+   "id": 177,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 179,
+   "id": 178,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 180,
+   "id": 179,
    "tur": "html",
    "tr": "Kendi haritanın tamamını okumak ister misin?",
    "hazir": "Want a reading of your whole chart?"
   },
   {
-   "id": 181,
+   "id": 180,
    "tur": "html",
    "tr": "<b>Doğum Haritası Analizi (Haritanı Tanı)</b><span>Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.</span><em>20+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Birth Chart Report</b><span>Sun, Moon and rising sign, a reading of each of the 12 houses, love, career, money, life purpose and dated forecasts for the next 12 months.</span><em>20+ page PDF · {{PRICE:natal}}</em>"
   },
   {
-   "id": 182,
+   "id": 181,
    "tur": "html",
    "tr": "<b>Aşk Haritası</b><span>Aşk dilin, partner profilin, tanışma ortamları ve önümüzdeki 24 ayın aşk dönemleri.</span><em>11+ sayfa PDF · ₺350</em>",
    "hazir": "<b>Love Chart</b><span>Your love language, your partner profile, where you’re likely to meet, and your love periods over the next 24 months.</span><em>11+ page PDF · {{PRICE:ask}}</em>"
   },
   {
-   "id": 183,
+   "id": 182,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 184,
+   "id": 183,
    "tur": "html",
    "tr": "Astroloji binlerce yıllık sembolik bir gelenektir; kesin bir kader iddiası değil, öz-farkındalık aracıdır.",
    "hazir": "Astrology is a symbolic tradition thousands of years old. It doesn’t claim to predict a fixed fate; it’s a tool for self-awareness."
   },
   {
-   "id": 185,
+   "id": 184,
    "tur": "html",
    "tr": "Tüm Burçlar",
    "hazir": "All Zodiac Signs"
   },
   {
-   "id": 186,
+   "id": 185,
    "tur": "html",
-   "tr": "<a href=\"/koc-burcu.html\"><span class=\"g\">♈︎</span>Koç</a><a href=\"/boga-burcu.html\"><span class=\"g\">♉︎</span>Boğa</a><a href=\"/ikizler-burcu.html\"><span class=\"g\">♊︎</span>İkizler</a><a href=\"/yengec-burcu.html\"><span class=\"g\">♋︎</span>Yengeç</a><a href=\"/aslan-burcu.html\"><span class=\"g\">♌︎</span>Aslan</a><a href=\"/basak-burcu.html\"><span class=\"g\">♍︎</span>Başak</a><a href=\"/terazi-burcu.html\"><span class=\"g\">♎︎</span>Terazi</a><a href=\"/akrep-burcu.html\"><span class=\"g\">♏︎</span>Akrep</a><a href=\"/yay-burcu.html\"><span class=\"g\">♐︎</span>Yay</a><a href=\"/oglak-burcu.html\"><span class=\"g\">♑︎</span>Oğlak</a><a href=\"/kova-burcu.html\"><span class=\"g\">♒︎</span>Kova</a><a href=\"/balik-burcu.html\" class=\"aktif\"><span class=\"g\">♓︎</span>Balık</a>"
+   "tr": "<a href=\"/koc-burcu.html\"><span class=\"g\">♈︎</span>Koç</a><a href=\"/boga-burcu.html\"><span class=\"g\">♉︎</span>Boğa</a><a href=\"/ikizler-burcu.html\"><span class=\"g\">♊︎</span>İkizler</a><a href=\"/yengec-burcu.html\"><span class=\"g\">♋︎</span>Yengeç</a><a href=\"/aslan-burcu.html\"><span class=\"g\">♌︎</span>Aslan</a><a href=\"/basak-burcu.html\"><span class=\"g\">♍︎</span>Başak</a><a href=\"/terazi-burcu.html\"><span class=\"g\">♎︎</span>Terazi</a><a href=\"/akrep-burcu.html\"><span class=\"g\">♏︎</span>Akrep</a><a href=\"/yay-burcu.html\"><span class=\"g\">♐︎</span>Yay</a><a href=\"/oglak-burcu.html\"><span class=\"g\">♑︎</span>Oğlak</a><a href=\"/kova-burcu.html\"><span class=\"g\">♒︎</span>Kova</a><a href=\"/balik-burcu.html\" class=\"aktif\"><span class=\"g\">♓︎</span>Balık</a>",
+   "hazir": "<a href=\"/koc-burcu.html\"><span class=\"g\">♈︎</span>Aries</a><a href=\"/boga-burcu.html\"><span class=\"g\">♉︎</span>Taurus</a><a href=\"/ikizler-burcu.html\"><span class=\"g\">♊︎</span>Gemini</a><a href=\"/yengec-burcu.html\"><span class=\"g\">♋︎</span>Cancer</a><a href=\"/aslan-burcu.html\"><span class=\"g\">♌︎</span>Leo</a><a href=\"/basak-burcu.html\"><span class=\"g\">♍︎</span>Virgo</a><a href=\"/terazi-burcu.html\"><span class=\"g\">♎︎</span>Libra</a><a href=\"/akrep-burcu.html\"><span class=\"g\">♏︎</span>Scorpio</a><a href=\"/yay-burcu.html\"><span class=\"g\">♐︎</span>Sagittarius</a><a href=\"/oglak-burcu.html\"><span class=\"g\">♑︎</span>Capricorn</a><a href=\"/kova-burcu.html\"><span class=\"g\">♒︎</span>Aquarius</a><a href=\"/balik-burcu.html\" class=\"aktif\"><span class=\"g\">♓︎</span>Pisces</a>"
   },
   {
-   "id": 187,
+   "id": 186,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 188,
+   "id": 187,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 189,
+   "id": 188,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 190,
+   "id": 189,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

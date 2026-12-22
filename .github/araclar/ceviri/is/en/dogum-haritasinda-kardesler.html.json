@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Doğum Haritasında Kardeşler: 3. Ev Ne Anlatır? | Astro Yuvam"
+   "tr": "Doğum Haritasında Kardeşler: 3. Ev Ne Anlatır? | Astro Yuvam",
+   "hazir": "Siblings in the Birth Chart: What Does the 3rd House Say? | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Doğum haritasında kardeşler hangi evle anlatılır? Üçüncü ev; kardeşleri, iletişimi ve yakın çevreni temsil eder. 3. evin anlamını sade bir dille açıklıyoruz.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Which house shows siblings in a birth chart? The 3rd house rules siblings, communication and your close surroundings. Here's what it means, in plain words."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Doğum Haritasında Kardeşler: 3. Ev Ne Anlatır?",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Siblings in the Birth Chart: What Does the 3rd House Say?"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Doğum haritasında kardeşler hangi evle anlatılır? Üçüncü ev; kardeşleri, iletişimi ve yakın çevreni temsil eder. 3. evin anlamını sade bir dille açıklıyoruz.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Which house shows siblings in a birth chart? The 3rd house rules siblings, communication and your close surroundings. Here's what it means, in plain words."
   },
   {
    "id": 9,
@@ -60,6 +65,12 @@
    "tr": [
     "Doğum Haritasında Kardeşler: 3. Ev Ne Anlatır?",
     "Doğum haritasında kardeşler hangi evle anlatılır? Üçüncü ev; kardeşleri, iletişimi ve yakın çevreni temsil eder. 3. evin anlamını sade bir dille açıklıyoruz.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Siblings in the Birth Chart: What Does the 3rd House Say?",
+    "Which house shows siblings in a birth chart? The 3rd house rules siblings, communication and your close surroundings. Here's what it means, in plain words.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -74,6 +85,14 @@
     "Hayır. Üçüncü ev kardeşlerin yanı sıra günlük iletişimi, öğrenme biçimini, komşuları ve zihinsel süreçleri de kapsar.",
     "Kardeşimle uyumuma astrolojide bakılabilir mi?",
     "Evet, iki haritayı karşılaştıran sinastri yöntemiyle bakılabilir; ancak bu sembolik bir rehberliktir, kesin bir yargı değildir."
+   ],
+   "hazir": [
+    "Which house shows siblings in a birth chart?",
+    "Siblings are traditionally read from the third house. This house also represents communication, short trips and your close surroundings.",
+    "Does the third house only show siblings?",
+    "No. Alongside siblings, the third house covers everyday communication, the way you learn, your neighbors and your thought processes.",
+    "Can astrology look at how well I get along with my sibling?",
+    "Yes, through synastry, which compares two charts. But this is symbolic guidance, not a final verdict."
    ]
   },
   {
@@ -90,6 +109,11 @@
     "Astro Yuvam",
     "Yıldız Günlüğü",
     "Doğum Haritasında Kardeşler"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Star Journal",
+    "Siblings in the Birth Chart"
    ]
   },
   {
@@ -145,234 +169,260 @@
   {
    "id": 21,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 22,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 23,
+   "id": 22,
    "tur": "attr",
    "tr": "Sayfa yolu",
-   "ad": "aria-label"
+   "ad": "aria-label",
+   "hazir": "Breadcrumb"
+  },
+  {
+   "id": 23,
+   "tur": "html",
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#burclar\">Burçlar &amp; Doğum Haritası</a><span class=\"ay\">›</span><span aria-current=\"page\">Doğum Haritasında Kardeşler</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Star Journal</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#burclar\">Signs &amp; Birth Chart</a><span class=\"ay\">›</span><span aria-current=\"page\">Siblings in the Birth Chart</span>"
   },
   {
    "id": 24,
-   "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#burclar\">Burçlar &amp; Doğum Haritası</a><span class=\"ay\">›</span><span aria-current=\"page\">Doğum Haritasında Kardeşler</span>"
-  },
-  {
-   "id": 25,
    "tur": "html",
    "tr": "Yıldız Günlüğü",
    "hazir": "Star Journal"
   },
   {
+   "id": 25,
+   "tur": "html",
+   "tr": "Doğum Haritasında Kardeşler: 3. Ev Ne Anlatır?",
+   "hazir": "Siblings in the Birth Chart: What Does the 3rd House Say?"
+  },
+  {
    "id": 26,
    "tur": "html",
-   "tr": "Doğum Haritasında Kardeşler: 3. Ev Ne Anlatır?"
+   "tr": "15 Ağustos 2026 · 6 dk okuma",
+   "hazir": "August 15, 2026 · 6 min read"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "15 Ağustos 2026 · 6 dk okuma"
+   "tr": "<span>Doğum Haritası</span><span>Evler</span>",
+   "hazir": "<span>Birth Chart</span><span>Houses</span>"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "<span>Doğum Haritası</span><span>Evler</span>"
+   "tr": "Kardeş ilişkilerin, konuşma tarzın ve yakın çevren doğum haritanda tek bir alanda buluşur: üçüncü ev.",
+   "hazir": "Your sibling relationships, the way you talk and your close circle all meet in one place in your birth chart: the third house."
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Kardeş ilişkilerin, konuşma tarzın ve yakın çevren doğum haritanda tek bir alanda buluşur: üçüncü ev."
+   "tr": "Doğum haritan on iki bölmeye, yani eve ayrılır; her ev hayatın belirli bir alanını temsil eder. Peki kardeşlerini merak ediyorsan haritanın neresine bakmalısın? Bu sorunun geleneksel cevabı üçüncü evdir. Ama üçüncü ev yalnızca kardeşlerden ibaret değildir; iletişimin, öğrenme biçimin ve yakın çevrenle kurduğun bağın da evidir.",
+   "hazir": "Your birth chart is divided into twelve sections, called houses, and each house represents a particular area of life. So if you're curious about your siblings, where in the chart should you look? The traditional answer is the third house. But the third house is about more than siblings; it's also the house of communication, the way you learn and the bond you build with the people around you."
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Doğum haritan on iki bölmeye, yani eve ayrılır; her ev hayatın belirli bir alanını temsil eder. Peki kardeşlerini merak ediyorsan haritanın neresine bakmalısın? Bu sorunun geleneksel cevabı üçüncü evdir. Ama üçüncü ev yalnızca kardeşlerden ibaret değildir; iletişimin, öğrenme biçimin ve yakın çevrenle kurduğun bağın da evidir."
+   "tr": "Üçüncü Ev Neyi Temsil Eder?",
+   "hazir": "What Does the Third House Represent?"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Üçüncü Ev Neyi Temsil Eder?"
+   "tr": "Astrolojide üçüncü ev; kardeşleri, kuzenleri ve yakın akranları, günlük iletişimi, kısa yolculukları, ilk öğrenim yıllarını, komşuları ve zihnin çalışma biçimini kapsar. Kısacası burası, seni hemen çevrendeki dünyaya bağlayan köprüdür. Kardeşler de çoğu insan için bu yakın dünyanın ilk üyeleridir; bu yüzden gelenek onları üçüncü evle ilişkilendirir.",
+   "hazir": "In astrology, the third house covers siblings, cousins and close peers, everyday communication, short trips, your early school years, neighbors and the way your mind works. In short, it's the bridge that connects you to the world right around you. For most people, siblings are the first members of that close world, which is why tradition links them to the third house."
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Astrolojide üçüncü ev; kardeşleri, kuzenleri ve yakın akranları, günlük iletişimi, kısa yolculukları, ilk öğrenim yıllarını, komşuları ve zihnin çalışma biçimini kapsar. Kısacası burası, seni hemen çevrendeki dünyaya bağlayan köprüdür. Kardeşler de çoğu insan için bu yakın dünyanın ilk üyeleridir; bu yüzden gelenek onları üçüncü evle ilişkilendirir."
+   "tr": "Kardeşler ve Üçüncü Ev İlişkisi",
+   "hazir": "Siblings and the Third House"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "Kardeşler ve Üçüncü Ev İlişkisi"
+   "tr": "Üçüncü evde yer alan burç ve gezegenler, kardeş ilişkilerinin tonu hakkında sembolik ipuçları taşıyabilir. Uyumlu bir yerleşim yakın ve destekleyici bir bağa işaret edebilirken, gergin açılar rekabet ya da mesafe temalarını gündeme getirebilir. Bunu kesin bir hüküm gibi değil, üzerine düşünülecek bir ayna gibi okumak en doğrusudur; çünkü her ilişki, haritanın ötesinde birçok etkenle şekillenir.",
+   "hazir": "The sign and planets in your third house can carry symbolic clues about the tone of your sibling relationships. A harmonious placement can point to a close, supportive bond, while tense aspects can bring up themes of rivalry or distance. It's best to read this not as a final verdict but as a mirror to reflect on, because every relationship is shaped by many factors beyond the chart."
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Üçüncü evde yer alan burç ve gezegenler, kardeş ilişkilerinin tonu hakkında sembolik ipuçları taşıyabilir. Uyumlu bir yerleşim yakın ve destekleyici bir bağa işaret edebilirken, gergin açılar rekabet ya da mesafe temalarını gündeme getirebilir. Bunu kesin bir hüküm gibi değil, üzerine düşünülecek bir ayna gibi okumak en doğrusudur; çünkü her ilişki, haritanın ötesinde birçok etkenle şekillenir."
+   "tr": "Üçüncü Evdeki Gezegenler Ne Anlatır?",
+   "hazir": "What Do Planets in the Third House Mean?"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "Üçüncü Evdeki Gezegenler Ne Anlatır?"
+   "tr": "Bu evdeki gezegenler renk katar. Örneğin Merkür üçüncü evde güçlü bir iletişimi ve meraklı bir zihni; Venüs kardeşlerle sıcak ve uyumlu bir bağı; Mars canlılık ama zaman zaman rekabeti; Satürn ise sorumluluk, mesafe ya da erken olgunlaşma temasını çağrıştırabilir. Yine nazik bir dille: bunlar eğilimlerdir, alınyazısı değil.",
+   "hazir": "The planets in this house add color. For example, Mercury in the third house can suggest strong communication and a curious mind; Venus, a warm and easygoing bond with siblings; Mars, liveliness but at times rivalry; and Saturn, themes of responsibility, distance or growing up early. Again, gently: these are tendencies, not fate."
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "Bu evdeki gezegenler renk katar. Örneğin Merkür üçüncü evde güçlü bir iletişimi ve meraklı bir zihni; Venüs kardeşlerle sıcak ve uyumlu bir bağı; Mars canlılık ama zaman zaman rekabeti; Satürn ise sorumluluk, mesafe ya da erken olgunlaşma temasını çağrıştırabilir. Yine nazik bir dille: bunlar eğilimlerdir, alınyazısı değil."
+   "tr": "Kardeşinle Uyumunuz: Sinastri",
+   "hazir": "You and Your Sibling: Synastry"
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Kardeşinle Uyumunuz: Sinastri"
+   "tr": "İki kişinin haritasını yan yana okuma sanatı olan sinastri, yalnızca romantik ilişkilere değil kardeşlik bağlarına da uygulanabilir. İki haritanın üçüncü evleri ve Merkür etkileşimleri, birbirinizi nasıl anladığınız ve iletişim tarzınız hakkında düşündürücü bir çerçeve sunar.",
+   "hazir": "Synastry, the art of reading two people's charts side by side, can be applied not only to romantic relationships but to sibling bonds too. The third houses of the two charts and the way your Mercurys interact offer a thought-provoking frame for how you understand each other and how you communicate."
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "İki kişinin haritasını yan yana okuma sanatı olan sinastri, yalnızca romantik ilişkilere değil kardeşlik bağlarına da uygulanabilir. İki haritanın üçüncü evleri ve Merkür etkileşimleri, birbirinizi nasıl anladığınız ve iletişim tarzınız hakkında düşündürücü bir çerçeve sunar."
+   "tr": "Üçüncü Evde Hiç Gezegen Yoksa?",
+   "hazir": "What If Your Third House Is Empty?"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "Üçüncü Evde Hiç Gezegen Yoksa?"
+   "tr": "Sık sorulan bir soru: Üçüncü evimde hiçbir gezegen yok, bu kardeşim olmayacağı ya da ilişkimizin zayıf olduğu anlamına mı gelir? Hayır. Boş bir ev, o hayat alanının önemsiz olduğunu değil, orada dramatik bir vurgu bulunmadığını gösterir. Bu durumda üçüncü evin başındaki burcun yöneticisi olan gezegene bakılır; o gezegenin haritadaki konumu, kardeş ve iletişim temalarının nasıl işlediğine dair ipucu verir.",
+   "hazir": "A common question: there are no planets in my third house. Does that mean I won't have siblings, or that our relationship is weak? No. An empty house doesn't mean that area of life is unimportant, only that there's no dramatic emphasis there. In that case, you look at the planet that rules the sign on the third house cusp; where that planet sits in your chart gives clues about how sibling and communication themes play out."
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "Sık sorulan bir soru: Üçüncü evimde hiçbir gezegen yok, bu kardeşim olmayacağı ya da ilişkimizin zayıf olduğu anlamına mı gelir? Hayır. Boş bir ev, o hayat alanının önemsiz olduğunu değil, orada dramatik bir vurgu bulunmadığını gösterir. Bu durumda üçüncü evin başındaki burcun yöneticisi olan gezegene bakılır; o gezegenin haritadaki konumu, kardeş ve iletişim temalarının nasıl işlediğine dair ipucu verir."
+   "tr": "Kendi Üçüncü Evini Nasıl Öğrenirsin?",
+   "hazir": "How to Find Your Own Third House"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Kendi Üçüncü Evini Nasıl Öğrenirsin?"
+   "tr": "Hangi burcun senin üçüncü evinde olduğunu ve orada hangi gezegenlerin bulunduğunu öğrenmek için doğum tarihine, saatine ve yerine ihtiyaç vardır. Bu üç bilgiyle çıkarılan kişiye özel doğum haritan; kardeşler, iletişim ve yakın çevre dahil tüm evlerini tek tek gösterir.",
+   "hazir": "To find out which sign is on your third house and which planets sit there, you need your birth date, time and place. A personal birth chart calculated from those three details shows every one of your houses, including siblings, communication and your close circle."
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "Hangi burcun senin üçüncü evinde olduğunu ve orada hangi gezegenlerin bulunduğunu öğrenmek için doğum tarihine, saatine ve yerine ihtiyaç vardır. Bu üç bilgiyle çıkarılan kişiye özel doğum haritan; kardeşler, iletişim ve yakın çevre dahil tüm evlerini tek tek gösterir."
+   "tr": "Sıkça Sorulan Sorular",
+   "hazir": "Frequently Asked Questions"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "Sıkça Sorulan Sorular"
+   "tr": "Doğum haritasında kardeşler hangi eve bakılır?",
+   "hazir": "Which house shows siblings in a birth chart?"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "Doğum haritasında kardeşler hangi eve bakılır?"
+   "tr": "Kardeşler geleneksel olarak üçüncü evle anlatılır. Bu ev aynı zamanda iletişimi, kısa yolculukları ve yakın çevreyi de temsil eder.",
+   "hazir": "Siblings are traditionally read from the third house. This house also represents communication, short trips and your close surroundings."
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Kardeşler geleneksel olarak üçüncü evle anlatılır. Bu ev aynı zamanda iletişimi, kısa yolculukları ve yakın çevreyi de temsil eder."
+   "tr": "Üçüncü ev sadece kardeşleri mi gösterir?",
+   "hazir": "Does the third house only show siblings?"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "Üçüncü ev sadece kardeşleri mi gösterir?"
+   "tr": "Hayır. Üçüncü ev kardeşlerin yanı sıra günlük iletişimi, öğrenme biçimini, komşuları ve zihinsel süreçleri de kapsar.",
+   "hazir": "No. Alongside siblings, the third house covers everyday communication, the way you learn, your neighbors and your thought processes."
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Hayır. Üçüncü ev kardeşlerin yanı sıra günlük iletişimi, öğrenme biçimini, komşuları ve zihinsel süreçleri de kapsar."
+   "tr": "Kardeşimle uyumuma astrolojide bakılabilir mi?",
+   "hazir": "Can astrology look at how well I get along with my sibling?"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Kardeşimle uyumuma astrolojide bakılabilir mi?"
+   "tr": "Evet, iki haritayı karşılaştıran sinastri yöntemiyle bakılabilir; ancak bu sembolik bir rehberliktir, kesin bir yargı değildir.",
+   "hazir": "Yes, through synastry, which compares two charts. But this is symbolic guidance, not a final verdict."
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "Evet, iki haritayı karşılaştıran sinastri yöntemiyle bakılabilir; ancak bu sembolik bir rehberliktir, kesin bir yargı değildir."
+   "tr": "Kardeş bağların, konuşma tarzın ve yakın çevrenle kurduğun ilişki, doğum haritanın canlı bir parçasıdır. Bu katmanı bütün haritanın içinde görmek istiyorsan, <a href=\"/dogum-haritasi-analizi.html\">kişiye özel raporun</a>la derinlemesine tanışabilirsin.",
+   "hazir": "Your sibling bonds, the way you talk and your relationship with the people around you are a living part of your birth chart. If you'd like to see this layer within your whole chart, you can explore it in depth with <a href=\"/dogum-haritasi-analizi.html\">a personal report</a>."
   },
   {
    "id": 50,
-   "tur": "html",
-   "tr": "Kardeş bağların, konuşma tarzın ve yakın çevrenle kurduğun ilişki, doğum haritanın canlı bir parçasıdır. Bu katmanı bütün haritanın içinde görmek istiyorsan, <a href=\"/dogum-haritasi-analizi.html\">kişiye özel raporun</a>la derinlemesine tanışabilirsin."
-  },
-  {
-   "id": 51,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 52,
+   "id": 51,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 53,
+   "id": 52,
    "tur": "html",
    "tr": "Kendi haritanın tamamını okumak ister misin?",
    "hazir": "Want a reading of your whole chart?"
   },
   {
-   "id": 54,
+   "id": 53,
    "tur": "html",
    "tr": "<b>Doğum Haritası Analizi (Haritanı Tanı)</b><span>Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.</span><em>20+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Birth Chart Report</b><span>Sun, Moon and rising sign, a reading of each of the 12 houses, love, career, money, life purpose and dated forecasts for the next 12 months.</span><em>20+ page PDF · {{PRICE:natal}}</em>"
   },
   {
-   "id": 55,
+   "id": 54,
    "tur": "html",
-   "tr": "<b>Çocuğunu Tanı — Gelişim ve Eğitim</b><span>Yaşa göre öğrenme stili, dersler, dikkat, duygusal ihtiyaçlar, sosyal gelişim ve ebeveyne uygulama rehberi.</span><em>14+ sayfa PDF · ₺400</em>"
+   "tr": "<b>Çocuğunu Tanı — Gelişim ve Eğitim</b><span>Yaşa göre öğrenme stili, dersler, dikkat, duygusal ihtiyaçlar, sosyal gelişim ve ebeveyne uygulama rehberi.</span><em>14+ sayfa PDF · ₺400</em>",
+   "hazir": "<b>Child Astrology Report — Growth and Learning</b><span>Learning style by age, school subjects, focus, emotional needs, social development and a practical guide for parents.</span><em>14+ page PDF · {{PRICE:cocuk}}</em>"
   },
   {
-   "id": 56,
+   "id": 55,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 56,
+   "tur": "html",
+   "tr": "İlgili İçerikler",
+   "hazir": "Related Reading"
+  },
+  {
    "id": 57,
    "tur": "html",
-   "tr": "İlgili İçerikler"
+   "tr": "<a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir, nasıl okunur?</a><a href=\"/sinastri-nedir.html\">Sinastri: iki kişinin uyumu</a><!--AYBAG:ilgili--><a href=\"/dogum-haritasi-analizi.html\">Doğum Haritası Analizi (Haritanı Tanı)</a><a href=\"/cocugunu-tani-analizi.html\">Çocuğunu Tanı — Gelişim ve Eğitim</a><a href=\"/cocugum-nasil-ogrenir.html\">Çocuğum nasıl öğrenir?</a><!--/AYBAG:ilgili-->",
+   "hazir": "<a href=\"/dogum-haritasi-nedir.html\">What is a birth chart and how do you read it?</a><a href=\"/sinastri-nedir.html\">Synastry: how two people fit together</a><!--AYBAG:ilgili--><a href=\"/dogum-haritasi-analizi.html\">Birth Chart Report</a><a href=\"/cocugunu-tani-analizi.html\">Child Astrology Report — Growth and Learning</a><a href=\"/cocugum-nasil-ogrenir.html\">How does my child learn?</a><!--/AYBAG:ilgili-->"
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "<a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir, nasıl okunur?</a><a href=\"/sinastri-nedir.html\">Sinastri: iki kişinin uyumu</a><!--AYBAG:ilgili--><a href=\"/dogum-haritasi-analizi.html\">Doğum Haritası Analizi (Haritanı Tanı)</a><a href=\"/cocugunu-tani-analizi.html\">Çocuğunu Tanı — Gelişim ve Eğitim</a><a href=\"/cocugum-nasil-ogrenir.html\">Çocuğum nasıl öğrenir?</a><!--/AYBAG:ilgili-->"
+   "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz. Kararlar her zaman senindir.",
+   "hazir": "Astro Yuvam content is meant for self-awareness and guidance; it is not a definitive prediction. The decisions are always yours."
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz. Kararlar her zaman senindir."
+   "tr": "← Tüm yazılar: Yıldız Günlüğü",
+   "hazir": "← All articles: Star Journal"
   },
   {
    "id": 60,
-   "tur": "html",
-   "tr": "← Tüm yazılar: Yıldız Günlüğü"
-  },
-  {
-   "id": 61,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 62,
+   "id": 61,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 63,
+   "id": 62,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 64,
+   "id": 63,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

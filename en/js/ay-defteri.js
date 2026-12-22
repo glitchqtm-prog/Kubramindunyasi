@@ -22,10 +22,10 @@
   ];
   var HI = {}; HAL.forEach(function (h) { HI[h.id] = h; });
   var FAZ = [ // 4 ana evre (Ay–Güneş açısına göre)
-    { ad: "New Moon", ek: "On New Moon days" },
-    { ad: "Waxing Moon", ek: "While the Moon waxes" },
-    { ad: "Full Moon", ek: "On Full Moon days" },
-    { ad: "Waning Moon", ek: "While the Moon wanes" }
+    { ad: "New moon", ek: "Around the new moon" },
+    { ad: "Waxing moon", ek: "While the Moon is waxing" },
+    { ad: "Full moon", ek: "Around the full moon" },
+    { ad: "Waning moon", ek: "While the Moon is waning" }
   ];
   var ILK = 7, TAM = 14;    // örüntü eşikleri (kayıt sayısı)
   var C = null, KAYIT = [], TABLO_YOK = false;
@@ -146,30 +146,30 @@
     return en;
   }
   function grupCumle(o) { var h = HI[o.bas], n = o.say[o.bas];
-    return (n === o.n ? "All " + o.n + " entries from these days" : "Of the " + o.n + " entries from these days, " + n + " tanesinde") + " show you feeling <b>" + esc(h.ad.toLocaleLowerCase("tr")) + "</b>."; }
+    return (n === o.n ? "On these days you logged " + o.n + " entries, and in every one," : "On these days you logged " + o.n + " entries; in " + n + " tanesinde") + " you marked yourself as <b>" + esc(h.ad.toLocaleLowerCase("tr")) + "</b>."; }
 
   function evAlt(ev) { var t = C.EVS[+ev]; return t ? '<span style="display:block;font-size:12.5px;color:var(--mor);margin-bottom:4px">' + esc(t.charAt(0).toLocaleUpperCase("tr") + t.slice(1)) + '</span>' : ""; }
   function oruntuler() {
     var n = KAYIT.length, minN = n >= TAM ? 3 : 2, out = [];
     var ev = grupla(function (g) { return g.ev; }), faz = grupla(function (g) { return g.faz; }), el = grupla(function (g) { return g.elem; });
     var iyiEv = belirgin(ev, minN, 1), zorEv = belirgin(ev, minN, -1);
-    if (iyiEv) out.push({ t: "uyum", k: "The house where you feel best", b: "When the Moon is in house " + iyiEv.k + "", p: evAlt(iyiEv.k) + grupCumle(iyiEv.o) });
-    if (zorEv && (!iyiEv || zorEv.k !== iyiEv.k)) out.push({ t: "zor", k: "The house where you need extra care", b: "When the Moon is in house " + zorEv.k + "", p: evAlt(zorEv.k) + grupCumle(zorEv.o) + " When the Moon reaches this house, give yourself a little more room." });
+    if (iyiEv) out.push({ t: "uyum", k: "The house where you feel best", b: "Moon in house " + iyiEv.k + ". evindeyken", p: evAlt(iyiEv.k) + grupCumle(iyiEv.o) });
+    if (zorEv && (!iyiEv || zorEv.k !== iyiEv.k)) out.push({ t: "zor", k: "The house where you need extra care", b: "Moon in house " + zorEv.k + ". evindeyken", p: evAlt(zorEv.k) + grupCumle(zorEv.o) + " When the Moon comes back to this house, give yourself a little more room." });
     var iyiF = belirgin(faz, minN, 1) || belirgin(faz, minN, -1);
     if (iyiF) { var yonF = iyiF.o.ort >= genelOrt() ? "uyum" : "zor";
-      out.push({ t: yonF, k: "Your bond with the Moon's phases", b: FAZ[+iyiF.k].ek, p: grupCumle(iyiF.o) + (yonF === "uyum" ? " This phase may be your high-energy window." : " Slowing down during this phase may do you good.") }); }
+      out.push({ t: yonF, k: "Your link to the lunar phases", b: FAZ[+iyiF.k].ek, p: grupCumle(iyiF.o) + (yonF === "uyum" ? " This phase may be your high-energy time." : " Slowing down during this phase may do you good.") }); }
     var iyiE = belirgin(el, minN, 1);
-    if (iyiE && out.length < 3) out.push({ t: "uyum", k: "The Moon that suits you", b: "The Moon in " + ELEM_AD[iyiE.k], p: grupCumle(iyiE.o) });
+    if (iyiE && out.length < 3) out.push({ t: "uyum", k: "The Moon that suits you", b: "Moon in " + ELEM_AD[iyiE.k], p: grupCumle(iyiE.o) });
     return out.slice(0, 3);
   }
 
   /* bugüne kişisel ipucu: Ay bugün hangi evinde ve geçmişte bu evdeyken nasıldın */
   function bugunIpucu() {
     var g = gok(bugunK()), ev = grupla(function (x) { return x.ev; })[g.ev];
-    var bas = "Today the Moon is in <b>" + BN[g.burc] + "</b>, in <b>house " + g.ev + "</b> of your chart" + (C.EVS[g.ev] ? " (" + esc(C.EVS[g.ev]) + ")" : "") + ". ";
+    var bas = "Today the Moon is in <b>" + BN[g.burc] + "</b>, in your <b>house " + g.ev + "</b>" + (C.EVS[g.ev] ? " (" + esc(C.EVS[g.ev]) + ")" : "") + ". ";
     if (ev && ev.n >= 2) { var h = HI[ev.bas];
-      return bas + "Across the " + ev.n + " entries you logged with the Moon in this house, you most often felt <b>" + h.s + " " + esc(h.ad.toLocaleLowerCase("tr")) + "</b>. Let's see if today is the same."; }
-    return bas + "As your entries for this house build up, I'll remind you how you felt each time the Moon comes back here.";
+      return bas + "Across the " + ev.n + " entries you logged with the Moon in this house, you most often felt <b>" + h.s + " " + esc(h.ad.toLocaleLowerCase("tr")) + "</b>. Let’s see if today feels the same."; }
+    return bas + "As your entries for this house add up, I’ll remind you how you tend to feel each time the Moon comes back here.";
   }
 
   /* ---------- çizim ---------- */
@@ -182,7 +182,7 @@
   }
   /* Ay Saati: her kayıt, o günkü Ay evresinin açısına yerleşir (üstte Yeni Ay, altta Dolunay) */
   function saatCiz() {
-    var S = 300, M = S / 2, R = 112, h = '<svg viewBox="0 0 ' + S + ' ' + S + '" role="img" aria-label="Moon Clock: how your entries fall across the Moon\'s phases">';
+    var S = 300, M = S / 2, R = 112, h = '<svg viewBox="0 0 ' + S + ' ' + S + '" role="img" aria-label="Moon Clock: your entries by lunar phase">';
     function P(a, r) { var t = (a - 90) * Math.PI / 180; return [M + r * Math.cos(t), M + r * Math.sin(t)]; }
     h += '<defs><radialGradient id="adG" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="rgba(156,181,240,.18)"/><stop offset="100%" stop-color="rgba(4,6,13,0)"/></radialGradient></defs>';
     h += '<circle cx="' + M + '" cy="' + M + '" r="' + (R + 26) + '" fill="url(#adG)"/>';
@@ -245,8 +245,8 @@
     var n = KAYIT.length, no = Math.floor(n / TY_N), yanan = n % TY_N, adlar = tyAdlar();
     var gecmisTam = no > 0 && yanan === 0;            // tam 30, 60… kayıtta: az önce tamamlanan takımyıldızı göster
     var gNo = gecmisTam ? no - 1 : no, S = sekil(gNo), gYanan = gecmisTam ? TY_N : yanan, adi = adlar[gNo] || "";
-    var baslik = gecmisTam ? (adi ? "“" + esc(adi) + "” is complete ✦" : "Your constellation is complete ✦") : (no ? (no + 1) + " · Your next constellation is rising" : "Your constellation is rising");
-    var alt = gecmisTam ? (adi ? "Create your shareable card, then start your next constellation." : "You've written to yourself for 30 days. Now give it a name.") : "Every day you write in your Moon Journal lights a star in this constellation, drawn from your chart. Miss a day and nothing is lost; it just waits a little longer.";
+    var baslik = gecmisTam ? (adi ? "“" + esc(adi) + "” is complete ✦" : "Your constellation is complete ✦") : (no ? (no + 1) + " · a new constellation is rising" : "Your constellation is rising");
+    var alt = gecmisTam ? (adi ? "Create your shareable card, then start your next constellation." : "You wrote to yourself for 30 days. Now give it a name.") : "Every day you write in your Moon Journal lights a star in this constellation, born from your chart. Skip a day and nothing is lost; it just waits a little longer.";
     var arac = gecmisTam ? '<div class="ty-arac">' + (adi ? "" : '<input id="tyAd" maxlength="32" placeholder="Name your constellation" aria-label="Constellation name"><button class="btn" type="button" id="tyKaydet">Name it</button>') +
       '<button class="btn' + (adi ? "" : " ghost") + '" type="button" id="tyKart">📤 Create your card</button></div>' : '<div class="ty-ilerle"><b>' + gYanan + '</b> / ' + TY_N + ' stars' + (adlar.length ? ' · <span>Previous: ' + adlar.slice(-3).map(esc).join(", ") + '</span>' : "") + '</div>';
     return '<div class="ty"><div class="ty-b"><div><h3>' + baslik + '</h3><p>' + alt + '</p></div></div>' + tySVG(S, gYanan, gecmisTam) + arac + '<div class="ad-durum" id="tyDurum"></div></div>';
@@ -255,9 +255,9 @@
     var n = KAYIT.length, no = Math.floor(n / TY_N);
     if ($("tyKaydet")) $("tyKaydet").onclick = function () {
       var ad = $("tyAd").value.trim(); if (!ad) { $("tyAd").focus(); return; }
-      var adlar = tyAdlar().slice(); adlar[no - 1] = ad.slice(0, 32); this.disabled = true; $("tyDurum").textContent = "Kaydediliyor…";
+      var adlar = tyAdlar().slice(); adlar[no - 1] = ad.slice(0, 32); this.disabled = true; $("tyDurum").textContent = "Saving…";
       C.sb.auth.updateUser({ data: { takimyildiz: adlar } }).then(function (r) {
-        if (r && r.error) { $("tyDurum").textContent = "Couldn't save. Could you try again?"; return; }
+        if (r && r.error) { $("tyDurum").textContent = "Couldn’t save it. Try again?"; return; }
         C.kullanici.user_metadata = Object.assign({}, C.kullanici.user_metadata, { takimyildiz: adlar }); ciz();
         if (window.gtag) gtag("event", "takimyildiz_ad");
       });
@@ -271,7 +271,7 @@
     for (var i = 0; i < 220; i++) { x.globalAlpha = .12 + (i % 6) * .06; x.fillStyle = "#f0e6d2"; x.beginPath(); x.arc((i * 397) % W, (i * 733) % H, i % 9 ? 1 : 1.8, 0, 7); x.fill(); }
     x.globalAlpha = 1; x.textAlign = "center"; x.fillStyle = "#d9b96a"; x.font = "600 28px 'Segoe UI',sans-serif"; x.fillText("✦  ASTRO YUVAM  ✦", W / 2, 110);
     x.fillStyle = "#f0e6d2"; x.font = "600 78px Georgia,serif"; x.fillText(ad, W / 2, 230);
-    x.fillStyle = "#a39db6"; x.font = "34px 'Segoe UI',sans-serif"; x.fillText("The constellation I lit in my own sky in 30 days", W / 2, 295);
+    x.fillStyle = "#a39db6"; x.font = "34px 'Segoe UI',sans-serif"; x.fillText("The constellation I lit in my own sky over 30 days", W / 2, 295);
     var ox = 60, oy = 400, k = (W - 120) / 560;
     S.E.forEach(function (e) { var a = S.P[e[0]], b = S.P[e[1]]; x.strokeStyle = "rgba(231,207,149,.7)"; x.lineWidth = 3; x.beginPath(); x.moveTo(ox + a.x * k, oy + a.y * k); x.lineTo(ox + b.x * k, oy + b.y * k); x.stroke(); });
     S.P.forEach(function (p) { var px = ox + p.x * k, py = oy + p.y * k, rg = x.createRadialGradient(px, py, 0, px, py, p.r * 14);
@@ -290,8 +290,8 @@
     var hal = HAL.map(function (h) { return '<button type="button" data-hal="' + h.id + '"' + (x && x.hal === h.id ? ' class="on" aria-pressed="true"' : ' aria-pressed="false"') + '><i style="background:' + h.r + ';color:' + h.r + '"></i><em>' + h.s + '</em>' + esc(h.ad) + '</button>'; }).join("");
     var dunVar = !!kayitBul(dunK());
     var sol = '<div class="ad-kart">' +
-      '<p class="ad-soru">' + (dunMu ? "How did you feel yesterday?" : "How are you feeling today?") + '</p>' +
-      '<p class="ad-alt">One tap is all it takes. As your journal fills up, I\'ll show you how the Moon works in your life.</p>' +
+      '<p class="ad-soru">' + (dunMu ? "How were you yesterday?" : "How are you today?") + '</p>' +
+      '<p class="ad-alt">One tap is enough. As your journal fills up, I’ll show you how the Moon works in your life.</p>' +
       '<div class="ad-hal" id="adHal" role="group" aria-label="Choose your mood">' + hal + '</div>' +
       '<div class="ad-not' + (x ? "" : " gizli") + '" id="adNotK"><input id="adNot" maxlength="140" placeholder="Add a sentence if you like (only you can see it)" value="' + esc(x && x.notu || "") + '" aria-label="Short note"><button class="btn ghost" type="button" id="adNotB">Save</button></div>' +
       '<div class="ad-durum" id="adDurum" aria-live="polite"></div>' +
@@ -299,15 +299,15 @@
       '<div class="ad-ipucu">' + bugunIpucu() + '</div>' +
       seritCiz() + dagilimCiz() +
       '</div>';
-    var sag = '<div class="ad-kart">' + saatCiz() + '<p class="ad-alt" style="margin:12px 0 0;text-align:center">Each dot is one of your days. New Moon at the top, waxing Moon on the right, Full Moon at the bottom, waning Moon on the left. If one color keeps gathering in the same area, that phase tends to bring out that mood in you.</p>';
-    if (n < ILK) sag += '<div class="ad-ilerleme"><div><i style="width:' + Math.round(n / ILK * 100) + '%"></i></div><span>Your first pattern appears at entry <b style="color:var(--gold-soft)">' + ILK + '</b> · ' + n + '/' + ILK + '</span></div>';
-    else if (n < TAM) sag += '<div class="ad-ilerleme"><div><i style="width:' + Math.round(n / TAM * 100) + '%"></i></div><span>Your first hints are in. Your patterns come into focus at <b style="color:var(--gold-soft)">' + TAM + ' entries</b> · ' + n + '/' + TAM + '</span></div>';
+    var sag = '<div class="ad-kart">' + saatCiz() + '<p class="ad-alt" style="margin:12px 0 0;text-align:center">Each dot is one day. New moon at the top, waxing moon on the right, full moon at the bottom, waning moon on the left. If one color keeps gathering in the same area, that phase tends to bring out that mood in you.</p>';
+    if (n < ILK) sag += '<div class="ad-ilerleme"><div><i style="width:' + Math.round(n / ILK * 100) + '%"></i></div><span>Your first pattern unlocks at entry <b style="color:var(--gold-soft)">' + ILK + '</b> · ' + n + '/' + ILK + '</span></div>';
+    else if (n < TAM) sag += '<div class="ad-ilerleme"><div><i style="width:' + Math.round(n / TAM * 100) + '%"></i></div><span>Your first clues are in. Your patterns come into focus at <b style="color:var(--gold-soft)">' + TAM + ' entries</b> · ' + n + '/' + TAM + '</span></div>';
     sag += '</div>';
     var oru = "";
     if (n >= ILK) { var O = oruntuler();
       oru = O.length ? '<div class="ad-oruntu">' + O.map(function (o) { return '<div class="ad-o" style="border-left-color:' + (o.t === "zor" ? "var(--pembe)" : "var(--yesil)") + '"><small>' + esc(o.k) + '</small><b>' + esc(o.b) + '</b><p>' + o.p + '</p></div>'; }).join("") + '</div>'
-        : '<div class="bos" style="margin-top:14px">No clear pattern yet; your moods look balanced no matter where the Moon is. This section updates itself as you add entries.</div>'; }
-    k.innerHTML = '<div class="bolum-b"><h2>Moon Journal</h2><span>Mark your mood each day and see how the Moon affects you, straight from your own entries</span></div>' +
+        : '<div class="bos" style="margin-top:14px">No clear pattern yet; your moods look balanced, whatever the Moon is doing. This section updates itself as you add entries.</div>'; }
+    k.innerHTML = '<div class="bolum-b"><h2>Moon Journal</h2><span>Mark your mood each day and see the Moon’s effect on you in your own entries</span></div>' +
       '<div class="ad-kap">' + sol + sag + '</div>' + oru + takimyildiz();
     k.classList.remove("gizli");
     bagla();
@@ -325,22 +325,22 @@
     $("adHal").onclick = function (ev) {
       var b = ev.target.closest("button[data-hal]"); if (!b) return;
       var gun = secGun || bugunK(), hal = b.getAttribute("data-hal"), btn = this.querySelectorAll("button");
-      btn.forEach(function (x) { x.disabled = true; }); $("adDurum").textContent = "Kaydediliyor…";
+      btn.forEach(function (x) { x.disabled = true; }); $("adDurum").textContent = "Saving…";
       var ilk = !kayitBul(gun);
       kaydet(gun, hal).then(function () {
         if (window.gtag) gtag("event", "ay_defteri_kayit", { hal: hal });
         if (gun === bugunK()) nabzaEkle(hal);
         ciz();
         var g = gok(gun);
-        $("adDurum").innerHTML = (ilk ? "Saved to your journal ✦ " : "Updated ✦ ") + (gun === bugunK() ? "Today" : "Yesterday") + " the Moon was in " + BN[g.burc] + ", in house " + g.ev + " of your chart. Total entries: " + KAYIT.length + ".";
+        $("adDurum").innerHTML = (ilk ? "Added to your journal ✦ " : "Updated ✦ ") + (gun === bugunK() ? "Today" : "Yesterday") + " the Moon was in " + BN[g.burc] + ", in your house " + g.ev + ". Entries so far: " + KAYIT.length + ".";
         $("adNotK").classList.remove("gizli");
-      }).catch(function () { btn.forEach(function (x) { x.disabled = false; }); $("adDurum").textContent = "Couldn't save. Check your internet connection and try again."; });
+      }).catch(function () { btn.forEach(function (x) { x.disabled = false; }); $("adDurum").textContent = "Couldn’t save it. Could you check your internet connection and try again?"; });
     };
     $("adNotB").onclick = function () {
       var gun = secGun || bugunK(), x = kayitBul(gun); if (!x) return;
-      var b = this; b.disabled = true; $("adDurum").textContent = "Saving note…";
-      kaydet(gun, x.hal, $("adNot").value.trim()).then(function () { b.disabled = false; $("adDurum").textContent = "Your note is saved ✦"; })
-        .catch(function () { b.disabled = false; $("adDurum").textContent = "Couldn't save your note. Could you try again?"; });
+      var b = this; b.disabled = true; $("adDurum").textContent = "Saving your note…";
+      kaydet(gun, x.hal, $("adNot").value.trim()).then(function () { b.disabled = false; $("adDurum").textContent = "Notun kaydedildi ✦"; })
+        .catch(function () { b.disabled = false; $("adDurum").textContent = "Couldn’t save your note. Try again?"; });
     };
     $("adNot").onkeydown = function (e) { if (e.key === "Enter") { e.preventDefault(); $("adNotB").click(); } };
     if ($("adDun")) $("adDun").onclick = function () { secGun = dunK(); ciz(); };

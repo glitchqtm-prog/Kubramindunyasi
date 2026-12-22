@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,13 +35,15 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Ay Takvimi 2026–2027: Dolunay, Yeni Ay ve Ay Evreleri Tarihleri | Astro Yuvam"
+   "tr": "Ay Takvimi 2026–2027: Dolunay, Yeni Ay ve Ay Evreleri Tarihleri | Astro Yuvam",
+   "hazir": "Moon Phase Calendar 2026–2027: Full Moon & New Moon Dates | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Bugünün ay evresi ve Türkiye saatiyle 2026–2027 ay takvimi: tüm yeni ay, ilk dördün, dolunay ve son dördün tarihleri, Ay'ın burcu ve tutulmalar.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Today's moon phase and a 2026–2027 moon calendar in Turkey time: every new moon, first quarter, full moon and last quarter, with the Moon's sign and eclipses."
   },
   {
    "id": 7,
@@ -53,13 +56,15 @@
    "id": 8,
    "tur": "attr",
    "tr": "Ay Takvimi 2026–2027: Dolunay, Yeni Ay ve Ay Evreleri Tarihleri | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Moon Phase Calendar 2026–2027: Full Moon & New Moon Dates | Astro Yuvam"
   },
   {
    "id": 9,
    "tur": "attr",
    "tr": "Bugünün ay evresi ve Türkiye saatiyle 2026–2027 ay takvimi: tüm yeni ay, ilk dördün, dolunay ve son dördün tarihleri, Ay'ın burcu ve tutulmalar.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Today's moon phase and a 2026–2027 moon calendar in Turkey time: every new moon, first quarter, full moon and last quarter, with the Moon's sign and eclipses."
   },
   {
    "id": 10,
@@ -114,1300 +119,1539 @@
   {
    "id": 18,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 19,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 19,
+   "tur": "html",
+   "tr": "Ay Takvimi",
+   "hazir": "Moon Calendar"
+  },
+  {
    "id": 20,
    "tur": "html",
-   "tr": "Ay Takvimi"
+   "tr": "Ay'ın evresi, ruh halimize ve niyetlerimize eşlik eden en eski takvimlerden biridir.",
+   "hazir": "The phases of the Moon make up one of the oldest calendars we have, one that keeps pace with our moods and intentions."
   },
   {
    "id": 21,
    "tur": "html",
-   "tr": "Ay'ın evresi, ruh halimize ve niyetlerimize eşlik eden en eski takvimlerden biridir."
+   "tr": "Tarih:",
+   "hazir": "Date:"
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "Tarih:"
+   "tr": "Bugüne dön",
+   "hazir": "Back to today"
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "Bugüne dön"
+   "tr": "Bu Evrenin Ritüeli",
+   "hazir": "Ritual for This Phase"
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "Bu Evrenin Ritüeli"
+   "tr": "Ay Döngüsü",
+   "hazir": "The Lunar Cycle"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "Ay Döngüsü"
+   "tr": "Sıradaki Önemli Evreler",
+   "hazir": "Upcoming Key Phases"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "Sıradaki Önemli Evreler"
+   "tr": "Ay Takvimi 2026–2027: Tüm Ay Evreleri ve Tarihleri",
+   "hazir": "Moon Calendar 2026–2027: All Moon Phases and Dates"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "Ay Takvimi 2026–2027: Tüm Ay Evreleri ve Tarihleri"
+   "tr": "Aşağıdaki tablo 3 Ekim 2026 ile 27 Aralık 2027 arasındaki dört ana ay evresini, <b>Türkiye saatiyle (UTC+3)</b> ve Ay'ın o anda bulunduğu burçla birlikte gösterir. Tarihler, yukarıdaki araçla aynı astronomik hesap kütüphanesiyle hesaplanmıştır.",
+   "hazir": "The table below lists the four main moon phases from October 3, 2026 to December 27, 2027, in <b>Turkey time (UTC+3)</b>, along with the sign the Moon was in at that moment. The dates were calculated with the same astronomical library as the tool above."
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "Aşağıdaki tablo 3 Ekim 2026 ile 27 Aralık 2027 arasındaki dört ana ay evresini, <b>Türkiye saatiyle (UTC+3)</b> ve Ay'ın o anda bulunduğu burçla birlikte gösterir. Tarihler, yukarıdaki araçla aynı astronomik hesap kütüphanesiyle hesaplanmıştır."
+   "tr": "Tarih ve saat",
+   "hazir": "Date and time"
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Tarih ve saat"
+   "tr": "Evre",
+   "hazir": "Phase"
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Evre"
+   "tr": "Ay'ın burcu",
+   "hazir": "Moon sign"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Ay'ın burcu"
+   "tr": "Ekim 2026",
+   "hazir": "October 2026"
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Ekim 2026"
+   "tr": "3 Ekim Cumartesi, 16:25",
+   "hazir": "Saturday, October 3, 16:25"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "3 Ekim Cumartesi, 16:25"
+   "tr": "Son Dördün",
+   "hazir": "Last Quarter"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Son Dördün"
+   "tr": "Yengeç 10°",
+   "hazir": "Cancer 10°"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "Yengeç 10°"
+   "tr": "10 Ekim Cumartesi, 18:50",
+   "hazir": "Saturday, October 10, 18:50"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "10 Ekim Cumartesi, 18:50"
+   "tr": "<b>Yeni Ay</b>",
+   "hazir": "<b>New Moon</b>"
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "<b>Yeni Ay</b>"
+   "tr": "Terazi 17°",
+   "hazir": "Libra 17°"
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "Terazi 17°"
+   "tr": "18 Ekim Pazar, 19:13",
+   "hazir": "Sunday, October 18, 19:13"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "18 Ekim Pazar, 19:13"
+   "tr": "İlk Dördün",
+   "hazir": "First Quarter"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "İlk Dördün"
+   "tr": "Oğlak 25°",
+   "hazir": "Capricorn 25°"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Oğlak 25°"
+   "tr": "26 Ekim Pazartesi, 07:12",
+   "hazir": "Monday, October 26, 07:12"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "26 Ekim Pazartesi, 07:12"
+   "tr": "<b>Dolunay</b>",
+   "hazir": "<b>Full Moon</b>"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "<b>Dolunay</b>"
+   "tr": "Boğa 2°",
+   "hazir": "Taurus 2°"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "Boğa 2°"
+   "tr": "Kasım 2026",
+   "hazir": "November 2026"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Kasım 2026"
+   "tr": "1 Kasım Pazar, 23:28",
+   "hazir": "Sunday, November 1, 23:28"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "1 Kasım Pazar, 23:28"
+   "tr": "Son Dördün",
+   "hazir": "Last Quarter"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Son Dördün"
+   "tr": "Aslan 9°",
+   "hazir": "Leo 9°"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Aslan 9°"
+   "tr": "9 Kasım Pazartesi, 10:02",
+   "hazir": "Monday, November 9, 10:02"
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "9 Kasım Pazartesi, 10:02"
+   "tr": "<b>Yeni Ay</b>",
+   "hazir": "<b>New Moon</b>"
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "<b>Yeni Ay</b>"
+   "tr": "Akrep 16°",
+   "hazir": "Scorpio 16°"
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "Akrep 16°"
+   "tr": "17 Kasım Salı, 14:48",
+   "hazir": "Tuesday, November 17, 14:48"
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "17 Kasım Salı, 14:48"
+   "tr": "İlk Dördün",
+   "hazir": "First Quarter"
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "İlk Dördün"
+   "tr": "Kova 25°",
+   "hazir": "Aquarius 25°"
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "Kova 25°"
+   "tr": "24 Kasım Salı, 17:54",
+   "hazir": "Tuesday, November 24, 17:54"
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "24 Kasım Salı, 17:54"
+   "tr": "<b>Dolunay</b>",
+   "hazir": "<b>Full Moon</b>"
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "<b>Dolunay</b>"
+   "tr": "İkizler 2°",
+   "hazir": "Gemini 2°"
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "İkizler 2°"
+   "tr": "Aralık 2026",
+   "hazir": "December 2026"
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "Aralık 2026"
+   "tr": "1 Aralık Salı, 09:09",
+   "hazir": "Tuesday, December 1, 09:09"
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "1 Aralık Salı, 09:09"
+   "tr": "Son Dördün",
+   "hazir": "Last Quarter"
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "Son Dördün"
+   "tr": "Başak 9°",
+   "hazir": "Virgo 9°"
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "Başak 9°"
+   "tr": "9 Aralık Çarşamba, 03:52",
+   "hazir": "Wednesday, December 9, 03:52"
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "9 Aralık Çarşamba, 03:52"
+   "tr": "<b>Yeni Ay</b>",
+   "hazir": "<b>New Moon</b>"
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "<b>Yeni Ay</b>"
+   "tr": "Yay 16°",
+   "hazir": "Sagittarius 16°"
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "Yay 16°"
+   "tr": "17 Aralık Perşembe, 08:43",
+   "hazir": "Thursday, December 17, 08:43"
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "17 Aralık Perşembe, 08:43"
+   "tr": "İlk Dördün",
+   "hazir": "First Quarter"
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "İlk Dördün"
+   "tr": "Balık 25°",
+   "hazir": "Pisces 25°"
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "Balık 25°"
+   "tr": "24 Aralık Perşembe, 04:28",
+   "hazir": "Thursday, December 24, 04:28"
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "24 Aralık Perşembe, 04:28"
+   "tr": "<b>Dolunay</b>",
+   "hazir": "<b>Full Moon</b>"
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "<b>Dolunay</b>"
+   "tr": "Yengeç 2°",
+   "hazir": "Cancer 2°"
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Yengeç 2°"
+   "tr": "30 Aralık Çarşamba, 22:00",
+   "hazir": "Wednesday, December 30, 22:00"
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "30 Aralık Çarşamba, 22:00"
+   "tr": "Son Dördün",
+   "hazir": "Last Quarter"
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "Son Dördün"
+   "tr": "Terazi 9°",
+   "hazir": "Libra 9°"
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "Terazi 9°"
+   "tr": "Ocak 2027",
+   "hazir": "January 2027"
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "Ocak 2027"
+   "tr": "7 Ocak Perşembe, 23:25",
+   "hazir": "Thursday, January 7, 23:25"
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "7 Ocak Perşembe, 23:25"
+   "tr": "<b>Yeni Ay</b>",
+   "hazir": "<b>New Moon</b>"
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "<b>Yeni Ay</b>"
+   "tr": "Oğlak 17°",
+   "hazir": "Capricorn 17°"
   },
   {
    "id": 77,
    "tur": "html",
-   "tr": "Oğlak 17°"
+   "tr": "15 Ocak Cuma, 23:35",
+   "hazir": "Friday, January 15, 23:35"
   },
   {
    "id": 78,
    "tur": "html",
-   "tr": "15 Ocak Cuma, 23:35"
+   "tr": "İlk Dördün",
+   "hazir": "First Quarter"
   },
   {
    "id": 79,
    "tur": "html",
-   "tr": "İlk Dördün"
+   "tr": "Koç 25°",
+   "hazir": "Aries 25°"
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "Koç 25°"
+   "tr": "22 Ocak Cuma, 15:17",
+   "hazir": "Friday, January 22, 15:17"
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "22 Ocak Cuma, 15:17"
+   "tr": "<b>Dolunay</b>",
+   "hazir": "<b>Full Moon</b>"
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "<b>Dolunay</b>"
+   "tr": "Aslan 2°",
+   "hazir": "Leo 2°"
   },
   {
    "id": 83,
    "tur": "html",
-   "tr": "Aslan 2°"
+   "tr": "29 Ocak Cuma, 13:56",
+   "hazir": "Friday, January 29, 13:56"
   },
   {
    "id": 84,
    "tur": "html",
-   "tr": "29 Ocak Cuma, 13:56"
+   "tr": "Son Dördün",
+   "hazir": "Last Quarter"
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "Son Dördün"
+   "tr": "Akrep 9°",
+   "hazir": "Scorpio 9°"
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "Akrep 9°"
+   "tr": "Şubat 2027",
+   "hazir": "February 2027"
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "Şubat 2027"
+   "tr": "6 Şubat Cumartesi, 18:56",
+   "hazir": "Saturday, February 6, 18:56"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "6 Şubat Cumartesi, 18:56"
+   "tr": "<b>Yeni Ay</b>",
+   "hazir": "<b>New Moon</b>"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "<b>Yeni Ay</b>"
+   "tr": "Kova 17°",
+   "hazir": "Aquarius 17°"
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "Kova 17°"
+   "tr": "14 Şubat Pazar, 10:59",
+   "hazir": "Sunday, February 14, 10:59"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "14 Şubat Pazar, 10:59"
+   "tr": "İlk Dördün",
+   "hazir": "First Quarter"
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "İlk Dördün"
+   "tr": "Boğa 25°",
+   "hazir": "Taurus 25°"
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "Boğa 25°"
+   "tr": "21 Şubat Pazar, 02:24",
+   "hazir": "Sunday, February 21, 02:24"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "21 Şubat Pazar, 02:24"
+   "tr": "<b>Dolunay</b>",
+   "hazir": "<b>Full Moon</b>"
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "<b>Dolunay</b>"
+   "tr": "Başak 2°",
+   "hazir": "Virgo 2°"
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "Başak 2°"
+   "tr": "28 Şubat Pazar, 08:17",
+   "hazir": "Sunday, February 28, 08:17"
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "28 Şubat Pazar, 08:17"
+   "tr": "Son Dördün",
+   "hazir": "Last Quarter"
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "Son Dördün"
+   "tr": "Yay 9°",
+   "hazir": "Sagittarius 9°"
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "Yay 9°"
+   "tr": "Mart 2027",
+   "hazir": "March 2027"
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "Mart 2027"
+   "tr": "8 Mart Pazartesi, 12:30",
+   "hazir": "Monday, March 8, 12:30"
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "8 Mart Pazartesi, 12:30"
+   "tr": "<b>Yeni Ay</b>",
+   "hazir": "<b>New Moon</b>"
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "<b>Yeni Ay</b>"
+   "tr": "Balık 17°",
+   "hazir": "Pisces 17°"
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Balık 17°"
+   "tr": "15 Mart Pazartesi, 19:25",
+   "hazir": "Monday, March 15, 19:25"
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "15 Mart Pazartesi, 19:25"
+   "tr": "İlk Dördün",
+   "hazir": "First Quarter"
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "İlk Dördün"
+   "tr": "İkizler 24°",
+   "hazir": "Gemini 24°"
   },
   {
    "id": 106,
    "tur": "html",
-   "tr": "İkizler 24°"
+   "tr": "22 Mart Pazartesi, 13:44",
+   "hazir": "Monday, March 22, 13:44"
   },
   {
    "id": 107,
    "tur": "html",
-   "tr": "22 Mart Pazartesi, 13:44"
+   "tr": "<b>Dolunay</b>",
+   "hazir": "<b>Full Moon</b>"
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "<b>Dolunay</b>"
+   "tr": "Terazi 1°",
+   "hazir": "Libra 1°"
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Terazi 1°"
+   "tr": "30 Mart Salı, 03:54",
+   "hazir": "Tuesday, March 30, 03:54"
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "30 Mart Salı, 03:54"
+   "tr": "Son Dördün",
+   "hazir": "Last Quarter"
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "Son Dördün"
+   "tr": "Oğlak 9°",
+   "hazir": "Capricorn 9°"
   },
   {
    "id": 112,
    "tur": "html",
-   "tr": "Oğlak 9°"
+   "tr": "Nisan 2027",
+   "hazir": "April 2027"
   },
   {
    "id": 113,
    "tur": "html",
-   "tr": "Nisan 2027"
+   "tr": "7 Nisan Çarşamba, 02:51",
+   "hazir": "Wednesday, April 7, 02:51"
   },
   {
    "id": 114,
    "tur": "html",
-   "tr": "7 Nisan Çarşamba, 02:51"
+   "tr": "<b>Yeni Ay</b>",
+   "hazir": "<b>New Moon</b>"
   },
   {
    "id": 115,
    "tur": "html",
-   "tr": "<b>Yeni Ay</b>"
+   "tr": "Koç 16°",
+   "hazir": "Aries 16°"
   },
   {
    "id": 116,
    "tur": "html",
-   "tr": "Koç 16°"
+   "tr": "14 Nisan Çarşamba, 01:57",
+   "hazir": "Wednesday, April 14, 01:57"
   },
   {
    "id": 117,
    "tur": "html",
-   "tr": "14 Nisan Çarşamba, 01:57"
+   "tr": "İlk Dördün",
+   "hazir": "First Quarter"
   },
   {
    "id": 118,
    "tur": "html",
-   "tr": "İlk Dördün"
+   "tr": "Yengeç 23°",
+   "hazir": "Cancer 23°"
   },
   {
    "id": 119,
    "tur": "html",
-   "tr": "Yengeç 23°"
+   "tr": "21 Nisan Çarşamba, 01:27",
+   "hazir": "Wednesday, April 21, 01:27"
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "21 Nisan Çarşamba, 01:27"
+   "tr": "<b>Dolunay</b>",
+   "hazir": "<b>Full Moon</b>"
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "<b>Dolunay</b>"
+   "tr": "Akrep 0°",
+   "hazir": "Scorpio 0°"
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "Akrep 0°"
+   "tr": "28 Nisan Çarşamba, 23:18",
+   "hazir": "Wednesday, April 28, 23:18"
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "28 Nisan Çarşamba, 23:18"
+   "tr": "Son Dördün",
+   "hazir": "Last Quarter"
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "Son Dördün"
+   "tr": "Kova 8°",
+   "hazir": "Aquarius 8°"
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "Kova 8°"
+   "tr": "Mayıs 2027",
+   "hazir": "May 2027"
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "Mayıs 2027"
+   "tr": "6 Mayıs Perşembe, 13:59",
+   "hazir": "Thursday, May 6, 13:59"
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "6 Mayıs Perşembe, 13:59"
+   "tr": "<b>Yeni Ay</b>",
+   "hazir": "<b>New Moon</b>"
   },
   {
    "id": 128,
    "tur": "html",
-   "tr": "<b>Yeni Ay</b>"
+   "tr": "Boğa 15°",
+   "hazir": "Taurus 15°"
   },
   {
    "id": 129,
    "tur": "html",
-   "tr": "Boğa 15°"
+   "tr": "13 Mayıs Perşembe, 07:44",
+   "hazir": "Thursday, May 13, 07:44"
   },
   {
    "id": 130,
    "tur": "html",
-   "tr": "13 Mayıs Perşembe, 07:44"
+   "tr": "İlk Dördün",
+   "hazir": "First Quarter"
   },
   {
    "id": 131,
    "tur": "html",
-   "tr": "İlk Dördün"
+   "tr": "Aslan 22°",
+   "hazir": "Leo 22°"
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "Aslan 22°"
+   "tr": "20 Mayıs Perşembe, 13:59",
+   "hazir": "Thursday, May 20, 13:59"
   },
   {
    "id": 133,
    "tur": "html",
-   "tr": "20 Mayıs Perşembe, 13:59"
+   "tr": "<b>Dolunay</b>",
+   "hazir": "<b>Full Moon</b>"
   },
   {
    "id": 134,
    "tur": "html",
-   "tr": "<b>Dolunay</b>"
+   "tr": "Akrep 29°",
+   "hazir": "Scorpio 29°"
   },
   {
    "id": 135,
    "tur": "html",
-   "tr": "Akrep 29°"
+   "tr": "28 Mayıs Cuma, 16:58",
+   "hazir": "Friday, May 28, 16:58"
   },
   {
    "id": 136,
    "tur": "html",
-   "tr": "28 Mayıs Cuma, 16:58"
+   "tr": "Son Dördün",
+   "hazir": "Last Quarter"
   },
   {
    "id": 137,
    "tur": "html",
-   "tr": "Son Dördün"
+   "tr": "Balık 7°",
+   "hazir": "Pisces 7°"
   },
   {
    "id": 138,
    "tur": "html",
-   "tr": "Balık 7°"
+   "tr": "Haziran 2027",
+   "hazir": "June 2027"
   },
   {
    "id": 139,
    "tur": "html",
-   "tr": "Haziran 2027"
+   "tr": "4 Haziran Cuma, 22:40",
+   "hazir": "Friday, June 4, 22:40"
   },
   {
    "id": 140,
    "tur": "html",
-   "tr": "4 Haziran Cuma, 22:40"
+   "tr": "<b>Yeni Ay</b>",
+   "hazir": "<b>New Moon</b>"
   },
   {
    "id": 141,
    "tur": "html",
-   "tr": "<b>Yeni Ay</b>"
+   "tr": "İkizler 13°",
+   "hazir": "Gemini 13°"
   },
   {
    "id": 142,
    "tur": "html",
-   "tr": "İkizler 13°"
+   "tr": "11 Haziran Cuma, 13:56",
+   "hazir": "Friday, June 11, 13:56"
   },
   {
    "id": 143,
    "tur": "html",
-   "tr": "11 Haziran Cuma, 13:56"
+   "tr": "İlk Dördün",
+   "hazir": "First Quarter"
   },
   {
    "id": 144,
    "tur": "html",
-   "tr": "İlk Dördün"
+   "tr": "Başak 20°",
+   "hazir": "Virgo 20°"
   },
   {
    "id": 145,
    "tur": "html",
-   "tr": "Başak 20°"
+   "tr": "19 Haziran Cumartesi, 03:45",
+   "hazir": "Saturday, June 19, 03:45"
   },
   {
    "id": 146,
    "tur": "html",
-   "tr": "19 Haziran Cumartesi, 03:45"
+   "tr": "<b>Dolunay</b>",
+   "hazir": "<b>Full Moon</b>"
   },
   {
    "id": 147,
    "tur": "html",
-   "tr": "<b>Dolunay</b>"
+   "tr": "Yay 27°",
+   "hazir": "Sagittarius 27°"
   },
   {
    "id": 148,
    "tur": "html",
-   "tr": "Yay 27°"
+   "tr": "27 Haziran Pazar, 07:54",
+   "hazir": "Sunday, June 27, 07:54"
   },
   {
    "id": 149,
    "tur": "html",
-   "tr": "27 Haziran Pazar, 07:54"
+   "tr": "Son Dördün",
+   "hazir": "Last Quarter"
   },
   {
    "id": 150,
    "tur": "html",
-   "tr": "Son Dördün"
+   "tr": "Koç 5°",
+   "hazir": "Aries 5°"
   },
   {
    "id": 151,
    "tur": "html",
-   "tr": "Koç 5°"
+   "tr": "Temmuz 2027",
+   "hazir": "July 2027"
   },
   {
    "id": 152,
    "tur": "html",
-   "tr": "Temmuz 2027"
+   "tr": "4 Temmuz Pazar, 06:02",
+   "hazir": "Sunday, July 4, 06:02"
   },
   {
    "id": 153,
    "tur": "html",
-   "tr": "4 Temmuz Pazar, 06:02"
+   "tr": "<b>Yeni Ay</b>",
+   "hazir": "<b>New Moon</b>"
   },
   {
    "id": 154,
    "tur": "html",
-   "tr": "<b>Yeni Ay</b>"
+   "tr": "Yengeç 11°",
+   "hazir": "Cancer 11°"
   },
   {
    "id": 155,
    "tur": "html",
-   "tr": "Yengeç 11°"
+   "tr": "10 Temmuz Cumartesi, 21:39",
+   "hazir": "Saturday, July 10, 21:39"
   },
   {
    "id": 156,
    "tur": "html",
-   "tr": "10 Temmuz Cumartesi, 21:39"
+   "tr": "İlk Dördün",
+   "hazir": "First Quarter"
   },
   {
    "id": 157,
    "tur": "html",
-   "tr": "İlk Dördün"
+   "tr": "Terazi 18°",
+   "hazir": "Libra 18°"
   },
   {
    "id": 158,
    "tur": "html",
-   "tr": "Terazi 18°"
+   "tr": "18 Temmuz Pazar, 18:45",
+   "hazir": "Sunday, July 18, 18:45"
   },
   {
    "id": 159,
    "tur": "html",
-   "tr": "18 Temmuz Pazar, 18:45"
+   "tr": "<b>Dolunay</b>",
+   "hazir": "<b>Full Moon</b>"
   },
   {
    "id": 160,
    "tur": "html",
-   "tr": "<b>Dolunay</b>"
+   "tr": "Oğlak 25°",
+   "hazir": "Capricorn 25°"
   },
   {
    "id": 161,
    "tur": "html",
-   "tr": "Oğlak 25°"
+   "tr": "26 Temmuz Pazartesi, 19:55",
+   "hazir": "Monday, July 26, 19:55"
   },
   {
    "id": 162,
    "tur": "html",
-   "tr": "26 Temmuz Pazartesi, 19:55"
+   "tr": "Son Dördün",
+   "hazir": "Last Quarter"
   },
   {
    "id": 163,
    "tur": "html",
-   "tr": "Son Dördün"
+   "tr": "Boğa 3°",
+   "hazir": "Taurus 3°"
   },
   {
    "id": 164,
    "tur": "html",
-   "tr": "Boğa 3°"
+   "tr": "Ağustos 2027",
+   "hazir": "August 2027"
   },
   {
    "id": 165,
    "tur": "html",
-   "tr": "Ağustos 2027"
+   "tr": "2 Ağustos Pazartesi, 13:05",
+   "hazir": "Monday, August 2, 13:05"
   },
   {
    "id": 166,
    "tur": "html",
-   "tr": "2 Ağustos Pazartesi, 13:05"
+   "tr": "<b>Yeni Ay</b>",
+   "hazir": "<b>New Moon</b>"
   },
   {
    "id": 167,
    "tur": "html",
-   "tr": "<b>Yeni Ay</b>"
+   "tr": "Aslan 9°",
+   "hazir": "Leo 9°"
   },
   {
    "id": 168,
    "tur": "html",
-   "tr": "Aslan 9°"
+   "tr": "9 Ağustos Pazartesi, 07:54",
+   "hazir": "Monday, August 9, 07:54"
   },
   {
    "id": 169,
    "tur": "html",
-   "tr": "9 Ağustos Pazartesi, 07:54"
+   "tr": "İlk Dördün",
+   "hazir": "First Quarter"
   },
   {
    "id": 170,
    "tur": "html",
-   "tr": "İlk Dördün"
+   "tr": "Akrep 16°",
+   "hazir": "Scorpio 16°"
   },
   {
    "id": 171,
    "tur": "html",
-   "tr": "Akrep 16°"
+   "tr": "17 Ağustos Salı, 10:29",
+   "hazir": "Tuesday, August 17, 10:29"
   },
   {
    "id": 172,
    "tur": "html",
-   "tr": "17 Ağustos Salı, 10:29"
+   "tr": "<b>Dolunay</b>",
+   "hazir": "<b>Full Moon</b>"
   },
   {
    "id": 173,
    "tur": "html",
-   "tr": "<b>Dolunay</b>"
+   "tr": "Kova 24°",
+   "hazir": "Aquarius 24°"
   },
   {
    "id": 174,
    "tur": "html",
-   "tr": "Kova 24°"
+   "tr": "25 Ağustos Çarşamba, 05:27",
+   "hazir": "Wednesday, August 25, 05:27"
   },
   {
    "id": 175,
    "tur": "html",
-   "tr": "25 Ağustos Çarşamba, 05:27"
+   "tr": "Son Dördün",
+   "hazir": "Last Quarter"
   },
   {
    "id": 176,
    "tur": "html",
-   "tr": "Son Dördün"
+   "tr": "İkizler 1°",
+   "hazir": "Gemini 1°"
   },
   {
    "id": 177,
    "tur": "html",
-   "tr": "İkizler 1°"
+   "tr": "31 Ağustos Salı, 20:41",
+   "hazir": "Tuesday, August 31, 20:41"
   },
   {
    "id": 178,
    "tur": "html",
-   "tr": "31 Ağustos Salı, 20:41"
+   "tr": "<b>Yeni Ay</b>",
+   "hazir": "<b>New Moon</b>"
   },
   {
    "id": 179,
    "tur": "html",
-   "tr": "<b>Yeni Ay</b>"
+   "tr": "Başak 8°",
+   "hazir": "Virgo 8°"
   },
   {
    "id": 180,
    "tur": "html",
-   "tr": "Başak 8°"
+   "tr": "Eylül 2027",
+   "hazir": "September 2027"
   },
   {
    "id": 181,
    "tur": "html",
-   "tr": "Eylül 2027"
+   "tr": "7 Eylül Salı, 21:31",
+   "hazir": "Tuesday, September 7, 21:31"
   },
   {
    "id": 182,
    "tur": "html",
-   "tr": "7 Eylül Salı, 21:31"
+   "tr": "İlk Dördün",
+   "hazir": "First Quarter"
   },
   {
    "id": 183,
    "tur": "html",
-   "tr": "İlk Dördün"
+   "tr": "Yay 14°",
+   "hazir": "Sagittarius 14°"
   },
   {
    "id": 184,
    "tur": "html",
-   "tr": "Yay 14°"
+   "tr": "16 Eylül Perşembe, 02:04",
+   "hazir": "Thursday, September 16, 02:04"
   },
   {
    "id": 185,
    "tur": "html",
-   "tr": "16 Eylül Perşembe, 02:04"
+   "tr": "<b>Dolunay</b>",
+   "hazir": "<b>Full Moon</b>"
   },
   {
    "id": 186,
    "tur": "html",
-   "tr": "<b>Dolunay</b>"
+   "tr": "Balık 22°",
+   "hazir": "Pisces 22°"
   },
   {
    "id": 187,
    "tur": "html",
-   "tr": "Balık 22°"
+   "tr": "23 Eylül Perşembe, 13:21",
+   "hazir": "Thursday, September 23, 13:21"
   },
   {
    "id": 188,
    "tur": "html",
-   "tr": "23 Eylül Perşembe, 13:21"
+   "tr": "Son Dördün",
+   "hazir": "Last Quarter"
   },
   {
    "id": 189,
    "tur": "html",
-   "tr": "Son Dördün"
+   "tr": "Yengeç 0°",
+   "hazir": "Cancer 0°"
   },
   {
    "id": 190,
    "tur": "html",
-   "tr": "Yengeç 0°"
+   "tr": "30 Eylül Perşembe, 05:36",
+   "hazir": "Thursday, September 30, 05:36"
   },
   {
    "id": 191,
    "tur": "html",
-   "tr": "30 Eylül Perşembe, 05:36"
+   "tr": "<b>Yeni Ay</b>",
+   "hazir": "<b>New Moon</b>"
   },
   {
    "id": 192,
    "tur": "html",
-   "tr": "<b>Yeni Ay</b>"
+   "tr": "Terazi 6°",
+   "hazir": "Libra 6°"
   },
   {
    "id": 193,
    "tur": "html",
-   "tr": "Terazi 6°"
+   "tr": "Ekim 2027",
+   "hazir": "October 2027"
   },
   {
    "id": 194,
    "tur": "html",
-   "tr": "Ekim 2027"
+   "tr": "7 Ekim Perşembe, 14:48",
+   "hazir": "Thursday, October 7, 14:48"
   },
   {
    "id": 195,
    "tur": "html",
-   "tr": "7 Ekim Perşembe, 14:48"
+   "tr": "İlk Dördün",
+   "hazir": "First Quarter"
   },
   {
    "id": 196,
    "tur": "html",
-   "tr": "İlk Dördün"
+   "tr": "Oğlak 13°",
+   "hazir": "Capricorn 13°"
   },
   {
    "id": 197,
    "tur": "html",
-   "tr": "Oğlak 13°"
+   "tr": "15 Ekim Cuma, 16:47",
+   "hazir": "Friday, October 15, 16:47"
   },
   {
    "id": 198,
    "tur": "html",
-   "tr": "15 Ekim Cuma, 16:47"
+   "tr": "<b>Dolunay</b>",
+   "hazir": "<b>Full Moon</b>"
   },
   {
    "id": 199,
    "tur": "html",
-   "tr": "<b>Dolunay</b>"
+   "tr": "Koç 21°",
+   "hazir": "Aries 21°"
   },
   {
    "id": 200,
    "tur": "html",
-   "tr": "Koç 21°"
+   "tr": "22 Ekim Cuma, 20:29",
+   "hazir": "Friday, October 22, 20:29"
   },
   {
    "id": 201,
    "tur": "html",
-   "tr": "22 Ekim Cuma, 20:29"
+   "tr": "Son Dördün",
+   "hazir": "Last Quarter"
   },
   {
    "id": 202,
    "tur": "html",
-   "tr": "Son Dördün"
+   "tr": "Yengeç 29°",
+   "hazir": "Cancer 29°"
   },
   {
    "id": 203,
    "tur": "html",
-   "tr": "Yengeç 29°"
+   "tr": "29 Ekim Cuma, 16:37",
+   "hazir": "Friday, October 29, 16:37"
   },
   {
    "id": 204,
    "tur": "html",
-   "tr": "29 Ekim Cuma, 16:37"
+   "tr": "<b>Yeni Ay</b>",
+   "hazir": "<b>New Moon</b>"
   },
   {
    "id": 205,
    "tur": "html",
-   "tr": "<b>Yeni Ay</b>"
+   "tr": "Akrep 5°",
+   "hazir": "Scorpio 5°"
   },
   {
    "id": 206,
    "tur": "html",
-   "tr": "Akrep 5°"
+   "tr": "Kasım 2027",
+   "hazir": "November 2027"
   },
   {
    "id": 207,
    "tur": "html",
-   "tr": "Kasım 2027"
+   "tr": "6 Kasım Cumartesi, 11:00",
+   "hazir": "Saturday, November 6, 11:00"
   },
   {
    "id": 208,
    "tur": "html",
-   "tr": "6 Kasım Cumartesi, 11:00"
+   "tr": "İlk Dördün",
+   "hazir": "First Quarter"
   },
   {
    "id": 209,
    "tur": "html",
-   "tr": "İlk Dördün"
+   "tr": "Kova 13°",
+   "hazir": "Aquarius 13°"
   },
   {
    "id": 210,
    "tur": "html",
-   "tr": "Kova 13°"
+   "tr": "14 Kasım Pazar, 06:26",
+   "hazir": "Sunday, November 14, 06:26"
   },
   {
    "id": 211,
    "tur": "html",
-   "tr": "14 Kasım Pazar, 06:26"
+   "tr": "<b>Dolunay</b>",
+   "hazir": "<b>Full Moon</b>"
   },
   {
    "id": 212,
    "tur": "html",
-   "tr": "<b>Dolunay</b>"
+   "tr": "Boğa 21°",
+   "hazir": "Taurus 21°"
   },
   {
    "id": 213,
    "tur": "html",
-   "tr": "Boğa 21°"
+   "tr": "21 Kasım Pazar, 03:48",
+   "hazir": "Sunday, November 21, 03:48"
   },
   {
    "id": 214,
    "tur": "html",
-   "tr": "21 Kasım Pazar, 03:48"
+   "tr": "Son Dördün",
+   "hazir": "Last Quarter"
   },
   {
    "id": 215,
    "tur": "html",
-   "tr": "Son Dördün"
+   "tr": "Aslan 28°",
+   "hazir": "Leo 28°"
   },
   {
    "id": 216,
    "tur": "html",
-   "tr": "Aslan 28°"
+   "tr": "28 Kasım Pazar, 06:24",
+   "hazir": "Sunday, November 28, 06:24"
   },
   {
    "id": 217,
    "tur": "html",
-   "tr": "28 Kasım Pazar, 06:24"
+   "tr": "<b>Yeni Ay</b>",
+   "hazir": "<b>New Moon</b>"
   },
   {
    "id": 218,
    "tur": "html",
-   "tr": "<b>Yeni Ay</b>"
+   "tr": "Yay 5°",
+   "hazir": "Sagittarius 5°"
   },
   {
    "id": 219,
    "tur": "html",
-   "tr": "Yay 5°"
+   "tr": "Aralık 2027",
+   "hazir": "December 2027"
   },
   {
    "id": 220,
    "tur": "html",
-   "tr": "Aralık 2027"
+   "tr": "6 Aralık Pazartesi, 08:22",
+   "hazir": "Monday, December 6, 08:22"
   },
   {
    "id": 221,
    "tur": "html",
-   "tr": "6 Aralık Pazartesi, 08:22"
+   "tr": "İlk Dördün",
+   "hazir": "First Quarter"
   },
   {
    "id": 222,
    "tur": "html",
-   "tr": "İlk Dördün"
+   "tr": "Balık 13°",
+   "hazir": "Pisces 13°"
   },
   {
    "id": 223,
    "tur": "html",
-   "tr": "Balık 13°"
+   "tr": "13 Aralık Pazartesi, 19:09",
+   "hazir": "Monday, December 13, 19:09"
   },
   {
    "id": 224,
    "tur": "html",
-   "tr": "13 Aralık Pazartesi, 19:09"
+   "tr": "<b>Dolunay</b>",
+   "hazir": "<b>Full Moon</b>"
   },
   {
    "id": 225,
    "tur": "html",
-   "tr": "<b>Dolunay</b>"
+   "tr": "İkizler 21°",
+   "hazir": "Gemini 21°"
   },
   {
    "id": 226,
    "tur": "html",
-   "tr": "İkizler 21°"
+   "tr": "20 Aralık Pazartesi, 12:11",
+   "hazir": "Monday, December 20, 12:11"
   },
   {
    "id": 227,
    "tur": "html",
-   "tr": "20 Aralık Pazartesi, 12:11"
+   "tr": "Son Dördün",
+   "hazir": "Last Quarter"
   },
   {
    "id": 228,
    "tur": "html",
-   "tr": "Son Dördün"
+   "tr": "Başak 28°",
+   "hazir": "Virgo 28°"
   },
   {
    "id": 229,
    "tur": "html",
-   "tr": "Başak 28°"
+   "tr": "27 Aralık Pazartesi, 23:12",
+   "hazir": "Monday, December 27, 23:12"
   },
   {
    "id": 230,
    "tur": "html",
-   "tr": "27 Aralık Pazartesi, 23:12"
+   "tr": "<b>Yeni Ay</b>",
+   "hazir": "<b>New Moon</b>"
   },
   {
    "id": 231,
    "tur": "html",
-   "tr": "<b>Yeni Ay</b>"
+   "tr": "Oğlak 5°",
+   "hazir": "Capricorn 5°"
   },
   {
    "id": 232,
    "tur": "html",
-   "tr": "Oğlak 5°"
+   "tr": "2026–2027 tutulmaları",
+   "hazir": "Eclipses in 2026–2027"
   },
   {
    "id": 233,
    "tur": "html",
-   "tr": "2026–2027 tutulmaları"
+   "tr": "<b>6 Şubat 2027</b>, 18:59 (tutulma maksimumu): Halkalı Güneş tutulması",
+   "hazir": "<b>February 6, 2027</b>, 18:59 (greatest eclipse): Annular solar eclipse"
   },
   {
    "id": 234,
    "tur": "html",
-   "tr": "<b>6 Şubat 2027</b>, 18:59 (tutulma maksimumu): Halkalı Güneş tutulması"
+   "tr": "<b>21 Şubat 2027</b>, 02:12 (tutulma maksimumu): Yarı gölge Ay tutulması",
+   "hazir": "<b>February 21, 2027</b>, 02:12 (greatest eclipse): Penumbral lunar eclipse"
   },
   {
    "id": 235,
    "tur": "html",
-   "tr": "<b>21 Şubat 2027</b>, 02:12 (tutulma maksimumu): Yarı gölge Ay tutulması"
+   "tr": "<b>18 Temmuz 2027</b>, 19:02 (tutulma maksimumu): Yarı gölge Ay tutulması",
+   "hazir": "<b>July 18, 2027</b>, 19:02 (greatest eclipse): Penumbral lunar eclipse"
   },
   {
    "id": 236,
    "tur": "html",
-   "tr": "<b>18 Temmuz 2027</b>, 19:02 (tutulma maksimumu): Yarı gölge Ay tutulması"
+   "tr": "<b>2 Ağustos 2027</b>, 13:06 (tutulma maksimumu): Tam Güneş tutulması",
+   "hazir": "<b>August 2, 2027</b>, 13:06 (greatest eclipse): Total solar eclipse"
   },
   {
    "id": 237,
    "tur": "html",
-   "tr": "<b>2 Ağustos 2027</b>, 13:06 (tutulma maksimumu): Tam Güneş tutulması"
+   "tr": "<b>17 Ağustos 2027</b>, 10:13 (tutulma maksimumu): Yarı gölge Ay tutulması",
+   "hazir": "<b>August 17, 2027</b>, 10:13 (greatest eclipse): Penumbral lunar eclipse"
   },
   {
    "id": 238,
    "tur": "html",
-   "tr": "<b>17 Ağustos 2027</b>, 10:13 (tutulma maksimumu): Yarı gölge Ay tutulması"
+   "tr": "Tutulmaların her biri Türkiye'den görünmeyebilir; saat, tutulmanın dünya genelindeki en büyük anıdır.",
+   "hazir": "Not every eclipse is visible from Turkey; the time given is the moment of greatest eclipse worldwide."
   },
   {
    "id": 239,
    "tur": "html",
-   "tr": "Tutulmaların her biri Türkiye'den görünmeyebilir; saat, tutulmanın dünya genelindeki en büyük anıdır."
+   "tr": "Ay Evreleri Ne Anlama Gelir?",
+   "hazir": "What Do the Moon Phases Mean?"
   },
   {
    "id": 240,
    "tur": "html",
-   "tr": "Ay Evreleri Ne Anlama Gelir?"
+   "tr": "Ay yaklaşık 29,5 günde bir tam döngüyü tamamlar. Astronomide döngü dört ana noktaya ayrılır; astroloji ve ritüel geleneği de bu noktaları niyet takvimi olarak kullanır.",
+   "hazir": "The Moon completes a full cycle about every 29.5 days. Astronomy divides the cycle into four main points, and astrology and ritual traditions use those points as a calendar for intentions."
   },
   {
    "id": 241,
    "tur": "html",
-   "tr": "Ay yaklaşık 29,5 günde bir tam döngüyü tamamlar. Astronomide döngü dört ana noktaya ayrılır; astroloji ve ritüel geleneği de bu noktaları niyet takvimi olarak kullanır."
+   "tr": "<b>Yeni Ay:</b> Ay ile Güneş aynı burçtadır ve Ay görünmez. Geleneksel olarak niyet koyma ve yeni başlangıç zamanıdır.",
+   "hazir": "<b>New Moon:</b> The Moon and the Sun are in the same sign and the Moon can't be seen. Traditionally, it's the time to set intentions and make a fresh start."
   },
   {
    "id": 242,
    "tur": "html",
-   "tr": "<b>Yeni Ay:</b> Ay ile Güneş aynı burçtadır ve Ay görünmez. Geleneksel olarak niyet koyma ve yeni başlangıç zamanıdır."
+   "tr": "<b>İlk Dördün:</b> Ay'ın yarısı aydınlıktır, ışık büyür. Harekete geçme ve engelleri aşma evresi sayılır.",
+   "hazir": "<b>First Quarter:</b> Half the Moon is lit and the light is growing. It's seen as the phase for taking action and getting past obstacles."
   },
   {
    "id": 243,
    "tur": "html",
-   "tr": "<b>İlk Dördün:</b> Ay'ın yarısı aydınlıktır, ışık büyür. Harekete geçme ve engelleri aşma evresi sayılır."
+   "tr": "<b>Dolunay:</b> Ay, Güneş'in tam karşısındaki burçtadır ve tamamen aydınlıktır. Duyguların yükseldiği, sonuçların görünür olduğu, şükran ve bırakma evresidir.",
+   "hazir": "<b>Full Moon:</b> The Moon sits in the sign opposite the Sun and is fully lit. Emotions run high, results come into view, and it's a phase for gratitude and letting go."
   },
   {
    "id": 244,
    "tur": "html",
-   "tr": "<b>Dolunay:</b> Ay, Güneş'in tam karşısındaki burçtadır ve tamamen aydınlıktır. Duyguların yükseldiği, sonuçların görünür olduğu, şükran ve bırakma evresidir."
+   "tr": "<b>Son Dördün:</b> Işık azalır. Gözden geçirme, sadeleşme ve dinlenme zamanıdır.",
+   "hazir": "<b>Last Quarter:</b> The light is fading. It's a time to review, simplify and rest."
   },
   {
    "id": 245,
    "tur": "html",
-   "tr": "<b>Son Dördün:</b> Işık azalır. Gözden geçirme, sadeleşme ve dinlenme zamanıdır."
+   "tr": "Dolunay ve Yeni Ay'ın hangi burçta olduğu, o döngünün hangi yaşam alanını öne çıkardığını anlatır. Ayrıntılar için <a href=\"/dolunay-yeni-ay-ay-dongusu.html\">Dolunay ve Yeni Ay rehberine</a>, ritüel önerileri için <a href=\"/dolunay-rituelleri.html\">dolunay ritüelleri</a> yazısına bakabilirsin. Gezegenlerin bugünkü konumları ve retrolar <a href=\"/bugun-gokyuzu.html\">Bugün Gökyüzü</a> sayfasında her gün güncellenir.",
+   "hazir": "The sign a full moon or new moon falls in tells you which area of life that cycle brings to the fore. For the details, see our <a href=\"/dolunay-yeni-ay-ay-dongusu.html\">guide to the full moon and new moon</a>, and for ritual ideas, our article on <a href=\"/dolunay-rituelleri.html\">full moon rituals</a>. Today's planetary positions and retrogrades are updated daily on the <a href=\"/bugun-gokyuzu.html\">Today's Sky</a> page."
   },
   {
    "id": 246,
    "tur": "html",
-   "tr": "Dolunay ve Yeni Ay'ın hangi burçta olduğu, o döngünün hangi yaşam alanını öne çıkardığını anlatır. Ayrıntılar için <a href=\"/dolunay-yeni-ay-ay-dongusu.html\">Dolunay ve Yeni Ay rehberine</a>, ritüel önerileri için <a href=\"/dolunay-rituelleri.html\">dolunay ritüelleri</a> yazısına bakabilirsin. Gezegenlerin bugünkü konumları ve retrolar <a href=\"/bugun-gokyuzu.html\">Bugün Gökyüzü</a> sayfasında her gün güncellenir."
+   "tr": "Sık Sorulan Sorular",
+   "hazir": "Frequently Asked Questions"
   },
   {
    "id": 247,
    "tur": "html",
-   "tr": "Sık Sorulan Sorular"
+   "tr": "Bir sonraki dolunay ne zaman?",
+   "hazir": "When is the next full moon?"
   },
   {
    "id": 248,
    "tur": "html",
-   "tr": "Bir sonraki dolunay ne zaman?"
+   "tr": "Yukarıdaki araç bugünün evresini ve sıradaki önemli evreleri anlık gösterir; tablo ise 2027 sonuna kadarki tüm dolunayları Türkiye saatiyle listeler.",
+   "hazir": "The tool above shows today's phase and the upcoming key phases in real time, and the table lists every full moon through the end of 2027 in Turkey time."
   },
   {
    "id": 249,
    "tur": "html",
-   "tr": "Yukarıdaki araç bugünün evresini ve sıradaki önemli evreleri anlık gösterir; tablo ise 2027 sonuna kadarki tüm dolunayları Türkiye saatiyle listeler."
+   "tr": "Ay takvimindeki saatler neden sitelere göre birkaç dakika farklı?",
+   "hazir": "Why are moon calendar times a few minutes different from other sources?"
   },
   {
    "id": 250,
    "tur": "html",
-   "tr": "Ay takvimindeki saatler neden sitelere göre birkaç dakika farklı?"
+   "tr": "Evre anı, Ay ile Güneş arasındaki açının tam 0°, 90°, 180° veya 270° olduğu andır. Farklı kaynaklar farklı hesap modelleri ve yuvarlama kullandığı için birkaç dakikalık farklar normaldir. Türkiye 2016'dan beri yıl boyu UTC+3 kullandığından yaz saati düzeltmesi gerekmez.",
+   "hazir": "A phase happens at the exact moment the angle between the Moon and the Sun reaches 0°, 90°, 180° or 270°. Different sources use different calculation models and rounding, so a difference of a few minutes is normal. Turkey has used UTC+3 all year round since 2016, so no daylight saving adjustment is needed."
   },
   {
    "id": 251,
    "tur": "html",
-   "tr": "Evre anı, Ay ile Güneş arasındaki açının tam 0°, 90°, 180° veya 270° olduğu andır. Farklı kaynaklar farklı hesap modelleri ve yuvarlama kullandığı için birkaç dakikalık farklar normaldir. Türkiye 2016'dan beri yıl boyu UTC+3 kullandığından yaz saati düzeltmesi gerekmez."
+   "tr": "Doğum haritamdaki Ay ile ay takvimi aynı şey mi?",
+   "hazir": "Is the Moon in my birth chart the same as the moon calendar?"
   },
   {
    "id": 252,
    "tur": "html",
-   "tr": "Doğum haritamdaki Ay ile ay takvimi aynı şey mi?"
+   "tr": "Hayır. Ay takvimi gökyüzündeki güncel evreyi, doğum haritandaki Ay ise doğduğun andaki konumunu gösterir. Kendi Ay burcunu <a href=\"/ay-burcu-nedir.html\">Ay burcu nedir?</a> sayfasında öğrenebilirsin.",
+   "hazir": "No. The moon calendar shows the current phase in the sky, while the Moon in your birth chart shows where it was at the moment you were born. You can find your own Moon sign on our <a href=\"/ay-burcu-nedir.html\">What is a Moon sign?</a> page."
   },
   {
    "id": 253,
    "tur": "html",
-   "tr": "Hayır. Ay takvimi gökyüzündeki güncel evreyi, doğum haritandaki Ay ise doğduğun andaki konumunu gösterir. Kendi Ay burcunu <a href=\"/ay-burcu-nedir.html\">Ay burcu nedir?</a> sayfasında öğrenebilirsin."
+   "tr": "Doğum haritanda Ay nerede? Raporunu al →",
+   "hazir": "Where is the Moon in your birth chart? Get your report →"
   },
   {
    "id": 254,
-   "tur": "html",
-   "tr": "Doğum haritanda Ay nerede? Raporunu al →"
-  },
-  {
-   "id": 255,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 256,
+   "id": 255,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
+   "id": 256,
+   "tur": "html",
+   "tr": "Bu ayın duygusal haritasını gör",
+   "hazir": "See this month's emotional map"
+  },
+  {
    "id": 257,
    "tur": "html",
-   "tr": "Bu ayın duygusal haritasını gör"
+   "tr": "<b>Lunar Return (Aylık Duygusal Harita)</b><span>Ay&#x27;ın her ay doğum derecene döndüğü an: bu ayın duygusal döngüsü.</span><em>12+ sayfa PDF · ₺120</em>",
+   "hazir": "<b>Lunar Return Report</b><span>The moment the Moon returns to your birth degree each month: your emotional cycle for the month ahead.</span><em>12+ page PDF · {{PRICE:lunar_return}}</em>"
   },
   {
    "id": 258,
    "tur": "html",
-   "tr": "<b>Lunar Return (Aylık Duygusal Harita)</b><span>Ay&#x27;ın her ay doğum derecene döndüğü an: bu ayın duygusal döngüsü.</span><em>12+ sayfa PDF · ₺120</em>"
+   "tr": "<b>Transit Raporu (12 Aylık Öngörü)</b><span>Önümüzdeki 12 ayı ev geçişleri ve açılarla tarih tarih anlatan öngörü raporu.</span><em>11+ sayfa PDF · ₺250</em>",
+   "hazir": "<b>Transit Report (12-Month Forecast)</b><span>A forecast report that walks you through the next 12 months date by date, with house transits and aspects.</span><em>11+ page PDF · {{PRICE:transit}}</em>"
   },
   {
    "id": 259,
-   "tur": "html",
-   "tr": "<b>Transit Raporu (12 Aylık Öngörü)</b><span>Önümüzdeki 12 ayı ev geçişleri ve açılarla tarih tarih anlatan öngörü raporu.</span><em>11+ sayfa PDF · ₺250</em>"
-  },
-  {
-   "id": 260,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 261,
+   "id": 260,
    "tur": "html",
-   "tr": "\n      Ay takvimi ve ritüeller <strong>sembolik bir gelenektir</strong>; kesin bir kehanet değil, niyetlerine eşlik eden\n      bir ritim aracıdır. Ay evresi hesabı astronomik verilere dayanır. Kararlar her zaman senindir. 🌙\n    "
+   "tr": "\n      Ay takvimi ve ritüeller <strong>sembolik bir gelenektir</strong>; kesin bir kehanet değil, niyetlerine eşlik eden\n      bir ritim aracıdır. Ay evresi hesabı astronomik verilere dayanır. Kararlar her zaman senindir. 🌙\n    ",
+   "hazir": "\n      The moon calendar and rituals are <strong>a symbolic tradition</strong>: not a fixed prediction, but a rhythm that keeps\n      pace with your intentions. Moon phase calculations are based on astronomical data. Your decisions are always your own. 🌙\n    "
   },
   {
-   "id": 262,
+   "id": 261,
    "tur": "js",
    "tr": "\"Ocak\"",
    "baglam": "const AYLAR = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kas"
   },
   {
-   "id": 263,
+   "id": 262,
    "tur": "js",
    "tr": "\"Şubat\"",
    "baglam": "const AYLAR = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Ara"
   },
   {
-   "id": 264,
+   "id": 263,
    "tur": "js",
    "tr": "\"Mart\"",
    "baglam": "const AYLAR = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
   },
   {
-   "id": 265,
+   "id": 264,
    "tur": "js",
    "tr": "\"Nisan\"",
    "baglam": "const AYLAR = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
   },
   {
-   "id": 266,
+   "id": 265,
    "tur": "js",
    "tr": "\"Mayıs\"",
    "baglam": "const AYLAR = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
   },
   {
-   "id": 267,
+   "id": 266,
    "tur": "js",
    "tr": "\"Haziran\"",
    "baglam": "const AYLAR = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
   },
   {
-   "id": 268,
+   "id": 267,
    "tur": "js",
    "tr": "\"Temmuz\"",
    "baglam": "const AYLAR = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
   },
   {
-   "id": 269,
+   "id": 268,
    "tur": "js",
    "tr": "\"Ağustos\"",
    "baglam": "const AYLAR = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
   },
   {
-   "id": 270,
+   "id": 269,
    "tur": "js",
    "tr": "\"Eylül\"",
    "baglam": "const AYLAR = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
   },
   {
-   "id": 271,
+   "id": 270,
    "tur": "js",
    "tr": "\"Ekim\"",
    "baglam": "const AYLAR = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
   },
   {
-   "id": 272,
+   "id": 271,
    "tur": "js",
    "tr": "\"Kasım\"",
    "baglam": "const AYLAR = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
   },
   {
-   "id": 273,
+   "id": 272,
    "tur": "js",
    "tr": "\"Aralık\"",
    "baglam": "const AYLAR = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
+  },
+  {
+   "id": 273,
+   "tur": "js",
+   "tr": "\"Yeni Ay\"",
+   "baglam": "  { ad:\"Yeni Ay\", emoji:\"🌑\", kisa:\"Yeni Ay\", tema:\"Niyet Ekme Zamanı\","
   },
   {
    "id": 274,
@@ -1418,44 +1662,44 @@
   {
    "id": 275,
    "tur": "js",
-   "tr": "\"Yeni Ay\"",
+   "tr": "\"Niyet Ekme Zamanı\"",
    "baglam": "  { ad:\"Yeni Ay\", emoji:\"🌑\", kisa:\"Yeni Ay\", tema:\"Niyet Ekme Zamanı\","
   },
   {
    "id": 276,
    "tur": "js",
-   "tr": "\"Niyet Ekme Zamanı\"",
-   "baglam": "  { ad:\"Yeni Ay\", emoji:\"🌑\", kisa:\"Yeni Ay\", tema:\"Niyet Ekme Zamanı\","
-  },
-  {
-   "id": 277,
-   "tur": "js",
    "tr": "\"Yeni bir döngü başlıyor. Gökyüzü karanlık, ama bu boşluk bir tohumun toprağı gibidir; ne yeşertmek istediğini şimdi belirle.\"",
    "baglam": "    mesaj:\"Yeni bir döngü başlıyor. Gökyüzü karanlık, ama bu boşluk bir tohumun toprağı gibidir; ne yeşertmek istediğini şimdi belirle.\","
   },
   {
-   "id": 278,
+   "id": 277,
    "tur": "js",
    "tr": "\"Sessiz bir an ayır ve önümüzdeki döngüde büyütmek istediğin niyetleri yaz. Küçük, somut bir başlangıç seç.\"",
    "baglam": "    ritual:\"Sessiz bir an ayır ve önümüzdeki döngüde büyütmek istediğin niyetleri yaz. Küçük, somut bir başlangıç seç.\","
   },
   {
-   "id": 279,
+   "id": 278,
    "tur": "js",
    "tr": "\"Başlangıç\"",
    "baglam": "    enerji:[\"Başlangıç\",\"Tazelik\",\"Tohum\"] },"
   },
   {
-   "id": 280,
+   "id": 279,
    "tur": "js",
    "tr": "\"Tazelik\"",
    "baglam": "    enerji:[\"Başlangıç\",\"Tazelik\",\"Tohum\"] },"
   },
   {
-   "id": 281,
+   "id": 280,
    "tur": "js",
    "tr": "\"Tohum\"",
    "baglam": "    enerji:[\"Başlangıç\",\"Tazelik\",\"Tohum\"] },"
+  },
+  {
+   "id": 281,
+   "tur": "js",
+   "tr": "\"Büyüyen Hilal\"",
+   "baglam": "  { ad:\"Büyüyen Hilal\", emoji:\"🌒\", kisa:\"Büyüyen Hilal\", tema:\"İlk Adımlar\","
   },
   {
    "id": 282,
@@ -1466,44 +1710,44 @@
   {
    "id": 283,
    "tur": "js",
-   "tr": "\"Büyüyen Hilal\"",
+   "tr": "\"İlk Adımlar\"",
    "baglam": "  { ad:\"Büyüyen Hilal\", emoji:\"🌒\", kisa:\"Büyüyen Hilal\", tema:\"İlk Adımlar\","
   },
   {
    "id": 284,
    "tur": "js",
-   "tr": "\"İlk Adımlar\"",
-   "baglam": "  { ad:\"Büyüyen Hilal\", emoji:\"🌒\", kisa:\"Büyüyen Hilal\", tema:\"İlk Adımlar\","
-  },
-  {
-   "id": 285,
-   "tur": "js",
    "tr": "\"Niyetin filizleniyor. Şimdi küçük ama kararlı adımlar atma; ekilen tohuma ışık verme zamanı.\"",
    "baglam": "    mesaj:\"Niyetin filizleniyor. Şimdi küçük ama kararlı adımlar atma; ekilen tohuma ışık verme zamanı.\","
   },
   {
-   "id": 286,
+   "id": 285,
    "tur": "js",
    "tr": "\"Niyetine yönelik ilk somut adımı bugün at. Ne kadar küçük olursa olsun, harekete geçmek önemlidir.\"",
    "baglam": "    ritual:\"Niyetine yönelik ilk somut adımı bugün at. Ne kadar küçük olursa olsun, harekete geçmek önemlidir.\","
   },
   {
-   "id": 287,
+   "id": 286,
    "tur": "js",
    "tr": "\"Cesaret\"",
    "baglam": "    enerji:[\"Cesaret\",\"İnisiyatif\",\"Umut\"] },"
   },
   {
-   "id": 288,
+   "id": 287,
    "tur": "js",
    "tr": "\"İnisiyatif\"",
    "baglam": "    enerji:[\"Cesaret\",\"İnisiyatif\",\"Umut\"] },"
   },
   {
-   "id": 289,
+   "id": 288,
    "tur": "js",
    "tr": "\"Umut\"",
    "baglam": "    enerji:[\"Cesaret\",\"İnisiyatif\",\"Umut\"] },"
+  },
+  {
+   "id": 289,
+   "tur": "js",
+   "tr": "\"İlk Dördün\"",
+   "baglam": "  { ad:\"İlk Dördün\", emoji:\"🌓\", kisa:\"İlk Dördün\", tema:\"Karar ve Eylem\","
   },
   {
    "id": 290,
@@ -1514,92 +1758,92 @@
   {
    "id": 291,
    "tur": "js",
-   "tr": "\"İlk Dördün\"",
+   "tr": "\"Karar ve Eylem\"",
    "baglam": "  { ad:\"İlk Dördün\", emoji:\"🌓\", kisa:\"İlk Dördün\", tema:\"Karar ve Eylem\","
   },
   {
    "id": 292,
    "tur": "js",
-   "tr": "\"Karar ve Eylem\"",
-   "baglam": "  { ad:\"İlk Dördün\", emoji:\"🌓\", kisa:\"İlk Dördün\", tema:\"Karar ve Eylem\","
-  },
-  {
-   "id": 293,
-   "tur": "js",
    "tr": "\"Yolda ilk engeller belirir. Bu bir sınav değil, bir davet: kararlılıkla harekete geç ve yönünü netleştir.\"",
    "baglam": "    mesaj:\"Yolda ilk engeller belirir. Bu bir sınav değil, bir davet: kararlılıkla harekete geç ve yönünü netleştir.\","
   },
   {
-   "id": 294,
+   "id": 293,
    "tur": "js",
    "tr": "\"Yolundaki bir engeli belirle ve ona dair tek bir net karar ver. Ertelemek yerine bugün bir hamle yap.\"",
    "baglam": "    ritual:\"Yolundaki bir engeli belirle ve ona dair tek bir net karar ver. Ertelemek yerine bugün bir hamle yap.\","
   },
   {
-   "id": 295,
+   "id": 294,
    "tur": "js",
    "tr": "\"İrade\"",
    "baglam": "    enerji:[\"İrade\",\"Kararlılık\",\"Direnç\"] },"
   },
   {
-   "id": 296,
+   "id": 295,
    "tur": "js",
    "tr": "\"Kararlılık\"",
    "baglam": "    enerji:[\"İrade\",\"Kararlılık\",\"Direnç\"] },"
   },
   {
-   "id": 297,
+   "id": 296,
    "tur": "js",
    "tr": "\"Direnç\"",
    "baglam": "    enerji:[\"İrade\",\"Kararlılık\",\"Direnç\"] },"
   },
   {
-   "id": 298,
+   "id": 297,
    "tur": "js",
    "tr": "\"Büyüyen Şişkin Ay\"",
    "baglam": "  { ad:\"Büyüyen Şişkin Ay\", emoji:\"🌔\", kisa:\"Şişkin Ay\", tema:\"İnce Ayar ve Sabır\","
   },
   {
-   "id": 299,
+   "id": 298,
    "tur": "js",
    "tr": "\"Şişkin Ay\"",
    "baglam": "  { ad:\"Büyüyen Şişkin Ay\", emoji:\"🌔\", kisa:\"Şişkin Ay\", tema:\"İnce Ayar ve Sabır\","
   },
   {
-   "id": 300,
+   "id": 299,
    "tur": "js",
    "tr": "\"İnce Ayar ve Sabır\"",
    "baglam": "  { ad:\"Büyüyen Şişkin Ay\", emoji:\"🌔\", kisa:\"Şişkin Ay\", tema:\"İnce Ayar ve Sabır\","
   },
   {
-   "id": 301,
+   "id": 300,
    "tur": "js",
    "tr": "\"Neredeyse tamamlandı. Şimdi sabırla düzeltme, geliştirme ve emeğine güvenme zamanı.\"",
    "baglam": "    mesaj:\"Neredeyse tamamlandı. Şimdi sabırla düzeltme, geliştirme ve emeğine güvenme zamanı.\","
   },
   {
-   "id": 302,
+   "id": 301,
    "tur": "js",
    "tr": "\"Üzerinde çalıştığın şeyi gözden geçir; küçük iyileştirmeler yap. Mükemmeli değil, ilerlemeyi hedefle.\"",
    "baglam": "    ritual:\"Üzerinde çalıştığın şeyi gözden geçir; küçük iyileştirmeler yap. Mükemmeli değil, ilerlemeyi hedefle.\","
   },
   {
-   "id": 303,
+   "id": 302,
    "tur": "js",
    "tr": "\"Sabır\"",
    "baglam": "    enerji:[\"Sabır\",\"Özen\",\"Güven\"] },"
   },
   {
-   "id": 304,
+   "id": 303,
    "tur": "js",
    "tr": "\"Özen\"",
    "baglam": "    enerji:[\"Sabır\",\"Özen\",\"Güven\"] },"
   },
   {
-   "id": 305,
+   "id": 304,
    "tur": "js",
    "tr": "\"Güven\"",
    "baglam": "    enerji:[\"Sabır\",\"Özen\",\"Güven\"] },"
+  },
+  {
+   "id": 305,
+   "tur": "js",
+   "tr": "\"Dolunay\"",
+   "baglam": "  { ad:\"Dolunay\", emoji:\"🌕\", kisa:\"Dolunay\", tema:\"Doruk, Kutlama ve Bırakma\","
   },
   {
    "id": 306,
@@ -1610,92 +1854,92 @@
   {
    "id": 307,
    "tur": "js",
-   "tr": "\"Dolunay\"",
+   "tr": "\"Doruk, Kutlama ve Bırakma\"",
    "baglam": "  { ad:\"Dolunay\", emoji:\"🌕\", kisa:\"Dolunay\", tema:\"Doruk, Kutlama ve Bırakma\","
   },
   {
    "id": 308,
    "tur": "js",
-   "tr": "\"Doruk, Kutlama ve Bırakma\"",
-   "baglam": "  { ad:\"Dolunay\", emoji:\"🌕\", kisa:\"Dolunay\", tema:\"Doruk, Kutlama ve Bırakma\","
-  },
-  {
-   "id": 309,
-   "tur": "js",
    "tr": "\"Enerji zirvede; duygular yoğun ve berrak. Başardıklarını kutla, şükret ve artık taşımadığını nazikçe bırak.\"",
    "baglam": "    mesaj:\"Enerji zirvede; duygular yoğun ve berrak. Başardıklarını kutla, şükret ve artık taşımadığını nazikçe bırak.\","
   },
   {
-   "id": 310,
+   "id": 309,
    "tur": "js",
    "tr": "\"Bir başarını kutla. Sonra bırakmak istediğin bir düşünceyi ya da yükü sembolik olarak (yazıp, nefesle) serbest bırak.\"",
    "baglam": "    ritual:\"Bir başarını kutla. Sonra bırakmak istediğin bir düşünceyi ya da yükü sembolik olarak (yazıp, nefesle) serbest bırak.\","
   },
   {
-   "id": 311,
+   "id": 310,
    "tur": "js",
    "tr": "\"Doruk\"",
    "baglam": "    enerji:[\"Doruk\",\"Farkındalık\",\"Şükran\"] },"
   },
   {
-   "id": 312,
+   "id": 311,
    "tur": "js",
    "tr": "\"Farkındalık\"",
    "baglam": "    enerji:[\"Doruk\",\"Farkındalık\",\"Şükran\"] },"
   },
   {
-   "id": 313,
+   "id": 312,
    "tur": "js",
    "tr": "\"Şükran\"",
    "baglam": "    enerji:[\"Doruk\",\"Farkındalık\",\"Şükran\"] },"
   },
   {
-   "id": 314,
+   "id": 313,
    "tur": "js",
    "tr": "\"Küçülen Şişkin Ay\"",
    "baglam": "  { ad:\"Küçülen Şişkin Ay\", emoji:\"🌖\", kisa:\"Küçülen Ay\", tema:\"Paylaşma ve Minnet\","
   },
   {
-   "id": 315,
+   "id": 314,
    "tur": "js",
    "tr": "\"Küçülen Ay\"",
    "baglam": "  { ad:\"Küçülen Şişkin Ay\", emoji:\"🌖\", kisa:\"Küçülen Ay\", tema:\"Paylaşma ve Minnet\","
   },
   {
-   "id": 316,
+   "id": 315,
    "tur": "js",
    "tr": "\"Paylaşma ve Minnet\"",
    "baglam": "  { ad:\"Küçülen Şişkin Ay\", emoji:\"🌖\", kisa:\"Küçülen Ay\", tema:\"Paylaşma ve Minnet\","
   },
   {
-   "id": 317,
+   "id": 316,
    "tur": "js",
    "tr": "\"Dolunayın bolluğu şimdi paylaşılmayı bekliyor. Topladığın bilgeliği ve şükranı çevrene aktar.\"",
    "baglam": "    mesaj:\"Dolunayın bolluğu şimdi paylaşılmayı bekliyor. Topladığın bilgeliği ve şükranı çevrene aktar.\","
   },
   {
-   "id": 318,
+   "id": 317,
    "tur": "js",
    "tr": "\"Birine içten bir teşekkür et ya da öğrendiğin bir şeyi paylaş. Minnet, bereketi çoğaltır.\"",
    "baglam": "    ritual:\"Birine içten bir teşekkür et ya da öğrendiğin bir şeyi paylaş. Minnet, bereketi çoğaltır.\","
   },
   {
-   "id": 319,
+   "id": 318,
    "tur": "js",
    "tr": "\"Minnet\"",
    "baglam": "    enerji:[\"Minnet\",\"Cömertlik\",\"Paylaşım\"] },"
   },
   {
-   "id": 320,
+   "id": 319,
    "tur": "js",
    "tr": "\"Cömertlik\"",
    "baglam": "    enerji:[\"Minnet\",\"Cömertlik\",\"Paylaşım\"] },"
   },
   {
-   "id": 321,
+   "id": 320,
    "tur": "js",
    "tr": "\"Paylaşım\"",
    "baglam": "    enerji:[\"Minnet\",\"Cömertlik\",\"Paylaşım\"] },"
+  },
+  {
+   "id": 321,
+   "tur": "js",
+   "tr": "\"Son Dördün\"",
+   "baglam": "  { ad:\"Son Dördün\", emoji:\"🌗\", kisa:\"Son Dördün\", tema:\"Bırakma ve Affetme\","
   },
   {
    "id": 322,
@@ -1706,138 +1950,126 @@
   {
    "id": 323,
    "tur": "js",
-   "tr": "\"Son Dördün\"",
+   "tr": "\"Bırakma ve Affetme\"",
    "baglam": "  { ad:\"Son Dördün\", emoji:\"🌗\", kisa:\"Son Dördün\", tema:\"Bırakma ve Affetme\","
   },
   {
    "id": 324,
    "tur": "js",
-   "tr": "\"Bırakma ve Affetme\"",
-   "baglam": "  { ad:\"Son Dördün\", emoji:\"🌗\", kisa:\"Son Dördün\", tema:\"Bırakma ve Affetme\","
-  },
-  {
-   "id": 325,
-   "tur": "js",
    "tr": "\"Bir temizlik ve serbest bırakma zamanı. Artık sana hizmet etmeyeni bırakmak, yeni döngüye hafif girmeni sağlar.\"",
    "baglam": "    mesaj:\"Bir temizlik ve serbest bırakma zamanı. Artık sana hizmet etmeyeni bırakmak, yeni döngüye hafif girmeni sağlar.\","
   },
   {
-   "id": 326,
+   "id": 325,
    "tur": "js",
    "tr": "\"İşe yaramayan bir alışkanlığı ya da bir kırgınlığı bırakmayı bilinçli olarak seç. Affetmek, önce sana alan açar.\"",
    "baglam": "    ritual:\"İşe yaramayan bir alışkanlığı ya da bir kırgınlığı bırakmayı bilinçli olarak seç. Affetmek, önce sana alan açar.\","
   },
   {
-   "id": 327,
+   "id": 326,
    "tur": "js",
    "tr": "\"Affetme\"",
    "baglam": "    enerji:[\"Affetme\",\"Arınma\",\"Bırakma\"] },"
   },
   {
-   "id": 328,
+   "id": 327,
    "tur": "js",
    "tr": "\"Arınma\"",
    "baglam": "    enerji:[\"Affetme\",\"Arınma\",\"Bırakma\"] },"
   },
   {
-   "id": 329,
+   "id": 328,
    "tur": "js",
    "tr": "\"Bırakma\"",
    "baglam": "    enerji:[\"Affetme\",\"Arınma\",\"Bırakma\"] },"
   },
   {
-   "id": 330,
+   "id": 329,
    "tur": "js",
    "tr": "\"Küçülen Hilal\"",
    "baglam": "  { ad:\"Küçülen Hilal\", emoji:\"🌘\", kisa:\"Balzamik\", tema:\"Dinlenme ve İçe Dönüş\","
   },
   {
-   "id": 331,
+   "id": 330,
    "tur": "js",
    "tr": "\"Balzamik\"",
    "baglam": "  { ad:\"Küçülen Hilal\", emoji:\"🌘\", kisa:\"Balzamik\", tema:\"Dinlenme ve İçe Dönüş\","
   },
   {
-   "id": 332,
+   "id": 331,
    "tur": "js",
    "tr": "\"Dinlenme ve İçe Dönüş\"",
    "baglam": "  { ad:\"Küçülen Hilal\", emoji:\"🌘\", kisa:\"Balzamik\", tema:\"Dinlenme ve İçe Dönüş\","
   },
   {
-   "id": 333,
+   "id": 332,
    "tur": "js",
    "tr": "\"Döngü kapanıyor. Şimdi yavaşlama, içe dönme ve yenilenmeye hazırlanma zamanı; her son yeni bir başlangıcın eşiğidir.\"",
    "baglam": "    mesaj:\"Döngü kapanıyor. Şimdi yavaşlama, içe dönme ve yenilenmeye hazırlanma zamanı; her son yeni bir başlangıcın eşiğidir.\","
   },
   {
-   "id": 334,
+   "id": 333,
    "tur": "js",
    "tr": "\"Kendine dinlenme izni ver. Bir sonraki yeni ay için içini sakinleştir; yorgun düşünceleri bırak.\"",
    "baglam": "    ritual:\"Kendine dinlenme izni ver. Bir sonraki yeni ay için içini sakinleştir; yorgun düşünceleri bırak.\","
   },
   {
-   "id": 335,
+   "id": 334,
    "tur": "js",
    "tr": "\"Teslimiyet\"",
    "baglam": "    enerji:[\"Teslimiyet\",\"Dinlenme\",\"Yenilenme\"] },"
   },
   {
-   "id": 336,
+   "id": 335,
    "tur": "js",
    "tr": "\"Dinlenme\"",
    "baglam": "    enerji:[\"Teslimiyet\",\"Dinlenme\",\"Yenilenme\"] },"
   },
   {
-   "id": 337,
+   "id": 336,
    "tur": "js",
    "tr": "\"Yenilenme\"",
    "baglam": "    enerji:[\"Teslimiyet\",\"Dinlenme\",\"Yenilenme\"] },"
   },
   {
-   "id": 338,
+   "id": 337,
    "tur": "js",
    "tr": "`${trTarih(new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate())))} · Aydınlanma: <b>%${h.illum}</b>`",
    "baglam": "  $(\"#evre-meta\").innerHTML = `${trTarih(new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate())))} · Aydınlanma: <b>%${h.illum}</b>`;"
   },
   {
-   "id": 339,
-   "tur": "js",
-   "tr": "`<div class=\"e${i===h.idx?' aktif':''}\"><span class=\"em\">${x.emoji}</span>${x.kisa}</div>`",
-   "baglam": "    `<div class=\"e${i===h.idx?' aktif':''}\"><span class=\"em\">${x.emoji}</span>${x.kisa}</div>`).join(\"\");"
-  },
-  {
-   "id": 340,
+   "id": 338,
    "tur": "js",
    "tr": "`<div class=\"s\"><div class=\"em\">🌕</div><div class=\"ad\">Sıradaki Dolunay</div><div class=\"tar\">${trTarih(df)}</div></div>`",
    "baglam": "    `<div class=\"s\"><div class=\"em\">🌕</div><div class=\"ad\">Sıradaki Dolunay</div><div class=\"tar\">${trTarih(df)}</div></div>` +"
   },
   {
-   "id": 341,
+   "id": 339,
    "tur": "js",
    "tr": "`<div class=\"s\"><div class=\"em\">🌑</div><div class=\"ad\">Sıradaki Yeni Ay</div><div class=\"tar\">${trTarih(yf)}</div></div>`",
    "baglam": "    `<div class=\"s\"><div class=\"em\">🌑</div><div class=\"ad\">Sıradaki Yeni Ay</div><div class=\"tar\">${trTarih(yf)}</div></div>`;"
   },
   {
-   "id": 342,
+   "id": 340,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 343,
+   "id": 341,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 344,
+   "id": 342,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 345,
+   "id": 343,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

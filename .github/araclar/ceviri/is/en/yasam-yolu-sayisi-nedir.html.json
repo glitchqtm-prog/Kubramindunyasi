@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Yaşam Yolu Sayısı Nedir ve Nasıl Hesaplanır? | Astro Yuvam"
+   "tr": "Yaşam Yolu Sayısı Nedir ve Nasıl Hesaplanır? | Astro Yuvam",
+   "hazir": "What Is a Life Path Number and How Do You Calculate It? | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Yaşam Yolu Sayısı nedir, nasıl hesaplanır? Doğum tarihinden adım adım hesaplama, usta sayılar (11, 22, 33) ve sayının sembolik anlamı — dürüst bir numeroloji rehberi.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "What is a Life Path Number and how do you calculate it? A step-by-step method from your birth date, master numbers 11, 22 and 33, and what each number means."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Yaşam Yolu Sayısı Nedir ve Nasıl Hesaplanır?",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "What Is a Life Path Number and How Do You Calculate It?"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Yaşam Yolu Sayısı nedir, nasıl hesaplanır? Doğum tarihinden adım adım hesaplama, usta sayılar (11, 22, 33) ve sayının sembolik anlamı — dürüst bir numeroloji rehberi.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "What is a Life Path Number and how do you calculate it? A step-by-step method from your birth date, master numbers 11, 22 and 33, and what each number means."
   },
   {
    "id": 9,
@@ -60,6 +65,12 @@
    "tr": [
     "Yaşam Yolu Sayısı Nedir ve Nasıl Hesaplanır?",
     "Yaşam Yolu Sayısı nedir, nasıl hesaplanır? Doğum tarihinden adım adım hesaplama, usta sayılar (11, 22, 33) ve sayının sembolik anlamı — dürüst bir numeroloji rehberi.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "What Is a Life Path Number and How Do You Calculate It?",
+    "What is a Life Path Number and how do you calculate it? A step-by-step calculation from your birth date, the master numbers (11, 22, 33) and the symbolic meaning of each number — a straightforward numerology guide.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -74,6 +85,14 @@
     "Hesaplama sırasında 11, 22 veya 33 çıkarsa bunlar genellikle tek haneye indirilmez. Yüksek potansiyel ve daha fazla sorumluluk taşıyan özel titreşimler olarak kabul edilir.",
     "Yaşam yolu sayısı ile burç aynı şey mi?",
     "Hayır. Yaşam yolu sayısı numerolojiye, yani doğum tarihindeki rakamlara dayanır; burç ise astrolojiye, yani doğum anındaki gökyüzüne dayanır. Farklı iki sembolik dildir ve birbirini tamamlayabilir."
+   ],
+   "hazir": [
+    "How do you calculate your Life Path Number?",
+    "Reduce your birth day, month and year to single digits separately, then add those three numbers and reduce again to a single digit. Unless you get 11, 22 or 33, the result is a number from 1 to 9.",
+    "What are master numbers (11, 22, 33)?",
+    "If you get 11, 22 or 33 during the calculation, these are usually not reduced to a single digit. They’re seen as special vibrations that carry high potential and greater responsibility.",
+    "Is your Life Path Number the same as your zodiac sign?",
+    "No. Your Life Path Number comes from numerology, the digits in your birth date; your zodiac sign comes from astrology, the sky at the moment you were born. They’re two different symbolic languages, and they can complement each other."
    ]
   },
   {
@@ -90,6 +109,11 @@
     "Astro Yuvam",
     "Yıldız Günlüğü",
     "Yaşam Yolu Sayısı Nedir ve Nasıl Hesaplanır?"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Star Journal",
+    "What Is a Life Path Number and How Do You Calculate It?"
    ]
   },
   {
@@ -145,240 +169,260 @@
   {
    "id": 21,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 22,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 23,
+   "id": 22,
    "tur": "attr",
    "tr": "Sayfa yolu",
    "ad": "aria-label",
    "hazir": "Breadcrumb"
   },
   {
-   "id": 24,
+   "id": 23,
    "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#numeroloji\">Numeroloji &amp; Arkana</a><span class=\"ay\">›</span><span aria-current=\"page\">Yaşam Yolu Sayısı Nedir ve Nasıl Hesaplanır?</span>"
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#numeroloji\">Numeroloji &amp; Arkana</a><span class=\"ay\">›</span><span aria-current=\"page\">Yaşam Yolu Sayısı Nedir ve Nasıl Hesaplanır?</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Star Journal</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#numeroloji\">Numerology &amp; Arcana</a><span class=\"ay\">›</span><span aria-current=\"page\">What Is a Life Path Number and How Do You Calculate It?</span>"
   },
   {
-   "id": 25,
+   "id": 24,
    "tur": "html",
    "tr": "Yıldız Günlüğü",
    "hazir": "Star Journal"
   },
   {
+   "id": 25,
+   "tur": "html",
+   "tr": "Yaşam Yolu Sayısı Nedir ve Nasıl Hesaplanır?",
+   "hazir": "What Is a Life Path Number and How Do You Calculate It?"
+  },
+  {
    "id": 26,
    "tur": "html",
-   "tr": "Yaşam Yolu Sayısı Nedir ve Nasıl Hesaplanır?"
+   "tr": "5 Ağustos 2026 · 5 dk okuma",
+   "hazir": "August 5, 2026 · 5 min read"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "5 Ağustos 2026 · 5 dk okuma"
+   "tr": "<span>Numeroloji</span><span>Sayılar</span>",
+   "hazir": "<span>Numerology</span><span>Numbers</span>"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "<span>Numeroloji</span><span>Sayılar</span>"
+   "tr": "Numerolojinin en temel sayısı olan Yaşam Yolu Sayısı, doğum tarihinden hesaplanır ve karakterinin ana temasını anlatır. Hesaplama adımlarıyla açıklıyoruz.",
+   "hazir": "The Life Path Number, the most fundamental number in numerology, is calculated from your birth date and describes the main theme of your character. We explain it step by step, with the calculation."
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Numerolojinin en temel sayısı olan Yaşam Yolu Sayısı, doğum tarihinden hesaplanır ve karakterinin ana temasını anlatır. Hesaplama adımlarıyla açıklıyoruz."
+   "tr": "Numerolojiye ilk adım atanların öğrendiği ilk şey genellikle Yaşam Yolu Sayısı'dır. Doğum tarihinden çıkarılan bu tek sayı, karakterinin ve yolculuğunun ana temasını sembolize eder. Nasıl hesaplandığını ve ne anlattığını birlikte görelim.",
+   "hazir": "The first thing most people learn when they take their first step into numerology is the Life Path Number. This single number, drawn from your birth date, symbolizes the main theme of your character and your path through life. Let’s look at how it’s calculated and what it says."
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Numerolojiye ilk adım atanların öğrendiği ilk şey genellikle Yaşam Yolu Sayısı'dır. Doğum tarihinden çıkarılan bu tek sayı, karakterinin ve yolculuğunun ana temasını sembolize eder. Nasıl hesaplandığını ve ne anlattığını birlikte görelim."
+   "tr": "Yaşam Yolu Sayısı Nedir?",
+   "hazir": "What Is a Life Path Number?"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Yaşam Yolu Sayısı Nedir?"
+   "tr": "Yaşam Yolu Sayısı, doğum tarihindeki tüm rakamların belirli bir yöntemle toplanıp tek haneye indirgenmesiyle bulunan sayıdır (1'den 9'a kadar; artı usta sayılar). Numerolojide, kişinin bu hayattaki temel eğilimlerini ve öğrenmeye geldiği ana temayı temsil ettiği söylenir.",
+   "hazir": "Your Life Path Number is the number you get by adding up all the digits in your birth date in a set way and reducing them to a single digit (1 to 9, plus the master numbers). In numerology, it’s said to represent your core tendencies in this life and the main theme you came here to learn."
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Yaşam Yolu Sayısı, doğum tarihindeki tüm rakamların belirli bir yöntemle toplanıp tek haneye indirgenmesiyle bulunan sayıdır (1'den 9'a kadar; artı usta sayılar). Numerolojide, kişinin bu hayattaki temel eğilimlerini ve öğrenmeye geldiği ana temayı temsil ettiği söylenir."
+   "tr": "Nasıl Hesaplanır?",
+   "hazir": "How Do You Calculate It?"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "Nasıl Hesaplanır?"
+   "tr": "Hesaplama basittir: Doğum günü, ayı ve yılı ayrı ayrı tek haneye indirgenir, sonra bu üç sayı toplanıp yine tek haneye indirilir. Örneğin 14 Mart 1995 için: gün 1+4=5, ay 3, yıl 1+9+9+5=24 → 2+4=6; toplam 5+3+6=14; 1+4=5. Bu kişinin Yaşam Yolu Sayısı 5'tir. İndirgeme, tek bir rakam kalana dek toplama işlemidir.",
+   "hazir": "The calculation is simple: reduce your birth day, month and year to single digits separately, then add those three numbers and reduce again to a single digit. For example, for March 14, 1995: day 1+4=5, month 3, year 1+9+9+5=24 → 2+4=6; total 5+3+6=14; 1+4=5. This person’s Life Path Number is 5. Reducing simply means adding until a single digit is left."
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Hesaplama basittir: Doğum günü, ayı ve yılı ayrı ayrı tek haneye indirgenir, sonra bu üç sayı toplanıp yine tek haneye indirilir. Örneğin 14 Mart 1995 için: gün 1+4=5, ay 3, yıl 1+9+9+5=24 → 2+4=6; toplam 5+3+6=14; 1+4=5. Bu kişinin Yaşam Yolu Sayısı 5'tir. İndirgeme, tek bir rakam kalana dek toplama işlemidir."
+   "tr": "Usta Sayılar: 11, 22, 33",
+   "hazir": "Master Numbers: 11, 22, 33"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "Usta Sayılar: 11, 22, 33"
+   "tr": "Bir istisna vardır: Hesaplama sırasında 11, 22 veya 33 çıkarsa, bu \"usta sayılar\" genellikle tek haneye indirgenmez. Bunlar, yüksek potansiyel ama aynı zamanda daha fazla sorumluluk taşıyan özel titreşimler olarak kabul edilir. Örneğin toplamı 29 olan bir tarih, 2+9=11 ile usta sayı olarak bırakılır.",
+   "hazir": "There’s one exception: if you get 11, 22 or 33 during the calculation, these “master numbers” are usually not reduced to a single digit. They’re seen as special vibrations that carry high potential but also greater responsibility. For example, a date whose total is 29 gives 2+9=11 and is left as a master number."
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "Bir istisna vardır: Hesaplama sırasında 11, 22 veya 33 çıkarsa, bu \"usta sayılar\" genellikle tek haneye indirgenmez. Bunlar, yüksek potansiyel ama aynı zamanda daha fazla sorumluluk taşıyan özel titreşimler olarak kabul edilir. Örneğin toplamı 29 olan bir tarih, 2+9=11 ile usta sayı olarak bırakılır."
+   "tr": "Hesaplarken Sık Yapılan Hatalar",
+   "hazir": "Common Mistakes When Calculating It"
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Hesaplarken Sık Yapılan Hatalar"
+   "tr": "Yaşam Yolu Sayısı basit görünür ama birkaç ayrıntı sonucu değiştirir. En yaygın hata, usta sayıları erken indirgemektir: toplam 11, 22 veya 33 çıktığında bunu 2, 4 ya da 6'ya düşürürsen özel titreşimi kaybedersin. İkinci hata, doğum yılını kısaltmaktır; yılın dört rakamını da (örneğin 1995 için 1+9+9+5) hesaba katmak gerekir. Üçüncüsü ise tarihi gün-ay-yıl olarak ayrı ayrı indirgemek yerine bütün rakamları gelişigüzel toplamaktır. Adımları sırayla izlersen sonuç her zaman tutarlı olur.",
+   "hazir": "The Life Path Number looks simple, but a few details change the result. The most common mistake is reducing master numbers too early: if your total is 11, 22 or 33 and you drop it to 2, 4 or 6, you lose the special vibration. The second mistake is shortening the birth year; you need to count all four digits of the year (for 1995, 1+9+9+5). The third is adding all the digits at random instead of reducing the day, month and year separately. Follow the steps in order and the result will always be consistent."
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "Yaşam Yolu Sayısı basit görünür ama birkaç ayrıntı sonucu değiştirir. En yaygın hata, usta sayıları erken indirgemektir: toplam 11, 22 veya 33 çıktığında bunu 2, 4 ya da 6'ya düşürürsen özel titreşimi kaybedersin. İkinci hata, doğum yılını kısaltmaktır; yılın dört rakamını da (örneğin 1995 için 1+9+9+5) hesaba katmak gerekir. Üçüncüsü ise tarihi gün-ay-yıl olarak ayrı ayrı indirgemek yerine bütün rakamları gelişigüzel toplamaktır. Adımları sırayla izlersen sonuç her zaman tutarlı olur."
+   "tr": "Sayılar Ne Anlatır?",
+   "hazir": "What Do the Numbers Mean?"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "Sayılar Ne Anlatır?"
+   "tr": "Her sayının sembolik bir teması vardır: 1 öncülük ve bağımsızlık, 2 uyum ve işbirliği, 3 yaratıcılık ve ifade, 4 düzen ve emek, 5 özgürlük ve değişim, 6 sevgi ve sorumluluk, 7 bilgelik ve içe bakış, 8 güç ve bolluk, 9 şefkat ve tamamlanma ile ilişkilendirilir. Bunlar kesin kurallar değil, üzerine düşünülecek arketipsel temalardır.",
+   "hazir": "Every number has a symbolic theme: 1 is linked with leadership and independence, 2 with harmony and cooperation, 3 with creativity and expression, 4 with order and hard work, 5 with freedom and change, 6 with love and responsibility, 7 with wisdom and reflection, 8 with power and abundance, and 9 with compassion and completion. These aren’t hard rules; they’re archetypal themes to reflect on."
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "Her sayının sembolik bir teması vardır: 1 öncülük ve bağımsızlık, 2 uyum ve işbirliği, 3 yaratıcılık ve ifade, 4 düzen ve emek, 5 özgürlük ve değişim, 6 sevgi ve sorumluluk, 7 bilgelik ve içe bakış, 8 güç ve bolluk, 9 şefkat ve tamamlanma ile ilişkilendirilir. Bunlar kesin kurallar değil, üzerine düşünülecek arketipsel temalardır."
+   "tr": "Kendi Sayını Öğren",
+   "hazir": "Find Your Own Number"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Kendi Sayını Öğren"
+   "tr": "Yaşam Yolu Sayını elle hesaplayabilirsin ya da saniyeler içinde öğrenmek için ücretsiz Yaşam Yolu Sayın aracımızı kullanabilirsin; usta sayıları da doğru şekilde korur. Numeroloji, kendini tanımak için nazik bir sembolik dildir; kesin bir kehanet değil, bir öz-yansıtma aracıdır.",
+   "hazir": "You can calculate your Life Path Number by hand, or use our free Your Life Path Number tool to find it in seconds; it keeps master numbers intact too. Numerology is a gentle symbolic language for getting to know yourself; it isn’t a definitive prediction, but a tool for self-reflection."
   },
   {
    "id": 42,
-   "tur": "html",
-   "tr": "Yaşam Yolu Sayını elle hesaplayabilirsin ya da saniyeler içinde öğrenmek için ücretsiz Yaşam Yolu Sayın aracımızı kullanabilirsin; usta sayıları da doğru şekilde korur. Numeroloji, kendini tanımak için nazik bir sembolik dildir; kesin bir kehanet değil, bir öz-yansıtma aracıdır."
-  },
-  {
-   "id": 43,
    "tur": "html",
    "tr": "Sıkça Sorulan Sorular",
    "hazir": "Frequently Asked Questions"
   },
   {
+   "id": 43,
+   "tur": "html",
+   "tr": "Yaşam yolu sayısı nasıl hesaplanır?",
+   "hazir": "How do you calculate your Life Path Number?"
+  },
+  {
    "id": 44,
    "tur": "html",
-   "tr": "Yaşam yolu sayısı nasıl hesaplanır?"
+   "tr": "Doğum günü, ayı ve yılı ayrı ayrı tek haneye indirgenir, sonra bu üç sayı toplanıp yine tek haneye indirilir. Sonuç, 11, 22 veya 33 çıkmadıkça 1 ile 9 arasında bir rakamdır.",
+   "hazir": "Reduce your birth day, month and year to single digits separately, then add those three numbers and reduce again to a single digit. Unless you get 11, 22 or 33, the result is a number from 1 to 9."
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Doğum günü, ayı ve yılı ayrı ayrı tek haneye indirgenir, sonra bu üç sayı toplanıp yine tek haneye indirilir. Sonuç, 11, 22 veya 33 çıkmadıkça 1 ile 9 arasında bir rakamdır."
+   "tr": "Usta sayılar (11, 22, 33) nedir?",
+   "hazir": "What are master numbers (11, 22, 33)?"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "Usta sayılar (11, 22, 33) nedir?"
+   "tr": "Hesaplama sırasında 11, 22 veya 33 çıkarsa bunlar genellikle tek haneye indirilmez. Yüksek potansiyel ve daha fazla sorumluluk taşıyan özel titreşimler olarak kabul edilir.",
+   "hazir": "If you get 11, 22 or 33 during the calculation, these are usually not reduced to a single digit. They’re seen as special vibrations that carry high potential and greater responsibility."
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Hesaplama sırasında 11, 22 veya 33 çıkarsa bunlar genellikle tek haneye indirilmez. Yüksek potansiyel ve daha fazla sorumluluk taşıyan özel titreşimler olarak kabul edilir."
+   "tr": "Yaşam yolu sayısı ile burç aynı şey mi?",
+   "hazir": "Is your Life Path Number the same as your zodiac sign?"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Yaşam yolu sayısı ile burç aynı şey mi?"
+   "tr": "Hayır. Yaşam yolu sayısı numerolojiye, yani doğum tarihindeki rakamlara dayanır; burç ise astrolojiye, yani doğum anındaki gökyüzüne dayanır. Farklı iki sembolik dildir ve birbirini tamamlayabilir.",
+   "hazir": "No. Your Life Path Number comes from numerology, the digits in your birth date; your zodiac sign comes from astrology, the sky at the moment you were born. They’re two different symbolic languages, and they can complement each other."
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "Hayır. Yaşam yolu sayısı numerolojiye, yani doğum tarihindeki rakamlara dayanır; burç ise astrolojiye, yani doğum anındaki gökyüzüne dayanır. Farklı iki sembolik dildir ve birbirini tamamlayabilir."
+   "tr": "Yaşam Yolu Sayısı, numerolojinin kapısını aralayan güzel bir başlangıçtır. Onu bir etiket değil, üzerine düşünülecek bir tema olarak görmek, ondan en güzel içgörüyü almanı sağlar.",
+   "hazir": "The Life Path Number is a lovely first step into numerology. Seeing it as a theme to reflect on rather than a label is how you’ll get the most insight from it."
   },
   {
    "id": 50,
-   "tur": "html",
-   "tr": "Yaşam Yolu Sayısı, numerolojinin kapısını aralayan güzel bir başlangıçtır. Onu bir etiket değil, üzerine düşünülecek bir tema olarak görmek, ondan en güzel içgörüyü almanı sağlar."
-  },
-  {
-   "id": 51,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 52,
+   "id": 51,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 53,
+   "id": 52,
    "tur": "html",
    "tr": "Tüm sayılarını tek raporda gör",
    "hazir": "See all your numbers in one report"
   },
   {
-   "id": 54,
+   "id": 53,
    "tur": "html",
    "tr": "<b>Kişisel Numeroloji</b><span>Yaşam Yolu, İfade, Ruh Güdüsü, karmik borçlar, 4 zirve ve bu yılın kişisel sayıları (Pisagor).</span><em>13+ sayfa PDF · ₺250</em>",
    "hazir": "<b>Personal Numerology</b><span>Life Path, Expression, Soul Urge, karmic debts, the 4 pinnacles and this year’s personal numbers (Pythagorean).</span><em>13+ page PDF · {{PRICE:numeroloji}}</em>"
   },
   {
-   "id": 55,
+   "id": 54,
    "tur": "html",
    "tr": "<b>Kader Matrisi</b><span>22 Büyük Arkana oktagramı: karmik kuyruk, aşk-para-yetenek hatları, çakralar, blokajlar ve yaş dönemleri.</span><em>24+ sayfa PDF · ₺300</em>",
    "hazir": "<b>Destiny Matrix</b><span>The 22 Major Arcana octagram: karmic tail, love, money and talent lines, chakras, blocks and age periods.</span><em>24+ page PDF · {{PRICE:matrix}}</em>"
   },
   {
-   "id": 56,
+   "id": 55,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 57,
+   "id": 56,
    "tur": "html",
    "tr": "İlgili İçerikler",
    "hazir": "Related Reading"
   },
   {
-   "id": 58,
+   "id": 57,
    "tur": "html",
-   "tr": "<a href=\"/numeroloji-nedir.html\">Numeroloji nedir?</a><a href=\"/numerolojide-sayilarin-anlami.html\">Sayıların anlamı</a><a href=\"/yasam-yolu.html\">Yaşam Yolu Sayını ücretsiz hesapla</a><a href=\"/isim-titresimi.html\">İsminin titreşimini keşfet</a><!--AYBAG:ilgili--><a href=\"/numeroloji-analizi.html\">Kişisel Numeroloji</a><a href=\"/kader-matrisi-analizi.html\">Kader Matrisi</a><a href=\"/bebek-ismi-numeroloji.html\">Bebeğime hangi ismi koymalıyım?</a><!--/AYBAG:ilgili-->"
+   "tr": "<a href=\"/numeroloji-nedir.html\">Numeroloji nedir?</a><a href=\"/numerolojide-sayilarin-anlami.html\">Sayıların anlamı</a><a href=\"/yasam-yolu.html\">Yaşam Yolu Sayını ücretsiz hesapla</a><a href=\"/isim-titresimi.html\">İsminin titreşimini keşfet</a><!--AYBAG:ilgili--><a href=\"/numeroloji-analizi.html\">Kişisel Numeroloji</a><a href=\"/kader-matrisi-analizi.html\">Kader Matrisi</a><a href=\"/bebek-ismi-numeroloji.html\">Bebeğime hangi ismi koymalıyım?</a><!--/AYBAG:ilgili-->",
+   "hazir": "<a href=\"/numeroloji-nedir.html\">What is numerology?</a><a href=\"/numerolojide-sayilarin-anlami.html\">Number meanings</a><a href=\"/yasam-yolu.html\">Calculate your Life Path Number free</a><a href=\"/isim-titresimi.html\">Discover your name’s vibration</a><!--AYBAG:ilgili--><a href=\"/numeroloji-analizi.html\">Personal Numerology</a><a href=\"/kader-matrisi-analizi.html\">Destiny Matrix</a><a href=\"/bebek-ismi-numeroloji.html\">What should I name my baby?</a><!--/AYBAG:ilgili-->"
   },
   {
-   "id": 59,
+   "id": 58,
    "tur": "html",
    "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz. Kararlar her zaman senindir.",
    "hazir": "Astro Yuvam content is meant for self-awareness and guidance; it is not a definitive prediction. The decisions are always yours."
   },
   {
-   "id": 60,
+   "id": 59,
    "tur": "html",
    "tr": "← Tüm yazılar: Yıldız Günlüğü",
    "hazir": "← All articles: Star Journal"
   },
   {
-   "id": 61,
+   "id": 60,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 62,
+   "id": 61,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 63,
+   "id": 62,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 64,
+   "id": 63,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

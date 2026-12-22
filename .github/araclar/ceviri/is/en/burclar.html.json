@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,13 +35,15 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "12 Burç ve Özellikleri — Burç Profilleri | Astro Yuvam"
+   "tr": "12 Burç ve Özellikleri — Burç Profilleri | Astro Yuvam",
+   "hazir": "The 12 Zodiac Signs: Traits, Elements & Dates | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "12 burcun özellikleri tek sayfada: Koç'tan Balık'a her burcun karakteri, element ve niteliği, aşk ve kariyer temaları. Dürüst, sembolik burç rehberi.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "All 12 zodiac signs on one page: personality, element, modality and dates for each sign, plus love and career themes. An honest, symbolic zodiac guide."
   },
   {
    "id": 7,
@@ -52,6 +55,14 @@
     "Bunlar üç niteliktir. Öncü burçlar başlatır ve inisiyatif alır, sabit burçlar sürdürür ve kararlıdır, değişken burçlar uyum sağlar ve dönüşür.",
     "Güneş burcu her şeyi anlatır mı?",
     "Hayır. Güneş burcu kimliğinin özüdür; tam resim için Ay, yükselen ve tüm gezegenleri içeren doğum haritası gerekir."
+   ],
+   "hazir": [
+    "How many elements are there in astrology?",
+    "There are four elements: Fire, Earth, Air and Water. Each element covers three signs.",
+    "What do cardinal, fixed and mutable signs mean?",
+    "These are the three modalities. Cardinal signs start things and take the initiative, fixed signs sustain and stay determined, and mutable signs adapt and change.",
+    "Does your Sun sign tell you everything?",
+    "No. Your Sun sign is the core of your identity; for the full picture you need your birth chart, which includes your Moon, your rising sign and all the planets."
    ]
   },
   {
@@ -65,13 +76,15 @@
    "id": 9,
    "tur": "attr",
    "tr": "12 Burç ve Özellikleri — Burç Profilleri | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "The 12 Zodiac Signs: Traits, Elements & Dates | Astro Yuvam"
   },
   {
    "id": 10,
    "tur": "attr",
    "tr": "12 burcun özellikleri tek sayfada: Koç'tan Balık'a her burcun karakteri, element ve niteliği, aşk ve kariyer temaları. Dürüst, sembolik burç rehberi.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "All 12 zodiac signs on one page: personality, element, modality and dates for each sign, plus love and career themes. An honest, symbolic zodiac guide."
   },
   {
    "id": 11,
@@ -126,275 +139,312 @@
   {
    "id": 19,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 20,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 20,
+   "tur": "html",
+   "tr": "12 Burç ve Özellikleri",
+   "hazir": "The 12 Zodiac Signs and Their Traits"
+  },
+  {
    "id": 21,
    "tur": "html",
-   "tr": "12 Burç ve Özellikleri"
+   "tr": "Her burç, dört element ve üç niteliğin benzersiz bir birleşimidir. Aşağıdan burcunu seç, karakterini, aşk ve kariyer temalarını, ışık ve gölge yanlarını keşfet.",
+   "hazir": "Every zodiac sign is a unique mix of one of the four elements and one of the three modalities. Pick your sign below to explore its personality, its love and career themes, and its light and shadow sides."
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "Her burç, dört element ve üç niteliğin benzersiz bir birleşimidir. Aşağıdan burcunu seç, karakterini, aşk ve kariyer temalarını, ışık ve gölge yanlarını keşfet."
+   "tr": "\n    <a class=\"bcard\" href=\"/koc-burcu.html\"><span class=\"g\">♈</span><span><span class=\"ad\">Koç Burcu</span><br><span class=\"alt\">Ateş · Öncü · 21 Mart – 19 Nisan</span></span></a>\n    <a class=\"bcard\" href=\"/boga-burcu.html\"><span class=\"g\">♉</span><span><span class=\"ad\">Boğa Burcu</span><br><span class=\"alt\">Toprak · Sabit · 20 Nisan – 20 Mayıs</span></span></a>\n    <a class=\"bcard\" href=\"/ikizler-burcu.html\"><span class=\"g\">♊</span><span><span class=\"ad\">İkizler Burcu</span><br><span class=\"alt\">Hava · Değişken · 21 Mayıs – 20 Haziran</span></span></a>\n    <a class=\"bcard\" href=\"/yengec-burcu.html\"><span class=\"g\">♋</span><span><span class=\"ad\">Yengeç Burcu</span><br><span class=\"alt\">Su · Öncü · 21 Haziran – 22 Temmuz</span></span></a>\n    <a class=\"bcard\" href=\"/aslan-burcu.html\"><span class=\"g\">♌</span><span><span class=\"ad\">Aslan Burcu</span><br><span class=\"alt\">Ateş · Sabit · 23 Temmuz – 22 Ağustos</span></span></a>\n    <a class=\"bcard\" href=\"/basak-burcu.html\"><span class=\"g\">♍</span><span><span class=\"ad\">Başak Burcu</span><br><span class=\"alt\">Toprak · Değişken · 23 Ağustos – 22 Eylül</span></span></a>\n    <a class=\"bcard\" href=\"/terazi-burcu.html\"><span class=\"g\">♎</span><span><span class=\"ad\">Terazi Burcu</span><br><span class=\"alt\">Hava · Öncü · 23 Eylül – 22 Ekim</span></span></a>\n    <a class=\"bcard\" href=\"/akrep-burcu.html\"><span class=\"g\">♏</span><span><span class=\"ad\">Akrep Burcu</span><br><span class=\"alt\">Su · Sabit · 23 Ekim – 21 Kasım</span></span></a>\n    <a class=\"bcard\" href=\"/yay-burcu.html\"><span class=\"g\">♐</span><span><span class=\"ad\">Yay Burcu</span><br><span class=\"alt\">Ateş · Değişken · 22 Kasım – 21 Aralık</span></span></a>\n    <a class=\"bcard\" href=\"/oglak-burcu.html\"><span class=\"g\">♑</span><span><span class=\"ad\">Oğlak Burcu</span><br><span class=\"alt\">Toprak · Öncü · 22 Aralık – 19 Ocak</span></span></a>\n    <a class=\"bcard\" href=\"/kova-burcu.html\"><span class=\"g\">♒</span><span><span class=\"ad\">Kova Burcu</span><br><span class=\"alt\">Hava · Sabit · 20 Ocak – 18 Şubat</span></span></a>\n    <a class=\"bcard\" href=\"/balik-burcu.html\"><span class=\"g\">♓</span><span><span class=\"ad\">Balık Burcu</span><br><span class=\"alt\">Su · Değişken · 19 Şubat – 20 Mart</span></span></a>\n  ",
+   "hazir": "\n    <a class=\"bcard\" href=\"/koc-burcu.html\"><span class=\"g\">♈</span><span><span class=\"ad\">Aries</span><br><span class=\"alt\">Fire · Cardinal · March 21 – April 19</span></span></a>\n    <a class=\"bcard\" href=\"/boga-burcu.html\"><span class=\"g\">♉</span><span><span class=\"ad\">Taurus</span><br><span class=\"alt\">Earth · Fixed · April 20 – May 20</span></span></a>\n    <a class=\"bcard\" href=\"/ikizler-burcu.html\"><span class=\"g\">♊</span><span><span class=\"ad\">Gemini</span><br><span class=\"alt\">Air · Mutable · May 21 – June 20</span></span></a>\n    <a class=\"bcard\" href=\"/yengec-burcu.html\"><span class=\"g\">♋</span><span><span class=\"ad\">Cancer</span><br><span class=\"alt\">Water · Cardinal · June 21 – July 22</span></span></a>\n    <a class=\"bcard\" href=\"/aslan-burcu.html\"><span class=\"g\">♌</span><span><span class=\"ad\">Leo</span><br><span class=\"alt\">Fire · Fixed · July 23 – August 22</span></span></a>\n    <a class=\"bcard\" href=\"/basak-burcu.html\"><span class=\"g\">♍</span><span><span class=\"ad\">Virgo</span><br><span class=\"alt\">Earth · Mutable · August 23 – September 22</span></span></a>\n    <a class=\"bcard\" href=\"/terazi-burcu.html\"><span class=\"g\">♎</span><span><span class=\"ad\">Libra</span><br><span class=\"alt\">Air · Cardinal · September 23 – October 22</span></span></a>\n    <a class=\"bcard\" href=\"/akrep-burcu.html\"><span class=\"g\">♏</span><span><span class=\"ad\">Scorpio</span><br><span class=\"alt\">Water · Fixed · October 23 – November 21</span></span></a>\n    <a class=\"bcard\" href=\"/yay-burcu.html\"><span class=\"g\">♐</span><span><span class=\"ad\">Sagittarius</span><br><span class=\"alt\">Fire · Mutable · November 22 – December 21</span></span></a>\n    <a class=\"bcard\" href=\"/oglak-burcu.html\"><span class=\"g\">♑</span><span><span class=\"ad\">Capricorn</span><br><span class=\"alt\">Earth · Cardinal · December 22 – January 19</span></span></a>\n    <a class=\"bcard\" href=\"/kova-burcu.html\"><span class=\"g\">♒</span><span><span class=\"ad\">Aquarius</span><br><span class=\"alt\">Air · Fixed · January 20 – February 18</span></span></a>\n    <a class=\"bcard\" href=\"/balik-burcu.html\"><span class=\"g\">♓</span><span><span class=\"ad\">Pisces</span><br><span class=\"alt\">Water · Mutable · February 19 – March 20</span></span></a>\n  "
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "\n    <a class=\"bcard\" href=\"/koc-burcu.html\"><span class=\"g\">♈</span><span><span class=\"ad\">Koç Burcu</span><br><span class=\"alt\">Ateş · Öncü · 21 Mart – 19 Nisan</span></span></a>\n    <a class=\"bcard\" href=\"/boga-burcu.html\"><span class=\"g\">♉</span><span><span class=\"ad\">Boğa Burcu</span><br><span class=\"alt\">Toprak · Sabit · 20 Nisan – 20 Mayıs</span></span></a>\n    <a class=\"bcard\" href=\"/ikizler-burcu.html\"><span class=\"g\">♊</span><span><span class=\"ad\">İkizler Burcu</span><br><span class=\"alt\">Hava · Değişken · 21 Mayıs – 20 Haziran</span></span></a>\n    <a class=\"bcard\" href=\"/yengec-burcu.html\"><span class=\"g\">♋</span><span><span class=\"ad\">Yengeç Burcu</span><br><span class=\"alt\">Su · Öncü · 21 Haziran – 22 Temmuz</span></span></a>\n    <a class=\"bcard\" href=\"/aslan-burcu.html\"><span class=\"g\">♌</span><span><span class=\"ad\">Aslan Burcu</span><br><span class=\"alt\">Ateş · Sabit · 23 Temmuz – 22 Ağustos</span></span></a>\n    <a class=\"bcard\" href=\"/basak-burcu.html\"><span class=\"g\">♍</span><span><span class=\"ad\">Başak Burcu</span><br><span class=\"alt\">Toprak · Değişken · 23 Ağustos – 22 Eylül</span></span></a>\n    <a class=\"bcard\" href=\"/terazi-burcu.html\"><span class=\"g\">♎</span><span><span class=\"ad\">Terazi Burcu</span><br><span class=\"alt\">Hava · Öncü · 23 Eylül – 22 Ekim</span></span></a>\n    <a class=\"bcard\" href=\"/akrep-burcu.html\"><span class=\"g\">♏</span><span><span class=\"ad\">Akrep Burcu</span><br><span class=\"alt\">Su · Sabit · 23 Ekim – 21 Kasım</span></span></a>\n    <a class=\"bcard\" href=\"/yay-burcu.html\"><span class=\"g\">♐</span><span><span class=\"ad\">Yay Burcu</span><br><span class=\"alt\">Ateş · Değişken · 22 Kasım – 21 Aralık</span></span></a>\n    <a class=\"bcard\" href=\"/oglak-burcu.html\"><span class=\"g\">♑</span><span><span class=\"ad\">Oğlak Burcu</span><br><span class=\"alt\">Toprak · Öncü · 22 Aralık – 19 Ocak</span></span></a>\n    <a class=\"bcard\" href=\"/kova-burcu.html\"><span class=\"g\">♒</span><span><span class=\"ad\">Kova Burcu</span><br><span class=\"alt\">Hava · Sabit · 20 Ocak – 18 Şubat</span></span></a>\n    <a class=\"bcard\" href=\"/balik-burcu.html\"><span class=\"g\">♓</span><span><span class=\"ad\">Balık Burcu</span><br><span class=\"alt\">Su · Değişken · 19 Şubat – 20 Mart</span></span></a>\n  "
+   "tr": "Dört Element: Ateş, Toprak, Hava, Su",
+   "hazir": "The Four Elements: Fire, Earth, Air and Water"
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "Dört Element: Ateş, Toprak, Hava, Su"
+   "tr": "Her burç dört elementten birine aittir ve element, o burcun temel mizacını belirler. Ateş burçları coşkulu ve harekete geçen; toprak burçları pratik ve istikrarlı; hava burçları düşünen ve iletişim kuran; su burçları duygusal ve sezgiseldir. Aynı elementi paylaşan burçlar çoğu zaman birbiriyle doğal bir uyum hisseder.",
+   "hazir": "Every sign belongs to one of the four elements, and the element shapes its basic temperament. Fire signs are enthusiastic and quick to act; earth signs are practical and steady; air signs are thinkers and communicators; water signs are emotional and intuitive. Signs that share an element often feel a natural ease with each other."
   },
   {
    "id": 25,
-   "tur": "html",
-   "tr": "Her burç dört elementten birine aittir ve element, o burcun temel mizacını belirler. Ateş burçları coşkulu ve harekete geçen; toprak burçları pratik ve istikrarlı; hava burçları düşünen ve iletişim kuran; su burçları duygusal ve sezgiseldir. Aynı elementi paylaşan burçlar çoğu zaman birbiriyle doğal bir uyum hisseder."
-  },
-  {
-   "id": 26,
    "tur": "html",
    "tr": "Element",
    "hazir": "Element"
   },
   {
+   "id": 26,
+   "tur": "html",
+   "tr": "Burçlar",
+   "hazir": "Signs"
+  },
+  {
    "id": 27,
    "tur": "html",
-   "tr": "Burçlar"
+   "tr": "Temel Mizaç",
+   "hazir": "Core Temperament"
   },
   {
    "id": 28,
-   "tur": "html",
-   "tr": "Temel Mizaç"
-  },
-  {
-   "id": 29,
    "tur": "html",
    "tr": "Ateş",
    "hazir": "Fire"
   },
   {
+   "id": 29,
+   "tur": "html",
+   "tr": "Koç, Aslan, Yay",
+   "hazir": "Aries, Leo, Sagittarius"
+  },
+  {
    "id": 30,
    "tur": "html",
-   "tr": "Koç, Aslan, Yay"
+   "tr": "Coşku, cesaret, hareket",
+   "hazir": "Enthusiasm, courage, action"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Coşku, cesaret, hareket"
+   "tr": "Toprak",
+   "hazir": "Earth"
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Toprak"
+   "tr": "Boğa, Başak, Oğlak",
+   "hazir": "Taurus, Virgo, Capricorn"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "Boğa, Başak, Oğlak"
+   "tr": "Pratiklik, sabır, istikrar",
+   "hazir": "Practicality, patience, stability"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Pratiklik, sabır, istikrar"
+   "tr": "Hava",
+   "hazir": "Air"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "Hava"
+   "tr": "İkizler, Terazi, Kova",
+   "hazir": "Gemini, Libra, Aquarius"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "İkizler, Terazi, Kova"
+   "tr": "Düşünce, iletişim, sosyallik",
+   "hazir": "Ideas, communication, sociability"
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Düşünce, iletişim, sosyallik"
+   "tr": "Su",
+   "hazir": "Water"
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "Su"
+   "tr": "Yengeç, Akrep, Balık",
+   "hazir": "Cancer, Scorpio, Pisces"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "Yengeç, Akrep, Balık"
+   "tr": "Duygu, sezgi, derinlik",
+   "hazir": "Emotion, intuition, depth"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "Duygu, sezgi, derinlik"
+   "tr": "Üç Nitelik: Öncü, Sabit, Değişken",
+   "hazir": "The Three Modalities: Cardinal, Fixed and Mutable"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Üç Nitelik: Öncü, Sabit, Değişken"
+   "tr": "Elementin yanında bir de nitelik (modalite) vardır; bu, burcun enerjisini nasıl kullandığını gösterir. Öncü burçlar başlatır ve inisiyatif alır; sabit burçlar sürdürür, kararlı ve dirençlidir; değişken burçlar uyum sağlar, esnek ve dönüşkendir. Her mevsimin başında bir öncü, ortasında bir sabit, sonunda bir değişken burç bulunur.",
+   "hazir": "Alongside its element, every sign has a modality (also called a quality), which shows how it uses its energy. Cardinal signs start things and take the initiative; fixed signs sustain, and they are determined and resilient; mutable signs adapt, and they are flexible and open to change. Each season begins with a cardinal sign, peaks with a fixed sign and ends with a mutable one."
   },
   {
    "id": 42,
-   "tur": "html",
-   "tr": "Elementin yanında bir de nitelik (modalite) vardır; bu, burcun enerjisini nasıl kullandığını gösterir. Öncü burçlar başlatır ve inisiyatif alır; sabit burçlar sürdürür, kararlı ve dirençlidir; değişken burçlar uyum sağlar, esnek ve dönüşkendir. Her mevsimin başında bir öncü, ortasında bir sabit, sonunda bir değişken burç bulunur."
-  },
-  {
-   "id": 43,
    "tur": "html",
    "tr": "Nitelik",
    "hazir": "Modality"
   },
   {
+   "id": 43,
+   "tur": "html",
+   "tr": "Burçlar",
+   "hazir": "Signs"
+  },
+  {
    "id": 44,
    "tur": "html",
-   "tr": "Burçlar"
+   "tr": "Enerji",
+   "hazir": "Energy"
   },
   {
    "id": 45,
-   "tur": "html",
-   "tr": "Enerji"
-  },
-  {
-   "id": 46,
    "tur": "html",
    "tr": "Öncü",
    "hazir": "Cardinal"
   },
   {
+   "id": 46,
+   "tur": "html",
+   "tr": "Koç, Yengeç, Terazi, Oğlak",
+   "hazir": "Aries, Cancer, Libra, Capricorn"
+  },
+  {
    "id": 47,
    "tur": "html",
-   "tr": "Koç, Yengeç, Terazi, Oğlak"
+   "tr": "Başlatır, inisiyatif alır",
+   "hazir": "Starts things, takes the initiative"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Başlatır, inisiyatif alır"
+   "tr": "Sabit",
+   "hazir": "Fixed"
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "Sabit"
+   "tr": "Boğa, Aslan, Akrep, Kova",
+   "hazir": "Taurus, Leo, Scorpio, Aquarius"
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Boğa, Aslan, Akrep, Kova"
+   "tr": "Sürdürür, kararlıdır",
+   "hazir": "Sustains, stays determined"
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "Sürdürür, kararlıdır"
+   "tr": "Değişken",
+   "hazir": "Mutable"
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "Değişken"
+   "tr": "İkizler, Başak, Yay, Balık",
+   "hazir": "Gemini, Virgo, Sagittarius, Pisces"
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "İkizler, Başak, Yay, Balık"
+   "tr": "Uyum sağlar, dönüşür",
+   "hazir": "Adapts, transforms"
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "Uyum sağlar, dönüşür"
+   "tr": "Element ve Nitelik Nasıl Birleşir?",
+   "hazir": "How Do Element and Modality Combine?"
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "Element ve Nitelik Nasıl Birleşir?"
+   "tr": "Her burç, bir elementin ve bir niteliğin benzersiz birleşimidir; bu yüzden on iki burcun hepsi farklıdır. Örneğin Koç öncü ateş (başlatan coşku), Aslan sabit ateş (süreklilik kazanan coşku), Yay ise değişken ateştir (uyum sağlayan coşku). Aynı element bile nitelikle farklı bir renk alır. Yine de unutma: güneş burcun tablonun yalnızca bir parçasıdır; gerçek karakterin Ay, yükselen ve tüm gezegenlerinle birlikte belirir. Bu üçlüyü <a href=\"/gunes-ay-yukselen.html\">Güneş, Ay ve yükselen</a> yazısında ele alıyoruz.",
+   "hazir": "Each sign is a one-of-a-kind blend of an element and a modality, which is why no two of the twelve signs are alike. Aries, for example, is cardinal fire (enthusiasm that gets things started), Leo is fixed fire (enthusiasm that lasts) and Sagittarius is mutable fire (enthusiasm that adapts). The same element takes on a different color depending on its modality. Still, keep in mind that your Sun sign is only one part of the picture; your real character comes through with your Moon, your rising sign and all your planets together. We cover this trio in our <a href=\"/gunes-ay-yukselen.html\">Sun, Moon and Rising Sign</a> guide."
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "Her burç, bir elementin ve bir niteliğin benzersiz birleşimidir; bu yüzden on iki burcun hepsi farklıdır. Örneğin Koç öncü ateş (başlatan coşku), Aslan sabit ateş (süreklilik kazanan coşku), Yay ise değişken ateştir (uyum sağlayan coşku). Aynı element bile nitelikle farklı bir renk alır. Yine de unutma: güneş burcun tablonun yalnızca bir parçasıdır; gerçek karakterin Ay, yükselen ve tüm gezegenlerinle birlikte belirir. Bu üçlüyü <a href=\"/gunes-ay-yukselen.html\">Güneş, Ay ve yükselen</a> yazısında ele alıyoruz."
+   "tr": "Sıkça Sorulan Sorular",
+   "hazir": "Frequently Asked Questions"
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "Sıkça Sorulan Sorular"
+   "tr": "Astrolojide kaç element vardır?",
+   "hazir": "How many elements are there in astrology?"
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "Astrolojide kaç element vardır?"
+   "tr": "Dört element vardır: Ateş, Toprak, Hava ve Su. Her element üç burcu kapsar.",
+   "hazir": "There are four elements: Fire, Earth, Air and Water. Each element covers three signs."
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "Dört element vardır: Ateş, Toprak, Hava ve Su. Her element üç burcu kapsar."
+   "tr": "Öncü, sabit ve değişken burç ne demek?",
+   "hazir": "What do cardinal, fixed and mutable signs mean?"
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "Öncü, sabit ve değişken burç ne demek?"
+   "tr": "Bunlar üç niteliktir. Öncü burçlar başlatır ve inisiyatif alır, sabit burçlar sürdürür ve kararlıdır, değişken burçlar uyum sağlar ve dönüşür.",
+   "hazir": "These are the three modalities. Cardinal signs start things and take the initiative, fixed signs sustain and stay determined, and mutable signs adapt and change."
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "Bunlar üç niteliktir. Öncü burçlar başlatır ve inisiyatif alır, sabit burçlar sürdürür ve kararlıdır, değişken burçlar uyum sağlar ve dönüşür."
+   "tr": "Güneş burcu her şeyi anlatır mı?",
+   "hazir": "Does your Sun sign tell you everything?"
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "Güneş burcu her şeyi anlatır mı?"
+   "tr": "Hayır. Güneş burcu kimliğinin özüdür; tam resim için Ay, yükselen ve tüm gezegenleri içeren <a href=\"/dogum-haritasi-nedir.html\">doğum haritası</a> gerekir.",
+   "hazir": "No. Your Sun sign is the core of your identity; for the full picture you need your <a href=\"/dogum-haritasi-nedir.html\">birth chart</a>, which includes your Moon, your rising sign and all the planets."
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "Hayır. Güneş burcu kimliğinin özüdür; tam resim için Ay, yükselen ve tüm gezegenleri içeren <a href=\"/dogum-haritasi-nedir.html\">doğum haritası</a> gerekir."
+   "tr": "Sadece güneş burcundan fazlası",
+   "hazir": "More than just your Sun sign"
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "Sadece güneş burcundan fazlası"
+   "tr": "Gerçek haritan Ay'ını, yükselenini ve tüm gezegenlerini içerir. Kişiye özel derinlemesine bir okuma için:",
+   "hazir": "Your real chart includes your Moon, your rising sign and every planet. For an in-depth reading made just for you:"
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "Gerçek haritan Ay'ını, yükselenini ve tüm gezegenlerini içerir. Kişiye özel derinlemesine bir okuma için:"
+   "tr": "Doğum haritası raporunu al →",
+   "hazir": "Get your Birth Chart Report →"
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "Doğum haritası raporunu al →"
+   "tr": "Astroloji binlerce yıllık sembolik bir gelenektir; kesin kehanet değil, öz-farkındalık aracıdır. Kararlar her zaman senindir.",
+   "hazir": "Astrology is a symbolic tradition thousands of years old; it's a tool for self-awareness, not a fixed prediction. Your decisions are always your own."
   },
   {
    "id": 67,
-   "tur": "html",
-   "tr": "Astroloji binlerce yıllık sembolik bir gelenektir; kesin kehanet değil, öz-farkındalık aracıdır. Kararlar her zaman senindir."
-  },
-  {
-   "id": 68,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 69,
+   "id": 68,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 70,
+   "id": 69,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 71,
+   "id": 70,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Numerolojide Sayıların Anlamı: 1-9 ve Usta Sayılar (11, 22, 33) | Astro Yuvam"
+   "tr": "Numerolojide Sayıların Anlamı: 1-9 ve Usta Sayılar (11, 22, 33) | Astro Yuvam",
+   "hazir": "Numerology Number Meanings 1–9 & Master Numbers 11, 22, 33 | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Numerolojide 1'den 9'a her sayının anlamı, güçlü yanları ve gölgesi; 11, 22, 33 usta sayıları ve yaşam yolu sayını hesaplama — örnekli, tablolu kapsamlı rehber.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "What each number from 1 to 9 means in numerology, its strengths and shadow side, plus master numbers 11, 22, 33 and how to calculate your Life Path Number."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Numerolojide Sayıların Anlamı: 1-9 ve Usta Sayılar",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Numerology Number Meanings: 1–9 and Master Numbers"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "1'den 9'a her sayının anlamı, güçlü yanları ve gölgesi; 11, 22, 33 usta sayıları ve yaşam yolu sayını hesaplama — örnekli, tablolu rehber.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "What every number from 1 to 9 means, its strengths and shadow; master numbers 11, 22 and 33; and how to calculate your Life Path Number, with examples and a table."
   },
   {
    "id": 9,
@@ -60,6 +65,12 @@
    "tr": [
     "Numerolojide Sayıların Anlamı: 1-9 ve Usta Sayılar (11, 22, 33)",
     "Numerolojide 1'den 9'a her sayının anlamı, güçlü yanları ve gölgesi; 11, 22, 33 usta sayıları ve yaşam yolu sayını hesaplama — örnekli, tablolu kapsamlı rehber.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Numerology Number Meanings: 1–9 and Master Numbers (11, 22, 33)",
+    "What each number from 1 to 9 means in numerology, its strengths and shadow side, plus master numbers 11, 22, 33 and how to calculate your Life Path Number.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -76,6 +87,16 @@
     "11, 22 ve 33; numerolojide daha yüksek bir potansiyel ve sorumluluk taşıdığı kabul edilen özel sayılardır. 11 sezgi ve ilhamı, 22 büyük vizyonu somuta çevirmeyi, 33 koşulsuz sevgi ve öğretmenliği simgeler. Hesaplamada tek haneye indirilmezler.",
     "Aynı sayıya sahip herkes aynı mı olur?",
     "Hayır. Yaşam yolu sayısı ana temayı verir; ama isim sayısı, kader sayısı ve kişinin kendi seçimleri tabloyu benzersiz kılar. Sayı bir eğilim çerçevesidir, bir kalıp değil."
+   ],
+   "hazir": [
+    "What do numbers mean in numerology?",
+    "In numerology, each number from 1 to 9 stands for a personality archetype and a life theme: 1 leadership, 2 harmony, 3 creativity, 4 order, 5 freedom, 6 responsibility, 7 wisdom, 8 power and abundance, 9 completion. 11, 22 and 33 are ‘master numbers’ and carry a separate, powerful vibration.",
+    "How do you calculate your Life Path Number?",
+    "Add up every digit in your birth date, then keep reducing the result until you reach a single digit. For example, March 14, 1990 (03/14/1990): 0+3+1+4+1+9+9+0 = 27, then 2+7 = 9. If the total comes to 11, 22 or 33, these master numbers are left unreduced.",
+    "What are master numbers (11, 22, 33)?",
+    "11, 22 and 33 are special numbers in numerology, believed to carry greater potential and greater responsibility. 11 stands for intuition and inspiration, 22 for turning a big vision into something real, and 33 for unconditional love and teaching. They aren’t reduced to a single digit.",
+    "Is everyone with the same number the same?",
+    "No. Your Life Path Number gives the main theme, but your name number, destiny number and your own choices make the picture unique. A number is a framework of tendencies, not a mold."
    ]
   },
   {
@@ -92,6 +113,11 @@
     "Astro Yuvam",
     "Yıldız Günlüğü",
     "Numerolojide Sayıların Anlamı"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Star Journal",
+    "Numerology Number Meanings"
    ]
   },
   {
@@ -147,747 +173,860 @@
   {
    "id": 21,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 22,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 23,
+   "id": 22,
    "tur": "attr",
    "tr": "Sayfa yolu",
    "ad": "aria-label",
    "hazir": "Breadcrumb"
   },
   {
-   "id": 24,
+   "id": 23,
    "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#numeroloji\">Numeroloji &amp; Arkana</a><span class=\"ay\">›</span><span aria-current=\"page\">Numerolojide Sayıların Anlamı</span>"
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#numeroloji\">Numeroloji &amp; Arkana</a><span class=\"ay\">›</span><span aria-current=\"page\">Numerolojide Sayıların Anlamı</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Star Journal</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#numeroloji\">Numerology &amp; Arcana</a><span class=\"ay\">›</span><span aria-current=\"page\">Numerology Number Meanings</span>"
   },
   {
-   "id": 25,
+   "id": 24,
    "tur": "html",
    "tr": "Yıldız Günlüğü · Kapsamlı Rehber",
    "hazir": "Star Journal · Complete Guide"
   },
   {
+   "id": 25,
+   "tur": "html",
+   "tr": "Numerolojide Sayıların Anlamı: 1'den 9'a ve Usta Sayılar",
+   "hazir": "Numerology Number Meanings: 1 to 9 and the Master Numbers"
+  },
+  {
    "id": 26,
    "tur": "html",
-   "tr": "Numerolojide Sayıların Anlamı: 1'den 9'a ve Usta Sayılar"
+   "tr": "Güncelleme: 23 Eylül 2026 · 12 dk okuma",
+   "hazir": "Updated: September 23, 2026 · 12 min read"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "Güncelleme: 23 Eylül 2026 · 12 dk okuma"
+   "tr": "<span>Numeroloji</span><span>Sayılar</span><span>Rehber</span><span>Yaşam Yolu</span>",
+   "hazir": "<span>Numerology</span><span>Numbers</span><span>Guide</span><span>Life Path</span>"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "<span>Numeroloji</span><span>Sayılar</span><span>Rehber</span><span>Yaşam Yolu</span>"
+   "tr": "Numeroloji, her sayının bir karakteri olduğunu söyler. Bu rehber, 1'den 9'a her sayının ışığını ve gölgesini, 11-22-33 usta sayılarını ve kendi sayını nasıl bulacağını örneklerle anlatır.",
+   "hazir": "Numerology says every number has a character. This guide walks you through the light and shadow of each number from 1 to 9, the master numbers 11, 22 and 33, and how to find your own number, with examples."
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Numeroloji, her sayının bir karakteri olduğunu söyler. Bu rehber, 1'den 9'a her sayının ışığını ve gölgesini, 11-22-33 usta sayılarını ve kendi sayını nasıl bulacağını örneklerle anlatır."
+   "tr": "Doğum tarihin bir sayıya dönüşebilir ve numeroloji, o sayının bir kişilik taşıdığını söyler. Bu yazıda 1'den 9'a kadar her sayının ne anlattığını — güçlü yanını ve gölgesini —, özel kabul edilen 11, 22, 33 usta sayılarını ve kendi <strong>yaşam yolu sayını</strong> adım adım nasıl hesaplayacağını göreceksin.",
+   "hazir": "Your birth date can be turned into a number, and numerology says that number carries a personality. In this article you’ll see what each number from 1 to 9 describes — its strengths and its shadow —, the special master numbers 11, 22 and 33, and how to calculate your own <strong>Life Path Number</strong> step by step."
   },
   {
    "id": 30,
-   "tur": "html",
-   "tr": "Doğum tarihin bir sayıya dönüşebilir ve numeroloji, o sayının bir kişilik taşıdığını söyler. Bu yazıda 1'den 9'a kadar her sayının ne anlattığını — güçlü yanını ve gölgesini —, özel kabul edilen 11, 22, 33 usta sayılarını ve kendi <strong>yaşam yolu sayını</strong> adım adım nasıl hesaplayacağını göreceksin."
-  },
-  {
-   "id": 31,
    "tur": "html",
    "tr": "İçindekiler",
    "hazir": "Contents"
   },
   {
+   "id": 31,
+   "tur": "html",
+   "tr": "<a href=\"#nedir\">Sayı ne anlatır, nasıl indirgenir?</a>",
+   "hazir": "<a href=\"#nedir\">What does a number describe, and how is it reduced?</a>"
+  },
+  {
    "id": 32,
    "tur": "html",
-   "tr": "<a href=\"#nedir\">Sayı ne anlatır, nasıl indirgenir?</a>"
+   "tr": "<a href=\"#birden-dokuza\">1'den 9'a sayıların anlamı</a>",
+   "hazir": "<a href=\"#birden-dokuza\">The meaning of the numbers 1 to 9</a>"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "<a href=\"#birden-dokuza\">1'den 9'a sayıların anlamı</a>"
+   "tr": "<a href=\"#tablo\">Sayılar hızlı bakış tablosu</a>",
+   "hazir": "<a href=\"#tablo\">Numbers at a glance: table</a>"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "<a href=\"#tablo\">Sayılar hızlı bakış tablosu</a>"
+   "tr": "<a href=\"#usta\">Usta sayılar: 11, 22, 33</a>",
+   "hazir": "<a href=\"#usta\">Master numbers: 11, 22, 33</a>"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "<a href=\"#usta\">Usta sayılar: 11, 22, 33</a>"
+   "tr": "<a href=\"#bul\">Kendi sayını nasıl bulursun?</a>",
+   "hazir": "<a href=\"#bul\">How do you find your own number?</a>"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "<a href=\"#bul\">Kendi sayını nasıl bulursun?</a>"
+   "tr": "<a href=\"#sistem\">Pisagor mu, Kildani mi?</a>",
+   "hazir": "<a href=\"#sistem\">Pythagorean or Chaldean?</a>"
   },
   {
    "id": 37,
-   "tur": "html",
-   "tr": "<a href=\"#sistem\">Pisagor mu, Kildani mi?</a>"
-  },
-  {
-   "id": 38,
    "tur": "html",
    "tr": "<a href=\"#sss\">Sık sorulanlar</a>",
    "hazir": "<a href=\"#sss\">FAQ</a>"
   },
   {
+   "id": 38,
+   "tur": "html",
+   "tr": "Sayı Ne Anlatır, Nasıl İndirgenir?",
+   "hazir": "What Does a Number Describe, and How Is It Reduced?"
+  },
+  {
    "id": 39,
    "tur": "html",
-   "tr": "Sayı Ne Anlatır, Nasıl İndirgenir?"
+   "tr": "Kısa cevap",
+   "hazir": "Short answer"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "Kısa cevap",
-   "hazir": "Short answer"
+   "tr": "Numerolojide her sayı bir kişilik arketipidir. Yaşam yolu sayın, doğum tarihindeki tüm rakamların toplanıp tek haneye indirgenmesiyle bulunur — 11, 22 ve 33 çıkarsa bunlar indirgenmez, çünkü usta sayılardır.",
+   "hazir": "In numerology, every number is a personality archetype. Your Life Path Number is found by adding up all the digits in your birth date and reducing them to a single digit — if you get 11, 22 or 33, you don’t reduce them, because they’re master numbers."
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Numerolojide her sayı bir kişilik arketipidir. Yaşam yolu sayın, doğum tarihindeki tüm rakamların toplanıp tek haneye indirgenmesiyle bulunur — 11, 22 ve 33 çıkarsa bunlar indirgenmez, çünkü usta sayılardır."
+   "tr": "Numerolojinin temel fikri sadedir: sayılar yalnızca miktar değil, birer <strong>nitelik</strong> de taşır. 1 başlangıcın, 9 tamamlanmanın enerjisidir. Kişisel numerolojinin kalbindeki sayı ise <strong>yaşam yolu sayısı</strong>dır ve doğum tarihinden çıkar. İşte indirgemenin nasıl işlediği:",
+   "hazir": "The core idea of numerology is simple: numbers don’t just measure quantity, they carry a <strong>quality</strong> too. 1 is the energy of beginnings, 9 the energy of completion. The number at the heart of personal numerology is the <strong>Life Path Number</strong>, and it comes from your birth date. Here’s how the reduction works:"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "Numerolojinin temel fikri sadedir: sayılar yalnızca miktar değil, birer <strong>nitelik</strong> de taşır. 1 başlangıcın, 9 tamamlanmanın enerjisidir. Kişisel numerolojinin kalbindeki sayı ise <strong>yaşam yolu sayısı</strong>dır ve doğum tarihinden çıkar. İşte indirgemenin nasıl işlediği:"
+   "tr": "<span class=\"lbl\">Doğum tarihi</span><b>14 · 03 · 1990</b>",
+   "hazir": "<span class=\"lbl\">Birth date</span><b>03 · 14 · 1990</b>"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "<span class=\"lbl\">Doğum tarihi</span><b>14 · 03 · 1990</b>"
+   "tr": "<span class=\"lbl\">Rakamları topla</span><b>1+4+0+3+1+9+9+0<br>= 27</b>",
+   "hazir": "<span class=\"lbl\">Add the digits</span><b>0+3+1+4+1+9+9+0<br>= 27</b>"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "<span class=\"lbl\">Rakamları topla</span><b>1+4+0+3+1+9+9+0<br>= 27</b>"
+   "tr": "<span class=\"lbl\">Tek haneye indir</span><b>2 + 7<br>= 9</b>",
+   "hazir": "<span class=\"lbl\">Reduce to one digit</span><b>2 + 7<br>= 9</b>"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "<span class=\"lbl\">Tek haneye indir</span><b>2 + 7<br>= 9</b>"
+   "tr": "<span class=\"lbl\">Yaşam Yolu</span><b class=\"big\">9</b>",
+   "hazir": "<span class=\"lbl\">Life Path</span><b class=\"big\">9</b>"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "<span class=\"lbl\">Yaşam Yolu</span><b class=\"big\">9</b>"
+   "tr": "Toplam 11, 22 ya da 33 çıkarsa orada durulur; bunlar usta sayı olarak bırakılır. Kendi sayını saniyeler içinde çıkarmak istersen <a href=\"/yasam-yolu.html\">Yaşam Yolu Sayın</a> aracını kullanabilirsin.",
+   "hazir": "If the total is 11, 22 or 33, you stop there; these are kept as master numbers. If you’d like to find your own number in seconds, use the <a href=\"/yasam-yolu.html\">Your Life Path Number</a> tool."
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Toplam 11, 22 ya da 33 çıkarsa orada durulur; bunlar usta sayı olarak bırakılır. Kendi sayını saniyeler içinde çıkarmak istersen <a href=\"/yasam-yolu.html\">Yaşam Yolu Sayın</a> aracını kullanabilirsin."
+   "tr": "1'den 9'a Sayıların Anlamı",
+   "hazir": "The Meaning of the Numbers 1 to 9"
   },
   {
    "id": 48,
-   "tur": "html",
-   "tr": "1'den 9'a Sayıların Anlamı"
-  },
-  {
-   "id": 49,
    "tur": "html",
    "tr": "Kısa cevap",
    "hazir": "Short answer"
   },
   {
+   "id": 49,
+   "tur": "html",
+   "tr": "1 lider, 2 diplomat, 3 sanatçı, 4 kurucu, 5 özgür ruh, 6 koruyucu, 7 arayışçı, 8 yönetici, 9 hümanisttir. Her sayının bir ışığı (güçlü yanı) ve bir gölgesi (aşırıya kaçınca zorlandığı yön) vardır.",
+   "hazir": "1 is the leader, 2 the diplomat, 3 the artist, 4 the builder, 5 the free spirit, 6 the protector, 7 the seeker, 8 the executive and 9 the humanitarian. Every number has a light side (its strength) and a shadow (where it struggles when taken too far)."
+  },
+  {
    "id": 50,
    "tur": "html",
-   "tr": "1 lider, 2 diplomat, 3 sanatçı, 4 kurucu, 5 özgür ruh, 6 koruyucu, 7 arayışçı, 8 yönetici, 9 hümanisttir. Her sayının bir ışığı (güçlü yanı) ve bir gölgesi (aşırıya kaçınca zorlandığı yön) vardır."
+   "tr": "1 Sayısı — Öncü / Lider",
+   "hazir": "Number 1 — The Pioneer / Leader"
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "1 Sayısı — Öncü / Lider"
+   "tr": "Bağımsızlık · irade · başlangıç",
+   "hazir": "Independence · willpower · beginnings"
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "Bağımsızlık · irade · başlangıç"
+   "tr": "<b>Işığı:</b> girişkenlik, özgüven, yol açma cesareti.",
+   "hazir": "<b>Light:</b> initiative, self-confidence, the courage to blaze a trail."
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "<b>Işığı:</b> girişkenlik, özgüven, yol açma cesareti."
+   "tr": "<b>Gölgesi:</b> benmerkezcilik, inatçılık, yalnızlaşma.",
+   "hazir": "<b>Shadow:</b> self-centeredness, stubbornness, isolation."
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "<b>Gölgesi:</b> benmerkezcilik, inatçılık, yalnızlaşma."
+   "tr": "2 Sayısı — Diplomat / Ortak",
+   "hazir": "Number 2 — The Diplomat / Partner"
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "2 Sayısı — Diplomat / Ortak"
+   "tr": "Uyum · sezgi · işbirliği",
+   "hazir": "Harmony · intuition · cooperation"
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "Uyum · sezgi · işbirliği"
+   "tr": "<b>Işığı:</b> incelik, empati, arabuluculuk, denge.",
+   "hazir": "<b>Light:</b> tact, empathy, mediation, balance."
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "<b>Işığı:</b> incelik, empati, arabuluculuk, denge."
+   "tr": "<b>Gölgesi:</b> aşırı hassasiyet, kararsızlık, kendini geri plana atma.",
+   "hazir": "<b>Shadow:</b> oversensitivity, indecision, putting yourself last."
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "<b>Gölgesi:</b> aşırı hassasiyet, kararsızlık, kendini geri plana atma."
+   "tr": "3 Sayısı — Sanatçı / İfade",
+   "hazir": "Number 3 — The Artist / Expression"
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "3 Sayısı — Sanatçı / İfade"
+   "tr": "Yaratıcılık · iletişim · neşe",
+   "hazir": "Creativity · communication · joy"
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "Yaratıcılık · iletişim · neşe"
+   "tr": "<b>Işığı:</b> ifade gücü, sosyallik, ilham, mizah.",
+   "hazir": "<b>Light:</b> the gift of expression, sociability, inspiration, humor."
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "<b>Işığı:</b> ifade gücü, sosyallik, ilham, mizah."
+   "tr": "<b>Gölgesi:</b> dağınıklık, yüzeysellik, eleştiriye kırılganlık.",
+   "hazir": "<b>Shadow:</b> scattered energy, superficiality, sensitivity to criticism."
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "<b>Gölgesi:</b> dağınıklık, yüzeysellik, eleştiriye kırılganlık."
+   "tr": "4 Sayısı — Kurucu / Düzen",
+   "hazir": "Number 4 — The Builder / Order"
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "4 Sayısı — Kurucu / Düzen"
+   "tr": "İstikrar · emek · güven",
+   "hazir": "Stability · hard work · trust"
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "İstikrar · emek · güven"
+   "tr": "<b>Işığı:</b> disiplin, güvenilirlik, sağlam temel kurma.",
+   "hazir": "<b>Light:</b> discipline, reliability, building solid foundations."
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "<b>Işığı:</b> disiplin, güvenilirlik, sağlam temel kurma."
+   "tr": "<b>Gölgesi:</b> katılık, değişime direnç, aşırı kontrol.",
+   "hazir": "<b>Shadow:</b> rigidity, resistance to change, overcontrol."
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "<b>Gölgesi:</b> katılık, değişime direnç, aşırı kontrol."
+   "tr": "5 Sayısı — Özgür Ruh / Değişim",
+   "hazir": "Number 5 — The Free Spirit / Change"
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "5 Sayısı — Özgür Ruh / Değişim"
+   "tr": "Özgürlük · macera · deneyim",
+   "hazir": "Freedom · adventure · experience"
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "Özgürlük · macera · deneyim"
+   "tr": "<b>Işığı:</b> uyum yeteneği, merak, çok yönlülük, canlılık.",
+   "hazir": "<b>Light:</b> adaptability, curiosity, versatility, liveliness."
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "<b>Işığı:</b> uyum yeteneği, merak, çok yönlülük, canlılık."
+   "tr": "<b>Gölgesi:</b> savrukluk, aşırılık, bağlanmaktan kaçış.",
+   "hazir": "<b>Shadow:</b> restlessness, excess, avoiding commitment."
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "<b>Gölgesi:</b> savrukluk, aşırılık, bağlanmaktan kaçış."
+   "tr": "6 Sayısı — Koruyucu / Sevgi",
+   "hazir": "Number 6 — The Protector / Love"
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "6 Sayısı — Koruyucu / Sevgi"
+   "tr": "Sorumluluk · şefkat · aile",
+   "hazir": "Responsibility · compassion · family"
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "Sorumluluk · şefkat · aile"
+   "tr": "<b>Işığı:</b> adanmışlık, şifa verme, sıcaklık, güven.",
+   "hazir": "<b>Light:</b> devotion, healing, warmth, trust."
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "<b>Işığı:</b> adanmışlık, şifa verme, sıcaklık, güven."
+   "tr": "<b>Gölgesi:</b> aşırı fedakârlık, kontrolcülük, kendini ihmal.",
+   "hazir": "<b>Shadow:</b> oversacrificing, controlling, neglecting yourself."
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "<b>Gölgesi:</b> aşırı fedakârlık, kontrolcülük, kendini ihmal."
+   "tr": "7 Sayısı — Arayışçı / Bilge",
+   "hazir": "Number 7 — The Seeker / Sage"
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "7 Sayısı — Arayışçı / Bilge"
+   "tr": "Bilgelik · içe dönüş · sezgi",
+   "hazir": "Wisdom · introspection · intuition"
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "Bilgelik · içe dönüş · sezgi"
+   "tr": "<b>Işığı:</b> derin düşünce, analiz, maneviyat, özgünlük.",
+   "hazir": "<b>Light:</b> deep thinking, analysis, spirituality, originality."
   },
   {
    "id": 77,
    "tur": "html",
-   "tr": "<b>Işığı:</b> derin düşünce, analiz, maneviyat, özgünlük."
+   "tr": "<b>Gölgesi:</b> izolasyon, aşırı şüphe, duygudan kopma.",
+   "hazir": "<b>Shadow:</b> isolation, excessive doubt, cutting off from feelings."
   },
   {
    "id": 78,
    "tur": "html",
-   "tr": "<b>Gölgesi:</b> izolasyon, aşırı şüphe, duygudan kopma."
+   "tr": "8 Sayısı — Yönetici / Güç",
+   "hazir": "Number 8 — The Executive / Power"
   },
   {
    "id": 79,
    "tur": "html",
-   "tr": "8 Sayısı — Yönetici / Güç"
+   "tr": "Bolluk · otorite · başarı",
+   "hazir": "Abundance · authority · success"
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "Bolluk · otorite · başarı"
+   "tr": "<b>Işığı:</b> hırs, organizasyon, maddi-manevi denge kurma.",
+   "hazir": "<b>Light:</b> ambition, organization, balancing the material and the spiritual."
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "<b>Işığı:</b> hırs, organizasyon, maddi-manevi denge kurma."
+   "tr": "<b>Gölgesi:</b> materyalizm, güç hırsı, iş-kolikliği.",
+   "hazir": "<b>Shadow:</b> materialism, hunger for power, workaholism."
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "<b>Gölgesi:</b> materyalizm, güç hırsı, iş-kolikliği."
+   "tr": "9 Sayısı — Hümanist / Bilge",
+   "hazir": "Number 9 — The Humanitarian / Sage"
   },
   {
    "id": 83,
    "tur": "html",
-   "tr": "9 Sayısı — Hümanist / Bilge"
+   "tr": "Tamamlanma · şefkat · bırakma",
+   "hazir": "Completion · compassion · letting go"
   },
   {
    "id": 84,
    "tur": "html",
-   "tr": "Tamamlanma · şefkat · bırakma"
+   "tr": "<b>Işığı:</b> cömertlik, idealizm, geniş kalp, olgunluk.",
+   "hazir": "<b>Light:</b> generosity, idealism, a big heart, maturity."
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "<b>Işığı:</b> cömertlik, idealizm, geniş kalp, olgunluk."
+   "tr": "<b>Gölgesi:</b> sınır koyamama, geçmişe takılma, kurtarıcılık.",
+   "hazir": "<b>Shadow:</b> trouble setting boundaries, dwelling on the past, a rescuer complex."
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "<b>Gölgesi:</b> sınır koyamama, geçmişe takılma, kurtarıcılık."
+   "tr": "Sayılar — Hızlı Bakış Tablosu",
+   "hazir": "Numbers at a Glance: Quick Reference Table"
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "Sayılar — Hızlı Bakış Tablosu"
+   "tr": "Sayı",
+   "hazir": "Number"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "Sayı"
+   "tr": "Arketip",
+   "hazir": "Archetype"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "Arketip"
+   "tr": "Anahtar kelime",
+   "hazir": "Keywords"
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "Anahtar kelime"
+   "tr": "Gölge",
+   "hazir": "Shadow"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "Gölge"
+   "tr": "Lider",
+   "hazir": "Leader"
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Lider"
+   "tr": "Bağımsızlık, irade",
+   "hazir": "Independence, willpower"
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "Bağımsızlık, irade"
+   "tr": "İnatçılık",
+   "hazir": "Stubbornness"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "İnatçılık"
+   "tr": "Diplomat",
+   "hazir": "Diplomat"
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "Diplomat"
+   "tr": "Uyum, sezgi",
+   "hazir": "Harmony, intuition"
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "Uyum, sezgi"
+   "tr": "Kararsızlık",
+   "hazir": "Indecision"
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "Kararsızlık"
+   "tr": "Sanatçı",
+   "hazir": "Artist"
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "Sanatçı"
+   "tr": "Yaratıcılık, ifade",
+   "hazir": "Creativity, expression"
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "Yaratıcılık, ifade"
+   "tr": "Dağınıklık",
+   "hazir": "Scattered energy"
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "Dağınıklık"
+   "tr": "Kurucu",
+   "hazir": "Builder"
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "Kurucu"
+   "tr": "Düzen, emek",
+   "hazir": "Order, hard work"
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "Düzen, emek"
+   "tr": "Katılık",
+   "hazir": "Rigidity"
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Katılık"
+   "tr": "Özgür ruh",
+   "hazir": "Free spirit"
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "Özgür ruh"
+   "tr": "Değişim, macera",
+   "hazir": "Change, adventure"
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "Değişim, macera"
+   "tr": "Savrukluk",
+   "hazir": "Restlessness"
   },
   {
    "id": 106,
    "tur": "html",
-   "tr": "Savrukluk"
+   "tr": "Koruyucu",
+   "hazir": "Protector"
   },
   {
    "id": 107,
    "tur": "html",
-   "tr": "Koruyucu"
+   "tr": "Sorumluluk, sevgi",
+   "hazir": "Responsibility, love"
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "Sorumluluk, sevgi"
+   "tr": "Aşırı fedakârlık",
+   "hazir": "Oversacrificing"
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Aşırı fedakârlık"
+   "tr": "Arayışçı",
+   "hazir": "Seeker"
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "Arayışçı"
+   "tr": "Bilgelik, içe dönüş",
+   "hazir": "Wisdom, introspection"
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "Bilgelik, içe dönüş"
+   "tr": "İzolasyon",
+   "hazir": "Isolation"
   },
   {
    "id": 112,
-   "tur": "html",
-   "tr": "İzolasyon"
-  },
-  {
-   "id": 113,
    "tur": "html",
    "tr": "Yönetici",
    "hazir": "Ruler"
   },
   {
+   "id": 113,
+   "tur": "html",
+   "tr": "Güç, bolluk",
+   "hazir": "Power, abundance"
+  },
+  {
    "id": 114,
    "tur": "html",
-   "tr": "Güç, bolluk"
+   "tr": "Materyalizm",
+   "hazir": "Materialism"
   },
   {
    "id": 115,
    "tur": "html",
-   "tr": "Materyalizm"
+   "tr": "Hümanist",
+   "hazir": "Humanitarian"
   },
   {
    "id": 116,
    "tur": "html",
-   "tr": "Hümanist"
+   "tr": "Tamamlanma, şefkat",
+   "hazir": "Completion, compassion"
   },
   {
    "id": 117,
    "tur": "html",
-   "tr": "Tamamlanma, şefkat"
+   "tr": "Sınır koyamama",
+   "hazir": "Trouble setting boundaries"
   },
   {
    "id": 118,
    "tur": "html",
-   "tr": "Sınır koyamama"
+   "tr": "Usta Sayılar: 11, 22, 33",
+   "hazir": "Master Numbers: 11, 22, 33"
   },
   {
    "id": 119,
    "tur": "html",
-   "tr": "Usta Sayılar: 11, 22, 33"
+   "tr": "Kısa cevap",
+   "hazir": "Short answer"
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "Kısa cevap",
-   "hazir": "Short answer"
+   "tr": "11, 22 ve 33 usta sayılardır: daha yüksek bir potansiyel ve sorumluluk taşırlar, bu yüzden tek haneye indirgenmezler. 11 sezgi ve ilhamı, 22 büyük vizyonu somuta çevirmeyi, 33 koşulsuz sevgi ve öğretmenliği simgeler.",
+   "hazir": "11, 22 and 33 are master numbers: they carry greater potential and greater responsibility, so they aren’t reduced to a single digit. 11 stands for intuition and inspiration, 22 for turning a big vision into something real, and 33 for unconditional love and teaching."
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "11, 22 ve 33 usta sayılardır: daha yüksek bir potansiyel ve sorumluluk taşırlar, bu yüzden tek haneye indirgenmezler. 11 sezgi ve ilhamı, 22 büyük vizyonu somuta çevirmeyi, 33 koşulsuz sevgi ve öğretmenliği simgeler."
+   "tr": "11 Sayısı — Işık Taşıyıcı",
+   "hazir": "Number 11 — The Light Bearer"
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "11 Sayısı — Işık Taşıyıcı"
+   "tr": "Yüksek sezgi, ilham ve ruhsal farkındalık. 2'nin uyumunu daha yüksek bir titreşimde taşır; potansiyeli büyük, ama gerginliği de.",
+   "hazir": "Heightened intuition, inspiration and spiritual awareness. It carries the harmony of 2 at a higher vibration; great potential, and great tension too."
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "Yüksek sezgi, ilham ve ruhsal farkındalık. 2'nin uyumunu daha yüksek bir titreşimde taşır; potansiyeli büyük, ama gerginliği de."
+   "tr": "22 Sayısı — Usta Mimar",
+   "hazir": "Number 22 — The Master Builder"
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "22 Sayısı — Usta Mimar"
+   "tr": "Büyük hayalleri somut yapılara çeviren sayı. 4'ün düzenini geniş bir vizyonla birleştirir; en güçlü \"kurucu\" titreşimlerinden biri.",
+   "hazir": "The number that turns big dreams into real structures. It combines the order of 4 with a wide vision; one of the strongest “builder” vibrations."
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "Büyük hayalleri somut yapılara çeviren sayı. 4'ün düzenini geniş bir vizyonla birleştirir; en güçlü \"kurucu\" titreşimlerinden biri."
+   "tr": "33 Sayısı — Usta Öğretmen",
+   "hazir": "Number 33 — The Master Teacher"
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "33 Sayısı — Usta Öğretmen"
+   "tr": "Koşulsuz sevgi, şifa ve hizmet. 6'nın sorumluluğunu en yüksek düzeyde taşır; nadir görülen, adanmış bir titreşimdir.",
+   "hazir": "Unconditional love, healing and service. It carries the responsibility of 6 at its highest level; a rare, devoted vibration."
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "Koşulsuz sevgi, şifa ve hizmet. 6'nın sorumluluğunu en yüksek düzeyde taşır; nadir görülen, adanmış bir titreşimdir."
+   "tr": "Usta sayılar bir \"üstünlük\" değil, bir <strong>çağrı</strong> gibi düşünülür: taşıması da, dengelemesi de emek ister. Çoğu kişi zaman zaman usta sayının yüksek titreşimini, zaman zaman da onun tek haneli köküne (11→2, 22→4, 33→6) iner.",
+   "hazir": "Master numbers are seen less as a “superiority” and more as a <strong>calling</strong>: carrying them and balancing them both take work. Most people live the master number’s high vibration some of the time, and drop to its single-digit root (11→2, 22→4, 33→6) at other times."
   },
   {
    "id": 128,
    "tur": "html",
-   "tr": "Usta sayılar bir \"üstünlük\" değil, bir <strong>çağrı</strong> gibi düşünülür: taşıması da, dengelemesi de emek ister. Çoğu kişi zaman zaman usta sayının yüksek titreşimini, zaman zaman da onun tek haneli köküne (11→2, 22→4, 33→6) iner."
+   "tr": "Kendi Sayını Nasıl Bulursun?",
+   "hazir": "How Do You Find Your Own Number?"
   },
   {
    "id": 129,
    "tur": "html",
-   "tr": "Kendi Sayını Nasıl Bulursun?"
+   "tr": "Kısa cevap",
+   "hazir": "Short answer"
   },
   {
    "id": 130,
    "tur": "html",
-   "tr": "Kısa cevap",
-   "hazir": "Short answer"
+   "tr": "Doğum tarihindeki bütün rakamları topla, sonucu tek haneye indir; 11, 22, 33 çıkarsa orada dur. İsminin sayısı ise harflerin sayısal karşılıklarından hesaplanır ve karakterine ayrı bir katman ekler.",
+   "hazir": "Add up all the digits in your birth date and reduce the result to one digit; if you get 11, 22 or 33, stop there. Your name number is calculated from the numerical values of the letters and adds a separate layer to your character."
   },
   {
    "id": 131,
    "tur": "html",
-   "tr": "Doğum tarihindeki bütün rakamları topla, sonucu tek haneye indir; 11, 22, 33 çıkarsa orada dur. İsminin sayısı ise harflerin sayısal karşılıklarından hesaplanır ve karakterine ayrı bir katman ekler."
+   "tr": "<strong>Yaşam yolu sayın:</strong> Doğum tarihini yukarıdaki gibi indir. En temel ve en çok kullanılan sayı budur; ana yaşam temanı verir. Hesaplamayı <a href=\"/yasam-yolu.html\">Yaşam Yolu Sayın</a> aracıyla saniyede yapabilirsin.",
+   "hazir": "<strong>Your Life Path Number:</strong> Reduce your birth date as shown above. This is the most basic and most widely used number; it gives your main life theme. You can do the calculation in a second with the <a href=\"/yasam-yolu.html\">Your Life Path Number</a> tool."
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "<strong>Yaşam yolu sayın:</strong> Doğum tarihini yukarıdaki gibi indir. En temel ve en çok kullanılan sayı budur; ana yaşam temanı verir. Hesaplamayı <a href=\"/yasam-yolu.html\">Yaşam Yolu Sayın</a> aracıyla saniyede yapabilirsin."
+   "tr": "<strong>İsim (ifade) sayın:</strong> Adının harflerini sayıya çevirip toplarsın; yeteneklerini ve dışa vuran ifadeni anlatır. Nasıl hesaplandığını <a href=\"/isim-numerolojisi.html\">İsim numerolojisi</a> yazısında adım adım gösteriyoruz; <a href=\"/isim-titresimi.html\">İsminin Titreşimi</a> aracıyla da anında görebilirsin.",
+   "hazir": "<strong>Your name (Expression) number:</strong> You turn the letters of your name into numbers and add them up; it describes your talents and how you express yourself outwardly. We show how it’s calculated step by step in our <a href=\"/isim-numerolojisi.html\">Name numerology</a> article, and you can see yours instantly with the <a href=\"/isim-titresimi.html\">Your Name’s Vibration</a> tool."
   },
   {
    "id": 133,
    "tur": "html",
-   "tr": "<strong>İsim (ifade) sayın:</strong> Adının harflerini sayıya çevirip toplarsın; yeteneklerini ve dışa vuran ifadeni anlatır. Nasıl hesaplandığını <a href=\"/isim-numerolojisi.html\">İsim numerolojisi</a> yazısında adım adım gösteriyoruz; <a href=\"/isim-titresimi.html\">İsminin Titreşimi</a> aracıyla da anında görebilirsin."
+   "tr": "<strong>Bütüne bak:</strong> Tek bir sayıyı mutlak kabul etme. Yaşam yolu, isim sayısı ve doğum tarihinin bütünü birlikte daha isabetli bir portre çizer.",
+   "hazir": "<strong>Look at the whole:</strong> Don’t treat any single number as absolute. Your Life Path, name number and full birth date together paint a more accurate portrait."
   },
   {
    "id": 134,
    "tur": "html",
-   "tr": "<strong>Bütüne bak:</strong> Tek bir sayıyı mutlak kabul etme. Yaşam yolu, isim sayısı ve doğum tarihinin bütünü birlikte daha isabetli bir portre çizer."
+   "tr": "Pisagor mu, Kildani mi?",
+   "hazir": "Pythagorean or Chaldean?"
   },
   {
    "id": 135,
-   "tur": "html",
-   "tr": "Pisagor mu, Kildani mi?"
-  },
-  {
-   "id": 136,
    "tur": "html",
    "tr": "Kısa cevap",
    "hazir": "Short answer"
   },
   {
+   "id": 136,
+   "tur": "html",
+   "tr": "İki ana numeroloji sistemi vardır. Pisagor sistemi harfleri 1-9 arası sıralı biçimde eşler ve en yaygın olanıdır. Kildani (Chaldean) sistemi ise sese dayalı, daha eski bir eşleştirme kullanır. İkisi isim sayısında farklı sonuç verebilir; yaşam yolu sayısı ise doğum tarihinden çıktığı için değişmez.",
+   "hazir": "There are two main numerology systems. The Pythagorean system assigns letters to 1–9 in order and is the most common. The Chaldean system uses an older, sound-based assignment. The two can give different name numbers, but your Life Path Number doesn’t change, because it comes from your birth date."
+  },
+  {
    "id": 137,
    "tur": "html",
-   "tr": "İki ana numeroloji sistemi vardır. Pisagor sistemi harfleri 1-9 arası sıralı biçimde eşler ve en yaygın olanıdır. Kildani (Chaldean) sistemi ise sese dayalı, daha eski bir eşleştirme kullanır. İkisi isim sayısında farklı sonuç verebilir; yaşam yolu sayısı ise doğum tarihinden çıktığı için değişmez."
+   "tr": "Astro Yuvam araç ve raporlarında sayıları gerçek hesaplamayla, tutarlı bir sistemle çıkarırız. Doğum tarihinden gelen yaşam yolu sayısı her iki sistemde de aynıdır; farklılık daha çok isim hesabında ortaya çıkar. Numerolojinin tarot-arkana ile buluştuğu <strong>Kader Matrisi</strong> sistemini merak ediyorsan, doğum tarihinden 22 Büyük Arkana ile çıkan sembolik haritayı <a href=\"/kader-matrisi-nedir.html\">Kader Matrisi nedir?</a> yazısında anlatıyoruz.",
+   "hazir": "In Astro Yuvam’s tools and reports, we work out numbers with real calculations and one consistent system. The Life Path Number from your birth date is the same in both systems; the difference shows up mostly in name calculations. If you’re curious about the <strong>Destiny Matrix</strong>, where numerology meets the tarot arcana, we explain the symbolic map drawn from your birth date with the 22 Major Arcana in our <a href=\"/kader-matrisi-nedir.html\">What is the Destiny Matrix?</a> article."
   },
   {
    "id": 138,
    "tur": "html",
-   "tr": "Astro Yuvam araç ve raporlarında sayıları gerçek hesaplamayla, tutarlı bir sistemle çıkarırız. Doğum tarihinden gelen yaşam yolu sayısı her iki sistemde de aynıdır; farklılık daha çok isim hesabında ortaya çıkar. Numerolojinin tarot-arkana ile buluştuğu <strong>Kader Matrisi</strong> sistemini merak ediyorsan, doğum tarihinden 22 Büyük Arkana ile çıkan sembolik haritayı <a href=\"/kader-matrisi-nedir.html\">Kader Matrisi nedir?</a> yazısında anlatıyoruz."
+   "tr": "Sayılar, kendini tanımanın sade ve şaşırtıcı biçimde derin bir yoludur. Yaşam yolu sayın ana temanı fısıldar; ama onu nasıl yaşayacağın — ışığını mı yoksa gölgesini mi büyüteceğin — her zaman senin elinde.",
+   "hazir": "Numbers are a simple and surprisingly deep way to get to know yourself. Your Life Path Number whispers your main theme; but how you live it — whether you grow its light or its shadow — is always up to you."
   },
   {
    "id": 139,
    "tur": "html",
-   "tr": "Sayılar, kendini tanımanın sade ve şaşırtıcı biçimde derin bir yoludur. Yaşam yolu sayın ana temanı fısıldar; ama onu nasıl yaşayacağın — ışığını mı yoksa gölgesini mi büyüteceğin — her zaman senin elinde."
+   "tr": "Kendi sayını ve haritanı keşfet",
+   "hazir": "Discover your number and your chart"
   },
   {
    "id": 140,
    "tur": "html",
-   "tr": "Kendi sayını ve haritanı keşfet"
+   "tr": "Yaşam Yolu Sayını ücretsiz hesapla →",
+   "hazir": "Calculate your Life Path Number free →"
   },
   {
    "id": 141,
-   "tur": "html",
-   "tr": "Yaşam Yolu Sayını ücretsiz hesapla →"
-  },
-  {
-   "id": 142,
    "tur": "html",
    "tr": "Sık Sorulan Sorular",
    "hazir": "Frequently Asked Questions"
   },
   {
+   "id": 142,
+   "tur": "html",
+   "tr": "Aynı yaşam yolu sayısına sahip herkes aynı mı olur?",
+   "hazir": "Is everyone with the same Life Path Number the same?"
+  },
+  {
    "id": 143,
    "tur": "html",
-   "tr": "Aynı yaşam yolu sayısına sahip herkes aynı mı olur?"
+   "tr": "Hayır. Yaşam yolu sayısı ana temayı verir; ama isim sayısı, doğum tarihinin bütünü ve kişinin kendi seçimleri tabloyu benzersiz kılar. Sayı bir eğilim çerçevesidir, bir kalıp değil.",
+   "hazir": "No. Your Life Path Number gives the main theme, but your name number, your full birth date and your own choices make the picture unique. A number is a framework of tendencies, not a mold."
   },
   {
    "id": 144,
    "tur": "html",
-   "tr": "Hayır. Yaşam yolu sayısı ana temayı verir; ama isim sayısı, doğum tarihinin bütünü ve kişinin kendi seçimleri tabloyu benzersiz kılar. Sayı bir eğilim çerçevesidir, bir kalıp değil."
+   "tr": "Usta sayıyı (11, 22, 33) her zaman böyle mi yazmalıyım?",
+   "hazir": "Should I always write a master number (11, 22, 33) as it is?"
   },
   {
    "id": 145,
    "tur": "html",
-   "tr": "Usta sayıyı (11, 22, 33) her zaman böyle mi yazmalıyım?"
+   "tr": "Hesaplamada indirgemeden bırakırsın. Ama günlük hayatta çoğu kişi hem usta sayının yüksek titreşimini hem de onun tek haneli kökünü (11→2, 22→4, 33→6) yaşar. İkisini birlikte düşünmek en isabetlisidir.",
+   "hazir": "In the calculation, you leave it unreduced. But in everyday life, most people live both the master number’s high vibration and its single-digit root (11→2, 22→4, 33→6). Thinking about the two together is the most accurate approach."
   },
   {
    "id": 146,
    "tur": "html",
-   "tr": "Hesaplamada indirgemeden bırakırsın. Ama günlük hayatta çoğu kişi hem usta sayının yüksek titreşimini hem de onun tek haneli kökünü (11→2, 22→4, 33→6) yaşar. İkisini birlikte düşünmek en isabetlisidir."
+   "tr": "0 rakamının bir anlamı var mı?",
+   "hazir": "Does the number 0 have a meaning?"
   },
   {
    "id": 147,
    "tur": "html",
-   "tr": "0 rakamının bir anlamı var mı?"
+   "tr": "0 tek başına bir yaşam yolu sayısı olmaz; toplamda yer alır ama titreşimi indirgemede erir. Numerolojide asıl anlamlar 1-9 ile usta sayılarda toplanır.",
+   "hazir": "0 is never a Life Path Number on its own; it appears in the total, but its vibration dissolves in the reduction. In numerology, the main meanings sit in 1–9 and the master numbers."
   },
   {
    "id": 148,
    "tur": "html",
-   "tr": "0 tek başına bir yaşam yolu sayısı olmaz; toplamda yer alır ama titreşimi indirgemede erir. Numerolojide asıl anlamlar 1-9 ile usta sayılarda toplanır."
+   "tr": "Numeroloji ile astroloji aynı şey mi?",
+   "hazir": "Are numerology and astrology the same thing?"
   },
   {
    "id": 149,
    "tur": "html",
-   "tr": "Numeroloji ile astroloji aynı şey mi?"
+   "tr": "Hayır, ayrı sistemlerdir; ama sık birlikte kullanılır. Astroloji gökyüzünü, numeroloji sayıları temel alır. İkisi de kesin kehanet değil, kendini tanımak için sembolik birer dildir.",
+   "hazir": "No, they’re separate systems, but they’re often used together. Astrology is based on the sky, numerology on numbers. Neither is a definitive prediction; both are symbolic languages for getting to know yourself."
   },
   {
    "id": 150,
-   "tur": "html",
-   "tr": "Hayır, ayrı sistemlerdir; ama sık birlikte kullanılır. Astroloji gökyüzünü, numeroloji sayıları temel alır. İkisi de kesin kehanet değil, kendini tanımak için sembolik birer dildir."
-  },
-  {
-   "id": 151,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 152,
+   "id": 151,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 153,
+   "id": 152,
    "tur": "html",
    "tr": "Tüm sayılarını tek raporda gör",
    "hazir": "See all your numbers in one report"
   },
   {
-   "id": 154,
+   "id": 153,
    "tur": "html",
    "tr": "<b>Kişisel Numeroloji</b><span>Yaşam Yolu, İfade, Ruh Güdüsü, karmik borçlar, 4 zirve ve bu yılın kişisel sayıları (Pisagor).</span><em>13+ sayfa PDF · ₺250</em>",
    "hazir": "<b>Personal Numerology</b><span>Life Path, Expression, Soul Urge, karmic debts, the 4 pinnacles and this year’s personal numbers (Pythagorean).</span><em>13+ page PDF · {{PRICE:numeroloji}}</em>"
   },
   {
-   "id": 155,
+   "id": 154,
    "tur": "html",
    "tr": "<b>Kader Matrisi</b><span>22 Büyük Arkana oktagramı: karmik kuyruk, aşk-para-yetenek hatları, çakralar, blokajlar ve yaş dönemleri.</span><em>24+ sayfa PDF · ₺300</em>",
    "hazir": "<b>Destiny Matrix</b><span>The 22 Major Arcana octagram: karmic tail, love, money and talent lines, chakras, blocks and age periods.</span><em>24+ page PDF · {{PRICE:matrix}}</em>"
   },
   {
-   "id": 156,
+   "id": 155,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 157,
+   "id": 156,
    "tur": "html",
    "tr": "İlgili İçerikler",
    "hazir": "Related Reading"
   },
   {
+   "id": 157,
+   "tur": "html",
+   "tr": "\n      <a href=\"/yasam-yolu-sayisi-nedir.html\">Yaşam yolu sayısı nedir?</a>\n      <a href=\"/isim-numerolojisi.html\">İsim numerolojisi</a>\n      <a href=\"/kader-matrisi-nedir.html\">Kader Matrisi nedir?</a>\n      <a href=\"/astroloji-nedir.html\">Astroloji nedir?</a>\n      <a href=\"/yasam-yolu.html\">Yaşam Yolu Sayın (araç)</a>\n    <!--AYBAG:ilgili--><a href=\"/numeroloji-analizi.html\">Kişisel Numeroloji</a><a href=\"/kader-matrisi-analizi.html\">Kader Matrisi</a><!--/AYBAG:ilgili-->",
+   "hazir": "\n      <a href=\"/yasam-yolu-sayisi-nedir.html\">What is a Life Path Number?</a>\n      <a href=\"/isim-numerolojisi.html\">Name numerology</a>\n      <a href=\"/kader-matrisi-nedir.html\">What is the Destiny Matrix?</a>\n      <a href=\"/astroloji-nedir.html\">What is astrology?</a>\n      <a href=\"/yasam-yolu.html\">Your Life Path Number (tool)</a>\n    <!--AYBAG:ilgili--><a href=\"/numeroloji-analizi.html\">Personal Numerology</a><a href=\"/kader-matrisi-analizi.html\">Destiny Matrix</a><!--/AYBAG:ilgili-->"
+  },
+  {
    "id": 158,
    "tur": "html",
-   "tr": "\n      <a href=\"/yasam-yolu-sayisi-nedir.html\">Yaşam yolu sayısı nedir?</a>\n      <a href=\"/isim-numerolojisi.html\">İsim numerolojisi</a>\n      <a href=\"/kader-matrisi-nedir.html\">Kader Matrisi nedir?</a>\n      <a href=\"/astroloji-nedir.html\">Astroloji nedir?</a>\n      <a href=\"/yasam-yolu.html\">Yaşam Yolu Sayın (araç)</a>\n    <!--AYBAG:ilgili--><a href=\"/numeroloji-analizi.html\">Kişisel Numeroloji</a><a href=\"/kader-matrisi-analizi.html\">Kader Matrisi</a><!--/AYBAG:ilgili-->"
+   "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz, tıbbi, hukuki veya finansal tavsiye yerine geçmez. Numeroloji bir öz-tanıma dilidir. Kararlar her zaman senindir.",
+   "hazir": "Astro Yuvam content is meant for self-awareness and guidance; it isn’t a definitive prediction and doesn’t replace medical, legal or financial advice. Numerology is a language for getting to know yourself. The decisions are always yours."
   },
   {
    "id": 159,
-   "tur": "html",
-   "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz, tıbbi, hukuki veya finansal tavsiye yerine geçmez. Numeroloji bir öz-tanıma dilidir. Kararlar her zaman senindir."
-  },
-  {
-   "id": 160,
    "tur": "html",
    "tr": "← Tüm yazılar: Yıldız Günlüğü",
    "hazir": "← All articles: Star Journal"
   },
   {
-   "id": 161,
+   "id": 160,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 162,
+   "id": 161,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 163,
+   "id": 162,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 164,
+   "id": 163,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

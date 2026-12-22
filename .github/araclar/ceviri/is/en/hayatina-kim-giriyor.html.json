@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,37 +35,43 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Hayatına Kim Giriyor? Sinastri Ev Yerleşimi Hesaplama | Astro Yuvam"
+   "tr": "Hayatına Kim Giriyor? Sinastri Ev Yerleşimi Hesaplama | Astro Yuvam",
+   "hazir": "Synastry House Overlay Calculator: Who's Entering Your Life? | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Onun gezegenleri senin hangi evine düşüyor? 9. ev yurt dışı, 4. ev taşınma, 5. ev aşk, 7. ev ciddi ilişki… İki doğum bilgisiyle sinastri ev yerleşimini ücretsiz hesapla, sonucu ona gönder.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Which of your houses do their planets fall in? 9th house travel, 4th moving, 5th romance, 7th commitment… A free synastry house overlay calculator to share."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Hayatına Kim Giriyor? | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Who's Entering Your Life? | Astro Yuvam"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Onun gezegenleri senin hangi evine düşüyor? Yurt dışı mı, taşınma mı, aşk mı… ücretsiz hesapla, ona gönder.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Which of your houses do their planets fall in? Travel abroad, a move, romance… Calculate it for free and send them the result."
   },
   {
    "id": 9,
    "tur": "attr",
    "tr": "Hayatına Kim Giriyor? | Astro Yuvam",
-   "ad": "meta:twitter:title"
+   "ad": "meta:twitter:title",
+   "hazir": "Who's Entering Your Life? | Astro Yuvam"
   },
   {
    "id": 10,
    "tur": "attr",
    "tr": "Onun gezegenleri senin hangi evine düşüyor? Ücretsiz hesapla, ona gönder.",
-   "ad": "meta:twitter:description"
+   "ad": "meta:twitter:description",
+   "hazir": "Which of your houses do their planets fall in? Calculate it for free and send it to them."
   },
   {
    "id": 11,
@@ -80,6 +87,18 @@
     "Gezegen konumları Swiss Ephemeris ile, evler Placidus sistemiyle hesaplanır; ücretli Sinastri raporumuzun kullandığı motorla aynıdır. Yapay zekâ tahmini yoktur, her yerleşim gerçek hesaptır.",
     "Hangi ev ne anlatır?",
     "1. ev görünüş ve tavır, 2. ev para ve özgüven, 3. ev konuşma ve mesajlaşma, 4. ev ev ve aile, 5. ev aşk ve eğlence, 6. ev günlük düzen, 7. ev ciddi ilişki, 8. ev derin bağ ve tutku, 9. ev yolculuk ve yurt dışı, 10. ev kariyer, 11. ev arkadaşlar ve hayaller, 12. ev iç dünya ve gizli bağlar."
+   ],
+   "hazir": [
+    "What is a house overlay (synastry house placement)?",
+    "When two people's birth charts are laid over each other, you look at which of one person's houses the other person's planets fall into. Each house is an area of life, and whoever has a planet there touches that area. For example, if someone's Sun falls in your 9th house, they come into your life through travel, living abroad and things that broaden your horizons.",
+    "Do I need a birth time?",
+    "Houses depend on birth time. To see which of your houses their planets fall into, you need your birth time; to see their houses that your planets fall into, you need theirs. For anyone whose birth time is unknown, the fast-moving Moon and the rising sign are left out; the other planets are still calculated accurately.",
+    "Is this tool only for couples?",
+    "No. It works for a friend, a sibling, a parent, a business partner or someone you've just met: it shows which area of each other's lives you touch.",
+    "How are the results calculated?",
+    "Planet positions are calculated with the Swiss Ephemeris and houses with the Placidus system, using the same engine as our paid Synastry Report. There's no AI guesswork; every placement is a real calculation.",
+    "What does each house describe?",
+    "1st house: looks and attitude; 2nd house: money and self-worth; 3rd house: talking and texting; 4th house: home and family; 5th house: romance and fun; 6th house: daily routine; 7th house: committed relationship; 8th house: deep bond and passion; 9th house: travel and life abroad; 10th house: career; 11th house: friends and dreams; 12th house: inner world and hidden bonds."
    ]
   },
   {
@@ -87,6 +106,11 @@
    "tur": "jsonld",
    "tr": [
     "Hayatına Kim Giriyor? — Sinastri Ev Yerleşimi Hesaplama",
+    "LifestyleApplication",
+    "Web"
+   ],
+   "hazir": [
+    "Who's Entering Your Life? — Synastry House Overlay Calculator",
     "LifestyleApplication",
     "Web"
    ]
@@ -151,390 +175,431 @@
   {
    "id": 22,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 23,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 23,
+   "tur": "html",
+   "tr": "Hayatına Kim Giriyor?",
+   "hazir": "Who's Entering Your Life?"
+  },
+  {
    "id": 24,
    "tur": "html",
-   "tr": "Hayatına Kim Giriyor?"
+   "tr": "Onun gezegenleri senin hangi evine düşüyor? 9. ev yurt dışı, 4. ev taşınma, 5. ev aşk, 7. ev ciddi ilişki… İki doğum bilgisiyle öğren, sonra ona gönder.",
+   "hazir": "Which of your houses do their planets fall in? 9th house: life abroad, 4th house: moving, 5th house: romance, 7th house: commitment… Find out with two sets of birth details, then send it to them."
   },
   {
    "id": 25,
-   "tur": "html",
-   "tr": "Onun gezegenleri senin hangi evine düşüyor? 9. ev yurt dışı, 4. ev taşınma, 5. ev aşk, 7. ev ciddi ilişki… İki doğum bilgisiyle öğren, sonra ona gönder."
-  },
-  {
-   "id": 26,
    "tur": "html",
    "tr": "Sen",
    "hazir": "You"
   },
   {
-   "id": 27,
+   "id": 26,
    "tur": "html",
-   "tr": "✓ Senin bilgilerin üye panelinden dolduruldu."
+   "tr": "✓ Senin bilgilerin üye panelinden dolduruldu.",
+   "hazir": "✓ Your details were filled in from your member panel."
   },
   {
-   "id": 28,
+   "id": 27,
    "tur": "html",
    "tr": "İsim (isteğe bağlı)",
    "hazir": "Name (optional)"
   },
   {
-   "id": 29,
+   "id": 28,
    "tur": "attr",
    "tr": "Adın",
    "ad": "placeholder",
    "hazir": "Your name"
   },
   {
-   "id": 30,
+   "id": 29,
    "tur": "html",
    "tr": "Doğum tarihi",
    "hazir": "Birth date"
   },
   {
-   "id": 31,
+   "id": 30,
    "tur": "attr",
    "tr": "Doğum tarihi (gün.ay.yıl)",
    "ad": "aria-label",
    "hazir": "Birth date (day.month.year)"
   },
   {
-   "id": 32,
+   "id": 31,
    "tur": "html",
    "tr": "Doğum saati",
    "hazir": "Birth time"
   },
   {
-   "id": 33,
+   "id": 32,
    "tur": "attr",
    "tr": "Doğum saati (saat:dakika)",
    "ad": "aria-label",
    "hazir": "Birth time (hours:minutes)"
   },
   {
-   "id": 34,
+   "id": 33,
    "tur": "html",
-   "tr": "<input type=\"checkbox\" id=\"asaatyok\"> Saatini bilmiyorum"
+   "tr": "<input type=\"checkbox\" id=\"asaatyok\"> Saatini bilmiyorum",
+   "hazir": "<input type=\"checkbox\" id=\"asaatyok\"> I don't know my birth time"
   },
   {
-   "id": 35,
+   "id": 34,
    "tur": "html",
    "tr": "Doğum yeri",
    "hazir": "Birthplace"
   },
   {
-   "id": 36,
+   "id": 35,
    "tur": "attr",
    "tr": "Şehir, Ülke — örn. İzmir, Türkiye",
    "ad": "placeholder",
    "hazir": "City, Country — e.g. London, United Kingdom"
   },
   {
-   "id": 37,
+   "id": 36,
    "tur": "html",
-   "tr": "O"
+   "tr": "O",
+   "hazir": "Them"
   },
   {
-   "id": 38,
+   "id": 37,
    "tur": "html",
    "tr": "İsim (isteğe bağlı)",
    "hazir": "Name (optional)"
   },
   {
-   "id": 39,
+   "id": 38,
    "tur": "attr",
    "tr": "Onun adı",
-   "ad": "placeholder"
+   "ad": "placeholder",
+   "hazir": "Their name"
   },
   {
-   "id": 40,
+   "id": 39,
    "tur": "html",
    "tr": "Doğum tarihi",
    "hazir": "Birth date"
   },
   {
-   "id": 41,
+   "id": 40,
    "tur": "attr",
    "tr": "Doğum tarihi (gün.ay.yıl)",
    "ad": "aria-label",
    "hazir": "Birth date (day.month.year)"
   },
   {
-   "id": 42,
+   "id": 41,
    "tur": "html",
    "tr": "Doğum saati",
    "hazir": "Birth time"
   },
   {
-   "id": 43,
+   "id": 42,
    "tur": "attr",
    "tr": "Doğum saati (saat:dakika)",
    "ad": "aria-label",
    "hazir": "Birth time (hours:minutes)"
   },
   {
-   "id": 44,
+   "id": 43,
    "tur": "html",
-   "tr": "<input type=\"checkbox\" id=\"bsaatyok\"> Saatini bilmiyorum"
+   "tr": "<input type=\"checkbox\" id=\"bsaatyok\"> Saatini bilmiyorum",
+   "hazir": "<input type=\"checkbox\" id=\"bsaatyok\"> I don't know their birth time"
   },
   {
-   "id": 45,
+   "id": 44,
    "tur": "html",
    "tr": "Doğum yeri",
    "hazir": "Birthplace"
   },
   {
-   "id": 46,
+   "id": 45,
    "tur": "attr",
    "tr": "Şehir, Ülke — örn. İzmir, Türkiye",
    "ad": "placeholder",
    "hazir": "City, Country — e.g. London, United Kingdom"
   },
   {
+   "id": 46,
+   "tur": "html",
+   "tr": "Onun senin evlerine düşüşü için <b>senin</b> doğum saatin, senin onun evlerine düşüşün için <b>onun</b> saati gerekir. İkisinden biri yeterli; ikisi de varsa iki yönü de görürsün.",
+   "hazir": "To see their planets in your houses you need <b>your</b> birth time; to see your planets in their houses you need <b>theirs</b>. One of the two is enough; if you have both, you'll see both directions."
+  },
+  {
    "id": 47,
    "tur": "html",
-   "tr": "Onun senin evlerine düşüşü için <b>senin</b> doğum saatin, senin onun evlerine düşüşün için <b>onun</b> saati gerekir. İkisinden biri yeterli; ikisi de varsa iki yönü de görürsün."
+   "tr": "🔮 Hayatıma Kim Giriyor?",
+   "hazir": "🔮 Who's Entering My Life?"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "🔮 Hayatıma Kim Giriyor?"
+   "tr": "Onun sende dokunduğu alanlar",
+   "hazir": "Where they touch your life"
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "Onun sende dokunduğu alanlar"
+   "tr": "Senin onda dokunduğun alanlar",
+   "hazir": "Where you touch theirs"
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Senin onda dokunduğun alanlar"
+   "tr": "📤 Sonucu ona gönder",
+   "hazir": "📤 Send them the result"
   },
   {
    "id": 51,
-   "tur": "html",
-   "tr": "📤 Sonucu ona gönder"
-  },
-  {
-   "id": 52,
    "tur": "html",
    "tr": "Metni kopyala",
    "hazir": "Copy text"
   },
   {
+   "id": 52,
+   "tur": "html",
+   "tr": "Başka biriyle dene",
+   "hazir": "Try with someone else"
+  },
+  {
    "id": 53,
    "tur": "html",
-   "tr": "Başka biriyle dene"
+   "tr": "\n    <a class=\"cta\" href=\"/sinastri-uyum-analizi.html\">Aranızdaki bağın tamamı için Sinastri Raporu →</a>\n  ",
+   "hazir": "\n    <a class=\"cta\" href=\"/sinastri-uyum-analizi.html\">For the full picture of your bond, see the Synastry Report →</a>\n  "
   },
   {
    "id": 54,
-   "tur": "html",
-   "tr": "\n    <a class=\"cta\" href=\"/sinastri-uyum-analizi.html\">Aranızdaki bağın tamamı için Sinastri Raporu →</a>\n  "
-  },
-  {
-   "id": 55,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 56,
+   "id": 55,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 57,
+   "id": 56,
    "tur": "html",
-   "tr": "İlişkinin kendi haritasını gör"
+   "tr": "İlişkinin kendi haritasını gör",
+   "hazir": "See your relationship's own chart"
   },
   {
-   "id": 58,
+   "id": 57,
    "tur": "html",
    "tr": "<b>İlişki Haritası — Kompozit ve Davison</b><span>İlişkinin kendi haritası: özü, en güçlü yanı, en büyük sınavı ve önümüzdeki 15 ay.</span><em>14+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Relationship Chart — Composite &amp; Davison</b><span>The relationship’s own chart: its essence, its greatest strength, its biggest test and the next 15 months.</span><em>14+ page PDF · {{PRICE:iliski_haritasi}}</em>"
   },
   {
-   "id": 59,
+   "id": 58,
    "tur": "html",
    "tr": "<b>Sinastri (İlişki Uyumu)</b><span>İki haritanın karşılaştırması: duygusal, fiziksel, zihinsel uyum ve 12 aylık tarihli ilişki öngörüleri.</span><em>18+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Synastry (Relationship Compatibility)</b><span>A comparison of two charts: emotional, physical and mental compatibility, plus dated relationship forecasts for 12 months.</span><em>18+ page PDF · {{PRICE:sinastri}}</em>"
   },
   {
-   "id": 60,
+   "id": 59,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 60,
+   "tur": "html",
+   "tr": "Ev bindirmesi nedir?",
+   "hazir": "What Is a House Overlay?"
+  },
+  {
    "id": 61,
    "tur": "html",
-   "tr": "Ev bindirmesi nedir?"
+   "tr": "Doğum haritandaki 12 ev, hayatının 12 alanıdır. İki kişinin haritası üst üste konduğunda birinin gezegenleri öbürünün evlerine düşer. Gezegenini senin bir evine düşüren kişi hayatının tam o alanına dokunur. Güneş'i 9. evine düşen biri seni yolculuklara, yurt dışına ya da yeni bir bakış açısına götürür. Venüs'ü 4. evine düşen biri sana ev sıcaklığı verir; birlikte yaşama, taşınma ya da aileyle tanışma teması getirebilir. Astrologlar buna <b>sinastri ev yerleşimi</b> ya da <b>ev bindirmesi</b> der. Bu araç iki yönü de ayrı ayrı gösterir, çünkü etki karşılıklıdır ama simetrik değildir.",
+   "hazir": "The 12 houses in your birth chart are the 12 areas of your life. When two people's charts are laid over each other, one person's planets fall into the other's houses. Whoever has a planet in one of your houses touches exactly that area of your life. Someone whose Sun falls in your 9th house takes you on trips, abroad or toward a new way of seeing things. Someone whose Venus falls in your 4th house brings you a feeling of home, and may bring themes of living together, moving or meeting the family. Astrologers call this <b>synastry house placement</b> or a <b>house overlay</b>. This tool shows both directions separately, because the influence is mutual but not symmetrical."
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "Doğum haritandaki 12 ev, hayatının 12 alanıdır. İki kişinin haritası üst üste konduğunda birinin gezegenleri öbürünün evlerine düşer. Gezegenini senin bir evine düşüren kişi hayatının tam o alanına dokunur. Güneş'i 9. evine düşen biri seni yolculuklara, yurt dışına ya da yeni bir bakış açısına götürür. Venüs'ü 4. evine düşen biri sana ev sıcaklığı verir; birlikte yaşama, taşınma ya da aileyle tanışma teması getirebilir. Astrologlar buna <b>sinastri ev yerleşimi</b> ya da <b>ev bindirmesi</b> der. Bu araç iki yönü de ayrı ayrı gösterir, çünkü etki karşılıklıdır ama simetrik değildir."
+   "tr": "Hangi ev hayatının hangi alanı?",
+   "hazir": "Which House Is Which Area of Your Life?"
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "Hangi ev hayatının hangi alanı?"
+   "tr": "<span class=\"ev-n\">1</span><b>🪞 Görünüş ve tavır</b><span>Yükselenine ya da 1. evine gezegen düşüren kişi tarzını, duruşunu, hatta görünüşünü değiştirir.</span>",
+   "hazir": "<span class=\"ev-n\">1</span><b>🪞 Looks and attitude</b><span>Someone with a planet on your rising sign or in your 1st house changes your style, how you carry yourself, even how you look.</span>"
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "<span class=\"ev-n\">1</span><b>🪞 Görünüş ve tavır</b><span>Yükselenine ya da 1. evine gezegen düşüren kişi tarzını, duruşunu, hatta görünüşünü değiştirir.</span>"
+   "tr": "<span class=\"ev-n\">2</span><b>💰 Para ve özgüven</b><span>Harcama alışkanlıklarına, kazanç yollarına ve kendine verdiğin değere dokunur.</span>",
+   "hazir": "<span class=\"ev-n\">2</span><b>💰 Money and self-worth</b><span>Touches your spending habits, the ways you earn and how much you value yourself.</span>"
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "<span class=\"ev-n\">2</span><b>💰 Para ve özgüven</b><span>Harcama alışkanlıklarına, kazanç yollarına ve kendine verdiğin değere dokunur.</span>"
+   "tr": "<span class=\"ev-n\">3</span><b>💬 Konuşma ve mesajlaşma</b><span>En uzun mesajlaşmalar, sesli mesajlar, kısa yolculuklar bu kişiyle olur.</span>",
+   "hazir": "<span class=\"ev-n\">3</span><b>💬 Talking and texting</b><span>The longest text threads, the voice notes and the short trips all happen with this person.</span>"
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "<span class=\"ev-n\">3</span><b>💬 Konuşma ve mesajlaşma</b><span>En uzun mesajlaşmalar, sesli mesajlar, kısa yolculuklar bu kişiyle olur.</span>"
+   "tr": "<span class=\"ev-n\">4</span><b>🏡 Ev ve aile</b><span>Birlikte yaşama, taşınma, aileyle tanışma; yanında “evdeyim” hissi.</span>",
+   "hazir": "<span class=\"ev-n\">4</span><b>🏡 Home and family</b><span>Living together, moving, meeting the family; that “I'm home” feeling when you're with them.</span>"
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "<span class=\"ev-n\">4</span><b>🏡 Ev ve aile</b><span>Birlikte yaşama, taşınma, aileyle tanışma; yanında “evdeyim” hissi.</span>"
+   "tr": "<span class=\"ev-n\">5</span><b>💘 Aşk ve eğlence</b><span>Flört, sürpriz planlar, eğlence ve yaratıcı işler.</span>",
+   "hazir": "<span class=\"ev-n\">5</span><b>💘 Romance and fun</b><span>Flirting, surprise plans, fun and creative projects.</span>"
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "<span class=\"ev-n\">5</span><b>💘 Aşk ve eğlence</b><span>Flört, sürpriz planlar, eğlence ve yaratıcı işler.</span>"
+   "tr": "<span class=\"ev-n\">6</span><b>🗓️ Günlük düzen</b><span>Spor, beslenme, iş temposu ve alışkanlıkların onunla değişir.</span>",
+   "hazir": "<span class=\"ev-n\">6</span><b>🗓️ Daily routine</b><span>Your workouts, eating habits, work pace and routines change with them.</span>"
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "<span class=\"ev-n\">6</span><b>🗓️ Günlük düzen</b><span>Spor, beslenme, iş temposu ve alışkanlıkların onunla değişir.</span>"
+   "tr": "<span class=\"ev-n\">7</span><b>💍 Ciddi ilişki</b><span>“Biz” duygusu: bağlılık, nişan-evlilik ya da güçlü ortaklık.</span>",
+   "hazir": "<span class=\"ev-n\">7</span><b>💍 Committed relationship</b><span>The sense of “us”: commitment, engagement or marriage, or a strong partnership.</span>"
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "<span class=\"ev-n\">7</span><b>💍 Ciddi ilişki</b><span>“Biz” duygusu: bağlılık, nişan-evlilik ya da güçlü ortaklık.</span>"
+   "tr": "<span class=\"ev-n\">8</span><b>🔥 Derin bağ ve tutku</b><span>Yoğun çekim, sırlar, ortak para ve içten dönüşüm.</span>",
+   "hazir": "<span class=\"ev-n\">8</span><b>🔥 Deep bond and passion</b><span>Intense attraction, secrets, shared money and deep inner change.</span>"
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "<span class=\"ev-n\">8</span><b>🔥 Derin bağ ve tutku</b><span>Yoğun çekim, sırlar, ortak para ve içten dönüşüm.</span>"
+   "tr": "<span class=\"ev-n\">9</span><b>✈️ Yolculuk ve yurt dışı</b><span>Ufkunu açar: seyahat, yurt dışı, yeni bir eğitim ya da bakış açısı.</span>",
+   "hazir": "<span class=\"ev-n\">9</span><b>✈️ Travel and life abroad</b><span>Broadens your horizons: travel, living abroad, new studies or a new outlook.</span>"
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "<span class=\"ev-n\">9</span><b>✈️ Yolculuk ve yurt dışı</b><span>Ufkunu açar: seyahat, yurt dışı, yeni bir eğitim ya da bakış açısı.</span>"
+   "tr": "<span class=\"ev-n\">10</span><b>🏆 Kariyer</b><span>Seni görünür kılar, hedeflerine ve iş hayatına dokunur.</span>",
+   "hazir": "<span class=\"ev-n\">10</span><b>🏆 Career</b><span>Makes you more visible and touches your goals and your working life.</span>"
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "<span class=\"ev-n\">10</span><b>🏆 Kariyer</b><span>Seni görünür kılar, hedeflerine ve iş hayatına dokunur.</span>"
+   "tr": "<span class=\"ev-n\">11</span><b>👯 Arkadaşlar ve hayaller</b><span>Arkadaş grubuna karışır; ortak çevre ve gelecek planları.</span>",
+   "hazir": "<span class=\"ev-n\">11</span><b>👯 Friends and dreams</b><span>Blends into your friend group: a shared circle and plans for the future.</span>"
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "<span class=\"ev-n\">11</span><b>👯 Arkadaşlar ve hayaller</b><span>Arkadaş grubuna karışır; ortak çevre ve gelecek planları.</span>"
+   "tr": "<span class=\"ev-n\">12</span><b>🌙 İç dünya</b><span>Görünmeyen, sezgisel, bazen gizli kalan ama derin bir bağ.</span>",
+   "hazir": "<span class=\"ev-n\">12</span><b>🌙 Inner world</b><span>An unseen, intuitive, sometimes hidden but deep bond.</span>"
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "<span class=\"ev-n\">12</span><b>🌙 İç dünya</b><span>Görünmeyen, sezgisel, bazen gizli kalan ama derin bir bağ.</span>"
+   "tr": "Hangi gezegen nasıl dokunur?",
+   "hazir": "How Does Each Planet Touch Your Life?"
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "Hangi gezegen nasıl dokunur?"
+   "tr": "<b>Güneş</b> o alanı hayatının merkezine taşır. <b>Ay</b> duygusal yakınlık ve güven getirir. <b>Venüs</b> sevgi ve tatlılık, <b>Mars</b> hareket, tutku ve bazen kıvılcım getirir. <b>Merkür</b> o alanı sohbetlerinizin ana konusu yapar. <b>Jüpiter</b> o alanı büyütür ve fırsat açar; <b>Satürn</b> ciddiyet ve kalıcılık ister. Karşı tarafın <b>Yükseleni</b> senin hangi evine düşüyorsa, onu en çok o hayat alanı üzerinden tanırsın. Aynı eve birden fazla gezegen düşüyorsa o alan aranızdaki bağın en belirgin sahnesidir; sonuçta bu alanlar en üstte gösterilir.",
+   "hazir": "The <b>Sun</b> puts that area at the center of your life. The <b>Moon</b> brings emotional closeness and trust. <b>Venus</b> brings love and sweetness, while <b>Mars</b> brings movement, passion and sometimes sparks. <b>Mercury</b> makes that area the main topic of your conversations. <b>Jupiter</b> expands that area and opens doors; <b>Saturn</b> asks for seriousness and staying power. Whichever of your houses the other person's <b>rising sign</b> falls into is the area of life through which you get to know them best. When more than one planet falls in the same house, that area is the most visible stage of your bond, and those areas appear at the top of your results."
   },
   {
    "id": 77,
-   "tur": "html",
-   "tr": "<b>Güneş</b> o alanı hayatının merkezine taşır. <b>Ay</b> duygusal yakınlık ve güven getirir. <b>Venüs</b> sevgi ve tatlılık, <b>Mars</b> hareket, tutku ve bazen kıvılcım getirir. <b>Merkür</b> o alanı sohbetlerinizin ana konusu yapar. <b>Jüpiter</b> o alanı büyütür ve fırsat açar; <b>Satürn</b> ciddiyet ve kalıcılık ister. Karşı tarafın <b>Yükseleni</b> senin hangi evine düşüyorsa, onu en çok o hayat alanı üzerinden tanırsın. Aynı eve birden fazla gezegen düşüyorsa o alan aranızdaki bağın en belirgin sahnesidir; sonuçta bu alanlar en üstte gösterilir."
-  },
-  {
-   "id": 78,
    "tur": "html",
    "tr": "Sık sorulanlar",
    "hazir": "Frequently Asked Questions"
   },
   {
+   "id": 78,
+   "tur": "html",
+   "tr": "Ev bindirmesi (sinastri ev yerleşimi) nedir?",
+   "hazir": "What is a house overlay (synastry house placement)?"
+  },
+  {
    "id": 79,
    "tur": "html",
-   "tr": "Ev bindirmesi (sinastri ev yerleşimi) nedir?"
+   "tr": "İki kişinin doğum haritası üst üste konduğunda birinin gezegenlerinin öbürünün hangi evine düştüğüne bakılır. Her ev bir hayat alanıdır; oraya gezegeni düşen kişi o alana dokunur. Örneğin birinin Güneş'i senin 9. evine düşüyorsa, o kişi yolculuk, yurt dışı ve ufkunu açan konularda hayatına girer.",
+   "hazir": "When two people's birth charts are laid over each other, you look at which of one person's houses the other person's planets fall into. Each house is an area of life, and whoever has a planet there touches that area. For example, if someone's Sun falls in your 9th house, they come into your life through travel, living abroad and things that broaden your horizons."
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "İki kişinin doğum haritası üst üste konduğunda birinin gezegenlerinin öbürünün hangi evine düştüğüne bakılır. Her ev bir hayat alanıdır; oraya gezegeni düşen kişi o alana dokunur. Örneğin birinin Güneş'i senin 9. evine düşüyorsa, o kişi yolculuk, yurt dışı ve ufkunu açan konularda hayatına girer."
+   "tr": "Doğum saati gerekli mi?",
+   "hazir": "Do I need a birth time?"
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "Doğum saati gerekli mi?"
+   "tr": "Evler doğum saatine bağlıdır. Onun gezegenlerinin senin hangi evine düştüğünü görmek için senin doğum saatin gerekir; senin gezegenlerinin onun evlerine düşüşü için onun saati gerekir. Saati bilinmeyen kişinin hızlı hareket eden Ay'ı ve Yükseleni hesaba katılmaz; diğer gezegenler yine doğru hesaplanır.",
+   "hazir": "Houses depend on birth time. To see which of your houses their planets fall into, you need your birth time; to see their houses that your planets fall into, you need theirs. For anyone whose birth time is unknown, the fast-moving Moon and the rising sign are left out; the other planets are still calculated accurately."
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "Evler doğum saatine bağlıdır. Onun gezegenlerinin senin hangi evine düştüğünü görmek için senin doğum saatin gerekir; senin gezegenlerinin onun evlerine düşüşü için onun saati gerekir. Saati bilinmeyen kişinin hızlı hareket eden Ay'ı ve Yükseleni hesaba katılmaz; diğer gezegenler yine doğru hesaplanır."
+   "tr": "Bu araç yalnızca sevgililer için mi?",
+   "hazir": "Is this tool only for couples?"
   },
   {
    "id": 83,
    "tur": "html",
-   "tr": "Bu araç yalnızca sevgililer için mi?"
+   "tr": "Hayır. Arkadaş, kardeş, anne-baba, iş ortağı ya da yeni tanıştığın biri için de çalışır: kimin hayatının hangi alanına dokunduğunuzu gösterir.",
+   "hazir": "No. It works for a friend, a sibling, a parent, a business partner or someone you've just met: it shows which area of each other's lives you touch."
   },
   {
    "id": 84,
-   "tur": "html",
-   "tr": "Hayır. Arkadaş, kardeş, anne-baba, iş ortağı ya da yeni tanıştığın biri için de çalışır: kimin hayatının hangi alanına dokunduğunuzu gösterir."
-  },
-  {
-   "id": 85,
    "tur": "html",
    "tr": "Sonuçlar nasıl hesaplanıyor?",
    "hazir": "How are the results calculated?"
   },
   {
+   "id": 85,
+   "tur": "html",
+   "tr": "Gezegen konumları Swiss Ephemeris ile, evler Placidus sistemiyle hesaplanır; ücretli Sinastri raporumuzun kullandığı motorla aynıdır. Yapay zekâ tahmini yoktur, her yerleşim gerçek hesaptır.",
+   "hazir": "Planet positions are calculated with the Swiss Ephemeris and houses with the Placidus system, using the same engine as our paid Synastry Report. There's no AI guesswork; every placement is a real calculation."
+  },
+  {
    "id": 86,
    "tur": "html",
-   "tr": "Gezegen konumları Swiss Ephemeris ile, evler Placidus sistemiyle hesaplanır; ücretli Sinastri raporumuzun kullandığı motorla aynıdır. Yapay zekâ tahmini yoktur, her yerleşim gerçek hesaptır."
+   "tr": "Hangi ev ne anlatır?",
+   "hazir": "What does each house describe?"
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "Hangi ev ne anlatır?"
+   "tr": "1. ev görünüş ve tavır, 2. ev para ve özgüven, 3. ev konuşma ve mesajlaşma, 4. ev ev ve aile, 5. ev aşk ve eğlence, 6. ev günlük düzen, 7. ev ciddi ilişki, 8. ev derin bağ ve tutku, 9. ev yolculuk ve yurt dışı, 10. ev kariyer, 11. ev arkadaşlar ve hayaller, 12. ev iç dünya ve gizli bağlar.",
+   "hazir": "1st house: looks and attitude; 2nd house: money and self-worth; 3rd house: talking and texting; 4th house: home and family; 5th house: romance and fun; 6th house: daily routine; 7th house: committed relationship; 8th house: deep bond and passion; 9th house: travel and life abroad; 10th house: career; 11th house: friends and dreams; 12th house: inner world and hidden bonds."
   },
   {
    "id": 88,
-   "tur": "html",
-   "tr": "1. ev görünüş ve tavır, 2. ev para ve özgüven, 3. ev konuşma ve mesajlaşma, 4. ev ev ve aile, 5. ev aşk ve eğlence, 6. ev günlük düzen, 7. ev ciddi ilişki, 8. ev derin bağ ve tutku, 9. ev yolculuk ve yurt dışı, 10. ev kariyer, 11. ev arkadaşlar ve hayaller, 12. ev iç dünya ve gizli bağlar."
+   "tur": "js",
+   "tr": "\"sende\"",
+   "baglam": "  var VERI=null, YON=\"sende\";"
   },
   {
    "id": 89,
    "tur": "js",
-   "tr": "\"use strict\"",
-   "baglam": "  \"use strict\";"
+   "tr": "\"saat\"",
+   "baglam": "  [\"a\",\"b\"].forEach(function(k){ var c=$(k+\"saatyok\"), s=$(k+\"saat\"); c.addEventListener(\"change\",function(){ s.disabled=c.checked; if(c.checked) s"
   },
   {
    "id": 90,
    "tur": "js",
-   "tr": "\"]/g,function(c){ return {\"",
-   "baglam": "  function esc(s){ return String(s==null?\"\":s).replace(/[&<>\"]/g,function(c){ return {\"&\":\"&amp;\",\"<\":\"&lt;\",\">\":\"&gt;\",'\"':\"&quot;\"}[c]; }); }"
+   "tr": "\"tarih\"",
+   "baglam": "  function kisi(k){ var o={ name:$(k+\"ad\").value.trim(), birthDate:$(k+\"tarih\").value, birthPlace:$(k+\"yer\").value.trim() }; var st=($(k+\"saat\").value||\"\").sl"
   },
   {
    "id": 91,
    "tur": "js",
-   "tr": "\"saat\"",
-   "baglam": "  [\"a\",\"b\"].forEach(function(k){ var c=$(k+\"saatyok\"), s=$(k+\"saat\"); c.addEventListener(\"change\",function(){ s.disabled=c.checked; if(c.checked) s"
+   "tr": "\"yer\"",
+   "baglam": "  function kisi(k){ var o={ name:$(k+\"ad\").value.trim(), birthDate:$(k+\"tarih\").value, birthPlace:$(k+\"yer\").value.trim() }; var st=($(k+\"saat\").value||\"\").slice(0,5); if(!$(k+\"saatyok\")."
   },
   {
    "id": 92,
@@ -545,8 +610,8 @@
   {
    "id": 93,
    "tur": "js",
-   "tr": "\"sen\"",
-   "baglam": "  function adOf(k){ return (VERI&&VERI[k]&&VERI[k].isim)||(k===\"sen\"?\"sen\":\"o\"); }"
+   "tr": "\"hata\"",
+   "baglam": "  function hata(m){ $(\"hata\").innerHTML=m; }"
   },
   {
    "id": 94,
@@ -557,258 +622,336 @@
   {
    "id": 95,
    "tur": "js",
+   "tr": "\"sen\"",
+   "baglam": "  function adOf(k){ return (VERI&&VERI[k]&&VERI[k].isim)||(k===\"sen\"?\"sen\":\"o\"); }"
+  },
+  {
+   "id": 96,
+   "tur": "js",
+   "tr": "\"sende\"",
+   "baglam": "    var d=VERI, liste=YON===\"sende\"?d.onunGezegenleriSeninEvlerinde:d.seninGezegenlerinOnunEvlerinde, K=$(\"kartlar\""
+  },
+  {
+   "id": 97,
+   "tur": "js",
+   "tr": "\"kartlar\"",
+   "baglam": "    var d=VERI, liste=YON===\"sende\"?d.onunGezegenleriSeninEvlerinde:d.seninGezegenlerinOnunEvlerinde, K=$(\"kartlar\"), h=\"\";"
+  },
+  {
+   "id": 98,
+   "tur": "js",
    "tr": "\"Sen\"",
    "baglam": "    var oAd=d.o.isim||\"O\", senAd=d.sen.isim||\"Sen\";"
   },
   {
-   "id": 96,
+   "id": 99,
+   "tur": "js",
+   "tr": "\"sende\"",
+   "baglam": "    $(\"ozet\").textContent = YON===\"sende\" ? oAd+\" hayatının hangi alanlarına dokunuyor? En güçlü etki en üstte.\" : senAd+"
+  },
+  {
+   "id": 100,
    "tur": "js",
    "tr": "\" hayatının hangi alanlarına dokunuyor? En güçlü etki en üstte.\"",
    "baglam": "    $(\"ozet\").textContent = YON===\"sende\" ? oAd+\" hayatının hangi alanlarına dokunuyor? En güçlü etki en üstte.\" : senAd+\" olarak \"+(d.o.isim?d.o.isim+\"'nın\":\"onun\")+\" hayatının hangi alanları"
   },
   {
-   "id": 97,
+   "id": 101,
+   "tur": "js",
+   "tr": "\" olarak \"",
+   "baglam": "    $(\"ozet\").textContent = YON===\"sende\" ? oAd+\" hayatının hangi alanlarına dokunuyor? En güçlü etki en üstte.\" : senAd+\" olarak \"+(d.o.isim?d.o.isim+\"'nın\":\"onun\")+\" hayatının hangi alanlarına dokunuyorsun?\";"
+  },
+  {
+   "id": 102,
    "tur": "js",
    "tr": "\"'nın\"",
    "baglam": "\").textContent = YON===\"sende\" ? oAd+\" hayatının hangi alanlarına dokunuyor? En güçlü etki en üstte.\" : senAd+\" olarak \"+(d.o.isim?d.o.isim+\"'nın\":\"onun\")+\" hayatının hangi alanlarına dokunuyorsun?\";"
   },
   {
-   "id": 98,
+   "id": 103,
+   "tur": "js",
+   "tr": "\"onun\"",
+   "baglam": "Content = YON===\"sende\" ? oAd+\" hayatının hangi alanlarına dokunuyor? En güçlü etki en üstte.\" : senAd+\" olarak \"+(d.o.isim?d.o.isim+\"'nın\":\"onun\")+\" hayatının hangi alanlarına dokunuyorsun?\";"
+  },
+  {
+   "id": 104,
    "tur": "js",
    "tr": "\" hayatının hangi alanlarına dokunuyorsun?\"",
    "baglam": "= YON===\"sende\" ? oAd+\" hayatının hangi alanlarına dokunuyor? En güçlü etki en üstte.\" : senAd+\" olarak \"+(d.o.isim?d.o.isim+\"'nın\":\"onun\")+\" hayatının hangi alanlarına dokunuyorsun?\";"
   },
   {
-   "id": 99,
+   "id": 105,
    "tur": "js",
-   "tr": "'<div class=\"bos\">'",
-   "baglam": "    if(!liste){ h='<div class=\"bos\">'+(YON===\"sende\" ? \"Bu yön için <b>senin</b> doğum saatin gerekiyor: evlerin saat"
+   "tr": "\"sende\"",
+   "baglam": "    if(!liste){ h='<div class=\"bos\">'+(YON===\"sende\" ? \"Bu yön için <b>senin</b> doğum saatin gerekiyor: evlerin saate bağlı. Saatin"
   },
   {
-   "id": 100,
+   "id": 106,
    "tur": "js",
    "tr": "\"Bu yön için <b>senin</b> doğum saatin gerekiyor: evlerin saate bağlı. Saatini ekleyip yeniden hesaplayabilirsin.\"",
    "baglam": "    if(!liste){ h='<div class=\"bos\">'+(YON===\"sende\" ? \"Bu yön için <b>senin</b> doğum saatin gerekiyor: evlerin saate bağlı. Saatini ekleyip yeniden hesaplayabilirsin.\" : \"Bu yön için <b>onun</b> doğum saati gerekiyor. Saatini öğrenirsen iki yönü d"
   },
   {
-   "id": 101,
+   "id": 107,
    "tur": "js",
    "tr": "\"Bu yön için <b>onun</b> doğum saati gerekiyor. Saatini öğrenirsen iki yönü de görebilirsin.\"",
    "baglam": "os\">'+(YON===\"sende\" ? \"Bu yön için <b>senin</b> doğum saatin gerekiyor: evlerin saate bağlı. Saatini ekleyip yeniden hesaplayabilirsin.\" : \"Bu yön için <b>onun</b> doğum saati gerekiyor. Saatini öğrenirsen iki yönü de görebilirsin.\")+'</div>'; }"
   },
   {
-   "id": 102,
+   "id": 108,
    "tur": "js",
-   "tr": "'<div class=\"kart'",
-   "baglam": "      h+='<div class=\"kart'+(i===0?' ilk':'')+'\">'+(i===0?'<span class=\"rozet\">En güçlü etki</span>':'')+'<"
+   "tr": "' ilk'",
+   "baglam": "      h+='<div class=\"kart'+(i===0?' ilk':'')+'\">'+(i===0?'<span class=\"rozet\">En güçlü etki</span>':'')+'<h3>'+k.ikon+' "
   },
   {
-   "id": 103,
+   "id": 109,
    "tur": "js",
    "tr": "'<span class=\"rozet\">En güçlü etki</span>'",
    "baglam": "      h+='<div class=\"kart'+(i===0?' ilk':'')+'\">'+(i===0?'<span class=\"rozet\">En güçlü etki</span>':'')+'<h3>'+k.ikon+' '+esc(k.baslik)+'</h3><div class=\"alan\">'+esc(k.alan)+'</di"
   },
   {
-   "id": 104,
-   "tur": "js",
-   "tr": "'</h3><div class=\"alan\">'",
-   "baglam": "      h+='<div class=\"kart'+(i===0?' ilk':'')+'\">'+(i===0?'<span class=\"rozet\">En güçlü etki</span>':'')+'<h3>'+k.ikon+' '+esc(k.baslik)+'</h3><div class=\"alan\">'+esc(k.alan)+'</div><p>'+esc(k.metin)+'</p><div class=\"gz\">'+k.gezegenler.map(fu"
-  },
-  {
-   "id": 105,
-   "tur": "js",
-   "tr": "'</p><div class=\"gz\">'",
-   "baglam": "span class=\"rozet\">En güçlü etki</span>':'')+'<h3>'+k.ikon+' '+esc(k.baslik)+'</h3><div class=\"alan\">'+esc(k.alan)+'</div><p>'+esc(k.metin)+'</p><div class=\"gz\">'+k.gezegenler.map(function(g){ return '<span><b>'+g.simge+'</b>'+esc(g.ad)+' · '"
-  },
-  {
-   "id": 106,
-   "tur": "js",
-   "tr": "'<button type=\"button\" class=\"gonder\" data-i=\"'",
-   "baglam": "class=\"gz\">'+k.gezegenler.map(function(g){ return '<span><b>'+g.simge+'</b>'+esc(g.ad)+' · '+esc(g.oz)+'</span>'; }).join(\"\")+'</div>'+(i<3?'<button type=\"button\" class=\"gonder\" data-i=\"'+i+'\">📤 Bunu ona gönder</button>':'')+'</div>';"
-  },
-  {
-   "id": 107,
+   "id": 110,
    "tur": "js",
    "tr": "'\">📤 Bunu ona gönder</button>'",
    "baglam": "'<span><b>'+g.simge+'</b>'+esc(g.ad)+' · '+esc(g.oz)+'</span>'; }).join(\"\")+'</div>'+(i<3?'<button type=\"button\" class=\"gonder\" data-i=\"'+i+'\">📤 Bunu ona gönder</button>':'')+'</div>';"
   },
   {
-   "id": 108,
+   "id": 111,
+   "tur": "js",
+   "tr": "\"sende\"",
+   "baglam": "    var d=VERI, liste=(YON===\"sende\"?d.onunGezegenleriSeninEvlerinde:d.seninGezegenlerinOnunEvlerinde)||[], secim=i="
+  },
+  {
+   "id": 112,
    "tur": "js",
    "tr": "\"sence hayatıma kim giriyor? 🔮 bak: \"",
    "baglam": "    if(!secim.length||!secim[0]) return \"sence hayatıma kim giriyor? 🔮 bak: \"+URL_S;"
   },
   {
-   "id": 109,
+   "id": 113,
+   "tur": "js",
+   "tr": "\"sende\"",
+   "baglam": "    var satir=secim.map(function(k){ var b=YON===\"sende\" ? k.baslik.replace(\"Onun\",\"onun\").replace(\"senin\",\"benim\").replace(/evin$/,\"evi"
+  },
+  {
+   "id": 114,
    "tur": "js",
    "tr": "\"Onun\"",
    "baglam": "    var satir=secim.map(function(k){ var b=YON===\"sende\" ? k.baslik.replace(\"Onun\",\"onun\").replace(\"senin\",\"benim\").replace(/evin$/,\"evime düşüyor\") : k.baslik.re"
   },
   {
-   "id": 110,
+   "id": 115,
+   "tur": "js",
+   "tr": "\"onun\"",
+   "baglam": "    var satir=secim.map(function(k){ var b=YON===\"sende\" ? k.baslik.replace(\"Onun\",\"onun\").replace(\"senin\",\"benim\").replace(/evin$/,\"evime düşüyor\") : k.baslik.replace(\""
+  },
+  {
+   "id": 116,
    "tur": "js",
    "tr": "\"senin\"",
    "baglam": "    var satir=secim.map(function(k){ var b=YON===\"sende\" ? k.baslik.replace(\"Onun\",\"onun\").replace(\"senin\",\"benim\").replace(/evin$/,\"evime düşüyor\") : k.baslik.replace(\"Senin\",\"benim\").r"
   },
   {
-   "id": 111,
+   "id": 117,
+   "tur": "js",
+   "tr": "\"benim\"",
+   "baglam": "    var satir=secim.map(function(k){ var b=YON===\"sende\" ? k.baslik.replace(\"Onun\",\"onun\").replace(\"senin\",\"benim\").replace(/evin$/,\"evime düşüyor\") : k.baslik.replace(\"Senin\",\"benim\").replace(/"
+  },
+  {
+   "id": 118,
    "tur": "js",
    "tr": "\"evime düşüyor\"",
    "baglam": "    var satir=secim.map(function(k){ var b=YON===\"sende\" ? k.baslik.replace(\"Onun\",\"onun\").replace(\"senin\",\"benim\").replace(/evin$/,\"evime düşüyor\") : k.baslik.replace(\"Senin\",\"benim\").replace(/(\\S+)'in\\b/g,\"$1'im\").replace(/(\\"
   },
   {
-   "id": 112,
+   "id": 119,
    "tur": "js",
    "tr": "\"Senin\"",
    "baglam": "tion(k){ var b=YON===\"sende\" ? k.baslik.replace(\"Onun\",\"onun\").replace(\"senin\",\"benim\").replace(/evin$/,\"evime düşüyor\") : k.baslik.replace(\"Senin\",\"benim\").replace(/(\\S+)'in\\b/g,\"$1'im\").replace(/(\\S+)'ın\\b/g,\"$1'ım\").replace("
   },
   {
-   "id": 113,
+   "id": 120,
    "tur": "js",
-   "tr": "'ın\\b/g,\"$1'",
-   "baglam": ".replace(\"senin\",\"benim\").replace(/evin$/,\"evime düşüyor\") : k.baslik.replace(\"Senin\",\"benim\").replace(/(\\S+)'in\\b/g,\"$1'im\").replace(/(\\S+)'ın\\b/g,\"$1'ım\").replace(/(\\S+)'ün\\b/g,\"$1'üm\").replace(\"Yükselenin\",\"yükselenim\").replace(/"
+   "tr": "\"benim\"",
+   "baglam": " var b=YON===\"sende\" ? k.baslik.replace(\"Onun\",\"onun\").replace(\"senin\",\"benim\").replace(/evin$/,\"evime düşüyor\") : k.baslik.replace(\"Senin\",\"benim\").replace(/(\\S+)'in\\b/g,\"$1'im\").replace(/(\\S+)'ın\\b/g,\"$1'ım\").replace(/(\\S+)'ü"
   },
   {
-   "id": 114,
+   "id": 121,
    "tur": "js",
-   "tr": "'ün\\b/g,\"$1'",
-   "baglam": "ce(/evin$/,\"evime düşüyor\") : k.baslik.replace(\"Senin\",\"benim\").replace(/(\\S+)'in\\b/g,\"$1'im\").replace(/(\\S+)'ın\\b/g,\"$1'ım\").replace(/(\\S+)'ün\\b/g,\"$1'üm\").replace(\"Yükselenin\",\"yükselenim\").replace(/evi$/,\"evine düşüyor\"); b=b.rep"
+   "tr": "\"$1'ım\"",
+   "baglam": "(\"senin\",\"benim\").replace(/evin$/,\"evime düşüyor\") : k.baslik.replace(\"Senin\",\"benim\").replace(/(\\S+)'in\\b/g,\"$1'im\").replace(/(\\S+)'ın\\b/g,\"$1'ım\").replace(/(\\S+)'ün\\b/g,\"$1'üm\").replace(\"Yükselenin\",\"yükselenim\").replace(/evi"
   },
   {
-   "id": 115,
+   "id": 122,
+   "tur": "js",
+   "tr": "\"$1'üm\"",
+   "baglam": "$/,\"evime düşüyor\") : k.baslik.replace(\"Senin\",\"benim\").replace(/(\\S+)'in\\b/g,\"$1'im\").replace(/(\\S+)'ın\\b/g,\"$1'ım\").replace(/(\\S+)'ün\\b/g,\"$1'üm\").replace(\"Yükselenin\",\"yükselenim\").replace(/evi$/,\"evine düşüyor\"); b=b.replac"
+  },
+  {
+   "id": 123,
    "tur": "js",
    "tr": "\"Yükselenin\"",
    "baglam": "\") : k.baslik.replace(\"Senin\",\"benim\").replace(/(\\S+)'in\\b/g,\"$1'im\").replace(/(\\S+)'ın\\b/g,\"$1'ım\").replace(/(\\S+)'ün\\b/g,\"$1'üm\").replace(\"Yükselenin\",\"yükselenim\").replace(/evi$/,\"evine düşüyor\"); b=b.replace(\" → \",\" \"); return k"
   },
   {
-   "id": 116,
+   "id": 124,
    "tur": "js",
    "tr": "\"yükselenim\"",
    "baglam": ".replace(\"Senin\",\"benim\").replace(/(\\S+)'in\\b/g,\"$1'im\").replace(/(\\S+)'ın\\b/g,\"$1'ım\").replace(/(\\S+)'ün\\b/g,\"$1'üm\").replace(\"Yükselenin\",\"yükselenim\").replace(/evi$/,\"evine düşüyor\"); b=b.replace(\" → \",\" \"); return k.ikon+\" \"+kuc"
   },
   {
-   "id": 117,
+   "id": 125,
    "tur": "js",
    "tr": "\"evine düşüyor\"",
    "baglam": "lace(/(\\S+)'in\\b/g,\"$1'im\").replace(/(\\S+)'ın\\b/g,\"$1'ım\").replace(/(\\S+)'ün\\b/g,\"$1'üm\").replace(\"Yükselenin\",\"yükselenim\").replace(/evi$/,\"evine düşüyor\"); b=b.replace(\" → \",\" \"); return k.ikon+\" \"+kucuk(b)+\" → \"+kucuk(k.alan); });"
   },
   {
-   "id": 118,
+   "id": 126,
    "tur": "js",
    "tr": "\"\\n\\nsen de bak kim hangi evine düşüyor 👉 \"",
    "baglam": "    return satir.join(\"\\n\")+\"\\n\\nsen de bak kim hangi evine düşüyor 👉 \"+URL_S;"
   },
   {
-   "id": 119,
+   "id": 127,
+   "tur": "js",
+   "tr": "\"kopyala\"",
+   "baglam": "  $(\"kopyala\").onclick=function(){ var t=metin(null); if(navigator.clipboard&&navigator.clipb"
+  },
+  {
+   "id": 128,
    "tur": "js",
    "tr": "\"✓ Kopyalandı\"",
    "baglam": "nction(){ var t=metin(null); if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function(){ toast(\"✓ Kopyalandı\"); },function(){ toast(\"Kopyalanamadı\"); }); else toast(\"Kopyalanamadı\"); };"
   },
   {
-   "id": 120,
+   "id": 129,
    "tur": "js",
    "tr": "\"Kopyalanamadı\"",
    "baglam": "ator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function(){ toast(\"✓ Kopyalandı\"); },function(){ toast(\"Kopyalanamadı\"); }); else toast(\"Kopyalanamadı\"); };"
   },
   {
-   "id": 121,
+   "id": 130,
    "tur": "js",
    "tr": "\"Kopyalanamadı\"",
    "baglam": "rd.writeText) navigator.clipboard.writeText(t).then(function(){ toast(\"✓ Kopyalandı\"); },function(){ toast(\"Kopyalanamadı\"); }); else toast(\"Kopyalanamadı\"); };"
   },
   {
-   "id": 122,
+   "id": 131,
+   "tur": "js",
+   "tr": "\"tekrar\"",
+   "baglam": "  $(\"tekrar\").onclick=function(){ [\"bad\",\"btarih\",\"bsaat\",\"byer\"].forEach(function(id){ var "
+  },
+  {
+   "id": 132,
    "tur": "js",
    "tr": "\"hesapla\"",
    "baglam": "  $(\"hesapla\").addEventListener(\"click\",function(){"
   },
   {
-   "id": 123,
+   "id": 133,
    "tur": "js",
    "tr": "\"Doğum tarihini gün.ay.yıl şeklinde yaz (örn. 14.03.1992).\"",
    "baglam": "    if(!/^\\d{4}-\\d{2}-\\d{2}$/.test(A.birthDate)) er.push(\"Doğum tarihini gün.ay.yıl şeklinde yaz (örn. 14.03.1992).\");"
   },
   {
-   "id": 124,
+   "id": 134,
    "tur": "js",
    "tr": "\"Doğum yerini yaz.\"",
    "baglam": "    if(!A.birthPlace) er.push(\"Doğum yerini yaz.\");"
   },
   {
-   "id": 125,
+   "id": 135,
    "tur": "js",
    "tr": "\"Onun doğum tarihini yaz.\"",
    "baglam": "    if(!/^\\d{4}-\\d{2}-\\d{2}$/.test(B.birthDate)) er.push(\"Onun doğum tarihini yaz.\");"
   },
   {
-   "id": 126,
+   "id": 136,
    "tur": "js",
    "tr": "\"Onun doğum yerini yaz.\"",
    "baglam": "    if(!B.birthPlace) er.push(\"Onun doğum yerini yaz.\");"
   },
   {
-   "id": 127,
+   "id": 137,
    "tur": "js",
    "tr": "\"Ev yerleşimi için en az birinizin doğum saati gerekiyor.\"",
    "baglam": "    if(!er.length && !A.birthTime && !B.birthTime) er.push(\"Ev yerleşimi için en az birinizin doğum saati gerekiyor.\");"
   },
   {
-   "id": 128,
+   "id": 138,
    "tur": "js",
    "tr": "\"hesapla\"",
    "baglam": "    var btn=$(\"hesapla\"); btn.disabled=true; btn.textContent=\"Hesaplanıyor…\";"
   },
   {
-   "id": 129,
+   "id": 139,
    "tur": "js",
    "tr": "\"Hesaplanıyor…\"",
    "baglam": "    var btn=$(\"hesapla\"); btn.disabled=true; btn.textContent=\"Hesaplanıyor…\";"
   },
   {
-   "id": 130,
+   "id": 140,
+   "tur": "js",
+   "tr": "\"application/json\"",
+   "baglam": "    fetch(API,{ method:\"POST\", headers:{\"Content-Type\":\"application/json\"}, body:JSON.stringify({ sen:A, o:B }) })"
+  },
+  {
+   "id": 141,
    "tur": "js",
    "tr": "\"🔮 Hayatıma Kim Giriyor?\"",
    "baglam": "      .then(function(x){ btn.disabled=false; btn.textContent=\"🔮 Hayatıma Kim Giriyor?\"; var j=x.j||{};"
   },
   {
-   "id": 131,
+   "id": 142,
    "tur": "js",
    "tr": "\"Şu an hesaplanamadı, birazdan tekrar dene.\"",
    "baglam": "        if(!j.ok) return hata((j.errors&&j.errors.join(\"<br>\"))||j.mesaj||\"Şu an hesaplanamadı, birazdan tekrar dene.\");"
   },
   {
-   "id": 132,
+   "id": 143,
+   "tur": "js",
+   "tr": "\"sende\"",
+   "baglam": "        VERI=j; YON=j.onunGezegenleriSeninEvlerinde?\"sende\":\"onda\"; ciz(); $(\"sonuc\").hidden=false; if($(\"sonuc\").scrollIntoView) $(\"sonuc\""
+  },
+  {
+   "id": 144,
+   "tur": "js",
+   "tr": "\"onda\"",
+   "baglam": "        VERI=j; YON=j.onunGezegenleriSeninEvlerinde?\"sende\":\"onda\"; ciz(); $(\"sonuc\").hidden=false; if($(\"sonuc\").scrollIntoView) $(\"sonuc\").scrol"
+  },
+  {
+   "id": 145,
    "tur": "js",
    "tr": "\"🔮 Hayatıma Kim Giriyor?\"",
    "baglam": "      .catch(function(){ btn.disabled=false; btn.textContent=\"🔮 Hayatıma Kim Giriyor?\"; hata(\"Bağlantı kurulamadı. İnternetini kontrol edip tekrar dener misin?\"); });"
   },
   {
-   "id": 133,
+   "id": 146,
    "tur": "js",
    "tr": "\"Bağlantı kurulamadı. İnternetini kontrol edip tekrar dener misin?\"",
    "baglam": "      .catch(function(){ btn.disabled=false; btn.textContent=\"🔮 Hayatıma Kim Giriyor?\"; hata(\"Bağlantı kurulamadı. İnternetini kontrol edip tekrar dener misin?\"); });"
   },
   {
-   "id": 134,
+   "id": 147,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 135,
+   "id": 148,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 136,
+   "id": 149,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 137,
+   "id": 150,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

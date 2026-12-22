@@ -8,7 +8,7 @@
 (function () {
   "use strict";
   var BN = ["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"];
-  var BDA = ["in Aries","in Taurus","in Gemini","in Cancer","in Leo","in Virgo","in Libra","Akrep'te","in Scorpio","in Sagittarius","in Capricorn","in Aquarius"];
+  var BDA = ["in Aries","in Taurus","in Gemini","in Cancer","in Leo","in Virgo","in Libra","in Scorpio","in Sagittarius","in Capricorn","in Aquarius","in Pisces"];
   var AYL = ["January","February","March","April","May","June","July","August","September","October","November","December"];
   var GUN = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
   var GUNK = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
@@ -145,7 +145,7 @@
     var secili = lsAl("ay_ayna_secim") || ["chiron","ay","venus","lilith"];
     k.innerHTML = '<div class="bolum-b"><h2>How your chart describes you</h2><span>Four sentences that are yours, from four points in your birth chart</span></div>' +
       '<div class="pe-ayna" id="peAyna">' + L.map(function(x){ return '<label><input type="checkbox" value="' + x.id + '"' + (secili.indexOf(x.id) >= 0 ? " checked" : "") + '><span><small>' + esc(x.giris) + '…</small><b>' + esc(x.cumle) + '</b><em>' + esc(x.alt) + '</em></span></label>'; }).join("") + '</div>' +
-      '<div class="pe-arac"><button class="btn" type="button" id="peKartBtn">📤 Create my story card</button><label><input type="checkbox" id="peIsim" checked> Put my name on the card</label><span class="not" style="margin:0">Pick just one sentence and the card shows it big.</span></div>' +
+      '<div class="pe-arac"><button class="btn" type="button" id="peKartBtn">📤 Create my story card</button><label><input type="checkbox" id="peIsim" checked> Show my name on the card</label><span class="not" style="margin:0">Pick just one sentence and the card will show it large.</span></div>' +
       '<div class="pe-onizle" id="peOnizle"><img id="peImg" alt="Story card preview" width="200" height="356"><p id="peNot"></p></div>';
     k.classList.remove("gizli");
     $("peAyna").addEventListener("change", function(){ lsKoy("ay_ayna_secim", [].slice.call(this.querySelectorAll("input:checked")).map(function(i){ return i.value; })); });
@@ -231,7 +231,7 @@
     var L = aynaListe(), sec = [].slice.call(document.querySelectorAll("#peAyna input:checked")).map(function(i){ return i.value; });
     var S = L.filter(function(x){ return sec.indexOf(x.id) >= 0; });
     if (!S.length){ $("peOnizle").classList.add("acik"); $("peNot").textContent = "Pick at least one sentence to put on the card."; return; }
-    $("peKartBtn").disabled = true; $("peKartBtn").textContent = "Creating your card…";
+    $("peKartBtn").disabled = true; $("peKartBtn").textContent = "Making your card…";
     fontHazir().then(function(){ ciz(S); });
   }
   function ciz(S){
@@ -245,7 +245,7 @@
     x.fillStyle = "#d9b96a"; x.font = "600 28px " + FONT_SANS; harfAralik(x, "ACCORDING TO MY BIRTH CHART", W / 2, 300, 7);
     x.save(); x.shadowColor = "rgba(217,185,106,.45)"; x.shadowBlur = 30;
     x.fillStyle = altin(x, W / 2 - 300, 330, W / 2 + 300, 450); x.font = "700 " + (ad && ad.length > 8 ? 96 : 112) + "px " + FONT_SERIF; x.fillText(ad || "this is me", W / 2, 438); x.restore();
-    if (ad){ x.fillStyle = "#c7b3f0"; x.font = "italic 500 44px " + FONT_SERIF; x.fillText("in a nutshell", W / 2, 506); }
+    if (ad){ x.fillStyle = "#c7b3f0"; x.font = "italic 500 44px " + FONT_SERIF; x.fillText("is like this", W / 2, 506); }
     ayrac(x, W / 2, ad ? 580 : 540, 170);
     var ust = ad ? 650 : 610, alt = H - 470;
     if (S.length === 1){
@@ -286,7 +286,7 @@
       try { dosya = new File([b], "haritam-astroyuvam.png", { type: "image/png" }); } catch(e){}
       $("peImg").src = url; $("peOnizle").classList.add("acik");
       var paylasabilir = dosya && navigator.canShare && navigator.canShare({ files: [dosya] });
-      $("peNot").innerHTML = paylasabilir ? 'Your card is ready. <button class="btn" type="button" id="pePaylas">Share to your story</button> <a class="btn ghost" id="peIndir" download="haritam-astroyuvam.png" href="' + url + '">Download</a>' : 'Your card is ready. <a class="btn" id="peIndir" download="haritam-astroyuvam.png" href="' + url + '">Download card</a><br><span style="font-size:12.5px">Once it’s downloaded, you can share it to your Instagram story or send it to someone.</span>';
+      $("peNot").innerHTML = paylasabilir ? 'Your card is ready. <button class="btn" type="button" id="pePaylas">Share to your story</button> <a class="btn ghost" id="peIndir" download="my-chart-astroyuvam.png" href="' + url + '">Download</a>' : 'Your card is ready. <a class="btn" id="peIndir" download="my-chart-astroyuvam.png" href="' + url + '">Download card</a><br><span style="font-size:12.5px">Once it’s downloaded, you can share it to your Instagram story or send it to someone.</span>';
       if (paylasabilir) $("pePaylas").onclick = function(){ navigator.share({ files: [dosya], text: "this is me, according to my birth chart 👀 what’s yours?" }).catch(function(){}); };
       if (window.gtag) gtag("event", "panel_kart", { adet: S.length });
     }, "image/png");
@@ -303,9 +303,9 @@
         var ilk = new Date(o.ilk), son = new Date(o.son), durum = bugun < iso(new Date(ilk.getTime() - .5 * yil)) ? "gelecek" : bugun > iso(new Date(son.getTime() + .5 * yil)) ? "gecti" : "simdi";
         var fark = (ilk - new Date()) / yil, rz = durum === "simdi" ? "you’re in this period now" : durum === "gecti" ? "behind you" : (fark < 1 ? Math.max(1, Math.round(fark * 12)) + " mo away" : Math.round(fark) + " yr away");
         var tarih = AYL[ilk.getMonth()] + " " + ilk.getFullYear() + (o.son !== o.ilk && son.getFullYear() * 12 + son.getMonth() !== ilk.getFullYear() * 12 + ilk.getMonth() ? " – " + AYL[son.getMonth()] + " " + son.getFullYear() : "");
-        return '<li class="' + durum + '"><div class="yas">' + Math.floor(o.yas) + '<small>years</small></div><i class="nk"></i><div><b>' + esc(o.baslik) + '<span class="rz">' + rz + '</span></b><div class="tr">' + tarih + '</div><p>' + esc(o.metin) + (durum === "gecti" ? " <em style='color:var(--gold-soft);font-style:normal'>Think back: what was happening in those years?</em>" : "") + '</p></div></li>';
+        return '<li class="' + durum + '"><div class="yas">' + Math.floor(o.yas) + '<small>yrs</small></div><i class="nk"></i><div><b>' + esc(o.baslik) + '<span class="rz">' + rz + '</span></b><div class="tr">' + tarih + '</div><p>' + esc(o.metin) + (durum === "gecti" ? " <em style='color:var(--gold-soft);font-style:normal'>Think back: what was happening in those years?</em>" : "") + '</p></div></li>';
       }).join("");
-      k.innerHTML = '<div class="bolum-b"><h2>The turning points of your life</h2><span>When the slow planets return to where they were at your birth, life changes direction</span></div><ol class="pe-zaman">' + sira + '</ol>';
+      k.innerHTML = '<div class="bolum-b"><h2>The turning-point years of your life</h2><span>Life changes direction when the slow planets come back to where they were when you were born</span></div><ol class="pe-zaman">' + sira + '</ol>';
       k.classList.remove("gizli");
     }
     if (c && c.k === anahtar && c.v && c.v.ok) return ciz(c.v);
@@ -329,29 +329,29 @@
     var an = new Date((a.getTime() + b.getTime()) / 2), ml = C.lon("Moon", an), jl = C.lon("Jupiter", an), jev = C.evBul(C.N, jl);
     var bugunGece = new Date(simdi.getFullYear(), simdi.getMonth(), simdi.getDate()), dgGece = new Date(dg.getFullYear(), dg.getMonth(), dg.getDate());
     var yas = dg.getFullYear() - +bd[0], kalan = Math.round((dgGece - bugunGece) / 864e5);
-    var bas = kalan > 0 ? kalan + "-day countdown to your birthday" : kalan === 0 ? "Happy birthday ✦" : "Happy new year of you ✦";
+    var bas = kalan > 0 ? kalan + "-day countdown to your new year" : kalan === 0 ? "Happy birthday ✦" : "Hope your new year is off to a great start ✦";
     var saat = String(an.getHours()).padStart(2,"0") + ":" + String(an.getMinutes()).padStart(2,"0");
-    k.innerHTML = '<div class="pe-dg"><div class="k">🎂 Turning ' + yas + '</div><h2>' + bas + '</h2>' +
-      '<div class="an">The Sun returns to the exact degree of your birth on ' + an.getDate() + " " + AYL[an.getMonth()] + " " + an.getFullYear() + ", at " + saat + " (by this device’s clock). Your new year begins at that very moment.</div>" +
-      '<p><b style="color:var(--gold-soft)">The mood of your new year:</b> ' + DG_AY[burcI(ml)] + ' <span class="an">(the Moon was ' + BDA[burcI(ml)] + ')</span></p>' +
-      '<p><b style="color:var(--gold-soft)">Where luck finds you this year:</b> Jupiter is in house ' + jev + ' of your chart: ' + esc(C.EVS[jev]) + '.</p>' +
-      '<div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="/en/solar-return-reading.html">The full chart of your new year →</a><span class="not" style="margin:0;align-self:center">Solar Return Report: your next 12 months, month by month.</span></div></div>';
+    k.innerHTML = '<div class="pe-dg"><div class="k">🎂 ' + yas + ' this year</div><h2>' + bas + '</h2>' +
+      '<div class="an">The Sun returns to the exact degree it held when you were born on ' + an.getDate() + " " + AYL[an.getMonth()] + " " + an.getFullYear() + ", at " + saat + " (your device’s time). Your new year begins at that very moment.</div>" +
+      '<p><b style="color:var(--gold-soft)">The mood of your new year:</b> ' + DG_AY[burcI(ml)] + ' <span class="an">(at that moment the Moon is ' + BDA[burcI(ml)] + ')</span></p>' +
+      '<p><b style="color:var(--gold-soft)">Where your luck lies this year:</b> Jupiter is in house ' + jev + ' of your chart, which covers ' + esc(C.EVS[jev]) + '.</p>' +
+      '<div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="/en/solar-return-reading.html">The full chart for your new year →</a><span class="not" style="margin:0;align-self:center">Solar Return Report: the 12 months of your new year, month by month.</span></div></div>';
     k.classList.remove("gizli");
   }
 
   /* ================= 4) KAYITLI KİŞİYLE ORTAK HAFTA ================= */
   var PUAN = [0, 1, 1, 1, 2, 3, 0, 3, 0, 1, 0, 2, -2];
-  var ORTAK_ET = { iyi: "Great for spending time together", orta: "A calm, ordinary day", zor: "Feelings run high; don’t let an argument grow" };
+  var ORTAK_ET = { iyi: "A great day to spend time together", orta: "A calm, ordinary day", zor: "Feelings are sensitive; don’t let an argument grow" };
   function ortak(){
     var k = $("peOrtakBolum"); if (!k || !C.sb) return;
     C.sb.from("charts").select("*").order("created_at", { ascending: true }).then(function(r){
       var L = (r && r.data || []).filter(function(x){ return x && x.birth_date && x.birth_place; });
       if (!L.length){
-        k.innerHTML = '<div class="bolum-b"><h2>This week with your person</h2><span>See the days you share with someone you’ve saved</span></div><div class="bos">You haven’t saved anyone yet. Add your partner, spouse or best friend from <a href="/en/profile.html">your profile</a>, and your week together will show up here.</div>';
+        k.innerHTML = '<div class="bolum-b"><h2>This week with someone you love</h2><span>See the days you share with one of your saved people</span></div><div class="bos">You haven’t saved anyone yet. Add your partner, spouse or best friend in <a href="/en/profile.html">your profile</a> to see your week together here.</div>';
         k.classList.remove("gizli"); return;
       }
       var son = lsAl("ay_ortak_son");
-      k.innerHTML = '<div class="bolum-b"><h2>This week with your person</h2><span>Which house the Moon moves through in each of your charts</span></div><div class="pe-ortak"><select id="peKisi" aria-label="Choose a person">' + L.map(function(x, i){ return '<option value="' + i + '"' + (son === x.id ? " selected" : "") + '>' + esc(x.name || "Unnamed") + '</option>'; }).join("") + '</select><div id="peOrtakSonuc"><div class="not">Calculating…</div></div></div>';
+      k.innerHTML = '<div class="bolum-b"><h2>This week with someone you love</h2><span>Which house the Moon is moving through in each of your charts</span></div><div class="pe-ortak"><select id="peKisi" aria-label="Choose a person">' + L.map(function(x, i){ return '<option value="' + i + '"' + (son === x.id ? " selected" : "") + '>' + esc(x.name || "Unnamed") + '</option>'; }).join("") + '</select><div id="peOrtakSonuc"><div class="not">Calculating…</div></div></div>';
       k.classList.remove("gizli");
       function sec(){ var x = L[+$("peKisi").value]; lsKoy("ay_ortak_son", x.id); hesapla(x); }
       $("peKisi").onchange = sec; sec();
@@ -368,36 +368,36 @@
       var enIyi = satir.slice().sort(function(a, b){ return b.p - a.p; })[0], enZor = satir.slice().sort(function(a, b){ return a.p - b.p; })[0];
       var tur = function(s){ return s === enIyi && s.p >= 3 ? "iyi" : s === enZor && s.p <= 0 ? "zor" : "orta"; };
       var gAd = function(d){ return iso(d) === iso(bugun) ? "Today" : GUN[d.getDay()]; };
-      $("peOrtakSonuc").innerHTML = '<div class="enler" style="margin-top:12px">' + (enIyi.p >= 3 ? '<span>💞 ' + esc(ad) + ' — best day together: <b>' + gAd(enIyi.d) + '</b></span>' : "") + (enZor.p <= 0 ? '<span>🌧️ Sensitive day: <b>' + gAd(enZor.d) + '</b></span>' : "") + '</div>' +
-        '<table><tr><th>Day</th><th>You</th><th>' + esc(ad) + "'" + bulunma(ad) + '</th></tr>' + satir.map(function(s){ var t = tur(s);
+      $("peOrtakSonuc").innerHTML = '<div class="enler" style="margin-top:12px">' + (enIyi.p >= 3 ? '<span>💞 ' + esc(ad) + ' &amp; you, best day: <b>' + gAd(enIyi.d) + '</b></span>' : "") + (enZor.p <= 0 ? '<span>🌧️ Sensitive day: <b>' + gAd(enZor.d) + '</b></span>' : "") + '</div>' +
+        '<table><tr><th>Day</th><th>Your house</th><th>' + esc(ad) + "'" + bulunma(ad) + '</th></tr>' + satir.map(function(s){ var t = tur(s);
           return '<tr class="' + t + '"><td><b>' + GUNK[s.d.getDay()] + " " + s.d.getDate() + '</b>' + (t !== "orta" ? '<div class="et">' + ORTAK_ET[t] + '</div>' : "") + '</td><td>' + s.e1 + ' · ' + esc(C.GUNET[s.e1]) + '</td><td>' + s.e2 + ' · ' + esc(C.GUNET[s.e2]) + '</td></tr>'; }).join("") + '</table>' +
-        (O.saat ? "" : '<div class="not">' + esc(ad) + ': no birth time saved, so the houses were estimated from the Sun sign.</div>');
+        (O.saat ? "" : '<div class="not">' + esc(ad) + '’s birth time isn’t saved, so their houses are estimated from their Sun sign.</div>');
     }
     if (c && c.ok) return ciz(c);
     var body = { birthDate: x.birth_date, birthPlace: x.birth_place }; if (x.birth_time) body.birthTime = String(x.birth_time).slice(0,5);
     fetch(C.api + "/api/harita", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) })
       .then(function(r){ return r.json(); }).then(function(j){ if (!j || !j.ok) throw 0; delete j.cark; lsKoy("ay_kisi_" + anahtar, { ok: true, gezegenler: j.gezegenler, yukselen: j.yukselen, mc: j.mc, evler: j.evler }); ciz(j); })
-      .catch(function(){ $("peOrtakSonuc").innerHTML = '<div class="not">We couldn’t calculate this right now. Could you try again in a moment?</div>'; });
+      .catch(function(){ $("peOrtakSonuc").innerHTML = '<div class="not">Couldn’t calculate this right now. Could you try again in a moment?</div>'; });
   }
 
   /* ================= 5) PAZARTESİ E-POSTASI İZNİ ================= */
   function mail(){
     var k = $("peMail"); if (!k || !C.sb || !C.kullanici) return;
     var m = C.kullanici.user_metadata || {}, acik = m.weekly_mail === true;
-    k.innerHTML = '<div class="pe-mail"><div><b>📬 Want your week in your inbox every Monday?</b><span>A day-by-day summary of your week, based on your chart. You can turn it off anytime, here or from the link in the email.</span></div><label class="pe-anahtar"><input type="checkbox" id="peMailA"' + (acik ? " checked" : "") + ' aria-label="Monday email"><i></i></label></div><div class="not" id="peMailN"></div>';
+    k.innerHTML = '<div class="pe-mail"><div><b>📬 Want your week by email every Monday?</b><span>A day-by-day summary of your week, based on your chart. You can turn it off anytime, here or with the link in the email.</span></div><label class="pe-anahtar"><input type="checkbox" id="peMailA"' + (acik ? " checked" : "") + ' aria-label="Monday email"><i></i></label></div><div class="not" id="peMailN"></div>';
     var yAcik = m.news_mail === true;
-    k.innerHTML += '<div class="pe-mail"><div><b>✦ Want to hear about what’s new?</b><span>When we add a new feature or report, we’ll send you a short email now and then. You can turn it off anytime, here or from the link in the email.</span></div><label class="pe-anahtar"><input type="checkbox" id="peYeniA"' + (yAcik ? " checked" : "") + ' aria-label="What’s new emails"><i></i></label></div><div class="not" id="peYeniN"></div>';
+    k.innerHTML += '<div class="pe-mail"><div><b>✦ Want to hear what’s new?</b><span>When we add a new feature or report, we’ll send you a short email now and then. You can turn it off anytime, here or with the link in the email.</span></div><label class="pe-anahtar"><input type="checkbox" id="peYeniA"' + (yAcik ? " checked" : "") + ' aria-label="Update emails"><i></i></label></div><div class="not" id="peYeniN"></div>';
     k.classList.remove("gizli");
-    $("peYeniA").onchange = function(){ var v = this.checked, el = this; $("peYeniN").textContent = "Kaydediliyor…";
+    $("peYeniA").onchange = function(){ var v = this.checked, el = this; $("peYeniN").textContent = "Saving…";
       C.sb.auth.updateUser({ data: { news_mail: v, news_mail_onay: v ? new Date().toISOString() : null } }).then(function(r){
-        if (r && r.error){ el.checked = !v; $("peYeniN").textContent = "Couldn’t save that. Could you try again?"; return; }
-        $("peYeniN").textContent = v ? "Done ✦ You’ll be the first to hear when something new arrives." : "Turned off. You won’t get what’s-new emails.";
+        if (r && r.error){ el.checked = !v; $("peYeniN").textContent = "Couldn’t save. Could you try again?"; return; }
+        $("peYeniN").textContent = v ? "Done ✦ You’ll be the first to hear when something new comes out." : "Turned off. You won’t get update emails.";
         if (window.gtag) gtag("event", v ? "yenilik_mail_ac" : "yenilik_mail_kapat");
       }); };
-    $("peMailA").onchange = function(){ var v = this.checked, el = this; $("peMailN").textContent = "Kaydediliyor…";
+    $("peMailA").onchange = function(){ var v = this.checked, el = this; $("peMailN").textContent = "Saving…";
       C.sb.auth.updateUser({ data: { weekly_mail: v, weekly_mail_onay: v ? new Date().toISOString() : null } }).then(function(r){
-        if (r && r.error){ el.checked = !v; $("peMailN").textContent = "Couldn’t save that. Could you try again?"; return; }
-        $("peMailN").textContent = v ? "Done ✦ Your first email arrives Monday morning." : "Turned off. You won’t get these emails anymore.";
+        if (r && r.error){ el.checked = !v; $("peMailN").textContent = "Couldn’t save. Could you try again?"; return; }
+        $("peMailN").textContent = v ? "Done ✦ Your first email arrives Monday morning." : "Turned off. You won’t get any more emails.";
         if (window.gtag) gtag("event", v ? "haftalik_mail_ac" : "haftalik_mail_kapat");
       }); };
   }

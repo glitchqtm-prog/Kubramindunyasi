@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Soru Astrolojisi (Horary) Raporu – Aklındaki Soruya Net Cevap | Astro Yuvam"
+   "tr": "Soru Astrolojisi (Horary) Raporu – Aklındaki Soruya Net Cevap | Astro Yuvam",
+   "hazir": "Horary Astrology Reading: A Clear Answer to Your Question | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Aklındaki tek somut soruya, tam o soruyu sorduğun anın gökyüzünden yanıt arayan kadim yöntem: Horary. Doğum bilgisi gerekmez — net bir soru yeterli. Raporun, süründürmeden net bir cevapla başlar. Gün içinde e-postanda PDF.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Horary astrology answers your one specific question from the sky at the moment you ask it. No birth details needed, and your report opens with a clear answer."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Soru Astrolojisi (Horary) Raporu – Aklındaki Soruya Net Cevap | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Horary Astrology Report: A Clear Answer to the Question on Your Mind | Astro Yuvam"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Tek somut soruna, o anın gökyüzünden yanıt arayan kadim yöntem. Doğum bilgisi gerekmez; net cevapla başlar: evet ya da hayır, ardından ne zaman ve nasıl.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "An age-old method that answers your one specific question from the sky of that moment. No birth details needed; it opens with a clear yes or no, then when and how."
   },
   {
    "id": 9,
@@ -60,6 +65,11 @@
    "tr": [
     "Soru Astrolojisi (Horary) Raporu",
     "Aklındaki tek somut soruya, tam o soruyu sorduğun anın gökyüzünden yanıt arayan kadim yöntem (Horary / Soru Astrolojisi). Doğum bilgisi gerekmez. Regiomontanus ev sistemi ve klasik Lilly yöntemiyle hazırlanan, en başta net bir cevapla başlayan 3–4 sayfalık kişiye özel soru raporu.",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Horary Astrology Report",
+    "An age-old method (horary astrology) that answers the one specific question on your mind from the sky at the exact moment you ask it. No birth details needed. A personal 3–4 page question report prepared with the Regiomontanus house system and William Lilly's classic method, opening with a clear answer.",
     "Astro Yuvam"
    ]
   },
@@ -123,924 +133,1046 @@
   {
    "id": 19,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 20,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 20,
+   "tur": "html",
+   "tr": "Soru Astrolojisi · Horary Raporu",
+   "hazir": "Horary Astrology · Question Report"
+  },
+  {
    "id": 21,
    "tur": "html",
-   "tr": "Soru Astrolojisi · Horary Raporu"
+   "tr": "Aklındaki o soruya <em>gökyüzü ne yanıt veriyor?</em>",
+   "hazir": "What does the sky say about <em>the question on your mind?</em>"
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "Aklındaki o soruya <em>gökyüzü ne yanıt veriyor?</em>"
+   "tr": "Tam o soruyu sorduğun <b style=\"color:var(--dh-ink)\">anın gökyüzünden</b> yanıt arayan kadim bir yöntem. <b style=\"color:var(--dh-ink)\">Doğum bilgisi gerekmez</b> — net bir soru yeterli. Raporun, seni süründürmeden, en başta <b style=\"color:var(--dh-ink)\">net bir cevapla</b> başlar: evet ya da hayır, ardından ne zaman ve nasıl olacağı.",
+   "hazir": "An age-old method that looks for the answer in the <b style=\"color:var(--dh-ink)\">sky at the moment</b> you ask your question. <b style=\"color:var(--dh-ink)\">No birth details needed</b>, just a clear question. Your report doesn't keep you waiting: it opens with <b style=\"color:var(--dh-ink)\">a clear answer</b> right at the start, yes or no, followed by when and how."
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "Tam o soruyu sorduğun <b style=\"color:var(--dh-ink)\">anın gökyüzünden</b> yanıt arayan kadim bir yöntem. <b style=\"color:var(--dh-ink)\">Doğum bilgisi gerekmez</b> — net bir soru yeterli. Raporun, seni süründürmeden, en başta <b style=\"color:var(--dh-ink)\">net bir cevapla</b> başlar: evet ya da hayır, ardından ne zaman ve nasıl olacağı."
+   "tr": "\n    <span><b>Doğum bilgisi</b> gerekmez</span>\n    <span>Net <b>cevapla</b> başlar</span>\n    <span><b>3–4</b> sayfa odaklı okuma</span>\n    <span><b>Tek</b> soru</span>\n    <span>E-postana <b>PDF</b></span>\n    <span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  ",
+   "hazir": "\n    <span><b>No birth details</b> needed</span>\n    <span>Opens with a clear <b>answer</b></span>\n    <span><b>3–4</b> page focused reading</span>\n    <span><b>One</b> question</span>\n    <span><b>PDF</b> to your inbox</span>\n    <span>📄 <b>3</b>-page sample version</span>\n  "
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "\n    <span><b>Doğum bilgisi</b> gerekmez</span>\n    <span>Net <b>cevapla</b> başlar</span>\n    <span><b>3–4</b> sayfa odaklı okuma</span>\n    <span><b>Tek</b> soru</span>\n    <span>E-postana <b>PDF</b></span>\n    <span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  "
+   "tr": "<b>₺350</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:vedik}}</b> · one-time payment"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "<b>₺350</b> · tek seferlik ödeme",
-   "hazir": "<b>{{PRICE:kariyer}}</b> · one-time payment"
+   "tr": "✦ Soruma Cevap Alayım",
+   "hazir": "✦ Get My Answer"
   },
   {
    "id": 26,
-   "tur": "html",
-   "tr": "✦ Soruma Cevap Alayım"
-  },
-  {
-   "id": 27,
    "tur": "html",
    "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin",
    "hazir": "Delivered to your inbox when ready · a PDF that’s yours to keep"
   },
   {
+   "id": 27,
+   "tur": "html",
+   "tr": "Sadece bir soru",
+   "hazir": "Just one question"
+  },
+  {
    "id": 28,
    "tur": "html",
-   "tr": "Sadece bir soru"
+   "tr": "Doğum bilgisi yok; net bir soru yeterli",
+   "hazir": "No birth details; a clear question is all it takes"
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Doğum bilgisi yok; net bir soru yeterli"
+   "tr": "Net cevapla başlar",
+   "hazir": "Opens with a clear answer"
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Net cevapla başlar"
+   "tr": "Süründürmeden, en başta hüküm",
+   "hazir": "No beating around the bush: the verdict comes first"
   },
   {
    "id": 31,
-   "tur": "html",
-   "tr": "Süründürmeden, en başta hüküm"
-  },
-  {
-   "id": 32,
    "tur": "html",
    "tr": "E-postana PDF",
    "hazir": "PDF to your inbox"
   },
   {
-   "id": 33,
+   "id": 32,
    "tur": "html",
    "tr": "Hazır olduğunda e-postana gönderilir",
    "hazir": "Sent to your inbox as soon as it’s ready"
   },
   {
-   "id": 34,
+   "id": 33,
    "tur": "html",
    "tr": "Güvenli ödeme",
    "hazir": "Secure checkout"
   },
   {
-   "id": 35,
+   "id": 34,
    "tur": "html",
    "tr": "SSL şifreli · kart bilgisi saklanmaz",
    "hazir": "SSL encrypted · card details never stored"
   },
   {
+   "id": 35,
+   "tur": "html",
+   "tr": "Doğum bilgisi neden gerekmiyor?",
+   "hazir": "Why are no birth details needed?"
+  },
+  {
    "id": 36,
    "tur": "html",
-   "tr": "Doğum bilgisi neden gerekmiyor?"
+   "tr": "Çünkü bu yöntem senin haritanı değil, <b style=\"color:var(--dh-ink)\">sorunun doğduğu anı</b> okur. Horary — yani Soru Astrolojisi — 400 yıllık klasik bir gelenektir: bir soru zihninde gerçekten yer kapladığında, tam o an gökyüzü de o ağırlığı taşır. Biz de o anın haritasını çıkarıp sorunun cevabını orada ararız.",
+   "hazir": "Because this method doesn't read your chart; it reads <b style=\"color:var(--dh-ink)\">the moment your question was born</b>. Horary astrology is a classical tradition some 400 years old: when a question truly weighs on your mind, the sky at that exact moment carries that weight too. So we cast the chart for that moment and look for the answer there."
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Çünkü bu yöntem senin haritanı değil, <b style=\"color:var(--dh-ink)\">sorunun doğduğu anı</b> okur. Horary — yani Soru Astrolojisi — 400 yıllık klasik bir gelenektir: bir soru zihninde gerçekten yer kapladığında, tam o an gökyüzü de o ağırlığı taşır. Biz de o anın haritasını çıkarıp sorunun cevabını orada ararız."
+   "tr": "Kadim mantık şudur: seni <b style=\"color:var(--dh-ink)\">bir gösterge</b> temsil eder, sorduğun konuyu <b style=\"color:var(--dh-ink)\">bir başka gösterge</b>. Bu iki tarafın gökyüzünde birbirine yaklaşıp yaklaşmadığı, güçlü mü zayıf mı durdukları, aradaki köprüyü kimin kurduğu — işte sorunun cevabı bu ilişkide gizlidir.",
+   "hazir": "The age-old logic goes like this: <b style=\"color:var(--dh-ink)\">one significator</b> represents you, and <b style=\"color:var(--dh-ink)\">another significator</b> represents what you're asking about. Whether these two move toward each other in the sky, whether they stand strong or weak, who builds the bridge between them: the answer to your question lies in that relationship."
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "Kadim mantık şudur: seni <b style=\"color:var(--dh-ink)\">bir gösterge</b> temsil eder, sorduğun konuyu <b style=\"color:var(--dh-ink)\">bir başka gösterge</b>. Bu iki tarafın gökyüzünde birbirine yaklaşıp yaklaşmadığı, güçlü mü zayıf mı durdukları, aradaki köprüyü kimin kurduğu — işte sorunun cevabı bu ilişkide gizlidir."
+   "tr": "Bu yüzden tek ihtiyacımız <b style=\"color:var(--dh-ink)\">net, tek ve somut bir soru</b>. \"Bu işe kabul edilecek miyim?\", \"Kaybettiğim yüzüğü bulur muyum?\", \"Bu evi almalı mıyım?\" gibi. Gerisini o anın gökyüzü anlatır.",
+   "hazir": "That's why all we need is <b style=\"color:var(--dh-ink)\">one clear, specific question</b>. Something like \"Will I get this job?\", \"Will I find the ring I lost?\" or \"Should I buy this house?\" The sky of that moment tells the rest."
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "Bu yüzden tek ihtiyacımız <b style=\"color:var(--dh-ink)\">net, tek ve somut bir soru</b>. \"Bu işe kabul edilecek miyim?\", \"Kaybettiğim yüzüğü bulur muyum?\", \"Bu evi almalı mıyım?\" gibi. Gerisini o anın gökyüzü anlatır."
+   "tr": "Raporunda tam olarak ne var?",
+   "hazir": "What exactly is in your report?"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "Raporunda tam olarak ne var?"
+   "tr": "Belirsizlik yok. Sorunu yanıtlayan raporun hangi katmanlardan geçtiğini satın almadan önce burada görüyorsun. Kısa ama doyurucu: bir astroloji dedektifi gibi, önce net cevabı verir, sonra o cevabın <em>neden</em> öyle olduğunu adım adım açar.",
+   "hazir": "No guesswork. Before you buy, you can see here every layer the report goes through to answer your question. Short but satisfying: like an astrology detective, it gives the clear answer first, then explains step by step <em>why</em> that's the answer."
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Belirsizlik yok. Sorunu yanıtlayan raporun hangi katmanlardan geçtiğini satın almadan önce burada görüyorsun. Kısa ama doyurucu: bir astroloji dedektifi gibi, önce net cevabı verir, sonra o cevabın <em>neden</em> öyle olduğunu adım adım açar."
+   "tr": "doğum bilgisi gerekmez",
+   "hazir": "birth details needed"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "doğum bilgisi gerekmez"
+   "tr": "net soru yeterli",
+   "hazir": "clear question is enough"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "net soru yeterli"
+   "tr": "sayfa kişiye özel okuma",
+   "hazir": "pages of personal reading"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "sayfa kişiye özel okuma"
+   "tr": "Aynı gün",
+   "hazir": "Same day"
   },
   {
    "id": 45,
-   "tur": "html",
-   "tr": "Aynı gün"
-  },
-  {
-   "id": 46,
    "tur": "html",
    "tr": "PDF e-postanda",
    "hazir": "PDF in your inbox"
   },
   {
-   "id": 47,
+   "id": 46,
    "tur": "html",
    "tr": "I",
    "hazir": "I"
   },
   {
+   "id": 47,
+   "tur": "html",
+   "tr": "Kısa Cevap — En baştaki net hüküm",
+   "hazir": "The Short Answer: the clear verdict up front"
+  },
+  {
    "id": 48,
    "tur": "html",
-   "tr": "Kısa Cevap — En baştaki net hüküm"
+   "tr": "Raporun ilk gördüğün yeri. Aklını meşgul eden soruya, süründürmeden verilen net bir yanıt — soru kalıbına göre çekilmiş, tek satırda güven düzeyiyle birlikte. \"Evet, olacak\" / \"Hayır, henüz değil\" / \"Öne çıkan: A\" / \"Net değil — gökyüzü kararsız\" gibi.",
+   "hazir": "The first thing you see in your report. A clear answer to the question on your mind, with no beating around the bush, shaped to the kind of question you asked, with the level of confidence in a single line. Things like \"Yes, it will happen\" / \"No, not yet\" / \"The stronger option: A\" / \"Not clear: the sky is undecided.\""
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "Raporun ilk gördüğün yeri. Aklını meşgul eden soruya, süründürmeden verilen net bir yanıt — soru kalıbına göre çekilmiş, tek satırda güven düzeyiyle birlikte. \"Evet, olacak\" / \"Hayır, henüz değil\" / \"Öne çıkan: A\" / \"Net değil — gökyüzü kararsız\" gibi."
+   "tr": "Sorunun kalıbına uyarlanmış net cevap",
+   "hazir": "A clear answer shaped to the type of question"
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Sorunun kalıbına uyarlanmış net cevap"
+   "tr": "Tek satır güven düzeyi (güçlü / orta / zayıf)",
+   "hazir": "One-line confidence level (strong / medium / weak)"
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "Tek satır güven düzeyi (güçlü / orta / zayıf)"
+   "tr": "Cevabın tek cümlelik gerekçesi",
+   "hazir": "The answer's reasoning in one sentence"
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "Cevabın tek cümlelik gerekçesi"
+   "tr": "Süründürme yok — hüküm en başta",
+   "hazir": "No stalling: the verdict comes first"
   },
   {
    "id": 53,
-   "tur": "html",
-   "tr": "Süründürme yok — hüküm en başta"
-  },
-  {
-   "id": 54,
    "tur": "html",
    "tr": "II",
    "hazir": "II"
   },
   {
+   "id": 54,
+   "tur": "html",
+   "tr": "Seni Temsil Eden Taraf",
+   "hazir": "The Side That Represents You"
+  },
+  {
    "id": 55,
    "tur": "html",
-   "tr": "Seni Temsil Eden Taraf"
+   "tr": "Bu süreçteki sen. Seni temsil eden göstergenin gökyüzünde ne kadar güçlü, hazır ya da kırılgan durduğu — meselenin neresinde durduğun.",
+   "hazir": "You, in this situation. How strong, ready or fragile the significator that represents you stands in the sky, and where you stand in the matter."
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "Bu süreçteki sen. Seni temsil eden göstergenin gökyüzünde ne kadar güçlü, hazır ya da kırılgan durduğu — meselenin neresinde durduğun."
+   "tr": "Soru sahibi göstergen ve gücü",
+   "hazir": "Your significator as the person asking, and its strength"
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "Soru sahibi göstergen ve gücü"
+   "tr": "Şu an hazır mısın, eli kolu bağlı mı",
+   "hazir": "Are you ready right now, or are your hands tied?"
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "Şu an hazır mısın, eli kolu bağlı mı"
+   "tr": "Meselenin merkezinde mi, kenarında mısın",
+   "hazir": "Are you at the center of the matter or on the edge?"
   },
   {
    "id": 59,
-   "tur": "html",
-   "tr": "Meselenin merkezinde mi, kenarında mısın"
-  },
-  {
-   "id": 60,
    "tur": "html",
    "tr": "III",
    "hazir": "III"
   },
   {
+   "id": 60,
+   "tur": "html",
+   "tr": "Sorduğun Konu / Karşı Taraf",
+   "hazir": "What You're Asking About / The Other Side"
+  },
+  {
    "id": 61,
    "tur": "html",
-   "tr": "Sorduğun Konu / Karşı Taraf"
+   "tr": "Sorduğun şeyi temsil eden taraf — o iş, o kişi, o karar, o kayıp eşya. Kendi içinde canlı ve güçlü mü, yoksa dağınık ve kırılgan mı?",
+   "hazir": "The side that represents what you're asking about: that job, that person, that decision, that lost item. Is it alive and strong in itself, or scattered and fragile?"
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "Sorduğun şeyi temsil eden taraf — o iş, o kişi, o karar, o kayıp eşya. Kendi içinde canlı ve güçlü mü, yoksa dağınık ve kırılgan mı?"
+   "tr": "Konunun göstergesi ve durumu",
+   "hazir": "The significator of the matter and its condition"
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "Konunun göstergesi ve durumu"
+   "tr": "Konu gündemde, elle tutulur mu",
+   "hazir": "Is the matter on the table, is it tangible?"
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "Konu gündemde, elle tutulur mu"
+   "tr": "Kendi başına güçlü mü, sönük mü",
+   "hazir": "Is it strong on its own, or faint?"
   },
   {
    "id": 65,
-   "tur": "html",
-   "tr": "Kendi başına güçlü mü, sönük mü"
-  },
-  {
-   "id": 66,
    "tur": "html",
    "tr": "IV",
    "hazir": "IV"
   },
   {
+   "id": 66,
+   "tur": "html",
+   "tr": "İki Tarafı Bağlayan Bağ — \"Olacak mı?\"nın kalbi",
+   "hazir": "The Link Between the Two Sides: the heart of \"Will it happen?\""
+  },
+  {
    "id": 67,
    "tur": "html",
-   "tr": "İki Tarafı Bağlayan Bağ — \"Olacak mı?\"nın kalbi"
+   "tr": "Horary'nin en can alıcı katmanı: seni ve sorduğun konuyu temsil eden tarafların birbirine yaklaşıp yaklaşmadığı. İki taraf buluşuyor, el sıkışıyor mu — yoksa uzaklaşıyor mu? Ay bu boşluğu dolduruyor mu, yoksa bir engel araya mı giriyor?",
+   "hazir": "The most decisive layer in horary: whether the sides representing you and what you asked about are moving toward each other. Do the two sides meet and shake hands, or are they moving apart? Does the Moon bridge the gap, or does an obstacle get in the way?"
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "Horary'nin en can alıcı katmanı: seni ve sorduğun konuyu temsil eden tarafların birbirine yaklaşıp yaklaşmadığı. İki taraf buluşuyor, el sıkışıyor mu — yoksa uzaklaşıyor mu? Ay bu boşluğu dolduruyor mu, yoksa bir engel araya mı giriyor?"
+   "tr": "Göstergeler arasındaki yaklaşan / uzaklaşan açı",
+   "hazir": "Applying / separating aspects between the significators"
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "Göstergeler arasındaki yaklaşan / uzaklaşan açı"
+   "tr": "Ay'ın taşıdığı haber (ikinci tanık)",
+   "hazir": "The news the Moon carries (the second witness)"
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Ay'ın taşıdığı haber (ikinci tanık)"
+   "tr": "Işık aktarımı: araya giren bir haberci var mı",
+   "hazir": "Translation of light: is there a messenger in between?"
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "Işık aktarımı: araya giren bir haberci var mı"
+   "tr": "Engellenme: son anda bozan bir etken var mı",
+   "hazir": "Prohibition: is anything set to spoil it at the last minute?"
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "Engellenme: son anda bozan bir etken var mı"
+   "tr": "Kabul: taraflar birbirine yatkın mı",
+   "hazir": "Reception: are the two sides inclined toward each other?"
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "Kabul: taraflar birbirine yatkın mı"
+   "tr": "Ay boşyol gibi \"bir şey çıkmaz\" işaretleri",
+   "hazir": "\"Nothing will come of it\" signs, such as a void-of-course Moon"
   },
   {
    "id": 74,
-   "tur": "html",
-   "tr": "Ay boşyol gibi \"bir şey çıkmaz\" işaretleri"
-  },
-  {
-   "id": 75,
    "tur": "html",
    "tr": "V",
    "hazir": "V"
   },
   {
+   "id": 75,
+   "tur": "html",
+   "tr": "Panorama — Konunun Etrafındaki Tablo",
+   "hazir": "The Bigger Picture Around the Matter"
+  },
+  {
    "id": 76,
    "tur": "html",
-   "tr": "Panorama — Konunun Etrafındaki Tablo"
+   "tr": "Soru sadece \"olur mu olmaz mı\" değildir. Konunun çevresindeki ilgili evler de konuşur: otorite, gelir, günlük koşullar — resmin tamamı.",
+   "hazir": "A question isn't only \"will it or won't it.\" The related houses around the matter speak too: authority, income, day-to-day conditions. The whole picture."
   },
   {
    "id": 77,
    "tur": "html",
-   "tr": "Soru sadece \"olur mu olmaz mı\" değildir. Konunun çevresindeki ilgili evler de konuşur: otorite, gelir, günlük koşullar — resmin tamamı."
+   "tr": "Konuyla bağlantılı ilgili evlerin okuması",
+   "hazir": "A reading of the related houses connected to the matter"
   },
   {
    "id": 78,
    "tur": "html",
-   "tr": "Konuyla bağlantılı ilgili evlerin okuması"
+   "tr": "Tek bir eve kilitlenmeden bütünsel bakış",
+   "hazir": "A holistic view, not locked onto a single house"
   },
   {
    "id": 79,
    "tur": "html",
-   "tr": "Tek bir eve kilitlenmeden bütünsel bakış"
+   "tr": "Gözden kaçan olumlu / olumsuz detaylar",
+   "hazir": "Positive and negative details that are easy to miss"
   },
   {
    "id": 80,
-   "tur": "html",
-   "tr": "Gözden kaçan olumlu / olumsuz detaylar"
-  },
-  {
-   "id": 81,
    "tur": "html",
    "tr": "VI",
    "hazir": "VI"
   },
   {
+   "id": 81,
+   "tur": "html",
+   "tr": "Zamanlama ve Yaklaşan Gökyüzü",
+   "hazir": "Timing and the Sky Ahead"
+  },
+  {
    "id": 82,
    "tur": "html",
-   "tr": "Zamanlama ve Yaklaşan Gökyüzü"
+   "tr": "Olacaksa yaklaşık ne zaman? Tam açıya kalan mesafe ve göstergelerin niteliğinden, aşamalı ve dürüst bir zamanlama penceresi.",
+   "hazir": "If it's going to happen, roughly when? A step-by-step, honest timing window based on the distance to the exact aspect and the nature of the significators."
   },
   {
    "id": 83,
    "tur": "html",
-   "tr": "Olacaksa yaklaşık ne zaman? Tam açıya kalan mesafe ve göstergelerin niteliğinden, aşamalı ve dürüst bir zamanlama penceresi."
+   "tr": "Yaklaşık zamanlama (gün / hafta / ay birimiyle)",
+   "hazir": "Approximate timing (in days / weeks / months)"
   },
   {
    "id": 84,
    "tur": "html",
-   "tr": "Yaklaşık zamanlama (gün / hafta / ay birimiyle)"
+   "tr": "Süreci etkileyecek yaklaşan gökyüzü hareketleri",
+   "hazir": "Upcoming sky movements that will affect the process"
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "Süreci etkileyecek yaklaşan gökyüzü hareketleri"
+   "tr": "Kolaylaştıran ve zorlayan pencereler",
+   "hazir": "Windows that make things easier and harder"
   },
   {
    "id": 86,
-   "tur": "html",
-   "tr": "Kolaylaştıran ve zorlayan pencereler"
-  },
-  {
-   "id": 87,
    "tur": "html",
    "tr": "VII",
    "hazir": "VII"
   },
   {
+   "id": 87,
+   "tur": "html",
+   "tr": "Sana Düşen + Teknik Ek",
+   "hazir": "Your Part + Technical Appendix"
+  },
+  {
    "id": 88,
    "tur": "html",
-   "tr": "Sana Düşen + Teknik Ek"
+   "tr": "Rapor havada bırakmaz. Haritanın söylediğini <b style=\"color:var(--dh-ink)\">somut, uygulanabilir adımlara</b> çevirir — ve sonunda meraklısı için tekniği açar.",
+   "hazir": "The report doesn't leave you hanging. It turns what the chart says into <b style=\"color:var(--dh-ink)\">concrete, practical steps</b>, and at the end it opens up the technique for the curious."
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "Rapor havada bırakmaz. Haritanın söylediğini <b style=\"color:var(--dh-ink)\">somut, uygulanabilir adımlara</b> çevirir — ve sonunda meraklısı için tekniği açar."
+   "tr": "Sana özel, madde madde pratik yönlendirme",
+   "hazir": "Practical guidance for you, point by point"
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "Sana özel, madde madde pratik yönlendirme"
+   "tr": "Gökyüzünün açtığı ve kapadığı kapılar",
+   "hazir": "The doors the sky opens and closes"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "Gökyüzünün açtığı ve kapadığı kapılar"
+   "tr": "Kapanış rehber cümlesi",
+   "hazir": "A closing line to guide you"
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Kapanış rehber cümlesi"
+   "tr": "Sana özel çizilmiş <b style=\"color:var(--dh-ink)\">soru anı çarkın</b>",
+   "hazir": "Your <b style=\"color:var(--dh-ink)\">question chart wheel</b>, drawn for you"
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "Sana özel çizilmiş <b style=\"color:var(--dh-ink)\">soru anı çarkın</b>"
+   "tr": "Teknik ek: gezegen konumları tablosu",
+   "hazir": "Technical appendix: planet positions table"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "Teknik ek: gezegen konumları tablosu"
+   "tr": "Ev çizgileri (Regiomontanus) cetveli",
+   "hazir": "House cusps (Regiomontanus) table"
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "Ev çizgileri (Regiomontanus) cetveli"
+   "tr": "Her raporun içinde, sorunun sorulduğu ana ait <b style=\"color:var(--dh-ink)\">gökyüzü çarkın</b> da yer alır.",
+   "hazir": "Every report also includes the <b style=\"color:var(--dh-ink)\">sky wheel</b> for the moment your question was asked."
   },
   {
    "id": 96,
-   "tur": "html",
-   "tr": "Her raporun içinde, sorunun sorulduğu ana ait <b style=\"color:var(--dh-ink)\">gökyüzü çarkın</b> da yer alır."
-  },
-  {
-   "id": 97,
    "tur": "html",
    "tr": "Satın almadan önce gör",
    "hazir": "See it before you buy"
   },
   {
-   "id": 98,
+   "id": 97,
    "tur": "html",
-   "tr": "Ne aldığını merak etmene gerek yok. İşte gerçek bir horary raporundan bir bölüm — önce en baştaki net cevap, sonra o cevabın gökyüzündeki gerekçesi. (Örnek soru: <em>\"Bu işe kabul edilecek miyim?\"</em>)"
+   "tr": "Ne aldığını merak etmene gerek yok. İşte gerçek bir horary raporundan bir bölüm — önce en baştaki net cevap, sonra o cevabın gökyüzündeki gerekçesi. (Örnek soru: <em>\"Bu işe kabul edilecek miyim?\"</em>)",
+   "hazir": "No need to wonder what you're getting. Here's a passage from a real horary report: first the clear answer up front, then the reasoning behind it in the sky. (Sample question: <em>\"Will I get this job?\"</em>)"
   },
   {
-   "id": 99,
+   "id": 98,
    "tur": "html",
    "tr": "Rapordan bir bölüm",
    "hazir": "An excerpt from the report"
   },
   {
+   "id": 99,
+   "tur": "html",
+   "tr": "Kısa Cevap",
+   "hazir": "The Short Answer"
+  },
+  {
    "id": 100,
    "tur": "html",
-   "tr": "Kısa Cevap"
+   "tr": "Net değil — gökyüzü şu an kararsız; hafif olumsuz bir eğilim var.",
+   "hazir": "Not clear: the sky is undecided right now, with a slightly negative leaning."
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "Net değil — gökyüzü şu an kararsız; hafif olumsuz bir eğilim var."
+   "tr": "Güven düzeyi: <b>Zayıf / karışık.</b> İki taraf birbirine henüz değmiyor ve işi temsil eden taraf oldukça kırılgan bir noktada duruyor.",
+   "hazir": "Confidence level: <b>Weak / mixed.</b> The two sides aren't touching yet, and the side that represents the job is in a rather fragile position."
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "Güven düzeyi: <b>Zayıf / karışık.</b> İki taraf birbirine henüz değmiyor ve işi temsil eden taraf oldukça kırılgan bir noktada duruyor."
+   "tr": "Seni Temsil Eden Taraf",
+   "hazir": "The Side That Represents You"
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Seni Temsil Eden Taraf"
+   "tr": "Seni temsil eden taraf — yani bu süreçteki sen — aslında fena durmuyor. Görüşmeye girdiğinde masanın karşısında kendinden emin birini görüyorlar; tam anlamıyla \"yıldız\" değil ama sıradan da değilsin. Asıl mesele karşı tarafta: o pozisyonu temsil eden taraf son derece kırılgan. Dışarıdan \"iş var\" gibi görünüyor ama içeride henüz her şey yerine oturmamış olabilir — pozisyon net şekillenmemiş ya da karar vericiler arasında görüş birliği yok…",
+   "hazir": "The side that represents you, meaning you in this process, actually isn't doing badly. When you walk into the interview, they see a confident person across the table; not exactly a \"star,\" but not ordinary either. The real issue is on the other side: the side that represents the position is extremely fragile. From the outside it looks like \"there's a job,\" but on the inside things may not have settled yet. The role may not be clearly defined, or the decision-makers may not agree…"
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "Seni temsil eden taraf — yani bu süreçteki sen — aslında fena durmuyor. Görüşmeye girdiğinde masanın karşısında kendinden emin birini görüyorlar; tam anlamıyla \"yıldız\" değil ama sıradan da değilsin. Asıl mesele karşı tarafta: o pozisyonu temsil eden taraf son derece kırılgan. Dışarıdan \"iş var\" gibi görünüyor ama içeride henüz her şey yerine oturmamış olabilir — pozisyon net şekillenmemiş ya da karar vericiler arasında görüş birliği yok…"
+   "tr": "\n      <span class=\"pill\">🧭 Sana düşen…</span>\n      <span class=\"pill\">⏳ Zamanlama…</span>\n      <span class=\"pill\">🔍 Panorama…</span>\n      <span class=\"pill\">💬 Dürüst hüküm…</span>\n    ",
+   "hazir": "\n      <span class=\"pill\">🧭 Your part…</span>\n      <span class=\"pill\">⏳ Timing…</span>\n      <span class=\"pill\">🔍 The bigger picture…</span>\n      <span class=\"pill\">💬 An honest verdict…</span>\n    "
   },
   {
    "id": 105,
-   "tur": "html",
-   "tr": "\n      <span class=\"pill\">🧭 Sana düşen…</span>\n      <span class=\"pill\">⏳ Zamanlama…</span>\n      <span class=\"pill\">🔍 Panorama…</span>\n      <span class=\"pill\">💬 Dürüst hüküm…</span>\n    "
-  },
-  {
-   "id": 106,
    "tur": "html",
    "tr": "📄 3 sayfalık örnek raporu incele",
    "hazir": "📄 See the 3-page sample report"
   },
   {
-   "id": 107,
+   "id": 106,
    "tur": "html",
    "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle",
    "hazir": "A 3-page sample version · taken from a real report, using “Sample Person” details"
   },
   {
+   "id": 107,
+   "tur": "html",
+   "tr": "Peki bu cevap neye dayanıyor?",
+   "hazir": "So what is this answer based on?"
+  },
+  {
    "id": 108,
    "tur": "html",
-   "tr": "Peki bu cevap neye dayanıyor?"
+   "tr": "Yorumun güvenilir olması için önce hesabın doğru olması gerekir. Raporun, uydurmayla değil; sorunun sorulduğu andaki gerçek gökyüzü ve klasik horary yöntemiyle hazırlanır.",
+   "hazir": "For an interpretation to be trustworthy, the calculation has to be right first. Your report isn't made up; it's prepared from the real sky at the moment your question was asked, using the classical horary method."
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Yorumun güvenilir olması için önce hesabın doğru olması gerekir. Raporun, uydurmayla değil; sorunun sorulduğu andaki gerçek gökyüzü ve klasik horary yöntemiyle hazırlanır."
+   "tr": "Sorunun anındaki gerçek gökyüzü",
+   "hazir": "The real sky at the moment of your question"
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "Sorunun anındaki gerçek gökyüzü"
+   "tr": "Gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile, yüksek hassasiyetle hesaplanır. Tahmin yok — sorunun bize ulaştığı anın gerçek gökyüzü.",
+   "hazir": "Planet positions are calculated with high precision using the <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b>, the standard in professional astrology software. No guesswork: the real sky at the moment your question reaches us."
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "Gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile, yüksek hassasiyetle hesaplanır. Tahmin yok — sorunun bize ulaştığı anın gerçek gökyüzü."
+   "tr": "Regiomontanus ev sistemi",
+   "hazir": "Regiomontanus house system"
   },
   {
    "id": 112,
    "tur": "html",
-   "tr": "Regiomontanus ev sistemi"
+   "tr": "Harita, klasik soru astrolojisinin <b style=\"color:var(--dh-ink)\">altın standardı</b> kabul edilen Regiomontanus ev sistemiyle kurulur — horary yargısında evlerin en isabetli bölündüğü çerçeve.",
+   "hazir": "The chart is set up with the Regiomontanus house system, considered the <b style=\"color:var(--dh-ink)\">gold standard</b> of classical horary astrology: the framework that divides the houses most accurately for horary judgment."
   },
   {
    "id": 113,
    "tur": "html",
-   "tr": "Harita, klasik soru astrolojisinin <b style=\"color:var(--dh-ink)\">altın standardı</b> kabul edilen Regiomontanus ev sistemiyle kurulur — horary yargısında evlerin en isabetli bölündüğü çerçeve."
+   "tr": "Klasik Lilly yöntemi",
+   "hazir": "William Lilly's classic method"
   },
   {
    "id": 114,
    "tur": "html",
-   "tr": "Klasik Lilly yöntemi"
+   "tr": "Cevap, 17. yüzyıl ustası William Lilly'nin yöntemiyle okunur: <b style=\"color:var(--dh-ink)\">göstergeler, esas asalet, yaklaşan açılar, Ay ve kabul</b>. Yapay zekâ yalnızca haritanın gerçek verisini akıcı bir dile çevirir — sonucu uydurmaz.",
+   "hazir": "The answer is read with the method of the 17th-century master William Lilly: <b style=\"color:var(--dh-ink)\">significators, essential dignity, applying aspects, the Moon and reception</b>. AI only turns the chart's real data into fluent language. It doesn't make up the result."
   },
   {
    "id": 115,
    "tur": "html",
-   "tr": "Cevap, 17. yüzyıl ustası William Lilly'nin yöntemiyle okunur: <b style=\"color:var(--dh-ink)\">göstergeler, esas asalet, yaklaşan açılar, Ay ve kabul</b>. Yapay zekâ yalnızca haritanın gerçek verisini akıcı bir dile çevirir — sonucu uydurmaz."
+   "tr": "Dürüstlük yönteme gömülü",
+   "hazir": "Honesty is built into the method"
   },
   {
    "id": 116,
    "tur": "html",
-   "tr": "Dürüstlük yönteme gömülü"
+   "tr": "Gökyüzü net konuşmuyorsa (ör. Ay boşyol), sana sahte bir \"evet\" satmayız — bunu açıkça söyleriz. Cevap net olduğunda ise net veririz. <b style=\"color:var(--dh-ink)\">Kesinlik değil, dürüst bir eğilim.</b>",
+   "hazir": "If the sky isn't speaking clearly (for example, a void-of-course Moon), we won't sell you a fake \"yes\"; we'll tell you so openly. And when the answer is clear, we give it clearly. <b style=\"color:var(--dh-ink)\">Not certainty, but an honest leaning.</b>"
   },
   {
    "id": 117,
    "tur": "html",
-   "tr": "Gökyüzü net konuşmuyorsa (ör. Ay boşyol), sana sahte bir \"evet\" satmayız — bunu açıkça söyleriz. Cevap net olduğunda ise net veririz. <b style=\"color:var(--dh-ink)\">Kesinlik değil, dürüst bir eğilim.</b>"
+   "tr": "Nasıl bir soru sormalı?",
+   "hazir": "What kind of question should you ask?"
   },
   {
    "id": 118,
    "tur": "html",
-   "tr": "Nasıl bir soru sormalı?"
+   "tr": "Cevabın netliği, sorunun netliğiyle başlar. En iyi horary cevabı, <b style=\"color:var(--dh-ink)\">tek, somut ve gerçekten merak edilen</b> bir sorudan çıkar. İşte iyi bir soru neye benzer, neden kaçınmalı:",
+   "hazir": "A clear answer starts with a clear question. The best horary answers come from <b style=\"color:var(--dh-ink)\">a single, specific question you genuinely want answered</b>. Here's what a good question looks like, and what to avoid:"
   },
   {
    "id": 119,
    "tur": "html",
-   "tr": "Cevabın netliği, sorunun netliğiyle başlar. En iyi horary cevabı, <b style=\"color:var(--dh-ink)\">tek, somut ve gerçekten merak edilen</b> bir sorudan çıkar. İşte iyi bir soru neye benzer, neden kaçınmalı:"
+   "tr": "İyi soru — net ve tek",
+   "hazir": "A good question: clear and single"
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "İyi soru — net ve tek"
+   "tr": "\"Bu işe kabul edilecek miyim?\"",
+   "hazir": "\"Will I get this job?\""
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "\"Bu işe kabul edilecek miyim?\""
+   "tr": "\"Kaybettiğim yüzüğü bulacak mıyım?\"",
+   "hazir": "\"Will I find the ring I lost?\""
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "\"Kaybettiğim yüzüğü bulacak mıyım?\""
+   "tr": "\"Bu evi almalı mıyım, yoksa beklemeli miyim?\"",
+   "hazir": "\"Should I buy this house, or wait?\""
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "\"Bu evi almalı mıyım, yoksa beklemeli miyim?\""
+   "tr": "\"Eski ilişkim geri döner mi?\"",
+   "hazir": "\"Will my ex come back?\""
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "\"Eski ilişkim geri döner mi?\""
+   "tr": "\"Bu dava lehime sonuçlanır mı?\"",
+   "hazir": "\"Will this lawsuit go my way?\""
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "\"Bu dava lehime sonuçlanır mı?\""
+   "tr": "Bundan kaçın — çok geniş / dağınık",
+   "hazir": "Avoid this: too broad / scattered"
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "Bundan kaçın — çok geniş / dağınık"
+   "tr": "\"Hayatım nasıl gidecek?\" (çok geniş)",
+   "hazir": "\"How will my life turn out?\" (too broad)"
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "\"Hayatım nasıl gidecek?\" (çok geniş)"
+   "tr": "\"Mutlu olacak mıyım?\" (soyut)",
+   "hazir": "\"Will I be happy?\" (abstract)"
   },
   {
    "id": 128,
    "tur": "html",
-   "tr": "\"Mutlu olacak mıyım?\" (soyut)"
+   "tr": "\"İş mi aşk mı, ev mi araba mı?\" (aynı anda çok soru)",
+   "hazir": "\"Job or love, a house or a car?\" (too many questions at once)"
   },
   {
    "id": 129,
    "tur": "html",
-   "tr": "\"İş mi aşk mı, ev mi araba mı?\" (aynı anda çok soru)"
+   "tr": "Cevabını zaten bildiğin, gerçekten merak etmediğin soru",
+   "hazir": "A question you already know the answer to, or aren't really curious about"
   },
   {
    "id": 130,
    "tur": "html",
-   "tr": "Cevabını zaten bildiğin, gerçekten merak etmediğin soru"
+   "tr": "Emin değilsen sorun değil — sipariş formunda konu başlıkları ve örnek sorular sana yol gösterir. Sorunu en iyi kalıba biz de sadeleştirebiliriz.",
+   "hazir": "If you're not sure, that's fine: the topics and sample questions on the order form will guide you. We can also simplify your question into the best form."
   },
   {
    "id": 131,
    "tur": "html",
-   "tr": "Emin değilsen sorun değil — sipariş formunda konu başlıkları ve örnek sorular sana yol gösterir. Sorunu en iyi kalıba biz de sadeleştirebiliriz."
+   "tr": "Her soruya \"evet\" demeyiz",
+   "hazir": "We don't say \"yes\" to every question"
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "Her soruya \"evet\" demeyiz"
+   "tr": "Ve bu, bir zayıflık değil — markamızın en önemsediği söz.",
+   "hazir": "And that isn't a weakness. It's the promise our brand cares about most."
   },
   {
    "id": 133,
    "tur": "html",
-   "tr": "Ve bu, bir zayıflık değil — markamızın en önemsediği söz."
+   "tr": "Bazı raporlar ne sorarsan sor umut satar. Biz öyle çalışmıyoruz. Horary'de <b style=\"color:var(--dh-ink)\">\"hayır\", \"henüz değil\" ve \"bu haliyle olmaz\" da geçerli, dürüst cevaplardır</b> — ve gökyüzü öyle diyorsa, ustaca ama açıkça öyle yazarız.",
+   "hazir": "Some reports sell hope no matter what you ask. That's not how we work. In horary, <b style=\"color:var(--dh-ink)\">\"no,\" \"not yet\" and \"not like this\" are also valid, honest answers</b>, and if that's what the sky says, we write it skillfully but plainly."
   },
   {
    "id": 134,
    "tur": "html",
-   "tr": "Bazı raporlar ne sorarsan sor umut satar. Biz öyle çalışmıyoruz. Horary'de <b style=\"color:var(--dh-ink)\">\"hayır\", \"henüz değil\" ve \"bu haliyle olmaz\" da geçerli, dürüst cevaplardır</b> — ve gökyüzü öyle diyorsa, ustaca ama açıkça öyle yazarız."
+   "tr": "\"Harita sana 'hayır' demekten çok 'henüz hazır değil' diyor — ve bazen en doğru kapı, şu an en net görünen değil, biraz sonra kendiliğinden aralanan olur.\"",
+   "hazir": "\"The chart isn't so much telling you 'no' as 'not ready yet.' And sometimes the right door isn't the one that looks clearest right now, but the one that opens on its own a little later.\""
   },
   {
    "id": 135,
    "tur": "html",
-   "tr": "\"Harita sana 'hayır' demekten çok 'henüz hazır değil' diyor — ve bazen en doğru kapı, şu an en net görünen değil, biraz sonra kendiliğinden aralanan olur.\""
+   "tr": "Sağlık, ölüm ya da bir başkası hakkındaki hassas sorularda ise ikili bir \"olur/olmaz\" hükmü dayatmaz; konuyu nazikçe ele alır ve seni gerektiğinde bir uzmana yönlendiririz. <b style=\"color:var(--dh-ink)\">Cevabımız her zaman dürüst; sözümüz her zaman senin iyiliğine.</b>",
+   "hazir": "With sensitive questions about health, death or another person, the report doesn't force a binary \"yes / no\" verdict; it handles the topic gently and points you to a professional when needed. <b style=\"color:var(--dh-ink)\">Our answer is always honest; our word is always in your best interest.</b>"
   },
   {
    "id": 136,
-   "tur": "html",
-   "tr": "Sağlık, ölüm ya da bir başkası hakkındaki hassas sorularda ise ikili bir \"olur/olmaz\" hükmü dayatmaz; konuyu nazikçe ele alır ve seni gerektiğinde bir uzmana yönlendiririz. <b style=\"color:var(--dh-ink)\">Cevabımız her zaman dürüst; sözümüz her zaman senin iyiliğine.</b>"
-  },
-  {
-   "id": 137,
    "tur": "html",
    "tr": "Kimler için?",
    "hazir": "Who is it for?"
   },
   {
+   "id": 137,
+   "tur": "html",
+   "tr": "Bir karar arasında kalan",
+   "hazir": "Torn between choices"
+  },
+  {
    "id": 138,
    "tur": "html",
-   "tr": "Bir karar arasında kalan"
+   "tr": "\"Yapmalı mıyım, beklemeli miyim?\" derken net bir yön arayanlar için.",
+   "hazir": "For anyone wondering \"Should I do it, or wait?\" and looking for a clear direction."
   },
   {
    "id": 139,
    "tur": "html",
-   "tr": "\"Yapmalı mıyım, beklemeli miyim?\" derken net bir yön arayanlar için."
+   "tr": "Bir şeyi merak eden ya da arayan",
+   "hazir": "Curious about something, or looking for it"
   },
   {
    "id": 140,
    "tur": "html",
-   "tr": "Bir şeyi merak eden ya da arayan"
+   "tr": "Kayıp bir eşya, bir işin sonucu, bir sürecin nasıl gelişeceği — tek somut soru.",
+   "hazir": "A lost item, the outcome of a job, how a process will unfold: one specific question."
   },
   {
    "id": 141,
    "tur": "html",
-   "tr": "Kayıp bir eşya, bir işin sonucu, bir sürecin nasıl gelişeceği — tek somut soru."
+   "tr": "Doğum saatini bilmeyen",
+   "hazir": "Don't know your birth time"
   },
   {
    "id": 142,
    "tur": "html",
-   "tr": "Doğum saatini bilmeyen"
+   "tr": "Doğum bilgisi hiç gerekmediği için, saatini bilmeyenlerin de rahatça sorabileceği tek rapor.",
+   "hazir": "Since no birth details are needed at all, it's the one report you can easily order even if you don't know your birth time."
   },
   {
    "id": 143,
-   "tur": "html",
-   "tr": "Doğum bilgisi hiç gerekmediği için, saatini bilmeyenlerin de rahatça sorabileceği tek rapor."
-  },
-  {
-   "id": 144,
    "tur": "html",
    "tr": "Nasıl çalışır?",
    "hazir": "How does it work?"
   },
   {
+   "id": 144,
+   "tur": "html",
+   "tr": "Üç adımda cevabın e-postanda.",
+   "hazir": "Your answer in your inbox in three steps."
+  },
+  {
    "id": 145,
    "tur": "html",
-   "tr": "Üç adımda cevabın e-postanda."
+   "tr": "Sorunu yaz",
+   "hazir": "Write your question"
   },
   {
    "id": 146,
    "tur": "html",
-   "tr": "Sorunu yaz"
+   "tr": "Net, tek ve somut bir soru — doğum bilgisi yok. Konu başlıkları ve örnekler yol gösterir.",
+   "hazir": "A clear, single, specific question, with no birth details. Topics and examples will guide you."
   },
   {
    "id": 147,
-   "tur": "html",
-   "tr": "Net, tek ve somut bir soru — doğum bilgisi yok. Konu başlıkları ve örnekler yol gösterir."
-  },
-  {
-   "id": 148,
    "tur": "html",
    "tr": "Güvenle öde",
    "hazir": "Pay securely"
   },
   {
-   "id": 149,
+   "id": 148,
    "tur": "html",
    "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz.",
    "hazir": "Complete your payment by card through our secure checkout. Your card details are never stored."
   },
   {
+   "id": 149,
+   "tur": "html",
+   "tr": "Net cevapla gelsin",
+   "hazir": "Get a clear answer"
+  },
+  {
    "id": 150,
    "tur": "html",
-   "tr": "Net cevapla gelsin"
+   "tr": "Sorunun ulaştığı anın haritası çıkarılır; raporun hazır olduğunda PDF olarak e-postana gönderilir.",
+   "hazir": "The chart is cast for the moment your question reaches us, and your report is emailed to you as a PDF as soon as it's ready."
   },
   {
    "id": 151,
    "tur": "html",
-   "tr": "Sorunun ulaştığı anın haritası çıkarılır; raporun hazır olduğunda PDF olarak e-postana gönderilir."
+   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=horary\">✦ Soruma Cevap Alayım — ₺350</a>\n  ",
+   "hazir": "\n    <a class=\"dh-btn\" href=\"order.html?type=horary\">✦ Get My Answer — {{PRICE:horary}}</a>\n  "
   },
   {
    "id": 152,
-   "tur": "html",
-   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=horary\">✦ Soruma Cevap Alayım — ₺350</a>\n  "
-  },
-  {
-   "id": 153,
    "tur": "html",
    "tr": "Sıkça sorulan sorular",
    "hazir": "Frequently asked questions"
   },
   {
-   "id": 154,
+   "id": 153,
    "tur": "html",
    "tr": "Aklına takılanların cevabı burada.",
    "hazir": "Answers to the questions on your mind."
   },
   {
-   "id": 155,
+   "id": 154,
    "tur": "html",
    "tr": "Satın almadan önce örnek rapor görebilir miyim?",
    "hazir": "Can I see a sample report before I buy?"
   },
   {
-   "id": 156,
+   "id": 155,
    "tur": "html",
    "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır.",
    "hazir": "Yes. Use the “See the 3-page sample report” button on this page to open a 3-page sample version taken from a real report, using “Sample Person” details. The sample shows you 3 pages of the report; yours is fully personalized and prepared at full length."
   },
   {
+   "id": 156,
+   "tur": "html",
+   "tr": "Gerçekten doğum bilgisi vermeme gerek yok mu?",
+   "hazir": "Do I really not need to give my birth details?"
+  },
+  {
    "id": 157,
    "tur": "html",
-   "tr": "Gerçekten doğum bilgisi vermeme gerek yok mu?"
+   "tr": "Doğru, gerekmez. Horary senin doğum haritanı değil, sorunun sorulduğu <b>anın</b> haritasını okur. Tek ihtiyacımız net, tek bir soru. Bu yüzden doğum saatini bilmeyenler için de en rahat rapordur.",
+   "hazir": "That's right, you don't. Horary doesn't read your birth chart; it reads the chart of the <b>moment</b> the question is asked. All we need is one clear question. That's why it's the easiest report for anyone who doesn't know their birth time."
   },
   {
    "id": 158,
    "tur": "html",
-   "tr": "Doğru, gerekmez. Horary senin doğum haritanı değil, sorunun sorulduğu <b>anın</b> haritasını okur. Tek ihtiyacımız net, tek bir soru. Bu yüzden doğum saatini bilmeyenler için de en rahat rapordur."
+   "tr": "Nasıl bir soru sormalıyım?",
+   "hazir": "What kind of question should I ask?"
   },
   {
    "id": 159,
    "tur": "html",
-   "tr": "Nasıl bir soru sormalıyım?"
+   "tr": "Net, tek ve somut bir soru en iyi cevabı verir: \"Bu işe kabul edilecek miyim?\", \"Kaybettiğim yüzüğü bulur muyum?\", \"Bu evi almalı mıyım?\" gibi. \"Hayatım nasıl gidecek?\" gibi çok geniş ya da aynı anda birden fazla şey soran sorulardan kaçınmak, cevabı belirginleştirir. Sipariş formunda konu başlıkları ve örnek sorular sana yol gösterir.",
+   "hazir": "A clear, single, specific question gives the best answer: \"Will I get this job?\", \"Will I find the ring I lost?\", \"Should I buy this house?\" and so on. Avoiding very broad questions like \"How will my life turn out?\" or questions that ask several things at once makes the answer sharper. The topics and sample questions on the order form will guide you."
   },
   {
    "id": 160,
    "tur": "html",
-   "tr": "Net, tek ve somut bir soru en iyi cevabı verir: \"Bu işe kabul edilecek miyim?\", \"Kaybettiğim yüzüğü bulur muyum?\", \"Bu evi almalı mıyım?\" gibi. \"Hayatım nasıl gidecek?\" gibi çok geniş ya da aynı anda birden fazla şey soran sorulardan kaçınmak, cevabı belirginleştirir. Sipariş formunda konu başlıkları ve örnek sorular sana yol gösterir."
+   "tr": "Her soruya kesin \"evet / hayır\" cevabı veriyor musunuz?",
+   "hazir": "Do you give a definite \"yes / no\" to every question?"
   },
   {
    "id": 161,
    "tur": "html",
-   "tr": "Her soruya kesin \"evet / hayır\" cevabı veriyor musunuz?"
+   "tr": "Cevap her zaman net verilir — ama bu her zaman \"kesin evet\" ya da \"kesin hayır\" olmak zorunda değildir. Gökyüzü net konuşuyorsa açık bir hüküm yazarız; kararsızsa \"net değil, şu yönde eğilim var\" deriz ve güven düzeyini (güçlü/orta/zayıf) açıkça belirtiriz. Sahte bir umut satmayız; horary'de \"hayır\" ve \"henüz değil\" de dürüst, geçerli cevaplardır.",
+   "hazir": "The answer is always given clearly, but that doesn't always have to be a \"definite yes\" or a \"definite no.\" If the sky speaks clearly, we write a clear verdict; if it's undecided, we say \"not clear, there's a leaning this way\" and state the confidence level (strong / medium / weak) openly. We don't sell false hope; in horary, \"no\" and \"not yet\" are honest, valid answers too."
   },
   {
    "id": 162,
    "tur": "html",
-   "tr": "Cevap her zaman net verilir — ama bu her zaman \"kesin evet\" ya da \"kesin hayır\" olmak zorunda değildir. Gökyüzü net konuşuyorsa açık bir hüküm yazarız; kararsızsa \"net değil, şu yönde eğilim var\" deriz ve güven düzeyini (güçlü/orta/zayıf) açıkça belirtiriz. Sahte bir umut satmayız; horary'de \"hayır\" ve \"henüz değil\" de dürüst, geçerli cevaplardır."
+   "tr": "Hangi konularda soru sorabilirim?",
+   "hazir": "What topics can I ask about?"
   },
   {
    "id": 163,
    "tur": "html",
-   "tr": "Hangi konularda soru sorabilirim?"
+   "tr": "İş ve kariyer, aşk ve ilişki, para, bir karar (A mı B mi), kayıp bir eşya ya da kişinin yeri, eğitim/yurt dışı, hukuk ve dava gibi pek çok konuda. Sipariş formunda konu başlıklarından seçip sorunu yazman yeterli.",
+   "hazir": "Many: work and career, love and relationships, money, a decision (A or B), where a lost item or person is, education or moving abroad, legal matters and lawsuits, and more. Just pick a topic on the order form and write your question."
   },
   {
    "id": 164,
    "tur": "html",
-   "tr": "İş ve kariyer, aşk ve ilişki, para, bir karar (A mı B mi), kayıp bir eşya ya da kişinin yeri, eğitim/yurt dışı, hukuk ve dava gibi pek çok konuda. Sipariş formunda konu başlıklarından seçip sorunu yazman yeterli."
+   "tr": "Sağlık, ölüm ya da bir başkası hakkında sorabilir miyim?",
+   "hazir": "Can I ask about health, death or another person?"
   },
   {
    "id": 165,
    "tur": "html",
-   "tr": "Sağlık, ölüm ya da bir başkası hakkında sorabilir miyim?"
+   "tr": "Bu hassas konularda rapor, ikili bir \"olur/olmaz\" hükmü dayatmaz. Konuyu nazikçe, dürüstçe ele alır ve gerektiğinde seni bir uzmana (doktor, hukukçu vb.) yönlendirir. Amacımız güven vermek değil, sana gerçekten faydalı olmaktır.",
+   "hazir": "On these sensitive topics the report doesn't force a binary \"yes / no\" verdict. It handles the topic gently and honestly and, when needed, points you to a professional (a doctor, a lawyer and so on). Our aim isn't just to reassure you but to be truly useful to you."
   },
   {
    "id": 166,
-   "tur": "html",
-   "tr": "Bu hassas konularda rapor, ikili bir \"olur/olmaz\" hükmü dayatmaz. Konuyu nazikçe, dürüstçe ele alır ve gerektiğinde seni bir uzmana (doktor, hukukçu vb.) yönlendirir. Amacımız güven vermek değil, sana gerçekten faydalı olmaktır."
-  },
-  {
-   "id": 167,
    "tur": "html",
    "tr": "Raporum ne kadar sürede ve hangi formatta gelir?",
    "hazir": "How soon will my report arrive, and in what format?"
   },
   {
-   "id": 168,
+   "id": 167,
    "tur": "html",
-   "tr": "Ödemen onaylandıktan sonra sorunun anına ait harita çıkarılır ve raporun hazır olduğunda PDF olarak e-postana gönderilir. Odaklı bir okumadır: 3–4 sayfalık kişiye özel yorum, sana özel soru anı çarkı ve teknik ek içerir. Gelen kutunda göremezsen spam / gereksiz klasörünü kontrol etmeyi unutma."
+   "tr": "Ödemen onaylandıktan sonra sorunun anına ait harita çıkarılır ve raporun hazır olduğunda PDF olarak e-postana gönderilir. Odaklı bir okumadır: 3–4 sayfalık kişiye özel yorum, sana özel soru anı çarkı ve teknik ek içerir. Gelen kutunda göremezsen spam / gereksiz klasörünü kontrol etmeyi unutma.",
+   "hazir": "Once your payment is confirmed, the chart for the moment of your question is cast and your report is emailed to you as a PDF as soon as it's ready. It's a focused reading: a 3–4 page personal interpretation, a question chart wheel drawn for you and a technical appendix. If you don't see it in your inbox, don't forget to check your spam/junk folder."
   },
   {
-   "id": 169,
+   "id": 168,
    "tur": "html",
    "tr": "Astrolojiye inanmıyorum ama merak ediyorum — bana uygun mu?",
    "hazir": "I don’t believe in astrology, but I’m curious. Is this for me?"
   },
   {
-   "id": 170,
+   "id": 169,
    "tur": "html",
-   "tr": "Sorun değil, çoğu okuyucu öyle başlıyor. Raporu kesin bir kehanet gibi değil, aklındaki soruya sembolik ve düşündürücü bir bakış açısı olarak da okuyabilirsin. Hesaplama kısmı gerçek ve hassastır; yorum ise bir rehberlik çerçevesidir, kararlar her zaman senindir."
+   "tr": "Sorun değil, çoğu okuyucu öyle başlıyor. Raporu kesin bir kehanet gibi değil, aklındaki soruya sembolik ve düşündürücü bir bakış açısı olarak da okuyabilirsin. Hesaplama kısmı gerçek ve hassastır; yorum ise bir rehberlik çerçevesidir, kararlar her zaman senindir.",
+   "hazir": "That's fine; many readers start out that way. You can read the report not as a definite prediction but as a symbolic, thought-provoking perspective on the question on your mind. The calculation is real and precise; the interpretation is a framework for guidance, and the decisions are always yours."
   },
   {
-   "id": 171,
+   "id": 170,
    "tur": "html",
    "tr": "İade veya iptal mümkün mü?",
    "hazir": "Can I get a refund or cancel?"
   },
   {
-   "id": 172,
+   "id": 171,
    "tur": "html",
-   "tr": "Raporlar sana özel, o ana özgü olarak üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>."
+   "tr": "Raporlar sana özel, o ana özgü olarak üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>.",
+   "hazir": "Reports are digital products created for you and specific to that moment, so they can't be refunded once they've been generated. But if a technical error means your report isn't generated or doesn't reach you, we'll generate it again or refund you. You'll find the details in our <a href=\"mesafeli-satis.html\">Terms of Sale</a>."
   },
   {
-   "id": 173,
+   "id": 172,
    "tur": "attr",
    "tr": "Konuyu yakından tanı",
    "ad": "aria-label",
    "hazir": "Get to know the topic"
   },
   {
-   "id": 174,
+   "id": 173,
    "tur": "html",
    "tr": "Konuyu yakından tanı",
    "hazir": "Get to know the topic"
   },
   {
-   "id": 175,
+   "id": 174,
    "tur": "html",
    "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır.",
    "hazir": "Before you get your report, or while you read it, these guides and free tools explain the basics in plain language."
   },
   {
-   "id": 176,
+   "id": 175,
    "tur": "html",
-   "tr": "<a href=\"/is-teklifini-kabul-etmeli-miyim.html\">Bu iş teklifini kabul etmeli miyim?</a><a href=\"/osmanli-astrolojisi-nedir.html\">Osmanlı astrolojisi (ilm-i nücûm)</a><a href=\"/astrolojide-evler.html\">Astrolojide 12 ev</a><a href=\"/yildizlara-sor.html\">Yıldızlara Sor</a>"
+   "tr": "<a href=\"/is-teklifini-kabul-etmeli-miyim.html\">Bu iş teklifini kabul etmeli miyim?</a><a href=\"/osmanli-astrolojisi-nedir.html\">Osmanlı astrolojisi (ilm-i nücûm)</a><a href=\"/astrolojide-evler.html\">Astrolojide 12 ev</a><a href=\"/yildizlara-sor.html\">Yıldızlara Sor</a>",
+   "hazir": "<a href=\"/is-teklifini-kabul-etmeli-miyim.html\">Should I accept this job offer?</a><a href=\"/osmanli-astrolojisi-nedir.html\">Ottoman astrology (ilm-i nücûm)</a><a href=\"/astrolojide-evler.html\">The 12 houses in astrology</a><a href=\"/yildizlara-sor.html\">Ask the Stars</a>"
   },
   {
-   "id": 177,
+   "id": 176,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 178,
+   "id": 177,
    "tur": "html",
    "tr": "Tamamlayıcı raporlar",
    "hazir": "Complementary reports"
   },
   {
-   "id": 179,
+   "id": 178,
    "tur": "html",
    "tr": "Bu raporla birlikte iyi gider",
    "hazir": "Pairs well with this report"
   },
   {
-   "id": 180,
+   "id": 179,
    "tur": "html",
    "tr": "<b>Seçim Astrolojisi — En Uygun Gün ve Saat</b><span>Nikâh, açılış, sözleşme, taşınma için aralıktaki her günü 10 dakikalık adımlarla tarayıp en uygun pencereyi verir.</span><em>9+ sayfa PDF · ₺450</em>",
    "hazir": "<b>Electional Astrology — The Best Date and Time</b><span>For a wedding, an opening, a contract or a move, it scans every day in your range in 10-minute steps and gives you the best window.</span><em>9+ page PDF · {{PRICE:secim}}</em>"
   },
   {
-   "id": 181,
+   "id": 180,
    "tur": "html",
    "tr": "<b>Transit Raporu (12 Aylık Öngörü)</b><span>Önümüzdeki 12 ayı ev geçişleri ve açılarla tarih tarih anlatan öngörü raporu.</span><em>11+ sayfa PDF · ₺250</em>",
    "hazir": "<b>Transit Report (12-Month Forecast)</b><span>A forecast report that walks you through the next 12 months date by date, with house transits and aspects.</span><em>11+ page PDF · {{PRICE:transit}}</em>"
   },
   {
-   "id": 182,
+   "id": 181,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 182,
+   "tur": "html",
+   "tr": "O soru zihninde yer kaplıyorsa, sor",
+   "hazir": "If the question is on your mind, ask it"
+  },
+  {
    "id": 183,
    "tur": "html",
-   "tr": "O soru zihninde yer kaplıyorsa, sor"
+   "tr": "Tam bu an, senin sorunun anı. Gökyüzü ne diyor — birlikte okuyalım.",
+   "hazir": "This very moment is your question's moment. What does the sky say? Let's read it together."
   },
   {
    "id": 184,
    "tur": "html",
-   "tr": "Tam bu an, senin sorunun anı. Gökyüzü ne diyor — birlikte okuyalım."
+   "tr": "<b>₺350</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:vedik}}</b> · one-time payment"
   },
   {
    "id": 185,
    "tur": "html",
-   "tr": "<b>₺350</b> · tek seferlik ödeme",
-   "hazir": "<b>{{PRICE:kariyer}}</b> · one-time payment"
+   "tr": "✦ Soruma Cevap Alayım",
+   "hazir": "✦ Get My Answer"
   },
   {
    "id": 186,
-   "tur": "html",
-   "tr": "✦ Soruma Cevap Alayım"
-  },
-  {
-   "id": 187,
    "tur": "html",
    "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin",
    "hazir": "Delivered to your inbox when ready · a PDF that’s yours to keep"
   },
   {
-   "id": 188,
+   "id": 187,
    "tur": "html",
-   "tr": "\n    Bu rapor öz-farkındalık ve sembolik rehberlik amaçlıdır; kesin kehanet değildir, tıbbi, hukuki veya finansal tavsiye yerine geçmez ve kararlar her zaman kişinin kendisine aittir.\n  "
+   "tr": "\n    Bu rapor öz-farkındalık ve sembolik rehberlik amaçlıdır; kesin kehanet değildir, tıbbi, hukuki veya finansal tavsiye yerine geçmez ve kararlar her zaman kişinin kendisine aittir.\n  ",
+   "hazir": "\n    This report is meant for self-awareness and symbolic guidance; it isn't a definite prediction, it isn't a substitute for medical, legal or financial advice, and decisions always belong to the person themselves.\n  "
   },
   {
-   "id": 189,
+   "id": 188,
    "tur": "html",
    "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n",
    "hazir": "\n  © 2026 Astro Yuvam — All rights reserved.<br>\n  <a href=\"/hakkimizda.html\">About Us</a> · <a href=\"/fiyatlar.html\">Prices</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Free Tools</a><br>\n  <a href=\"gizlilik-kvkk.html\">Privacy Policy</a> ·\n  <a href=\"mesafeli-satis.html\">Distance Sales Agreement</a>\n"
   },
   {
-   "id": 190,
+   "id": 189,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 191,
+   "id": 190,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 192,
+   "id": 191,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 193,
+   "id": 192,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

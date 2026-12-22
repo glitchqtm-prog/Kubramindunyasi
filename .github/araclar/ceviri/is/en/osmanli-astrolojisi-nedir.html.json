@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Osmanlı Astrolojisi (İlm-i Nücûm) Nedir? Osmanlıca Gezegen İsimleri | Astro Yuvam"
+   "tr": "Osmanlı Astrolojisi (İlm-i Nücûm) Nedir? Osmanlıca Gezegen İsimleri | Astro Yuvam",
+   "hazir": "Ottoman Astrology (İlm-i Nücûm) and Ottoman Planet Names | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Osmanlı'da astroloji (ilm-i nücûm) nasıldı? Utârid, Zühre, Merih gibi Osmanlıca gezegen isimleri, anlamları, müneccimbaşı ve eşref saat — dürüst ve kapsamlı bir rehber.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "What was astrology (ilm-i nücûm) like in the Ottoman Empire? Planet names such as Utârid, Zühre and Merih, their meanings, the chief astrologer and eşref saat."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Osmanlı Astrolojisi (İlm-i Nücûm) Nedir? Osmanlıca Gezegen İsimleri",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Ottoman Astrology (İlm-i Nücûm) and Ottoman Planet Names"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Osmanlı'da astroloji (ilm-i nücûm) nasıldı? Utârid, Zühre, Merih gibi Osmanlıca gezegen isimleri, anlamları, müneccimbaşı ve eşref saat — dürüst ve kapsamlı bir rehber.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "What was astrology (ilm-i nücûm) like in the Ottoman Empire? Planet names such as Utârid, Zühre and Merih, their meanings, the chief astrologer and eşref saat."
   },
   {
    "id": 9,
@@ -60,6 +65,12 @@
    "tr": [
     "Osmanlı Astrolojisi (İlm-i Nücûm) Nedir? Osmanlıca Gezegen İsimleri ve Anlamları",
     "Osmanlı'da astroloji (ilm-i nücûm) nasıldı? Utârid, Zühre, Merih gibi Osmanlıca gezegen isimleri, anlamları, müneccimbaşı ve eşref saat — dürüst ve kapsamlı bir rehber.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Ottoman Astrology (İlm-i Nücûm): Ottoman Planet Names and Their Meanings",
+    "What was astrology (ilm-i nücûm) like in the Ottoman Empire? Planet names such as Utârid, Zühre and Merih, their meanings, the chief astrologer and eşref saat.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -78,6 +89,18 @@
     "Müneccimbaşı, Osmanlı sarayının başmüneccimidir. Padişaha sunulan takvimleri hazırlar ve devletin önemli işleri için en uygun zamanı (eşref saat) belirlerdi.",
     "Eşref saat nedir?",
     "Eşref saat, bir işe başlamak için gökyüzünün en olumlu göründüğü, en uğurlu kabul edilen andır. Savaş, tahta çıkış ya da düğün gibi önemli olaylar için müneccimler tarafından seçilirdi."
+   ],
+   "hazir": [
+    "What does ilm-i nücûm mean?",
+    "In the Ottoman period, ilm-i nücûm meant \"the science of the stars\" and covered both astronomy and astrology. The branch that drew interpretations from the stars was called ilm-i ahkâm-ı nücûm.",
+    "Which planet is Utârid?",
+    "Utârid is the Ottoman name for the planet we now call Mercury. It was associated with intellect, writing, trade and communication, and was also known as \"the scribe of the heavens.\"",
+    "What did the Ottomans call the other planets?",
+    "The Sun was called Şems, the Moon Kamer, Venus Zühre, Mars Merih, Jupiter Müşteri and Saturn Zühal.",
+    "Who was the müneccimbaşı?",
+    "The müneccimbaşı was the chief astrologer of the Ottoman palace. He prepared the almanacs presented to the sultan and chose the most favorable time (eşref saat) for important affairs of state.",
+    "What is eşref saat?",
+    "Eşref saat is the moment considered most auspicious for starting something, when the sky looks at its most favorable. Astrologers chose it for major events such as military campaigns, enthronements or weddings."
    ]
   },
   {
@@ -94,6 +117,11 @@
     "Astro Yuvam",
     "Yıldız Günlüğü",
     "Osmanlı Astrolojisi (İlm-i Nücûm) Nedir?"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Star Journal",
+    "What Is Ottoman Astrology (İlm-i Nücûm)?"
    ]
   },
   {
@@ -149,430 +177,482 @@
   {
    "id": 21,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 22,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 23,
+   "id": 22,
    "tur": "attr",
    "tr": "Sayfa yolu",
    "ad": "aria-label",
    "hazir": "Breadcrumb"
   },
   {
-   "id": 24,
+   "id": 23,
    "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#burclar\">Burçlar &amp; Doğum Haritası</a><span class=\"ay\">›</span><span aria-current=\"page\">Osmanlı Astrolojisi (İlm-i Nücûm) Nedir?</span>"
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#burclar\">Burçlar &amp; Doğum Haritası</a><span class=\"ay\">›</span><span aria-current=\"page\">Osmanlı Astrolojisi (İlm-i Nücûm) Nedir?</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Star Journal</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#burclar\">Signs &amp; Birth Chart</a><span class=\"ay\">›</span><span aria-current=\"page\">What Is Ottoman Astrology (İlm-i Nücûm)?</span>"
   },
   {
-   "id": 25,
+   "id": 24,
    "tur": "html",
    "tr": "Yıldız Günlüğü",
    "hazir": "Star Journal"
   },
   {
+   "id": 25,
+   "tur": "html",
+   "tr": "Osmanlı Astrolojisi (İlm-i Nücûm) Nedir? Osmanlıca Gezegen İsimleri ve Anlamları",
+   "hazir": "Ottoman Astrology (İlm-i Nücûm): Ottoman Planet Names and Their Meanings"
+  },
+  {
    "id": 26,
    "tur": "html",
-   "tr": "Osmanlı Astrolojisi (İlm-i Nücûm) Nedir? Osmanlıca Gezegen İsimleri ve Anlamları"
+   "tr": "22 Ağustos 2026 · 6 dk okuma",
+   "hazir": "August 22, 2026 · 6 min read"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "22 Ağustos 2026 · 6 dk okuma"
+   "tr": "<span>Tarih &amp; Kültür</span><span>İlm-i Nücûm</span>",
+   "hazir": "<span>History &amp; Culture</span><span>İlm-i Nücûm</span>"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "<span>Tarih &amp; Kültür</span><span>İlm-i Nücûm</span>"
+   "tr": "Utârid, Zühre, Merih… Osmanlı sarayında yıldızların kendine ait bir dili vardı. Bu rehber, o dilin gezegenlerini ve anlamlarını dürüstçe anlatıyor.",
+   "hazir": "Utârid, Zühre, Merih… In the Ottoman palace, the stars had a language of their own. This guide gives an honest account of that language's planets and their meanings."
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Utârid, Zühre, Merih… Osmanlı sarayında yıldızların kendine ait bir dili vardı. Bu rehber, o dilin gezegenlerini ve anlamlarını dürüstçe anlatıyor."
+   "tr": "Bugün \"Merkür retrosu\" ya da \"Venüs geçişi\" dediğimiz gökyüzü, yüzyıllar önce Osmanlı sarayında bambaşka isimlerle anılırdı. Merkür'e Utârid, Venüs'e Zühre, Mars'a Merih denir; bu gezegenlerin her biri hükümdarın, devletin ve halkın kaderiyle ilişkilendirilirdi. Bu yazıda Osmanlı'daki astrolojinin temel kavramlarını ve Osmanlıca gezegen isimlerini adım adım tanıyacağız.",
+   "hazir": "The sky we talk about today in terms of \"Mercury retrograde\" or \"Venus transits\" went by entirely different names in the Ottoman palace centuries ago. Mercury was Utârid, Venus was Zühre, Mars was Merih, and each of these planets was linked to the fate of the ruler, the state and the people. In this article we'll walk step by step through the core ideas of Ottoman astrology and the Ottoman names of the planets."
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Bugün \"Merkür retrosu\" ya da \"Venüs geçişi\" dediğimiz gökyüzü, yüzyıllar önce Osmanlı sarayında bambaşka isimlerle anılırdı. Merkür'e Utârid, Venüs'e Zühre, Mars'a Merih denir; bu gezegenlerin her biri hükümdarın, devletin ve halkın kaderiyle ilişkilendirilirdi. Bu yazıda Osmanlı'daki astrolojinin temel kavramlarını ve Osmanlıca gezegen isimlerini adım adım tanıyacağız."
+   "tr": "İlm-i Nücûm: Osmanlı'da Yıldızların İlmi",
+   "hazir": "İlm-i Nücûm: The Science of the Stars in the Ottoman Empire"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "İlm-i Nücûm: Osmanlı'da Yıldızların İlmi"
+   "tr": "Osmanlı döneminde gökyüzüyle ilgilenen ilme <strong>ilm-i nücûm</strong>, yani \"yıldızlar ilmi\" denirdi. Bu ilim hem bugünkü anlamda astronomiyi (gök cisimlerinin hareketini hesaplama) hem de astrolojiyi (bu hareketlerden anlam çıkarma) kapsardı; ikisi henüz birbirinden ayrılmamıştı. Yıldızlardan hüküm çıkaran, yani yorum yapan dalına ise <strong>ilm-i ahkâm-ı nücûm</strong> adı verilirdi. Bu ilmi icra eden kişiye ise <strong>müneccim</strong> denirdi.",
+   "hazir": "In the Ottoman period, the discipline concerned with the sky was called <strong>ilm-i nücûm</strong>, \"the science of the stars.\" It covered both astronomy in today's sense (calculating the motion of celestial bodies) and astrology (drawing meaning from those motions); the two had not yet split apart. The branch that drew judgments from the stars, in other words that interpreted them, was called <strong>ilm-i ahkâm-ı nücûm</strong>. A person who practiced this science was called a <strong>müneccim</strong> (astrologer)."
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Osmanlı döneminde gökyüzüyle ilgilenen ilme <strong>ilm-i nücûm</strong>, yani \"yıldızlar ilmi\" denirdi. Bu ilim hem bugünkü anlamda astronomiyi (gök cisimlerinin hareketini hesaplama) hem de astrolojiyi (bu hareketlerden anlam çıkarma) kapsardı; ikisi henüz birbirinden ayrılmamıştı. Yıldızlardan hüküm çıkaran, yani yorum yapan dalına ise <strong>ilm-i ahkâm-ı nücûm</strong> adı verilirdi. Bu ilmi icra eden kişiye ise <strong>müneccim</strong> denirdi."
+   "tr": "Osmanlıca Gezegen İsimleri ve Anlamları",
+   "hazir": "Ottoman Planet Names and Their Meanings"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "Osmanlıca Gezegen İsimleri ve Anlamları"
+   "tr": "Osmanlı astrolojisi, tıpkı klasik astroloji gibi yedi \"seyyâre\" (gezegen) üzerine kuruluydu; o dönemde Güneş ve Ay da gezegen sayılırdı. İşte bu yedi gök cisminin Osmanlıca adları, diğer isimleri ve geleneksel astrolojide taşıdıkları temel anlamlar:",
+   "hazir": "Like classical astrology, Ottoman astrology was built on seven \"seyyâre\" (planets); at the time, the Sun and the Moon also counted as planets. Here are the Ottoman names of these seven celestial bodies, their other names and the core meanings they carry in traditional astrology:"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Osmanlı astrolojisi, tıpkı klasik astroloji gibi yedi \"seyyâre\" (gezegen) üzerine kuruluydu; o dönemde Güneş ve Ay da gezegen sayılırdı. İşte bu yedi gök cisminin Osmanlıca adları, diğer isimleri ve geleneksel astrolojide taşıdıkları temel anlamlar:"
+   "tr": "Osmanlıca Adı",
+   "hazir": "Ottoman Name"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "Osmanlıca Adı"
+   "tr": "Diğer Adları",
+   "hazir": "Other Names"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "Diğer Adları"
+   "tr": "Günümüz Karşılığı",
+   "hazir": "Modern Name"
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Günümüz Karşılığı"
+   "tr": "Astrolojik Anlamı",
+   "hazir": "Astrological Meaning"
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "Astrolojik Anlamı"
+   "tr": "Kamer",
+   "hazir": "Kamer"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "Kamer"
+   "tr": "Mâh",
+   "hazir": "Mâh"
   },
   {
    "id": 40,
-   "tur": "html",
-   "tr": "Mâh"
-  },
-  {
-   "id": 41,
    "tur": "html",
    "tr": "Ay",
    "hazir": "The Moon"
   },
   {
+   "id": 41,
+   "tur": "html",
+   "tr": "Duygular, halk, değişim, annelik",
+   "hazir": "Emotions, the people, change, motherhood"
+  },
+  {
    "id": 42,
    "tur": "html",
-   "tr": "Duygular, halk, değişim, annelik"
+   "tr": "Utârid",
+   "hazir": "Utârid"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "Utârid"
+   "tr": "Debîr-i felek, el-kâtib",
+   "hazir": "Debîr-i felek, el-kâtib"
   },
   {
    "id": 44,
-   "tur": "html",
-   "tr": "Debîr-i felek, el-kâtib"
-  },
-  {
-   "id": 45,
    "tur": "html",
    "tr": "Merkür",
    "hazir": "Mercury"
   },
   {
+   "id": 45,
+   "tur": "html",
+   "tr": "Akıl, yazı, ticaret, iletişim",
+   "hazir": "Intellect, writing, trade, communication"
+  },
+  {
    "id": 46,
    "tur": "html",
-   "tr": "Akıl, yazı, ticaret, iletişim"
+   "tr": "Zühre",
+   "hazir": "Zühre"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Zühre"
+   "tr": "Nâhid",
+   "hazir": "Nâhid"
   },
   {
    "id": 48,
-   "tur": "html",
-   "tr": "Nâhid"
-  },
-  {
-   "id": 49,
    "tur": "html",
    "tr": "Venüs",
    "hazir": "Venus"
   },
   {
+   "id": 49,
+   "tur": "html",
+   "tr": "Aşk, güzellik, sanat, uyum",
+   "hazir": "Love, beauty, art, harmony"
+  },
+  {
    "id": 50,
    "tur": "html",
-   "tr": "Aşk, güzellik, sanat, uyum"
+   "tr": "Şems",
+   "hazir": "Şems"
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "Şems"
+   "tr": "Âfitâb, Mihr",
+   "hazir": "Âfitâb, Mihr"
   },
   {
    "id": 52,
-   "tur": "html",
-   "tr": "Âfitâb, Mihr"
-  },
-  {
-   "id": 53,
    "tur": "html",
    "tr": "Güneş",
    "hazir": "Sun"
   },
   {
+   "id": 53,
+   "tur": "html",
+   "tr": "Hükümdarlık, ruh, otorite, hayat",
+   "hazir": "Sovereignty, spirit, authority, life"
+  },
+  {
    "id": 54,
    "tur": "html",
-   "tr": "Hükümdarlık, ruh, otorite, hayat"
+   "tr": "Merih",
+   "hazir": "Merih"
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "Merih"
+   "tr": "Behram",
+   "hazir": "Behram"
   },
   {
    "id": 56,
-   "tur": "html",
-   "tr": "Behram"
-  },
-  {
-   "id": 57,
    "tur": "html",
    "tr": "Mars",
    "hazir": "Mars"
   },
   {
+   "id": 57,
+   "tur": "html",
+   "tr": "Savaş, cesaret, güç, öfke",
+   "hazir": "War, courage, strength, anger"
+  },
+  {
    "id": 58,
    "tur": "html",
-   "tr": "Savaş, cesaret, güç, öfke"
+   "tr": "Müşteri",
+   "hazir": "Müşteri"
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "Müşteri"
+   "tr": "Bircîs",
+   "hazir": "Bircîs"
   },
   {
    "id": 60,
-   "tur": "html",
-   "tr": "Bircîs"
-  },
-  {
-   "id": 61,
    "tur": "html",
    "tr": "Jüpiter",
    "hazir": "Jupiter"
   },
   {
+   "id": 61,
+   "tur": "html",
+   "tr": "Adalet, bereket, bilgelik, talih",
+   "hazir": "Justice, abundance, wisdom, fortune"
+  },
+  {
    "id": 62,
    "tur": "html",
-   "tr": "Adalet, bereket, bilgelik, talih"
+   "tr": "Zühal",
+   "hazir": "Zühal"
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "Zühal"
+   "tr": "Keyvan",
+   "hazir": "Keyvan"
   },
   {
    "id": 64,
-   "tur": "html",
-   "tr": "Keyvan"
-  },
-  {
-   "id": 65,
    "tur": "html",
    "tr": "Satürn",
    "hazir": "Saturn"
   },
   {
+   "id": 65,
+   "tur": "html",
+   "tr": "Zaman, sınav, sabır, sınırlar",
+   "hazir": "Time, trials, patience, limits"
+  },
+  {
    "id": 66,
    "tur": "html",
-   "tr": "Zaman, sınav, sabır, sınırlar"
+   "tr": "Tablo, gezegenlerin klasik astronomideki sıralamasına (Ay'dan Satürn'e) göre düzenlenmiştir.",
+   "hazir": "The table follows the order of the planets in classical astronomy (from the Moon to Saturn)."
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "Tablo, gezegenlerin klasik astronomideki sıralamasına (Ay'dan Satürn'e) göre düzenlenmiştir."
+   "tr": "Uğurlu ve Uğursuz Gezegenler",
+   "hazir": "Benefic and Malefic Planets"
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "Uğurlu ve Uğursuz Gezegenler"
+   "tr": "Geleneksel astrolojide gezegenler tabiatlarına göre sınıflandırılırdı. Müşteri (Jüpiter) \"büyük uğur\" (saîd-i ekber), Zühre (Venüs) ise \"küçük uğur\" (saîd-i asgar) sayılır; bereket, talih ve güzellik onlara bağlanırdı. Zühal (Satürn) \"büyük uğursuz\" (nahs-ı ekber), Merih (Mars) ise \"küçük uğursuz\" (nahs-ı asgar) kabul edilir; zorluk, sınav ve çatışma bu iki gezegenle ilişkilendirilirdi. Utârid (Merkür) değişkendi: yanında bulunduğu gezegenin tabiatını alırdı. Güneş ile Ay ise \"iki ışık\" (nûreyn) olarak ayrı bir yerde dururdu. Bu ayrım, dönemin inanç ve geleneğini yansıtır; kesin bir hüküm değil, sembolik bir dildir.",
+   "hazir": "In traditional astrology, planets were classified by their nature. Müşteri (Jupiter) was the \"greater benefic\" (saîd-i ekber) and Zühre (Venus) the \"lesser benefic\" (saîd-i asgar); abundance, fortune and beauty were tied to them. Zühal (Saturn) was considered the \"greater malefic\" (nahs-ı ekber) and Merih (Mars) the \"lesser malefic\" (nahs-ı asgar); hardship, trials and conflict were associated with these two planets. Utârid (Mercury) was changeable: it took on the nature of the planet it was with. The Sun and the Moon stood apart as \"the two lights\" (nûreyn). This classification reflects the beliefs and traditions of the era; it's a symbolic language, not a fixed verdict."
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "Geleneksel astrolojide gezegenler tabiatlarına göre sınıflandırılırdı. Müşteri (Jüpiter) \"büyük uğur\" (saîd-i ekber), Zühre (Venüs) ise \"küçük uğur\" (saîd-i asgar) sayılır; bereket, talih ve güzellik onlara bağlanırdı. Zühal (Satürn) \"büyük uğursuz\" (nahs-ı ekber), Merih (Mars) ise \"küçük uğursuz\" (nahs-ı asgar) kabul edilir; zorluk, sınav ve çatışma bu iki gezegenle ilişkilendirilirdi. Utârid (Merkür) değişkendi: yanında bulunduğu gezegenin tabiatını alırdı. Güneş ile Ay ise \"iki ışık\" (nûreyn) olarak ayrı bir yerde dururdu. Bu ayrım, dönemin inanç ve geleneğini yansıtır; kesin bir hüküm değil, sembolik bir dildir."
+   "tr": "Utârid: Göklerin Kâtibi",
+   "hazir": "Utârid: The Scribe of the Heavens"
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Utârid: Göklerin Kâtibi"
+   "tr": "Yedi gezegen içinde Utârid'in (Merkür) özel bir yeri vardı. Akıl, yazı, ticaret ve diplomasiyle özdeşleştirilen bu gezegene \"göklerin kâtibi\" (debîr-i felek) ve \"yazıcı\" (el-kâtib) denirdi. Sarayı bir düzene benzeten anlayışta Güneş hükümdarı, Utârid ise onun kâtibini, yani yazı işlerini yürüten sekreterini temsil ederdi. Geleneksel astrolojide Utârid, İkizler (Cevzâ) ve Başak (Sünbüle) burçlarının yöneticisi kabul edilirdi. Hâkimler, yazarlar, müsteşarlar ve hekimler onun koruması altında sayılırdı.",
+   "hazir": "Among the seven planets, Utârid (Mercury) held a special place. Associated with intellect, writing, trade and diplomacy, it was called \"the scribe of the heavens\" (debîr-i felek) and \"the writer\" (el-kâtib). In a worldview that pictured the sky as a royal court, the Sun represented the ruler and Utârid his scribe, the secretary who handled the written affairs. In traditional astrology, Utârid was considered the ruler of Gemini (Cevzâ) and Virgo (Sünbüle). Judges, writers, counselors and physicians were thought to be under its protection."
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "Yedi gezegen içinde Utârid'in (Merkür) özel bir yeri vardı. Akıl, yazı, ticaret ve diplomasiyle özdeşleştirilen bu gezegene \"göklerin kâtibi\" (debîr-i felek) ve \"yazıcı\" (el-kâtib) denirdi. Sarayı bir düzene benzeten anlayışta Güneş hükümdarı, Utârid ise onun kâtibini, yani yazı işlerini yürüten sekreterini temsil ederdi. Geleneksel astrolojide Utârid, İkizler (Cevzâ) ve Başak (Sünbüle) burçlarının yöneticisi kabul edilirdi. Hâkimler, yazarlar, müsteşarlar ve hekimler onun koruması altında sayılırdı."
+   "tr": "Müneccimbaşı ve Eşref Saat",
+   "hazir": "The Chief Astrologer and Eşref Saat"
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "Müneccimbaşı ve Eşref Saat"
+   "tr": "Osmanlı sarayında yıldız ilmi resmî bir kuruma bağlanmıştı: <strong>müneccimbaşılık</strong>. Başmüneccim, her yıl padişaha sunulan <strong>takvim</strong>leri (astrolojik öngörüler içeren yıllıkları) hazırlar ve devletin önemli işleri için en uygun anı belirlerdi. Bir sefere çıkmadan, tahta çıkış töreninden, düğünden ya da önemli bir binanın temelini atmadan önce gökyüzünün en olumlu göründüğü an seçilirdi; buna <strong>eşref saat</strong> (en uğurlu saat) denirdi. Bir kişinin ya da olayın doğum anındaki gök haritasına ise <strong>zâyiçe</strong> adı verilirdi.",
+   "hazir": "In the Ottoman palace, the science of the stars was tied to an official institution: the office of the <strong>müneccimbaşı</strong> (chief astrologer). Each year, the chief astrologer prepared the <strong>takvim</strong> (almanacs containing astrological forecasts) presented to the sultan and chose the best moment for important affairs of state. Before setting out on a campaign, holding an enthronement ceremony, celebrating a wedding or laying the foundation of an important building, the moment when the sky looked most favorable was chosen; this was called <strong>eşref saat</strong> (the most auspicious hour). The chart of the sky at the moment a person was born or an event began was called a <strong>zâyiçe</strong>."
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "Osmanlı sarayında yıldız ilmi resmî bir kuruma bağlanmıştı: <strong>müneccimbaşılık</strong>. Başmüneccim, her yıl padişaha sunulan <strong>takvim</strong>leri (astrolojik öngörüler içeren yıllıkları) hazırlar ve devletin önemli işleri için en uygun anı belirlerdi. Bir sefere çıkmadan, tahta çıkış töreninden, düğünden ya da önemli bir binanın temelini atmadan önce gökyüzünün en olumlu göründüğü an seçilirdi; buna <strong>eşref saat</strong> (en uğurlu saat) denirdi. Bir kişinin ya da olayın doğum anındaki gök haritasına ise <strong>zâyiçe</strong> adı verilirdi."
+   "tr": "Osmanlı Astrolojisinden Bugüne",
+   "hazir": "From Ottoman Astrology to Today"
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "Osmanlı Astrolojisinden Bugüne"
+   "tr": "Bugün kullandığımız burçlar, gezegenler ve ev sistemleri, aslında Osmanlı müneccimlerinin de çalıştığı klasik astrolojiyle aynı kökten gelir; yalnızca isimler ve dil değişmiştir. \"Merkür\" dediğimiz yere onlar \"Utârid\", \"Satürn\" dediğimiz yere \"Zühal\" diyordu. Bu zengin miras, astrolojiyi yalnızca bir gökyüzü yorumu değil, aynı zamanda bir kültür ve tarih hazinesi hâline getirir.",
+   "hazir": "The signs, planets and house systems we use today actually come from the same roots as the classical astrology Ottoman astrologers worked with; only the names and the language have changed. Where we say \"Mercury,\" they said \"Utârid\"; where we say \"Saturn,\" they said \"Zühal.\" This rich heritage makes astrology not only a way of reading the sky but also a treasure of culture and history."
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "Bugün kullandığımız burçlar, gezegenler ve ev sistemleri, aslında Osmanlı müneccimlerinin de çalıştığı klasik astrolojiyle aynı kökten gelir; yalnızca isimler ve dil değişmiştir. \"Merkür\" dediğimiz yere onlar \"Utârid\", \"Satürn\" dediğimiz yere \"Zühal\" diyordu. Bu zengin miras, astrolojiyi yalnızca bir gökyüzü yorumu değil, aynı zamanda bir kültür ve tarih hazinesi hâline getirir."
+   "tr": "Osmanlı'nın yıldız dili, bugün senin doğum haritanda hâlâ yaşıyor: Utârid'in aklı, Zühre'nin sevgisi, Merih'in cesareti… Kendi haritandaki gezegenlerin sana ne söylediğini merak ediyorsan, <a href=\"/soru-astrolojisi-analizi.html\">kişiye özel raporun</a>la derinlemesine tanışabilirsin.",
+   "hazir": "The Ottoman language of the stars still lives on in your birth chart today: the mind of Utârid, the love of Zühre, the courage of Merih… If you're curious about what the planets in your own chart are telling you, you can explore them in depth with your <a href=\"/soru-astrolojisi-analizi.html\">personal report</a>."
   },
   {
    "id": 76,
-   "tur": "html",
-   "tr": "Osmanlı'nın yıldız dili, bugün senin doğum haritanda hâlâ yaşıyor: Utârid'in aklı, Zühre'nin sevgisi, Merih'in cesareti… Kendi haritandaki gezegenlerin sana ne söylediğini merak ediyorsan, <a href=\"/soru-astrolojisi-analizi.html\">kişiye özel raporun</a>la derinlemesine tanışabilirsin."
-  },
-  {
-   "id": 77,
    "tur": "html",
    "tr": "Sıkça Sorulan Sorular",
    "hazir": "Frequently Asked Questions"
   },
   {
+   "id": 77,
+   "tur": "html",
+   "tr": "İlm-i nücûm ne demek?",
+   "hazir": "What does ilm-i nücûm mean?"
+  },
+  {
    "id": 78,
    "tur": "html",
-   "tr": "İlm-i nücûm ne demek?"
+   "tr": "İlm-i nücûm, Osmanlı döneminde \"yıldızlar ilmi\" anlamına gelir ve hem astronomiyi hem astrolojiyi kapsardı. Yıldızlardan yorum çıkaran dalına ilm-i ahkâm-ı nücûm denirdi.",
+   "hazir": "In the Ottoman period, ilm-i nücûm meant \"the science of the stars\" and covered both astronomy and astrology. The branch that drew interpretations from the stars was called ilm-i ahkâm-ı nücûm."
   },
   {
    "id": 79,
    "tur": "html",
-   "tr": "İlm-i nücûm, Osmanlı döneminde \"yıldızlar ilmi\" anlamına gelir ve hem astronomiyi hem astrolojiyi kapsardı. Yıldızlardan yorum çıkaran dalına ilm-i ahkâm-ı nücûm denirdi."
+   "tr": "Utârid hangi gezegendir?",
+   "hazir": "Which planet is Utârid?"
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "Utârid hangi gezegendir?"
+   "tr": "Utârid, günümüzdeki Merkür gezegeninin Osmanlıca adıdır. Akıl, yazı, ticaret ve iletişimle özdeşleştirilir; \"göklerin kâtibi\" olarak da anılırdı.",
+   "hazir": "Utârid is the Ottoman name for the planet we now call Mercury. It was associated with intellect, writing, trade and communication, and was also known as \"the scribe of the heavens.\""
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "Utârid, günümüzdeki Merkür gezegeninin Osmanlıca adıdır. Akıl, yazı, ticaret ve iletişimle özdeşleştirilir; \"göklerin kâtibi\" olarak da anılırdı."
+   "tr": "Osmanlılar diğer gezegenlere ne ad verirdi?",
+   "hazir": "What did the Ottomans call the other planets?"
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "Osmanlılar diğer gezegenlere ne ad verirdi?"
+   "tr": "Güneş'e Şems, Ay'a Kamer, Venüs'e Zühre, Mars'a Merih, Jüpiter'e Müşteri ve Satürn'e Zühal denirdi.",
+   "hazir": "The Sun was called Şems, the Moon Kamer, Venus Zühre, Mars Merih, Jupiter Müşteri and Saturn Zühal."
   },
   {
    "id": 83,
    "tur": "html",
-   "tr": "Güneş'e Şems, Ay'a Kamer, Venüs'e Zühre, Mars'a Merih, Jüpiter'e Müşteri ve Satürn'e Zühal denirdi."
+   "tr": "Müneccimbaşı kimdir?",
+   "hazir": "Who was the müneccimbaşı?"
   },
   {
    "id": 84,
    "tur": "html",
-   "tr": "Müneccimbaşı kimdir?"
+   "tr": "Müneccimbaşı, Osmanlı sarayının başmüneccimidir. Padişaha sunulan takvimleri hazırlar ve devletin önemli işleri için en uygun zamanı (eşref saat) belirlerdi.",
+   "hazir": "The müneccimbaşı was the chief astrologer of the Ottoman palace. He prepared the almanacs presented to the sultan and chose the most favorable time (eşref saat) for important affairs of state."
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "Müneccimbaşı, Osmanlı sarayının başmüneccimidir. Padişaha sunulan takvimleri hazırlar ve devletin önemli işleri için en uygun zamanı (eşref saat) belirlerdi."
+   "tr": "Eşref saat nedir?",
+   "hazir": "What is eşref saat?"
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "Eşref saat nedir?"
+   "tr": "Eşref saat, bir işe başlamak için gökyüzünün en olumlu göründüğü, en uğurlu kabul edilen andır. Savaş, tahta çıkış ya da düğün gibi önemli olaylar için müneccimler tarafından seçilirdi.",
+   "hazir": "Eşref saat is the moment considered most auspicious for starting something, when the sky looks at its most favorable. Astrologers chose it for major events such as military campaigns, enthronements or weddings."
   },
   {
    "id": 87,
-   "tur": "html",
-   "tr": "Eşref saat, bir işe başlamak için gökyüzünün en olumlu göründüğü, en uğurlu kabul edilen andır. Savaş, tahta çıkış ya da düğün gibi önemli olaylar için müneccimler tarafından seçilirdi."
-  },
-  {
-   "id": 88,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 89,
+   "id": 88,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 90,
+   "id": 89,
    "tur": "html",
-   "tr": "Aklındaki soruya gökyüzünden cevap al"
+   "tr": "Aklındaki soruya gökyüzünden cevap al",
+   "hazir": "Get an answer from the sky to the question on your mind"
   },
   {
-   "id": 91,
+   "id": 90,
    "tur": "html",
    "tr": "<b>Soru Astrolojisi (Horary)</b><span>Aklındaki tek somut soruya, sorunun sorulduğu anın gökyüzünden en başta net bir cevapla başlayan okuma.</span><em>3–4 sayfa PDF · ₺350</em>",
    "hazir": "<b>Horary Astrology</b><span>A reading that starts with a clear answer to the one concrete question on your mind, drawn from the sky at the moment you asked it.</span><em>3–4 page PDF · {{PRICE:horary}}</em>"
   },
   {
-   "id": 92,
+   "id": 91,
    "tur": "html",
    "tr": "<b>Seçim Astrolojisi — En Uygun Gün ve Saat</b><span>Nikâh, açılış, sözleşme, taşınma için aralıktaki her günü 10 dakikalık adımlarla tarayıp en uygun pencereyi verir.</span><em>9+ sayfa PDF · ₺450</em>",
    "hazir": "<b>Electional Astrology — The Best Date and Time</b><span>For a wedding, an opening, a contract or a move, it scans every day in your range in 10-minute steps and gives you the best window.</span><em>9+ page PDF · {{PRICE:secim}}</em>"
   },
   {
-   "id": 93,
+   "id": 92,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 94,
+   "id": 93,
    "tur": "html",
    "tr": "İlgili İçerikler",
    "hazir": "Related Reading"
   },
   {
+   "id": 94,
+   "tur": "html",
+   "tr": "<a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir?</a><a href=\"/burclar.html\">12 burcun özelliklerini oku</a><a href=\"/#cards\">Kişiye özel doğum haritası raporunu al</a><!--AYBAG:ilgili--><a href=\"/soru-astrolojisi-analizi.html\">Soru Astrolojisi (Horary)</a><a href=\"/secim-astrolojisi-analizi.html\">Seçim Astrolojisi — En Uygun Gün ve Saat</a><a href=\"/is-teklifini-kabul-etmeli-miyim.html\">Bu iş teklifini kabul etmeli miyim?</a><!--/AYBAG:ilgili-->",
+   "hazir": "<a href=\"/dogum-haritasi-nedir.html\">What is a birth chart?</a><a href=\"/burclar.html\">Read about the traits of all 12 signs</a><a href=\"/#cards\">Get your personal Birth Chart Report</a><!--AYBAG:ilgili--><a href=\"/soru-astrolojisi-analizi.html\">Horary Astrology</a><a href=\"/secim-astrolojisi-analizi.html\">Electional Astrology — The Best Date and Time</a><a href=\"/is-teklifini-kabul-etmeli-miyim.html\">Should I accept this job offer?</a><!--/AYBAG:ilgili-->"
+  },
+  {
    "id": 95,
    "tur": "html",
-   "tr": "<a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir?</a><a href=\"/burclar.html\">12 burcun özelliklerini oku</a><a href=\"/#cards\">Kişiye özel doğum haritası raporunu al</a><!--AYBAG:ilgili--><a href=\"/soru-astrolojisi-analizi.html\">Soru Astrolojisi (Horary)</a><a href=\"/secim-astrolojisi-analizi.html\">Seçim Astrolojisi — En Uygun Gün ve Saat</a><a href=\"/is-teklifini-kabul-etmeli-miyim.html\">Bu iş teklifini kabul etmeli miyim?</a><!--/AYBAG:ilgili-->"
+   "tr": "Astro Yuvam içerikleri öz-farkındalık, kültürel merak ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz. Kararlar her zaman senindir.",
+   "hazir": "Astro Yuvam content is meant for self-awareness, cultural curiosity and guidance; it doesn't offer definitive predictions. The choices are always yours."
   },
   {
    "id": 96,
-   "tur": "html",
-   "tr": "Astro Yuvam içerikleri öz-farkındalık, kültürel merak ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz. Kararlar her zaman senindir."
-  },
-  {
-   "id": 97,
    "tur": "html",
    "tr": "← Tüm yazılar: Yıldız Günlüğü",
    "hazir": "← All articles: Star Journal"
   },
   {
-   "id": 98,
+   "id": 97,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 99,
+   "id": 98,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 100,
+   "id": 99,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 101,
+   "id": 100,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

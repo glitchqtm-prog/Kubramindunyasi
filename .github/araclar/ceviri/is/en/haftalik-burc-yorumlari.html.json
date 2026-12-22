@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -114,595 +115,614 @@
   {
    "id": 18,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 19,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 20,
+   "id": 19,
    "tur": "html",
    "tr": "Haftalık Burç Yorumları"
   },
   {
-   "id": 21,
+   "id": 20,
    "tur": "html",
    "tr": "21 Aralık 2026 – 27 Aralık 2026"
   },
   {
-   "id": 22,
+   "id": 21,
    "tur": "html",
    "tr": "12 burç için bu haftanın enerjisi — aşk, iş ve genel ruh hâli. Gerçek gökyüzüne dayalı, dürüst yorumlar."
   },
   {
-   "id": 23,
+   "id": 22,
    "tur": "html",
    "tr": "🌙 Bugün Ay Boğa burcunda (büyüyen dolunaya yakın); Güneş Yay mevsiminde. &nbsp;·&nbsp; 🔢 Ayın sayısı 4: düzen, disiplin ve sağlam temeller"
   },
   {
-   "id": 24,
+   "id": 23,
    "tur": "html",
    "tr": "✦ Sana Özel Haftalık Yorum"
   },
   {
-   "id": 25,
+   "id": 24,
    "tur": "html",
    "tr": "Doğum tarihini gir, haftalık enerjiyi <b>genel burç yorumuna değil, senin haritana</b> göre oku. Üyelere özel — giriş yaptığında bilgilerin hazır gelir."
   },
   {
-   "id": 26,
+   "id": 25,
    "tur": "html",
    "tr": "Doğum tarihi<input type=\"date\" id=\"ky-date\" data-dg min=\"1900-01-01\" max=\"2030-12-31\" required>"
   },
   {
-   "id": 27,
+   "id": 26,
    "tur": "html",
    "tr": "Doğum saati <span>(isteğe bağlı)</span><input type=\"time\" id=\"ky-time\" data-dg>"
   },
   {
-   "id": 28,
+   "id": 27,
    "tur": "html",
    "tr": "Giriş yap ✦"
   },
   {
-   "id": 29,
+   "id": 28,
    "tur": "html",
    "tr": "✦ Bugünün Kozmik Panosu"
   },
   {
-   "id": 30,
+   "id": 29,
    "tur": "attr",
    "tr": "Ay evresi",
    "ad": "aria-label"
   },
   {
-   "id": 31,
+   "id": 30,
    "tur": "html",
    "tr": "Ay Evresi"
   },
   {
-   "id": 32,
+   "id": 31,
    "tur": "html",
    "tr": "büyüyen dolunaya yakın"
   },
   {
-   "id": 33,
+   "id": 32,
    "tur": "attr",
    "tr": "Bugünün gökyüzü çarkı",
    "ad": "aria-label"
   },
   {
-   "id": 34,
+   "id": 33,
    "tur": "html",
    "tr": "bugünün"
   },
   {
-   "id": 35,
+   "id": 34,
    "tur": "html",
    "tr": "gökyüzü"
   },
   {
-   "id": 36,
+   "id": 35,
    "tur": "html",
-   "tr": "Gökyüzü"
+   "tr": "Gökyüzü",
+   "hazir": "The Sky"
   },
   {
-   "id": 37,
+   "id": 36,
    "tur": "html",
    "tr": "Ay Boğa · Güneş Yay"
   },
   {
-   "id": 38,
+   "id": 37,
    "tur": "html",
-   "tr": "İmparator"
+   "tr": "İmparator",
+   "hazir": "The Emperor"
   },
   {
-   "id": 39,
+   "id": 38,
    "tur": "html",
    "tr": "Günün Kartı"
   },
   {
-   "id": 40,
+   "id": 39,
    "tur": "html",
    "tr": "düzen ve istikrar"
   },
   {
-   "id": 41,
+   "id": 40,
    "tur": "html",
    "tr": "Günün Rengi"
   },
   {
-   "id": 42,
+   "id": 41,
    "tur": "html",
    "tr": "Mor — sezgi"
   },
   {
-   "id": 43,
+   "id": 42,
    "tur": "html",
    "tr": "Bu pano herkes için ortaktır; günün genel atmosferini yansıtır. Her sabah tazelenir — yarın yeniden bak. ✦"
   },
   {
-   "id": 44,
+   "id": 43,
    "tur": "html",
    "tr": "✦ Bu Haftanın Enerji Dalgası"
   },
   {
-   "id": 45,
+   "id": 44,
    "tur": "attr",
    "tr": "Haftalık enerji dalgası",
    "ad": "aria-label"
   },
   {
-   "id": 46,
+   "id": 45,
    "tur": "html",
    "tr": "Pzt"
   },
   {
-   "id": 47,
+   "id": 46,
    "tur": "html",
    "tr": "Sal"
   },
   {
-   "id": 48,
+   "id": 47,
    "tur": "html",
    "tr": "Çar"
   },
   {
-   "id": 49,
+   "id": 48,
    "tur": "html",
    "tr": "Per"
   },
   {
-   "id": 50,
+   "id": 49,
    "tur": "html",
    "tr": "Cum"
   },
   {
-   "id": 51,
+   "id": 50,
    "tur": "html",
    "tr": "Cmt"
   },
   {
-   "id": 52,
+   "id": 51,
    "tur": "html",
    "tr": "Paz"
   },
   {
-   "id": 53,
+   "id": 52,
    "tur": "html",
    "tr": "Haftanın genel enerji akışı — altın nokta en canlı, soluk nokta en sakin gün. Sembolik bir pusuladır."
   },
   {
-   "id": 54,
+   "id": 53,
    "tur": "html",
    "tr": "12 Burç İçin Bu Hafta"
   },
   {
-   "id": 55,
+   "id": 54,
    "tur": "html",
-   "tr": "Koç"
+   "tr": "Koç",
+   "hazir": "Aries"
   },
   {
-   "id": 56,
+   "id": 55,
    "tur": "html",
    "tr": "21 Mart – 19 Nisan",
    "hazir": "March 21 – April 19"
   },
   {
-   "id": 57,
+   "id": 56,
    "tur": "html",
    "tr": "Ufku genişletme zamanı; bu hafta zihninde yeni kapılar aralanıyor."
   },
   {
-   "id": 58,
+   "id": 57,
    "tur": "html",
    "tr": "<span class=\"eb-l\">Aşk</span><span class=\"eb-track\"><i style=\"width:72%;background:linear-gradient(90deg,#e0794f,#e7cf95)\"></i></span><span class=\"eb-v\">72</span>"
   },
   {
-   "id": 59,
+   "id": 58,
    "tur": "html",
    "tr": "<span class=\"eb-l\">İş</span><span class=\"eb-track\"><i style=\"width:55%;background:linear-gradient(90deg,#6aa9d6,#e7cf95)\"></i></span><span class=\"eb-v\">55</span>"
   },
   {
-   "id": 60,
+   "id": 59,
    "tur": "html",
    "tr": "<span class=\"eb-l\">Ruh</span><span class=\"eb-track\"><i style=\"width:76%;background:linear-gradient(90deg,#8f7fe0,#e7cf95)\"></i></span><span class=\"eb-v\">76</span>"
   },
   {
+   "id": 60,
+   "tur": "html",
+   "tr": "Boğa",
+   "hazir": "Taurus"
+  },
+  {
    "id": 61,
    "tur": "html",
-   "tr": "Boğa"
+   "tr": "20 Nisan – 20 Mayıs",
+   "hazir": "April 20 – May 20"
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "20 Nisan – 20 Mayıs"
+   "tr": "Derin bağların ve iç dünyanın konuştuğu, sakin ama anlamlı bir hafta seni bekliyor."
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "Derin bağların ve iç dünyanın konuştuğu, sakin ama anlamlı bir hafta seni bekliyor."
+   "tr": "<span class=\"eb-l\">Aşk</span><span class=\"eb-track\"><i style=\"width:66%;background:linear-gradient(90deg,#e0794f,#e7cf95)\"></i></span><span class=\"eb-v\">66</span>"
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">Aşk</span><span class=\"eb-track\"><i style=\"width:66%;background:linear-gradient(90deg,#e0794f,#e7cf95)\"></i></span><span class=\"eb-v\">66</span>"
+   "tr": "<span class=\"eb-l\">İş</span><span class=\"eb-track\"><i style=\"width:61%;background:linear-gradient(90deg,#6aa9d6,#e7cf95)\"></i></span><span class=\"eb-v\">61</span>"
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">İş</span><span class=\"eb-track\"><i style=\"width:61%;background:linear-gradient(90deg,#6aa9d6,#e7cf95)\"></i></span><span class=\"eb-v\">61</span>"
+   "tr": "<span class=\"eb-l\">Ruh</span><span class=\"eb-track\"><i style=\"width:70%;background:linear-gradient(90deg,#8f7fe0,#e7cf95)\"></i></span><span class=\"eb-v\">70</span>"
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">Ruh</span><span class=\"eb-track\"><i style=\"width:70%;background:linear-gradient(90deg,#8f7fe0,#e7cf95)\"></i></span><span class=\"eb-v\">70</span>"
+   "tr": "İkizler",
+   "hazir": "Gemini"
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "İkizler"
+   "tr": "21 Mayıs – 20 Haziran",
+   "hazir": "May 21 – June 20"
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "21 Mayıs – 20 Haziran"
+   "tr": "Bu hafta ilişkiler masaya yatıyor; konuşulmayan şey artık söylenebilir."
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "Bu hafta ilişkiler masaya yatıyor; konuşulmayan şey artık söylenebilir."
+   "tr": "<span class=\"eb-l\">Aşk</span><span class=\"eb-track\"><i style=\"width:70%;background:linear-gradient(90deg,#e0794f,#e7cf95)\"></i></span><span class=\"eb-v\">70</span>"
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">Aşk</span><span class=\"eb-track\"><i style=\"width:70%;background:linear-gradient(90deg,#e0794f,#e7cf95)\"></i></span><span class=\"eb-v\">70</span>"
+   "tr": "<span class=\"eb-l\">İş</span><span class=\"eb-track\"><i style=\"width:63%;background:linear-gradient(90deg,#6aa9d6,#e7cf95)\"></i></span><span class=\"eb-v\">63</span>"
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">İş</span><span class=\"eb-track\"><i style=\"width:63%;background:linear-gradient(90deg,#6aa9d6,#e7cf95)\"></i></span><span class=\"eb-v\">63</span>"
+   "tr": "<span class=\"eb-l\">Ruh</span><span class=\"eb-track\"><i style=\"width:74%;background:linear-gradient(90deg,#8f7fe0,#e7cf95)\"></i></span><span class=\"eb-v\">74</span>"
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">Ruh</span><span class=\"eb-track\"><i style=\"width:74%;background:linear-gradient(90deg,#8f7fe0,#e7cf95)\"></i></span><span class=\"eb-v\">74</span>"
+   "tr": "Yengeç",
+   "hazir": "Cancer"
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "Yengeç"
+   "tr": "21 Haziran – 22 Temmuz",
+   "hazir": "June 21 – July 22"
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "21 Haziran – 22 Temmuz"
+   "tr": "Düzen kurma zamanı; bu hafta günlük rutinin seni şaşırtıcı biçimde güçlendiriyor."
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "Düzen kurma zamanı; bu hafta günlük rutinin seni şaşırtıcı biçimde güçlendiriyor."
+   "tr": "<span class=\"eb-l\">Aşk</span><span class=\"eb-track\"><i style=\"width:74%;background:linear-gradient(90deg,#e0794f,#e7cf95)\"></i></span><span class=\"eb-v\">74</span>"
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">Aşk</span><span class=\"eb-track\"><i style=\"width:74%;background:linear-gradient(90deg,#e0794f,#e7cf95)\"></i></span><span class=\"eb-v\">74</span>"
+   "tr": "<span class=\"eb-l\">İş</span><span class=\"eb-track\"><i style=\"width:59%;background:linear-gradient(90deg,#6aa9d6,#e7cf95)\"></i></span><span class=\"eb-v\">59</span>"
   },
   {
    "id": 77,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">İş</span><span class=\"eb-track\"><i style=\"width:59%;background:linear-gradient(90deg,#6aa9d6,#e7cf95)\"></i></span><span class=\"eb-v\">59</span>"
+   "tr": "<span class=\"eb-l\">Ruh</span><span class=\"eb-track\"><i style=\"width:72%;background:linear-gradient(90deg,#8f7fe0,#e7cf95)\"></i></span><span class=\"eb-v\">72</span>"
   },
   {
    "id": 78,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">Ruh</span><span class=\"eb-track\"><i style=\"width:72%;background:linear-gradient(90deg,#8f7fe0,#e7cf95)\"></i></span><span class=\"eb-v\">72</span>"
+   "tr": "Aslan",
+   "hazir": "Leo"
   },
   {
    "id": 79,
    "tur": "html",
-   "tr": "Aslan"
+   "tr": "23 Temmuz – 22 Ağustos",
+   "hazir": "July 23 – August 22"
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "23 Temmuz – 22 Ağustos"
+   "tr": "Aslan, bu hafta kalbin ve yaratıcılığın ön planda; sahne senin."
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "Aslan, bu hafta kalbin ve yaratıcılığın ön planda; sahne senin."
+   "tr": "<span class=\"eb-l\">Aşk</span><span class=\"eb-track\"><i style=\"width:47%;background:linear-gradient(90deg,#e0794f,#e7cf95)\"></i></span><span class=\"eb-v\">47</span>"
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">Aşk</span><span class=\"eb-track\"><i style=\"width:47%;background:linear-gradient(90deg,#e0794f,#e7cf95)\"></i></span><span class=\"eb-v\">47</span>"
+   "tr": "<span class=\"eb-l\">İş</span><span class=\"eb-track\"><i style=\"width:52%;background:linear-gradient(90deg,#6aa9d6,#e7cf95)\"></i></span><span class=\"eb-v\">52</span>"
   },
   {
    "id": 83,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">İş</span><span class=\"eb-track\"><i style=\"width:52%;background:linear-gradient(90deg,#6aa9d6,#e7cf95)\"></i></span><span class=\"eb-v\">52</span>"
+   "tr": "<span class=\"eb-l\">Ruh</span><span class=\"eb-track\"><i style=\"width:47%;background:linear-gradient(90deg,#8f7fe0,#e7cf95)\"></i></span><span class=\"eb-v\">47</span>"
   },
   {
    "id": 84,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">Ruh</span><span class=\"eb-track\"><i style=\"width:47%;background:linear-gradient(90deg,#8f7fe0,#e7cf95)\"></i></span><span class=\"eb-v\">47</span>"
+   "tr": "Başak",
+   "hazir": "Virgo"
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "Başak"
+   "tr": "23 Ağustos – 22 Eylül",
+   "hazir": "August 23 – September 22"
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "23 Ağustos – 22 Eylül"
+   "tr": "Başak, bu hafta ev ve köklerin ön planda; iç huzurun önceliğin olsun."
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "Başak, bu hafta ev ve köklerin ön planda; iç huzurun önceliğin olsun."
+   "tr": "<span class=\"eb-l\">Aşk</span><span class=\"eb-track\"><i style=\"width:79%;background:linear-gradient(90deg,#e0794f,#e7cf95)\"></i></span><span class=\"eb-v\">79</span>"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">Aşk</span><span class=\"eb-track\"><i style=\"width:79%;background:linear-gradient(90deg,#e0794f,#e7cf95)\"></i></span><span class=\"eb-v\">79</span>"
+   "tr": "<span class=\"eb-l\">İş</span><span class=\"eb-track\"><i style=\"width:74%;background:linear-gradient(90deg,#6aa9d6,#e7cf95)\"></i></span><span class=\"eb-v\">74</span>"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">İş</span><span class=\"eb-track\"><i style=\"width:74%;background:linear-gradient(90deg,#6aa9d6,#e7cf95)\"></i></span><span class=\"eb-v\">74</span>"
+   "tr": "<span class=\"eb-l\">Ruh</span><span class=\"eb-track\"><i style=\"width:77%;background:linear-gradient(90deg,#8f7fe0,#e7cf95)\"></i></span><span class=\"eb-v\">77</span>"
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">Ruh</span><span class=\"eb-track\"><i style=\"width:77%;background:linear-gradient(90deg,#8f7fe0,#e7cf95)\"></i></span><span class=\"eb-v\">77</span>"
+   "tr": "Terazi",
+   "hazir": "Libra"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "Terazi"
+   "tr": "23 Eylül – 22 Ekim",
+   "hazir": "September 23 – October 22"
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "23 Eylül – 22 Ekim"
+   "tr": "Konuşmalar, öğrenme ve günlük bağlar bu hafta sana kapı aralıyor."
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "Konuşmalar, öğrenme ve günlük bağlar bu hafta sana kapı aralıyor."
+   "tr": "<span class=\"eb-l\">Aşk</span><span class=\"eb-track\"><i style=\"width:66%;background:linear-gradient(90deg,#e0794f,#e7cf95)\"></i></span><span class=\"eb-v\">66</span>"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">Aşk</span><span class=\"eb-track\"><i style=\"width:66%;background:linear-gradient(90deg,#e0794f,#e7cf95)\"></i></span><span class=\"eb-v\">66</span>"
+   "tr": "<span class=\"eb-l\">İş</span><span class=\"eb-track\"><i style=\"width:75%;background:linear-gradient(90deg,#6aa9d6,#e7cf95)\"></i></span><span class=\"eb-v\">75</span>"
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">İş</span><span class=\"eb-track\"><i style=\"width:75%;background:linear-gradient(90deg,#6aa9d6,#e7cf95)\"></i></span><span class=\"eb-v\">75</span>"
+   "tr": "<span class=\"eb-l\">Ruh</span><span class=\"eb-track\"><i style=\"width:74%;background:linear-gradient(90deg,#8f7fe0,#e7cf95)\"></i></span><span class=\"eb-v\">74</span>"
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">Ruh</span><span class=\"eb-track\"><i style=\"width:74%;background:linear-gradient(90deg,#8f7fe0,#e7cf95)\"></i></span><span class=\"eb-v\">74</span>"
+   "tr": "Akrep",
+   "hazir": "Scorpio"
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "Akrep"
+   "tr": "23 Ekim – 21 Kasım",
+   "hazir": "October 23 – November 21"
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "23 Ekim – 21 Kasım"
+   "tr": "Paran ve öz-değerin bu hafta sessizce ama sağlam biçimde güçleniyor."
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "Paran ve öz-değerin bu hafta sessizce ama sağlam biçimde güçleniyor."
+   "tr": "<span class=\"eb-l\">Aşk</span><span class=\"eb-track\"><i style=\"width:72%;background:linear-gradient(90deg,#e0794f,#e7cf95)\"></i></span><span class=\"eb-v\">72</span>"
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">Aşk</span><span class=\"eb-track\"><i style=\"width:72%;background:linear-gradient(90deg,#e0794f,#e7cf95)\"></i></span><span class=\"eb-v\">72</span>"
+   "tr": "<span class=\"eb-l\">İş</span><span class=\"eb-track\"><i style=\"width:73%;background:linear-gradient(90deg,#6aa9d6,#e7cf95)\"></i></span><span class=\"eb-v\">73</span>"
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">İş</span><span class=\"eb-track\"><i style=\"width:73%;background:linear-gradient(90deg,#6aa9d6,#e7cf95)\"></i></span><span class=\"eb-v\">73</span>"
+   "tr": "<span class=\"eb-l\">Ruh</span><span class=\"eb-track\"><i style=\"width:70%;background:linear-gradient(90deg,#8f7fe0,#e7cf95)\"></i></span><span class=\"eb-v\">70</span>"
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">Ruh</span><span class=\"eb-track\"><i style=\"width:70%;background:linear-gradient(90deg,#8f7fe0,#e7cf95)\"></i></span><span class=\"eb-v\">70</span>"
+   "tr": "Yay",
+   "hazir": "Sagittarius"
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Yay"
+   "tr": "22 Kasım – 21 Aralık",
+   "hazir": "November 22 – December 21"
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "22 Kasım – 21 Aralık"
+   "tr": "Yeni bir haftanın kapısı sende açılıyor; önce beden, sonra ufuk genişliyor."
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "Yeni bir haftanın kapısı sende açılıyor; önce beden, sonra ufuk genişliyor."
+   "tr": "<span class=\"eb-l\">Aşk</span><span class=\"eb-track\"><i style=\"width:64%;background:linear-gradient(90deg,#e0794f,#e7cf95)\"></i></span><span class=\"eb-v\">64</span>"
   },
   {
    "id": 106,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">Aşk</span><span class=\"eb-track\"><i style=\"width:64%;background:linear-gradient(90deg,#e0794f,#e7cf95)\"></i></span><span class=\"eb-v\">64</span>"
+   "tr": "<span class=\"eb-l\">İş</span><span class=\"eb-track\"><i style=\"width:69%;background:linear-gradient(90deg,#6aa9d6,#e7cf95)\"></i></span><span class=\"eb-v\">69</span>"
   },
   {
    "id": 107,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">İş</span><span class=\"eb-track\"><i style=\"width:69%;background:linear-gradient(90deg,#6aa9d6,#e7cf95)\"></i></span><span class=\"eb-v\">69</span>"
+   "tr": "<span class=\"eb-l\">Ruh</span><span class=\"eb-track\"><i style=\"width:74%;background:linear-gradient(90deg,#8f7fe0,#e7cf95)\"></i></span><span class=\"eb-v\">74</span>"
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">Ruh</span><span class=\"eb-track\"><i style=\"width:74%;background:linear-gradient(90deg,#8f7fe0,#e7cf95)\"></i></span><span class=\"eb-v\">74</span>"
+   "tr": "Oğlak",
+   "hazir": "Capricorn"
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Oğlak"
+   "tr": "22 Aralık – 19 Ocak",
+   "hazir": "December 22 – January 19"
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "22 Aralık – 19 Ocak"
+   "tr": "İçe dönüş haftası; sessizlikte güç biriktiriyorsun, aile seni çağırıyor."
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "İçe dönüş haftası; sessizlikte güç biriktiriyorsun, aile seni çağırıyor."
+   "tr": "<span class=\"eb-l\">Aşk</span><span class=\"eb-track\"><i style=\"width:69%;background:linear-gradient(90deg,#e0794f,#e7cf95)\"></i></span><span class=\"eb-v\">69</span>"
   },
   {
    "id": 112,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">Aşk</span><span class=\"eb-track\"><i style=\"width:69%;background:linear-gradient(90deg,#e0794f,#e7cf95)\"></i></span><span class=\"eb-v\">69</span>"
+   "tr": "<span class=\"eb-l\">İş</span><span class=\"eb-track\"><i style=\"width:60%;background:linear-gradient(90deg,#6aa9d6,#e7cf95)\"></i></span><span class=\"eb-v\">60</span>"
   },
   {
    "id": 113,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">İş</span><span class=\"eb-track\"><i style=\"width:60%;background:linear-gradient(90deg,#6aa9d6,#e7cf95)\"></i></span><span class=\"eb-v\">60</span>"
+   "tr": "<span class=\"eb-l\">Ruh</span><span class=\"eb-track\"><i style=\"width:73%;background:linear-gradient(90deg,#8f7fe0,#e7cf95)\"></i></span><span class=\"eb-v\">73</span>"
   },
   {
    "id": 114,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">Ruh</span><span class=\"eb-track\"><i style=\"width:73%;background:linear-gradient(90deg,#8f7fe0,#e7cf95)\"></i></span><span class=\"eb-v\">73</span>"
+   "tr": "Kova",
+   "hazir": "Aquarius"
   },
   {
    "id": 115,
    "tur": "html",
-   "tr": "Kova"
+   "tr": "20 Ocak – 18 Şubat",
+   "hazir": "January 20 – February 18"
   },
   {
    "id": 116,
    "tur": "html",
-   "tr": "20 Ocak – 18 Şubat"
+   "tr": "Arkadaş çevren ve gelecek planların bu hafta sessizce şekilleniyor."
   },
   {
    "id": 117,
    "tur": "html",
-   "tr": "Arkadaş çevren ve gelecek planların bu hafta sessizce şekilleniyor."
+   "tr": "<span class=\"eb-l\">Aşk</span><span class=\"eb-track\"><i style=\"width:66%;background:linear-gradient(90deg,#e0794f,#e7cf95)\"></i></span><span class=\"eb-v\">66</span>"
   },
   {
    "id": 118,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">Aşk</span><span class=\"eb-track\"><i style=\"width:66%;background:linear-gradient(90deg,#e0794f,#e7cf95)\"></i></span><span class=\"eb-v\">66</span>"
+   "tr": "<span class=\"eb-l\">İş</span><span class=\"eb-track\"><i style=\"width:63%;background:linear-gradient(90deg,#6aa9d6,#e7cf95)\"></i></span><span class=\"eb-v\">63</span>"
   },
   {
    "id": 119,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">İş</span><span class=\"eb-track\"><i style=\"width:63%;background:linear-gradient(90deg,#6aa9d6,#e7cf95)\"></i></span><span class=\"eb-v\">63</span>"
+   "tr": "<span class=\"eb-l\">Ruh</span><span class=\"eb-track\"><i style=\"width:60%;background:linear-gradient(90deg,#8f7fe0,#e7cf95)\"></i></span><span class=\"eb-v\">60</span>"
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">Ruh</span><span class=\"eb-track\"><i style=\"width:60%;background:linear-gradient(90deg,#8f7fe0,#e7cf95)\"></i></span><span class=\"eb-v\">60</span>"
+   "tr": "Balık",
+   "hazir": "Pisces"
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "Balık"
+   "tr": "19 Şubat – 20 Mart",
+   "hazir": "February 19 – March 20"
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "19 Şubat – 20 Mart"
+   "tr": "Kariyerin ve toplum önündeki yerin bu hafta sessizce güçleniyor."
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "Kariyerin ve toplum önündeki yerin bu hafta sessizce güçleniyor."
+   "tr": "<span class=\"eb-l\">Aşk</span><span class=\"eb-track\"><i style=\"width:61%;background:linear-gradient(90deg,#e0794f,#e7cf95)\"></i></span><span class=\"eb-v\">61</span>"
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">Aşk</span><span class=\"eb-track\"><i style=\"width:61%;background:linear-gradient(90deg,#e0794f,#e7cf95)\"></i></span><span class=\"eb-v\">61</span>"
+   "tr": "<span class=\"eb-l\">İş</span><span class=\"eb-track\"><i style=\"width:68%;background:linear-gradient(90deg,#6aa9d6,#e7cf95)\"></i></span><span class=\"eb-v\">68</span>"
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">İş</span><span class=\"eb-track\"><i style=\"width:68%;background:linear-gradient(90deg,#6aa9d6,#e7cf95)\"></i></span><span class=\"eb-v\">68</span>"
+   "tr": "<span class=\"eb-l\">Ruh</span><span class=\"eb-track\"><i style=\"width:57%;background:linear-gradient(90deg,#8f7fe0,#e7cf95)\"></i></span><span class=\"eb-v\">57</span>"
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "<span class=\"eb-l\">Ruh</span><span class=\"eb-track\"><i style=\"width:57%;background:linear-gradient(90deg,#8f7fe0,#e7cf95)\"></i></span><span class=\"eb-v\">57</span>"
+   "tr": "<a href=\"/2027-burc-yorumlari.html\">→ 2027 burç yorumlarına da göz at</a>"
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "<a href=\"/2027-burc-yorumlari.html\">→ 2027 burç yorumlarına da göz at</a>"
+   "tr": "Genel yorumun ötesine geç — kendi haritan ne diyor?"
   },
   {
    "id": 128,
    "tur": "html",
-   "tr": "Genel yorumun ötesine geç — kendi haritan ne diyor?"
+   "tr": "Kişiye özel doğum haritası raporunu keşfet →"
   },
   {
    "id": 129,
    "tur": "html",
-   "tr": "Kişiye özel doğum haritası raporunu keşfet →"
-  },
-  {
-   "id": 130,
-   "tur": "html",
    "tr": "Haftalık burç yorumları güneş burcuna dayalı genel yorumlardır; eğlence ve öz-farkındalık amaçlıdır, kesin kehanet değildir. Kişiye özel bir bakış için doğum haritan gerekir. Kararlar her zaman senindir."
   },
   {
-   "id": 131,
+   "id": 130,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 132,
+   "id": 131,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 133,
+   "id": 132,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 134,
+   "id": 133,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

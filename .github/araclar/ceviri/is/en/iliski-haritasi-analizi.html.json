@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "İlişki Haritası Raporu – Kompozit ve Davison Harita Analizi, 14+ Sayfa PDF | Astro Yuvam"
+   "tr": "İlişki Haritası Raporu – Kompozit ve Davison Harita Analizi, 14+ Sayfa PDF | Astro Yuvam",
+   "hazir": "Composite & Davison Chart Report: Your Relationship Chart | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "İki kişiden doğan üçüncü varlığı, yani ilişkinin kendi haritasını okuyan kompozit ve Davison raporu. İlişkinizin özü, en güçlü yanı, en büyük sınavı ve önümüzdeki 15 ayın güçlü dönemleri tarihleriyle.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "A composite and Davison report that reads your relationship's own chart: its essence, greatest strength, biggest test and strongest periods over 15 months."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "İlişki Haritası Raporu – Kompozit ve Davison Harita Analizi, 14+ Sayfa PDF | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Relationship Chart Report – Composite & Davison Chart Analysis, 14+ Page PDF | Astro Yuvam"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "İki kişiden doğan üçüncü varlığı, yani ilişkinin kendi haritasını okuyan kompozit ve Davison raporu. İlişkinizin özü, en güçlü yanı, en büyük sınavı ve önümüzdeki 15 ayın güçlü dönemleri tarihleriyle.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "A composite and Davison report that reads your relationship's own chart: its essence, greatest strength, biggest test and strongest periods over 15 months."
   },
   {
    "id": 9,
@@ -60,6 +65,11 @@
    "tr": [
     "Kişiye Özel İlişki Haritası Raporu (Kompozit + Davison)",
     "İki kişiden doğan üçüncü varlığı, yani ilişkinin kendi haritasını okuyan kompozit ve Davison raporu. İlişkinizin özü, en güçlü yanı, en büyük sınavı ve önümüzdeki 15 ayın güçlü dönemleri tarihleriyle.",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Personal Relationship Chart Report (Composite + Davison)",
+    "A composite and Davison report that reads your relationship's own chart: its essence, greatest strength, biggest test and strongest periods over 15 months.",
     "Astro Yuvam"
    ]
   },
@@ -123,759 +133,899 @@
   {
    "id": 19,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 20,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 20,
+   "tur": "html",
+   "tr": "İlişki Haritası · Kompozit + Davison",
+   "hazir": "Relationship Chart · Composite + Davison"
+  },
+  {
    "id": 21,
    "tur": "html",
-   "tr": "İlişki Haritası · Kompozit + Davison"
+   "tr": "İlişkinizin <em>kendi haritası</em>",
+   "hazir": "Your relationship's <em>own chart</em>"
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "İlişkinizin <em>kendi haritası</em>"
+   "tr": "Sinastri iki kişiyi karşılaştırır; bu rapor ise <b style=\"color:var(--dh-ink)\">ilişkinin kendisini</b> okur. İki kişiden doğan üçüncü varlığın, yani ilişkinizin haritasını çıkarır.",
+   "hazir": "Synastry compares two people; this report reads <b style=\"color:var(--dh-ink)\">the relationship itself</b>. It maps the third entity born from the two of you: your relationship."
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "Sinastri iki kişiyi karşılaştırır; bu rapor ise <b style=\"color:var(--dh-ink)\">ilişkinin kendisini</b> okur. İki kişiden doğan üçüncü varlığın, yani ilişkinizin haritasını çıkarır."
+   "tr": "\n    <span><b>14+</b> sayfa</span><span><b>2</b> ilişki haritası</span><span><b>15</b> aylık ilişki takvimi</span><span>Kompozit + Davison çarkları</span><span>E-postana <b>PDF</b></span><span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  ",
+   "hazir": "\n    <span><b>14+</b> pages</span><span><b>2</b> relationship charts</span><span><b>15</b>-month relationship calendar</span><span>Composite + Davison wheels</span><span><b>PDF</b> to your inbox</span><span>📄 <b>3</b>-page sample version</span>\n  "
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "\n    <span><b>14+</b> sayfa</span><span><b>2</b> ilişki haritası</span><span><b>15</b> aylık ilişki takvimi</span><span>Kompozit + Davison çarkları</span><span>E-postana <b>PDF</b></span><span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  "
+   "tr": "<b>₺400</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:matrix_uyum}}</b> · one-time payment"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "<b>₺400</b> · tek seferlik ödeme"
+   "tr": "✦ Raporumu Hazırlat",
+   "hazir": "✦ Get My Report"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "✦ Raporumu Hazırlat"
+   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin",
+   "hazir": "Delivered to your inbox when ready · a PDF that’s yours to keep"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin"
+   "tr": "Tamamen kişiye özel",
+   "hazir": "Fully personalized"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "Tamamen kişiye özel"
+   "tr": "İkinizin gerçek doğum bilgisiyle hesaplanır",
+   "hazir": "Calculated from both of your real birth details"
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "İkinizin gerçek doğum bilgisiyle hesaplanır"
+   "tr": "E-postana PDF",
+   "hazir": "PDF to your inbox"
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "E-postana PDF"
+   "tr": "Hazır olduğunda e-postana gönderilir",
+   "hazir": "Sent to your inbox as soon as it’s ready"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Hazır olduğunda e-postana gönderilir"
+   "tr": "Güvenli ödeme",
+   "hazir": "Secure checkout"
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Güvenli ödeme"
+   "tr": "SSL şifreli · kart bilgisi saklanmaz",
+   "hazir": "SSL encrypted · card details never stored"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "SSL şifreli · kart bilgisi saklanmaz"
+   "tr": "Ömür boyu erişim",
+   "hazir": "Lifetime access"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Ömür boyu erişim"
+   "tr": "PDF senin — istediğin zaman tekrar oku",
+   "hazir": "The PDF is yours — reread it any time"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "PDF senin — istediğin zaman tekrar oku"
+   "tr": "İlk sayfada net cevabın",
+   "hazir": "A clear answer on page one"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "İlk sayfada net cevabın"
+   "tr": "Raporun ilk sayfası ilişkinizin kısa cevabını verir: bu ilişki neden var, en güçlü yanınız ne, en büyük sınavınız ne ve önümüzdeki en güçlü dönem ne zaman.",
+   "hazir": "The first page of the report gives you the short answer about your relationship: why it exists, what your greatest strength is, what your biggest test is, and when your strongest period ahead falls."
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Raporun ilk sayfası ilişkinizin kısa cevabını verir: bu ilişki neden var, en güçlü yanınız ne, en büyük sınavınız ne ve önümüzdeki en güçlü dönem ne zaman."
+   "tr": "Kısa ve net cevap",
+   "hazir": "The short answer"
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "Kısa ve net cevap"
+   "tr": "İlişkinizin kısa cevabı",
+   "hazir": "Your relationship's short answer"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "İlişkinizin kısa cevabı"
+   "tr": "İlişkinizin özü",
+   "hazir": "The essence of your relationship"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "İlişkinizin özü"
+   "tr": "Terazi · 5. ev",
+   "hazir": "Libra · 5th house"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Terazi · 5. ev"
+   "tr": "Bu ilişki en çok aşk, yaratıcılık ve keyif alanında parlar",
+   "hazir": "This relationship shines most in love, creativity and pleasure"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "Bu ilişki en çok aşk, yaratıcılık ve keyif alanında parlar"
+   "tr": "En güçlü yanınız",
+   "hazir": "Your greatest strength"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "En güçlü yanınız"
+   "tr": "Ay–Venüs üçgen (0.8°)",
+   "hazir": "Moon–Venus trine (0.8°)"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "Ay–Venüs üçgen (0.8°)"
+   "tr": "En büyük sınavınız",
+   "hazir": "Your biggest test"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "En büyük sınavınız"
+   "tr": "Güneş–Satürn kare (1.9°)",
+   "hazir": "Sun–Saturn square (1.9°)"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "Güneş–Satürn kare (1.9°)"
+   "tr": "Önümüzdeki en güçlü dönem",
+   "hazir": "Your strongest period ahead"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Önümüzdeki en güçlü dönem"
+   "tr": "Mart 2027 – Nisan 2027",
+   "hazir": "March 2027 – April 2027"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Mart 2027 – Nisan 2027"
+   "tr": "Transit Jüpiter → kompozit Venüs üçgen",
+   "hazir": "Transit Jupiter → composite Venus trine"
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "Transit Jüpiter → kompozit Venüs üçgen"
+   "tr": "Dikkat edilecek dönem",
+   "hazir": "A period to watch"
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Dikkat edilecek dönem"
+   "tr": "Ağustos 2027",
+   "hazir": "August 2027"
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "Ağustos 2027"
+   "tr": "Transit Satürn → kompozit Ay kare",
+   "hazir": "Transit Saturn → composite Moon square"
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "Transit Satürn → kompozit Ay kare"
+   "tr": "Örnek görünüm — seninki kendi iki doğum haritanızdan hesaplanır.",
+   "hazir": "Sample view — yours is calculated from your own two birth charts."
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "Örnek görünüm — seninki kendi iki doğum haritanızdan hesaplanır."
+   "tr": "Tam olarak ne alıyorsun?",
+   "hazir": "What exactly do you get?"
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "Tam olarak ne alıyorsun?"
+   "tr": "Raporun içindeki her bölümü satın almadan önce burada görüyorsun. İlişkinizin kalbinden sınavına, ortak yönünden takviminize kadar her konu ayrı başlıkta.",
+   "hazir": "You see every section of the report here before you buy. Every topic gets its own heading, from the heart of your relationship to its test, and from your shared direction to your calendar."
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "Raporun içindeki her bölümü satın almadan önce burada görüyorsun. İlişkinizin kalbinden sınavına, ortak yönünden takviminize kadar her konu ayrı başlıkta."
+   "tr": "sayfa",
+   "hazir": "pages"
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "sayfa"
+   "tr": "ilişki haritası",
+   "hazir": "relationship charts"
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "ilişki haritası"
+   "tr": "aylık takvim",
+   "hazir": "month calendar"
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "aylık takvim"
+   "tr": "ana bölüm",
+   "hazir": "main sections"
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "ana bölüm"
+   "tr": "I",
+   "hazir": "I"
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "I"
+   "tr": "Bu İlişki Neden Var",
+   "hazir": "Why This Relationship Exists"
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "Bu İlişki Neden Var"
+   "tr": "Kompozit Güneş, Yükselen ve Davison Güneş: ilişkinizin amacı, kimliği ve dışarıya görünen yüzü.",
+   "hazir": "The composite Sun, Ascendant and Davison Sun: your relationship's purpose, identity and the face it shows the world."
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "Kompozit Güneş, Yükselen ve Davison Güneş: ilişkinizin amacı, kimliği ve dışarıya görünen yüzü."
+   "tr": "İlişkinin amacı ve kimliği",
+   "hazir": "The relationship's purpose and identity"
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "İlişkinin amacı ve kimliği"
+   "tr": "Çiftin dışarıya görünüşü",
+   "hazir": "How you come across as a couple"
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "Çiftin dışarıya görünüşü"
+   "tr": "İlişkinin en çok parladığı hayat alanı",
+   "hazir": "The area of life where the relationship shines most"
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "İlişkinin en çok parladığı hayat alanı"
+   "tr": "II",
+   "hazir": "II"
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "II"
+   "tr": "Kalbiniz ve Tutkunuz",
+   "hazir": "Your Heart and Passion"
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "Kalbiniz ve Tutkunuz"
+   "tr": "Kompozit Ay, Venüs ve Mars: duygusal bağınız, sevgi diliniz ve ortak enerjiniz.",
+   "hazir": "The composite Moon, Venus and Mars: your emotional bond, your love language and your shared energy."
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "Kompozit Ay, Venüs ve Mars: duygusal bağınız, sevgi diliniz ve ortak enerjiniz."
+   "tr": "Duygusal bağ ve ilişkinin ihtiyacı",
+   "hazir": "Your emotional bond and what the relationship needs"
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "Duygusal bağ ve ilişkinin ihtiyacı"
+   "tr": "Sevgi dili ve yakınlık",
+   "hazir": "Love language and intimacy"
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Sevgi dili ve yakınlık"
+   "tr": "Tutku, ortak enerji ve çatışma biçimi",
+   "hazir": "Passion, shared energy and how you handle conflict"
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "Tutku, ortak enerji ve çatışma biçimi"
+   "tr": "III",
+   "hazir": "III"
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "III"
+   "tr": "En Güçlü Yanınız ve En Büyük Sınavınız",
+   "hazir": "Your Greatest Strength and Your Biggest Test"
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "En Güçlü Yanınız ve En Büyük Sınavınız"
+   "tr": "İlişkinizi taşıyan uyumlu açılar ve olgunlaştıran sınavlar; somut çözüm yollarıyla.",
+   "hazir": "The harmonious aspects that carry your relationship and the tests that help it mature, with concrete ways through."
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "İlişkinizi taşıyan uyumlu açılar ve olgunlaştıran sınavlar; somut çözüm yollarıyla."
+   "tr": "En güçlü açınız ve destekleyici yerleşimler",
+   "hazir": "Your strongest aspect and supportive placements"
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "En güçlü açınız ve destekleyici yerleşimler"
+   "tr": "En zorlu açınız ve kompozit Satürn",
+   "hazir": "Your most challenging aspect and the composite Saturn"
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "En zorlu açınız ve kompozit Satürn"
+   "tr": "Sınavı nasıl aşarsınız",
+   "hazir": "How to get through the test"
   },
   {
    "id": 77,
    "tur": "html",
-   "tr": "Sınavı nasıl aşarsınız"
+   "tr": "IV",
+   "hazir": "IV"
   },
   {
    "id": 78,
    "tur": "html",
-   "tr": "IV"
+   "tr": "Birlikte Büyüdüğünüz Yön",
+   "hazir": "The Direction You Grow In Together"
   },
   {
    "id": 79,
    "tur": "html",
-   "tr": "Birlikte Büyüdüğünüz Yön"
+   "tr": "Kompozit Kuzey Düğüm, MC ve IC: ortak gelecek, yuva ve dünyaya birlikte çıkışınız.",
+   "hazir": "The composite North Node, MC and IC: your shared future, your home and how you step out into the world together."
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "Kompozit Kuzey Düğüm, MC ve IC: ortak gelecek, yuva ve dünyaya birlikte çıkışınız."
+   "tr": "Kompozit Kuzey Düğüm: ortak büyüme yönü",
+   "hazir": "Composite North Node: your shared direction of growth"
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "Kompozit Kuzey Düğüm: ortak büyüme yönü"
+   "tr": "Kompozit MC: ortak hedefler ve imaj",
+   "hazir": "Composite MC: shared goals and image"
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "Kompozit MC: ortak hedefler ve imaj"
+   "tr": "Kompozit IC: ortak yuva ve temel",
+   "hazir": "Composite IC: your shared home and foundation"
   },
   {
    "id": 83,
    "tur": "html",
-   "tr": "Kompozit IC: ortak yuva ve temel"
+   "tr": "V",
+   "hazir": "V"
   },
   {
    "id": 84,
    "tur": "html",
-   "tr": "V"
+   "tr": "Davison Haritası ve İlişki Takviminiz",
+   "hazir": "Your Davison Chart and Relationship Calendar"
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "Davison Haritası ve İlişki Takviminiz"
+   "tr": "İlişkinin “doğum anı” olan Davison haritası ve önümüzdeki 15 ayın gerçek hesaplanmış güçlü ve dikkat dönemleri.",
+   "hazir": "The Davison chart, your relationship's “moment of birth,” plus the strong periods and periods to watch over the next 15 months, calculated from the real sky."
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "İlişkinin “doğum anı” olan Davison haritası ve önümüzdeki 15 ayın gerçek hesaplanmış güçlü ve dikkat dönemleri."
+   "tr": "Davison haritası: ilişkinin doğum anı",
+   "hazir": "Davison chart: the relationship's moment of birth"
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "Davison haritası: ilişkinin doğum anı"
+   "tr": "Kompozitle örtüşen ve ayrışan temalar",
+   "hazir": "Themes that match and differ from the composite"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "Kompozitle örtüşen ve ayrışan temalar"
+   "tr": "15 aylık ilişki takvimi (görsel)",
+   "hazir": "15-month relationship calendar (visual)"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "15 aylık ilişki takvimi (görsel)"
+   "tr": "Güçlü dönemler ve dikkat dönemleri, tarihleriyle",
+   "hazir": "Strong periods and periods to watch, with dates"
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "Güçlü dönemler ve dikkat dönemleri, tarihleriyle"
+   "tr": "İlişkiniz için altın kurallar",
+   "hazir": "Golden rules for your relationship"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "İlişkiniz için altın kurallar"
+   "tr": "Teknik ek: iki haritanın tüm konumları",
+   "hazir": "Technical appendix: all positions in both charts"
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Teknik ek: iki haritanın tüm konumları"
+   "tr": "Her iki harita da <b style=\"color:var(--dh-ink)\">çarkıyla</b> birlikte gelir. Rapor size, çift olarak “siz” diliyle yazılır.",
+   "hazir": "Both charts come with their <b style=\"color:var(--dh-ink)\">wheels</b>. The report is written to you as a couple, addressing you both together."
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "Her iki harita da <b style=\"color:var(--dh-ink)\">çarkıyla</b> birlikte gelir. Rapor size, çift olarak “siz” diliyle yazılır."
+   "tr": "Satın almadan önce gör",
+   "hazir": "See it before you buy"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "Satın almadan önce gör"
+   "tr": "Raporun dilinden bir bölüm — hesaplanan her bulgu, sana ne söylediği ve ne yapabileceğinle birlikte anlatılıyor.",
+   "hazir": "A passage in the report's own voice: every calculated finding comes with what it tells you and what you can do with it."
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "Raporun dilinden bir bölüm — hesaplanan her bulgu, sana ne söylediği ve ne yapabileceğinle birlikte anlatılıyor."
+   "tr": "Rapordan bir bölüm",
+   "hazir": "An excerpt from the report"
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "Rapordan bir bölüm"
+   "tr": "İlişkinin Kalbi: Kompozit Ay",
+   "hazir": "The Heart of the Relationship: The Composite Moon"
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "İlişkinin Kalbi: Kompozit Ay"
+   "tr": "Kompozit Ay'ınız Yengeç burcunda: bu ilişkinin duygusal kalbi yuva, güven ve birbirine sığınma ihtiyacı üzerine kurulu. Birlikteyken dünyanın gürültüsü azalıyor; ikiniz için en iyi akşamlar çoğu zaman kalabalık bir davet değil, evde uzun bir sohbet.",
+   "hazir": "Your composite Moon is in Cancer: the emotional heart of this relationship is built on home, trust and the need to take shelter in each other. When you're together, the noise of the world quiets down; for the two of you, the best evenings are usually a long talk at home rather than a crowded party."
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "Kompozit Ay'ınız Yengeç burcunda: bu ilişkinin duygusal kalbi yuva, güven ve birbirine sığınma ihtiyacı üzerine kurulu. Birlikteyken dünyanın gürültüsü azalıyor; ikiniz için en iyi akşamlar çoğu zaman kalabalık bir davet değil, evde uzun bir sohbet."
+   "tr": "Bu yerleşimin sınavı ise alınganlık: biriniz kendini ihmal edilmiş hissettiğinde bunu söylemek yerine içine kapanabilir. Duyguyu erken ve sade bir cümleyle paylaşmak, ilişkinizin en güçlü koruma kalkanıdır.",
+   "hazir": "The test of this placement is touchiness: when one of you feels neglected, you might withdraw instead of saying so. Sharing the feeling early, in one simple sentence, is your relationship's strongest shield."
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "Bu yerleşimin sınavı ise alınganlık: biriniz kendini ihmal edilmiş hissettiğinde bunu söylemek yerine içine kapanabilir. Duyguyu erken ve sade bir cümleyle paylaşmak, ilişkinizin en güçlü koruma kalkanıdır."
+   "tr": "<span class=\"pill\">💞 Kompozit yerleşim</span><span class=\"pill\">🌗 Güçlü yan ve sınav</span><span class=\"pill\">🔑 Çifte öneri</span>",
+   "hazir": "<span class=\"pill\">💞 Composite placement</span><span class=\"pill\">🌗 Strength and test</span><span class=\"pill\">🔑 Advice for the couple</span>"
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "<span class=\"pill\">💞 Kompozit yerleşim</span><span class=\"pill\">🌗 Güçlü yan ve sınav</span><span class=\"pill\">🔑 Çifte öneri</span>"
+   "tr": "📄 3 sayfalık örnek raporu incele",
+   "hazir": "📄 See the 3-page sample report"
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "📄 3 sayfalık örnek raporu incele"
+   "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle",
+   "hazir": "A 3-page sample version · taken from a real report, using “Sample Person” details"
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle"
+   "tr": "Peki bu rapor neye dayanıyor?",
+   "hazir": "So what is this report based on?"
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Peki bu rapor neye dayanıyor?"
+   "tr": "İlişki haritaları iki kişinin doğum haritalarından matematiksel olarak türetilir. Yorumun sağlam olması için önce iki haritanın da doğru hesaplanması gerekir.",
+   "hazir": "Relationship charts are derived mathematically from two people's birth charts. For the interpretation to be solid, both charts first have to be calculated correctly."
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "İlişki haritaları iki kişinin doğum haritalarından matematiksel olarak türetilir. Yorumun sağlam olması için önce iki haritanın da doğru hesaplanması gerekir."
+   "tr": "Kompozit harita",
+   "hazir": "Composite chart"
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "Kompozit harita"
+   "tr": "İki haritanın gezegen orta noktalarından oluşur; evler kompozit MC'den <b style=\"color:var(--dh-ink)\">Placidus</b> sistemiyle türetilir.",
+   "hazir": "Built from the planetary midpoints of the two charts; the houses are derived from the composite MC using the <b style=\"color:var(--dh-ink)\">Placidus</b> system."
   },
   {
    "id": 106,
    "tur": "html",
-   "tr": "İki haritanın gezegen orta noktalarından oluşur; evler kompozit MC'den <b style=\"color:var(--dh-ink)\">Placidus</b> sistemiyle türetilir."
+   "tr": "Davison haritası",
+   "hazir": "Davison chart"
   },
   {
    "id": 107,
    "tur": "html",
-   "tr": "Davison haritası"
+   "tr": "İki doğumun zaman ve mekân orta noktasında kurulan gerçek bir gökyüzü haritasıdır; ilişkinin “doğum anı” gibi okunur.",
+   "hazir": "A real sky chart cast for the midpoint in time and space between the two births; it's read like the relationship's “moment of birth.”"
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "İki doğumun zaman ve mekân orta noktasında kurulan gerçek bir gökyüzü haritasıdır; ilişkinin “doğum anı” gibi okunur."
+   "tr": "Gerçek zamanlama",
+   "hazir": "Real timing"
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Gerçek zamanlama"
+   "tr": "Önümüzdeki 15 ay için yavaş gezegenlerin iki haritaya transitleri ve Davison progresyonları gerçek efemerisle hesaplanır.",
+   "hazir": "For the next 15 months, the transits of the slow planets to both charts and the Davison progressions are calculated with a real ephemeris."
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "Önümüzdeki 15 ay için yavaş gezegenlerin iki haritaya transitleri ve Davison progresyonları gerçek efemerisle hesaplanır."
+   "tr": "Gerçek astronomik veri",
+   "hazir": "Real astronomical data"
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "Gerçek astronomik veri"
+   "tr": "Gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile yüksek hassasiyetle hesaplanır. Tahmin yok — gerçek gökyüzü.",
+   "hazir": "Planet positions are calculated with high precision using the <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b>, the standard in professional astrology software. No guesswork — the real sky."
   },
   {
    "id": 112,
    "tur": "html",
-   "tr": "Gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile yüksek hassasiyetle hesaplanır. Tahmin yok — gerçek gökyüzü."
+   "tr": "Kimler için?",
+   "hazir": "Who is it for?"
   },
   {
    "id": 113,
    "tur": "html",
-   "tr": "Kimler için?"
+   "tr": "Ciddi bir ilişkisi olan",
+   "hazir": "In a serious relationship"
   },
   {
    "id": 114,
    "tur": "html",
-   "tr": "Ciddi bir ilişkisi olan"
+   "tr": "İlişkisinin nereye gittiğini, en güçlü ve en hassas yanını görmek isteyen çiftlere.",
+   "hazir": "For couples who want to see where their relationship is going, and its strongest and most sensitive sides."
   },
   {
    "id": 115,
    "tur": "html",
-   "tr": "İlişkisinin nereye gittiğini, en güçlü ve en hassas yanını görmek isteyen çiftlere."
+   "tr": "Evliliğe hazırlanan",
+   "hazir": "Getting ready for marriage"
   },
   {
    "id": 116,
    "tur": "html",
-   "tr": "Evliliğe hazırlanan"
+   "tr": "Ortak bir hayat kurarken ilişkinin temelini ve önündeki dönemleri bilmek isteyenlere.",
+   "hazir": "For anyone building a life together who wants to know the relationship's foundation and the periods ahead."
   },
   {
    "id": 117,
    "tur": "html",
-   "tr": "Ortak bir hayat kurarken ilişkinin temelini ve önündeki dönemleri bilmek isteyenlere."
+   "tr": "Anlamlı bir hediye arayan",
+   "hazir": "Looking for a meaningful gift"
   },
   {
    "id": 118,
    "tur": "html",
-   "tr": "Anlamlı bir hediye arayan"
+   "tr": "Partnerine ilişkinizin haritasını hediye etmek isteyenlere.",
+   "hazir": "For anyone who wants to give their partner the chart of their relationship as a gift."
   },
   {
    "id": 119,
    "tur": "html",
-   "tr": "Partnerine ilişkinizin haritasını hediye etmek isteyenlere."
+   "tr": "Nasıl çalışır?",
+   "hazir": "How does it work?"
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "Nasıl çalışır?"
+   "tr": "Üç adımda raporun e-postanda.",
+   "hazir": "Your report in your inbox in three steps."
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "Üç adımda raporun e-postanda."
+   "tr": "Bilgilerini gir",
+   "hazir": "Enter your details"
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "Bilgilerini gir"
+   "tr": "İkinizin doğum tarihi, saati ve yeri ile ilişki durumunuz. Kompozit ve Davison evleri doğum saatine bağlı olduğu için iki kişinin saati de gerekir.",
+   "hazir": "Both of your birth dates, times and places, plus your relationship status. Both birth times are needed, because the composite and Davison houses depend on them."
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "İkinizin doğum tarihi, saati ve yeri ile ilişki durumunuz. Kompozit ve Davison evleri doğum saatine bağlı olduğu için iki kişinin saati de gerekir."
+   "tr": "Güvenle öde",
+   "hazir": "Pay securely"
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "Güvenle öde"
+   "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz.",
+   "hazir": "Complete your payment by card through our secure checkout. Your card details are never stored."
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz."
+   "tr": "Hazır olunca e-postanda",
+   "hazir": "In your inbox when it’s ready"
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "Hazır olunca e-postanda"
+   "tr": "Raporun sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin.",
+   "hazir": "Your report is prepared just for you and sent to your inbox as a PDF when it’s ready. It’s yours to keep."
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "Raporun sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin."
+   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=iliski_haritasi\">✦ Raporumu Hazırlat — ₺400</a>\n  ",
+   "hazir": "\n    <a class=\"dh-btn\" href=\"order.html?type=iliski_haritasi\">✦ Get My Report — {{PRICE:iliski_haritasi}}</a>\n  "
   },
   {
    "id": 128,
-   "tur": "html",
-   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=iliski_haritasi\">✦ Raporumu Hazırlat — ₺400</a>\n  "
-  },
-  {
-   "id": 129,
    "tur": "html",
    "tr": "Sıkça sorulan sorular",
    "hazir": "Frequently asked questions"
   },
   {
+   "id": 129,
+   "tur": "html",
+   "tr": "Aklına takılanların cevabı burada.",
+   "hazir": "Answers to the questions on your mind."
+  },
+  {
    "id": 130,
    "tur": "html",
-   "tr": "Aklına takılanların cevabı burada."
+   "tr": "Satın almadan önce örnek rapor görebilir miyim?",
+   "hazir": "Can I see a sample report before I buy?"
   },
   {
    "id": 131,
    "tur": "html",
-   "tr": "Satın almadan önce örnek rapor görebilir miyim?"
+   "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır.",
+   "hazir": "Yes. Use the “See the 3-page sample report” button on this page to open a 3-page sample version taken from a real report, using “Sample Person” details. The sample shows you 3 pages of the report; yours is fully personalized and prepared at full length."
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır."
+   "tr": "Sinastri raporundan farkı ne?",
+   "hazir": "How is this different from a synastry report?"
   },
   {
    "id": 133,
    "tur": "html",
-   "tr": "Sinastri raporundan farkı ne?"
+   "tr": "Sinastri iki kişinin haritalarını karşılaştırır: senin Venüs'ün onun Mars'ına nasıl dokunuyor gibi. İlişki Haritası ise ilişkinin kendisini tek bir harita olarak okur: bu bağın amacı, kalbi ve sınavı. İkisi birbirini tamamlar.",
+   "hazir": "Synastry compares two people's charts, for example how your Venus touches their Mars. The Relationship Chart reads the relationship itself as a single chart: the purpose, the heart and the test of this bond. The two complement each other."
   },
   {
    "id": 134,
    "tur": "html",
-   "tr": "Sinastri iki kişinin haritalarını karşılaştırır: senin Venüs'ün onun Mars'ına nasıl dokunuyor gibi. İlişki Haritası ise ilişkinin kendisini tek bir harita olarak okur: bu bağın amacı, kalbi ve sınavı. İkisi birbirini tamamlar."
+   "tr": "İkimizin de doğum saati gerekli mi?",
+   "hazir": "Do we both need our birth times?"
   },
   {
    "id": 135,
    "tur": "html",
-   "tr": "İkimizin de doğum saati gerekli mi?"
+   "tr": "Evet. Kompozit ve Davison haritalarının evleri ve yükseleni doğum saatlerine bağlıdır; bu yüzden iki kişinin de doğum saati gerekir.",
+   "hazir": "Yes. The houses and Ascendant of the composite and Davison charts depend on your birth times, so both people's birth times are needed."
   },
   {
    "id": 136,
    "tur": "html",
-   "tr": "Evet. Kompozit ve Davison haritalarının evleri ve yükseleni doğum saatlerine bağlıdır; bu yüzden iki kişinin de doğum saati gerekir."
+   "tr": "Yeni tanıştığımız biri için de olur mu?",
+   "hazir": "Does it work for someone I've only just met?"
   },
   {
    "id": 137,
    "tur": "html",
-   "tr": "Yeni tanıştığımız biri için de olur mu?"
+   "tr": "Olur. Sipariş formunda ilişki durumunu seçiyorsun; anlatım buna göre (yeni tanışma, ilişki, nişan, evlilik) şekillenir.",
+   "hazir": "Yes. You choose your relationship status on the order form, and the writing adapts to it (just met, in a relationship, engaged, married)."
   },
   {
    "id": 138,
    "tur": "html",
-   "tr": "Olur. Sipariş formunda ilişki durumunu seçiyorsun; anlatım buna göre (yeni tanışma, ilişki, nişan, evlilik) şekillenir."
+   "tr": "Raporum ne kadar sürede gelir?",
+   "hazir": "How soon will I get my report?"
   },
   {
    "id": 139,
    "tur": "html",
-   "tr": "Raporum ne kadar sürede gelir?"
+   "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir. Gelen kutunda göremezsen spam / gereksiz ya da \"Tanıtımlar\" klasörünü kontrol etmeyi unutma.",
+   "hazir": "Once your payment is confirmed, your report is prepared just for you and emailed as a PDF as soon as it's ready. If you don't see it in your inbox, check your spam/junk or \"Promotions\" folder."
   },
   {
    "id": 140,
    "tur": "html",
-   "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir. Gelen kutunda göremezsen spam / gereksiz ya da \"Tanıtımlar\" klasörünü kontrol etmeyi unutma."
+   "tr": "Rapor hangi formatta ve ne kadar uzunlukta geliyor?",
+   "hazir": "What format is the report, and how long is it?"
   },
   {
    "id": 141,
    "tur": "html",
-   "tr": "Rapor hangi formatta ve ne kadar uzunlukta geliyor?"
+   "tr": "Rapor e-postana PDF olarak gelir ve 14+ sayfadır (verinin yoğunluğuna göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsin.",
+   "hazir": "Your report is delivered to your inbox as a PDF and runs 14+ pages (it may be a little longer depending on how much your chart has to say). You can read it comfortably on a computer, on your phone or in print, and keep it forever."
   },
   {
    "id": 142,
    "tur": "html",
-   "tr": "Rapor e-postana PDF olarak gelir ve 14+ sayfadır (verinin yoğunluğuna göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsin."
+   "tr": "Ödeme güvenli mi?",
+   "hazir": "Is payment secure?"
   },
   {
    "id": 143,
    "tur": "html",
-   "tr": "Ödeme güvenli mi?"
+   "tr": "Evet. Ödemen güvenli ödeme altyapısı üzerinden, SSL şifrelemeyle alınır; kart bilgilerin tarafımızca saklanmaz. Bilgilerin yalnızca raporunu hazırlamak için kullanılır, üçüncü kişilerle paylaşılmaz.",
+   "hazir": "Yes. Payment goes through secure checkout with SSL encryption, and we never store your card details. Your information is used only to prepare your report and is never shared with third parties."
   },
   {
    "id": 144,
    "tur": "html",
-   "tr": "Evet. Ödemen güvenli ödeme altyapısı üzerinden, SSL şifrelemeyle alınır; kart bilgilerin tarafımızca saklanmaz. Bilgilerin yalnızca raporunu hazırlamak için kullanılır, üçüncü kişilerle paylaşılmaz."
+   "tr": "İade veya iptal mümkün mü?",
+   "hazir": "Can I get a refund or cancel?"
   },
   {
    "id": 145,
    "tur": "html",
-   "tr": "İade veya iptal mümkün mü?"
+   "tr": "Raporlar sana özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>.",
+   "hazir": "Reports are personalized digital products created on demand, so they can't be refunded once they've been generated. But if a technical error means your report isn't generated or doesn't reach you, we'll generate it again or refund you. You'll find the details in our <a href=\"mesafeli-satis.html\">Terms of Sale</a>."
   },
   {
    "id": 146,
-   "tur": "html",
-   "tr": "Raporlar sana özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>."
+   "tur": "attr",
+   "tr": "Konuyu yakından tanı",
+   "ad": "aria-label",
+   "hazir": "Get to know the topic"
   },
   {
    "id": 147,
-   "tur": "attr",
+   "tur": "html",
    "tr": "Konuyu yakından tanı",
-   "ad": "aria-label"
+   "hazir": "Get to know the topic"
   },
   {
    "id": 148,
    "tur": "html",
-   "tr": "Konuyu yakından tanı"
+   "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır.",
+   "hazir": "Before you get your report, or while you read it, these guides and free tools explain the basics in plain language."
   },
   {
    "id": 149,
    "tur": "html",
-   "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır."
+   "tr": "<a href=\"/sinastri-nedir.html\">Sinastri nedir?</a><a href=\"/haritada-evlilik-gostergeleri.html\">Evlilik göstergeleri hesaplama</a><a href=\"/zaman-makinesi.html\">Gökyüzü zaman makinesi</a><a href=\"/uyum-testi.html\">Burç uyum testi</a>",
+   "hazir": "<a href=\"/sinastri-nedir.html\">What is synastry?</a><a href=\"/haritada-evlilik-gostergeleri.html\">Marriage indicators calculator</a><a href=\"/zaman-makinesi.html\">Sky time machine</a><a href=\"/uyum-testi.html\">Zodiac compatibility test</a>"
   },
   {
    "id": 150,
-   "tur": "html",
-   "tr": "<a href=\"/sinastri-nedir.html\">Sinastri nedir?</a><a href=\"/haritada-evlilik-gostergeleri.html\">Evlilik göstergeleri hesaplama</a><a href=\"/zaman-makinesi.html\">Gökyüzü zaman makinesi</a><a href=\"/uyum-testi.html\">Burç uyum testi</a>"
-  },
-  {
-   "id": 151,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
+   "id": 151,
+   "tur": "html",
+   "tr": "Tamamlayıcı raporlar",
+   "hazir": "Complementary reports"
+  },
+  {
    "id": 152,
    "tur": "html",
-   "tr": "Tamamlayıcı raporlar"
+   "tr": "Bu raporla birlikte iyi gider",
+   "hazir": "Pairs well with this report"
   },
   {
    "id": 153,
    "tur": "html",
-   "tr": "Bu raporla birlikte iyi gider"
+   "tr": "<b>Sinastri (İlişki Uyumu)</b><span>İki haritanın karşılaştırması: duygusal, fiziksel, zihinsel uyum ve 12 aylık tarihli ilişki öngörüleri.</span><em>18+ sayfa PDF · ₺400</em>",
+   "hazir": "<b>Synastry (Relationship Compatibility)</b><span>A comparison of two charts: emotional, physical and mental compatibility, plus dated relationship forecasts for 12 months.</span><em>18+ page PDF · {{PRICE:sinastri}}</em>"
   },
   {
    "id": 154,
    "tur": "html",
-   "tr": "<b>Sinastri (İlişki Uyumu)</b><span>İki haritanın karşılaştırması: duygusal, fiziksel, zihinsel uyum ve 12 aylık tarihli ilişki öngörüleri.</span><em>18+ sayfa PDF · ₺400</em>"
+   "tr": "<b>Kader Matrisi Uyum</b><span>İki oktagramın birleşimi: ortak enerjiler, ilişki-para-karmik bağ blokajları ve kriz-çözüm rehberi.</span><em>30+ sayfa PDF · ₺400</em>",
+   "hazir": "<b>Destiny Matrix Compatibility</b><span>Two octagrams combined: shared energies, blocks in love, money and karmic ties, and a guide to crises and solutions.</span><em>30+ page PDF · {{PRICE:matrix_uyum}}</em>"
   },
   {
    "id": 155,
-   "tur": "html",
-   "tr": "<b>Kader Matrisi Uyum</b><span>İki oktagramın birleşimi: ortak enerjiler, ilişki-para-karmik bağ blokajları ve kriz-çözüm rehberi.</span><em>30+ sayfa PDF · ₺400</em>"
-  },
-  {
-   "id": 156,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 156,
+   "tur": "html",
+   "tr": "İkiniz bir hikâye yazıyorsunuz",
+   "hazir": "The two of you are writing a story"
+  },
+  {
    "id": 157,
    "tur": "html",
-   "tr": "İkiniz bir hikâye yazıyorsunuz"
+   "tr": "O hikâyenin kendi haritası var. İlişkinizin özünü ve önündeki yolu birlikte okuyalım.",
+   "hazir": "That story has its own chart. Let's read the essence of your relationship and the road ahead together."
   },
   {
    "id": 158,
    "tur": "html",
-   "tr": "O hikâyenin kendi haritası var. İlişkinizin özünü ve önündeki yolu birlikte okuyalım."
+   "tr": "<b>₺400</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:matrix_uyum}}</b> · one-time payment"
   },
   {
    "id": 159,
    "tur": "html",
-   "tr": "<b>₺400</b> · tek seferlik ödeme"
+   "tr": "✦ Raporumu Hazırlat",
+   "hazir": "✦ Get My Report"
   },
   {
    "id": 160,
    "tur": "html",
-   "tr": "✦ Raporumu Hazırlat"
+   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin",
+   "hazir": "Delivered to your inbox when ready · a PDF that’s yours to keep"
   },
   {
    "id": 161,
    "tur": "html",
-   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin"
+   "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  ",
+   "hazir": "\n    Astro Yuvam reports are meant for self-awareness and guidance. They don't make definite predictions and are not a substitute for medical, psychological, legal or financial advice. Your decisions are always your own.\n  "
   },
   {
    "id": 162,
    "tur": "html",
-   "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  "
+   "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n",
+   "hazir": "\n  © 2026 Astro Yuvam — All rights reserved.<br>\n  <a href=\"/hakkimizda.html\">About Us</a> · <a href=\"/fiyatlar.html\">Prices</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Free Tools</a><br>\n  <a href=\"gizlilik-kvkk.html\">Privacy Policy</a> ·\n  <a href=\"mesafeli-satis.html\">Distance Sales Agreement</a>\n"
   },
   {
    "id": 163,
-   "tur": "html",
-   "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n"
-  },
-  {
-   "id": 164,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 165,
+   "id": 164,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 166,
+   "id": 165,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 167,
+   "id": 166,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"
+  },
+  {
+   "id": 167,
+   "tur": "js",
+   "tr": "\"ornek-iliski-haritasi-raporu.pdf\"",
+   "baglam": "addEventListener(\"load\",function(){setTimeout(function(){try{fetch(\"ornek-iliski-haritasi-raporu.pdf\",{method:\"HEAD\"}).then(function(r){if(r.ok)document.getElementById(\"ornek-pdf\")."
   }
  ]
 }

@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Sinastri Nedir? İki Kişinin Astrolojik Uyumu Nasıl Bakılır? | Astro Yuvam"
+   "tr": "Sinastri Nedir? İki Kişinin Astrolojik Uyumu Nasıl Bakılır? | Astro Yuvam",
+   "hazir": "What Is Synastry? How Astrological Compatibility Works | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Sinastri nedir, iki doğum haritası nasıl karşılaştırılır, ilişki uyumu gerçekten burçlara mı bağlı? Gezegenlerin ve açıların rolünü anlatan dürüst bir rehber.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "What is synastry, how do you compare two birth charts, and does compatibility really come down to zodiac signs? An honest guide to the planets and aspects."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Sinastri Nedir? İki Kişinin Astrolojik Uyumu Nasıl Bakılır?",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "What Is Synastry? How Astrological Compatibility Works"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Sinastri nedir, iki doğum haritası nasıl karşılaştırılır ve ilişki uyumu gerçekten burçlara mı bağlıdır? Dürüst bir uyum rehberi.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "What is synastry, how are two birth charts compared, and does relationship compatibility really depend on zodiac signs? An honest compatibility guide."
   },
   {
    "id": 9,
@@ -60,6 +65,12 @@
    "tr": [
     "Sinastri Nedir? İki Kişinin Astrolojik Uyumu Nasıl Bakılır?",
     "Sinastri nedir, iki doğum haritası nasıl karşılaştırılır, ilişki uyumu gerçekten burçlara mı bağlı? Gezegenlerin ve açıların rolünü anlatan dürüst bir rehber.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "What Is Synastry? How Astrological Compatibility Works",
+    "What is synastry, how do you compare two birth charts, and does compatibility really come down to zodiac signs? An honest guide to the planets and aspects.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -74,6 +85,14 @@
     "Ay burcu ve yükselen gibi hızlı değişen noktalar doğum saatine bağlıdır. Saat bilinmeden Güneş, Venüs ve Mars üzerinden genel bir yorum yapılabilir; ama en isabetli sinastri için her iki kişinin de doğum saati ve yeri gerekir.",
     "Burçlarımız uyumsuzsa ilişki yürümez mi?",
     "Hayır. Sinastri bir kader hükmü değil, bir eğilim haritasıdır. Zorlayıcı açılar gerilim kadar çekim ve büyüme de getirebilir. İlişkiyi yürüten şey farkındalık, emek ve iletişimdir; harita yalnızca yol gösterir."
+   ],
+   "hazir": [
+    "What is synastry?",
+    "Synastry is a way of reading the dynamics of a relationship by laying two people's birth charts on top of each other and studying the aspects between their planets. It doesn't look at signs one by one; it looks at how the two charts talk to each other.",
+    "Do you need a birth time for synastry?",
+    "Fast-moving points such as the Moon sign and the rising sign depend on the time of birth. Without it, a general reading can still be made from the Sun, Venus and Mars, but the most accurate synastry needs both people's birth time and place.",
+    "If our signs aren't compatible, is the relationship doomed?",
+    "No. Synastry isn't a verdict of fate; it's a map of tendencies. Challenging aspects can bring attraction and growth as well as tension. What makes a relationship work is awareness, effort and communication; the chart simply shows the way."
    ]
   },
   {
@@ -90,6 +109,11 @@
     "Astro Yuvam",
     "Yıldız Günlüğü",
     "Sinastri Nedir?"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Star Journal",
+    "What Is Synastry?"
    ]
   },
   {
@@ -145,229 +169,248 @@
   {
    "id": 21,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 22,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 23,
+   "id": 22,
    "tur": "attr",
    "tr": "Sayfa yolu",
    "ad": "aria-label",
    "hazir": "Breadcrumb"
   },
   {
-   "id": 24,
+   "id": 23,
    "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#ask-iliski\">Aşk &amp; İlişki</a><span class=\"ay\">›</span><span aria-current=\"page\">Sinastri Nedir?</span>"
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#ask-iliski\">Aşk &amp; İlişki</a><span class=\"ay\">›</span><span aria-current=\"page\">Sinastri Nedir?</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Star Journal</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#ask-iliski\">Love &amp; Relationships</a><span class=\"ay\">›</span><span aria-current=\"page\">What Is Synastry?</span>"
   },
   {
-   "id": 25,
+   "id": 24,
    "tur": "html",
    "tr": "Yıldız Günlüğü",
    "hazir": "Star Journal"
   },
   {
-   "id": 26,
+   "id": 25,
    "tur": "html",
-   "tr": "Sinastri Nedir? İki Kişinin Astrolojik Uyumu Nasıl Bakılır?"
+   "tr": "Sinastri Nedir? İki Kişinin Astrolojik Uyumu Nasıl Bakılır?",
+   "hazir": "What Is Synastry? How Astrological Compatibility Works"
   },
   {
-   "id": 27,
+   "id": 26,
    "tur": "html",
    "tr": "13 Ağustos 2026 · 6 dk okuma",
    "hazir": "August 13, 2026 · 6 min read"
   },
   {
+   "id": 27,
+   "tur": "html",
+   "tr": "<span>İlişkiler</span><span>Uyum</span><span>Doğum Haritası</span>",
+   "hazir": "<span>Relationships</span><span>Compatibility</span><span>Birth Chart</span>"
+  },
+  {
    "id": 28,
    "tur": "html",
-   "tr": "<span>İlişkiler</span><span>Uyum</span><span>Doğum Haritası</span>"
+   "tr": "\"Biz uyumlu muyuz?\" sorusunun astrolojideki karşılığı sinastridir. Ama gerçek sinastri, iki güneş burcunu yan yana koymaktan çok daha derindir.",
+   "hazir": "Synastry is astrology's answer to the question \"Are we compatible?\" But real synastry goes much deeper than putting two Sun signs side by side."
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "\"Biz uyumlu muyuz?\" sorusunun astrolojideki karşılığı sinastridir. Ama gerçek sinastri, iki güneş burcunu yan yana koymaktan çok daha derindir."
+   "tr": "İki insan tanıştığında akla ilk gelen sorulardan biri şudur: \"Acaba biz birbirimize uyar mıyız?\" İnternetteki çoğu \"burç uyumu\" tablosu bu soruyu yalnızca iki güneş burcuna indirger — Koç ile Yay uyumlu, Akrep ile Aslan zor gibi. Oysa astrolojinin bu soruya verdiği asıl yöntem çok daha katmanlıdır ve adı sinastridir.",
+   "hazir": "When two people meet, one of the first questions that comes to mind is: \"Are we actually right for each other?\" Most \"zodiac compatibility\" charts online boil this question down to two Sun signs: Aries and Sagittarius are a match, Scorpio and Leo are hard work. Astrology's real method for answering it has far more layers, and it's called synastry."
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "İki insan tanıştığında akla ilk gelen sorulardan biri şudur: \"Acaba biz birbirimize uyar mıyız?\" İnternetteki çoğu \"burç uyumu\" tablosu bu soruyu yalnızca iki güneş burcuna indirger — Koç ile Yay uyumlu, Akrep ile Aslan zor gibi. Oysa astrolojinin bu soruya verdiği asıl yöntem çok daha katmanlıdır ve adı sinastridir."
+   "tr": "Sinastri Nedir?",
+   "hazir": "What Is Synastry?"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Sinastri Nedir?"
+   "tr": "Sinastri, iki kişinin doğum haritasını üst üste yerleştirip gezegenlerinin birbirine yaptığı açıları inceleyerek ilişkinin dokusunu okuma sanatıdır. Kelime, Yunanca \"birlikte yıldızlar\" anlamına gelen köklerden gelir. Burada tek bir burca değil, bir kişinin gezegenlerinin diğerinin gezegenleriyle nasıl \"konuştuğuna\" bakılır. Yani soru \"Sen hangi burçsun?\" değil, \"Senin Ay'ın benim Venüs'ümle nerede buluşuyor?\" olur.",
+   "hazir": "Synastry is the art of reading the texture of a relationship by placing two people's birth charts on top of each other and studying the aspects their planets make to one another. The word comes from Greek roots meaning \"stars together.\" Instead of looking at a single sign, it looks at how one person's planets \"talk\" to the other person's planets. So the question isn't \"What's your sign?\" but \"Where does your Moon meet my Venus?\""
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Sinastri, iki kişinin doğum haritasını üst üste yerleştirip gezegenlerinin birbirine yaptığı açıları inceleyerek ilişkinin dokusunu okuma sanatıdır. Kelime, Yunanca \"birlikte yıldızlar\" anlamına gelen köklerden gelir. Burada tek bir burca değil, bir kişinin gezegenlerinin diğerinin gezegenleriyle nasıl \"konuştuğuna\" bakılır. Yani soru \"Sen hangi burçsun?\" değil, \"Senin Ay'ın benim Venüs'ümle nerede buluşuyor?\" olur."
+   "tr": "Neden Yalnızca Güneş Burçları Yetmez?",
+   "hazir": "Why Sun Signs Alone Aren't Enough"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "Neden Yalnızca Güneş Burçları Yetmez?"
+   "tr": "Güneş burcu, kimliğinin özünü anlatan güçlü bir katmandır; ama bir ilişkiyi anlatmak için tek başına yetersizdir. İki kişi aynı güneş burcuna sahip olsa bile Ay, Venüs, Mars ve yükselen burçları bambaşka olabilir. Bu yüzden \"aynı burçtanız, o hâlde çok uyumluyuz\" ya da \"burçlarımız zıt, yürümez\" gibi cümleler eksik kalır. Sinastri, resmin tamamına bakar.",
+   "hazir": "Your Sun sign is a powerful layer that describes the core of who you are, but on its own it can't describe a relationship. Two people can share the same Sun sign and still have completely different Moon, Venus, Mars and rising signs. That's why lines like \"we're the same sign, so we're very compatible\" or \"our signs are opposites, it'll never work\" fall short. Synastry looks at the whole picture."
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Güneş burcu, kimliğinin özünü anlatan güçlü bir katmandır; ama bir ilişkiyi anlatmak için tek başına yetersizdir. İki kişi aynı güneş burcuna sahip olsa bile Ay, Venüs, Mars ve yükselen burçları bambaşka olabilir. Bu yüzden \"aynı burçtanız, o hâlde çok uyumluyuz\" ya da \"burçlarımız zıt, yürümez\" gibi cümleler eksik kalır. Sinastri, resmin tamamına bakar."
+   "tr": "Sinastride Öne Çıkan Gezegenler",
+   "hazir": "Key Planets in Synastry"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "Sinastride Öne Çıkan Gezegenler"
+   "tr": "Bir ilişki haritasında bazı gezegenler özel bir rol oynar. Her biri bağın farklı bir katmanını temsil eder:",
+   "hazir": "Some planets play a special role in a relationship chart. Each one stands for a different layer of the bond:"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "Bir ilişki haritasında bazı gezegenler özel bir rol oynar. Her biri bağın farklı bir katmanını temsil eder:"
+   "tr": "<strong>Güneş:</strong> Temel kimlik ve iki kişinin özünün birbirini nasıl gördüğü.",
+   "hazir": "<strong>Sun:</strong> Core identity, and how two people see each other's essence."
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "<strong>Güneş:</strong> Temel kimlik ve iki kişinin özünün birbirini nasıl gördüğü."
+   "tr": "<strong>Ay:</strong> Duygusal güvenlik, ihtiyaçlar ve \"evde hissetme\" duygusu. İlişkinin duygusal uyumunun kalbidir.",
+   "hazir": "<strong>Moon:</strong> Emotional security, needs and the feeling of \"being at home.\" It's the heart of a relationship's emotional compatibility."
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "<strong>Ay:</strong> Duygusal güvenlik, ihtiyaçlar ve \"evde hissetme\" duygusu. İlişkinin duygusal uyumunun kalbidir."
+   "tr": "<strong>Venüs:</strong> Sevgi dili, çekim ve neyi değerli bulduğun. Romantik uyumda başrol oynar.",
+   "hazir": "<strong>Venus:</strong> Love language, attraction and what you value. It plays the lead role in romantic compatibility."
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "<strong>Venüs:</strong> Sevgi dili, çekim ve neyi değerli bulduğun. Romantik uyumda başrol oynar."
+   "tr": "<strong>Mars:</strong> Tutku, arzu ve çatışma biçimi. İki kişinin enerjisinin uyup uymadığını gösterir.",
+   "hazir": "<strong>Mars:</strong> Passion, desire and how you handle conflict. It shows whether two people's energies match."
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "<strong>Mars:</strong> Tutku, arzu ve çatışma biçimi. İki kişinin enerjisinin uyup uymadığını gösterir."
+   "tr": "<strong>Merkür:</strong> İletişim tarzı; nasıl konuşup nasıl anlaşıldığınız.",
+   "hazir": "<strong>Mercury:</strong> Communication style; how you talk and how you're understood."
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "<strong>Merkür:</strong> İletişim tarzı; nasıl konuşup nasıl anlaşıldığınız."
+   "tr": "Açılar: Uyumun Asıl Dili",
+   "hazir": "Aspects: The Real Language of Compatibility"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "Açılar: Uyumun Asıl Dili"
+   "tr": "Sinastride \"kim hangi burçtan\" kadar önemli olan şey, gezegenlerin birbirine yaptığı açılardır. İki gezegen arasındaki açı, o iki enerjinin akıcı mı yoksa gergin mi ilişki kurduğunu anlatır. Kavuşum yoğun bir birleşme, üçgen ve altmışlık akıcı bir uyum, kare ve karşıtlık ise gerilim ve çekim getirir. Burada güzel bir gerçek vardır: zorlayıcı açılar her zaman \"kötü\" değildir. Çoğu tutkulu, uzun ömürlü ilişki, biraz sürtünme ve birbirini büyütme içerir. Pürüzsüz bir harita bazen fazla sakin, gelişimsiz kalabilir.",
+   "hazir": "In synastry, the aspects the planets make to each other matter just as much as \"who has which sign.\" The aspect between two planets tells you whether those two energies relate smoothly or with tension. A conjunction is an intense merging, trines and sextiles bring an easy flow, while squares and oppositions bring tension and attraction. And here's a lovely truth: challenging aspects aren't always \"bad.\" Most passionate, long-lasting relationships include a bit of friction and helping each other grow. A perfectly smooth chart can sometimes stay too calm, with little room to grow."
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "Sinastride \"kim hangi burçtan\" kadar önemli olan şey, gezegenlerin birbirine yaptığı açılardır. İki gezegen arasındaki açı, o iki enerjinin akıcı mı yoksa gergin mi ilişki kurduğunu anlatır. Kavuşum yoğun bir birleşme, üçgen ve altmışlık akıcı bir uyum, kare ve karşıtlık ise gerilim ve çekim getirir. Burada güzel bir gerçek vardır: zorlayıcı açılar her zaman \"kötü\" değildir. Çoğu tutkulu, uzun ömürlü ilişki, biraz sürtünme ve birbirini büyütme içerir. Pürüzsüz bir harita bazen fazla sakin, gelişimsiz kalabilir."
+   "tr": "Sinastri Doğum Saati İster mi?",
+   "hazir": "Does Synastry Need a Birth Time?"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "Sinastri Doğum Saati İster mi?"
+   "tr": "En isabetli sinastri için her iki kişinin de doğum tarihi, saati ve yeri gerekir. Çünkü Ay burcu ve yükselen gibi hızlı değişen ama ilişkide çok kritik olan noktalar doğrudan doğum saatine bağlıdır. Saat bilinmiyorsa Güneş, Venüs ve Mars üzerinden genel bir yorum yine yapılabilir; ancak duygusal uyumun kalbi olan Ay bağlantıları için saat büyük fark yaratır. İki kişinin de saatini biliyorsan, ilişki haritanız çok daha net konuşur.",
+   "hazir": "The most accurate synastry needs both people's date, time and place of birth. That's because points like the Moon sign and the rising sign, which change quickly but matter enormously in a relationship, depend directly on the time of birth. If the time is unknown, a general reading can still be made from the Sun, Venus and Mars, but for Moon contacts, the heart of emotional compatibility, the time makes a big difference. If you know both birth times, your relationship chart speaks far more clearly."
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "En isabetli sinastri için her iki kişinin de doğum tarihi, saati ve yeri gerekir. Çünkü Ay burcu ve yükselen gibi hızlı değişen ama ilişkide çok kritik olan noktalar doğrudan doğum saatine bağlıdır. Saat bilinmiyorsa Güneş, Venüs ve Mars üzerinden genel bir yorum yine yapılabilir; ancak duygusal uyumun kalbi olan Ay bağlantıları için saat büyük fark yaratır. İki kişinin de saatini biliyorsan, ilişki haritanız çok daha net konuşur."
+   "tr": "Sinastri Bir Kader Hükmü müdür?",
+   "hazir": "Is Synastry a Verdict of Fate?"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "Sinastri Bir Kader Hükmü müdür?"
+   "tr": "Hayır. Sinastri, ilişkinin \"olacak\" ya da \"bitecek\" olduğunu söyleyen bir kehanet değildir. O, iki insanın enerjisinin nerede kolayca aktığını, nerede sabır ve çaba gerektiğini gösteren bir eğilim haritasıdır. En zorlu görünen haritalar bile farkındalık ve emekle güzelleşebilir; en uyumlu haritalar bile ihmalle solabilir. Yıldızlar eğilimi fısıldar; ilişkiyi kuran ellerse sizinkidir.",
+   "hazir": "No. Synastry isn't a prophecy that says a relationship \"will happen\" or \"will end.\" It's a map of tendencies that shows where two people's energies flow easily and where they need patience and effort. Even the most challenging-looking charts can blossom with awareness and effort; even the most harmonious ones can fade through neglect. The stars whisper the tendencies; the hands that build the relationship are yours."
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Hayır. Sinastri, ilişkinin \"olacak\" ya da \"bitecek\" olduğunu söyleyen bir kehanet değildir. O, iki insanın enerjisinin nerede kolayca aktığını, nerede sabır ve çaba gerektiğini gösteren bir eğilim haritasıdır. En zorlu görünen haritalar bile farkındalık ve emekle güzelleşebilir; en uyumlu haritalar bile ihmalle solabilir. Yıldızlar eğilimi fısıldar; ilişkiyi kuran ellerse sizinkidir."
+   "tr": "Uyum, iki burcun yan yana gelmesinden değil, iki bütün haritanın birbiriyle nasıl dans ettiğinden doğar. İlişkinizin bu derin dokusunu merak ediyorsanız, iki haritayı birlikte okuyan kişiye özel bir sinastri raporu size çok daha fazlasını anlatır.",
+   "hazir": "Compatibility doesn't come from two signs sitting side by side; it comes from how two whole charts dance with each other. If you're curious about this deeper texture of your relationship, a personal synastry report that reads both charts together will tell you far more."
   },
   {
    "id": 48,
-   "tur": "html",
-   "tr": "Uyum, iki burcun yan yana gelmesinden değil, iki bütün haritanın birbiriyle nasıl dans ettiğinden doğar. İlişkinizin bu derin dokusunu merak ediyorsanız, iki haritayı birlikte okuyan kişiye özel bir sinastri raporu size çok daha fazlasını anlatır."
-  },
-  {
-   "id": 49,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 50,
+   "id": 49,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 51,
+   "id": 50,
    "tur": "html",
-   "tr": "İki haritanın uyumunu birlikte oku"
+   "tr": "İki haritanın uyumunu birlikte oku",
+   "hazir": "Read two charts together"
   },
   {
-   "id": 52,
+   "id": 51,
    "tur": "html",
    "tr": "<b>Sinastri (İlişki Uyumu)</b><span>İki haritanın karşılaştırması: duygusal, fiziksel, zihinsel uyum ve 12 aylık tarihli ilişki öngörüleri.</span><em>18+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Synastry (Relationship Compatibility)</b><span>A comparison of two charts: emotional, physical and mental compatibility, plus dated relationship forecasts for 12 months.</span><em>18+ page PDF · {{PRICE:sinastri}}</em>"
   },
   {
-   "id": 53,
+   "id": 52,
    "tur": "html",
    "tr": "<b>İlişki Haritası — Kompozit ve Davison</b><span>İlişkinin kendi haritası: özü, en güçlü yanı, en büyük sınavı ve önümüzdeki 15 ay.</span><em>14+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Relationship Chart — Composite &amp; Davison</b><span>The relationship’s own chart: its essence, its greatest strength, its biggest test and the next 15 months.</span><em>14+ page PDF · {{PRICE:iliski_haritasi}}</em>"
   },
   {
-   "id": 54,
+   "id": 53,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 55,
+   "id": 54,
    "tur": "html",
    "tr": "İlgili İçerikler",
    "hazir": "Related Reading"
   },
   {
-   "id": 56,
+   "id": 55,
    "tur": "html",
-   "tr": "<a href=\"/astroloji-nedir.html\">Astroloji nedir?</a><a href=\"/venus-mars-burcu.html\">Venüs ve Mars burcu</a><a href=\"/uyum-testi.html\">Ücretsiz Uyum Testi'ni dene</a><a href=\"/yukselen-burc-nedir.html\">Yükselen burç nedir?</a><a href=\"/#cards\">Sinastri raporunu al</a><!--AYBAG:ilgili--><a href=\"/sinastri-uyum-analizi.html\">Sinastri (İlişki Uyumu)</a><a href=\"/iliski-haritasi-analizi.html\">İlişki Haritası — Kompozit ve Davison</a><!--/AYBAG:ilgili-->"
+   "tr": "<a href=\"/astroloji-nedir.html\">Astroloji nedir?</a><a href=\"/venus-mars-burcu.html\">Venüs ve Mars burcu</a><a href=\"/uyum-testi.html\">Ücretsiz Uyum Testi'ni dene</a><a href=\"/yukselen-burc-nedir.html\">Yükselen burç nedir?</a><a href=\"/#cards\">Sinastri raporunu al</a><!--AYBAG:ilgili--><a href=\"/sinastri-uyum-analizi.html\">Sinastri (İlişki Uyumu)</a><a href=\"/iliski-haritasi-analizi.html\">İlişki Haritası — Kompozit ve Davison</a><!--/AYBAG:ilgili-->",
+   "hazir": "<a href=\"/astroloji-nedir.html\">What is astrology?</a><a href=\"/venus-mars-burcu.html\">Venus and Mars signs</a><a href=\"/uyum-testi.html\">Try the free Compatibility Test</a><a href=\"/yukselen-burc-nedir.html\">What is a rising sign?</a><a href=\"/#cards\">Get your Synastry Report</a><!--AYBAG:ilgili--><a href=\"/sinastri-uyum-analizi.html\">Synastry (Relationship Compatibility)</a><a href=\"/iliski-haritasi-analizi.html\">Relationship Chart — Composite &amp; Davison</a><!--/AYBAG:ilgili-->"
   },
   {
-   "id": 57,
+   "id": 56,
    "tur": "html",
    "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz. Kararlar her zaman senindir.",
    "hazir": "Astro Yuvam content is meant for self-awareness and guidance; it is not a definitive prediction. The decisions are always yours."
   },
   {
-   "id": 58,
+   "id": 57,
    "tur": "html",
    "tr": "← Tüm yazılar: Yıldız Günlüğü",
    "hazir": "← All articles: Star Journal"
   },
   {
-   "id": 59,
+   "id": 58,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 60,
+   "id": 59,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 61,
+   "id": 60,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 62,
+   "id": 61,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

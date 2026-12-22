@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Açılar (Aspektler) Nedir? Etkileşimli Açı Gezgini | Astro Yuvam"
+   "tr": "Açılar (Aspektler) Nedir? Etkileşimli Açı Gezgini | Astro Yuvam",
+   "hazir": "Astrology Aspects Explained: Interactive Aspect Explorer | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Astrolojide açı (aspekt) nedir? Kavuşum, altmışlık, kare, üçgen ve karşıt açıları çember üzerinde canlı gösteren etkileşimli gezgin; yumuşak-sert açılar ve orb kavramı.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "What are aspects in astrology? An interactive explorer that draws the conjunction, sextile, square, trine and opposition, plus soft vs. hard aspects and orbs."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Açılar (Aspektler) Nedir? Etkileşimli Açı Gezgini",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Astrology Aspects Explained: Interactive Aspect Explorer"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Kavuşum, altmışlık, kare, üçgen ve karşıt açıları çember üzerinde canlı gösteren etkileşimli gezgin; yumuşak-sert açılar ve orb kavramı.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "An interactive explorer that draws the conjunction, sextile, square, trine and opposition live on a circle, plus soft vs. hard aspects and what an orb is."
   },
   {
    "id": 9,
@@ -60,6 +65,12 @@
    "tr": [
     "Açılar (Aspektler) Nedir? Etkileşimli Açı Gezgini",
     "Kavuşum, altmışlık, kare, üçgen ve karşıt açıları çember üzerinde canlı gösteren etkileşimli gezgin; yumuşak-sert açılar ve orb kavramı.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Astrology Aspects Explained: Interactive Aspect Explorer",
+    "An interactive explorer that draws the conjunction, sextile, square, trine and opposition live on a circle, plus soft vs. hard aspects and what an orb is.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -76,6 +87,16 @@
     "Orb, bir açının tam olmasa da etkili sayıldığı tolerans aralığıdır. Açı ne kadar tama yakınsa (orb ne kadar darsa) etkisi o kadar güçlü kabul edilir.",
     "Kaç tane majör açı vardır?",
     "Beş majör (temel) açı vardır: kavuşum (0°), altmışlık (60°), kare (90°), üçgen (120°) ve karşıt (180°). Bunların yanında yarım-kare, quincunx gibi minör açılar da bulunur."
+   ],
+   "hazir": [
+    "What is an aspect in astrology?",
+    "An aspect is the angular distance between two planets in a birth chart. It shows whether their energies combine in harmony or with tension; the main aspects are the conjunction, sextile, square, trine and opposition.",
+    "Are hard aspects bad?",
+    "No. Hard aspects such as the square and the opposition create tension, but that tension is often a source of development, motivation and growth. They add drive to a chart.",
+    "What does orb mean in astrology?",
+    "An orb is the margin within which an aspect still counts even when it isn’t exact. The closer an aspect is to exact (the tighter the orb), the stronger its effect is considered to be.",
+    "How many major aspects are there?",
+    "There are five major aspects: the conjunction (0°), sextile (60°), square (90°), trine (120°) and opposition (180°). There are also minor aspects such as the semi-square and the quincunx."
    ]
   },
   {
@@ -92,6 +113,11 @@
     "Astro Yuvam",
     "Yıldız Günlüğü",
     "Açılar (Aspektler) Nedir?"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Star Journal",
+    "What Are Aspects in Astrology?"
    ]
   },
   {
@@ -147,469 +173,545 @@
   {
    "id": 21,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 22,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 23,
+   "id": 22,
    "tur": "attr",
    "tr": "Sayfa yolu",
-   "ad": "aria-label"
+   "ad": "aria-label",
+   "hazir": "Breadcrumb"
+  },
+  {
+   "id": 23,
+   "tur": "html",
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#burclar\">Burçlar &amp; Doğum Haritası</a><span class=\"ay\">›</span><span aria-current=\"page\">Açılar (Aspektler) Nedir?</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Star Journal</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#burclar\">Signs &amp; Birth Chart</a><span class=\"ay\">›</span><span aria-current=\"page\">What Are Aspects in Astrology?</span>"
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#burclar\">Burçlar &amp; Doğum Haritası</a><span class=\"ay\">›</span><span aria-current=\"page\">Açılar (Aspektler) Nedir?</span>"
+   "tr": "Yıldız Günlüğü · Etkileşimli Rehber",
+   "hazir": "Star Journal · Interactive Guide"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "Yıldız Günlüğü · Etkileşimli Rehber"
+   "tr": "Açılar (Aspektler) Nedir?",
+   "hazir": "What Are Aspects in Astrology?"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "Açılar (Aspektler) Nedir?"
+   "tr": "Güncelleme: 24 Eylül 2026 · 9 dk okuma",
+   "hazir": "Updated: September 24, 2026 · 9 min read"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "Güncelleme: 24 Eylül 2026 · 9 dk okuma"
+   "tr": "<span>Temeller</span><span>Doğum Haritası</span><span>Açılar</span><span>Etkileşimli</span>",
+   "hazir": "<span>Basics</span><span>Birth Chart</span><span>Aspects</span><span>Interactive</span>"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "<span>Temeller</span><span>Doğum Haritası</span><span>Açılar</span><span>Etkileşimli</span>"
+   "tr": "Bir haritadaki gezegenler yalnız durmaz; birbirleriyle konuşur. Bu konuşmanın dili açılardır. Aşağıdaki gezginle her açının çemberde nasıl göründüğünü canlı görebilirsin.",
+   "hazir": "The planets in a chart don’t stand alone; they talk to each other. Aspects are the language of that conversation. With the explorer below, you can watch how each aspect looks on the circle."
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Bir haritadaki gezegenler yalnız durmaz; birbirleriyle konuşur. Bu konuşmanın dili açılardır. Aşağıdaki gezginle her açının çemberde nasıl göründüğünü canlı görebilirsin."
+   "tr": "Doğum haritasında gezegenlerin nerede olduğu kadar, birbirleriyle nasıl ilişki kurdukları da önemlidir. Bu ilişkiyi tanımlayan açısal mesafelere \"açı\" ya da \"aspekt\" denir. Açılar, bir haritayı ayrı ayrı duran noktalar topluluğundan, birbiriyle konuşan canlı bir bütüne dönüştürür. Bu rehberde başlıca açıları — aşağıdaki <strong>etkileşimli açı gezginiyle</strong> —, yumuşak/sert ayrımını ve \"orb\" kavramını sade bir dille açıklıyoruz.",
+   "hazir": "In a birth chart, how the planets relate to each other matters as much as where they are. The angular distances that describe these relationships are called \"aspects.\" Aspects turn a chart from a set of separate points into a living whole where everything is in conversation. In this guide we explain the main aspects (with the <strong>interactive aspect explorer</strong> below), the difference between soft and hard aspects, and the idea of the \"orb\" in plain language."
   },
   {
    "id": 30,
-   "tur": "html",
-   "tr": "Doğum haritasında gezegenlerin nerede olduğu kadar, birbirleriyle nasıl ilişki kurdukları da önemlidir. Bu ilişkiyi tanımlayan açısal mesafelere \"açı\" ya da \"aspekt\" denir. Açılar, bir haritayı ayrı ayrı duran noktalar topluluğundan, birbiriyle konuşan canlı bir bütüne dönüştürür. Bu rehberde başlıca açıları — aşağıdaki <strong>etkileşimli açı gezginiyle</strong> —, yumuşak/sert ayrımını ve \"orb\" kavramını sade bir dille açıklıyoruz."
-  },
-  {
-   "id": 31,
    "tur": "html",
    "tr": "İçindekiler",
    "hazir": "Contents"
   },
   {
+   "id": 31,
+   "tur": "html",
+   "tr": "<a href=\"#nedir\">Açı (aspekt) nedir?</a>",
+   "hazir": "<a href=\"#nedir\">What is an aspect?</a>"
+  },
+  {
    "id": 32,
    "tur": "html",
-   "tr": "<a href=\"#nedir\">Açı (aspekt) nedir?</a>"
+   "tr": "<a href=\"#gezgin\">Açı gezgini (etkileşimli)</a>",
+   "hazir": "<a href=\"#gezgin\">Aspect explorer (interactive)</a>"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "<a href=\"#gezgin\">Açı gezgini (etkileşimli)</a>"
+   "tr": "<a href=\"#baslica\">Başlıca açılar</a>",
+   "hazir": "<a href=\"#baslica\">The major aspects</a>"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "<a href=\"#baslica\">Başlıca açılar</a>"
+   "tr": "<a href=\"#yumusak-sert\">Yumuşak ve sert açılar</a>",
+   "hazir": "<a href=\"#yumusak-sert\">Soft and hard aspects</a>"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "<a href=\"#yumusak-sert\">Yumuşak ve sert açılar</a>"
+   "tr": "<a href=\"#orb\">Orb nedir?</a>",
+   "hazir": "<a href=\"#orb\">What is an orb?</a>"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "<a href=\"#orb\">Orb nedir?</a>"
+   "tr": "<a href=\"#harita\">Haritanda açılar</a>",
+   "hazir": "<a href=\"#harita\">Aspects in your chart</a>"
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "<a href=\"#harita\">Haritanda açılar</a>"
+   "tr": "<a href=\"#sss\">Sık sorulanlar</a>",
+   "hazir": "<a href=\"#sss\">FAQ</a>"
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "<a href=\"#sss\">Sık sorulanlar</a>"
+   "tr": "Açı (Aspekt) Nedir?",
+   "hazir": "What Is an Aspect in Astrology?"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "Açı (Aspekt) Nedir?"
+   "tr": "Kısa cevap",
+   "hazir": "Short answer"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "Kısa cevap"
+   "tr": "Açı, doğum haritasındaki iki gezegen arasındaki açısal mesafedir ve bu mesafe, enerjilerinin nasıl birleştiğini anlatır. Kimi açılar uyumlu ve akıcı, kimileri gergin ve harekete geçirici bir ilişki kurar.",
+   "hazir": "An aspect is the angular distance between two planets in a birth chart, and that distance describes how their energies combine. Some aspects create an easy, flowing relationship; others create one that is tense and spurs you into action."
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Açı, doğum haritasındaki iki gezegen arasındaki açısal mesafedir ve bu mesafe, enerjilerinin nasıl birleştiğini anlatır. Kimi açılar uyumlu ve akıcı, kimileri gergin ve harekete geçirici bir ilişki kurar."
+   "tr": "Bir haritayı yorumlarken astrologlar yalnızca gezegenlerin burcuna ve evine değil, aralarındaki açılara da bakar. Çünkü iki gezegen arasındaki derece farkı, o iki enerjinin \"birbiriyle nasıl geçindiğini\" söyler: el ele mi veriyorlar, yoksa birbirini mi zorluyorlar? İşte bunu en iyi görsel olarak anlamak mümkün.",
+   "hazir": "When reading a chart, astrologers look not only at each planet’s sign and house but also at the aspects between them. The difference in degrees between two planets tells you how those two energies \"get along\": are they working hand in hand, or pushing against each other? The easiest way to understand this is to see it."
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "Bir haritayı yorumlarken astrologlar yalnızca gezegenlerin burcuna ve evine değil, aralarındaki açılara da bakar. Çünkü iki gezegen arasındaki derece farkı, o iki enerjinin \"birbiriyle nasıl geçindiğini\" söyler: el ele mi veriyorlar, yoksa birbirini mi zorluyorlar? İşte bunu en iyi görsel olarak anlamak mümkün."
+   "tr": "Açı Gezgini",
+   "hazir": "Aspect Explorer"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "Açı Gezgini"
+   "tr": "Dene",
+   "hazir": "Try it"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "Dene"
+   "tr": "Aşağıdaki butonlara bas: iki gezegen (☉ ve ☽) arasındaki açı değişsin, çizgi doğasına göre renklensin (yeşil = yumuşak, kırmızı = sert, altın = kavuşum) ve o açının anlamı yanda belirsin.",
+   "hazir": "Press the buttons below: the angle between two planets (☉ and ☽) changes, the line takes on a color that matches its nature (green = soft, red = hard, gold = conjunction), and the meaning of that aspect appears alongside."
   },
   {
    "id": 45,
-   "tur": "html",
-   "tr": "Aşağıdaki butonlara bas: iki gezegen (☉ ve ☽) arasındaki açı değişsin, çizgi doğasına göre renklensin (yeşil = yumuşak, kırmızı = sert, altın = kavuşum) ve o açının anlamı yanda belirsin."
+   "tur": "attr",
+   "tr": "İki gezegen arasındaki açıyı gösteren etkileşimli çember",
+   "ad": "aria-label",
+   "hazir": "Interactive circle showing the aspect between two planets"
   },
   {
    "id": 46,
-   "tur": "attr",
-   "tr": "İki gezegen arasındaki açıyı gösteren etkileşimli çember",
-   "ad": "aria-label"
+   "tur": "html",
+   "tr": "Kare",
+   "hazir": "Square"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Kare"
+   "tr": "Kare",
+   "hazir": "Square"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Kare"
+   "tr": "<span class=\"rozet sert\" id=\"ax-rozet\">Sert açı</span> &nbsp;·&nbsp; <span style=\"color:var(--muted)\" id=\"ax-derece\">90°</span>",
+   "hazir": "<span class=\"rozet sert\" id=\"ax-rozet\">Hard aspect</span> &nbsp;·&nbsp; <span style=\"color:var(--muted)\" id=\"ax-derece\">90°</span>"
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "<span class=\"rozet sert\" id=\"ax-rozet\">Sert açı</span> &nbsp;·&nbsp; <span style=\"color:var(--muted)\" id=\"ax-derece\">90°</span>"
+   "tr": "Gerilim ve zorlanma; harekete geçiren, geliştiren bir sürtünme. Sert açılar \"kötü\" değildir — çoğu zaman en büyük gücün kaynağıdır.",
+   "hazir": "Tension and strain; a friction that gets you moving and helps you grow. Hard aspects aren’t \"bad\"; they are often the source of your greatest strength."
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Gerilim ve zorlanma; harekete geçiren, geliştiren bir sürtünme. Sert açılar \"kötü\" değildir — çoğu zaman en büyük gücün kaynağıdır."
+   "tr": "Açı gezgini: iki gezegen arasındaki derece farkı değiştikçe ilişkinin doğası da değişir. Yeşil çizgi yumuşak (akıcı), kırmızı sert (gerilimli), altın ise kavuşumu (birleşme) gösterir.",
+   "hazir": "Aspect explorer: as the distance in degrees between two planets changes, so does the nature of their relationship. A green line shows a soft (flowing) aspect, red a hard (tense) one, and gold a conjunction (merging)."
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "Açı gezgini: iki gezegen arasındaki derece farkı değiştikçe ilişkinin doğası da değişir. Yeşil çizgi yumuşak (akıcı), kırmızı sert (gerilimli), altın ise kavuşumu (birleşme) gösterir."
+   "tr": "Başlıca Açılar",
+   "hazir": "The Major Aspects"
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "Başlıca Açılar"
+   "tr": "Açı",
+   "hazir": "Aspect"
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "Açı"
+   "tr": "Derece",
+   "hazir": "Degree"
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "Derece"
+   "tr": "Doğa",
+   "hazir": "Nature"
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "Doğa"
+   "tr": "Genel anlamı",
+   "hazir": "General meaning"
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "Genel anlamı"
+   "tr": "Kavuşum ☌",
+   "hazir": "Conjunction ☌"
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "Kavuşum ☌"
+   "tr": "Birleştirici",
+   "hazir": "Unifying"
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "Birleştirici"
+   "tr": "Enerjilerin birleşmesi, yoğunlaşma",
+   "hazir": "Energies merge and intensify"
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "Enerjilerin birleşmesi, yoğunlaşma"
+   "tr": "Altmışlık ⚹",
+   "hazir": "Sextile ⚹"
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "Altmışlık ⚹"
+   "tr": "Yumuşak",
+   "hazir": "Soft"
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "Yumuşak"
+   "tr": "Fırsat, uyum, kolay akış",
+   "hazir": "Opportunity, harmony, easy flow"
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "Fırsat, uyum, kolay akış"
+   "tr": "Kare □",
+   "hazir": "Square □"
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "Kare □"
+   "tr": "Sert",
+   "hazir": "Hard"
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "Sert"
+   "tr": "Gerilim, zorlanma, harekete geçme",
+   "hazir": "Tension, strain, a push to act"
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "Gerilim, zorlanma, harekete geçme"
+   "tr": "Üçgen △",
+   "hazir": "Trine △"
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "Üçgen △"
+   "tr": "Yumuşak",
+   "hazir": "Soft"
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "Yumuşak"
+   "tr": "Doğal uyum, yetenek, akıcılık",
+   "hazir": "Natural harmony, talent, ease"
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "Doğal uyum, yetenek, akıcılık"
+   "tr": "Karşıt ☍",
+   "hazir": "Opposition ☍"
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "Karşıt ☍"
+   "tr": "Sert",
+   "hazir": "Hard"
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Sert"
+   "tr": "Kutuplaşma, denge arayışı, farkındalık",
+   "hazir": "Polarity, a search for balance, awareness"
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "Kutuplaşma, denge arayışı, farkındalık"
+   "tr": "Bu beşine <strong>majör (temel) açılar</strong> denir. Bir de yarım-kare (45°), quincunx (150°) gibi daha ince etkili <strong>minör açılar</strong> vardır; ama bir haritanın omurgasını çoğunlukla majör açılar kurar.",
+   "hazir": "These five are called the <strong>major aspects</strong>. There are also subtler <strong>minor aspects</strong> such as the semi-square (45°) and the quincunx (150°), but the major aspects usually form the backbone of a chart."
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "Bu beşine <strong>majör (temel) açılar</strong> denir. Bir de yarım-kare (45°), quincunx (150°) gibi daha ince etkili <strong>minör açılar</strong> vardır; ama bir haritanın omurgasını çoğunlukla majör açılar kurar."
+   "tr": "Yumuşak ve Sert Açılar",
+   "hazir": "Soft and Hard Aspects"
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "Yumuşak ve Sert Açılar"
+   "tr": "Kısa cevap",
+   "hazir": "Short answer"
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "Kısa cevap"
+   "tr": "Üçgen ve altmışlık gibi \"yumuşak\" açılar akıcılık ve yetenek getirir; kare ve karşıt gibi \"sert\" açılar gerilim yaratır — ama bu gerilim çoğu zaman gelişimin ve motivasyonun kaynağıdır. Sert açı \"kötü\" değildir.",
+   "hazir": "\"Soft\" aspects such as the trine and sextile bring ease and talent; \"hard\" aspects such as the square and opposition create tension, and that tension is often a source of growth and motivation. A hard aspect isn’t \"bad.\""
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "Üçgen ve altmışlık gibi \"yumuşak\" açılar akıcılık ve yetenek getirir; kare ve karşıt gibi \"sert\" açılar gerilim yaratır — ama bu gerilim çoğu zaman gelişimin ve motivasyonun kaynağıdır. Sert açı \"kötü\" değildir."
+   "tr": "Yumuşak açılar, enerjilerin zahmetsizce aktığı yerlerdir; doğal yeteneklerin çoğu zaman buralarda saklıdır. Sert açılar ise sürtünme yaratır — ve tıpkı kaslarını ancak dirençle güçlendirmen gibi, karakterin de çoğu zaman bu gerilimli açılarda büyür. Sağlıklı bir harita hem akıştan hem de gerilimden beslenir; yalnızca yumuşak açılardan oluşan bir harita rahat ama itkisiz, yalnızca sert açılardan oluşan bir harita ise güçlü ama yorucu olabilir.",
+   "hazir": "Soft aspects are where energy flows without effort, and that’s often where your natural talents are hiding. Hard aspects create friction, and just as muscles only get stronger against resistance, character often grows in these tense aspects. A healthy chart draws on both flow and tension. A chart made only of soft aspects can be comfortable but lack drive, while one made only of hard aspects can be powerful but exhausting."
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "Yumuşak açılar, enerjilerin zahmetsizce aktığı yerlerdir; doğal yeteneklerin çoğu zaman buralarda saklıdır. Sert açılar ise sürtünme yaratır — ve tıpkı kaslarını ancak dirençle güçlendirmen gibi, karakterin de çoğu zaman bu gerilimli açılarda büyür. Sağlıklı bir harita hem akıştan hem de gerilimden beslenir; yalnızca yumuşak açılardan oluşan bir harita rahat ama itkisiz, yalnızca sert açılardan oluşan bir harita ise güçlü ama yorucu olabilir."
+   "tr": "Orb Nedir?",
+   "hazir": "What Is an Orb?"
   },
   {
    "id": 77,
    "tur": "html",
-   "tr": "Orb Nedir?"
+   "tr": "Kısa cevap",
+   "hazir": "Short answer"
   },
   {
    "id": 78,
    "tur": "html",
-   "tr": "Kısa cevap"
+   "tr": "Orb, bir açının tam olmasa da etkili sayıldığı tolerans aralığıdır. Örneğin 118° ile 122° arası bir açı, orb içinde kabul edilerek üçgen gibi okunabilir. Orb ne kadar dar (açı ne kadar tam) ise etki o kadar güçlüdür.",
+   "hazir": "An orb is the margin within which an aspect still counts even when it isn’t exact. For example, an angle anywhere between 118° and 122° falls within orb and can be read as a trine. The tighter the orb (the more exact the aspect), the stronger the effect."
   },
   {
    "id": 79,
    "tur": "html",
-   "tr": "Orb, bir açının tam olmasa da etkili sayıldığı tolerans aralığıdır. Örneğin 118° ile 122° arası bir açı, orb içinde kabul edilerek üçgen gibi okunabilir. Orb ne kadar dar (açı ne kadar tam) ise etki o kadar güçlüdür."
+   "tr": "Bir açının tam olarak 90° ya da 120° olması nadirdir; genellikle bu değere yakın olması yeterlidir. Astrologlar gezegene ve açıya göre birkaç derecelik bir tolerans (orb) tanır. Açı tama ne kadar yakınsa etkisinin o kadar belirgin, orb genişledikçe etkinin o kadar hafiflediği kabul edilir.",
+   "hazir": "An aspect is rarely exactly 90° or 120°; being close to that value is usually enough. Astrologers allow a few degrees of leeway (the orb), depending on the planet and the aspect. The closer an aspect is to exact, the more noticeable its effect is considered to be, and the wider the orb, the softer the effect."
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "Bir açının tam olarak 90° ya da 120° olması nadirdir; genellikle bu değere yakın olması yeterlidir. Astrologlar gezegene ve açıya göre birkaç derecelik bir tolerans (orb) tanır. Açı tama ne kadar yakınsa etkisinin o kadar belirgin, orb genişledikçe etkinin o kadar hafiflediği kabul edilir."
+   "tr": "Doğum Haritanda Açılar",
+   "hazir": "Aspects in Your Birth Chart"
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "Doğum Haritanda Açılar"
+   "tr": "Haritandaki açılar, gezegenlerinin birbiriyle nasıl bir uyum ya da gerilim içinde olduğunu gösterir; karakterinin dinamiklerini burada okuruz. Açıları anlamak, bir haritayı statik bir listeden canlı bir hikâyeye çevirir. Açıların çarkın üzerinde nasıl çizgiler oluşturduğunu <a href=\"/dogum-haritasi-carki.html\">Doğum haritası çarkı</a> yazısında; haritanın bütününü <a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir?</a> yazısında; astrolojinin tümünü <a href=\"/astroloji-nedir.html\">Astroloji nedir?</a> pilarında bulabilirsin.",
+   "hazir": "The aspects in your chart show how your planets work together, in harmony or in tension; this is where we read the dynamics of your character. Understanding aspects turns a chart from a static list into a living story. You can see how aspects form lines across the wheel in our <a href=\"/dogum-haritasi-carki.html\">birth chart wheel</a> guide, the chart as a whole in <a href=\"/dogum-haritasi-nedir.html\">What Is a Birth Chart?</a>, and astrology as a whole in our <a href=\"/astroloji-nedir.html\">What Is Astrology?</a> guide."
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "Haritandaki açılar, gezegenlerinin birbiriyle nasıl bir uyum ya da gerilim içinde olduğunu gösterir; karakterinin dinamiklerini burada okuruz. Açıları anlamak, bir haritayı statik bir listeden canlı bir hikâyeye çevirir. Açıların çarkın üzerinde nasıl çizgiler oluşturduğunu <a href=\"/dogum-haritasi-carki.html\">Doğum haritası çarkı</a> yazısında; haritanın bütününü <a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir?</a> yazısında; astrolojinin tümünü <a href=\"/astroloji-nedir.html\">Astroloji nedir?</a> pilarında bulabilirsin."
+   "tr": "Açılar, gezegenlerinin birbiriyle nasıl konuştuğunu anlatan gizli dildir; bir haritayı statik bir fotoğraftan canlı bir orkestraya çevirir. Kendi haritandaki açıları görmek istersen, doğum saatini de içeren bir harita onları senin için ortaya koyar.",
+   "hazir": "Aspects are the hidden language of how your planets talk to each other; they turn a chart from a still photograph into a living orchestra. If you want to see the aspects in your own chart, a chart that includes your birth time will lay them out for you."
   },
   {
    "id": 83,
    "tur": "html",
-   "tr": "Açılar, gezegenlerinin birbiriyle nasıl konuştuğunu anlatan gizli dildir; bir haritayı statik bir fotoğraftan canlı bir orkestraya çevirir. Kendi haritandaki açıları görmek istersen, doğum saatini de içeren bir harita onları senin için ortaya koyar."
+   "tr": "Kendi haritandaki açıları gör",
+   "hazir": "See the aspects in your own chart"
   },
   {
    "id": 84,
    "tur": "html",
-   "tr": "Kendi haritandaki açıları gör"
+   "tr": "Ücretsiz doğum haritanı çıkar →",
+   "hazir": "Get your free birth chart →"
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "Ücretsiz doğum haritanı çıkar →"
+   "tr": "Sık Sorulan Sorular",
+   "hazir": "Frequently Asked Questions"
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "Sık Sorulan Sorular"
+   "tr": "Sert açı kötü mü?",
+   "hazir": "Are hard aspects bad?"
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "Sert açı kötü mü?"
+   "tr": "Hayır. Kare ve karşıt gibi sert açılar gerilim yaratır ama bu gerilim çoğu zaman gelişimin, motivasyonun ve büyümenin kaynağıdır. Bir haritaya dinamizm ve itki katarlar.",
+   "hazir": "No. Hard aspects such as the square and the opposition create tension, but that tension is often a source of development, motivation and growth. They add energy and drive to a chart."
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "Hayır. Kare ve karşıt gibi sert açılar gerilim yaratır ama bu gerilim çoğu zaman gelişimin, motivasyonun ve büyümenin kaynağıdır. Bir haritaya dinamizm ve itki katarlar."
+   "tr": "Kaç tane majör açı vardır?",
+   "hazir": "How many major aspects are there?"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "Kaç tane majör açı vardır?"
+   "tr": "Beş majör (temel) açı vardır: kavuşum (0°), altmışlık (60°), kare (90°), üçgen (120°) ve karşıt (180°). Bunların yanında yarım-kare, quincunx gibi minör açılar da bulunur.",
+   "hazir": "There are five major aspects: the conjunction (0°), sextile (60°), square (90°), trine (120°) and opposition (180°). There are also minor aspects such as the semi-square and the quincunx."
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "Beş majör (temel) açı vardır: kavuşum (0°), altmışlık (60°), kare (90°), üçgen (120°) ve karşıt (180°). Bunların yanında yarım-kare, quincunx gibi minör açılar da bulunur."
+   "tr": "Orb ne demek?",
+   "hazir": "What does orb mean in astrology?"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "Orb ne demek?"
+   "tr": "Orb, bir açının tam olmasa da etkili sayıldığı tolerans aralığıdır. Açı ne kadar tama yakınsa (orb ne kadar darsa) etkisi o kadar güçlü kabul edilir.",
+   "hazir": "An orb is the margin within which an aspect still counts even when it isn’t exact. The closer an aspect is to exact (the tighter the orb), the stronger its effect is considered to be."
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Orb, bir açının tam olmasa da etkili sayıldığı tolerans aralığıdır. Açı ne kadar tama yakınsa (orb ne kadar darsa) etkisi o kadar güçlü kabul edilir."
+   "tr": "Kavuşum yumuşak mı sert mi?",
+   "hazir": "Is a conjunction soft or hard?"
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "Kavuşum yumuşak mı sert mi?"
+   "tr": "Kavuşum ne yumuşak ne serttir; birleştiricidir. İki gezegenin enerjisini tek noktada toplar. Sonucun uyumlu mu gergin mi olacağı, birleşen gezegenlerin doğasına bağlıdır.",
+   "hazir": "A conjunction is neither soft nor hard; it’s unifying. It gathers the energy of two planets into a single point. Whether the result is harmonious or tense depends on the nature of the planets involved."
   },
   {
    "id": 94,
-   "tur": "html",
-   "tr": "Kavuşum ne yumuşak ne serttir; birleştiricidir. İki gezegenin enerjisini tek noktada toplar. Sonucun uyumlu mu gergin mi olacağı, birleşen gezegenlerin doğasına bağlıdır."
-  },
-  {
-   "id": 95,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 96,
+   "id": 95,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 97,
+   "id": 96,
    "tur": "html",
    "tr": "Kendi haritanın tamamını okumak ister misin?",
    "hazir": "Want a reading of your whole chart?"
   },
   {
-   "id": 98,
+   "id": 97,
    "tur": "html",
    "tr": "<b>Doğum Haritası Analizi (Haritanı Tanı)</b><span>Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.</span><em>20+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Birth Chart Report</b><span>Sun, Moon and rising sign, a reading of each of the 12 houses, love, career, money, life purpose and dated forecasts for the next 12 months.</span><em>20+ page PDF · {{PRICE:natal}}</em>"
   },
   {
-   "id": 99,
+   "id": 98,
    "tur": "html",
-   "tr": "<b>Sinastri (İlişki Uyumu)</b><span>İki haritanın karşılaştırması: duygusal, fiziksel, zihinsel uyum ve 12 aylık tarihli ilişki öngörüleri.</span><em>18+ sayfa PDF · ₺400</em>"
+   "tr": "<b>Sinastri (İlişki Uyumu)</b><span>İki haritanın karşılaştırması: duygusal, fiziksel, zihinsel uyum ve 12 aylık tarihli ilişki öngörüleri.</span><em>18+ sayfa PDF · ₺400</em>",
+   "hazir": "<b>Synastry (Relationship Compatibility)</b><span>A comparison of two charts: emotional, physical and mental compatibility, plus dated relationship forecasts for 12 months.</span><em>18+ page PDF · {{PRICE:sinastri}}</em>"
   },
   {
-   "id": 100,
+   "id": 99,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 100,
+   "tur": "html",
+   "tr": "İlgili İçerikler",
+   "hazir": "Related Reading"
+  },
+  {
    "id": 101,
    "tur": "html",
-   "tr": "İlgili İçerikler"
+   "tr": "\n      <a href=\"/dogum-haritasi-carki.html\">Doğum haritası çarkı</a>\n      <a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir?</a>\n      <a href=\"/astrolojide-evler.html\">Astrolojide evler</a>\n      <a href=\"/retrograd-nedir.html\">Retrograd nedir?</a>\n      <a href=\"/astroloji-nedir.html\">Astroloji nedir?</a>\n    <!--AYBAG:ilgili--><a href=\"/dogum-haritasi-analizi.html\">Doğum Haritası Analizi (Haritanı Tanı)</a><a href=\"/sinastri-uyum-analizi.html\">Sinastri (İlişki Uyumu)</a><!--/AYBAG:ilgili-->",
+   "hazir": "\n      <a href=\"/dogum-haritasi-carki.html\">Birth chart wheel</a>\n      <a href=\"/dogum-haritasi-nedir.html\">What is a birth chart?</a>\n      <a href=\"/astrolojide-evler.html\">Houses in astrology</a>\n      <a href=\"/retrograd-nedir.html\">What is retrograde?</a>\n      <a href=\"/astroloji-nedir.html\">What is astrology?</a>\n    <!--AYBAG:ilgili--><a href=\"/dogum-haritasi-analizi.html\">Birth Chart Report</a><a href=\"/sinastri-uyum-analizi.html\">Synastry Report</a><!--/AYBAG:ilgili-->"
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "\n      <a href=\"/dogum-haritasi-carki.html\">Doğum haritası çarkı</a>\n      <a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir?</a>\n      <a href=\"/astrolojide-evler.html\">Astrolojide evler</a>\n      <a href=\"/retrograd-nedir.html\">Retrograd nedir?</a>\n      <a href=\"/astroloji-nedir.html\">Astroloji nedir?</a>\n    <!--AYBAG:ilgili--><a href=\"/dogum-haritasi-analizi.html\">Doğum Haritası Analizi (Haritanı Tanı)</a><a href=\"/sinastri-uyum-analizi.html\">Sinastri (İlişki Uyumu)</a><!--/AYBAG:ilgili-->"
+   "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz, tıbbi, hukuki veya finansal tavsiye yerine geçmez. Astroloji bir öz-tanıma dilidir. Kararlar her zaman senindir.",
+   "hazir": "Astro Yuvam content is meant for self-awareness and guidance. It is not a definitive prediction and is not a substitute for medical, legal or financial advice. Astrology is a language of self-understanding. The decisions are always yours."
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz, tıbbi, hukuki veya finansal tavsiye yerine geçmez. Astroloji bir öz-tanıma dilidir. Kararlar her zaman senindir."
+   "tr": "← Tüm yazılar: Yıldız Günlüğü",
+   "hazir": "← All articles: Star Journal"
   },
   {
    "id": 104,
-   "tur": "html",
-   "tr": "← Tüm yazılar: Yıldız Günlüğü"
-  },
-  {
-   "id": 105,
    "tur": "js",
    "tr": "'Kavuşum'",
    "baglam": "    {id:'kavusum', ad:'Kavuşum', glf:'☌', d:0, dg:'notr', dogaAd:'Birleştirici', a:'İki gezegen neredeyse aynı "
   },
   {
-   "id": 106,
+   "id": 105,
    "tur": "js",
    "tr": "'Birleştirici'",
    "baglam": "    {id:'kavusum', ad:'Kavuşum', glf:'☌', d:0, dg:'notr', dogaAd:'Birleştirici', a:'İki gezegen neredeyse aynı noktada; enerjileri birleşir ve yoğunlaşır. Sonu"
   },
   {
-   "id": 107,
+   "id": 106,
    "tur": "js",
    "tr": "'İki gezegen neredeyse aynı noktada; enerjileri birleşir ve yoğunlaşır. Sonucun tonu, birleşen gezegenlerin doğasına bağlıdır.'",
    "baglam": "    {id:'kavusum', ad:'Kavuşum', glf:'☌', d:0, dg:'notr', dogaAd:'Birleştirici', a:'İki gezegen neredeyse aynı noktada; enerjileri birleşir ve yoğunlaşır. Sonucun tonu, birleşen gezegenlerin doğasına bağlıdır.'},"
   },
   {
-   "id": 108,
+   "id": 107,
    "tur": "js",
    "tr": "'Altmışlık'",
    "baglam": "    {id:'altmislik', ad:'Altmışlık', glf:'⚹', d:60, dg:'yumusak', dogaAd:'Yumuşak açı', a:'Fırsat ve kolay akış. Kü"
   },
   {
-   "id": 109,
+   "id": 108,
    "tur": "js",
    "tr": "'Yumuşak açı'",
    "baglam": "    {id:'altmislik', ad:'Altmışlık', glf:'⚹', d:60, dg:'yumusak', dogaAd:'Yumuşak açı', a:'Fırsat ve kolay akış. Küçük bir çaba ile devreye giren, destekleyici ve yap"
   },
   {
-   "id": 110,
+   "id": 109,
    "tur": "js",
    "tr": "'Fırsat ve kolay akış. Küçük bir çaba ile devreye giren, destekleyici ve yapıcı bir bağ.'",
    "baglam": "    {id:'altmislik', ad:'Altmışlık', glf:'⚹', d:60, dg:'yumusak', dogaAd:'Yumuşak açı', a:'Fırsat ve kolay akış. Küçük bir çaba ile devreye giren, destekleyici ve yapıcı bir bağ.'},"
+  },
+  {
+   "id": 110,
+   "tur": "js",
+   "tr": "'kare'",
+   "baglam": "    {id:'kare', ad:'Kare', glf:'□', d:90, dg:'sert', dogaAd:'Sert açı', a:'Gerilim ve zorlanma"
   },
   {
    "id": 111,
@@ -620,90 +722,102 @@
   {
    "id": 112,
    "tur": "js",
+   "tr": "'sert'",
+   "baglam": "    {id:'kare', ad:'Kare', glf:'□', d:90, dg:'sert', dogaAd:'Sert açı', a:'Gerilim ve zorlanma; harekete geçiren, geliştiren bir sü"
+  },
+  {
+   "id": 113,
+   "tur": "js",
    "tr": "'Sert açı'",
    "baglam": "    {id:'kare', ad:'Kare', glf:'□', d:90, dg:'sert', dogaAd:'Sert açı', a:'Gerilim ve zorlanma; harekete geçiren, geliştiren bir sürtünme. Sert açılar"
   },
   {
-   "id": 113,
+   "id": 114,
    "tur": "js",
    "tr": "'Gerilim ve zorlanma; harekete geçiren, geliştiren bir sürtünme. Sert açılar \"kötü\" değildir — çoğu zaman en büyük gücün kaynağıdır.'",
    "baglam": "    {id:'kare', ad:'Kare', glf:'□', d:90, dg:'sert', dogaAd:'Sert açı', a:'Gerilim ve zorlanma; harekete geçiren, geliştiren bir sürtünme. Sert açılar \"kötü\" değildir — çoğu zaman en büyük gücün kaynağıdır.'},"
   },
   {
-   "id": 114,
+   "id": 115,
    "tur": "js",
    "tr": "'Üçgen'",
    "baglam": "    {id:'ucgen', ad:'Üçgen', glf:'△', d:120, dg:'yumusak', dogaAd:'Yumuşak açı', a:'Doğal uyum ve yetenek; "
   },
   {
-   "id": 115,
+   "id": 116,
    "tur": "js",
    "tr": "'Yumuşak açı'",
    "baglam": "    {id:'ucgen', ad:'Üçgen', glf:'△', d:120, dg:'yumusak', dogaAd:'Yumuşak açı', a:'Doğal uyum ve yetenek; enerjinin zahmetsizce aktığı, en akıcı bağ. Doğuştan"
   },
   {
-   "id": 116,
+   "id": 117,
    "tur": "js",
    "tr": "'Doğal uyum ve yetenek; enerjinin zahmetsizce aktığı, en akıcı bağ. Doğuştan gelen kolaylıkları gösterir.'",
    "baglam": "    {id:'ucgen', ad:'Üçgen', glf:'△', d:120, dg:'yumusak', dogaAd:'Yumuşak açı', a:'Doğal uyum ve yetenek; enerjinin zahmetsizce aktığı, en akıcı bağ. Doğuştan gelen kolaylıkları gösterir.'},"
   },
   {
-   "id": 117,
+   "id": 118,
    "tur": "js",
    "tr": "'Karşıt'",
    "baglam": "    {id:'karsit', ad:'Karşıt', glf:'☍', d:180, dg:'sert', dogaAd:'Sert açı', a:'Kutuplaşma ve denge arayışı; "
   },
   {
-   "id": 118,
+   "id": 119,
+   "tur": "js",
+   "tr": "'sert'",
+   "baglam": "    {id:'karsit', ad:'Karşıt', glf:'☍', d:180, dg:'sert', dogaAd:'Sert açı', a:'Kutuplaşma ve denge arayışı; karşı karşıya gelen, farkın"
+  },
+  {
+   "id": 120,
    "tur": "js",
    "tr": "'Sert açı'",
    "baglam": "    {id:'karsit', ad:'Karşıt', glf:'☍', d:180, dg:'sert', dogaAd:'Sert açı', a:'Kutuplaşma ve denge arayışı; karşı karşıya gelen, farkındalık getiren geril"
   },
   {
-   "id": 119,
+   "id": 121,
    "tur": "js",
    "tr": "'Kutuplaşma ve denge arayışı; karşı karşıya gelen, farkındalık getiren gerilim. İlişkilerde ayna etkisi yaratır.'",
    "baglam": "    {id:'karsit', ad:'Karşıt', glf:'☍', d:180, dg:'sert', dogaAd:'Sert açı', a:'Kutuplaşma ve denge arayışı; karşı karşıya gelen, farkındalık getiren gerilim. İlişkilerde ayna etkisi yaratır.'}"
   },
   {
-   "id": 120,
+   "id": 122,
    "tur": "js",
    "tr": "'Kavuşum'",
    "baglam": "  var dogaMetin={notr:'Kavuşum', yumusak:'Yumuşak açı', sert:'Sert açı'};"
   },
   {
-   "id": 121,
+   "id": 123,
    "tur": "js",
    "tr": "'Yumuşak açı'",
    "baglam": "  var dogaMetin={notr:'Kavuşum', yumusak:'Yumuşak açı', sert:'Sert açı'};"
   },
   {
-   "id": 122,
+   "id": 124,
    "tur": "js",
    "tr": "'Sert açı'",
    "baglam": "  var dogaMetin={notr:'Kavuşum', yumusak:'Yumuşak açı', sert:'Sert açı'};"
   },
   {
-   "id": 123,
+   "id": 125,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 124,
+   "id": 126,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 125,
+   "id": 127,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 126,
+   "id": 128,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

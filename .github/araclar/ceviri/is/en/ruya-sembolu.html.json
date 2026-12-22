@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,13 +35,15 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "✦ Rüya Sembolü — Rüyanda Gördüğün Ne Anlatıyor? | Astro Yuvam"
+   "tr": "✦ Rüya Sembolü — Rüyanda Gördüğün Ne Anlatıyor? | Astro Yuvam",
+   "hazir": "✦ Dream Symbol Meaning — What Is Your Dream Telling You? | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Rüyanda gördüğün sembolün arketipsel anlamını keşfet. Yılan, su, uçmak, diş, ev… Jung'un gölge ve arketip diliyle, sıcak ve dürüst bir rüya rehberi.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Look up what a symbol in your dream means: snakes, water, flying, teeth, a house. A warm, honest dream guide in Jung's language of shadow and archetype."
   },
   {
    "id": 7,
@@ -53,13 +56,15 @@
    "id": 8,
    "tur": "attr",
    "tr": "✦ Rüya Sembolü — Rüyanda Gördüğün Ne Anlatıyor? | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "✦ Dream Symbol Meaning — What Is Your Dream Telling You? | Astro Yuvam"
   },
   {
    "id": 9,
    "tur": "attr",
    "tr": "Rüyanda gördüğün sembolün arketipsel anlamını keşfet. Yılan, su, uçmak, diş, ev… Jung'un gölge ve arketip diliyle, sıcak ve dürüst bir rüya rehberi.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Look up what a symbol in your dream means: snakes, water, flying, teeth, a house. A warm, honest dream guide in Jung's language of shadow and archetype."
   },
   {
    "id": 10,
@@ -114,147 +119,165 @@
   {
    "id": 18,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 19,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 19,
+   "tur": "html",
+   "tr": "Rüya Sembolü",
+   "hazir": "Dream Symbol Meaning"
+  },
+  {
    "id": 20,
    "tur": "html",
-   "tr": "Rüya Sembolü"
+   "tr": "Rüyanda gördüğün bir sembol yaz; arketiplerin ve gölgenin diliyle ne anlatabileceğine birlikte bakalım.",
+   "hazir": "Type in a symbol from your dream, and let's look at what it might be saying in the language of archetypes and the shadow."
   },
   {
    "id": 21,
    "tur": "html",
-   "tr": "Rüyanda gördüğün bir sembol yaz; arketiplerin ve gölgenin diliyle ne anlatabileceğine birlikte bakalım."
+   "tr": "Bir Sembol Yaz",
+   "hazir": "Enter a Symbol"
   },
   {
    "id": 22,
-   "tur": "html",
-   "tr": "Bir Sembol Yaz"
+   "tur": "attr",
+   "tr": "Örn. yılan, su, uçmak, diş, ev…",
+   "ad": "placeholder",
+   "hazir": "e.g. snake, water, flying, teeth, house…"
   },
   {
    "id": 23,
-   "tur": "attr",
-   "tr": "Örn. yılan, su, uçmak, diş, ev…",
-   "ad": "placeholder"
+   "tur": "html",
+   "tr": "Yorumla ✦",
+   "hazir": "Interpret ✦"
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "Yorumla ✦"
+   "tr": "Yılan",
+   "hazir": "Snake"
   },
   {
    "id": 25,
-   "tur": "html",
-   "tr": "Yılan"
-  },
-  {
-   "id": 26,
    "tur": "html",
    "tr": "Su",
    "hazir": "Water"
   },
   {
+   "id": 26,
+   "tur": "html",
+   "tr": "Uçmak",
+   "hazir": "Flying"
+  },
+  {
    "id": 27,
    "tur": "html",
-   "tr": "Uçmak"
+   "tr": "Diş dökülmesi",
+   "hazir": "Teeth falling out"
   },
   {
    "id": 28,
-   "tur": "html",
-   "tr": "Diş dökülmesi"
-  },
-  {
-   "id": 29,
    "tur": "html",
    "tr": "Ev",
    "hazir": "House"
   },
   {
+   "id": 29,
+   "tur": "html",
+   "tr": "Bebek",
+   "hazir": "Baby"
+  },
+  {
    "id": 30,
    "tur": "html",
-   "tr": "Bebek"
+   "tr": "Düşmek",
+   "hazir": "Falling"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Düşmek"
+   "tr": "Deniz",
+   "hazir": "Sea"
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Deniz"
+   "tr": "Kedi",
+   "hazir": "Cat"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "Kedi"
+   "tr": "Merdiven",
+   "hazir": "Stairs"
   },
   {
    "id": 34,
-   "tur": "html",
-   "tr": "Merdiven"
-  },
-  {
-   "id": 35,
    "tur": "html",
    "tr": "Ateş",
    "hazir": "Fire"
   },
   {
+   "id": 35,
+   "tur": "html",
+   "tr": "Yol",
+   "hazir": "Road"
+  },
+  {
    "id": 36,
    "tur": "html",
-   "tr": "Yol"
+   "tr": "Her gün <b>8</b> sembol yorumu hakkın var.",
+   "hazir": "You can look up <b>8</b> symbols a day."
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Her gün <b>8</b> sembol yorumu hakkın var."
+   "tr": "Arketipsel Yorum",
+   "hazir": "Archetypal Reading"
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "Arketipsel Yorum"
+   "tr": "İç dünyanı derinlemesine keşfet — Kader Matrisi Raporu →",
+   "hazir": "Explore your inner world in depth — Destiny Matrix Report →"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "İç dünyanı derinlemesine keşfet — Kader Matrisi Raporu →"
+   "tr": "\n      Rüya yorumu <strong>sembolik bir düşünme aracıdır</strong>, kesin bir kehanet değildir. Bir sembolün en gerçek anlamı,\n      onu gördüğünde içinde uyandırdığı histir. Kararlar her zaman senindir. 🌙\n    ",
+   "hazir": "\n      Dream interpretation is <strong>a tool for symbolic reflection</strong>, not a fixed prophecy. The truest meaning of a symbol\n      is the feeling it stirs in you when you see it. The decisions are always yours. 🌙\n    "
   },
   {
    "id": 40,
-   "tur": "html",
-   "tr": "\n      Rüya yorumu <strong>sembolik bir düşünme aracıdır</strong>, kesin bir kehanet değildir. Bir sembolün en gerçek anlamı,\n      onu gördüğünde içinde uyandırdığı histir. Kararlar her zaman senindir. 🌙\n    "
-  },
-  {
-   "id": 41,
    "tur": "js",
    "tr": "\"Bugünlük hakkın doldu — yarın yeni rüyalarınla tekrar bekleriz. 🌙\"",
    "baglam": "  if(n===0){ kalanEl.innerHTML = \"Bugünlük hakkın doldu — yarın yeni rüyalarınla tekrar bekleriz. 🌙\"; }"
   },
   {
-   "id": 42,
+   "id": 41,
    "tur": "js",
    "tr": "`Bugün kalan: <b>${n}</b> sembol`",
    "baglam": "  else if(typeof n===\"number\"){ kalanEl.innerHTML = `Bugün kalan: <b>${n}</b> sembol`; }"
   },
   {
-   "id": 43,
+   "id": 42,
    "tur": "js",
    "tr": "\"Yarın tekrar bekleriz 🌙\"",
    "baglam": "function kilitle(){ bitti=true; inp.disabled=true; btn.disabled=true; inp.placeholder=\"Yarın tekrar bekleriz 🌙\"; }"
   },
   {
-   "id": 44,
+   "id": 43,
    "tur": "js",
    "tr": "`<div class=\"yukleniyor\"><span class=\"dots\"><span>●</span><span>●</span><span>●</span></span> rüya yorumlanıyor… (ilk açılışta birkaç saniye sürebilir)</div>`",
    "baglam": "  govde.innerHTML = `<div class=\"yukleniyor\"><span class=\"dots\"><span>●</span><span>●</span><span>●</span></span> rüya yorumlanıyor… (ilk açılışta birkaç saniye sürebilir)</div>`;"
+  },
+  {
+   "id": 44,
+   "tur": "js",
+   "tr": "\"application/json\"",
+   "baglam": "      method:\"POST\", headers:{ \"content-type\":\"application/json\" },"
   },
   {
    "id": 45,
@@ -271,48 +294,42 @@
   {
    "id": 47,
    "tur": "js",
-   "tr": "`<div class=\"s-yorum\">${paras(d.yorum)}</div>`",
-   "baglam": "    govde.innerHTML = `<div class=\"s-yorum\">${paras(d.yorum)}</div>`;"
-  },
-  {
-   "id": 48,
-   "tur": "js",
    "tr": "`<div class=\"hata\">Bağlantı kurulamadı. Birazdan tekrar dener misin?<br><button onclick=\"location.reload()\">Tekrar dene</button></div>`",
    "baglam": "    govde.innerHTML = `<div class=\"hata\">Bağlantı kurulamadı. Birazdan tekrar dener misin?<br><button onclick=\"location.reload()\">Tekrar dene</button></div>`;"
   },
   {
-   "id": 49,
+   "id": 48,
    "tur": "js",
    "tr": "\"Enter\"",
    "baglam": "inp.addEventListener(\"keydown\", e=>{ if(e.key===\"Enter\") yorumla(inp.value); });"
   },
   {
-   "id": 50,
+   "id": 49,
    "tur": "js",
    "tr": "\"Escape\"",
    "baglam": "document.addEventListener(\"keydown\", e=>{ if(e.key===\"Escape\") document.querySelectorAll(\".dropdown.open\").forEach(dd=>{ dd.classList.remove("
   },
   {
-   "id": 51,
+   "id": 50,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 52,
+   "id": 51,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 53,
+   "id": 52,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 54,
+   "id": 53,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

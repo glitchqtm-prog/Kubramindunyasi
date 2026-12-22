@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Kişisel Numeroloji Raporu – Yaşam Yolu, İfade, Ruh Sayın ve Kişisel Yılın, 13+ Sayfa PDF | Astro Yuvam"
+   "tr": "Kişisel Numeroloji Raporu – Yaşam Yolu, İfade, Ruh Sayın ve Kişisel Yılın, 13+ Sayfa PDF | Astro Yuvam",
+   "hazir": "Numerology Report: Life Path, Expression & Soul Urge | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Doğumdaki tam adından ve doğum tarihinden Pisagor numerolojisinin tüm sayılarını hesaplayan kişisel numeroloji raporu: Yaşam Yolu, İfade, Ruh Güdüsü, Kişilik, karmik borçlar, doğum tarihi ızgaran, 4 zirve ve sınav, kişisel yıl ve 12 ay.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "A personal numerology report from your full birth name and birth date: Life Path, Expression, Soul Urge, karmic debts, birth grid, pinnacles and personal year."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Kişisel Numeroloji Raporu – Yaşam Yolu, İfade, Ruh Sayın ve Kişisel Yılın, 13+ Sayfa PDF | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Personal Numerology Report – Life Path, Expression, Soul Urge & Personal Year, 13+ Page PDF | Astro Yuvam"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Doğumdaki tam adından ve doğum tarihinden Pisagor numerolojisinin tüm sayılarını hesaplayan kişisel numeroloji raporu: Yaşam Yolu, İfade, Ruh Güdüsü, Kişilik, karmik borçlar, doğum tarihi ızgaran, 4 zirve ve sınav, kişisel yıl ve 12 ay.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "A personal numerology report from your full birth name and birth date: Life Path, Expression, Soul Urge, karmic debts, birth grid, pinnacles and personal year."
   },
   {
    "id": 9,
@@ -60,6 +65,11 @@
    "tr": [
     "Kişiye Özel Numeroloji Raporu",
     "Doğumdaki tam adından ve doğum tarihinden Pisagor numerolojisinin tüm sayılarını hesaplayan kişisel numeroloji raporu: Yaşam Yolu, İfade, Ruh Güdüsü, Kişilik, karmik borçlar, doğum tarihi ızgaran, 4 zirve ve sınav, kişisel yıl ve 12 ay.",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Personal Numerology Report",
+    "A personal numerology report that calculates every Pythagorean number from your full birth name and birth date: Life Path, Expression, Soul Urge, Personality, karmic debts, your birth date grid, 4 pinnacles and challenges, your personal year and 12 months.",
     "Astro Yuvam"
    ]
   },
@@ -123,795 +133,941 @@
   {
    "id": 19,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 20,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 20,
+   "tur": "html",
+   "tr": "Kişisel Numeroloji · PDF Rapor",
+   "hazir": "Personal Numerology · PDF Report"
+  },
+  {
    "id": 21,
    "tur": "html",
-   "tr": "Kişisel Numeroloji · PDF Rapor"
+   "tr": "İsmin ve doğum tarihin <em>ne anlatıyor?</em>",
+   "hazir": "What do your name and birth date <em>say about you?</em>"
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "İsmin ve doğum tarihin <em>ne anlatıyor?</em>"
+   "tr": "İsmin ve doğum tarihin birer sayı taşır. Bu rapor <b style=\"color:var(--dh-ink)\">Pisagor numerolojisinin tüm sayılarını</b> hesaplar ve sana birlikte ne anlattıklarını çözer.",
+   "hazir": "Your name and your birth date each carry a number. This report calculates <b style=\"color:var(--dh-ink)\">every number in Pythagorean numerology</b> and decodes what they tell you together."
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "İsmin ve doğum tarihin birer sayı taşır. Bu rapor <b style=\"color:var(--dh-ink)\">Pisagor numerolojisinin tüm sayılarını</b> hesaplar ve sana birlikte ne anlattıklarını çözer."
+   "tr": "\n    <span><b>13+</b> sayfa</span><span><b>9</b> ana sayı</span><span><b>4</b> zirve + <b>4</b> sınav</span><span>Kişisel yıl ve 12 ay</span><span>E-postana <b>PDF</b></span><span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  ",
+   "hazir": "\n    <span><b>13+</b> pages</span><span><b>9</b> core numbers</span><span><b>4</b> pinnacles + <b>4</b> challenges</span><span>Personal year and 12 months</span><span><b>PDF</b> to your inbox</span><span>📄 <b>3</b>-page sample version</span>\n  "
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "\n    <span><b>13+</b> sayfa</span><span><b>9</b> ana sayı</span><span><b>4</b> zirve + <b>4</b> sınav</span><span>Kişisel yıl ve 12 ay</span><span>E-postana <b>PDF</b></span><span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  "
+   "tr": "<b>₺250</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:transit}}</b> · one-time payment"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "<b>₺250</b> · tek seferlik ödeme"
+   "tr": "✦ Raporumu Hazırlat",
+   "hazir": "✦ Get My Report"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "✦ Raporumu Hazırlat"
+   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin",
+   "hazir": "Delivered to your inbox when ready · a PDF that’s yours to keep"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin"
+   "tr": "Tamamen kişiye özel",
+   "hazir": "Fully personalized"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "Tamamen kişiye özel"
+   "tr": "Senin tam adınla ve doğum tarihinle hesaplanır",
+   "hazir": "Calculated from your full name and birth date"
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Senin tam adınla ve doğum tarihinle hesaplanır"
+   "tr": "E-postana PDF",
+   "hazir": "PDF to your inbox"
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "E-postana PDF"
+   "tr": "Hazır olduğunda e-postana gönderilir",
+   "hazir": "Sent to your inbox as soon as it’s ready"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Hazır olduğunda e-postana gönderilir"
+   "tr": "Güvenli ödeme",
+   "hazir": "Secure checkout"
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Güvenli ödeme"
+   "tr": "SSL şifreli · kart bilgisi saklanmaz",
+   "hazir": "SSL encrypted · card details never stored"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "SSL şifreli · kart bilgisi saklanmaz"
+   "tr": "Ömür boyu erişim",
+   "hazir": "Lifetime access"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Ömür boyu erişim"
+   "tr": "PDF senin — istediğin zaman tekrar oku",
+   "hazir": "The PDF is yours — reread it any time"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "PDF senin — istediğin zaman tekrar oku"
+   "tr": "İlk sayfada net cevabın",
+   "hazir": "A clear answer on page one"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "İlk sayfada net cevabın"
+   "tr": "Raporun ilk sayfasında sayıların hazır: Yaşam Yolu, İfade, Ruh ve Kişilik sayın, bu yılın kişisel yılı, şu anki zirven ve sınavın, karmik borçların.",
+   "hazir": "Your numbers are ready on the first page of your report: your Life Path, Expression, Soul Urge and Personality numbers, this year's personal year, your current pinnacle and challenge, and your karmic debts."
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Raporun ilk sayfasında sayıların hazır: Yaşam Yolu, İfade, Ruh ve Kişilik sayın, bu yılın kişisel yılı, şu anki zirven ve sınavın, karmik borçların."
+   "tr": "Kısa ve net cevap",
+   "hazir": "The short answer"
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "Kısa ve net cevap"
+   "tr": "Sayılarının kısa cevabı",
+   "hazir": "Your numbers' short answer"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "Sayılarının kısa cevabı"
+   "tr": "Yaşam Yolu Sayın",
+   "hazir": "Your Life Path Number"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "Yaşam Yolu Sayın"
+   "tr": "İfade (Kader) Sayın",
+   "hazir": "Your Expression (Destiny) Number"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "İfade (Kader) Sayın"
+   "tr": "İsminin harflerinden",
+   "hazir": "From the letters of your name"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "İsminin harflerinden"
+   "tr": "Ruh Güdüsü Sayın",
+   "hazir": "Your Soul Urge Number"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "Ruh Güdüsü Sayın"
+   "tr": "İsmindeki sesli harflerden",
+   "hazir": "From the vowels in your name"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "İsmindeki sesli harflerden"
+   "tr": "2026 kişisel yılın",
+   "hazir": "Your 2026 personal year"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "2026 kişisel yılın"
+   "tr": "2027 kişisel yılın: 6",
+   "hazir": "Your 2027 personal year: 6"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "2027 kişisel yılın: 6"
+   "tr": "Şu anki zirven ve sınavın",
+   "hazir": "Your current pinnacle and challenge"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Şu anki zirven ve sınavın"
+   "tr": "Zirve 8 · Sınav 2",
+   "hazir": "Pinnacle 8 · Challenge 2"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Zirve 8 · Sınav 2"
+   "tr": "34–42 yaş arası · sıradaki zirve: 2036",
+   "hazir": "Ages 34–42 · next pinnacle: 2036"
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "34–42 yaş arası · sıradaki zirve: 2036"
+   "tr": "Örnek görünüm — seninki kendi adından ve doğum tarihinden hesaplanır.",
+   "hazir": "Sample view — yours is calculated from your own name and birth date."
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Örnek görünüm — seninki kendi adından ve doğum tarihinden hesaplanır."
+   "tr": "Tam olarak ne alıyorsun?",
+   "hazir": "What exactly do you get?"
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "Tam olarak ne alıyorsun?"
+   "tr": "Raporun içindeki her bölümü satın almadan önce burada görüyorsun. Sayılar tek tek değil, birlikte oluşturdukları portreyle anlatılır.",
+   "hazir": "You see every section of the report here before you buy. The numbers aren't explained one at a time, but through the portrait they create together."
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "Raporun içindeki her bölümü satın almadan önce burada görüyorsun. Sayılar tek tek değil, birlikte oluşturdukları portreyle anlatılır."
+   "tr": "sayfa",
+   "hazir": "pages"
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "sayfa"
+   "tr": "ana sayı",
+   "hazir": "core numbers"
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "ana sayı"
+   "tr": "zirve ve sınav",
+   "hazir": "pinnacles and challenges"
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "zirve ve sınav"
+   "tr": "aylık takvim",
+   "hazir": "month calendar"
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "aylık takvim"
+   "tr": "I",
+   "hazir": "I"
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "I"
+   "tr": "Çekirdek Sayıların",
+   "hazir": "Your Core Numbers"
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "Çekirdek Sayıların"
+   "tr": "Seni en çok anlatan dört sayı: hayat yolun, dünyaya getirdiğin, kalbinin isteği ve insanların sende gördüğü.",
+   "hazir": "The four numbers that describe you best: your life path, what you bring into the world, your heart's desire and what people see in you."
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "Seni en çok anlatan dört sayı: hayat yolun, dünyaya getirdiğin, kalbinin isteği ve insanların sende gördüğü."
+   "tr": "Yaşam Yolu Sayın",
+   "hazir": "Your Life Path Number"
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "Yaşam Yolu Sayın"
+   "tr": "İfade (Kader) Sayın",
+   "hazir": "Your Expression (Destiny) Number"
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "İfade (Kader) Sayın"
+   "tr": "Ruh Güdüsü Sayın",
+   "hazir": "Your Soul Urge Number"
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "Ruh Güdüsü Sayın"
+   "tr": "Kişilik Sayın",
+   "hazir": "Your Personality Number"
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "Kişilik Sayın"
+   "tr": "II",
+   "hazir": "II"
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "II"
+   "tr": "Doğum Günü, Olgunluk ve Denge",
+   "hazir": "Birthday, Maturity and Balance"
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "Doğum Günü, Olgunluk ve Denge"
+   "tr": "Doğal yeteneğin, hayatın ikinci yarısında olgunlaşan hedefin ve zor anlardaki dengen.",
+   "hazir": "Your natural talent, the goal that matures in the second half of your life, and your balance in hard moments."
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "Doğal yeteneğin, hayatın ikinci yarısında olgunlaşan hedefin ve zor anlardaki dengen."
+   "tr": "Doğum Günü Sayın",
+   "hazir": "Your Birthday Number"
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "Doğum Günü Sayın"
+   "tr": "Olgunluk Sayın",
+   "hazir": "Your Maturity Number"
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "Olgunluk Sayın"
+   "tr": "Denge Sayın",
+   "hazir": "Your Balance Number"
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "Denge Sayın"
+   "tr": "Usta sayılar (11, 22, 33) varsa özel anlatım",
+   "hazir": "A special reading if you have master numbers (11, 22, 33)"
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Usta sayılar (11, 22, 33) varsa özel anlatım"
+   "tr": "III",
+   "hazir": "III"
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "III"
+   "tr": "Karmik Borçlar ve Dersler",
+   "hazir": "Karmic Debts and Lessons"
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "Karmik Borçlar ve Dersler"
+   "tr": "13, 14, 16, 19 karmik borç sayıları, isminde eksik sayılar ve gizli tutkun.",
+   "hazir": "The karmic debt numbers 13, 14, 16 and 19, the numbers missing from your name, and your hidden passion."
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "13, 14, 16, 19 karmik borç sayıları, isminde eksik sayılar ve gizli tutkun."
+   "tr": "Karmik borç sayıların (varsa)",
+   "hazir": "Your karmic debt numbers (if any)"
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "Karmik borç sayıların (varsa)"
+   "tr": "Karmik dersler: isminde eksik sayılar",
+   "hazir": "Karmic lessons: the numbers missing from your name"
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "Karmik dersler: isminde eksik sayılar"
+   "tr": "Gizli tutku: isminde en çok tekrar eden sayı",
+   "hazir": "Hidden passion: the number repeated most in your name"
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "Gizli tutku: isminde en çok tekrar eden sayı"
+   "tr": "Yoğunluk tablosu",
+   "hazir": "Intensity table"
   },
   {
    "id": 77,
    "tur": "html",
-   "tr": "Yoğunluk tablosu"
+   "tr": "IV",
+   "hazir": "IV"
   },
   {
    "id": 78,
    "tur": "html",
-   "tr": "IV"
+   "tr": "Doğum Tarihi Izgaran",
+   "hazir": "Your Birth Date Grid"
   },
   {
    "id": 79,
    "tur": "html",
-   "tr": "Doğum Tarihi Izgaran"
+   "tr": "Doğum tarihindeki rakamların Pisagor ızgarası; güçlü ve boş okların.",
+   "hazir": "The Pythagorean grid of the digits in your birth date; your strong and empty arrows."
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "Doğum tarihindeki rakamların Pisagor ızgarası; güçlü ve boş okların."
+   "tr": "3×3 doğum tarihi ızgarası (görsel)",
+   "hazir": "3×3 birth date grid (visual)"
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "3×3 doğum tarihi ızgarası (görsel)"
+   "tr": "Güçlü okların",
+   "hazir": "Your strong arrows"
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "Güçlü okların"
+   "tr": "Boş okların ve anlamı",
+   "hazir": "Your empty arrows and what they mean"
   },
   {
    "id": 83,
    "tur": "html",
-   "tr": "Boş okların ve anlamı"
+   "tr": "V",
+   "hazir": "V"
   },
   {
    "id": 84,
    "tur": "html",
-   "tr": "V"
+   "tr": "Hayatının Zirveleri ve Sınavları",
+   "hazir": "The Pinnacles and Challenges of Your Life"
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "Hayatının Zirveleri ve Sınavları"
+   "tr": "Hayatının dört büyük dönemi: her birinin zirve ve sınav sayısı, yaş aralıklarıyla.",
+   "hazir": "The four big periods of your life: the pinnacle and challenge number of each, with age ranges."
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "Hayatının dört büyük dönemi: her birinin zirve ve sınav sayısı, yaş aralıklarıyla."
+   "tr": "4 zirve ve 4 sınav (yaş aralıklarıyla)",
+   "hazir": "4 pinnacles and 4 challenges (with age ranges)"
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "4 zirve ve 4 sınav (yaş aralıklarıyla)"
+   "tr": "Şu anki dönemin, derinlemesine",
+   "hazir": "Your current period, in depth"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "Şu anki dönemin, derinlemesine"
+   "tr": "Sıradaki zirve değişimi (yılıyla)",
+   "hazir": "Your next pinnacle change (with the year)"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "Sıradaki zirve değişimi (yılıyla)"
+   "tr": "3 yaşam döngüsü",
+   "hazir": "3 life cycles"
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "3 yaşam döngüsü"
+   "tr": "Zaman çizelgesi (görsel)",
+   "hazir": "Timeline (visual)"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "Zaman çizelgesi (görsel)"
+   "tr": "Teknik ek: harf dökümü ve tablolar",
+   "hazir": "Technical appendix: letter breakdown and tables"
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Teknik ek: harf dökümü ve tablolar"
+   "tr": "VI",
+   "hazir": "VI"
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "VI"
+   "tr": "Bu Yıl ve Önümüzdeki 12 Ay",
+   "hazir": "This Year and the Next 12 Months"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "Bu Yıl ve Önümüzdeki 12 Ay"
+   "tr": "Bu yılın ve gelecek yılın kişisel yıl sayısı; önümüzdeki 12 ayın kişisel ay sayıları, ay ay.",
+   "hazir": "This year's and next year's personal year numbers, plus your personal month numbers for the next 12 months, month by month."
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "Bu yılın ve gelecek yılın kişisel yıl sayısı; önümüzdeki 12 ayın kişisel ay sayıları, ay ay."
+   "tr": "Bu yılın kişisel yılı ve teması",
+   "hazir": "This year's personal year and its theme"
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "Bu yılın kişisel yılı ve teması"
+   "tr": "Gelecek yılın kişisel yılı",
+   "hazir": "Next year's personal year"
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "Gelecek yılın kişisel yılı"
+   "tr": "12 ayın kişisel ay sayıları (görsel)",
+   "hazir": "Personal month numbers for 12 months (visual)"
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "12 ayın kişisel ay sayıları (görsel)"
+   "tr": "Sayılarınla uyumlu yaşamak için öneriler",
+   "hazir": "Tips for living in tune with your numbers"
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "Sayılarınla uyumlu yaşamak için öneriler"
+   "tr": "Türkçe harfler, sitemizdeki <a href=\"isim-numerolojisi.html\" style=\"color:var(--dh-gold-soft)\">İsim Numerolojisi</a> aracıyla aynı kuralla hesaplanır (Ç→C, Ğ→G, I/İ→I, Ö→O, Ş→S, Ü→U).",
+   "hazir": "Turkish letters are calculated with the same rule as our <a href=\"isim-numerolojisi.html\" style=\"color:var(--dh-gold-soft)\">Name Numerology</a> tool (Ç→C, Ğ→G, I/İ→I, Ö→O, Ş→S, Ü→U)."
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "Türkçe harfler, sitemizdeki <a href=\"isim-numerolojisi.html\" style=\"color:var(--dh-gold-soft)\">İsim Numerolojisi</a> aracıyla aynı kuralla hesaplanır (Ç→C, Ğ→G, I/İ→I, Ö→O, Ş→S, Ü→U)."
+   "tr": "Satın almadan önce gör",
+   "hazir": "See it before you buy"
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "Satın almadan önce gör"
+   "tr": "Raporun dilinden bir bölüm — hesaplanan her bulgu, sana ne söylediği ve ne yapabileceğinle birlikte anlatılıyor.",
+   "hazir": "A passage in the report's own voice: every calculated finding comes with what it tells you and what you can do with it."
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "Raporun dilinden bir bölüm — hesaplanan her bulgu, sana ne söylediği ve ne yapabileceğinle birlikte anlatılıyor."
+   "tr": "Rapordan bir bölüm",
+   "hazir": "An excerpt from the report"
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Rapordan bir bölüm"
+   "tr": "Yaşam Yolu 3, İfade 7: Işıltılı Ama Derin",
+   "hazir": "Life Path 3, Expression 7: Sparkling but Deep"
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "Yaşam Yolu 3, İfade 7: Işıltılı Ama Derin"
+   "tr": "Yaşam Yolu 3 sana kendini ifade ederek, üreterek ve insanlara dokunarak ilerleyen bir hayat yolu veriyor. Ama İfade sayın 7: bu ışıltının altında soru soran, yüzeydeki cevaplarla yetinmeyen derin bir zihin taşıyorsun. Çevren çoğu zaman senin ne kadar güzel anlattığını görür; ne kadar düşündüğünü ise yalnızca yakınların bilir.",
+   "hazir": "Life Path 3 gives you a path that moves forward through expressing yourself, creating and touching people's lives. But your Expression number is 7: beneath that sparkle you carry a deep mind that asks questions and isn't satisfied with surface answers. The people around you usually see how well you explain things; only those closest to you know how much you think."
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "Yaşam Yolu 3 sana kendini ifade ederek, üreterek ve insanlara dokunarak ilerleyen bir hayat yolu veriyor. Ama İfade sayın 7: bu ışıltının altında soru soran, yüzeydeki cevaplarla yetinmeyen derin bir zihin taşıyorsun. Çevren çoğu zaman senin ne kadar güzel anlattığını görür; ne kadar düşündüğünü ise yalnızca yakınların bilir."
+   "tr": "Bu iki sayının buluştuğu yer yazı, öğretmenlik, danışmanlık ya da sahne olabilir. Kendine yalnız kalma zamanı ayırdığında fikirlerin olgunlaşır; paylaştığında ise parlar. İkisini birden yaşatmak, bu kombinasyonun anahtarıdır.",
+   "hazir": "Where these two numbers meet could be writing, teaching, consulting or the stage. When you give yourself time alone, your ideas mature; when you share them, they shine. Keeping both alive is the key to this combination."
   },
   {
    "id": 106,
    "tur": "html",
-   "tr": "Bu iki sayının buluştuğu yer yazı, öğretmenlik, danışmanlık ya da sahne olabilir. Kendine yalnız kalma zamanı ayırdığında fikirlerin olgunlaşır; paylaştığında ise parlar. İkisini birden yaşatmak, bu kombinasyonun anahtarıdır."
+   "tr": "<span class=\"pill\">🔢 Sayı kombinasyonu</span><span class=\"pill\">🧩 Karakter portresi</span><span class=\"pill\">🗝️ Anahtar öneri</span>",
+   "hazir": "<span class=\"pill\">🔢 Number combination</span><span class=\"pill\">🧩 Character portrait</span><span class=\"pill\">🗝️ Key advice</span>"
   },
   {
    "id": 107,
    "tur": "html",
-   "tr": "<span class=\"pill\">🔢 Sayı kombinasyonu</span><span class=\"pill\">🧩 Karakter portresi</span><span class=\"pill\">🗝️ Anahtar öneri</span>"
+   "tr": "📄 3 sayfalık örnek raporu incele",
+   "hazir": "📄 See the 3-page sample report"
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "📄 3 sayfalık örnek raporu incele"
+   "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle",
+   "hazir": "A 3-page sample version · taken from a real report, using “Sample Person” details"
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle"
+   "tr": "Peki bu rapor neye dayanıyor?",
+   "hazir": "So what is this report based on?"
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "Peki bu rapor neye dayanıyor?"
+   "tr": "Numeroloji bir hesap disiplinidir: önce sayıların doğru hesaplanması gerekir. Bu rapor Pisagor sisteminin standart kurallarını birebir uygular.",
+   "hazir": "Numerology is a discipline of calculation: the numbers have to be calculated correctly first. This report applies the standard rules of the Pythagorean system exactly."
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "Numeroloji bir hesap disiplinidir: önce sayıların doğru hesaplanması gerekir. Bu rapor Pisagor sisteminin standart kurallarını birebir uygular."
+   "tr": "Pisagor sistemi",
+   "hazir": "The Pythagorean system"
   },
   {
    "id": 112,
    "tur": "html",
-   "tr": "Pisagor sistemi"
+   "tr": "Batı numerolojisinin en yaygın sistemi olan Pisagor harf tablosu ve indirgeme kuralları kullanılır; usta sayılar (11, 22, 33) korunur.",
+   "hazir": "It uses the Pythagorean letter table and reduction rules, the most widely used system in Western numerology; master numbers (11, 22, 33) are preserved."
   },
   {
    "id": 113,
    "tur": "html",
-   "tr": "Batı numerolojisinin en yaygın sistemi olan Pisagor harf tablosu ve indirgeme kuralları kullanılır; usta sayılar (11, 22, 33) korunur."
+   "tr": "Türkçe harfler doğru işlenir",
+   "hazir": "Every letter handled correctly"
   },
   {
    "id": 114,
    "tur": "html",
-   "tr": "Türkçe harfler doğru işlenir"
+   "tr": "Ç, Ğ, İ, Ö, Ş, Ü harfleri en yakın Latin karşılığıyla hesaplanır; sesli harfler Türkçe ünlülere göre ayrılır.",
+   "hazir": "Turkish letters such as Ç, Ğ, İ, Ö, Ş and Ü are calculated with their closest Latin equivalent, and vowels are identified correctly, Turkish vowels included."
   },
   {
    "id": 115,
    "tur": "html",
-   "tr": "Ç, Ğ, İ, Ö, Ş, Ü harfleri en yakın Latin karşılığıyla hesaplanır; sesli harfler Türkçe ünlülere göre ayrılır."
+   "tr": "Karmik borç iki yöntemle",
+   "hazir": "Karmic debt checked two ways"
   },
   {
    "id": 116,
    "tur": "html",
-   "tr": "Karmik borç iki yöntemle"
+   "tr": "Karmik borç sayıları hem tüm harflerin toplamından hem isim parçalarının ayrı ayrı toplamından kontrol edilir; hiçbiri gözden kaçmaz.",
+   "hazir": "Karmic debt numbers are checked both from the total of all the letters and from each part of your name separately, so none slip through."
   },
   {
    "id": 117,
    "tur": "html",
-   "tr": "Karmik borç sayıları hem tüm harflerin toplamından hem isim parçalarının ayrı ayrı toplamından kontrol edilir; hiçbiri gözden kaçmaz."
+   "tr": "Doğum saati gerekmez",
+   "hazir": "No birth time needed"
   },
   {
    "id": 118,
    "tur": "html",
-   "tr": "Doğum saati gerekmez"
+   "tr": "Yalnızca doğumdaki tam adın ve doğum tarihin yeterli. Kişisel yıl ve aylar takvim yılına göre hesaplanır.",
+   "hazir": "All you need is your full birth name and your birth date. Personal years and months are calculated by calendar year."
   },
   {
    "id": 119,
    "tur": "html",
-   "tr": "Yalnızca doğumdaki tam adın ve doğum tarihin yeterli. Kişisel yıl ve aylar takvim yılına göre hesaplanır."
+   "tr": "Kimler için?",
+   "hazir": "Who is it for?"
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "Kimler için?"
+   "tr": "Kendini tanımak isteyen",
+   "hazir": "Wanting to know yourself"
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "Kendini tanımak isteyen"
+   "tr": "Güçlü yanlarını, iç ihtiyacını ve hayat yolunu sayıların diliyle görmek isteyenlere.",
+   "hazir": "For anyone who wants to see their strengths, inner needs and life path in the language of numbers."
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "Güçlü yanlarını, iç ihtiyacını ve hayat yolunu sayıların diliyle görmek isteyenlere."
+   "tr": "Yılını planlamak isteyen",
+   "hazir": "Anyone who wants to plan their year"
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "Yılını planlamak isteyen"
+   "tr": "Bu yılın ve önümüzdeki ayların temasını bilmek isteyenlere.",
+   "hazir": "For anyone who wants to know the theme of this year and the months ahead."
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "Bu yılın ve önümüzdeki ayların temasını bilmek isteyenlere."
+   "tr": "Anlamlı bir hediye arayan",
+   "hazir": "Looking for a meaningful gift"
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "Anlamlı bir hediye arayan"
+   "tr": "Sevdiğin biri için: yalnızca tam adı ve doğum tarihi yeterli.",
+   "hazir": "For someone you love: all you need is their full name and birth date."
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "Sevdiğin biri için: yalnızca tam adı ve doğum tarihi yeterli."
+   "tr": "Nasıl çalışır?",
+   "hazir": "How does it work?"
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "Nasıl çalışır?"
+   "tr": "Üç adımda raporun e-postanda.",
+   "hazir": "Your report in your inbox in three steps."
   },
   {
    "id": 128,
    "tur": "html",
-   "tr": "Üç adımda raporun e-postanda."
+   "tr": "Bilgilerini gir",
+   "hazir": "Enter your details"
   },
   {
    "id": 129,
    "tur": "html",
-   "tr": "Bilgilerini gir"
+   "tr": "Doğumdaki tam adın (nüfusta kayıtlı ad ve soyad) ve doğum tarihin. Doğum saati ya da yeri gerekmez.",
+   "hazir": "Your full birth name (first and last name as registered at birth) and your birth date. No birth time or place needed."
   },
   {
    "id": 130,
    "tur": "html",
-   "tr": "Doğumdaki tam adın (nüfusta kayıtlı ad ve soyad) ve doğum tarihin. Doğum saati ya da yeri gerekmez."
+   "tr": "Güvenle öde",
+   "hazir": "Pay securely"
   },
   {
    "id": 131,
    "tur": "html",
-   "tr": "Güvenle öde"
+   "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz.",
+   "hazir": "Complete your payment by card through our secure checkout. Your card details are never stored."
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz."
+   "tr": "Hazır olunca e-postanda",
+   "hazir": "In your inbox when it’s ready"
   },
   {
    "id": 133,
    "tur": "html",
-   "tr": "Hazır olunca e-postanda"
+   "tr": "Raporun sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin.",
+   "hazir": "Your report is prepared just for you and sent to your inbox as a PDF when it’s ready. It’s yours to keep."
   },
   {
    "id": 134,
    "tur": "html",
-   "tr": "Raporun sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin."
+   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=numeroloji\">✦ Raporumu Hazırlat — ₺250</a>\n  ",
+   "hazir": "\n    <a class=\"dh-btn\" href=\"order.html?type=numeroloji\">✦ Get My Report — {{PRICE:numeroloji}}</a>\n  "
   },
   {
    "id": 135,
-   "tur": "html",
-   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=numeroloji\">✦ Raporumu Hazırlat — ₺250</a>\n  "
-  },
-  {
-   "id": 136,
    "tur": "html",
    "tr": "Sıkça sorulan sorular",
    "hazir": "Frequently asked questions"
   },
   {
+   "id": 136,
+   "tur": "html",
+   "tr": "Aklına takılanların cevabı burada.",
+   "hazir": "Answers to the questions on your mind."
+  },
+  {
    "id": 137,
    "tur": "html",
-   "tr": "Aklına takılanların cevabı burada."
+   "tr": "Satın almadan önce örnek rapor görebilir miyim?",
+   "hazir": "Can I see a sample report before I buy?"
   },
   {
    "id": 138,
    "tur": "html",
-   "tr": "Satın almadan önce örnek rapor görebilir miyim?"
+   "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır.",
+   "hazir": "Yes. Use the “See the 3-page sample report” button on this page to open a 3-page sample version taken from a real report, using “Sample Person” details. The sample shows you 3 pages of the report; yours is fully personalized and prepared at full length."
   },
   {
    "id": 139,
    "tur": "html",
-   "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır."
+   "tr": "Hangi ismimi yazmalıyım?",
+   "hazir": "Which name should I use?"
   },
   {
    "id": 140,
    "tur": "html",
-   "tr": "Hangi ismimi yazmalıyım?"
+   "tr": "Doğumdaki tam adını, yani nüfusta kayıtlı ad ve soyadını yaz (evlilikle değişmiş olsa bile doğumdaki soyadını). Numerolojide İfade, Ruh ve Kişilik sayıları bu isimden hesaplanır.",
+   "hazir": "Use your full birth name, meaning the first and last name you were registered with at birth (your birth surname, even if it changed with marriage). In numerology, the Expression, Soul Urge and Personality numbers are calculated from this name."
   },
   {
    "id": 141,
    "tur": "html",
-   "tr": "Doğumdaki tam adını, yani nüfusta kayıtlı ad ve soyadını yaz (evlilikle değişmiş olsa bile doğumdaki soyadını). Numerolojide İfade, Ruh ve Kişilik sayıları bu isimden hesaplanır."
+   "tr": "Doğum saatim gerekli mi?",
+   "hazir": "Do I need my birth time?"
   },
   {
    "id": 142,
    "tur": "html",
-   "tr": "Doğum saatim gerekli mi?"
+   "tr": "Hayır. Bu rapor yalnızca tam adın ve doğum tarihinle hazırlanır; doğum saati ya da yeri gerekmez.",
+   "hazir": "No. This report is prepared from your full name and birth date only; no birth time or place is needed."
   },
   {
    "id": 143,
    "tur": "html",
-   "tr": "Hayır. Bu rapor yalnızca tam adın ve doğum tarihinle hazırlanır; doğum saati ya da yeri gerekmez."
+   "tr": "Kader Matrisi raporundan farkı ne?",
+   "hazir": "How is it different from the Destiny Matrix report?"
   },
   {
    "id": 144,
    "tur": "html",
-   "tr": "Kader Matrisi raporundan farkı ne?"
+   "tr": "Kader Matrisi, doğum tarihinden 22 Arkana ile hesaplanan ayrı bir yöntemdir. Kişisel Numeroloji ise Pisagor sistemiyle hem isminden hem doğum tarihinden hesaplanan sayıları anlatır. İkisi farklı sorulara cevap verir.",
+   "hazir": "The Destiny Matrix is a separate method, calculated from your birth date with the 22 Arcana. Personal Numerology explains the numbers calculated with the Pythagorean system from both your name and your birth date. The two answer different questions."
   },
   {
    "id": 145,
    "tur": "html",
-   "tr": "Kader Matrisi, doğum tarihinden 22 Arkana ile hesaplanan ayrı bir yöntemdir. Kişisel Numeroloji ise Pisagor sistemiyle hem isminden hem doğum tarihinden hesaplanan sayıları anlatır. İkisi farklı sorulara cevap verir."
+   "tr": "Raporum ne kadar sürede gelir?",
+   "hazir": "How soon will I get my report?"
   },
   {
    "id": 146,
    "tur": "html",
-   "tr": "Raporum ne kadar sürede gelir?"
+   "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir. Gelen kutunda göremezsen spam / gereksiz ya da \"Tanıtımlar\" klasörünü kontrol etmeyi unutma.",
+   "hazir": "Once your payment is confirmed, your report is prepared just for you and emailed as a PDF as soon as it's ready. If you don't see it in your inbox, check your spam/junk or \"Promotions\" folder."
   },
   {
    "id": 147,
    "tur": "html",
-   "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir. Gelen kutunda göremezsen spam / gereksiz ya da \"Tanıtımlar\" klasörünü kontrol etmeyi unutma."
+   "tr": "Rapor hangi formatta ve ne kadar uzunlukta geliyor?",
+   "hazir": "What format is the report, and how long is it?"
   },
   {
    "id": 148,
    "tur": "html",
-   "tr": "Rapor hangi formatta ve ne kadar uzunlukta geliyor?"
+   "tr": "Rapor e-postana PDF olarak gelir ve 13+ sayfadır (verinin yoğunluğuna göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsin.",
+   "hazir": "Your report is delivered to your inbox as a PDF and runs 13+ pages (it may be a little longer depending on how much your chart has to say). You can read it comfortably on a computer, on your phone or in print, and keep it forever."
   },
   {
    "id": 149,
    "tur": "html",
-   "tr": "Rapor e-postana PDF olarak gelir ve 13+ sayfadır (verinin yoğunluğuna göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsin."
+   "tr": "Ödeme güvenli mi?",
+   "hazir": "Is payment secure?"
   },
   {
    "id": 150,
    "tur": "html",
-   "tr": "Ödeme güvenli mi?"
+   "tr": "Evet. Ödemen güvenli ödeme altyapısı üzerinden, SSL şifrelemeyle alınır; kart bilgilerin tarafımızca saklanmaz. Bilgilerin yalnızca raporunu hazırlamak için kullanılır, üçüncü kişilerle paylaşılmaz.",
+   "hazir": "Yes. Payment goes through secure checkout with SSL encryption, and we never store your card details. Your information is used only to prepare your report and is never shared with third parties."
   },
   {
    "id": 151,
    "tur": "html",
-   "tr": "Evet. Ödemen güvenli ödeme altyapısı üzerinden, SSL şifrelemeyle alınır; kart bilgilerin tarafımızca saklanmaz. Bilgilerin yalnızca raporunu hazırlamak için kullanılır, üçüncü kişilerle paylaşılmaz."
+   "tr": "İade veya iptal mümkün mü?",
+   "hazir": "Can I get a refund or cancel?"
   },
   {
    "id": 152,
    "tur": "html",
-   "tr": "İade veya iptal mümkün mü?"
+   "tr": "Raporlar sana özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>.",
+   "hazir": "Reports are personalized digital products created on demand, so they can't be refunded once they've been generated. But if a technical error means your report isn't generated or doesn't reach you, we'll generate it again or refund you. You'll find the details in our <a href=\"mesafeli-satis.html\">Terms of Sale</a>."
   },
   {
    "id": 153,
-   "tur": "html",
-   "tr": "Raporlar sana özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>."
+   "tur": "attr",
+   "tr": "Konuyu yakından tanı",
+   "ad": "aria-label",
+   "hazir": "Get to know the topic"
   },
   {
    "id": 154,
-   "tur": "attr",
+   "tur": "html",
    "tr": "Konuyu yakından tanı",
-   "ad": "aria-label"
+   "hazir": "Get to know the topic"
   },
   {
    "id": 155,
    "tur": "html",
-   "tr": "Konuyu yakından tanı"
+   "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır.",
+   "hazir": "Before you get your report, or while you read it, these guides and free tools explain the basics in plain language."
   },
   {
    "id": 156,
    "tur": "html",
-   "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır."
+   "tr": "<a href=\"/bebek-ismi-numeroloji.html\">Bebeğime hangi ismi koymalıyım?</a><a href=\"/numeroloji-nedir.html\">Numeroloji nedir?</a><a href=\"/yasam-yolu-sayisi-nedir.html\">Yaşam yolu sayısı nedir?</a><a href=\"/numerolojide-sayilarin-anlami.html\">Sayıların anlamı</a><a href=\"/isim-numerolojisi.html\">İsim numerolojisi</a><a href=\"/yasam-yolu.html\">Yaşam yolu sayını hesapla</a>",
+   "hazir": "<a href=\"/bebek-ismi-numeroloji.html\">What should I name my baby?</a><a href=\"/numeroloji-nedir.html\">What is numerology?</a><a href=\"/yasam-yolu-sayisi-nedir.html\">What is a Life Path Number?</a><a href=\"/numerolojide-sayilarin-anlami.html\">Number meanings</a><a href=\"/isim-numerolojisi.html\">Name numerology</a><a href=\"/yasam-yolu.html\">Calculate your Life Path Number</a>"
   },
   {
    "id": 157,
-   "tur": "html",
-   "tr": "<a href=\"/bebek-ismi-numeroloji.html\">Bebeğime hangi ismi koymalıyım?</a><a href=\"/numeroloji-nedir.html\">Numeroloji nedir?</a><a href=\"/yasam-yolu-sayisi-nedir.html\">Yaşam yolu sayısı nedir?</a><a href=\"/numerolojide-sayilarin-anlami.html\">Sayıların anlamı</a><a href=\"/isim-numerolojisi.html\">İsim numerolojisi</a><a href=\"/yasam-yolu.html\">Yaşam yolu sayını hesapla</a>"
-  },
-  {
-   "id": 158,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
+   "id": 158,
+   "tur": "html",
+   "tr": "Tamamlayıcı raporlar",
+   "hazir": "Complementary reports"
+  },
+  {
    "id": 159,
    "tur": "html",
-   "tr": "Tamamlayıcı raporlar"
+   "tr": "Bu raporla birlikte iyi gider",
+   "hazir": "Pairs well with this report"
   },
   {
    "id": 160,
    "tur": "html",
-   "tr": "Bu raporla birlikte iyi gider"
+   "tr": "<b>Kader Matrisi</b><span>22 Büyük Arkana oktagramı: karmik kuyruk, aşk-para-yetenek hatları, çakralar, blokajlar ve yaş dönemleri.</span><em>24+ sayfa PDF · ₺300</em>",
+   "hazir": "<b>Destiny Matrix</b><span>The 22 Major Arcana octagram: karmic tail, love, money and talent lines, chakras, blocks and age periods.</span><em>24+ page PDF · {{PRICE:matrix}}</em>"
   },
   {
    "id": 161,
-   "tur": "html",
-   "tr": "<b>Kader Matrisi</b><span>22 Büyük Arkana oktagramı: karmik kuyruk, aşk-para-yetenek hatları, çakralar, blokajlar ve yaş dönemleri.</span><em>24+ sayfa PDF · ₺300</em>"
-  },
-  {
-   "id": 162,
    "tur": "html",
    "tr": "<b>Doğum Haritası Analizi (Haritanı Tanı)</b><span>Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.</span><em>20+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Birth Chart Report</b><span>Sun, Moon and rising sign, a reading of each of the 12 houses, love, career, money, life purpose and dated forecasts for the next 12 months.</span><em>20+ page PDF · {{PRICE:natal}}</em>"
   },
   {
-   "id": 163,
+   "id": 162,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 163,
+   "tur": "html",
+   "tr": "Sayıların senin hikâyeni anlatıyor",
+   "hazir": "Your numbers tell your story"
+  },
+  {
    "id": 164,
    "tur": "html",
-   "tr": "Sayıların senin hikâyeni anlatıyor"
+   "tr": "İsminin ve doğum tarihinin taşıdığı sayıların sana ne söylediğini birlikte çözelim.",
+   "hazir": "Let's decode together what the numbers in your name and birth date are telling you."
   },
   {
    "id": 165,
    "tur": "html",
-   "tr": "İsminin ve doğum tarihinin taşıdığı sayıların sana ne söylediğini birlikte çözelim."
+   "tr": "<b>₺250</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:transit}}</b> · one-time payment"
   },
   {
    "id": 166,
    "tur": "html",
-   "tr": "<b>₺250</b> · tek seferlik ödeme"
+   "tr": "✦ Raporumu Hazırlat",
+   "hazir": "✦ Get My Report"
   },
   {
    "id": 167,
    "tur": "html",
-   "tr": "✦ Raporumu Hazırlat"
+   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin",
+   "hazir": "Delivered to your inbox when ready · a PDF that’s yours to keep"
   },
   {
    "id": 168,
    "tur": "html",
-   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin"
+   "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  ",
+   "hazir": "\n    Astro Yuvam reports are meant for self-awareness and guidance. They don't make definite predictions and are not a substitute for medical, psychological, legal or financial advice. Your decisions are always your own.\n  "
   },
   {
    "id": 169,
    "tur": "html",
-   "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  "
+   "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n",
+   "hazir": "\n  © 2026 Astro Yuvam — All rights reserved.<br>\n  <a href=\"/hakkimizda.html\">About Us</a> · <a href=\"/fiyatlar.html\">Prices</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Free Tools</a><br>\n  <a href=\"gizlilik-kvkk.html\">Privacy Policy</a> ·\n  <a href=\"mesafeli-satis.html\">Distance Sales Agreement</a>\n"
   },
   {
    "id": 170,
-   "tur": "html",
-   "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n"
-  },
-  {
-   "id": 171,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 172,
+   "id": 171,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 173,
+   "id": 172,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 174,
+   "id": 173,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"
+  },
+  {
+   "id": 174,
+   "tur": "js",
+   "tr": "\"ornek-numeroloji-raporu.pdf\"",
+   "baglam": "addEventListener(\"load\",function(){setTimeout(function(){try{fetch(\"ornek-numeroloji-raporu.pdf\",{method:\"HEAD\"}).then(function(r){if(r.ok)document.getElementById(\"ornek-pdf\")."
   }
  ]
 }

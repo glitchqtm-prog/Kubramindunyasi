@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Astrokartografi Raporu – Dünyada Senin Yerin, 13+ Sayfa PDF | Astro Yuvam"
+   "tr": "Astrokartografi Raporu – Dünyada Senin Yerin, 13+ Sayfa PDF | Astro Yuvam",
+   "hazir": "Astrocartography Report: Your Best Cities in the World | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Doğum anındaki gökyüzünden 40 gezegen hattını dünya ve Türkiye–Avrupa haritalarında gösteren kişiye özel astrokartografi raporu. 81 il ve 170 dünya şehri gerçek km mesafesiyle; aşk, kariyer, para ve huzur için en iyi şehirlerin.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "A personal astrocartography report: 40 planetary lines from your birth sky, real distances to 170 world cities, and your best places for love, career and money."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Astrokartografi Raporu – Dünyada Senin Yerin, 13+ Sayfa PDF | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Astrocartography Report – Your Place in the World, 13+ Page PDF | Astro Yuvam"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Doğum anındaki gökyüzünden 40 gezegen hattını dünya ve Türkiye–Avrupa haritalarında gösteren kişiye özel astrokartografi raporu. 81 il ve 170 dünya şehri gerçek km mesafesiyle; aşk, kariyer, para ve huzur için en iyi şehirlerin.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "A personal astrocartography report: 40 planetary lines from your birth sky, real distances to 170 world cities, and your best places for love, career and money."
   },
   {
    "id": 9,
@@ -60,6 +65,11 @@
    "tr": [
     "Kişiye Özel Astrokartografi Raporu",
     "Doğum anındaki gökyüzünden 40 gezegen hattını dünya ve Türkiye–Avrupa haritalarında gösteren kişiye özel astrokartografi raporu. 81 il ve 170 dünya şehri gerçek km mesafesiyle; aşk, kariyer, para ve huzur için en iyi şehirlerin.",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Personal Astrocartography Report",
+    "A personal astrocartography report: 40 planetary lines from your birth sky, real distances to 170 world cities, and your best places for love, career and money.",
     "Astro Yuvam"
    ]
   },
@@ -123,845 +133,1001 @@
   {
    "id": 19,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 20,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 20,
+   "tur": "html",
+   "tr": "Astrokartografi · PDF Rapor",
+   "hazir": "Astrocartography · PDF Report"
+  },
+  {
    "id": 21,
    "tur": "html",
-   "tr": "Astrokartografi · PDF Rapor"
+   "tr": "Dünyanın neresinde <em>çiçek açarsın?</em>",
+   "hazir": "Where in the world do you <em>bloom?</em>"
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "Dünyanın neresinde <em>çiçek açarsın?</em>"
+   "tr": "Doğduğun anın gökyüzü dünyanın her yerine aynı etkiyle yayılmaz. Bu rapor <b style=\"color:var(--dh-ink)\">40 gezegen hattını</b> haritada gösterir ve hangi şehirde parladığını, hangisinde zorlandığını net olarak söyler.",
+   "hazir": "The sky at the moment you were born doesn't spread across the world with the same effect everywhere. This report shows <b style=\"color:var(--dh-ink)\">40 planetary lines</b> on a map and tells you clearly which cities make you shine and which ones challenge you."
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "Doğduğun anın gökyüzü dünyanın her yerine aynı etkiyle yayılmaz. Bu rapor <b style=\"color:var(--dh-ink)\">40 gezegen hattını</b> haritada gösterir ve hangi şehirde parladığını, hangisinde zorlandığını net olarak söyler."
+   "tr": "\n    <span><b>13+</b> sayfa</span><span><b>40</b> gezegen hattı</span><span><b>81</b> il + <b>170</b> dünya şehri</span><span><b>2</b> harita: dünya ve Türkiye–Avrupa</span><span>E-postana <b>PDF</b></span><span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  ",
+   "hazir": "\n    <span><b>13+</b> pages</span><span><b>40</b> planetary lines</span><span><b>81</b> Turkish provinces + <b>170</b> world cities</span><span><b>2</b> maps: world and Turkey–Europe</span><span><b>PDF</b> to your inbox</span><span>📄 <b>3</b>-page sample version</span>\n  "
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "\n    <span><b>13+</b> sayfa</span><span><b>40</b> gezegen hattı</span><span><b>81</b> il + <b>170</b> dünya şehri</span><span><b>2</b> harita: dünya ve Türkiye–Avrupa</span><span>E-postana <b>PDF</b></span><span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  "
+   "tr": "<b>₺450</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:secim}}</b> · one-time payment"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "<b>₺450</b> · tek seferlik ödeme"
+   "tr": "✦ Raporumu Hazırlat",
+   "hazir": "✦ Get My Report"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "✦ Raporumu Hazırlat"
+   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin",
+   "hazir": "Delivered to your inbox when ready · a PDF that’s yours to keep"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin"
+   "tr": "Tamamen kişiye özel",
+   "hazir": "Fully personalized"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "Tamamen kişiye özel"
+   "tr": "Senin doğum anına göre baştan hesaplanır",
+   "hazir": "Calculated from scratch for your moment of birth"
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Senin doğum anına göre baştan hesaplanır"
+   "tr": "E-postana PDF",
+   "hazir": "PDF to your inbox"
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "E-postana PDF"
+   "tr": "Hazır olduğunda e-postana gönderilir",
+   "hazir": "Sent to your inbox as soon as it’s ready"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Hazır olduğunda e-postana gönderilir"
+   "tr": "Güvenli ödeme",
+   "hazir": "Secure checkout"
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Güvenli ödeme"
+   "tr": "SSL şifreli · kart bilgisi saklanmaz",
+   "hazir": "SSL encrypted · card details never stored"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "SSL şifreli · kart bilgisi saklanmaz"
+   "tr": "Ömür boyu erişim",
+   "hazir": "Lifetime access"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Ömür boyu erişim"
+   "tr": "PDF senin — istediğin zaman tekrar oku",
+   "hazir": "The PDF is yours — reread it any time"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "PDF senin — istediğin zaman tekrar oku"
+   "tr": "İlk sayfada net cevabın",
+   "hazir": "A clear answer on page one"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "İlk sayfada net cevabın"
+   "tr": "Raporun ilk sayfası uzun uzun okumadan cevabı verir: her hayat alanı için sana en iyi gelen şehir, hangi hat nedeniyle ve kaç km mesafede olduğu.",
+   "hazir": "The first page of the report gives you the answer without a long read: the city that suits you best for each area of life, which line is behind it, and how many km away it runs."
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Raporun ilk sayfası uzun uzun okumadan cevabı verir: her hayat alanı için sana en iyi gelen şehir, hangi hat nedeniyle ve kaç km mesafede olduğu."
+   "tr": "Kısa ve net cevap",
+   "hazir": "The short answer"
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "Kısa ve net cevap"
+   "tr": "Senin şehirlerin",
+   "hazir": "Your cities"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "Senin şehirlerin"
+   "tr": "Türkiye'de sana en iyi gelen şehir",
+   "hazir": "Your best city in Turkey"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "Türkiye'de sana en iyi gelen şehir"
+   "tr": "İzmir",
+   "hazir": "Izmir"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "İzmir"
+   "tr": "Venüs MC (140 km) · Jüpiter ASC (260 km)",
+   "hazir": "Venus MC (140 km) · Jupiter ASC (260 km)"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "Venüs MC (140 km) · Jüpiter ASC (260 km)"
+   "tr": "Dünyada sana en iyi gelen şehir",
+   "hazir": "Your best city in the world"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "Dünyada sana en iyi gelen şehir"
+   "tr": "Lizbon, Portekiz",
+   "hazir": "Lisbon, Portugal"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "Lizbon, Portekiz"
+   "tr": "Jüpiter DSC (60 km)",
+   "hazir": "Jupiter DSC (60 km)"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Jüpiter DSC (60 km)"
+   "tr": "Aşk ve ilişki için (yurt dışı)",
+   "hazir": "For love and relationships (abroad)"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "Aşk ve ilişki için (yurt dışı)"
+   "tr": "Barselona, İspanya",
+   "hazir": "Barcelona, Spain"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Barselona, İspanya"
+   "tr": "Venüs DSC (90 km)",
+   "hazir": "Venus DSC (90 km)"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Venüs DSC (90 km)"
+   "tr": "Kariyer ve görünürlük için (Türkiye)",
+   "hazir": "For career and visibility (Turkey)"
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "Kariyer ve görünürlük için (Türkiye)"
+   "tr": "Ankara",
+   "hazir": "Ankara"
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Ankara"
+   "tr": "Güneş MC (120 km)",
+   "hazir": "Sun MC (120 km)"
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "Güneş MC (120 km)"
+   "tr": "Dikkatli olman gereken yer",
+   "hazir": "Where to be careful"
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "Dikkatli olman gereken yer"
+   "tr": "Reykjavik, İzlanda",
+   "hazir": "Reykjavik, Iceland"
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "Reykjavik, İzlanda"
+   "tr": "Satürn ASC (40 km)",
+   "hazir": "Saturn ASC (40 km)"
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "Satürn ASC (40 km)"
+   "tr": "Örnek görünüm — seninki kendi doğum anından hesaplanır.",
+   "hazir": "Sample view — yours is calculated from your own moment of birth."
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "Örnek görünüm — seninki kendi doğum anından hesaplanır."
+   "tr": "Tam olarak ne alıyorsun?",
+   "hazir": "What exactly do you get?"
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "Tam olarak ne alıyorsun?"
+   "tr": "Raporun içindeki her bölümü satın almadan önce burada görüyorsun. Hatların yalnızca haritada değil, senin hayatında ne anlama geldiği de tek tek anlatılır.",
+   "hazir": "You see every section of the report here before you buy. It explains each line one by one, not just on the map but in terms of what it means for your life."
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "Raporun içindeki her bölümü satın almadan önce burada görüyorsun. Hatların yalnızca haritada değil, senin hayatında ne anlama geldiği de tek tek anlatılır."
+   "tr": "sayfa",
+   "hazir": "pages"
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "sayfa"
+   "tr": "gezegen hattı",
+   "hazir": "planetary lines"
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "gezegen hattı"
+   "tr": "şehir taraması",
+   "hazir": "cities scanned"
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "şehir taraması"
+   "tr": "renkli harita",
+   "hazir": "color maps"
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "renkli harita"
+   "tr": "I",
+   "hazir": "I"
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "I"
+   "tr": "Dünya Haritandaki Hatların",
+   "hazir": "Your Lines on the World Map"
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "Dünya Haritandaki Hatların"
+   "tr": "Doğum anındaki 10 gezegenin 4 köşe hattı (MC, IC, Yükselen, Alçalan) dünya haritasında, renkli ve okunaklı biçimde.",
+   "hazir": "The 4 angular lines (MC, IC, Ascendant, Descendant) of the 10 planets at your birth, on a world map, in clear color."
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "Doğum anındaki 10 gezegenin 4 köşe hattı (MC, IC, Yükselen, Alçalan) dünya haritasında, renkli ve okunaklı biçimde."
+   "tr": "Dünya haritası: 40 hattın tamamı",
+   "hazir": "World map: all 40 lines"
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "Dünya haritası: 40 hattın tamamı"
+   "tr": "Hat kesişimleri (paranlar) işaretli",
+   "hazir": "Line crossings (parans) marked"
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "Hat kesişimleri (paranlar) işaretli"
+   "tr": "Doğum yerin ve öne çıkan şehirlerin haritada",
+   "hazir": "Your birthplace and standout cities on the map"
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "Doğum yerin ve öne çıkan şehirlerin haritada"
+   "tr": "Haritanın büyük resmi: hangi hatlar dünyana yakın",
+   "hazir": "The big picture: which lines run close to your world"
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "Haritanın büyük resmi: hangi hatlar dünyana yakın"
+   "tr": "II",
+   "hazir": "II"
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "II"
+   "tr": "Türkiye ve Yakın Çevren",
+   "hazir": "Turkey and the Surrounding Region"
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Türkiye ve Yakın Çevren"
+   "tr": "Türkiye ve Avrupa için yakın plan harita; Türkiye'den geçen hatlar ve Türkiye'deki en uyumlu şehirlerin.",
+   "hazir": "A close-up map of Turkey and Europe; the lines that cross Turkey and your most compatible cities there."
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "Türkiye ve Avrupa için yakın plan harita; Türkiye'den geçen hatlar ve Türkiye'deki en uyumlu şehirlerin."
+   "tr": "Türkiye–Avrupa yakın plan haritası",
+   "hazir": "Turkey–Europe close-up map"
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "Türkiye–Avrupa yakın plan haritası"
+   "tr": "Türkiye'den geçen hatlar ve geçtiği iller",
+   "hazir": "Lines that cross Turkey and the provinces they pass through"
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "Türkiye'den geçen hatlar ve geçtiği iller"
+   "tr": "Türkiye'de sana en uyumlu 5 şehir",
+   "hazir": "Your 5 most compatible cities in Turkey"
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "Türkiye'de sana en uyumlu 5 şehir"
+   "tr": "Her şehrin neden uyumlu olduğu (hat ve km)",
+   "hazir": "Why each city suits you (line and km)"
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "Her şehrin neden uyumlu olduğu (hat ve km)"
+   "tr": "III",
+   "hazir": "III"
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "III"
+   "tr": "Doğduğun Yer ve Yaşadığın Şehir",
+   "hazir": "Where You Were Born and Where You Live"
   },
   {
    "id": 77,
    "tur": "html",
-   "tr": "Doğduğun Yer ve Yaşadığın Şehir"
+   "tr": "Kökün olan doğum yerin ve şu an yaşadığın şehir: orada hangi hatlar etkili, haritan orada nasıl çalışıyor.",
+   "hazir": "Your birthplace, where your roots are, and the city you live in now: which lines are active there and how your chart works in that place."
   },
   {
    "id": 78,
    "tur": "html",
-   "tr": "Kökün olan doğum yerin ve şu an yaşadığın şehir: orada hangi hatlar etkili, haritan orada nasıl çalışıyor."
+   "tr": "Doğum yerinde etkili hatlar",
+   "hazir": "Lines active at your birthplace"
   },
   {
    "id": 79,
    "tur": "html",
-   "tr": "Doğum yerinde etkili hatlar"
+   "tr": "Yaşadığın şehirde öne çıkan enerjiler",
+   "hazir": "The energies that stand out where you live"
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "Yaşadığın şehirde öne çıkan enerjiler"
+   "tr": "O şehirdeki yükselenin ve MC'n (yeniden konumlanmış harita)",
+   "hazir": "Your Ascendant and MC in that city (relocated chart)"
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "O şehirdeki yükselenin ve MC'n (yeniden konumlanmış harita)"
+   "tr": "Köşelere giren gezegenler",
+   "hazir": "Planets moving onto the angles"
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "Köşelere giren gezegenler"
+   "tr": "IV",
+   "hazir": "IV"
   },
   {
    "id": 83,
    "tur": "html",
-   "tr": "IV"
+   "tr": "Senin İçin En Güçlü Şehirler",
+   "hazir": "Your Strongest Cities"
   },
   {
    "id": 84,
    "tur": "html",
-   "tr": "Senin İçin En Güçlü Şehirler"
+   "tr": "Türkiye'de ve dünyada sana en iyi gelen 3–5 şehir; her biri derinlemesine, aydınlık ve gölge yüzüyle.",
+   "hazir": "The 3–5 cities that suit you best, in Turkey and around the world, each explored in depth, with its bright and shadow sides."
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "Türkiye'de ve dünyada sana en iyi gelen 3–5 şehir; her biri derinlemesine, aydınlık ve gölge yüzüyle."
+   "tr": "O şehrin sana açtığı kapı",
+   "hazir": "The door that city opens for you"
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "O şehrin sana açtığı kapı"
+   "tr": "Orada yaşarsan somut hayat senaryoları",
+   "hazir": "Concrete life scenarios if you lived there"
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "Orada yaşarsan somut hayat senaryoları"
+   "tr": "Bu çekimin sende neden var olduğu",
+   "hazir": "Why you have this pull"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "Bu çekimin sende neden var olduğu"
+   "tr": "O şehirden en iyi şekilde yararlanmanın yolu",
+   "hazir": "How to make the most of that city"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "O şehirden en iyi şekilde yararlanmanın yolu"
+   "tr": "V",
+   "hazir": "V"
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "V"
+   "tr": "Hayatının Alanlarına Göre Şehirlerin",
+   "hazir": "Your Cities by Area of Life"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "Hayatının Alanlarına Göre Şehirlerin"
+   "tr": "Her hayat alanı için ayrı ayrı: sana en iyi gelen şehirler, hem Türkiye'de hem dünyada.",
+   "hazir": "For each area of life separately: the cities that suit you best, both in Turkey and around the world."
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Her hayat alanı için ayrı ayrı: sana en iyi gelen şehirler, hem Türkiye'de hem dünyada."
+   "tr": "Aşk ve ilişki",
+   "hazir": "Love and relationships"
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "Aşk ve ilişki"
+   "tr": "Kariyer ve görünürlük",
+   "hazir": "Career and visibility"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "Kariyer ve görünürlük"
+   "tr": "Para ve bolluk",
+   "hazir": "Money and abundance"
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "Para ve bolluk"
+   "tr": "Huzur, yuva ve aidiyet",
+   "hazir": "Peace, home and belonging"
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "Huzur, yuva ve aidiyet"
+   "tr": "Yaratıcılık ve ilham",
+   "hazir": "Creativity and inspiration"
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "Yaratıcılık ve ilham"
+   "tr": "İç yolculuk ve dönüşüm",
+   "hazir": "Inner work and transformation"
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "İç yolculuk ve dönüşüm"
+   "tr": "VI",
+   "hazir": "VI"
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "VI"
+   "tr": "Dikkat, Aklındaki Şehirler ve Rehber",
+   "hazir": "Places to Watch, the Cities on Your Mind, and Your Guide"
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "Dikkat, Aklındaki Şehirler ve Rehber"
+   "tr": "Zorlayıcı hatların geçtiği yerler, aklındaki en fazla 3 şehrin sana ne getireceği ve seyahat–taşınma rehberin.",
+   "hazir": "Places where challenging lines run, what up to 3 cities you have in mind would bring you, and your travel and relocation guide."
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "Zorlayıcı hatların geçtiği yerler, aklındaki en fazla 3 şehrin sana ne getireceği ve seyahat–taşınma rehberin."
+   "tr": "Dikkatli olman gereken yerler ve nasıl yönetilir",
+   "hazir": "Places to be careful and how to handle them"
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "Dikkatli olman gereken yerler ve nasıl yönetilir"
+   "tr": "Aklındaki şehirler için net hüküm",
+   "hazir": "A clear verdict on the cities on your mind"
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Aklındaki şehirler için net hüküm"
+   "tr": "Tatil, iş seyahati ve taşınma için pratik öneriler",
+   "hazir": "Practical tips for vacations, business trips and relocating"
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "Tatil, iş seyahati ve taşınma için pratik öneriler"
+   "tr": "Teknik ek: 40 hattın boylamları ve en yakın şehirler",
+   "hazir": "Technical appendix: the longitudes of all 40 lines and the nearest cities"
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "Teknik ek: 40 hattın boylamları ve en yakın şehirler"
+   "tr": "Her hat için şehre olan <b style=\"color:var(--dh-ink)\">gerçek km mesafesi</b> verilir: ~250 km içi güçlü, 500 km'ye kadar belirgin etki.",
+   "hazir": "For every line you get the <b style=\"color:var(--dh-ink)\">real distance in km</b> to the city: within ~250 km is strong, and the effect is noticeable up to 500 km."
   },
   {
    "id": 106,
    "tur": "html",
-   "tr": "Her hat için şehre olan <b style=\"color:var(--dh-ink)\">gerçek km mesafesi</b> verilir: ~250 km içi güçlü, 500 km'ye kadar belirgin etki."
+   "tr": "Satın almadan önce gör",
+   "hazir": "See it before you buy"
   },
   {
    "id": 107,
    "tur": "html",
-   "tr": "Satın almadan önce gör"
+   "tr": "Raporun dilinden bir bölüm — hesaplanan her bulgu, sana ne söylediği ve ne yapabileceğinle birlikte anlatılıyor.",
+   "hazir": "A passage in the report's own voice: every calculated finding comes with what it tells you and what you can do with it."
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "Raporun dilinden bir bölüm — hesaplanan her bulgu, sana ne söylediği ve ne yapabileceğinle birlikte anlatılıyor."
+   "tr": "Rapordan bir bölüm",
+   "hazir": "An excerpt from the report"
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Rapordan bir bölüm"
+   "tr": "Lizbon: Jüpiter'in Alçalan Hattı",
+   "hazir": "Lisbon: Your Jupiter Descendant Line"
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "Lizbon: Jüpiter'in Alçalan Hattı"
+   "tr": "Jüpiter'in alçalan hattı Lizbon'un yaklaşık 60 km batısından geçiyor; yani şehir bu hattın tam etki alanında. Bu çizgi, karşına çıkan insanların kalitesini yükseltir: orada kurduğun ortaklıklar, iş birlikleri ve yakın ilişkiler seni büyüten, önünü açan bağlara dönüşme eğilimindedir.",
+   "hazir": "Your Jupiter Descendant line runs about 60 km west of Lisbon, so the city sits right in its zone of influence. This line raises the quality of the people you meet: the partnerships, collaborations and close relationships you form there tend to become bonds that help you grow and open doors for you."
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "Jüpiter'in alçalan hattı Lizbon'un yaklaşık 60 km batısından geçiyor; yani şehir bu hattın tam etki alanında. Bu çizgi, karşına çıkan insanların kalitesini yükseltir: orada kurduğun ortaklıklar, iş birlikleri ve yakın ilişkiler seni büyüten, önünü açan bağlara dönüşme eğilimindedir."
+   "tr": "Günlük hayatta bu, bir kafede tanıştığın birinin kısa sürede önemli bir iş bağlantısına dönüşmesi ya da bir iş teklifinin beklemediğin bir kişiden gelmesi gibi yaşanır. Gölge yüzü ise fazla iyimserlik: her fırsata evet demek yerine, en çok büyüten iki üç bağa yatırım yapmak bu hattın meyvesini toplatır.",
+   "hazir": "In daily life, this can look like someone you meet at a café quickly becoming an important business contact, or a job offer coming from someone you never expected. The shadow side is too much optimism: instead of saying yes to every opportunity, investing in the two or three connections that help you grow most is how you collect what this line has to give."
   },
   {
    "id": 112,
    "tur": "html",
-   "tr": "Günlük hayatta bu, bir kafede tanıştığın birinin kısa sürede önemli bir iş bağlantısına dönüşmesi ya da bir iş teklifinin beklemediğin bir kişiden gelmesi gibi yaşanır. Gölge yüzü ise fazla iyimserlik: her fırsata evet demek yerine, en çok büyüten iki üç bağa yatırım yapmak bu hattın meyvesini toplatır."
+   "tr": "<span class=\"pill\">📍 Hat ve km mesafesi</span><span class=\"pill\">🌗 Aydınlık ve gölge yüz</span><span class=\"pill\">🔑 Anahtar öneri</span>",
+   "hazir": "<span class=\"pill\">📍 Line and distance in km</span><span class=\"pill\">🌗 Bright and shadow sides</span><span class=\"pill\">🔑 Key advice</span>"
   },
   {
    "id": 113,
    "tur": "html",
-   "tr": "<span class=\"pill\">📍 Hat ve km mesafesi</span><span class=\"pill\">🌗 Aydınlık ve gölge yüz</span><span class=\"pill\">🔑 Anahtar öneri</span>"
+   "tr": "📄 3 sayfalık örnek raporu incele",
+   "hazir": "📄 See the 3-page sample report"
   },
   {
    "id": 114,
    "tur": "html",
-   "tr": "📄 3 sayfalık örnek raporu incele"
+   "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle",
+   "hazir": "A 3-page sample version · taken from a real report, using “Sample Person” details"
   },
   {
    "id": 115,
    "tur": "html",
-   "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle"
+   "tr": "Aklındaki şehri de soruyoruz",
+   "hazir": "We also ask about the cities on your mind"
   },
   {
    "id": 116,
    "tur": "html",
-   "tr": "Aklındaki şehri de soruyoruz"
+   "tr": "Sipariş formunda en fazla 3 şehir yazabilirsin; rapor her biri için net bir hüküm verir.",
+   "hazir": "You can list up to 3 cities on the order form, and the report gives a clear verdict on each."
   },
   {
    "id": 117,
    "tur": "html",
-   "tr": "Sipariş formunda en fazla 3 şehir yazabilirsin; rapor her biri için net bir hüküm verir."
+   "tr": "Taşınmayı düşündüğün, iş için gideceğin ya da içinden bir çekim duyduğun şehirleri yaz. Rapor o şehirlerden geçen hatları gerçek mesafeleriyle hesaplar, orada yükselenin ve MC'nin ne olduğunu çıkarır ve her biri için açık bir cevap verir.",
+   "hazir": "Add the cities you're thinking of moving to, traveling to for work or simply feel drawn to. The report calculates the lines that pass through them with their real distances, works out your Ascendant and MC there, and gives you a straight answer for each."
   },
   {
    "id": 118,
    "tur": "html",
-   "tr": "Taşınmayı düşündüğün, iş için gideceğin ya da içinden bir çekim duyduğun şehirleri yaz. Rapor o şehirlerden geçen hatları gerçek mesafeleriyle hesaplar, orada yükselenin ve MC'nin ne olduğunu çıkarır ve her biri için açık bir cevap verir."
+   "tr": "\"Berlin senin için: kariyer için güçlü, ilişki için nötr — Güneş MC hattı şehrin 180 km doğusundan geçiyor.\"",
+   "hazir": "\"Berlin for you: strong for career, neutral for relationships — your Sun MC line runs 180 km east of the city.\""
   },
   {
    "id": 119,
    "tur": "html",
-   "tr": "\"Berlin senin için: kariyer için güçlü, ilişki için nötr — Güneş MC hattı şehrin 180 km doğusundan geçiyor.\""
+   "tr": "Peki bu rapor neye dayanıyor?",
+   "hazir": "So what is this report based on?"
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "Peki bu rapor neye dayanıyor?"
+   "tr": "Astrokartografi bir saat hesabıdır: doğum anındaki gökyüzünün dünya üzerindeki izdüşümü. Bu yüzden önce hesabın doğru olması gerekir.",
+   "hazir": "Astrocartography depends on an exact time: it's the projection of the sky at your moment of birth onto the Earth. That's why the calculation has to be right first."
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "Astrokartografi bir saat hesabıdır: doğum anındaki gökyüzünün dünya üzerindeki izdüşümü. Bu yüzden önce hesabın doğru olması gerekir."
+   "tr": "Gerçek astronomik veri",
+   "hazir": "Real astronomical data"
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "Gerçek astronomik veri"
+   "tr": "Gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile yüksek hassasiyetle hesaplanır. Tahmin yok — gerçek gökyüzü.",
+   "hazir": "Planet positions are calculated with high precision using the <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b>, the standard in professional astrology software. No guesswork — the real sky."
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "Gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile yüksek hassasiyetle hesaplanır. Tahmin yok — gerçek gökyüzü."
+   "tr": "Jim Lewis yöntemi",
+   "hazir": "The Jim Lewis method"
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "Jim Lewis yöntemi"
+   "tr": "Astrokartografinin kurucusu Jim Lewis'in geosentrik yöntemiyle, 10 gezegenin MC, IC, Yükselen ve Alçalan hatları çizilir; hat kesişimleri (paranlar) ayrıca hesaplanır.",
+   "hazir": "Using the geocentric method of Jim Lewis, the founder of astrocartography, the MC, IC, Ascendant and Descendant lines of the 10 planets are drawn, and line crossings (parans) are calculated separately."
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "Astrokartografinin kurucusu Jim Lewis'in geosentrik yöntemiyle, 10 gezegenin MC, IC, Yükselen ve Alçalan hatları çizilir; hat kesişimleri (paranlar) ayrıca hesaplanır."
+   "tr": "Gerçek km mesafesi",
+   "hazir": "Real distance in km"
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "Gerçek km mesafesi"
+   "tr": "Her şehir için hatlara olan mesafe <b style=\"color:var(--dh-ink)\">büyük daire (küresel) mesafesiyle</b> ölçülür: 81 il ve 170 dünya şehri tek tek taranır.",
+   "hazir": "For each city, the distance to the lines is measured as a <b style=\"color:var(--dh-ink)\">great-circle (spherical) distance</b>: 81 Turkish provinces and 170 world cities are scanned one by one."
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "Her şehir için hatlara olan mesafe <b style=\"color:var(--dh-ink)\">büyük daire (küresel) mesafesiyle</b> ölçülür: 81 il ve 170 dünya şehri tek tek taranır."
+   "tr": "Yeniden konumlanmış harita",
+   "hazir": "Relocated chart"
   },
   {
    "id": 128,
    "tur": "html",
-   "tr": "Yeniden konumlanmış harita"
+   "tr": "Doğum yerin, yaşadığın şehir ve aklındaki şehirler için haritan o şehre taşınır: orada yükselenin, MC'n ve köşelere giren gezegenlerin çıkarılır.",
+   "hazir": "Your chart is moved to your birthplace, the city you live in and the cities on your mind: we work out your Ascendant, MC and the planets moving onto the angles in each place."
   },
   {
    "id": 129,
    "tur": "html",
-   "tr": "Doğum yerin, yaşadığın şehir ve aklındaki şehirler için haritan o şehre taşınır: orada yükselenin, MC'n ve köşelere giren gezegenlerin çıkarılır."
+   "tr": "Kimler için?",
+   "hazir": "Who is it for?"
   },
   {
    "id": 130,
    "tur": "html",
-   "tr": "Kimler için?"
+   "tr": "Taşınmayı düşünen",
+   "hazir": "Thinking of moving"
   },
   {
    "id": 131,
    "tur": "html",
-   "tr": "Taşınmayı düşünen"
+   "tr": "Yeni bir şehir ya da ülke için karar vermeden önce, orasının sana ne getireceğini görmek isteyenlere.",
+   "hazir": "For anyone who wants to see what a new city or country would bring before deciding."
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "Yeni bir şehir ya da ülke için karar vermeden önce, orasının sana ne getireceğini görmek isteyenlere."
+   "tr": "Kariyerini büyütmek isteyen",
+   "hazir": "Wanting to grow your career"
   },
   {
    "id": 133,
    "tur": "html",
-   "tr": "Kariyerini büyütmek isteyen"
+   "tr": "İş, eğitim ya da görünürlük için hangi şehrin seni öne çıkardığını merak edenlere.",
+   "hazir": "For anyone curious which city puts them in the spotlight for work, study or visibility."
   },
   {
    "id": 134,
    "tur": "html",
-   "tr": "İş, eğitim ya da görünürlük için hangi şehrin seni öne çıkardığını merak edenlere."
+   "tr": "Seyahati seven",
+   "hazir": "Loves to travel"
   },
   {
    "id": 135,
    "tur": "html",
-   "tr": "Seyahati seven"
+   "tr": "Tatil ve kısa ziyaretlerde bile hissedilen hatları bilinçli kullanmak isteyenlere.",
+   "hazir": "For anyone who wants to use lines consciously, since they can be felt even on vacations and short visits."
   },
   {
    "id": 136,
    "tur": "html",
-   "tr": "Tatil ve kısa ziyaretlerde bile hissedilen hatları bilinçli kullanmak isteyenlere."
+   "tr": "Nasıl çalışır?",
+   "hazir": "How does it work?"
   },
   {
    "id": 137,
    "tur": "html",
-   "tr": "Nasıl çalışır?"
+   "tr": "Üç adımda raporun e-postanda.",
+   "hazir": "Your report in your inbox in three steps."
   },
   {
    "id": 138,
    "tur": "html",
-   "tr": "Üç adımda raporun e-postanda."
+   "tr": "Bilgilerini gir",
+   "hazir": "Enter your details"
   },
   {
    "id": 139,
    "tur": "html",
-   "tr": "Bilgilerini gir"
+   "tr": "Doğum tarihi, saati ve yerin; yaşadığın şehir ve aklındaki en fazla 3 şehir. Hatlar doğum saatine çok duyarlı olduğu için doğum saati zorunludur.",
+   "hazir": "Your birth date, time and place, the city you live in, and up to 3 cities you have in mind. Your birth time is required, because the lines are very sensitive to time."
   },
   {
    "id": 140,
    "tur": "html",
-   "tr": "Doğum tarihi, saati ve yerin; yaşadığın şehir ve aklındaki en fazla 3 şehir. Hatlar doğum saatine çok duyarlı olduğu için doğum saati zorunludur."
+   "tr": "Güvenle öde",
+   "hazir": "Pay securely"
   },
   {
    "id": 141,
    "tur": "html",
-   "tr": "Güvenle öde"
+   "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz.",
+   "hazir": "Complete your payment by card through our secure checkout. Your card details are never stored."
   },
   {
    "id": 142,
    "tur": "html",
-   "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz."
+   "tr": "Hazır olunca e-postanda",
+   "hazir": "In your inbox when it’s ready"
   },
   {
    "id": 143,
    "tur": "html",
-   "tr": "Hazır olunca e-postanda"
+   "tr": "Raporun sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin.",
+   "hazir": "Your report is prepared just for you and sent to your inbox as a PDF when it’s ready. It’s yours to keep."
   },
   {
    "id": 144,
    "tur": "html",
-   "tr": "Raporun sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin."
+   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=astrokartografi\">✦ Raporumu Hazırlat — ₺450</a>\n  ",
+   "hazir": "\n    <a class=\"dh-btn\" href=\"order.html?type=astrokartografi\">✦ Get My Report — {{PRICE:astrokartografi}}</a>\n  "
   },
   {
    "id": 145,
-   "tur": "html",
-   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=astrokartografi\">✦ Raporumu Hazırlat — ₺450</a>\n  "
-  },
-  {
-   "id": 146,
    "tur": "html",
    "tr": "Sıkça sorulan sorular",
    "hazir": "Frequently asked questions"
   },
   {
+   "id": 146,
+   "tur": "html",
+   "tr": "Aklına takılanların cevabı burada.",
+   "hazir": "Answers to the questions on your mind."
+  },
+  {
    "id": 147,
    "tur": "html",
-   "tr": "Aklına takılanların cevabı burada."
+   "tr": "Satın almadan önce örnek rapor görebilir miyim?",
+   "hazir": "Can I see a sample report before I buy?"
   },
   {
    "id": 148,
    "tur": "html",
-   "tr": "Satın almadan önce örnek rapor görebilir miyim?"
+   "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır.",
+   "hazir": "Yes. Use the “See the 3-page sample report” button on this page to open a 3-page sample version taken from a real report, using “Sample Person” details. The sample shows you 3 pages of the report; yours is fully personalized and prepared at full length."
   },
   {
    "id": 149,
    "tur": "html",
-   "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır."
+   "tr": "Doğum saatim olmadan alabilir miyim?",
+   "hazir": "Can I order without my birth time?"
   },
   {
    "id": 150,
    "tur": "html",
-   "tr": "Doğum saatim olmadan alabilir miyim?"
+   "tr": "Bu rapor için doğum saati zorunludur. Hatlar saate çok duyarlıdır: 4 dakikalık fark, hatları yaklaşık 1 boylam derecesi (Türkiye enlemlerinde ~90 km) kaydırır. Saatini bilmiyorsan önce nüfus kaydına ya da hastane belgesine bakmanı öneririz.",
+   "hazir": "Your birth time is required for this report. The lines are very sensitive to time: a 4-minute difference shifts them by about 1 degree of longitude (~90 km at Turkey's latitudes). If you don't know your time, we suggest checking your birth certificate or hospital records first."
   },
   {
    "id": 151,
    "tur": "html",
-   "tr": "Bu rapor için doğum saati zorunludur. Hatlar saate çok duyarlıdır: 4 dakikalık fark, hatları yaklaşık 1 boylam derecesi (Türkiye enlemlerinde ~90 km) kaydırır. Saatini bilmiyorsan önce nüfus kaydına ya da hastane belgesine bakmanı öneririz."
+   "tr": "Hatlar kısa bir tatilde de etkili mi?",
+   "hazir": "Do the lines work on a short vacation too?"
   },
   {
    "id": 152,
    "tur": "html",
-   "tr": "Hatlar kısa bir tatilde de etkili mi?"
+   "tr": "Evet, hatlar ziyaretlerde de hissedilir; ama en güçlü etki orada yaşamakla gelir. Rapor hem kısa ziyaret hem taşınma için ayrı öneriler verir.",
+   "hazir": "Yes, lines can be felt on visits too, but the strongest effect comes from living there. The report gives separate advice for short visits and for relocating."
   },
   {
    "id": 153,
    "tur": "html",
-   "tr": "Evet, hatlar ziyaretlerde de hissedilir; ama en güçlü etki orada yaşamakla gelir. Rapor hem kısa ziyaret hem taşınma için ayrı öneriler verir."
+   "tr": "Hangi şehirler taranıyor?",
+   "hazir": "Which cities are scanned?"
   },
   {
    "id": 154,
    "tur": "html",
-   "tr": "Hangi şehirler taranıyor?"
+   "tr": "Türkiye'nin 81 ili ve dünyanın 170 büyük şehri. Aklındaki şehir listede yoksa sipariş formunda yazabilirsin; o şehir ayrıca hesaplanır.",
+   "hazir": "All 81 provinces of Turkey and 170 major cities around the world. If the city you have in mind isn't on the list, you can write it on the order form and it will be calculated separately."
   },
   {
    "id": 155,
    "tur": "html",
-   "tr": "Türkiye'nin 81 ili ve dünyanın 170 büyük şehri. Aklındaki şehir listede yoksa sipariş formunda yazabilirsin; o şehir ayrıca hesaplanır."
+   "tr": "Raporum ne kadar sürede gelir?",
+   "hazir": "How soon will I get my report?"
   },
   {
    "id": 156,
    "tur": "html",
-   "tr": "Raporum ne kadar sürede gelir?"
+   "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir. Gelen kutunda göremezsen spam / gereksiz ya da \"Tanıtımlar\" klasörünü kontrol etmeyi unutma.",
+   "hazir": "Once your payment is confirmed, your report is prepared just for you and emailed as a PDF as soon as it's ready. If you don't see it in your inbox, check your spam/junk or \"Promotions\" folder."
   },
   {
    "id": 157,
    "tur": "html",
-   "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir. Gelen kutunda göremezsen spam / gereksiz ya da \"Tanıtımlar\" klasörünü kontrol etmeyi unutma."
+   "tr": "Rapor hangi formatta ve ne kadar uzunlukta geliyor?",
+   "hazir": "What format is the report, and how long is it?"
   },
   {
    "id": 158,
    "tur": "html",
-   "tr": "Rapor hangi formatta ve ne kadar uzunlukta geliyor?"
+   "tr": "Rapor e-postana PDF olarak gelir ve 13+ sayfadır (verinin yoğunluğuna göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsin.",
+   "hazir": "Your report is delivered to your inbox as a PDF and runs 13+ pages (it may be a little longer depending on how much your chart has to say). You can read it comfortably on a computer, on your phone or in print, and keep it forever."
   },
   {
    "id": 159,
    "tur": "html",
-   "tr": "Rapor e-postana PDF olarak gelir ve 13+ sayfadır (verinin yoğunluğuna göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsin."
+   "tr": "Ödeme güvenli mi?",
+   "hazir": "Is payment secure?"
   },
   {
    "id": 160,
    "tur": "html",
-   "tr": "Ödeme güvenli mi?"
+   "tr": "Evet. Ödemen güvenli ödeme altyapısı üzerinden, SSL şifrelemeyle alınır; kart bilgilerin tarafımızca saklanmaz. Bilgilerin yalnızca raporunu hazırlamak için kullanılır, üçüncü kişilerle paylaşılmaz.",
+   "hazir": "Yes. Payment goes through secure checkout with SSL encryption, and we never store your card details. Your information is used only to prepare your report and is never shared with third parties."
   },
   {
    "id": 161,
    "tur": "html",
-   "tr": "Evet. Ödemen güvenli ödeme altyapısı üzerinden, SSL şifrelemeyle alınır; kart bilgilerin tarafımızca saklanmaz. Bilgilerin yalnızca raporunu hazırlamak için kullanılır, üçüncü kişilerle paylaşılmaz."
+   "tr": "İade veya iptal mümkün mü?",
+   "hazir": "Can I get a refund or cancel?"
   },
   {
    "id": 162,
    "tur": "html",
-   "tr": "İade veya iptal mümkün mü?"
+   "tr": "Raporlar sana özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>.",
+   "hazir": "Reports are personalized digital products created on demand, so they can't be refunded once they've been generated. But if a technical error means your report isn't generated or doesn't reach you, we'll generate it again or refund you. You'll find the details in our <a href=\"mesafeli-satis.html\">Terms of Sale</a>."
   },
   {
    "id": 163,
-   "tur": "html",
-   "tr": "Raporlar sana özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>."
+   "tur": "attr",
+   "tr": "Konuyu yakından tanı",
+   "ad": "aria-label",
+   "hazir": "Get to know the topic"
   },
   {
    "id": 164,
-   "tur": "attr",
+   "tur": "html",
    "tr": "Konuyu yakından tanı",
-   "ad": "aria-label"
+   "hazir": "Get to know the topic"
   },
   {
    "id": 165,
    "tur": "html",
-   "tr": "Konuyu yakından tanı"
+   "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır.",
+   "hazir": "Before you get your report, or while you read it, these guides and free tools explain the basics in plain language."
   },
   {
    "id": 166,
    "tur": "html",
-   "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır."
+   "tr": "<a href=\"/hangi-sehre-tasinmaliyim.html\">Hangi şehre taşınmalıyım?</a><a href=\"/astrokartografi-nedir.html\">Astrokartografi nedir?</a><a href=\"/astrolojide-evler.html\">Astrolojide 12 ev</a><a href=\"/dogum-haritasi-hesaplama.html\">Ücretsiz doğum haritası</a>",
+   "hazir": "<a href=\"/hangi-sehre-tasinmaliyim.html\">Which city should I move to?</a><a href=\"/astrokartografi-nedir.html\">What is astrocartography?</a><a href=\"/astrolojide-evler.html\">The 12 houses in astrology</a><a href=\"/dogum-haritasi-hesaplama.html\">Free birth chart</a>"
   },
   {
    "id": 167,
-   "tur": "html",
-   "tr": "<a href=\"/hangi-sehre-tasinmaliyim.html\">Hangi şehre taşınmalıyım?</a><a href=\"/astrokartografi-nedir.html\">Astrokartografi nedir?</a><a href=\"/astrolojide-evler.html\">Astrolojide 12 ev</a><a href=\"/dogum-haritasi-hesaplama.html\">Ücretsiz doğum haritası</a>"
-  },
-  {
-   "id": 168,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
+   "id": 168,
+   "tur": "html",
+   "tr": "Tamamlayıcı raporlar",
+   "hazir": "Complementary reports"
+  },
+  {
    "id": 169,
    "tur": "html",
-   "tr": "Tamamlayıcı raporlar"
+   "tr": "Bu raporla birlikte iyi gider",
+   "hazir": "Pairs well with this report"
   },
   {
    "id": 170,
    "tur": "html",
-   "tr": "Bu raporla birlikte iyi gider"
+   "tr": "<b>Kariyer ve Meslek Haritası</b><span>Sana uygun 3 meslek alanı, çalışma tarzı, para kazanma yolu ve önümüzdeki 24 ayın kariyer dönemleri.</span><em>14+ sayfa PDF · ₺350</em>",
+   "hazir": "<b>Career &amp; Vocation Chart</b><span>3 career fields that suit you, your working style, how you make money and your career periods over the next 24 months.</span><em>14+ page PDF · {{PRICE:kariyer}}</em>"
   },
   {
    "id": 171,
-   "tur": "html",
-   "tr": "<b>Kariyer ve Meslek Haritası</b><span>Sana uygun 3 meslek alanı, çalışma tarzı, para kazanma yolu ve önümüzdeki 24 ayın kariyer dönemleri.</span><em>14+ sayfa PDF · ₺350</em>"
-  },
-  {
-   "id": 172,
    "tur": "html",
    "tr": "<b>Doğum Haritası Analizi (Haritanı Tanı)</b><span>Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.</span><em>20+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Birth Chart Report</b><span>Sun, Moon and rising sign, a reading of each of the 12 houses, love, career, money, life purpose and dated forecasts for the next 12 months.</span><em>20+ page PDF · {{PRICE:natal}}</em>"
   },
   {
-   "id": 173,
+   "id": 172,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 173,
+   "tur": "html",
+   "tr": "Haritan dünyaya yayılıyor",
+   "hazir": "Your chart spreads across the world"
+  },
+  {
    "id": 174,
    "tur": "html",
-   "tr": "Haritan dünyaya yayılıyor"
+   "tr": "Doğduğun anın gökyüzü, dünyanın bazı yerlerinde seni daha çok parlatıyor. Nerede olduklarını birlikte bulalım.",
+   "hazir": "The sky at the moment you were born makes you shine brighter in certain places on Earth. Let's find out where they are together."
   },
   {
    "id": 175,
    "tur": "html",
-   "tr": "Doğduğun anın gökyüzü, dünyanın bazı yerlerinde seni daha çok parlatıyor. Nerede olduklarını birlikte bulalım."
+   "tr": "<b>₺450</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:secim}}</b> · one-time payment"
   },
   {
    "id": 176,
    "tur": "html",
-   "tr": "<b>₺450</b> · tek seferlik ödeme"
+   "tr": "✦ Raporumu Hazırlat",
+   "hazir": "✦ Get My Report"
   },
   {
    "id": 177,
    "tur": "html",
-   "tr": "✦ Raporumu Hazırlat"
+   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin",
+   "hazir": "Delivered to your inbox when ready · a PDF that’s yours to keep"
   },
   {
    "id": 178,
    "tur": "html",
-   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin"
+   "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  ",
+   "hazir": "\n    Astro Yuvam reports are meant for self-awareness and guidance. They don't make definite predictions and are not a substitute for medical, psychological, legal or financial advice. Your decisions are always your own.\n  "
   },
   {
    "id": 179,
    "tur": "html",
-   "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  "
+   "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n",
+   "hazir": "\n  © 2026 Astro Yuvam — All rights reserved.<br>\n  <a href=\"/hakkimizda.html\">About Us</a> · <a href=\"/fiyatlar.html\">Prices</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Free Tools</a><br>\n  <a href=\"gizlilik-kvkk.html\">Privacy Policy</a> ·\n  <a href=\"mesafeli-satis.html\">Distance Sales Agreement</a>\n"
   },
   {
    "id": 180,
-   "tur": "html",
-   "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n"
-  },
-  {
-   "id": 181,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 182,
+   "id": 181,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 183,
+   "id": 182,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 184,
+   "id": 183,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"
+  },
+  {
+   "id": 184,
+   "tur": "js",
+   "tr": "\"ornek-astrokartografi-raporu.pdf\"",
+   "baglam": "addEventListener(\"load\",function(){setTimeout(function(){try{fetch(\"ornek-astrokartografi-raporu.pdf\",{method:\"HEAD\"}).then(function(r){if(r.ok)document.getElementById(\"ornek-pdf\")."
   }
  ]
 }

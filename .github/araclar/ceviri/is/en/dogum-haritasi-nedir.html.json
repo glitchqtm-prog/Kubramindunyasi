@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Doğum Haritası Nedir ve Nasıl Okunur? (Etkileşimli) | Astro Yuvam"
+   "tr": "Doğum Haritası Nedir ve Nasıl Okunur? (Etkileşimli) | Astro Yuvam",
+   "hazir": "What Is a Birth Chart and How Do You Read It? (Interactive) | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Doğum (natal) haritası nedir, hangi bilgilerle çıkarılır ve nasıl okunur? Haritanın dört katmanını (gezegen, burç, ev, açı) tek tek gösteren etkileşimli çarkla kapsamlı rehber.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "What is a birth (natal) chart, what do you need to cast one and how do you read it? A complete guide with an interactive wheel showing all four layers."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Doğum Haritası Nedir ve Nasıl Okunur?",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "What Is a Birth Chart and How Do You Read It?"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Doğum haritası nedir ve nasıl okunur? Haritanın dört katmanını (gezegen, burç, ev, açı) tek tek gösteren etkileşimli çarkla kapsamlı rehber.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "What is a birth chart and how do you read it? A complete guide with an interactive wheel that shows the chart’s four layers: planets, signs, houses and aspects."
   },
   {
    "id": 9,
@@ -60,6 +65,12 @@
    "tr": [
     "Doğum Haritası Nedir ve Nasıl Okunur? (Etkileşimli)",
     "Doğum haritası nedir, hangi bilgilerle çıkarılır ve nasıl okunur? Haritanın dört katmanını (gezegen, burç, ev, açı) tek tek gösteren etkileşimli çarkla kapsamlı rehber.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "What Is a Birth Chart and How Do You Read It? (Interactive)",
+    "What is a birth chart, what do you need to cast one and how do you read it? A complete guide with an interactive wheel that shows the chart’s four layers (planets, signs, houses, aspects) one by one.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -76,6 +87,16 @@
     "Saat olmadan da Güneş, çoğu gezegenin burcu ve gezegenler arası açılar yorumlanabilir. Ancak yükselen burç ve ev yerleşimleri saate bağlı olduğu için netliği azalır.",
     "Doğum haritası geleceği söyler mi?",
     "Hayır. Doğum haritası bir kehanet aracı değil, kişinin eğilimlerini, güçlü yanlarını ve zorlanma alanlarını gösteren sembolik bir haritadır. Yol gösterir; kararlar kişinin kendisine aittir."
+   ],
+   "hazir": [
+    "What is a birth chart?",
+    "A birth chart (natal chart) is a diagram of how the sky looked at the exact moment and place you were born. Like a freeze-frame, it captures which sign the Sun, Moon and planets were in and which part of the sky they occupied.",
+    "What do you need to cast a birth chart?",
+    "You need three things: your birth date, birth time and birthplace. The time matters most, because it sets your rising sign and the position of the houses.",
+    "Can you get a birth chart without knowing your birth time?",
+    "Even without the time, your Sun sign, the signs of most planets and the aspects between planets can be read. But your rising sign and house placements depend on the time, so they become less precise.",
+    "Can a birth chart predict the future?",
+    "No. A birth chart isn’t a fortune-telling tool; it’s a symbolic map of your tendencies, strengths and the areas where you’re challenged. It shows the way; the decisions are yours."
    ]
   },
   {
@@ -92,6 +113,11 @@
     "Astro Yuvam",
     "Yıldız Günlüğü",
     "Doğum Haritası Nedir ve Nasıl Okunur?"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Star Journal",
+    "What Is a Birth Chart and How Do You Read It?"
    ]
   },
   {
@@ -147,536 +173,593 @@
   {
    "id": 21,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 22,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 23,
+   "id": 22,
    "tur": "attr",
    "tr": "Sayfa yolu",
    "ad": "aria-label",
    "hazir": "Breadcrumb"
   },
   {
-   "id": 24,
+   "id": 23,
    "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#burclar\">Burçlar &amp; Doğum Haritası</a><span class=\"ay\">›</span><span aria-current=\"page\">Doğum Haritası Nedir ve Nasıl Okunur?</span>"
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#burclar\">Burçlar &amp; Doğum Haritası</a><span class=\"ay\">›</span><span aria-current=\"page\">Doğum Haritası Nedir ve Nasıl Okunur?</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Star Journal</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#burclar\">Signs &amp; Birth Charts</a><span class=\"ay\">›</span><span aria-current=\"page\">What Is a Birth Chart and How Do You Read It?</span>"
   },
   {
-   "id": 25,
+   "id": 24,
    "tur": "html",
    "tr": "Yıldız Günlüğü · Etkileşimli Rehber",
    "hazir": "Star Journal · Interactive Guide"
   },
   {
+   "id": 25,
+   "tur": "html",
+   "tr": "Doğum Haritası Nedir ve Nasıl Okunur?",
+   "hazir": "What Is a Birth Chart and How Do You Read It?"
+  },
+  {
    "id": 26,
    "tur": "html",
-   "tr": "Doğum Haritası Nedir ve Nasıl Okunur?"
+   "tr": "Güncelleme: 24 Eylül 2026 · 11 dk okuma",
+   "hazir": "Updated: September 24, 2026 · 11 min read"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "Güncelleme: 24 Eylül 2026 · 11 dk okuma"
+   "tr": "<span>Temeller</span><span>Doğum Haritası</span><span>Etkileşimli</span><span>Rehber</span>",
+   "hazir": "<span>Basics</span><span>Birth Chart</span><span>Interactive</span><span>Guide</span>"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "<span>Temeller</span><span>Doğum Haritası</span><span>Etkileşimli</span><span>Rehber</span>"
+   "tr": "Doğum haritan, tam doğduğun anda gökyüzünün senin için çektiği bir fotoğraftır. Aşağıdaki çarkla, o fotoğrafı oluşturan dört katmanı tek tek açıp kapatarak keşfedebilirsin.",
+   "hazir": "Your birth chart is a snapshot the sky took for you at the exact moment you were born. With the wheel below, you can explore the four layers that make up that snapshot by switching each one on and off."
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Doğum haritan, tam doğduğun anda gökyüzünün senin için çektiği bir fotoğraftır. Aşağıdaki çarkla, o fotoğrafı oluşturan dört katmanı tek tek açıp kapatarak keşfedebilirsin."
+   "tr": "Astrolojinin kalbinde tek bir şey vardır: doğum haritan. \"Ben Aslan'ım\" dediğinde aslında bu haritanın yalnızca bir satırını okumuş olursun. Gerçek harita ise Güneş, Ay, gezegenler, burçlar, evler ve açılarla örülü çok katmanlı bir resimdir. Bu rehberde doğum haritasının ne olduğunu, hangi bilgilerle çıkarıldığını ve — aşağıdaki <strong>etkileşimli çarkla</strong> dört katmanını tek tek açıp kapatarak — nasıl okunduğunu göreceğiz.",
+   "hazir": "At the heart of astrology is one thing: your birth chart. When you say “I’m a Leo,” you’ve really only read one line of it. The real chart is a many-layered picture woven from the Sun, the Moon, the planets, the signs, the houses and the aspects. In this guide we’ll look at what a birth chart is, what you need to cast one and how to read it — switching its four layers on and off one by one with the <strong>interactive wheel</strong> below."
   },
   {
    "id": 30,
-   "tur": "html",
-   "tr": "Astrolojinin kalbinde tek bir şey vardır: doğum haritan. \"Ben Aslan'ım\" dediğinde aslında bu haritanın yalnızca bir satırını okumuş olursun. Gerçek harita ise Güneş, Ay, gezegenler, burçlar, evler ve açılarla örülü çok katmanlı bir resimdir. Bu rehberde doğum haritasının ne olduğunu, hangi bilgilerle çıkarıldığını ve — aşağıdaki <strong>etkileşimli çarkla</strong> dört katmanını tek tek açıp kapatarak — nasıl okunduğunu göreceğiz."
-  },
-  {
-   "id": 31,
    "tur": "html",
    "tr": "İçindekiler",
    "hazir": "Contents"
   },
   {
+   "id": 31,
+   "tur": "html",
+   "tr": "<a href=\"#nedir\">Doğum haritası nedir?</a>",
+   "hazir": "<a href=\"#nedir\">What is a birth chart?</a>"
+  },
+  {
    "id": 32,
    "tur": "html",
-   "tr": "<a href=\"#nedir\">Doğum haritası nedir?</a>"
+   "tr": "<a href=\"#katman\">Haritanın 4 katmanı (etkileşimli)</a>",
+   "hazir": "<a href=\"#katman\">The 4 layers of the chart (interactive)</a>"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "<a href=\"#katman\">Haritanın 4 katmanı (etkileşimli)</a>"
+   "tr": "<a href=\"#bilgi\">Hangi bilgiler gerekir?</a>",
+   "hazir": "<a href=\"#bilgi\">What information do you need?</a>"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "<a href=\"#bilgi\">Hangi bilgiler gerekir?</a>"
+   "tr": "<a href=\"#dort\">Dört katman detaylı</a>",
+   "hazir": "<a href=\"#dort\">The four layers in detail</a>"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "<a href=\"#dort\">Dört katman detaylı</a>"
+   "tr": "<a href=\"#basla\">Okumaya nereden başlanır?</a>",
+   "hazir": "<a href=\"#basla\">Where do you start reading?</a>"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "<a href=\"#basla\">Okumaya nereden başlanır?</a>"
+   "tr": "<a href=\"#gelecek\">Geleceği söyler mi?</a>",
+   "hazir": "<a href=\"#gelecek\">Does it predict the future?</a>"
   },
   {
    "id": 37,
-   "tur": "html",
-   "tr": "<a href=\"#gelecek\">Geleceği söyler mi?</a>"
-  },
-  {
-   "id": 38,
    "tur": "html",
    "tr": "<a href=\"#sss\">Sık sorulanlar</a>",
    "hazir": "<a href=\"#sss\">FAQ</a>"
   },
   {
-   "id": 39,
+   "id": 38,
    "tur": "html",
-   "tr": "Doğum Haritası Nedir?"
+   "tr": "Doğum Haritası Nedir?",
+   "hazir": "What Is a Birth Chart?"
   },
   {
-   "id": 40,
+   "id": 39,
    "tur": "html",
    "tr": "Kısa cevap",
    "hazir": "Short answer"
   },
   {
+   "id": 40,
+   "tur": "html",
+   "tr": "Doğum haritası (natal harita), tam doğduğun an ve yerde gökyüzünün nasıl göründüğünü gösteren bir diyagramdır. Güneş, Ay ve gezegenlerin hangi burçta ve gökyüzünün hangi bölgesinde olduğunu dondurulmuş bir kare gibi yakalar.",
+   "hazir": "A birth chart (natal chart) is a diagram of how the sky looked at the exact moment and place you were born. Like a freeze-frame, it captures which sign the Sun, Moon and planets were in and which part of the sky they occupied."
+  },
+  {
    "id": 41,
    "tur": "html",
-   "tr": "Doğum haritası (natal harita), tam doğduğun an ve yerde gökyüzünün nasıl göründüğünü gösteren bir diyagramdır. Güneş, Ay ve gezegenlerin hangi burçta ve gökyüzünün hangi bölgesinde olduğunu dondurulmuş bir kare gibi yakalar."
+   "tr": "Bu yüzden ona çoğu zaman \"doğduğun anın gökyüzü fotoğrafı\" denir. Herkesin haritası, doğduğu an ve yere göre kendine özeldir — birkaç dakika arayla doğan iki kişinin bile haritası farklılaşabilir. Peki bu fotoğraf neyden oluşur? Dört katmandan. Hemen onları açıp kapatarak görelim.",
+   "hazir": "That’s why it’s often called “a photo of the sky at the moment you were born.” Every chart is unique to its moment and place — even two people born a few minutes apart can have different charts. So what is this photo made of? Four layers. Let’s switch them on and off right now."
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "Bu yüzden ona çoğu zaman \"doğduğun anın gökyüzü fotoğrafı\" denir. Herkesin haritası, doğduğu an ve yere göre kendine özeldir — birkaç dakika arayla doğan iki kişinin bile haritası farklılaşabilir. Peki bu fotoğraf neyden oluşur? Dört katmandan. Hemen onları açıp kapatarak görelim."
+   "tr": "Haritanın 4 Katmanı",
+   "hazir": "The 4 Layers of the Chart"
   },
   {
    "id": 43,
-   "tur": "html",
-   "tr": "Haritanın 4 Katmanı"
-  },
-  {
-   "id": 44,
    "tur": "html",
    "tr": "Dene",
    "hazir": "Try it"
   },
   {
-   "id": 45,
+   "id": 44,
    "tur": "html",
-   "tr": "Aşağıdaki dört düğmeye basarak katmanları aç/kapat: <b>Burçlar</b> (nasıl), <b>Evler</b> (nerede), <b>Gezegenler</b> (ne) ve <b>Açılar</b> (ilişki). Hepsi birlikte tam bir doğum haritası oluşturur (örnek: Koç yükselen harita)."
+   "tr": "Aşağıdaki dört düğmeye basarak katmanları aç/kapat: <b>Burçlar</b> (nasıl), <b>Evler</b> (nerede), <b>Gezegenler</b> (ne) ve <b>Açılar</b> (ilişki). Hepsi birlikte tam bir doğum haritası oluşturur (örnek: Koç yükselen harita).",
+   "hazir": "Press the four buttons below to switch the layers on and off: <b>Signs</b> (how), <b>Houses</b> (where), <b>Planets</b> (what) and <b>Aspects</b> (relationship). Together they make a complete birth chart (example: an Aries rising chart)."
+  },
+  {
+   "id": 45,
+   "tur": "attr",
+   "tr": "Doğum haritasının dört katmanını gösteren etkileşimli çark",
+   "ad": "aria-label",
+   "hazir": "Interactive wheel showing the four layers of a birth chart"
   },
   {
    "id": 46,
-   "tur": "attr",
-   "tr": "Doğum haritasının dört katmanını gösteren etkileşimli çark",
-   "ad": "aria-label"
+   "tur": "html",
+   "tr": "4 katman",
+   "hazir": "4 layers"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "4 katman"
+   "tr": "Dört katman birlikte",
+   "hazir": "All four layers together"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Dört katman birlikte"
+   "tr": "Bir doğum haritası dört katmanın üst üste binmesiyle oluşur. Düğmelerle katmanları açıp kapat: her biri farklı bir soruya cevap verir.",
+   "hazir": "A birth chart is made of four layers stacked on top of each other. Switch them on and off with the buttons: each one answers a different question."
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "Bir doğum haritası dört katmanın üst üste binmesiyle oluşur. Düğmelerle katmanları açıp kapat: her biri farklı bir soruya cevap verir."
+   "tr": "Örnek bir çark (Koç yükselen): dış halkada burçlar, 12 dilimde evler, merkezde gezegenler ve onları bağlayan açı çizgileri. Dördü birlikte tek bir portre kurar.",
+   "hazir": "An example wheel (Aries rising): the signs on the outer ring, the houses in 12 segments, the planets in the center and the aspect lines connecting them. Together, the four build a single portrait."
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Örnek bir çark (Koç yükselen): dış halkada burçlar, 12 dilimde evler, merkezde gezegenler ve onları bağlayan açı çizgileri. Dördü birlikte tek bir portre kurar."
+   "tr": "Doğum Haritası İçin Hangi Bilgiler Gerekir?",
+   "hazir": "What Information Do You Need for a Birth Chart?"
   },
   {
    "id": 51,
-   "tur": "html",
-   "tr": "Doğum Haritası İçin Hangi Bilgiler Gerekir?"
-  },
-  {
-   "id": 52,
    "tur": "html",
    "tr": "Kısa cevap",
    "hazir": "Short answer"
   },
   {
+   "id": 52,
+   "tur": "html",
+   "tr": "Doğru bir harita için üç bilgi gerekir: doğum tarihi, doğum saati ve doğum yeri. Saat, yükselen burcu ve evlerin yerleşimini belirlediği için özellikle önemlidir.",
+   "hazir": "An accurate chart takes three things: your birth date, birth time and birthplace. The time matters most, because it sets your rising sign and the placement of the houses."
+  },
+  {
    "id": 53,
    "tur": "html",
-   "tr": "Doğru bir harita için üç bilgi gerekir: doğum tarihi, doğum saati ve doğum yeri. Saat, yükselen burcu ve evlerin yerleşimini belirlediği için özellikle önemlidir."
+   "tr": "<strong>Doğum tarihi:</strong> Güneş burcunu ve çoğu gezegenin burcunu belirler.",
+   "hazir": "<strong>Birth date:</strong> sets your Sun sign and the signs of most planets."
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "<strong>Doğum tarihi:</strong> Güneş burcunu ve çoğu gezegenin burcunu belirler."
+   "tr": "<strong>Doğum saati:</strong> Yükselen burcu ve evlerin yerleşimini belirler. İki saatte bir değiştiği için en kritik bilgidir.",
+   "hazir": "<strong>Birth time:</strong> sets your rising sign and the placement of the houses. The rising sign changes about every two hours, which makes this the most critical detail."
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "<strong>Doğum saati:</strong> Yükselen burcu ve evlerin yerleşimini belirler. İki saatte bir değiştiği için en kritik bilgidir."
+   "tr": "<strong>Doğum yeri:</strong> Gökyüzünün o coğrafyadaki görünümünü, dolayısıyla yükselen ve evleri hassas biçimde ayarlar.",
+   "hazir": "<strong>Birthplace:</strong> sets how the sky looked from that spot on Earth, which fine-tunes your rising sign and houses."
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "<strong>Doğum yeri:</strong> Gökyüzünün o coğrafyadaki görünümünü, dolayısıyla yükselen ve evleri hassas biçimde ayarlar."
+   "tr": "Saatini bilmiyorsan harita yine çıkarılabilir; ama yükselen ve evler netliğini kaybeder. Kendi haritanı ücretsiz çıkarmak için <a href=\"/dogum-haritasi-hesaplama.html\">Doğum Haritası Hesaplama</a> aracını kullanabilirsin.",
+   "hazir": "If you don’t know your birth time, a chart can still be cast, but your rising sign and houses lose precision. To get your own chart for free, use the <a href=\"/dogum-haritasi-hesaplama.html\">Birth Chart Calculator</a>."
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "Saatini bilmiyorsan harita yine çıkarılabilir; ama yükselen ve evler netliğini kaybeder. Kendi haritanı ücretsiz çıkarmak için <a href=\"/dogum-haritasi-hesaplama.html\">Doğum Haritası Hesaplama</a> aracını kullanabilirsin."
+   "tr": "Dört Katman Detaylı",
+   "hazir": "The Four Layers in Detail"
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "Dört Katman Detaylı"
+   "tr": "☉ · Ne",
+   "hazir": "☉ · What"
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "☉ · Ne"
+   "tr": "Gezegenler",
+   "hazir": "Planets"
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "Gezegenler"
+   "tr": "İçindeki farklı işlevleri temsil eder: Güneş kimlik, Ay duygu, Merkür zihin, Venüs sevgi, Mars eylem. \"Ne tür bir enerji?\" sorusuna bakar.",
+   "hazir": "They stand for different functions inside you: the Sun is identity, the Moon emotion, Mercury the mind, Venus love, Mars action. They answer the question “What kind of energy?”"
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "İçindeki farklı işlevleri temsil eder: Güneş kimlik, Ay duygu, Merkür zihin, Venüs sevgi, Mars eylem. \"Ne tür bir enerji?\" sorusuna bakar."
+   "tr": "♈ · Nasıl",
+   "hazir": "♈ · How"
   },
   {
    "id": 62,
-   "tur": "html",
-   "tr": "♈ · Nasıl"
-  },
-  {
-   "id": 63,
    "tur": "html",
    "tr": "Burçlar",
    "hazir": "Signs"
   },
   {
+   "id": 63,
+   "tur": "html",
+   "tr": "Her gezegen bir burçtadır ve o burç, enerjiyi nasıl ifade ettiğini renklendirir. Mars Koç'ta atılgan, Terazi'de diplomatiktir.",
+   "hazir": "Every planet sits in a sign, and that sign colors how it expresses its energy. Mars is bold in Aries and diplomatic in Libra."
+  },
+  {
    "id": 64,
    "tur": "html",
-   "tr": "Her gezegen bir burçtadır ve o burç, enerjiyi nasıl ifade ettiğini renklendirir. Mars Koç'ta atılgan, Terazi'de diplomatiktir."
+   "tr": "▢ · Nerede",
+   "hazir": "▢ · Where"
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "▢ · Nerede"
+   "tr": "Evler",
+   "hazir": "Houses"
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "Evler"
+   "tr": "Harita 12 eve bölünür; her ev hayatının bir alanıdır. Bir gezegenin evi, o enerjinin hangi alanda konuştuğunu gösterir.",
+   "hazir": "The chart is divided into 12 houses, and each house is an area of your life. A planet’s house shows which area that energy speaks through."
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "Harita 12 eve bölünür; her ev hayatının bir alanıdır. Bir gezegenin evi, o enerjinin hangi alanda konuştuğunu gösterir."
+   "tr": "△ · İlişki",
+   "hazir": "△ · Relationship"
   },
   {
    "id": 68,
-   "tur": "html",
-   "tr": "△ · İlişki"
-  },
-  {
-   "id": 69,
    "tur": "html",
    "tr": "Açılar",
    "hazir": "Aspects"
   },
   {
+   "id": 69,
+   "tur": "html",
+   "tr": "Gezegenler birbirine açılar yapar; bu açılar enerjilerin uyumlu mu gergin mi çalıştığını anlatır. Haritanın \"kişiliği\" burada saklıdır.",
+   "hazir": "Planets form aspects with each other, and those aspects describe whether their energies work in harmony or in tension. This is where the chart’s “personality” lives."
+  },
+  {
    "id": 70,
    "tur": "html",
-   "tr": "Gezegenler birbirine açılar yapar; bu açılar enerjilerin uyumlu mu gergin mi çalıştığını anlatır. Haritanın \"kişiliği\" burada saklıdır."
+   "tr": "Bu dördünü ayrı ayrı derinleştiren rehberlerimiz var: <a href=\"/astrolojide-evler.html\">astrolojide evler</a>, <a href=\"/acilar-aspektler.html\">açılar (aspektler)</a>, <a href=\"/burclar.html\">12 burç profili</a> ve çarkın bütününü etkileşimli gösteren <a href=\"/dogum-haritasi-carki.html\">doğum haritası çarkı</a>.",
+   "hazir": "We have guides that go deeper into each of the four: <a href=\"/astrolojide-evler.html\">the houses in astrology</a>, <a href=\"/acilar-aspektler.html\">aspects</a>, <a href=\"/burclar.html\">the 12 zodiac sign profiles</a> and the <a href=\"/dogum-haritasi-carki.html\">birth chart wheel</a>, which shows the whole wheel interactively."
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "Bu dördünü ayrı ayrı derinleştiren rehberlerimiz var: <a href=\"/astrolojide-evler.html\">astrolojide evler</a>, <a href=\"/acilar-aspektler.html\">açılar (aspektler)</a>, <a href=\"/burclar.html\">12 burç profili</a> ve çarkın bütününü etkileşimli gösteren <a href=\"/dogum-haritasi-carki.html\">doğum haritası çarkı</a>."
+   "tr": "Haritayı Okumaya Nereden Başlanır?",
+   "hazir": "Where Do You Start Reading a Birth Chart?"
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "Haritayı Okumaya Nereden Başlanır?"
+   "tr": "Kısa cevap",
+   "hazir": "Short answer"
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "Kısa cevap",
-   "hazir": "Short answer"
+   "tr": "En sağlam giriş üçlüyü tanımaktır: Güneş (özün), Ay (duygusal ihtiyaçların) ve yükselen (dışa yansıyan tavrın). Sonra gezegenlerin burçlarına, evlerine ve en sonunda açılara bakılır.",
+   "hazir": "The most solid way in is to get to know the big three: the Sun (your core), the Moon (your emotional needs) and the rising sign (the attitude you show the world). Then you look at the planets’ signs, their houses and, last of all, the aspects."
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "En sağlam giriş üçlüyü tanımaktır: Güneş (özün), Ay (duygusal ihtiyaçların) ve yükselen (dışa yansıyan tavrın). Sonra gezegenlerin burçlarına, evlerine ve en sonunda açılara bakılır."
+   "tr": "Harita bir cümle değil, birbirini tamamlayan katmanlardan oluşan bir metindir; bütününe bakıldığında anlam kazanır. Yeni başlıyorsan <a href=\"/gunes-ay-yukselen.html\">Güneş, Ay ve yükselen üçlüsü</a> ile başla, <a href=\"/yukselen-burc-nedir.html\">yükselen burcun</a> ne anlattığını öğren, sonra katman katman derinleş. Astrolojinin tümüne sıfırdan bakmak istersen <a href=\"/astroloji-nedir.html\">Astroloji nedir?</a> piları tam bir başlangıçtır.",
+   "hazir": "A chart isn’t a single sentence; it’s a text made of layers that complete each other, and it makes sense when you look at the whole. If you’re just starting out, begin with the <a href=\"/gunes-ay-yukselen.html\">Sun, Moon and rising sign trio</a>, learn what your <a href=\"/yukselen-burc-nedir.html\">rising sign</a> says, then go deeper layer by layer. If you want to look at astrology as a whole from scratch, our <a href=\"/astroloji-nedir.html\">What is astrology?</a> guide is the perfect place to begin."
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "Harita bir cümle değil, birbirini tamamlayan katmanlardan oluşan bir metindir; bütününe bakıldığında anlam kazanır. Yeni başlıyorsan <a href=\"/gunes-ay-yukselen.html\">Güneş, Ay ve yükselen üçlüsü</a> ile başla, <a href=\"/yukselen-burc-nedir.html\">yükselen burcun</a> ne anlattığını öğren, sonra katman katman derinleş. Astrolojinin tümüne sıfırdan bakmak istersen <a href=\"/astroloji-nedir.html\">Astroloji nedir?</a> piları tam bir başlangıçtır."
+   "tr": "Doğum Haritası Geleceği Söyler mi?",
+   "hazir": "Can a Birth Chart Predict the Future?"
   },
   {
    "id": 76,
-   "tur": "html",
-   "tr": "Doğum Haritası Geleceği Söyler mi?"
-  },
-  {
-   "id": 77,
    "tur": "html",
    "tr": "Kısa cevap",
    "hazir": "Short answer"
   },
   {
+   "id": 77,
+   "tur": "html",
+   "tr": "Doğum haritası sabit bir kader yazmaz; eğilimlerini, doğal yeteneklerini, zorlanma alanlarını ve hayatındaki önemli dönemleri gösterir. Zamanlama için transitler, progresyonlar ve Solar Return gibi yöntemler kullanılır. Harita yol gösterir; yolu yürüyen sensin.",
+   "hazir": "A birth chart doesn’t write a fixed fate; it shows your tendencies, natural talents, the areas where you’re challenged and the important periods in your life. For timing, astrologers use methods such as transits, progressions and the Solar Return. The chart shows the way; you’re the one walking the road."
+  },
+  {
    "id": 78,
    "tur": "html",
-   "tr": "Doğum haritası sabit bir kader yazmaz; eğilimlerini, doğal yeteneklerini, zorlanma alanlarını ve hayatındaki önemli dönemleri gösterir. Zamanlama için transitler, progresyonlar ve Solar Return gibi yöntemler kullanılır. Harita yol gösterir; yolu yürüyen sensin."
+   "tr": "Harita \"şunu yapacaksın\" demez; \"bu enerjiler sende güçlü, şunlar sabır ister\" diye fısıldar. Onu bir pusula gibi düşünebilirsin — yönü gösterir, ama seçim ve sonuç her zaman senindir. Önündeki dönemlerin temalarını merak ediyorsan <a href=\"/transit-analizi.html\">transit analizi</a> ve <a href=\"/solar-return-analizi.html\">Solar Return</a> tam bu soruya cevap verir. Astrolojinin astronomik temelini ve tarihini ise <a href=\"/astroloji-bilimsel-mi.html\">Astroloji bilimsel mi?</a> yazısında anlatıyoruz.",
+   "hazir": "The chart doesn’t say “you will do this”; it whispers, “these energies are strong in you, these ones ask for patience.” You can think of it like a compass — it shows the direction, but the choices and the results are always yours. If you’re curious about the themes of the periods ahead, the <a href=\"/transit-analizi.html\">Transit Report</a> and the <a href=\"/solar-return-analizi.html\">Solar Return</a> answer exactly that question. We cover the astronomical basis and history of astrology in our <a href=\"/astroloji-bilimsel-mi.html\">Is astrology scientific?</a> article."
   },
   {
    "id": 79,
    "tur": "html",
-   "tr": "Harita \"şunu yapacaksın\" demez; \"bu enerjiler sende güçlü, şunlar sabır ister\" diye fısıldar. Onu bir pusula gibi düşünebilirsin — yönü gösterir, ama seçim ve sonuç her zaman senindir. Önündeki dönemlerin temalarını merak ediyorsan <a href=\"/transit-analizi.html\">transit analizi</a> ve <a href=\"/solar-return-analizi.html\">Solar Return</a> tam bu soruya cevap verir. Astrolojinin astronomik temelini ve tarihini ise <a href=\"/astroloji-bilimsel-mi.html\">Astroloji bilimsel mi?</a> yazısında anlatıyoruz."
+   "tr": "Doğum haritan, kendini tanımanın en zengin haritalarından biridir: burçlar nasıl, evler nerede, gezegenler ne, açılar ise nasıl bir ilişki içinde. Bu dört katmanı ayırt etmeye başladığında, harita sana kendi hikâyeni anlatır.",
+   "hazir": "Your birth chart is one of the richest maps there is for getting to know yourself: the signs are the how, the houses the where, the planets the what, and the aspects the relationship between them. Once you start telling these four layers apart, the chart tells you your own story."
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "Doğum haritan, kendini tanımanın en zengin haritalarından biridir: burçlar nasıl, evler nerede, gezegenler ne, açılar ise nasıl bir ilişki içinde. Bu dört katmanı ayırt etmeye başladığında, harita sana kendi hikâyeni anlatır."
+   "tr": "Kendi doğum haritanı çıkar",
+   "hazir": "Get your own birth chart"
   },
   {
    "id": 81,
-   "tur": "html",
-   "tr": "Kendi doğum haritanı çıkar"
-  },
-  {
-   "id": 82,
    "tur": "html",
    "tr": "Ücretsiz doğum haritanı hesapla →",
    "hazir": "Calculate your free birth chart →"
   },
   {
-   "id": 83,
+   "id": 82,
    "tur": "html",
    "tr": "Sık Sorulan Sorular",
    "hazir": "Frequently Asked Questions"
   },
   {
+   "id": 83,
+   "tur": "html",
+   "tr": "Doğum haritası çıkarmak için nelere ihtiyaç var?",
+   "hazir": "What do you need to cast a birth chart?"
+  },
+  {
    "id": 84,
    "tur": "html",
-   "tr": "Doğum haritası çıkarmak için nelere ihtiyaç var?"
+   "tr": "Üç bilgi gerekir: doğum tarihi, doğum saati ve doğum yeri. Saat, yükselen burç ve evlerin yerini belirlediği için özellikle önemlidir.",
+   "hazir": "You need three things: your birth date, birth time and birthplace. The time matters most, because it sets your rising sign and the position of the houses."
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "Üç bilgi gerekir: doğum tarihi, doğum saati ve doğum yeri. Saat, yükselen burç ve evlerin yerini belirlediği için özellikle önemlidir."
+   "tr": "Doğum saatimi bilmiyorsam harita çıkarılır mı?",
+   "hazir": "Can you get a birth chart without knowing your birth time?"
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "Doğum saatimi bilmiyorsam harita çıkarılır mı?"
+   "tr": "Saat olmadan da Güneş, çoğu gezegenin burcu ve gezegenler arası açılar yorumlanabilir. Ancak yükselen burç ve ev yerleşimleri saate bağlı olduğu için netliği azalır. Mümkünse nüfus kaydından saatini öğrenmen haritanı çok daha isabetli kılar.",
+   "hazir": "Even without the time, your Sun sign, the signs of most planets and the aspects between planets can be read. But your rising sign and house placements depend on the time, so they become less precise. If you can, finding your birth time on your birth certificate makes your chart far more accurate."
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "Saat olmadan da Güneş, çoğu gezegenin burcu ve gezegenler arası açılar yorumlanabilir. Ancak yükselen burç ve ev yerleşimleri saate bağlı olduğu için netliği azalır. Mümkünse nüfus kaydından saatini öğrenmen haritanı çok daha isabetli kılar."
+   "tr": "Doğum haritası geleceği söyler mi?",
+   "hazir": "Can a birth chart predict the future?"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "Doğum haritası geleceği söyler mi?"
+   "tr": "Hayır. Doğum haritası bir kehanet aracı değil, kişinin eğilimlerini, güçlü yanlarını ve zorlanma alanlarını gösteren sembolik bir haritadır. Yol gösterir; kararlar kişinin kendisine aittir.",
+   "hazir": "No. A birth chart isn’t a fortune-telling tool; it’s a symbolic map of your tendencies, strengths and the areas where you’re challenged. It shows the way; the decisions are yours."
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "Hayır. Doğum haritası bir kehanet aracı değil, kişinin eğilimlerini, güçlü yanlarını ve zorlanma alanlarını gösteren sembolik bir haritadır. Yol gösterir; kararlar kişinin kendisine aittir."
+   "tr": "İkizler aynı haritaya mı sahiptir?",
+   "hazir": "Do twins have the same birth chart?"
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "İkizler aynı haritaya mı sahiptir?"
+   "tr": "Neredeyse aynı ama tıpatıp değil. Birkaç dakikalık fark bile yükselen derecesini ve ev sınırlarını kaydırabilir; ayrıca haritayı nasıl yaşadıkları kişiden kişiye değişir.",
+   "hazir": "Almost, but not exactly. Even a few minutes’ difference can shift the degree of the rising sign and the house cusps; and how each twin lives out the chart differs from person to person."
   },
   {
    "id": 91,
-   "tur": "html",
-   "tr": "Neredeyse aynı ama tıpatıp değil. Birkaç dakikalık fark bile yükselen derecesini ve ev sınırlarını kaydırabilir; ayrıca haritayı nasıl yaşadıkları kişiden kişiye değişir."
-  },
-  {
-   "id": 92,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 93,
+   "id": 92,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 94,
+   "id": 93,
    "tur": "html",
    "tr": "Kendi haritanın tamamını okumak ister misin?",
    "hazir": "Want a reading of your whole chart?"
   },
   {
-   "id": 95,
+   "id": 94,
    "tur": "html",
    "tr": "<b>Doğum Haritası Analizi (Haritanı Tanı)</b><span>Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.</span><em>20+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Birth Chart Report</b><span>Sun, Moon and rising sign, a reading of each of the 12 houses, love, career, money, life purpose and dated forecasts for the next 12 months.</span><em>20+ page PDF · {{PRICE:natal}}</em>"
   },
   {
-   "id": 96,
+   "id": 95,
    "tur": "html",
    "tr": "<b>Karmik Harita</b><span>Ay Düğümleri, Satürn, Chiron ve 12. ev ile ruh görevin; karmik eşiklerin yaşlarıyla birlikte.</span><em>13+ sayfa PDF · ₺300</em>",
    "hazir": "<b>Karmic Chart</b><span>Your soul's task through the lunar nodes, Saturn, Chiron and the 12th house, with your karmic thresholds and the ages they fall at.</span><em>13+ page PDF · {{PRICE:karmik}}</em>"
   },
   {
-   "id": 97,
+   "id": 96,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 98,
+   "id": 97,
    "tur": "html",
    "tr": "İlgili İçerikler",
    "hazir": "Related Reading"
   },
   {
-   "id": 99,
+   "id": 98,
    "tur": "html",
-   "tr": "<a href=\"/sekt-gunduz-gece-haritasi.html\">Gündüz mü gece mi? (Sekt)</a>\n      <a href=\"/dogum-haritasi-carki.html\">Doğum haritası çarkı</a>\n      <a href=\"/astrolojide-evler.html\">Astrolojide evler</a>\n      <a href=\"/acilar-aspektler.html\">Açılar (aspektler)</a>\n      <a href=\"/yukselen-burc-nedir.html\">Yükselen burç nedir?</a>\n      <a href=\"/astroloji-nedir.html\">Astroloji nedir?</a>\n    <!--AYBAG:ilgili--><a href=\"/dogum-haritasi-analizi.html\">Doğum Haritası Analizi (Haritanı Tanı)</a><a href=\"/karmik-harita-analizi.html\">Karmik Harita</a><a href=\"/dogum-saati-nasil-ogrenilir.html\">Doğum saatimi nasıl öğrenirim?</a><a href=\"/yaz-saati-dogum-saati.html\">Doğduğum gün yaz saati var mıydı?</a><!--/AYBAG:ilgili-->"
+   "tr": "<a href=\"/sekt-gunduz-gece-haritasi.html\">Gündüz mü gece mi? (Sekt)</a>\n      <a href=\"/dogum-haritasi-carki.html\">Doğum haritası çarkı</a>\n      <a href=\"/astrolojide-evler.html\">Astrolojide evler</a>\n      <a href=\"/acilar-aspektler.html\">Açılar (aspektler)</a>\n      <a href=\"/yukselen-burc-nedir.html\">Yükselen burç nedir?</a>\n      <a href=\"/astroloji-nedir.html\">Astroloji nedir?</a>\n    <!--AYBAG:ilgili--><a href=\"/dogum-haritasi-analizi.html\">Doğum Haritası Analizi (Haritanı Tanı)</a><a href=\"/karmik-harita-analizi.html\">Karmik Harita</a><a href=\"/dogum-saati-nasil-ogrenilir.html\">Doğum saatimi nasıl öğrenirim?</a><a href=\"/yaz-saati-dogum-saati.html\">Doğduğum gün yaz saati var mıydı?</a><!--/AYBAG:ilgili-->",
+   "hazir": "<a href=\"/sekt-gunduz-gece-haritasi.html\">Day or night chart? (Sect)</a>\n      <a href=\"/dogum-haritasi-carki.html\">Birth chart wheel</a>\n      <a href=\"/astrolojide-evler.html\">The houses in astrology</a>\n      <a href=\"/acilar-aspektler.html\">Aspects</a>\n      <a href=\"/yukselen-burc-nedir.html\">What is a rising sign?</a>\n      <a href=\"/astroloji-nedir.html\">What is astrology?</a>\n    <!--AYBAG:ilgili--><a href=\"/dogum-haritasi-analizi.html\">Birth Chart Report</a><a href=\"/karmik-harita-analizi.html\">Karmic Chart</a><a href=\"/dogum-saati-nasil-ogrenilir.html\">How do I find my birth time?</a><a href=\"/yaz-saati-dogum-saati.html\">Was daylight saving time in effect on my birthday?</a><!--/AYBAG:ilgili-->"
   },
   {
-   "id": 100,
+   "id": 99,
    "tur": "html",
    "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz, tıbbi, hukuki veya finansal tavsiye yerine geçmez. Astroloji bir öz-tanıma dilidir. Kararlar her zaman senindir.",
    "hazir": "Astro Yuvam content is meant for self-awareness and guidance. It is not a definitive prediction and is not a substitute for medical, legal or financial advice. Astrology is a language of self-understanding. The decisions are always yours."
   },
   {
-   "id": 101,
+   "id": 100,
    "tur": "html",
    "tr": "← Tüm yazılar: Yıldız Günlüğü",
    "hazir": "← All articles: Star Journal"
   },
   {
-   "id": 102,
+   "id": 101,
    "tur": "js",
    "tr": "'Burçlar'",
    "baglam": "    {id:'lyr-burc', ad:'Burçlar', no:'Nasıl', b:'Burçlar — \"nasıl\"', d:'Dış halkadaki 12 burç, bir gezegenin ene"
   },
   {
-   "id": 103,
+   "id": 102,
    "tur": "js",
    "tr": "'Nasıl'",
    "baglam": "    {id:'lyr-burc', ad:'Burçlar', no:'Nasıl', b:'Burçlar — \"nasıl\"', d:'Dış halkadaki 12 burç, bir gezegenin enerjisini NASI"
   },
   {
-   "id": 104,
+   "id": 103,
    "tur": "js",
    "tr": "'Burçlar — \"nasıl\"'",
    "baglam": "    {id:'lyr-burc', ad:'Burçlar', no:'Nasıl', b:'Burçlar — \"nasıl\"', d:'Dış halkadaki 12 burç, bir gezegenin enerjisini NASIL ifade ettiğini renkle"
   },
   {
-   "id": 105,
+   "id": 104,
    "tur": "js",
    "tr": "'Dış halkadaki 12 burç, bir gezegenin enerjisini NASIL ifade ettiğini renklendirir. Element renkleri burçları gruplar: ateş, toprak, hava, su.'",
    "baglam": "    {id:'lyr-burc', ad:'Burçlar', no:'Nasıl', b:'Burçlar — \"nasıl\"', d:'Dış halkadaki 12 burç, bir gezegenin enerjisini NASIL ifade ettiğini renklendirir. Element renkleri burçları gruplar: ateş, toprak, hava, su.'},"
   },
   {
-   "id": 106,
+   "id": 105,
    "tur": "js",
    "tr": "'Evler'",
    "baglam": "    {id:'lyr-ev', ad:'Evler', no:'Nerede', b:'Evler — \"nerede\"', d:'12 ev, o enerjinin hayatının HANGİ ALANI"
   },
   {
-   "id": 107,
+   "id": 106,
    "tur": "js",
    "tr": "'Nerede'",
    "baglam": "    {id:'lyr-ev', ad:'Evler', no:'Nerede', b:'Evler — \"nerede\"', d:'12 ev, o enerjinin hayatının HANGİ ALANINDA yaşandığı"
   },
   {
-   "id": 108,
+   "id": 107,
    "tur": "js",
    "tr": "'Evler — \"nerede\"'",
    "baglam": "    {id:'lyr-ev', ad:'Evler', no:'Nerede', b:'Evler — \"nerede\"', d:'12 ev, o enerjinin hayatının HANGİ ALANINDA yaşandığını gösterir: kimlik, p"
   },
   {
-   "id": 109,
+   "id": 108,
    "tur": "js",
    "tr": "'12 ev, o enerjinin hayatının HANGİ ALANINDA yaşandığını gösterir: kimlik, para, ilişkiler, kariyer… 1. ev solda (yükselen) başlar.'",
    "baglam": "    {id:'lyr-ev', ad:'Evler', no:'Nerede', b:'Evler — \"nerede\"', d:'12 ev, o enerjinin hayatının HANGİ ALANINDA yaşandığını gösterir: kimlik, para, ilişkiler, kariyer… 1. ev solda (yükselen) başlar.'},"
   },
   {
-   "id": 110,
+   "id": 109,
    "tur": "js",
    "tr": "'Gezegenler'",
    "baglam": "    {id:'lyr-gez', ad:'Gezegenler', no:'Ne', b:'Gezegenler — \"ne\"', d:'Merkezdeki gezegenler NE tür bir enerji old"
   },
   {
-   "id": 111,
+   "id": 110,
    "tur": "js",
    "tr": "'Ne'",
    "baglam": "    {id:'lyr-gez', ad:'Gezegenler', no:'Ne', b:'Gezegenler — \"ne\"', d:'Merkezdeki gezegenler NE tür bir enerji olduğunu söy"
   },
   {
-   "id": 112,
+   "id": 111,
    "tur": "js",
    "tr": "'Gezegenler — \"ne\"'",
    "baglam": "    {id:'lyr-gez', ad:'Gezegenler', no:'Ne', b:'Gezegenler — \"ne\"', d:'Merkezdeki gezegenler NE tür bir enerji olduğunu söyler: ☉ Güneş kimlik, ☽ "
   },
   {
-   "id": 113,
+   "id": 112,
    "tur": "js",
    "tr": "'Merkezdeki gezegenler NE tür bir enerji olduğunu söyler: ☉ Güneş kimlik, ☽ Ay duygu, ♀ Venüs sevgi. Her biri bir burçta ve bir evde durur.'",
    "baglam": "    {id:'lyr-gez', ad:'Gezegenler', no:'Ne', b:'Gezegenler — \"ne\"', d:'Merkezdeki gezegenler NE tür bir enerji olduğunu söyler: ☉ Güneş kimlik, ☽ Ay duygu, ♀ Venüs sevgi. Her biri bir burçta ve bir evde durur.'},"
   },
   {
-   "id": 114,
+   "id": 113,
    "tur": "js",
    "tr": "'Açılar'",
    "baglam": "    {id:'lyr-aci', ad:'Açılar', no:'İlişki', b:'Açılar — \"ilişki\"', d:'Gezegenleri bağlayan çizgiler, enerjile"
   },
   {
-   "id": 115,
+   "id": 114,
    "tur": "js",
    "tr": "'İlişki'",
    "baglam": "    {id:'lyr-aci', ad:'Açılar', no:'İlişki', b:'Açılar — \"ilişki\"', d:'Gezegenleri bağlayan çizgiler, enerjilerin birbiriyl"
   },
   {
-   "id": 116,
+   "id": 115,
    "tur": "js",
    "tr": "'Açılar — \"ilişki\"'",
    "baglam": "    {id:'lyr-aci', ad:'Açılar', no:'İlişki', b:'Açılar — \"ilişki\"', d:'Gezegenleri bağlayan çizgiler, enerjilerin birbiriyle uyumlu mu gergin mi o"
   },
   {
-   "id": 117,
+   "id": 116,
    "tur": "js",
    "tr": "'Gezegenleri bağlayan çizgiler, enerjilerin birbiriyle uyumlu mu gergin mi olduğunu (İLİŞKİ) anlatır. Bu örnekte üç gezegen bir üçgen (grand trine) oluşturur.'",
    "baglam": "    {id:'lyr-aci', ad:'Açılar', no:'İlişki', b:'Açılar — \"ilişki\"', d:'Gezegenleri bağlayan çizgiler, enerjilerin birbiriyle uyumlu mu gergin mi olduğunu (İLİŞKİ) anlatır. Bu örnekte üç gezegen bir üçgen (grand trine) oluşturur.'}"
   },
   {
+   "id": 117,
+   "tur": "js",
+   "tr": "'gizli'",
+   "baglam": "      var acik=!g.classList.contains('gizli');"
+  },
+  {
    "id": 118,
    "tur": "js",
-   "tr": "'<span class=\"kutu\"></span>'",
-   "baglam": "    b.innerHTML='<span class=\"kutu\"></span>'+o.ad;"
+   "tr": "'gizli'",
+   "baglam": "      g.classList.toggle('gizli', acik); // açıksa gizle"
   },
   {
    "id": 119,

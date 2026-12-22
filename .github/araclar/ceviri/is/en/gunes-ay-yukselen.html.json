@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Güneş, Ay ve Yükselen Burç: Üçlü Kimliğin Ne Anlatır? | Astro Yuvam"
+   "tr": "Güneş, Ay ve Yükselen Burç: Üçlü Kimliğin Ne Anlatır? | Astro Yuvam",
+   "hazir": "Sun, Moon and Rising Sign: What Your Big Three Mean | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Güneş, Ay ve yükselen burç birlikte neyi anlatır? Bu üçlünün farkını, neden tek bir burçtan fazlası olduğunu ve nasıl birlikte okunduğunu anlatan sade bir rehber.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "What do your Sun, Moon and rising sign say together? A plain guide to the big three: how they differ, why you’re more than one sign and how to read them as one."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Güneş, Ay ve Yükselen Burç: Üçlü Kimliğin Ne Anlatır?",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Sun, Moon and Rising Sign: What Your Big Three Mean"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Güneş, Ay ve yükselen burç birlikte neyi anlatır? Bu üçlünün farkını ve nasıl birlikte okunduğunu anlatan sade bir rehber.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "What do your Sun, Moon and rising sign say together? A plain guide to how the big three differ and how to read them as one."
   },
   {
    "id": 9,
@@ -60,6 +65,12 @@
    "tr": [
     "Güneş, Ay ve Yükselen Burç: Üçlü Kimliğin Ne Anlatır?",
     "Güneş, Ay ve yükselen burç birlikte neyi anlatır? Bu üçlünün farkını, neden tek bir burçtan fazlası olduğunu ve nasıl birlikte okunduğunu anlatan sade bir rehber.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Sun, Moon and Rising Sign: What Your Big Three Mean",
+    "What do your Sun, Moon and rising sign say together? A plain guide to the big three: how they differ, why you’re more than one sign and how to read them as one.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -74,6 +85,14 @@
     "Güneş ve çoğu durumda Ay burcu için doğum tarihi yeterlidir. Ancak yükselen burç iki saatte bir değiştiği için doğum saatini ve yerini bilmeyi gerektirir. Üçünü de kesin öğrenmek için doğum saati önemlidir.",
     "Neden tek burçtan fazlası olduğumu söylüyorlar?",
     "Çünkü 'burcum' dediğin genellikle sadece Güneş burcundur. Doğum haritanda Ay, yükselen ve tüm gezegenler de bulunur. Bu yüzden aynı güneş burcundan iki kişi bambaşka karakterlerde olabilir."
+   ],
+   "hazir": [
+    "What is the difference between your Sun, Moon and rising sign?",
+    "Your Sun sign describes your core identity and essence, your Moon sign your emotional inner world and needs, and your rising sign the way you come across and the first impression you make. Together they paint a much fuller portrait.",
+    "Do I need my birth time to find my big three?",
+    "Your birth date is enough for your Sun sign and, in most cases, your Moon sign. Your rising sign, though, changes about every two hours, so you need your birth time and place. To know all three for certain, your birth time matters.",
+    "Why do people say I’m more than one sign?",
+    "Because what you call “my sign” is usually just your Sun sign. Your birth chart also holds the Moon, the rising sign and every planet. That’s why two people with the same Sun sign can have completely different personalities."
    ]
   },
   {
@@ -90,6 +109,11 @@
     "Astro Yuvam",
     "Yıldız Günlüğü",
     "Güneş, Ay ve Yükselen Burç"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Star Journal",
+    "Sun, Moon and Rising Sign"
    ]
   },
   {
@@ -145,220 +169,242 @@
   {
    "id": 21,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 22,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 23,
+   "id": 22,
    "tur": "attr",
    "tr": "Sayfa yolu",
-   "ad": "aria-label"
+   "ad": "aria-label",
+   "hazir": "Breadcrumb"
+  },
+  {
+   "id": 23,
+   "tur": "html",
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#burclar\">Burçlar &amp; Doğum Haritası</a><span class=\"ay\">›</span><span aria-current=\"page\">Güneş, Ay ve Yükselen Burç</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Star Journal</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#burclar\">Signs &amp; Birth Chart</a><span class=\"ay\">›</span><span aria-current=\"page\">Sun, Moon and Rising Sign</span>"
   },
   {
    "id": 24,
-   "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#burclar\">Burçlar &amp; Doğum Haritası</a><span class=\"ay\">›</span><span aria-current=\"page\">Güneş, Ay ve Yükselen Burç</span>"
-  },
-  {
-   "id": 25,
    "tur": "html",
    "tr": "Yıldız Günlüğü",
    "hazir": "Star Journal"
   },
   {
+   "id": 25,
+   "tur": "html",
+   "tr": "Güneş, Ay ve Yükselen Burç: Üçlü Kimliğin Ne Anlatır?",
+   "hazir": "Sun, Moon and Rising Sign: What Your Big Three Mean"
+  },
+  {
    "id": 26,
    "tur": "html",
-   "tr": "Güneş, Ay ve Yükselen Burç: Üçlü Kimliğin Ne Anlatır?"
+   "tr": "13 Ağustos 2026 · 6 dk okuma",
+   "hazir": "August 13, 2026 · 6 min read"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "13 Ağustos 2026 · 6 dk okuma"
+   "tr": "<span>Temeller</span><span>Doğum Haritası</span>",
+   "hazir": "<span>Basics</span><span>Birth Chart</span>"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "<span>Temeller</span><span>Doğum Haritası</span>"
+   "tr": "\"Burcum ne?\" sorusunun tek bir cevabı yoktur. Aslında üç burcun vardır ve gerçek karakterin, bu üçlünün birlikte söylediği şeyde saklıdır.",
+   "hazir": "There’s no single answer to “What’s my sign?” You actually have three, and your real character lives in what those three say together."
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "\"Burcum ne?\" sorusunun tek bir cevabı yoktur. Aslında üç burcun vardır ve gerçek karakterin, bu üçlünün birlikte söylediği şeyde saklıdır."
+   "tr": "Astrolojiyle yeni ilgilenen biri çoğu zaman şaşırır: \"Nasıl yani, birden fazla burcum mu var?\" Evet. Günlük dilde \"burcum\" dediğin şey genellikle yalnızca Güneş burcundur. Oysa doğum haritanda en az iki temel katman daha vardır: Ay burcun ve yükselen burcun. Bu üçlüye çoğu zaman \"büyük üçlü\" denir ve gerçek portreni birlikte çizerler.",
+   "hazir": "People who are new to astrology are often surprised: “Wait, I have more than one sign?” Yes. In everyday speech, “my sign” usually means only your Sun sign. But your birth chart has at least two more core layers: your Moon sign and your rising sign. Together they’re often called the “big three,” and they draw your real portrait as a team."
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Astrolojiyle yeni ilgilenen biri çoğu zaman şaşırır: \"Nasıl yani, birden fazla burcum mu var?\" Evet. Günlük dilde \"burcum\" dediğin şey genellikle yalnızca Güneş burcundur. Oysa doğum haritanda en az iki temel katman daha vardır: Ay burcun ve yükselen burcun. Bu üçlüye çoğu zaman \"büyük üçlü\" denir ve gerçek portreni birlikte çizerler."
+   "tr": "Neden Üç Burç?",
+   "hazir": "Why Three Signs?"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Neden Üç Burç?"
+   "tr": "Gökyüzü doğduğun anda tek bir noktadan ibaret değildi. Güneş bir burçtaydı, Ay başka bir burçta, ve doğu ufkunda yükselen bir burç vardı. Her biri kimliğinin farklı bir katmanını taşır. Bu yüzden aynı güneş burcundan iki kişi, Ay ve yükselenleri farklı olduğunda bambaşka karakterlerde olabilir. \"Tekil burç\" yani sadece güneş burcu, resmin yalnızca üçte biridir.",
+   "hazir": "The sky at the moment you were born wasn’t a single point. The Sun was in one sign, the Moon in another, and a sign was rising on the eastern horizon. Each carries a different layer of who you are. That’s why two people with the same Sun sign can have completely different characters when their Moon and rising signs differ. Your “single sign,” meaning just your Sun sign, is only a third of the picture."
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Gökyüzü doğduğun anda tek bir noktadan ibaret değildi. Güneş bir burçtaydı, Ay başka bir burçta, ve doğu ufkunda yükselen bir burç vardı. Her biri kimliğinin farklı bir katmanını taşır. Bu yüzden aynı güneş burcundan iki kişi, Ay ve yükselenleri farklı olduğunda bambaşka karakterlerde olabilir. \"Tekil burç\" yani sadece güneş burcu, resmin yalnızca üçte biridir."
+   "tr": "Güneş Burcu — Özün",
+   "hazir": "Sun Sign: Your Core"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "Güneş Burcu — Özün"
+   "tr": "Güneş, kim olduğunun çekirdeğidir. Temel kimliğini, seni motive eden şeyi ve hayatta parladığın alanı temsil eder. Doğum tarihine bağlı olduğu için herkes güneş burcunu kolayca bilir. Ama Güneş \"sen kimsin\" sorusunun yalnızca ilk katmanıdır; nasıl hissettiğini ve nasıl göründüğünü tek başına anlatmaz.",
+   "hazir": "The Sun is the core of who you are. It stands for your basic identity, what drives you and the area of life where you shine. Since it depends on your birth date, everyone knows their Sun sign. But the Sun is only the first layer of the question “Who are you?” On its own, it doesn’t tell you how you feel or how you come across."
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Güneş, kim olduğunun çekirdeğidir. Temel kimliğini, seni motive eden şeyi ve hayatta parladığın alanı temsil eder. Doğum tarihine bağlı olduğu için herkes güneş burcunu kolayca bilir. Ama Güneş \"sen kimsin\" sorusunun yalnızca ilk katmanıdır; nasıl hissettiğini ve nasıl göründüğünü tek başına anlatmaz."
+   "tr": "Ay Burcu — İç Dünyan",
+   "hazir": "Moon Sign: Your Inner World"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "Ay Burcu — İç Dünyan"
+   "tr": "Ay, duygusal iç dünyanı, ihtiyaçlarını ve kendini nerede güvende hissettiğini anlatır. Kimseye göstermediğin, yalnızken var olan yanındır. İki kişi aynı güneş burcundan olsa bile, biri ateş Ay'ıyla coşkulu ve hızlı, diğeri su Ay'ıyla derin ve hassas olabilir. Ay burcu, çoğu durumda yalnızca doğum tarihinden yaklaşık olarak belirlenebilir; kesinlik için doğum saati yardımcı olur.",
+   "hazir": "The Moon describes your emotional inner world, your needs and where you feel safe. It’s the side of you that you don’t show anyone, the one that exists when you’re alone. Even if two people share a Sun sign, one might be lively and quick with a fire Moon while the other is deep and sensitive with a water Moon. In most cases, your Moon sign can be roughly worked out from your birth date alone; your birth time helps pin it down."
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "Ay, duygusal iç dünyanı, ihtiyaçlarını ve kendini nerede güvende hissettiğini anlatır. Kimseye göstermediğin, yalnızken var olan yanındır. İki kişi aynı güneş burcundan olsa bile, biri ateş Ay'ıyla coşkulu ve hızlı, diğeri su Ay'ıyla derin ve hassas olabilir. Ay burcu, çoğu durumda yalnızca doğum tarihinden yaklaşık olarak belirlenebilir; kesinlik için doğum saati yardımcı olur."
+   "tr": "Yükselen Burç — Dışa Yansıyan Yüzün",
+   "hazir": "Rising Sign: The Face You Show the World"
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Yükselen Burç — Dışa Yansıyan Yüzün"
+   "tr": "Yükselen, insanların seni ilk tanıdığında algıladığı enerjidir; dışa açılan kapın gibidir. İki saatte bir değiştiği için doğum saatini ve yerini bilmeyi gerektirir. Aynı gün doğan iki kişi bile farklı yükselenlere sahip olabilir. Yükselen burcun ayrıntısını daha derin merak ediyorsan, <a href=\"/yukselen-burc-nedir.html\">yükselen burç nedir</a> yazımızda bu katmanı tek başına ele alıyoruz.",
+   "hazir": "Your rising sign is the energy people pick up when they first meet you, a bit like the front door you open to the world. It changes about every two hours, so you need your birth time and place to find it. Even two people born on the same day can have different rising signs. If you want to go deeper into the rising sign, our article <a href=\"/yukselen-burc-nedir.html\">what is a rising sign</a> looks at this layer on its own."
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "Yükselen, insanların seni ilk tanıdığında algıladığı enerjidir; dışa açılan kapın gibidir. İki saatte bir değiştiği için doğum saatini ve yerini bilmeyi gerektirir. Aynı gün doğan iki kişi bile farklı yükselenlere sahip olabilir. Yükselen burcun ayrıntısını daha derin merak ediyorsan, <a href=\"/yukselen-burc-nedir.html\">yükselen burç nedir</a> yazımızda bu katmanı tek başına ele alıyoruz."
+   "tr": "Üçlü Birlikte Ne Söyler?",
+   "hazir": "What Do the Big Three Say Together?"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "Üçlü Birlikte Ne Söyler?"
+   "tr": "Asıl sihir, üçünü birlikte okuduğunda ortaya çıkar. Bir örnek düşün:",
+   "hazir": "The real magic happens when you read all three together. Picture this example:"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "Asıl sihir, üçünü birlikte okuduğunda ortaya çıkar. Bir örnek düşün:"
+   "tr": "<strong>Güneş Aslan:</strong> özünde ışıldayan, yaratıcı ve cömert.",
+   "hazir": "<strong>Sun in Leo:</strong> radiant, creative and generous at heart."
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "<strong>Güneş Aslan:</strong> özünde ışıldayan, yaratıcı ve cömert."
+   "tr": "<strong>Ay Balık:</strong> içinde derin, hassas ve hayal gücü yüksek bir dünya taşıyan.",
+   "hazir": "<strong>Moon in Pisces:</strong> carries a deep, sensitive and imaginative world inside."
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "<strong>Ay Balık:</strong> içinde derin, hassas ve hayal gücü yüksek bir dünya taşıyan."
+   "tr": "<strong>Yükselen Başak:</strong> dışa mütevazı, düzenli ve titiz görünen.",
+   "hazir": "<strong>Virgo rising:</strong> comes across as modest, organized and meticulous."
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "<strong>Yükselen Başak:</strong> dışa mütevazı, düzenli ve titiz görünen."
+   "tr": "Bu kişi dışarıdan sakin ve derli toplu görünür (yükselen), içten içe çok duygusaldır (Ay) ama özünde parlamayı seven cömert bir kalbi vardır (Güneş). Tek bir \"Aslan\" etiketi bu zenginliği asla anlatamaz. İşte bu yüzden üçlü, kendini tanımanın çok daha dürüst bir aynasıdır.",
+   "hazir": "From the outside, this person looks calm and put-together (rising sign) and is deeply emotional inside (Moon), yet at their core has a generous heart that loves to shine (Sun). A single “Leo” label could never capture all that. That’s exactly why the big three is a far more honest mirror for getting to know yourself."
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "Bu kişi dışarıdan sakin ve derli toplu görünür (yükselen), içten içe çok duygusaldır (Ay) ama özünde parlamayı seven cömert bir kalbi vardır (Güneş). Tek bir \"Aslan\" etiketi bu zenginliği asla anlatamaz. İşte bu yüzden üçlü, kendini tanımanın çok daha dürüst bir aynasıdır."
+   "tr": "Üç Burcunu Nasıl Öğrenirsin?",
+   "hazir": "How to Find Your Big Three"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Üç Burcunu Nasıl Öğrenirsin?"
+   "tr": "Güneş burcunu zaten biliyorsundur. Ay ve özellikle yükselen için doğum tarihinin yanında doğum saatine ve yerine ihtiyaç vardır. Bu üç bilgiyle çıkarılan doğum haritan yalnızca üçlüyü değil, tüm gezegenlerin senin için ne söylediğini gösterir. Üçlünün nasıl bir bütün oluşturduğunu haritanın içinde görmek istiyorsan, kişiye özel bir doğum haritası raporu tam bunu yapar.",
+   "hazir": "You probably already know your Sun sign. For your Moon and especially your rising sign, you need your birth time and place as well as your birth date. A birth chart cast from these three details shows not just your big three but what every planet says about you. If you want to see how your big three work together inside your chart, a personal birth chart report does exactly that."
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "Güneş burcunu zaten biliyorsundur. Ay ve özellikle yükselen için doğum tarihinin yanında doğum saatine ve yerine ihtiyaç vardır. Bu üç bilgiyle çıkarılan doğum haritan yalnızca üçlüyü değil, tüm gezegenlerin senin için ne söylediğini gösterir. Üçlünün nasıl bir bütün oluşturduğunu haritanın içinde görmek istiyorsan, kişiye özel bir doğum haritası raporu tam bunu yapar."
+   "tr": "Sen tek bir burç değil, birlikte çalan bir akortsun: özünde Güneş, kalbinde Ay, yüzünde yükselen. Bu üçlüyü — ve tüm haritanı — merak ediyorsan, <a href=\"/dogum-haritasi-analizi.html\">kişiye özel raporun</a>la derinlemesine tanışabilirsin.",
+   "hazir": "You’re not one sign but a chord played together: the Sun at your core, the Moon in your heart, the rising sign on your face. If you’re curious about your big three, and your whole chart, you can get to know them in depth with <a href=\"/dogum-haritasi-analizi.html\">your personal report</a>."
   },
   {
    "id": 47,
-   "tur": "html",
-   "tr": "Sen tek bir burç değil, birlikte çalan bir akortsun: özünde Güneş, kalbinde Ay, yüzünde yükselen. Bu üçlüyü — ve tüm haritanı — merak ediyorsan, <a href=\"/dogum-haritasi-analizi.html\">kişiye özel raporun</a>la derinlemesine tanışabilirsin."
-  },
-  {
-   "id": 48,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 49,
+   "id": 48,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 50,
+   "id": 49,
    "tur": "html",
    "tr": "Kendi haritanın tamamını okumak ister misin?",
    "hazir": "Want a reading of your whole chart?"
   },
   {
-   "id": 51,
+   "id": 50,
    "tur": "html",
    "tr": "<b>Doğum Haritası Analizi (Haritanı Tanı)</b><span>Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.</span><em>20+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Birth Chart Report</b><span>Sun, Moon and rising sign, a reading of each of the 12 houses, love, career, money, life purpose and dated forecasts for the next 12 months.</span><em>20+ page PDF · {{PRICE:natal}}</em>"
   },
   {
-   "id": 52,
+   "id": 51,
    "tur": "html",
    "tr": "<b>Aşk Haritası</b><span>Aşk dilin, partner profilin, tanışma ortamları ve önümüzdeki 24 ayın aşk dönemleri.</span><em>11+ sayfa PDF · ₺350</em>",
    "hazir": "<b>Love Chart</b><span>Your love language, your partner profile, where you’re likely to meet, and your love periods over the next 24 months.</span><em>11+ page PDF · {{PRICE:ask}}</em>"
   },
   {
-   "id": 53,
+   "id": 52,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 53,
+   "tur": "html",
+   "tr": "İlgili İçerikler",
+   "hazir": "Related Reading"
+  },
+  {
    "id": 54,
    "tur": "html",
-   "tr": "İlgili İçerikler"
+   "tr": "<a href=\"/sekt-gunduz-gece-haritasi.html\">Gündüz mü gece mi? (Sekt)</a><a href=\"/astroloji-nedir.html\">Astroloji nedir?</a><a href=\"/ay-burcu-nedir.html\">Ay burcu nedir?</a><a href=\"/yukselen-burc-nedir.html\">Yükselen burç nedir?</a><a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nasıl okunur?</a><a href=\"/hangi-burcsun.html\">Hangi burçsun testi</a><!--AYBAG:ilgili--><a href=\"/dogum-haritasi-analizi.html\">Doğum Haritası Analizi (Haritanı Tanı)</a><a href=\"/ask-haritasi-analizi.html\">Aşk Haritası</a><a href=\"/dogum-haritasi-hesaplama.html\">Ücretsiz doğum haritası</a><a href=\"/dogum-saati-nasil-ogrenilir.html\">Doğum saatimi nasıl öğrenirim?</a><!--/AYBAG:ilgili-->",
+   "hazir": "<a href=\"/sekt-gunduz-gece-haritasi.html\">Day or night chart? (Sect)</a><a href=\"/astroloji-nedir.html\">What is astrology?</a><a href=\"/ay-burcu-nedir.html\">What is a Moon sign?</a><a href=\"/yukselen-burc-nedir.html\">What is a rising sign?</a><a href=\"/dogum-haritasi-nedir.html\">How to read a birth chart</a><a href=\"/hangi-burcsun.html\">What’s my zodiac sign? Quiz</a><!--AYBAG:ilgili--><a href=\"/dogum-haritasi-analizi.html\">Birth Chart Report</a><a href=\"/ask-haritasi-analizi.html\">Love Chart</a><a href=\"/dogum-haritasi-hesaplama.html\">Free birth chart</a><a href=\"/dogum-saati-nasil-ogrenilir.html\">How do I find my birth time?</a><!--/AYBAG:ilgili-->"
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "<a href=\"/sekt-gunduz-gece-haritasi.html\">Gündüz mü gece mi? (Sekt)</a><a href=\"/astroloji-nedir.html\">Astroloji nedir?</a><a href=\"/ay-burcu-nedir.html\">Ay burcu nedir?</a><a href=\"/yukselen-burc-nedir.html\">Yükselen burç nedir?</a><a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nasıl okunur?</a><a href=\"/hangi-burcsun.html\">Hangi burçsun testi</a><!--AYBAG:ilgili--><a href=\"/dogum-haritasi-analizi.html\">Doğum Haritası Analizi (Haritanı Tanı)</a><a href=\"/ask-haritasi-analizi.html\">Aşk Haritası</a><a href=\"/dogum-haritasi-hesaplama.html\">Ücretsiz doğum haritası</a><a href=\"/dogum-saati-nasil-ogrenilir.html\">Doğum saatimi nasıl öğrenirim?</a><!--/AYBAG:ilgili-->"
+   "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz. Kararlar her zaman senindir.",
+   "hazir": "Astro Yuvam content is meant for self-awareness and guidance; it is not a definitive prediction. The decisions are always yours."
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz. Kararlar her zaman senindir."
+   "tr": "← Tüm yazılar: Yıldız Günlüğü",
+   "hazir": "← All articles: Star Journal"
   },
   {
    "id": 57,
-   "tur": "html",
-   "tr": "← Tüm yazılar: Yıldız Günlüğü"
-  },
-  {
-   "id": 58,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 59,
+   "id": 58,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 60,
+   "id": 59,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 61,
+   "id": 60,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

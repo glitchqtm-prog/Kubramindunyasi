@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,13 +35,15 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Günlük Yorumum · Astro Yuvam"
+   "tr": "Günlük Yorumum · Astro Yuvam",
+   "hazir": "My Daily Horoscope · Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Kendi doğum haritana ve bugünün gökyüzüne göre sana özel günlük yorum.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Your personal daily horoscope, written from your own birth chart and today's sky. Log in to see what today's transits mean for you, refreshed every day."
   },
   {
    "id": 7,
@@ -53,13 +56,15 @@
    "id": 8,
    "tur": "attr",
    "tr": "Günlük Yorumum · Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "My Daily Horoscope · Astro Yuvam"
   },
   {
    "id": 9,
    "tur": "attr",
    "tr": "Kendi doğum haritana ve bugünün gökyüzüne göre sana özel günlük yorum.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Your personal daily horoscope, written from your own birth chart and today's sky. Log in to see what today's transits mean for you, refreshed every day."
   },
   {
    "id": 10,
@@ -114,197 +119,193 @@
   {
    "id": 18,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 19,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 20,
+   "id": 19,
    "tur": "attr",
    "tr": "Astro Yuvam",
    "ad": "alt",
    "hazir": "Astro Yuvam"
   },
   {
+   "id": 20,
+   "tur": "html",
+   "tr": "Günlük Yorumum",
+   "hazir": "My Daily Horoscope"
+  },
+  {
    "id": 21,
    "tur": "html",
-   "tr": "Günlük Yorumum"
+   "tr": "Yükleniyor…",
+   "hazir": "Loading…"
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "Yükleniyor…"
+   "tr": "\n        Sana özel günlük yorumun için giriş yapman gerekiyor.\n      ",
+   "hazir": "\n        Log in to see your personal daily horoscope.\n      "
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "\n        Sana özel günlük yorumun için giriş yapman gerekiyor.\n      "
+   "tr": "<a href=\"/giris.html\" class=\"gold-btn\">Giriş Yap</a>",
+   "hazir": "<a href=\"/giris.html\" class=\"gold-btn\">Log In</a>"
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "<a href=\"/giris.html\" class=\"gold-btn\">Giriş Yap</a>"
+   "tr": "<a href=\"/\">← Ana sayfaya dön</a>",
+   "hazir": "<a href=\"/\">← Back to the home page</a>"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "<a href=\"/\">← Ana sayfaya dön</a>"
+   "tr": "\n        Kişisel yorumun için doğum bilgilerin gerekli (tarih, saat ve yer).\n        Profilinden ekledikten sonra buraya dönebilirsin.\n      ",
+   "hazir": "\n        Your personal reading needs your birth details (date, time and place).\n        Once you've added them to your profile, you can come back here.\n      "
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "\n        Kişisel yorumun için doğum bilgilerin gerekli (tarih, saat ve yer).\n        Profilinden ekledikten sonra buraya dönebilirsin.\n      "
+   "tr": "<a href=\"/profil.html\" class=\"gold-btn\">Profilime Git</a>",
+   "hazir": "<a href=\"/profil.html\" class=\"gold-btn\">Go to My Profile</a>"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "<a href=\"/profil.html\" class=\"gold-btn\">Profilime Git</a>"
+   "tr": "<a href=\"/\">← Ana sayfaya dön</a>",
+   "hazir": "<a href=\"/\">← Back to the home page</a>"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "<a href=\"/\">← Ana sayfaya dön</a>"
+   "tr": "Yıldızlar haritanı okuyor…",
+   "hazir": "The stars are reading your chart…"
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Yıldızlar haritanı okuyor…"
+   "tr": "Bu yorum, senin doğum haritana ve bugünün gökyüzüne göre hazırlandı. Yarın yenilenir. ✦<br>Yıldızlar yol göstericidir; karar her zaman senindir.",
+   "hazir": "This reading was prepared from your birth chart and today's sky. It refreshes tomorrow. ✦<br>The stars show the way; the decision is always yours."
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Bu yorum, senin doğum haritana ve bugünün gökyüzüne göre hazırlandı. Yarın yenilenir. ✦<br>Yıldızlar yol göstericidir; karar her zaman senindir."
+   "tr": "<a href=\"/\">← Ana sayfaya dön</a> · <a href=\"/profil.html\">Profilim</a>",
+   "hazir": "<a href=\"/\">← Back to home</a> · <a href=\"/profil.html\">My Profile</a>"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "<a href=\"/\">← Ana sayfaya dön</a> · <a href=\"/profil.html\">Profilim</a>"
+   "tr": "Bir şeyler ters gitti.",
+   "hazir": "Something went wrong."
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Bir şeyler ters gitti."
+   "tr": "Tekrar Dene",
+   "hazir": "Try Again"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "Tekrar Dene"
+   "tr": "<a href=\"/\">← Ana sayfaya dön</a>",
+   "hazir": "<a href=\"/\">← Back to the home page</a>"
   },
   {
    "id": 34,
-   "tur": "html",
-   "tr": "<a href=\"/\">← Ana sayfaya dön</a>"
+   "tur": "js",
+   "tr": "\"en-CA\"",
+   "baglam": "    try{ return new Intl.DateTimeFormat(\"en-CA\",{ timeZone:\"Europe/Istanbul\", year:\"numeric\", month:\"2-digit\", day:\"2-digit\" })"
   },
   {
    "id": 35,
-   "tur": "js",
-   "tr": "\"use strict\"",
-   "baglam": "  \"use strict\";"
-  },
-  {
-   "id": 36,
-   "tur": "js",
-   "tr": "\"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','\"",
-   "baglam": "  function esc(s){ return String(s == null ? \"\" : s).replace(/[&<>\"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[c];}); }"
-  },
-  {
-   "id": 37,
    "tur": "js",
    "tr": "'<div class=\"temel-baslik\">Bu yorumun astrolojik temeli</div>'",
    "baglam": "    var html = '<div class=\"temel-baslik\">Bu yorumun astrolojik temeli</div>'"
   },
   {
-   "id": 38,
+   "id": 36,
    "tur": "js",
    "tr": "'<p class=\"temel-alt\">Yorumun dayandığı gerçek gökyüzü verileri. Merak edersen incele; etmezsen yukarısı yeterli. ✦</p>'",
    "baglam": "             + '<p class=\"temel-alt\">Yorumun dayandığı gerçek gökyüzü verileri. Merak edersen incele; etmezsen yukarısı yeterli. ✦</p>';"
   },
   {
-   "id": 39,
+   "id": 37,
    "tur": "js",
    "tr": "'<div class=\"tbl-title\">Bugünün öne çıkan açıları</div><div class=\"tbl-scroll\"><table class=\"veri\">'",
    "baglam": "      html += '<div class=\"tbl-title\">Bugünün öne çıkan açıları</div><div class=\"tbl-scroll\"><table class=\"veri\">'"
   },
   {
-   "id": 40,
+   "id": 38,
    "tur": "js",
    "tr": "'<thead><tr><th>Transit gezegen</th><th>Açı</th><th>Haritanda</th><th>Yakınlık</th></tr></thead><tbody>'",
    "baglam": "            + '<thead><tr><th>Transit gezegen</th><th>Açı</th><th>Haritanda</th><th>Yakınlık</th></tr></thead><tbody>'"
   },
   {
-   "id": 41,
+   "id": 39,
    "tur": "js",
    "tr": "'<div class=\"tbl-title\">Doğum haritan — gezegenler ve evler</div><div class=\"tbl-scroll\"><table class=\"veri\">'",
    "baglam": "      html += '<div class=\"tbl-title\">Doğum haritan — gezegenler ve evler</div><div class=\"tbl-scroll\"><table class=\"veri\">'"
   },
   {
-   "id": 42,
+   "id": 40,
    "tur": "js",
    "tr": "'<thead><tr><th>Gezegen</th><th>Burç</th><th>Derece</th><th>Ev</th></tr></thead><tbody>'",
    "baglam": "            + '<thead><tr><th>Gezegen</th><th>Burç</th><th>Derece</th><th>Ev</th></tr></thead><tbody>'"
   },
   {
-   "id": 43,
-   "tur": "js",
-   "tr": "' <span class=\"retro\">℞</span>'",
-   "baglam": "                var r = p.retro ? ' <span class=\"retro\">℞</span>' : '';"
-  },
-  {
-   "id": 44,
+   "id": 41,
    "tur": "js",
    "tr": "\"Bir şeyler ters gitti. Birazdan tekrar dene.\"",
    "baglam": "  function hata(mesaj){ errorMsg.textContent = mesaj || \"Bir şeyler ters gitti. Birazdan tekrar dene.\"; show(errorState); }"
   },
   {
-   "id": 45,
+   "id": 42,
    "tur": "js",
    "tr": "\"Yıldızlar haritanı okuyor…\"",
    "baglam": "    genText.textContent = \"Yıldızlar haritanı okuyor…\";"
   },
   {
-   "id": 46,
+   "id": 43,
    "tur": "js",
    "tr": "\"Gökyüzü hesaplanıyor, birkaç saniye sürebilir…\"",
    "baglam": "    var yavasTimer = setTimeout(function(){ genText.textContent = \"Gökyüzü hesaplanıyor, birkaç saniye sürebilir…\"; }, 6000);"
   },
   {
-   "id": 47,
+   "id": 44,
+   "tur": "js",
+   "tr": "\"application/json\"",
+   "baglam": "        headers:{ \"Content-Type\":\"application/json\" },"
+  },
+  {
+   "id": 45,
    "tur": "js",
    "tr": "\"Bağlantı kurulamadı. İnternetini kontrol edip tekrar dene.\"",
    "baglam": "      hata(\"Bağlantı kurulamadı. İnternetini kontrol edip tekrar dene.\");"
   },
   {
-   "id": 48,
-   "tur": "js",
-   "tr": "\"content, data\"",
-   "baglam": "      var c = await sb.from(\"personal_horoscopes\").select(\"content, data\").eq(\"type\",\"daily\").eq(\"period_key\",key).maybeSingle();"
-  },
-  {
-   "id": 49,
+   "id": 46,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 50,
+   "id": 47,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 51,
+   "id": 48,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 52,
+   "id": 49,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

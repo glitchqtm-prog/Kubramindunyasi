@@ -507,7 +507,7 @@ h1{font-weight:400;font-size:clamp(30px,5vw,44px);line-height:1.16;letter-spacin
       for(var q=0;q<144;q++){var nn=noktalar[sira[q]];nn.classList.toggle("on",q<yak);nn.classList.toggle("soluk",st.n>144&&q>=yak||st.n===0&&q>0);}
       var html;
       if(st.n===0){html="<b>Almost only you</b>Your full chart is unique to you";}
-      else{var kisi=Math.round(NUF/st.n);html="<b>"+bic(st.n)+" to 1</b>People in Turkey who share this combination: about "+(kisi>=1e6?bic(Math.round(kisi/1e5)/10)+" milyon":bic(kisi))+" people";}
+      else{var kisi=Math.round(NUF/st.n);html="<b>"+bic(st.n)+" to 1</b>People in Turkey who share this combination: about "+(kisi>=1e6?bic(Math.round(kisi/1e5)/10)+" million":bic(kisi))+" people";}
       document.getElementById("ktSayi").innerHTML=html;
       document.getElementById("ktAcik").textContent=st.t;
     }

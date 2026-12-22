@@ -172,10 +172,10 @@ function esc(s){ return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;'
 function paras(t){ return String(t).split(/\n{2,}|\n/).map(s=>s.trim()).filter(Boolean).map(p=>`<p>${esc(p)}</p>`).join("") || "<p>—</p>"; }
 
 function kalanGoster(n){
-  if(n===0){ kalanEl.innerHTML = "You've used today's lookups. Come back tomorrow with new dreams. 🌙"; }
-  else if(typeof n==="number"){ kalanEl.innerHTML = `Left today: <b>${n}</b> symbols`; }
+  if(n===0){ kalanEl.innerHTML = "You've used today's symbols — come back tomorrow with new dreams. 🌙"; }
+  else if(typeof n==="number"){ kalanEl.innerHTML = `Symbols left today: <b>${n}</b>`; }
 }
-function kilitle(){ bitti=true; inp.disabled=true; btn.disabled=true; inp.placeholder="See you again tomorrow 🌙"; }
+function kilitle(){ bitti=true; inp.disabled=true; btn.disabled=true; inp.placeholder="See you tomorrow 🌙"; }
 
 async function yorumla(sembol){
   if(mesgul || bitti) return;
@@ -184,7 +184,7 @@ async function yorumla(sembol){
   $("#s-baslik").textContent = sembol;
   sonuc.hidden = false; $("#foot").hidden = false; sonuc.classList.remove("goster");
   requestAnimationFrame(()=> sonuc.classList.add("goster"));
-  govde.innerHTML = `<div class="yukleniyor"><span class="dots"><span>●</span><span>●</span><span>●</span></span> interpreting your dream… (the first load can take a few seconds)</div>`;
+  govde.innerHTML = `<div class="yukleniyor"><span class="dots"><span>●</span><span>●</span><span>●</span></span> reading your dream… (the first load can take a few seconds)</div>`;
   sonuc.scrollIntoView({ behavior:"smooth", block:"center" });
   mesgul = true; btn.disabled = true;
   try{
@@ -193,7 +193,7 @@ async function yorumla(sembol){
       body: JSON.stringify({ sembol })
     });
     const d = await r.json();
-    if(r.status===429){ govde.innerHTML = `<div class="hata">${esc(d.mesaj||"You've used today's lookups.")}</div>`; kalanGoster(0); kilitle(); return; }
+    if(r.status===429){ govde.innerHTML = `<div class="hata">${esc(d.mesaj||"You've used up today's symbols.")}</div>`; kalanGoster(0); kilitle(); return; }
     if(!d.ok){ govde.innerHTML = `<div class="hata">${esc(d.mesaj||"I couldn't interpret that right now.")}<br><button onclick="location.reload()">Try again</button></div>`; return; }
     govde.innerHTML = `<div class="s-yorum">${paras(d.yorum)}</div>`;
     if(typeof d.kalan==="number"){ kalanGoster(d.kalan); if(d.kalan<=0) kilitle(); }

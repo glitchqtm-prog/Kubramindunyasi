@@ -139,7 +139,7 @@
       var f = null; try { f = new File([blob], ad, { type: "image/png" }); } catch (e) {}
       var pay = yer.querySelector(".y-pay");
       if (!(f && navigator.canShare && navigator.canShare({ files: [f] }))) pay.remove();
-      else pay.onclick = function () { navigator.share({ files: [f], title: BN[s] + " 2027", text: "" + BN[s] + " in 2027 · astroyuvam.com" }).catch(function () {}); };
+      else pay.onclick = function () { navigator.share({ files: [f], title: BN[s] + " 2027", text: "" + BN[s] + " burcu · astroyuvam.com" }).catch(function () {}); };
       yer.querySelector(".y-ind").onclick = function () { indir(blob, ad); };
       if (window.gtag) gtag("event", "y27_kart", { burc: SL[s] });
     }, "image/png");
@@ -153,7 +153,7 @@
   function cark(k) {
     k.innerHTML = '<div class="y-ck-ust"><div class="y-ck-tarih" aria-live="polite"></div><div class="y-ck-olay"></div></div>' +
       '<div class="y-ck-ic"><svg class="y-ck-svg" viewBox="0 0 400 400" role="img" aria-label="2027 planet wheel"></svg><ul class="y-ck-liste"></ul></div>' +
-      '<div class="y-ck-kontrol"><button type="button" class="y-oynat" aria-label="Play">▶' + VS + '</button><input type="range" min="1" max="365" value="1" aria-label="Pick a date in 2027"><div class="y-ck-aylar">' + AYK.map(function (a) { return "<span>" + a + "</span>"; }).join("") + "</div></div>" +
+      '<div class="y-ck-kontrol"><button type="button" class="y-oynat" aria-label="Oynat">▶' + VS + '</button><input type="range" min="1" max="365" value="1" aria-label="Pick a date in 2027"><div class="y-ck-aylar">' + AYK.map(function (a) { return "<span>" + a + "</span>"; }).join("") + "</div></div>" +
       '<p class="y-kucuk y-ck-ipucu">Drag the slider or press ▶' + VS + ': the planets move through 2027 in their real positions. If you’ve chosen your sign, the wheel starts from your sign and your houses are numbered.</p>';
     var svg = k.querySelector("svg"), rng = k.querySelector("input"), btn = k.querySelector(".y-oynat"), lst = k.querySelector(".y-ck-liste"), trh = k.querySelector(".y-ck-tarih"), oly = k.querySelector(".y-ck-olay");
     var CX = 200, CY = 200, R0 = 196, R1 = 160, R2 = 136, sabit = sv("g", {}, svg), dinamik = sv("g", {}, svg);
@@ -183,7 +183,7 @@
         var tx = sv("text", { x: q[0], y: q[1] }, gg); tx.textContent = PL[p.b][2] + VS;
         if (p.rx) { var rt = sv("text", { x: q[0] + 12, y: q[1] - 10, class: "rx" }, gg); rt.textContent = "R"; }
         var sb = Math.floor(p.l / 30), der = Math.floor(p.l % 30);
-        lst.insertAdjacentHTML("beforeend", '<li><b class="pg">' + PL[p.b][2] + VS + "</b><span>" + PL[p.b][1] + '</span><span class="br">' + BN[sb] + " " + der + "°" + (p.rx ? ' <i class="rx">R</i>' : "") + "</span>" + (cur !== null ? '<span class="ev">House ' + ev(sb, cur) + "</span>" : "") + "</li>");
+        lst.insertAdjacentHTML("beforeend", '<li><b class="pg">' + PL[p.b][2] + VS + "</b><span>" + PL[p.b][1] + '</span><span class="br">' + BN[sb] + " " + der + "°" + (p.rx ? ' <i class="rx">R</i>' : "") + "</span>" + (cur !== null ? '<span class="ev">' + ev(sb, cur) + "</span>" : "") + "</li>");
       });
       var dt = new Date(2027, 0, gun); trh.textContent = trT(dt, true) + " 2027";
       var o = [];

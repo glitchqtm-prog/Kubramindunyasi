@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Hangi Şehre Taşınmalıyım? Astrokartografi ile Sana En İyi Gelen Yerler | Astro Yuvam"
+   "tr": "Hangi Şehre Taşınmalıyım? Astrokartografi ile Sana En İyi Gelen Yerler | Astro Yuvam",
+   "hazir": "Where Should I Move? Best Places for You by Astrocartography | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Hangi şehre ya da ülkeye taşınmalıyım sorusuna astrokartografiyle bak: aşk, kariyer, para ve huzur için hangi gezegen hatları destekler, hangileri dikkat ister? Etkileşimli rehber ve 81 il + 170 dünya şehri tarayan rapor.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Where should you move? See which astrocartography lines support love, career, money and peace and which need care, with an interactive guide and a full report."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Hangi Şehre Taşınmalıyım?",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Where Should I Move?"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Hangi şehre ya da ülkeye taşınmalıyım sorusuna astrokartografiyle bak: aşk, kariyer, para ve huzur için hangi gezegen hatları destekler, hangileri dikkat ister? Etkileşimli rehber ve 81 il + 170 dünya şehri tarayan rapor.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Where should you move? See which astrocartography lines support love, career, money and peace and which need care, with an interactive guide and a full report."
   },
   {
    "id": 9,
@@ -60,6 +65,16 @@
    "tr": [
     "Hangi Şehre Taşınmalıyım?",
     "Hangi şehre ya da ülkeye taşınmalıyım sorusuna astrokartografiyle bak: aşk, kariyer, para ve huzur için hangi gezegen hatları destekler, hangileri dikkat ister? Etkileşimli rehber ve 81 il + 170 dünya şehri tarayan rapor.",
+    "Astro Yuvam",
+    "Astro Yuvam",
+    "AstroYuvam",
+    "astroyuvam.com",
+    "TR",
+    "tr"
+   ],
+   "hazir": [
+    "Where Should I Move?",
+    "Where should you move? See which astrocartography lines support love, career, money and peace and which need care, with an interactive guide and a full report.",
     "Astro Yuvam",
     "Astro Yuvam",
     "AstroYuvam",
@@ -82,6 +97,18 @@
     "Zorlayıcı hatlar ‘kötü yer’ anlamına gelmez; o gezegenin konusunu daha yoğun yaşarsın. Örneğin Satürn hattında emek ve sorumluluk öne çıkar ama kalıcı başarılar da buradan gelir. Hattı tanımak, oradaki deneyimini bilinçli yönetmeni sağlar.",
     "Türkiye içindeki şehirler arasında fark olur mu?",
     "Olur. Hatlar geniş bir alanı etkilese de, Türkiye'nin doğusu ile batısı arasında 1.500 km'den fazla mesafe vardır; bir hat İzmir'e yakınken Van'dan uzak olabilir. Astrokartografi raporumuz 81 ilin tamamını gerçek kilometre mesafesiyle tarar."
+   ],
+   "hazir": [
+    "Can astrocartography make my decision to move?",
+    "Astrocartography doesn’t make the decision for you; it shows which themes a place is likely to bring out in you. Weighed together with work, family, budget and living conditions, it becomes a very valuable compass, especially when you’re torn between two or three cities.",
+    "Do I need my birth time for astrocartography?",
+    "Yes. The lines show where on Earth each planet was rising, setting and at its highest point at the moment you were born, and that depends on your birth time down to the minute. If your time is off by an hour, the lines shift by hundreds of kilometers. We explain how to find your time in our guide ‘How Do I Find My Birth Time?’",
+    "Can I feel a place’s influence without moving there?",
+    "Yes, in a milder way. Long vacations, business trips or connections with people from that country can also bring a line’s theme into your life. Still, the strongest effect is felt while you live there.",
+    "What if I live in a city where a difficult line runs?",
+    "A challenging line doesn’t mean a ‘bad place’; it means you experience that planet’s themes more intensely. On a Saturn line, for example, hard work and responsibility come to the fore, but lasting success comes from there too. Knowing the line lets you handle your experience there consciously.",
+    "Is there a difference between cities within Turkey?",
+    "Yes. Even though lines affect a wide area, Turkey stretches more than 1,500 km from east to west, so a line can be close to Izmir and far from Van. Our astrocartography report scans all 81 provinces of Turkey with real distances in kilometers."
    ]
   },
   {
@@ -98,6 +125,11 @@
     "Astro Yuvam",
     "Yıldız Günlüğü",
     "Hangi Şehre Taşınmalıyım?"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Star Journal",
+    "Where Should I Move?"
    ]
   },
   {
@@ -153,217 +185,256 @@
   {
    "id": 21,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 22,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 23,
+   "id": 22,
    "tur": "attr",
    "tr": "Sayfa yolu",
-   "ad": "aria-label"
+   "ad": "aria-label",
+   "hazir": "Breadcrumb"
+  },
+  {
+   "id": 23,
+   "tur": "html",
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#hesaplamalar\">Hesaplamalar</a><span class=\"ay\">›</span><span aria-current=\"page\">Hangi Şehre Taşınmalıyım?</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Star Journal</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#hesaplamalar\">Calculations</a><span class=\"ay\">›</span><span aria-current=\"page\">Where Should I Move?</span>"
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#hesaplamalar\">Hesaplamalar</a><span class=\"ay\">›</span><span aria-current=\"page\">Hangi Şehre Taşınmalıyım?</span>"
+   "tr": "Hayat Soruları",
+   "hazir": "Life Questions"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "Hayat Soruları"
+   "tr": "Hangi Şehre Taşınmalıyım?",
+   "hazir": "Where Should I Move?"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "Hangi Şehre Taşınmalıyım?"
+   "tr": "Güncelleme: 29 Eylül 2026",
+   "hazir": "Updated: September 29, 2026"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "Güncelleme: 29 Eylül 2026"
+   "tr": "Taşınma kararında bütçe, iş ve aile kadar bir soru daha var: o yer bana nasıl hissettirecek? Astrokartografi, doğum haritanı dünya haritasına yayarak bu soruya cevap arar.",
+   "hazir": "When you’re deciding where to move, there’s one more question besides budget, work and family: how will that place make me feel? Astrocartography looks for the answer by laying your birth chart over a map of the world."
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "Taşınma kararında bütçe, iş ve aile kadar bir soru daha var: o yer bana nasıl hissettirecek? Astrokartografi, doğum haritanı dünya haritasına yayarak bu soruya cevap arar."
+   "tr": "<b>Kısa cevap:</b> Taşınmayı düşünüyorsan önce <b>neyi</b> büyütmek istediğini belirle: aşk mı, kariyer mi, huzur mu? Astrokartografide Venüs ve Jüpiter hatları genellikle destekleyici, Satürn, Mars ve Plüton hatları ise yoğun ve emek isteyen deneyimler olarak okunur. Aynı şehir herkese aynı gelmez; senin hatların doğum anına göre bambaşka yerlerden geçer.",
+   "hazir": "<b>The short answer:</b> If you’re thinking about moving, first decide <b>what</b> you want to grow: love, career or peace of mind? In astrocartography, Venus and Jupiter lines are usually read as supportive, while Saturn, Mars and Pluto lines are read as intense experiences that take work. The same city doesn’t feel the same to everyone; your lines run through completely different places depending on the moment you were born."
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "<b>Kısa cevap:</b> Taşınmayı düşünüyorsan önce <b>neyi</b> büyütmek istediğini belirle: aşk mı, kariyer mi, huzur mu? Astrokartografide Venüs ve Jüpiter hatları genellikle destekleyici, Satürn, Mars ve Plüton hatları ise yoğun ve emek isteyen deneyimler olarak okunur. Aynı şehir herkese aynı gelmez; senin hatların doğum anına göre bambaşka yerlerden geçer."
+   "tr": "Taşınma kararında astrolojinin yeri",
+   "hazir": "Where astrology fits into a decision to move"
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Taşınma kararında astrolojinin yeri"
+   "tr": "Birçok insan yeni bir şehirde “kendini bulduğunu”, bir başkasında ise ne yaparsa yapsın tutunamadığını anlatır. Astrolojinin bu duyguya verdiği ad <b>astrokartografi</b>dir. Doğduğun anda gökyüzünde her gezegen dünyanın bir bölgesinde doğuyor, bir bölgesinde batıyor, bir bölgesinde tam tepede duruyordu. Bu noktalar birleştirildiğinde yeryüzünde gezegen hatları oluşur. Bir hattın yakınında yaşadığında o gezegenin konusu hayatında daha görünür olur.",
+   "hazir": "Many people say they “found themselves” in a new city, while in another they never managed to settle, whatever they did. Astrology’s name for this feeling is <b>astrocartography</b>. At the moment you were born, every planet was rising over one part of the world, setting over another and standing directly overhead somewhere else. Connect those points and you get planetary lines across the globe. When you live near a line, that planet’s themes become more visible in your life."
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Birçok insan yeni bir şehirde “kendini bulduğunu”, bir başkasında ise ne yaparsa yapsın tutunamadığını anlatır. Astrolojinin bu duyguya verdiği ad <b>astrokartografi</b>dir. Doğduğun anda gökyüzünde her gezegen dünyanın bir bölgesinde doğuyor, bir bölgesinde batıyor, bir bölgesinde tam tepede duruyordu. Bu noktalar birleştirildiğinde yeryüzünde gezegen hatları oluşur. Bir hattın yakınında yaşadığında o gezegenin konusu hayatında daha görünür olur."
+   "tr": "Dört hat, dört farklı deneyim",
+   "hazir": "Four lines, four different experiences"
   },
   {
    "id": 32,
-   "tur": "html",
-   "tr": "Dört hat, dört farklı deneyim"
+   "tur": "attr",
+   "tr": "Astrokartografide dört hat türü: Yükselen, Alçalan, Tepe ve Dip",
+   "ad": "aria-label",
+   "hazir": "The four types of astrocartography lines: Ascendant, Descendant, Midheaven and Imum Coeli"
   },
   {
    "id": 33,
-   "tur": "attr",
-   "tr": "Astrokartografide dört hat türü: Yükselen, Alçalan, Tepe ve Dip",
-   "ad": "aria-label"
+   "tur": "html",
+   "tr": "AC · Yükselen hattı",
+   "hazir": "AC · Rising line"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "AC · Yükselen hattı"
+   "tr": "DSC · Alçalan hattı",
+   "hazir": "DSC · Setting line"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "DSC · Alçalan hattı"
+   "tr": "MC · Tepe",
+   "hazir": "MC · Zenith"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "MC · Tepe"
+   "tr": "IC · Dip",
+   "hazir": "IC · Nadir"
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "IC · Dip"
+   "tr": "Hatlar yeryüzünde eğri ya da düz çizgiler olarak uzanır; etkisi hattın yaklaşık 300 km çevresinde hissedilir.",
+   "hazir": "The lines run across the globe as curves or straight lines; their influence is felt within roughly 300 km (about 190 miles) of the line."
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "Hatlar yeryüzünde eğri ya da düz çizgiler olarak uzanır; etkisi hattın yaklaşık 300 km çevresinde hissedilir."
+   "tr": "<b>AC · Yükselen hattı</b><span>Kim olduğunu, görünüşünü ve enerjini etkiler. Bu hatta insanlar seni o gezegenin diliyle görür.</span>",
+   "hazir": "<b>AC · Ascendant line</b><span>Affects who you are, how you come across and your energy. On this line, people see you through that planet’s language.</span>"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "<b>AC · Yükselen hattı</b><span>Kim olduğunu, görünüşünü ve enerjini etkiler. Bu hatta insanlar seni o gezegenin diliyle görür.</span>"
+   "tr": "<b>DSC · Alçalan hattı</b><span>İlişkiler, ortaklıklar ve karşına çıkan insanlar. Aşk ve iş ortaklığı için en çok bakılan hattır.</span>",
+   "hazir": "<b>DSC · Descendant line</b><span>Relationships, partnerships and the people who come into your life. The line people check most for love and business partnerships.</span>"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "<b>DSC · Alçalan hattı</b><span>İlişkiler, ortaklıklar ve karşına çıkan insanlar. Aşk ve iş ortaklığı için en çok bakılan hattır.</span>"
+   "tr": "<b>MC · Tepe hattı</b><span>Kariyer, itibar ve toplumdaki yerin. Tanınırlık ve başarı arayanlar için ilk bakılacak yer.</span>",
+   "hazir": "<b>MC · Midheaven line</b><span>Career, reputation and your place in society. The first place to look if you want recognition and success.</span>"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "<b>MC · Tepe hattı</b><span>Kariyer, itibar ve toplumdaki yerin. Tanınırlık ve başarı arayanlar için ilk bakılacak yer.</span>"
+   "tr": "<b>IC · Dip hattı</b><span>Ev, aile, kökler ve iç huzur. Uzun süre yerleşeceğin yer için en önemli hat.</span>",
+   "hazir": "<b>IC · Imum Coeli line</b><span>Home, family, roots and inner peace. The most important line for a place where you’ll settle for the long term.</span>"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "<b>IC · Dip hattı</b><span>Ev, aile, kökler ve iç huzur. Uzun süre yerleşeceğin yer için en önemli hat.</span>"
+   "tr": "Amacına göre hangi hatlara bakmalısın?",
+   "hazir": "Which lines should you look at for your goal?"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "Amacına göre hangi hatlara bakmalısın?"
+   "tr": "Etkileşimli rehber",
+   "hazir": "Interactive guide"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "Etkileşimli rehber"
+   "tr": "Taşınmaktan ne bekliyorsun?",
+   "hazir": "What do you hope to get from moving?"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Taşınmaktan ne bekliyorsun?"
+   "tr": "Aşk ve ilişki",
+   "hazir": "Love and relationships"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "Aşk ve ilişki"
+   "tr": "Kariyer ve tanınırlık",
+   "hazir": "Career and recognition"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Kariyer ve tanınırlık"
+   "tr": "Para ve bolluk",
+   "hazir": "Money and abundance"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Para ve bolluk"
+   "tr": "Huzur ve yuva",
+   "hazir": "Peace and home"
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "Huzur ve yuva"
+   "tr": "Yaratıcılık ve ilham",
+   "hazir": "Creativity and inspiration"
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Yaratıcılık ve ilham"
+   "tr": "Enerji ve cesaret",
+   "hazir": "Energy and courage"
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "Enerji ve cesaret"
+   "tr": "Aşk ve ilişki için bakılacak hatlar",
+   "hazir": "Lines to look at for love and relationships"
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "Aşk ve ilişki için bakılacak hatlar"
+   "tr": "Destekleyen hatlar:",
+   "hazir": "Supportive lines:"
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "Destekleyen hatlar:"
+   "tr": "<b>Venüs – Alçalan (DSC)</b> hattı: ilişkilerin kolay başladığı, çekiciliğinin arttığı yerler.",
+   "hazir": "<b>Venus – Descendant (DSC)</b> line: places where relationships start easily and your attractiveness gets a boost."
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "<b>Venüs – Alçalan (DSC)</b> hattı: ilişkilerin kolay başladığı, çekiciliğinin arttığı yerler."
+   "tr": "<b>Venüs – Yükselen (AC)</b>: kendini güzel ve sevilir hissettiğin, sosyal hayatın canlandığı yerler.",
+   "hazir": "<b>Venus – Ascendant (AC)</b>: places where you feel beautiful and loved, and your social life comes alive."
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "<b>Venüs – Yükselen (AC)</b>: kendini güzel ve sevilir hissettiğin, sosyal hayatın canlandığı yerler."
+   "tr": "<b>Jüpiter – Alçalan</b>: cömert, destekleyici partnerlerle tanışma ihtimali.",
+   "hazir": "<b>Jupiter – Descendant</b>: a chance to meet generous, supportive partners."
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "<b>Jüpiter – Alçalan</b>: cömert, destekleyici partnerlerle tanışma ihtimali."
+   "tr": "<b>Ay – Alçalan</b>: duygusal yakınlık ve aile kurma isteği güçlenir.",
+   "hazir": "<b>Moon – Descendant</b>: emotional closeness and the wish to start a family grow stronger."
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "<b>Ay – Alçalan</b>: duygusal yakınlık ve aile kurma isteği güçlenir."
+   "tr": "Dikkat isteyen hatlar:",
+   "hazir": "Lines that need care:"
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "Dikkat isteyen hatlar:"
+   "tr": "<b>Satürn – Alçalan</b>: ilişkiler ciddi ama ağır başlar; sabır ister.",
+   "hazir": "<b>Saturn – Descendant</b>: relationships are serious but slow to start; they take patience."
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "<b>Satürn – Alçalan</b>: ilişkiler ciddi ama ağır başlar; sabır ister."
+   "tr": "<b>Plüton – Alçalan</b>: yoğun, dönüştürücü ve bazen güç savaşlı ilişkiler.",
+   "hazir": "<b>Pluto – Descendant</b>: intense, transformative and sometimes power-struggle-prone relationships."
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "<b>Plüton – Alçalan</b>: yoğun, dönüştürücü ve bazen güç savaşlı ilişkiler."
+   "tr": "Bu genel bir yol haritasıdır. Senin hatlarının hangi şehirlerden geçtiği yalnızca doğum tarihine, saatine ve yerine göre hesaplanabilir.",
+   "hazir": "This is a general road map. Which cities your own lines run through can only be calculated from your birth date, time and place."
   },
   {
    "id": 61,
-   "tur": "html",
-   "tr": "Bu genel bir yol haritasıdır. Senin hatlarının hangi şehirlerden geçtiği yalnızca doğum tarihine, saatine ve yerine göre hesaplanabilir."
+   "tur": "js",
+   "tr": "\"<p class=\\\"hy-bs\\\">Aşk ve ilişki için bakılacak hatlar</p><p class=\\\"iyi\\\">Destekleyen hatlar:</p><ul><li><b>Venüs – Alçalan (DSC)</b> hattı: ilişkilerin kolay başladığı, çekiciliğinin arttığı yerler.</li><li><b>Venüs – Yükselen (AC)</b>: kendini güzel ve sevilir hissettiğin, sosyal hayatın canlandığı yerler.</li><li><b>Jüpiter – Alçalan</b>: cömert, destekleyici partnerlerle tanışma ihtimali.</li><li><b>Ay – Alçalan</b>: duygusal yakınlık ve aile kurma isteği güçlenir.</li></ul><p class=\\\"dikkat\\\">Dikkat isteyen hatlar:</p><ul><li><b>Satürn – Alçalan</b>: ilişkiler ciddi ama ağır başlar; sabır ister.</li><li><b>Plüton – Alçalan</b>: yoğun, dönüştürücü ve bazen güç savaşlı ilişkiler.</li></ul>\"",
+   "baglam": "(function(){var V={\"ask\": \"<p class=\\\"hy-bs\\\">Aşk ve ilişki için bakılacak hatlar</p><p class=\\\"iyi\\\">Destekleyen hatlar:</p><ul><li><b>Venüs – Alçalan (DSC)</b> hattı: ilişkilerin kolay başladığı, çekiciliğinin arttığı yerler.</li><li><b>Venüs – Yükselen (AC)</b>: kendini güzel ve sevilir hissettiğin, sosyal hayatın canlandığı yerler.</li><li><b>Jüpiter – Alçalan</b>: cömert, destekleyici partnerlerle tanışma ihtimali.</li><li><b>Ay – Alçalan</b>: duygusal yakınlık ve aile kurma isteği güçlenir.</li></ul><p class=\\\"dikkat\\\">Dikkat isteyen hatlar:</p><ul><li><b>Satürn – Alçalan</b>: ilişkiler ciddi ama ağır başlar; sabır ister.</li><li><b>Plüton – Alçalan</b>: yoğun, dönüştürücü ve bazen güç savaşlı ilişkiler.</li></ul>\", \"kariyer\": \"<p class=\\\"hy-bs\\\">Kariyer ve tanınırlık için bakılacak hatlar</p>"
   },
   {
    "id": 62,
    "tur": "js",
-   "tr": "\"<p class=\\\"hy-bs\\\">Aşk ve ilişki için bakılacak hatlar</p><p class=\\\"iyi\\\">Destekleyen hatlar:</p><ul><li><b>Venüs – Alçalan (DSC)</b> hattı: ilişkilerin kolay başladığı, çekiciliğinin arttığı yerler.</li><li><b>Venüs – Yükselen (AC)</b>: kendini güzel ve sevilir hissettiğin, sosyal hayatın canlandığı yerler.</li><li><b>Jüpiter – Alçalan</b>: cömert, destekleyici partnerlerle tanışma ihtimali.</li><li><b>Ay – Alçalan</b>: duygusal yakınlık ve aile kurma isteği güçlenir.</li></ul><p class=\\\"dikkat\\\">Dikkat isteyen hatlar:</p><ul><li><b>Satürn – Alçalan</b>: ilişkiler ciddi ama ağır başlar; sabır ister.</li><li><b>Plüton – Alçalan</b>: yoğun, dönüştürücü ve bazen güç savaşlı ilişkiler.</li></ul>\"",
-   "baglam": "(function(){var V={\"ask\": \"<p class=\\\"hy-bs\\\">Aşk ve ilişki için bakılacak hatlar</p><p class=\\\"iyi\\\">Destekleyen hatlar:</p><ul><li><b>Venüs – Alçalan (DSC)</b> hattı: ilişkilerin kolay başladığı, çekiciliğinin arttığı yerler.</li><li><b>Venüs – Yükselen (AC)</b>: kendini güzel ve sevilir hissettiğin, sosyal hayatın canlandığı yerler.</li><li><b>Jüpiter – Alçalan</b>: cömert, destekleyici partnerlerle tanışma ihtimali.</li><li><b>Ay – Alçalan</b>: duygusal yakınlık ve aile kurma isteği güçlenir.</li></ul><p class=\\\"dikkat\\\">Dikkat isteyen hatlar:</p><ul><li><b>Satürn – Alçalan</b>: ilişkiler ciddi ama ağır başlar; sabır ister.</li><li><b>Plüton – Alçalan</b>: yoğun, dönüştürücü ve bazen güç savaşlı ilişkiler.</li></ul>\", \"kariyer\": \"<p class=\\\"hy-bs\\\">Kariyer ve tanınırlık için bakılacak hatlar</p>"
+   "tr": "\"kariyer\"",
+   "baglam": "işkiler ciddi ama ağır başlar; sabır ister.</li><li><b>Plüton – Alçalan</b>: yoğun, dönüştürücü ve bazen güç savaşlı ilişkiler.</li></ul>\", \"kariyer\": \"<p class=\\\"hy-bs\\\">Kariyer ve tanınırlık için bakılacak hatlar</p><p class=\\\""
   },
   {
    "id": 63,
@@ -374,195 +445,235 @@
   {
    "id": 64,
    "tur": "js",
+   "tr": "\"para\"",
+   "baglam": "ıklaşabilir; sanat ve şifa işleri dışında dikkat.</li><li><b>Mars – MC</b>: hırs ve rekabet yükselir; çatışmaya açık bir ortam.</li></ul>\", \"para\": \"<p class=\\\"hy-bs\\\">Para ve bolluk için bakılacak hatlar</p><p class=\\\"iyi\\\">D"
+  },
+  {
+   "id": 65,
+   "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">Para ve bolluk için bakılacak hatlar</p><p class=\\\"iyi\\\">Destekleyen hatlar:</p><ul><li><b>Jüpiter – Yükselen ve Jüpiter – MC</b>: bolluk hissi ve fırsat.</li><li><b>Venüs – MC</b>: estetik, tasarım, güzellik ve danışmanlık işlerinden kazanç.</li><li><b>Güneş – MC</b>: kendi adınla kazandığın, girişimci işler.</li></ul><p class=\\\"dikkat\\\">Dikkat isteyen hatlar:</p><ul><li><b>Neptün hatları</b>: para konularında hayal kırıklığı ve belirsizlik riski.</li><li><b>Satürn – IC</b>: ev ve mülk masrafları; kısıtlı başlangıç.</li></ul>\"",
    "baglam": "lir; sanat ve şifa işleri dışında dikkat.</li><li><b>Mars – MC</b>: hırs ve rekabet yükselir; çatışmaya açık bir ortam.</li></ul>\", \"para\": \"<p class=\\\"hy-bs\\\">Para ve bolluk için bakılacak hatlar</p><p class=\\\"iyi\\\">Destekleyen hatlar:</p><ul><li><b>Jüpiter – Yükselen ve Jüpiter – MC</b>: bolluk hissi ve fırsat.</li><li><b>Venüs – MC</b>: estetik, tasarım, güzellik ve danışmanlık işlerinden kazanç.</li><li><b>Güneş – MC</b>: kendi adınla kazandığın, girişimci işler.</li></ul><p class=\\\"dikkat\\\">Dikkat isteyen hatlar:</p><ul><li><b>Neptün hatları</b>: para konularında hayal kırıklığı ve belirsizlik riski.</li><li><b>Satürn – IC</b>: ev ve mülk masrafları; kısıtlı başlangıç.</li></ul>\", \"huzur\": \"<p class=\\\"hy-bs\\\">Huzur ve yuva için bakılacak hatlar</p><p class=\\"
   },
   {
-   "id": 65,
+   "id": 66,
+   "tur": "js",
+   "tr": "\"huzur\"",
+   "baglam": ">: para konularında hayal kırıklığı ve belirsizlik riski.</li><li><b>Satürn – IC</b>: ev ve mülk masrafları; kısıtlı başlangıç.</li></ul>\", \"huzur\": \"<p class=\\\"hy-bs\\\">Huzur ve yuva için bakılacak hatlar</p><p class=\\\"iyi\\\">De"
+  },
+  {
+   "id": 67,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">Huzur ve yuva için bakılacak hatlar</p><p class=\\\"iyi\\\">Destekleyen hatlar:</p><ul><li><b>Ay – Dip Noktası (IC)</b>: kendini evinde hissettiğin, köklendiğin yerler.</li><li><b>Venüs – IC</b>: güzel, sıcak ve keyifli bir ev hayatı.</li><li><b>Jüpiter – IC</b>: geniş bir yuva, aile ve iç huzur.</li></ul><p class=\\\"dikkat\\\">Dikkat isteyen hatlar:</p><ul><li><b>Uranüs – IC</b>: sık taşınma, huzursuzluk ve beklenmedik ev değişiklikleri.</li><li><b>Mars – IC</b>: evde gerginlik; aile içi tartışmalara açık.</li></ul>\"",
    "baglam": "onularında hayal kırıklığı ve belirsizlik riski.</li><li><b>Satürn – IC</b>: ev ve mülk masrafları; kısıtlı başlangıç.</li></ul>\", \"huzur\": \"<p class=\\\"hy-bs\\\">Huzur ve yuva için bakılacak hatlar</p><p class=\\\"iyi\\\">Destekleyen hatlar:</p><ul><li><b>Ay – Dip Noktası (IC)</b>: kendini evinde hissettiğin, köklendiğin yerler.</li><li><b>Venüs – IC</b>: güzel, sıcak ve keyifli bir ev hayatı.</li><li><b>Jüpiter – IC</b>: geniş bir yuva, aile ve iç huzur.</li></ul><p class=\\\"dikkat\\\">Dikkat isteyen hatlar:</p><ul><li><b>Uranüs – IC</b>: sık taşınma, huzursuzluk ve beklenmedik ev değişiklikleri.</li><li><b>Mars – IC</b>: evde gerginlik; aile içi tartışmalara açık.</li></ul>\", \"yaraticilik\": \"<p class=\\\"hy-bs\\\">Yaratıcılık ve ilham için bakılacak hatlar<"
   },
   {
-   "id": 66,
+   "id": 68,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">Yaratıcılık ve ilham için bakılacak hatlar</p><p class=\\\"iyi\\\">Destekleyen hatlar:</p><ul><li><b>Neptün – Yükselen</b>: sanat, müzik ve maneviyat için güçlü ilham (gündelik düzen için dikkat).</li><li><b>Venüs – Yükselen</b>: estetik duygun ve yaratıcı ifaden parlar.</li><li><b>Uranüs – MC</b>: özgün, alışılmadık ve yenilikçi işler.</li></ul><p class=\\\"dikkat\\\">Dikkat isteyen hatlar:</p><ul><li><b>Satürn – Yükselen</b>: kendini kısıtlanmış ve fazla ciddi hissedebilirsin.</li></ul>\"",
    "baglam": "ursuzluk ve beklenmedik ev değişiklikleri.</li><li><b>Mars – IC</b>: evde gerginlik; aile içi tartışmalara açık.</li></ul>\", \"yaraticilik\": \"<p class=\\\"hy-bs\\\">Yaratıcılık ve ilham için bakılacak hatlar</p><p class=\\\"iyi\\\">Destekleyen hatlar:</p><ul><li><b>Neptün – Yükselen</b>: sanat, müzik ve maneviyat için güçlü ilham (gündelik düzen için dikkat).</li><li><b>Venüs – Yükselen</b>: estetik duygun ve yaratıcı ifaden parlar.</li><li><b>Uranüs – MC</b>: özgün, alışılmadık ve yenilikçi işler.</li></ul><p class=\\\"dikkat\\\">Dikkat isteyen hatlar:</p><ul><li><b>Satürn – Yükselen</b>: kendini kısıtlanmış ve fazla ciddi hissedebilirsin.</li></ul>\", \"enerji\": \"<p class=\\\"hy-bs\\\">Enerji ve cesaret için bakılacak hatlar</p><p cl"
   },
   {
-   "id": 67,
+   "id": 69,
+   "tur": "js",
+   "tr": "\"enerji\"",
+   "baglam": "lass=\\\"dikkat\\\">Dikkat isteyen hatlar:</p><ul><li><b>Satürn – Yükselen</b>: kendini kısıtlanmış ve fazla ciddi hissedebilirsin.</li></ul>\", \"enerji\": \"<p class=\\\"hy-bs\\\">Enerji ve cesaret için bakılacak hatlar</p><p class=\\\"iyi\\"
+  },
+  {
+   "id": 70,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">Enerji ve cesaret için bakılacak hatlar</p><p class=\\\"iyi\\\">Destekleyen hatlar:</p><ul><li><b>Mars – Yükselen</b>: yüksek enerji, spor, girişim ve cesaret.</li><li><b>Güneş – Yükselen</b>: canlılık, özgüven ve görünürlük.</li></ul><p class=\\\"dikkat\\\">Dikkat isteyen hatlar:</p><ul><li><b>Mars hatları</b> aynı zamanda aceleciliği ve kazaya yatkınlığı artırabilir; tempoyu dengede tut.</li><li><b>Plüton – Yükselen</b>: yoğun bir kişisel dönüşüm; kolay değil ama derin.</li></ul>\"",
    "baglam": "kat\\\">Dikkat isteyen hatlar:</p><ul><li><b>Satürn – Yükselen</b>: kendini kısıtlanmış ve fazla ciddi hissedebilirsin.</li></ul>\", \"enerji\": \"<p class=\\\"hy-bs\\\">Enerji ve cesaret için bakılacak hatlar</p><p class=\\\"iyi\\\">Destekleyen hatlar:</p><ul><li><b>Mars – Yükselen</b>: yüksek enerji, spor, girişim ve cesaret.</li><li><b>Güneş – Yükselen</b>: canlılık, özgüven ve görünürlük.</li></ul><p class=\\\"dikkat\\\">Dikkat isteyen hatlar:</p><ul><li><b>Mars hatları</b> aynı zamanda aceleciliği ve kazaya yatkınlığı artırabilir; tempoyu dengede tut.</li><li><b>Plüton – Yükselen</b>: yoğun bir kişisel dönüşüm; kolay değil ama derin.</li></ul>\"},k=document.getElementById(\"amac\"),s=k.querySelector(\".hy-sonuc\");k.querySelect"
   },
   {
-   "id": 68,
-   "tur": "html",
-   "tr": "Kendi hatlarını nasıl öğrenirsin?"
-  },
-  {
-   "id": 69,
-   "tur": "html",
-   "tr": "<b>Doğum saatini netleştir.</b> Astrokartografi dakikaya duyarlıdır; bir saatlik hata hatları yüzlerce kilometre kaydırır. <a href=\"/dogum-saati-nasil-ogrenilir.html\">Doğum saatini bulma rehberi</a> ve <a href=\"/yaz-saati-dogum-saati.html\">yaz saati kontrolü</a> bunun için var."
-  },
-  {
-   "id": 70,
-   "tur": "html",
-   "tr": "<b>Amacını seç.</b> Aşk, kariyer, para ve huzur için farklı hatlar önemlidir; hepsinin aynı şehirde buluşması nadirdir."
-  },
-  {
    "id": 71,
    "tur": "html",
-   "tr": "<b>Aklındaki şehirleri karşılaştır.</b> Sadece “en iyi şehir” değil, zaten düşündüğün iki üç yerin sana ne getireceği de önemlidir."
+   "tr": "Kendi hatlarını nasıl öğrenirsin?",
+   "hazir": "How do you find your own lines?"
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "<b>Kararı hayatınla birlikte ver.</b> Hatlar bir pusuladır; iş, aile ve yaşam koşullarıyla birlikte düşünüldüğünde en doğru yolu gösterir."
+   "tr": "<b>Doğum saatini netleştir.</b> Astrokartografi dakikaya duyarlıdır; bir saatlik hata hatları yüzlerce kilometre kaydırır. <a href=\"/dogum-saati-nasil-ogrenilir.html\">Doğum saatini bulma rehberi</a> ve <a href=\"/yaz-saati-dogum-saati.html\">yaz saati kontrolü</a> bunun için var.",
+   "hazir": "<b>Pin down your birth time.</b> Astrocartography is sensitive to the minute; an error of one hour shifts the lines by hundreds of kilometers. Our <a href=\"/dogum-saati-nasil-ogrenilir.html\">guide to finding your birth time</a> and <a href=\"/yaz-saati-dogum-saati.html\">daylight saving time check</a> are there for exactly this."
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "Astrokartografi raporunda neler var?"
+   "tr": "<b>Amacını seç.</b> Aşk, kariyer, para ve huzur için farklı hatlar önemlidir; hepsinin aynı şehirde buluşması nadirdir.",
+   "hazir": "<b>Choose your goal.</b> Different lines matter for love, career, money and peace; it’s rare for all of them to meet in the same city."
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "Astro Yuvam'ın <a href=\"/astrokartografi-analizi.html\">Astrokartografi raporu</a>, doğum anındaki gökyüzünden 40 gezegen hattını dünya ve Türkiye–Avrupa haritalarında çizer; Türkiye'deki 81 ilin tamamını ve 170 dünya şehrini gerçek kilometre mesafesiyle tarar. Aşk, kariyer, para ve huzur için sana en iyi gelen şehirleri, dikkat etmen gereken yerleri ve aklındaki şehirlerin sana ne getireceğini tek tek anlatır. Konuya ilk kez bakıyorsan <a href=\"/astrokartografi-nedir.html\">Astrokartografi nedir?</a> yazısıyla başlayabilirsin."
+   "tr": "<b>Aklındaki şehirleri karşılaştır.</b> Sadece “en iyi şehir” değil, zaten düşündüğün iki üç yerin sana ne getireceği de önemlidir.",
+   "hazir": "<b>Compare the cities you have in mind.</b> It’s not only about the “best city”; what the two or three places you’re already considering would bring you matters too."
   },
   {
    "id": 75,
+   "tur": "html",
+   "tr": "<b>Kararı hayatınla birlikte ver.</b> Hatlar bir pusuladır; iş, aile ve yaşam koşullarıyla birlikte düşünüldüğünde en doğru yolu gösterir.",
+   "hazir": "<b>Make the decision together with your life.</b> The lines are a compass; weighed together with work, family and living conditions, they point to the best path."
+  },
+  {
+   "id": 76,
+   "tur": "html",
+   "tr": "Astrokartografi raporunda neler var?",
+   "hazir": "What’s in the astrocartography report?"
+  },
+  {
+   "id": 77,
+   "tur": "html",
+   "tr": "Astro Yuvam'ın <a href=\"/astrokartografi-analizi.html\">Astrokartografi raporu</a>, doğum anındaki gökyüzünden 40 gezegen hattını dünya ve Türkiye–Avrupa haritalarında çizer; Türkiye'deki 81 ilin tamamını ve 170 dünya şehrini gerçek kilometre mesafesiyle tarar. Aşk, kariyer, para ve huzur için sana en iyi gelen şehirleri, dikkat etmen gereken yerleri ve aklındaki şehirlerin sana ne getireceğini tek tek anlatır. Konuya ilk kez bakıyorsan <a href=\"/astrokartografi-nedir.html\">Astrokartografi nedir?</a> yazısıyla başlayabilirsin.",
+   "hazir": "Astro Yuvam’s <a href=\"/astrokartografi-analizi.html\">astrocartography report</a> draws 40 planetary lines from the sky at the moment of your birth on a world map and a Turkey–Europe map, and it scans all 81 provinces of Turkey and 170 world cities with real distances in kilometers. It explains, one by one, the cities that suit you best for love, career, money and peace, the places to be careful about, and what the cities you have in mind would bring you. If you’re new to the topic, you can start with <a href=\"/astrokartografi-nedir.html\">What Is Astrocartography?</a>"
+  },
+  {
+   "id": 78,
    "tur": "html",
    "tr": "Sıkça sorulan sorular",
    "hazir": "Frequently asked questions"
   },
   {
-   "id": 76,
-   "tur": "html",
-   "tr": "Astrokartografi taşınma kararımı verebilir mi?"
-  },
-  {
-   "id": 77,
-   "tur": "html",
-   "tr": "Astrokartografi kararı senin yerine vermez; bir yerin sana hangi temaları daha çok hissettireceğini gösterir. İş, aile, bütçe ve yaşam koşullarıyla birlikte düşünüldüğünde, özellikle iki ya da üç şehir arasında kararsız kaldığında çok değerli bir pusula olur."
-  },
-  {
-   "id": 78,
-   "tur": "html",
-   "tr": "Astrokartografi için doğum saati şart mı?"
-  },
-  {
    "id": 79,
    "tur": "html",
-   "tr": "Evet. Hatlar, doğduğun anda her gezegenin hangi coğrafyada doğup battığını ve tepede olduğunu gösterir; bu, dakikası dakikasına doğum saatine bağlıdır. Saat bir saat kayarsa hatlar yüzlerce kilometre kayar. Saatini nasıl bulacağını ‘Doğum saatimi nasıl öğrenirim?’ rehberimizde anlattık."
+   "tr": "Astrokartografi taşınma kararımı verebilir mi?",
+   "hazir": "Can astrocartography make my decision to move?"
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "Taşınmadan da bir yerin etkisini yaşar mıyım?"
+   "tr": "Astrokartografi kararı senin yerine vermez; bir yerin sana hangi temaları daha çok hissettireceğini gösterir. İş, aile, bütçe ve yaşam koşullarıyla birlikte düşünüldüğünde, özellikle iki ya da üç şehir arasında kararsız kaldığında çok değerli bir pusula olur.",
+   "hazir": "Astrocartography doesn’t make the decision for you; it shows which themes a place is likely to bring out in you. Weighed together with work, family, budget and living conditions, it becomes a very valuable compass, especially when you’re torn between two or three cities."
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "Evet, daha hafif biçimde. Uzun tatiller, iş seyahatleri ya da o ülkeden insanlarla kurduğun bağlar da hattın temasını hayatına getirebilir. Yine de en güçlü etki, o yerde yaşarken hissedilir."
+   "tr": "Astrokartografi için doğum saati şart mı?",
+   "hazir": "Do I need my birth time for astrocartography?"
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "Kötü bir hattın geçtiği şehirde yaşıyorsam ne olur?"
+   "tr": "Evet. Hatlar, doğduğun anda her gezegenin hangi coğrafyada doğup battığını ve tepede olduğunu gösterir; bu, dakikası dakikasına doğum saatine bağlıdır. Saat bir saat kayarsa hatlar yüzlerce kilometre kayar. Saatini nasıl bulacağını ‘Doğum saatimi nasıl öğrenirim?’ rehberimizde anlattık.",
+   "hazir": "Yes. The lines show where on Earth each planet was rising, setting and at its highest point at the moment you were born, and that depends on your birth time down to the minute. If your time is off by an hour, the lines shift by hundreds of kilometers. We explain how to find your time in our guide ‘How Do I Find My Birth Time?’"
   },
   {
    "id": 83,
    "tur": "html",
-   "tr": "Zorlayıcı hatlar ‘kötü yer’ anlamına gelmez; o gezegenin konusunu daha yoğun yaşarsın. Örneğin Satürn hattında emek ve sorumluluk öne çıkar ama kalıcı başarılar da buradan gelir. Hattı tanımak, oradaki deneyimini bilinçli yönetmeni sağlar."
+   "tr": "Taşınmadan da bir yerin etkisini yaşar mıyım?",
+   "hazir": "Can I feel a place’s influence without moving there?"
   },
   {
    "id": 84,
    "tur": "html",
-   "tr": "Türkiye içindeki şehirler arasında fark olur mu?"
+   "tr": "Evet, daha hafif biçimde. Uzun tatiller, iş seyahatleri ya da o ülkeden insanlarla kurduğun bağlar da hattın temasını hayatına getirebilir. Yine de en güçlü etki, o yerde yaşarken hissedilir.",
+   "hazir": "Yes, in a milder way. Long vacations, business trips or connections with people from that country can also bring a line’s theme into your life. Still, the strongest effect is felt while you live there."
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "Olur. Hatlar geniş bir alanı etkilese de, Türkiye'nin doğusu ile batısı arasında 1.500 km'den fazla mesafe vardır; bir hat İzmir'e yakınken Van'dan uzak olabilir. Astrokartografi raporumuz 81 ilin tamamını gerçek kilometre mesafesiyle tarar."
+   "tr": "Kötü bir hattın geçtiği şehirde yaşıyorsam ne olur?",
+   "hazir": "What if I live in a city where a difficult line runs?"
   },
   {
    "id": 86,
+   "tur": "html",
+   "tr": "Zorlayıcı hatlar ‘kötü yer’ anlamına gelmez; o gezegenin konusunu daha yoğun yaşarsın. Örneğin Satürn hattında emek ve sorumluluk öne çıkar ama kalıcı başarılar da buradan gelir. Hattı tanımak, oradaki deneyimini bilinçli yönetmeni sağlar.",
+   "hazir": "A challenging line doesn’t mean a ‘bad place’; it means you experience that planet’s themes more intensely. On a Saturn line, for example, hard work and responsibility come to the fore, but lasting success comes from there too. Knowing the line lets you handle your experience there consciously."
+  },
+  {
+   "id": 87,
+   "tur": "html",
+   "tr": "Türkiye içindeki şehirler arasında fark olur mu?",
+   "hazir": "Is there a difference between cities within Turkey?"
+  },
+  {
+   "id": 88,
+   "tur": "html",
+   "tr": "Olur. Hatlar geniş bir alanı etkilese de, Türkiye'nin doğusu ile batısı arasında 1.500 km'den fazla mesafe vardır; bir hat İzmir'e yakınken Van'dan uzak olabilir. Astrokartografi raporumuz 81 ilin tamamını gerçek kilometre mesafesiyle tarar.",
+   "hazir": "Yes. Even though lines affect a wide area, Turkey stretches more than 1,500 km from east to west, so a line can be close to Izmir and far from Van. Our astrocartography report scans all 81 provinces of Turkey with real distances in kilometers."
+  },
+  {
+   "id": 89,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 87,
+   "id": 90,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 88,
-   "tur": "html",
-   "tr": "Dünyada sana en iyi gelen yerleri bul"
-  },
-  {
-   "id": 89,
-   "tur": "html",
-   "tr": "<b>Astrokartografi — Dünyada Senin Yerin</b><span>40 gezegen hattı; 81 il ve 170 dünya şehri tarama; aşk, kariyer, para ve huzur için en iyi şehirler.</span><em>13+ sayfa PDF · ₺450</em>"
-  },
-  {
-   "id": 90,
-   "tur": "html",
-   "tr": "<b>Kariyer ve Meslek Haritası</b><span>Sana uygun 3 meslek alanı, çalışma tarzı, para kazanma yolu ve önümüzdeki 24 ayın kariyer dönemleri.</span><em>14+ sayfa PDF · ₺350</em>"
-  },
-  {
    "id": 91,
+   "tur": "html",
+   "tr": "Dünyada sana en iyi gelen yerleri bul",
+   "hazir": "Find the places in the world that suit you best"
+  },
+  {
+   "id": 92,
+   "tur": "html",
+   "tr": "<b>Astrokartografi — Dünyada Senin Yerin</b><span>40 gezegen hattı; 81 il ve 170 dünya şehri tarama; aşk, kariyer, para ve huzur için en iyi şehirler.</span><em>13+ sayfa PDF · ₺450</em>",
+   "hazir": "<b>Astrocartography — Your Place in the World</b><span>40 planetary lines; a scan of 81 Turkish provinces and 170 world cities; your best cities for love, career, money and peace.</span><em>13+ page PDF · {{PRICE:astrokartografi}}</em>"
+  },
+  {
+   "id": 93,
+   "tur": "html",
+   "tr": "<b>Kariyer ve Meslek Haritası</b><span>Sana uygun 3 meslek alanı, çalışma tarzı, para kazanma yolu ve önümüzdeki 24 ayın kariyer dönemleri.</span><em>14+ sayfa PDF · ₺350</em>",
+   "hazir": "<b>Career &amp; Vocation Chart</b><span>3 career fields that suit you, your working style, how you make money and your career periods over the next 24 months.</span><em>14+ page PDF · {{PRICE:kariyer}}</em>"
+  },
+  {
+   "id": 94,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 92,
+   "id": 95,
    "tur": "html",
-   "tr": "İlgili İçerikler"
+   "tr": "İlgili İçerikler",
+   "hazir": "Related Reading"
   },
   {
-   "id": 93,
+   "id": 96,
    "tur": "html",
-   "tr": "<a href=\"/astrokartografi-nedir.html\">Astrokartografi nedir?</a><a href=\"/dogum-haritasi-hesaplama.html\">Ücretsiz doğum haritası</a><a href=\"/dogum-saati-nasil-ogrenilir.html\">Doğum saatimi nasıl öğrenirim?</a><!--AYBAG:ilgili--><a href=\"/astrokartografi-analizi.html\">Astrokartografi — Dünyada Senin Yerin</a><a href=\"/kariyer-haritasi-analizi.html\">Kariyer ve Meslek Haritası</a><!--/AYBAG:ilgili-->"
+   "tr": "<a href=\"/astrokartografi-nedir.html\">Astrokartografi nedir?</a><a href=\"/dogum-haritasi-hesaplama.html\">Ücretsiz doğum haritası</a><a href=\"/dogum-saati-nasil-ogrenilir.html\">Doğum saatimi nasıl öğrenirim?</a><!--AYBAG:ilgili--><a href=\"/astrokartografi-analizi.html\">Astrokartografi — Dünyada Senin Yerin</a><a href=\"/kariyer-haritasi-analizi.html\">Kariyer ve Meslek Haritası</a><!--/AYBAG:ilgili-->",
+   "hazir": "<a href=\"/astrokartografi-nedir.html\">What is astrocartography?</a><a href=\"/dogum-haritasi-hesaplama.html\">Free birth chart</a><a href=\"/dogum-saati-nasil-ogrenilir.html\">How do I find my birth time?</a><!--AYBAG:ilgili--><a href=\"/astrokartografi-analizi.html\">Astrocartography — Your Place in the World</a><a href=\"/kariyer-haritasi-analizi.html\">Career &amp; Vocation Chart</a><!--/AYBAG:ilgili-->"
   },
   {
-   "id": 94,
+   "id": 97,
    "tur": "html",
    "tr": "Astro Yuvam raporları ve araçları öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlar her zaman senindir.",
    "hazir": "Astro Yuvam reports and tools are meant for self-awareness and guidance. They are not definitive predictions and are not a substitute for medical, psychological, legal or financial advice. The decisions are always yours."
   },
   {
-   "id": 95,
+   "id": 98,
    "tur": "html",
    "tr": "<a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Rapor fiyatları</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz araçlar</a> · <a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a>",
    "hazir": "<a href=\"/hakkimizda.html\">About Us</a> · <a href=\"/fiyatlar.html\">Report prices</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Free tools</a> · <a href=\"/yildiz-gunlugu.html\">Star Journal</a>"
   },
   {
-   "id": 96,
+   "id": 99,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 97,
+   "id": 100,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 98,
+   "id": 101,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 99,
+   "id": 102,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

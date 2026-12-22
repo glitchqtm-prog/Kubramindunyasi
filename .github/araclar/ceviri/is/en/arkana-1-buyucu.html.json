@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,13 +35,15 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "1. Arkana: Büyücü — Anlamı ve Enerjisi | Astro Yuvam"
+   "tr": "1. Arkana: Büyücü — Anlamı ve Enerjisi | Astro Yuvam",
+   "hazir": "The Magician Meaning: Arcana 1 in the Destiny Matrix | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "1. Arkana Büyücü ne anlama gelir? İrade ve Yaratım arketipinin ışık ve gölge yanları, Kader Matrisi'nde bir yaşam enerjisi olarak temsili — dürüst, sembolik bir rehber.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "What does The Magician (Arcana 1) mean? The light and shadow sides of the Will and Creation archetype and its role as a life energy in the Destiny Matrix."
   },
   {
    "id": 7,
@@ -53,13 +56,15 @@
    "id": 8,
    "tur": "attr",
    "tr": "1. Arkana: Büyücü — Anlamı ve Enerjisi | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "The Magician Meaning: Arcana 1 in the Destiny Matrix | Astro Yuvam"
   },
   {
    "id": 9,
    "tur": "attr",
    "tr": "1. Arkana Büyücü ne anlama gelir? İrade ve Yaratım arketipinin ışık ve gölge yanları, Kader Matrisi'nde bir yaşam enerjisi olarak temsili — dürüst, sembolik bir rehber.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "What does The Magician (Arcana 1) mean? The light and shadow sides of the Will and Creation archetype and its role as a life energy in the Destiny Matrix."
   },
   {
    "id": 10,
@@ -114,162 +119,175 @@
   {
    "id": 18,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 19,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 19,
+   "tur": "html",
+   "tr": "Büyücü",
+   "hazir": "The Magician"
+  },
+  {
    "id": 20,
    "tur": "html",
-   "tr": "Büyücü"
+   "tr": "1. Majör Arkana · İrade ve Yaratım",
+   "hazir": "Major Arcana 1 · Will and Creation"
   },
   {
    "id": 21,
    "tur": "html",
-   "tr": "1. Majör Arkana · İrade ve Yaratım"
+   "tr": "<span>İrade</span><span>Yaratım</span><span>Beceri</span><span>Potansiyel</span>",
+   "hazir": "<span>Will</span><span>Creation</span><span>Skill</span><span>Potential</span>"
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "<span>İrade</span><span>Yaratım</span><span>Beceri</span><span>Potansiyel</span>"
+   "tr": "1. Arkana Büyücü, elindeki araçlarla gerçeği inşa etme gücünü temsil eder. İradenin, girişimin ve saf yaratıcı potansiyelin arketipidir.",
+   "hazir": "Arcana 1, The Magician, stands for the power to build reality with the tools in your hands. It is the archetype of will, initiative and pure creative potential."
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "1. Arkana Büyücü, elindeki araçlarla gerçeği inşa etme gücünü temsil eder. İradenin, girişimin ve saf yaratıcı potansiyelin arketipidir."
+   "tr": "Büyücü Arkanasının Anlamı",
+   "hazir": "What Does The Magician Mean?"
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "Büyücü Arkanasının Anlamı"
+   "tr": "Büyücü, düşünceyi eyleme, niyeti sonuca dönüştürebilme enerjisiyle ilişkilendirilir. Kendine güven, ustalık ve başlatma gücü taşır; hayatın ham malzemesini bilinçli bir şekilde biçimlendirmeyi sembolize eder.",
+   "hazir": "The Magician is linked to the energy of turning thought into action and intention into results. It carries self-confidence, mastery and the power to begin, and it symbolizes shaping the raw material of life with intention."
   },
   {
    "id": 25,
-   "tur": "html",
-   "tr": "Büyücü, düşünceyi eyleme, niyeti sonuca dönüştürebilme enerjisiyle ilişkilendirilir. Kendine güven, ustalık ve başlatma gücü taşır; hayatın ham malzemesini bilinçli bir şekilde biçimlendirmeyi sembolize eder."
-  },
-  {
-   "id": 26,
    "tur": "html",
    "tr": "Işık Yanı",
    "hazir": "Light Side"
   },
   {
-   "id": 27,
+   "id": 26,
    "tur": "html",
-   "tr": "Girişkenlik, ustalık, özgüven, tezahür gücü"
+   "tr": "Girişkenlik, ustalık, özgüven, tezahür gücü",
+   "hazir": "Initiative, mastery, self-confidence, the power to manifest"
   },
   {
-   "id": 28,
+   "id": 27,
    "tur": "html",
    "tr": "Gölge Yanı",
    "hazir": "Shadow Side"
   },
   {
+   "id": 28,
+   "tur": "html",
+   "tr": "Enerjiyi dağıtma, manipülasyon, potansiyeli boşa harcama",
+   "hazir": "Scattering your energy, manipulation, wasting your potential"
+  },
+  {
    "id": 29,
    "tur": "html",
-   "tr": "Enerjiyi dağıtma, manipülasyon, potansiyeli boşa harcama"
+   "tr": "Kader Matrisi'nde 1. Arkana",
+   "hazir": "Arcana 1 in the Destiny Matrix"
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Kader Matrisi'nde 1. Arkana"
+   "tr": "Bir yaşam enerjisi olarak Büyücü, genellikle kişinin kendi gücünü tanıması ve fikirlerini somut sonuçlara dönüştürme yeteneğini geliştirmesiyle ilgili bir temayı işaret eder.",
+   "hazir": "As a life energy, The Magician usually points to a theme of recognizing your own power and learning to turn your ideas into concrete results."
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Bir yaşam enerjisi olarak Büyücü, genellikle kişinin kendi gücünü tanıması ve fikirlerini somut sonuçlara dönüştürme yeteneğini geliştirmesiyle ilgili bir temayı işaret eder."
+   "tr": "Bu enerji senin haritanda nerede?",
+   "hazir": "Where is this energy in your chart?"
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Bu enerji senin haritanda nerede?"
+   "tr": "Kader Matrisi raporu, doğum tarihinden 22 arkanayı senin kişisel haritana yerleştirir; hangi enerjinin hayatının neresinde çalıştığını gösterir.",
+   "hazir": "The Destiny Matrix report places all 22 arcana into your personal chart using your birth date, and shows which energy is at work in which part of your life."
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "Kader Matrisi raporu, doğum tarihinden 22 arkanayı senin kişisel haritana yerleştirir; hangi enerjinin hayatının neresinde çalıştığını gösterir."
+   "tr": "Kişiye özel Kader Matrisi raporunu al →",
+   "hazir": "Get your personal Destiny Matrix report →"
   },
   {
    "id": 34,
-   "tur": "html",
-   "tr": "Kişiye özel Kader Matrisi raporunu al →"
-  },
-  {
-   "id": 35,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 36,
+   "id": 35,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
+   "id": 36,
+   "tur": "html",
+   "tr": "Kader Matrisi'ni doğum tarihinle çöz",
+   "hazir": "Decode your Destiny Matrix with your birth date"
+  },
+  {
    "id": 37,
    "tur": "html",
-   "tr": "Kader Matrisi'ni doğum tarihinle çöz"
+   "tr": "<b>Kader Matrisi</b><span>22 Büyük Arkana oktagramı: karmik kuyruk, aşk-para-yetenek hatları, çakralar, blokajlar ve yaş dönemleri.</span><em>24+ sayfa PDF · ₺300</em>",
+   "hazir": "<b>Destiny Matrix</b><span>The 22 Major Arcana octagram: karmic tail, love, money and talent lines, chakras, blocks and age periods.</span><em>24+ page PDF · {{PRICE:matrix}}</em>"
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "<b>Kader Matrisi</b><span>22 Büyük Arkana oktagramı: karmik kuyruk, aşk-para-yetenek hatları, çakralar, blokajlar ve yaş dönemleri.</span><em>24+ sayfa PDF · ₺300</em>"
+   "tr": "<b>Kişisel Numeroloji</b><span>Yaşam Yolu, İfade, Ruh Güdüsü, karmik borçlar, 4 zirve ve bu yılın kişisel sayıları (Pisagor).</span><em>13+ sayfa PDF · ₺250</em>",
+   "hazir": "<b>Personal Numerology</b><span>Life Path, Expression, Soul Urge, karmic debts, the 4 pinnacles and this year’s personal numbers (Pythagorean).</span><em>13+ page PDF · {{PRICE:numeroloji}}</em>"
   },
   {
    "id": 39,
-   "tur": "html",
-   "tr": "<b>Kişisel Numeroloji</b><span>Yaşam Yolu, İfade, Ruh Güdüsü, karmik borçlar, 4 zirve ve bu yılın kişisel sayıları (Pisagor).</span><em>13+ sayfa PDF · ₺250</em>"
-  },
-  {
-   "id": 40,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 40,
+   "tur": "html",
+   "tr": "Büyücü enerjisi sana yaratma gücünün sende olduğunu hatırlatır; asıl ustalık, o gücü dağıtmadan tek bir niyete odaklayabilmektir.<br>Arkana yorumu binlerce yıllık sembolik bir gelenektir; kesin bir kader iddiası değil, öz-farkındalık aracıdır.",
+   "hazir": "The Magician’s energy reminds you that the power to create is already yours; real mastery is focusing that power on a single intention instead of scattering it.<br>Arcana interpretation is a symbolic tradition thousands of years old; it’s a tool for self-awareness, not a claim about a fixed fate."
+  },
+  {
    "id": 41,
    "tur": "html",
-   "tr": "Büyücü enerjisi sana yaratma gücünün sende olduğunu hatırlatır; asıl ustalık, o gücü dağıtmadan tek bir niyete odaklayabilmektir.<br>Arkana yorumu binlerce yıllık sembolik bir gelenektir; kesin bir kader iddiası değil, öz-farkındalık aracıdır."
+   "tr": "22 Arkana",
+   "hazir": "The 22 Arcana"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "22 Arkana"
+   "tr": "<a href=\"/arkana-1-buyucu.html\" class=\"aktif\"><span class=\"gn\">1</span>Büyücü</a><a href=\"/arkana-2-bas-rahibe.html\"><span class=\"gn\">2</span>Baş Rahibe</a><a href=\"/arkana-3-imparatorice.html\"><span class=\"gn\">3</span>İmparatoriçe</a><a href=\"/arkana-4-imparator.html\"><span class=\"gn\">4</span>İmparator</a><a href=\"/arkana-5-aziz.html\"><span class=\"gn\">5</span>Aziz</a><a href=\"/arkana-6-asiklar.html\"><span class=\"gn\">6</span>Aşıklar</a><a href=\"/arkana-7-savas-arabasi.html\"><span class=\"gn\">7</span>Savaş Arabası</a><a href=\"/arkana-8-adalet.html\"><span class=\"gn\">8</span>Adalet</a><a href=\"/arkana-9-ermis.html\"><span class=\"gn\">9</span>Ermiş</a><a href=\"/arkana-10-kader-carki.html\"><span class=\"gn\">10</span>Kader Çarkı</a><a href=\"/arkana-11-guc.html\"><span class=\"gn\">11</span>Güç</a><a href=\"/arkana-12-asilan-adam.html\"><span class=\"gn\">12</span>Asılan Adam</a><a href=\"/arkana-13-olum.html\"><span class=\"gn\">13</span>Ölüm</a><a href=\"/arkana-14-denge.html\"><span class=\"gn\">14</span>Denge</a><a href=\"/arkana-15-seytan.html\"><span class=\"gn\">15</span>Şeytan</a><a href=\"/arkana-16-kule.html\"><span class=\"gn\">16</span>Kule</a><a href=\"/arkana-17-yildiz.html\"><span class=\"gn\">17</span>Yıldız</a><a href=\"/arkana-18-ay.html\"><span class=\"gn\">18</span>Ay</a><a href=\"/arkana-19-gunes.html\"><span class=\"gn\">19</span>Güneş</a><a href=\"/arkana-20-mahkeme.html\"><span class=\"gn\">20</span>Mahkeme</a><a href=\"/arkana-21-dunya.html\"><span class=\"gn\">21</span>Dünya</a><a href=\"/arkana-22-aptal.html\"><span class=\"gn\">22</span>Aptal</a>",
+   "hazir": "<a href=\"/arkana-1-buyucu.html\" class=\"aktif\"><span class=\"gn\">1</span>The Magician</a><a href=\"/arkana-2-bas-rahibe.html\"><span class=\"gn\">2</span>The High Priestess</a><a href=\"/arkana-3-imparatorice.html\"><span class=\"gn\">3</span>The Empress</a><a href=\"/arkana-4-imparator.html\"><span class=\"gn\">4</span>The Emperor</a><a href=\"/arkana-5-aziz.html\"><span class=\"gn\">5</span>The Hierophant</a><a href=\"/arkana-6-asiklar.html\"><span class=\"gn\">6</span>The Lovers</a><a href=\"/arkana-7-savas-arabasi.html\"><span class=\"gn\">7</span>The Chariot</a><a href=\"/arkana-8-adalet.html\"><span class=\"gn\">8</span>Justice</a><a href=\"/arkana-9-ermis.html\"><span class=\"gn\">9</span>The Hermit</a><a href=\"/arkana-10-kader-carki.html\"><span class=\"gn\">10</span>Wheel of Fortune</a><a href=\"/arkana-11-guc.html\"><span class=\"gn\">11</span>Strength</a><a href=\"/arkana-12-asilan-adam.html\"><span class=\"gn\">12</span>The Hanged Man</a><a href=\"/arkana-13-olum.html\"><span class=\"gn\">13</span>Death</a><a href=\"/arkana-14-denge.html\"><span class=\"gn\">14</span>Temperance</a><a href=\"/arkana-15-seytan.html\"><span class=\"gn\">15</span>The Devil</a><a href=\"/arkana-16-kule.html\"><span class=\"gn\">16</span>The Tower</a><a href=\"/arkana-17-yildiz.html\"><span class=\"gn\">17</span>The Star</a><a href=\"/arkana-18-ay.html\"><span class=\"gn\">18</span>The Moon</a><a href=\"/arkana-19-gunes.html\"><span class=\"gn\">19</span>The Sun</a><a href=\"/arkana-20-mahkeme.html\"><span class=\"gn\">20</span>Judgement</a><a href=\"/arkana-21-dunya.html\"><span class=\"gn\">21</span>The World</a><a href=\"/arkana-22-aptal.html\"><span class=\"gn\">22</span>The Fool</a>"
   },
   {
    "id": 43,
-   "tur": "html",
-   "tr": "<a href=\"/arkana-1-buyucu.html\" class=\"aktif\"><span class=\"gn\">1</span>Büyücü</a><a href=\"/arkana-2-bas-rahibe.html\"><span class=\"gn\">2</span>Baş Rahibe</a><a href=\"/arkana-3-imparatorice.html\"><span class=\"gn\">3</span>İmparatoriçe</a><a href=\"/arkana-4-imparator.html\"><span class=\"gn\">4</span>İmparator</a><a href=\"/arkana-5-aziz.html\"><span class=\"gn\">5</span>Aziz</a><a href=\"/arkana-6-asiklar.html\"><span class=\"gn\">6</span>Aşıklar</a><a href=\"/arkana-7-savas-arabasi.html\"><span class=\"gn\">7</span>Savaş Arabası</a><a href=\"/arkana-8-adalet.html\"><span class=\"gn\">8</span>Adalet</a><a href=\"/arkana-9-ermis.html\"><span class=\"gn\">9</span>Ermiş</a><a href=\"/arkana-10-kader-carki.html\"><span class=\"gn\">10</span>Kader Çarkı</a><a href=\"/arkana-11-guc.html\"><span class=\"gn\">11</span>Güç</a><a href=\"/arkana-12-asilan-adam.html\"><span class=\"gn\">12</span>Asılan Adam</a><a href=\"/arkana-13-olum.html\"><span class=\"gn\">13</span>Ölüm</a><a href=\"/arkana-14-denge.html\"><span class=\"gn\">14</span>Denge</a><a href=\"/arkana-15-seytan.html\"><span class=\"gn\">15</span>Şeytan</a><a href=\"/arkana-16-kule.html\"><span class=\"gn\">16</span>Kule</a><a href=\"/arkana-17-yildiz.html\"><span class=\"gn\">17</span>Yıldız</a><a href=\"/arkana-18-ay.html\"><span class=\"gn\">18</span>Ay</a><a href=\"/arkana-19-gunes.html\"><span class=\"gn\">19</span>Güneş</a><a href=\"/arkana-20-mahkeme.html\"><span class=\"gn\">20</span>Mahkeme</a><a href=\"/arkana-21-dunya.html\"><span class=\"gn\">21</span>Dünya</a><a href=\"/arkana-22-aptal.html\"><span class=\"gn\">22</span>Aptal</a>"
-  },
-  {
-   "id": 44,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 45,
+   "id": 44,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 46,
+   "id": 45,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 47,
+   "id": 46,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

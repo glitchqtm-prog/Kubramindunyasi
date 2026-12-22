@@ -257,8 +257,8 @@
   function ciz(){
     var d=VERI, liste=YON==="sende"?d.onunGezegenleriSeninEvlerinde:d.seninGezegenlerinOnunEvlerinde, K=$("kartlar"), h="";
     var bs=$("sekme").querySelectorAll("button"); for(var i=0;i<bs.length;i++) bs[i].classList.toggle("on", bs[i].getAttribute("data-y")===YON);
-    var oAd=d.o.isim||"O", senAd=d.sen.isim||"You";
-    $("ozet").textContent = YON==="sende" ? oAd+" touches these areas of your life. The strongest influence is at the top." : senAd+" olarak "+(d.o.isim?d.o.isim+"'s":"onun")+" life. The strongest influence is at the top.";
+    var oAd=d.o.isim||"O", senAd=d.sen.isim||"So";
+    $("ozet").textContent = YON==="sende" ? oAd+" touches these areas of your life. The strongest influence is at the top." : senAd+", you touch these areas of "+(d.o.isim?d.o.isim+"'s":"their")+" life. The strongest influence is at the top.";
     if(!liste){ h='<div class="bos">'+(YON==="sende" ? "This direction needs <b>your</b> birth time, because your houses depend on it. You can add your time and calculate again." : "This direction needs <b>their</b> birth time. If you find out their time, you'll be able to see both directions.")+'</div>'; }
     else liste.forEach(function(k,i){
       h+='<div class="kart'+(i===0?' ilk':'')+'">'+(i===0?'<span class="rozet">Strongest influence</span>':'')+'<h3>'+k.ikon+' '+esc(k.baslik)+'</h3><div class="alan">'+esc(k.alan)+'</div><p>'+esc(k.metin)+'</p><div class="gz">'+k.gezegenler.map(function(g){ return '<span><b>'+g.simge+'</b>'+esc(g.ad)+' · '+esc(g.oz)+'</span>'; }).join("")+'</div>'+(i<3?'<button type="button" class="gonder" data-i="'+i+'">📤 Send this to them</button>':'')+'</div>';
@@ -271,7 +271,7 @@
     var d=VERI, liste=(YON==="sende"?d.onunGezegenleriSeninEvlerinde:d.seninGezegenlerinOnunEvlerinde)||[], secim=i==null?liste.slice(0,3):[liste[i]];
     if(!secim.length||!secim[0]) return "who do you think is entering my life? 🔮 look: "+URL_S;
     var satir=secim.map(function(k){ var b=YON==="sende" ? k.baslik.replace("Onun","onun").replace("senin","benim").replace(/evin$/,"evime düşüyor") : k.baslik.replace("Senin","benim").replace(/(\S+)'in\b/g,"$1'im").replace(/(\S+)'ın\b/g,"$1'ım").replace(/(\S+)'ün\b/g,"$1'üm").replace("Yükselenin","yükselenim").replace(/evi$/,"evine düşüyor"); b=b.replace(" → "," "); return k.ikon+" "+kucuk(b)+" → "+kucuk(k.alan); });
-    return satir.join("\n")+"\n\ncheck whose planets fall in which of your houses 👉 "+URL_S;
+    return satir.join("\n")+"\n\nsee who lands in which of your houses 👉 "+URL_S;
   }
   function toast(t){ $("toast").textContent=t; setTimeout(function(){ $("toast").textContent=""; },2200); }
   function gonder(t){
@@ -288,7 +288,7 @@
     if(!A.birthPlace) er.push("Enter your birthplace.");
     if(!/^\d{4}-\d{2}-\d{2}$/.test(B.birthDate)) er.push("Enter their birth date.");
     if(!B.birthPlace) er.push("Enter their birthplace.");
-    if(!er.length && !A.birthTime && !B.birthTime) er.push("At least one of you needs a birth time for the house placements.");
+    if(!er.length && !A.birthTime && !B.birthTime) er.push("At least one of you needs a birth time to place the houses.");
     if(er.length) return hata(er.join("<br>"));
     var btn=$("hesapla"); btn.disabled=true; btn.textContent="Calculating…";
     fetch(API,{ method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({ sen:A, o:B }) })

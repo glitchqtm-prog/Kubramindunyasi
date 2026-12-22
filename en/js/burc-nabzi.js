@@ -11,14 +11,14 @@
   var BN = ["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"];
   var GL = ["♈","♉","♊","♋","♌","♍","♎","♏","♐","♑","♒","♓"];
   var BLAR = ["Aries are","Taureans are","Geminis are","Cancers are","Leos are","Virgos are","Libras are","Scorpios are","Sagittarians are","Capricorns are","Aquarians are","Pisces are"];
-  var BDI = ["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Terazi'ydi","Akrep'ti","Libra","Scorpio","Sagittarius","Capricorn"];
+  var BDI = ["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Terazi'ydi","Akrep'ti","Sagittarius","Capricorn","Aquarius","Pisces"];
   var HAL = [
-    { id: "enerjik", ad: "Energetic",  k: "enerjik",   en: "most energetic", s: "✨", r: "#f3c96b" },
+    { id: "enerjik", ad: "Energetic",  k: "energetic",   en: "most energetic", s: "✨", r: "#f3c96b" },
     { id: "ask",     ad: "Romantic", k: "romantic",  en: "most romantic", s: "💗", r: "#ef9ab4" },
-    { id: "huzurlu", ad: "Calm",  k: "huzurlu",   en: "calmest", s: "🌿", r: "#8fd8b0" },
+    { id: "huzurlu", ad: "Calm",  k: "calm",   en: "calmest", s: "🌿", r: "#8fd8b0" },
     { id: "dalgin",  ad: "Dreamy",   k: "dreamy",    en: "dreamiest", s: "💭", r: "#b7aee0" },
-    { id: "yorgun",  ad: "Tired",   k: "yorgun",    en: "most tired", s: "🌙", r: "#7f93c9" },
-    { id: "gergin",  ad: "Tense",   k: "gergin",    en: "most tense", s: "⚡", r: "#e98e8e" }
+    { id: "yorgun",  ad: "Tired",   k: "tired",    en: "most tired", s: "🌙", r: "#7f93c9" },
+    { id: "gergin",  ad: "Tense",   k: "tense",    en: "most tense", s: "⚡", r: "#e98e8e" }
   ];
   var HI = {}; HAL.forEach(function (h) { HI[h.id] = h; });
   var VS = "︎";
@@ -132,9 +132,9 @@
   function dunMetni() {
     var O = ozet(VERI && VERI.d), E = enler(O, 3);
     if (!O.top) return "";
-    if (!E.length) return '<div class="bn-dun">Yesterday <b>' + O.top + '</b> people voted. There weren’t enough votes per sign to pick out yesterday’s standouts, so add yours today.</div>';
+    if (!E.length) return '<div class="bn-dun">Yesterday <b>' + O.top + '</b> people voted. There aren’t enough votes per sign yet to pick out yesterday’s highlights; add yours today.</div>';
     return '<div class="bn-dun">Yesterday <b>' + O.top + '</b> people voted. ' + E.map(function (x, j) {
-      return (j ? (j === E.length - 1 ? " and " : ", ") : "") + x.h.en + " sign: <b>" + BDI[x.b.i] + "</b> (%" + Math.round(x.p * 100) + ")";
+      return (j ? (j === E.length - 1 ? " and " : ", ") : "") + x.h.en + ": <b>" + BDI[x.b.i] + "</b> (%" + Math.round(x.p * 100) + ")";
     }).join("").replace(/^./, function (c) { return c.toLocaleUpperCase("tr"); }) + ".</div>";
   }
   
@@ -145,14 +145,14 @@
     var hal = HAL.map(function (h) { return '<button type="button" data-h="' + h.id + '"' + (o && o.h === h.id ? ' class="on"' : "") + '><i style="background:' + h.r + '"></i>' + h.s + " " + h.ad + '</button>'; }).join("");
     return '<div class="bn-kart">' +
       '<p class="bn-adim">1 · Your sign</p><div class="bn-burc" id="bnBurc" role="group" aria-label="Choose your sign">' + burc + '</div>' +
-      '<p class="bn-adim" style="margin-top:16px">2 · How are you feeling today?</p><div class="bn-hal" id="bnHal" role="group" aria-label="Choose your mood"' + (b == null ? ' aria-disabled="true"' : "") + '>' + hal + '</div>' +
-      '<div class="bn-durum" id="bnDurum" aria-live="polite">' + (b == null ? "Choose your sign first." : "") + '</div>' +
+      '<p class="bn-adim" style="margin-top:16px">2 · How are you today?</p><div class="bn-hal" id="bnHal" role="group" aria-label="Choose your mood"' + (b == null ? ' aria-disabled="true"' : "") + '>' + hal + '</div>' +
+      '<div class="bn-durum" id="bnDurum" aria-live="polite">' + (b == null ? "Pick your sign first." : "") + '</div>' +
       dunMetni() + '</div>';
   }
 
   function sonucEkrani() {
     var o = oyum(), dun = SEKME === "dun", O = ozet(VERI && (dun ? VERI.d : VERI.b));
-    var ust = '<div class="bn-ust"><div class="bn-say">' + (dun ? "Yesterday" : "So far today,") + ' <b>' + O.top + '</b> people voted</div>' +
+    var ust = '<div class="bn-ust"><div class="bn-say">' + (dun ? "Yesterday" : "So far today") + ' <b>' + O.top + '</b> people voted</div>' +
       '<div class="bn-sek"><button type="button" data-s="bugun"' + (dun ? "" : ' class="on"') + '>Today</button><button type="button" data-s="dun"' + (dun ? ' class="on"' : "") + '>Yesterday</button></div></div>';
     if (!O.top) return '<div class="bn-kart">' + ust + '<div class="bn-yuk">' + (dun ? "No votes for yesterday yet." : "No votes yet today.") + '</div></div>';
     var ben = "";
@@ -160,8 +160,8 @@
       var bb = O.B[o.b], h = HI[o.h];
       if (bb.n >= MIN && bb.bas) {
         var hb = HI[bb.bas], p = Math.round(bb.say[bb.bas] / bb.n * 100);
-        ben = '<div class="bn-ben">Today <b>' + BLAR[o.b] + ' ' + yuzdeEk(p) + ' ' + hb.k + '</b>. ' + (bb.bas === o.h ? "You’re one of them " + h.s : "You’re feeling <b>" + h.k + "</b> " + h.s + " today, a little out of step with the rest of your sign.") + '</div>';
-      } else ben = '<div class="bn-ben">Your vote is in ' + h.s + ' Only a few ' + BN[o.b] + ' votes are in so far today; we need at least ' + MIN + ' to show a percentage. Check back later today.</div>';
+        ben = '<div class="bn-ben">Today <b>' + BLAR[o.b] + ' ' + yuzdeEk(p) + ' ' + hb.k + '</b>. ' + (bb.bas === o.h ? "You’re one of them " + h.s : "You, on the other hand, feel <b>" + h.k + "</b> " + h.s + " today; you’re in a different place from your sign.") + '</div>';
+      } else ben = '<div class="bn-ben">Your vote is in ' + h.s + ' Not many ' + BN[o.b] + ' votes yet today; a percentage needs at least ' + MIN + ' votes. Check back later today.</div>';
     }
     var bar = '<div class="bn-bar" role="img" aria-label="Overall mood breakdown">' + HAL.filter(function (h) { return O.genel[h.id]; }).map(function (h) {
       return '<i style="width:' + (O.genel[h.id] / O.top * 100).toFixed(2) + '%;background:' + h.r + '" title="' + h.ad + ": " + Math.round(O.genel[h.id] / O.top * 100) + '%"></i>'; }).join("") + '</div>' +
@@ -170,12 +170,12 @@
       var benim = o && o.b === b.i;
       if (b.n < MIN || !b.bas) return '<div class="bn-k az' + (benim ? " ben" : "") + '"><div class="g">' + GL[b.i] + VS + '</div><div class="a">' + BN[b.i] + '</div><div class="h">' + (b.n ? b.n + " oy" : "no votes") + '<small>' + (b.n ? "too few for a %" : "cast the first vote") + '</small></div></div>';
       var h = HI[b.bas], p = Math.round(b.oran * 100);
-      return '<div class="bn-k' + (benim ? " ben" : "") + '" title="' + BN[b.i] + ": " + b.n + ' votes"><div class="g">' + GL[b.i] + VS + '</div><div class="a">' + BN[b.i] + '</div><div class="h">' + h.s + " " + h.ad + '<small>%' + p + " · " + b.n + ' votes</small></div><span class="z" style="width:' + p + '%;background:' + h.r + '"></span></div>';
+      return '<div class="bn-k' + (benim ? " ben" : "") + '" title="' + BN[b.i] + ": " + b.n + ' oy"><div class="g">' + GL[b.i] + VS + '</div><div class="a">' + BN[b.i] + '</div><div class="h">' + h.s + " " + h.ad + '<small>%' + p + " · " + b.n + ' oy</small></div><span class="z" style="width:' + p + '%;background:' + h.r + '"></span></div>';
     }).join("") + '</div>';
     var E = enler(O, 2), enMetin = E.length ? '<p class="bn-not" style="font-size:13.5px;color:#e2d9ee">' + (dun ? "Yesterday’s " : "Today’s ") + E.map(function (x) { return x.h.en + " sign: <b style=\"color:var(--bn-gs)\">" + BN[x.b.i] + "</b>"; }).join(", ") + ".</p>" : "";
     return '<div class="bn-kart">' + ust + ben + bar + iz + enMetin +
       '<div class="bn-alt"><button class="bn-btn" type="button" id="bnPaylas">📤 Create a story card</button><button class="bn-btn gh" type="button" id="bnDegis">Change my vote</button></div>' +
-      '<p class="bn-not">These are real votes from our visitors, one per device per day. Percentages appear for signs with at least ' + MIN + ' votes. The day resets at midnight Turkey time (UTC+3).</p></div>';
+      '<p class="bn-not">These results are real votes from our visitors; each device gets one vote a day. Percentages are shown for signs with at least ' + MIN + ' votes. The day resets at midnight Turkey time (UTC+3).</p></div>';
   }
 
   var degistir = false;
@@ -199,7 +199,7 @@
         VERI = j; lsKoy("ay_nabiz", JSON.stringify({ g: istGun(), b: secBurc, h: h })); degistir = false; SEKME = "bugun";
         if (window.gtag) gtag("event", "burc_nabzi_oy", { burc: BN[secBurc], hal: h });
         ciz();
-      }).catch(function () { bH.removeAttribute("aria-disabled"); $("bnDurum").textContent = "Your vote didn’t go through. Could you check your internet connection and try again?"; });
+      }).catch(function () { bH.removeAttribute("aria-disabled"); $("bnDurum").textContent = "Your vote couldn’t be sent. Could you check your internet connection and try again?"; });
     };
     K.querySelectorAll(".bn-sek button").forEach(function (b) { b.onclick = function () { SEKME = b.getAttribute("data-s"); ciz(); }; });
     if ($("bnDegis")) $("bnDegis").onclick = function () { degistir = true; ciz(); };
@@ -225,7 +225,7 @@
       x.lineWidth = ben ? 5 : 2; x.strokeStyle = ben ? "#d9b96a" : "#283454"; yuvarlak(x, cx, cy, tw, th, 26); x.stroke();
       x.fillStyle = "#e7cf95"; x.font = "56px 'Segoe UI Symbol','Noto Sans Symbols 2','DejaVu Sans',sans-serif"; x.fillText(GL[b.i] + VS, cx + tw / 2, cy + 62);
       x.fillStyle = "#f0e6d2"; x.font = "600 34px 'Segoe UI',sans-serif"; x.fillText(BN[b.i], cx + tw / 2, cy + 120);
-      if (az) { x.fillStyle = "#a39db6"; x.font = "28px 'Segoe UI',sans-serif"; x.fillText(b.n ? "few votes" : "no votes", cx + tw / 2, cy + 178); }
+      if (az) { x.fillStyle = "#a39db6"; x.font = "28px 'Segoe UI',sans-serif"; x.fillText(b.n ? "az oy" : "no votes", cx + tw / 2, cy + 178); }
       else {
         x.fillStyle = h.r; x.beginPath(); x.arc(cx + 48, cy + 178, 13, 0, 7); x.fill();
         x.fillStyle = "#f0e6d2"; x.font = "600 30px 'Segoe UI',sans-serif"; x.textAlign = "left"; x.fillText(h.ad, cx + 72, cy + 178); x.textAlign = "center";
@@ -235,7 +235,7 @@
     var E = enler(O, 2);
     x.fillStyle = "#e7cf95"; x.font = "italic 40px Georgia,serif";
     if (E.length) E.forEach(function (e, j) { x.fillText((j ? "" : (dun ? "Yesterday’s " : "Today’s ")) + e.h.en + " sign: " + BN[e.b.i], W / 2, 1600 + j * 60); });
-    x.fillStyle = "#d9b96a"; x.font = "600 40px 'Segoe UI',sans-serif"; x.fillText("Add your vote → astroyuvam.com", W / 2, 1790);
+    x.fillStyle = "#d9b96a"; x.font = "600 40px 'Segoe UI',sans-serif"; x.fillText("Cast your vote → astroyuvam.com", W / 2, 1790);
     c.toBlob(function (blob) {
       if (!blob) return; var f = null; try { f = new File([blob], "burclarin-nabzi.png", { type: "image/png" }); } catch (e) {}
       if (f && navigator.canShare && navigator.canShare({ files: [f] })) { navigator.share({ files: [f], title: "Zodiac Pulse", text: "How are the signs feeling today? astroyuvam.com" }).catch(function () {}); }
@@ -248,7 +248,7 @@
 
   function baslat() {
     K = $("burcNabzi"); if (!K || K.getAttribute("data-hazir")) return; K.setAttribute("data-hazir", "1");
-    stil(); K.innerHTML = '<div class="bn-kart"><div class="bn-yuk">Taking the zodiac’s pulse…</div></div>';
+    stil(); K.innerHTML = '<div class="bn-kart"><div class="bn-yuk">Taking the signs’ pulse…</div></div>';
     rpc("nabiz_sonuc").then(function (j) { VERI = j; ciz(); })
       .catch(function () { var s = K.closest("section"); if (s) s.style.display = "none"; else K.innerHTML = ""; });
   }

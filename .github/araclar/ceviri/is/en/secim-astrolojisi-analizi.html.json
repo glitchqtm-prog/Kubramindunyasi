@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Seçim Astrolojisi Raporu – Nikâh, Açılış ve İmza İçin En Uygun Gün ve Saat | Astro Yuvam"
+   "tr": "Seçim Astrolojisi Raporu – Nikâh, Açılış ve İmza İçin En Uygun Gün ve Saat | Astro Yuvam",
+   "hazir": "Electional Astrology Report: Best Date & Time to Start | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Nikâh, nişan, açılış, sözleşme, taşınma ya da lansman için verdiğin tarih aralığını 10 dakikalık adımlarla tarayan seçim astrolojisi raporu. En uygun gün ve saat penceresi, 2 alternatif ve kaçınman gereken günler.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "An electional astrology report that scans your date range in 10-minute steps for a wedding, launch, contract or move: the best day and time, 2 alternatives, days to avoid."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Seçim Astrolojisi Raporu – Nikâh, Açılış ve İmza İçin En Uygun Gün ve Saat | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Electional Astrology Report – The Best Day and Time for a Wedding, Opening or Signing | Astro Yuvam"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Nikâh, nişan, açılış, sözleşme, taşınma ya da lansman için verdiğin tarih aralığını 10 dakikalık adımlarla tarayan seçim astrolojisi raporu. En uygun gün ve saat penceresi, 2 alternatif ve kaçınman gereken günler.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "An electional astrology report that scans your date range in 10-minute steps for a wedding, launch, contract or move: the best day and time, 2 alternatives, days to avoid."
   },
   {
    "id": 9,
@@ -60,6 +65,11 @@
    "tr": [
     "Kişiye Özel Seçim Astrolojisi Raporu",
     "Nikâh, nişan, açılış, sözleşme, taşınma ya da lansman için verdiğin tarih aralığını 10 dakikalık adımlarla tarayan seçim astrolojisi raporu. En uygun gün ve saat penceresi, 2 alternatif ve kaçınman gereken günler.",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Personal Electional Astrology Report",
+    "An electional astrology report that scans the date range you give in 10-minute steps for a wedding, engagement, opening, contract, move or launch. The best day and time window, 2 alternatives and the days to avoid.",
     "Astro Yuvam"
    ]
   },
@@ -123,775 +133,917 @@
   {
    "id": 19,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 20,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 20,
+   "tur": "html",
+   "tr": "Seçim Astrolojisi · PDF Rapor",
+   "hazir": "Electional Astrology · PDF Report"
+  },
+  {
    "id": 21,
    "tur": "html",
-   "tr": "Seçim Astrolojisi · PDF Rapor"
+   "tr": "Önemli işin için <em>en doğru an</em>",
+   "hazir": "<em>The right moment</em> for what matters"
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "Önemli işin için <em>en doğru an</em>"
+   "tr": "Bir işe başlanan anın gökyüzü, o işin karakterini taşır. Bu rapor verdiğin tarih aralığındaki <b style=\"color:var(--dh-ink)\">her günü 10 dakikalık adımlarla</b> tarar ve sana en uygun günü ve saat penceresini net olarak verir.",
+   "hazir": "The sky at the moment something begins carries that venture's character. This report scans <b style=\"color:var(--dh-ink)\">every day in your date range in 10-minute steps</b> and gives you a clear answer: the best day and time window for you."
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "Bir işe başlanan anın gökyüzü, o işin karakterini taşır. Bu rapor verdiğin tarih aralığındaki <b style=\"color:var(--dh-ink)\">her günü 10 dakikalık adımlarla</b> tarar ve sana en uygun günü ve saat penceresini net olarak verir."
+   "tr": "\n    <span><b>9+</b> sayfa</span><span><b>10</b> dakikalık tarama</span><span><b>1</b> en iyi an + <b>2</b> alternatif</span><span><b>10</b> farklı amaç</span><span>E-postana <b>PDF</b></span><span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  ",
+   "hazir": "\n    <span><b>9+</b> pages</span><span><b>10</b>-minute scan</span><span><b>1</b> best moment + <b>2</b> alternatives</span><span><b>10</b> different purposes</span><span><b>PDF</b> to your inbox</span><span>📄 <b>3</b>-page sample version</span>\n  "
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "\n    <span><b>9+</b> sayfa</span><span><b>10</b> dakikalık tarama</span><span><b>1</b> en iyi an + <b>2</b> alternatif</span><span><b>10</b> farklı amaç</span><span>E-postana <b>PDF</b></span><span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  "
+   "tr": "<b>₺450</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:secim}}</b> · one-time payment"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "<b>₺450</b> · tek seferlik ödeme"
+   "tr": "✦ Raporumu Hazırlat",
+   "hazir": "✦ Get My Report"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "✦ Raporumu Hazırlat"
+   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin",
+   "hazir": "Delivered to your inbox when ready · a PDF that’s yours to keep"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin"
+   "tr": "Tamamen kişiye özel",
+   "hazir": "Fully personalized"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "Tamamen kişiye özel"
+   "tr": "Senin tarih aralığın ve yerin için hesaplanır",
+   "hazir": "Calculated for your date range and location"
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Senin tarih aralığın ve yerin için hesaplanır"
+   "tr": "E-postana PDF",
+   "hazir": "PDF to your inbox"
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "E-postana PDF"
+   "tr": "Hazır olduğunda e-postana gönderilir",
+   "hazir": "Sent to your inbox as soon as it’s ready"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Hazır olduğunda e-postana gönderilir"
+   "tr": "Güvenli ödeme",
+   "hazir": "Secure checkout"
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Güvenli ödeme"
+   "tr": "SSL şifreli · kart bilgisi saklanmaz",
+   "hazir": "SSL encrypted · card details never stored"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "SSL şifreli · kart bilgisi saklanmaz"
+   "tr": "Ömür boyu erişim",
+   "hazir": "Lifetime access"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Ömür boyu erişim"
+   "tr": "PDF senin — istediğin zaman tekrar oku",
+   "hazir": "The PDF is yours — reread it any time"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "PDF senin — istediğin zaman tekrar oku"
+   "tr": "İlk sayfada net cevabın",
+   "hazir": "A clear answer on page one"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "İlk sayfada net cevabın"
+   "tr": "Raporun ilk sayfasında cevabın hazır: hangi gün, hangi saatler arasında ve en iyi dakika. Plan değişirse diye iki alternatif ve kaçınman gereken günler de orada.",
+   "hazir": "Your answer is ready on the first page of your report: which day, between which hours, and the best minute. Two alternatives in case plans change, and the days to avoid, are right there too."
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Raporun ilk sayfasında cevabın hazır: hangi gün, hangi saatler arasında ve en iyi dakika. Plan değişirse diye iki alternatif ve kaçınman gereken günler de orada."
+   "tr": "Kısa ve net cevap",
+   "hazir": "The short answer"
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "Kısa ve net cevap"
+   "tr": "Senin için seçilen an",
+   "hazir": "The moment chosen for you"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "Senin için seçilen an"
+   "tr": "Nikâh için en uygun an",
+   "hazir": "Best moment for the wedding"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "Nikâh için en uygun an"
+   "tr": "19 Nisan 2027 Pazartesi · 16:30–17:10",
+   "hazir": "Monday, April 19, 2027 · 16:30–17:10"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "19 Nisan 2027 Pazartesi · 16:30–17:10"
+   "tr": "En iyi dakika: 16:40 · uygunluk: çok güçlü",
+   "hazir": "Best minute: 16:40 · strength: very strong"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "En iyi dakika: 16:40 · uygunluk: çok güçlü"
+   "tr": "2. seçenek",
+   "hazir": "Option 2"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "2. seçenek"
+   "tr": "13 Nisan 2027 Salı",
+   "hazir": "Tuesday, April 13, 2027"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "13 Nisan 2027 Salı"
+   "tr": "16:50–17:30 · güçlü",
+   "hazir": "16:50–17:30 · strong"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "16:50–17:30 · güçlü"
+   "tr": "3. seçenek",
+   "hazir": "Option 3"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "3. seçenek"
+   "tr": "15 Nisan 2027 Perşembe",
+   "hazir": "Thursday, April 15, 2027"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "15 Nisan 2027 Perşembe"
+   "tr": "16:50–17:20 · güçlü",
+   "hazir": "16:50–17:20 · strong"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "16:50–17:20 · güçlü"
+   "tr": "Kaçınman gereken dönemler",
+   "hazir": "Periods to avoid"
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "Kaçınman gereken dönemler"
+   "tr": "Merkür retrosu: 10 Haziran – 4 Temmuz 2027",
+   "hazir": "Mercury retrograde: June 10 – July 4, 2027"
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Merkür retrosu: 10 Haziran – 4 Temmuz 2027"
+   "tr": "Örnek görünüm — seninki kendi tarih aralığından ve yerinden hesaplanır.",
+   "hazir": "Sample view — yours is calculated from your own date range and location."
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "Örnek görünüm — seninki kendi tarih aralığından ve yerinden hesaplanır."
+   "tr": "Tam olarak ne alıyorsun?",
+   "hazir": "What exactly do you get?"
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "Tam olarak ne alıyorsun?"
+   "tr": "Raporun içindeki her bölümü satın almadan önce burada görüyorsun. Seçilen anın neden güçlü olduğu, gökyüzünün diliyle ama sade Türkçeyle anlatılır.",
+   "hazir": "You see every section of the report here before you buy. Why the chosen moment is strong is explained in the language of the sky, but in plain English."
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "Raporun içindeki her bölümü satın almadan önce burada görüyorsun. Seçilen anın neden güçlü olduğu, gökyüzünün diliyle ama sade Türkçeyle anlatılır."
+   "tr": "sayfa",
+   "hazir": "pages"
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "sayfa"
+   "tr": "10 dk",
+   "hazir": "10 min"
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "10 dk"
+   "tr": "tarama adımı",
+   "hazir": "scan step"
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "tarama adımı"
+   "tr": "önerilen gün",
+   "hazir": "recommended days"
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "önerilen gün"
+   "tr": "uygunluk takvimi",
+   "hazir": "suitability calendar"
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "uygunluk takvimi"
+   "tr": "I",
+   "hazir": "I"
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "I"
+   "tr": "Senin İçin Seçilen An",
+   "hazir": "The Moment Chosen for You"
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "Senin İçin Seçilen An"
+   "tr": "Amacın için en uygun gün, saat penceresi ve en iyi dakika — ilk sayfada, net olarak.",
+   "hazir": "The best day, time window and best minute for your purpose — on the first page, clearly."
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "Amacın için en uygun gün, saat penceresi ve en iyi dakika — ilk sayfada, net olarak."
+   "tr": "En uygun gün ve saat penceresi",
+   "hazir": "The best day and time window"
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "En uygun gün ve saat penceresi"
+   "tr": "Penceredeki en iyi dakika",
+   "hazir": "The best minute within the window"
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "Penceredeki en iyi dakika"
+   "tr": "O anın yükseleni ve Ay'ı",
+   "hazir": "The Ascendant and Moon at that moment"
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "O anın yükseleni ve Ay'ı"
+   "tr": "Neden bu kadar güçlü olduğu",
+   "hazir": "Why it's so strong"
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "Neden bu kadar güçlü olduğu"
+   "tr": "II",
+   "hazir": "II"
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "II"
+   "tr": "Seçilen Anın Gökyüzü",
+   "hazir": "The Sky at the Chosen Moment"
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "Seçilen Anın Gökyüzü"
+   "tr": "En uygun anın gökyüzü çarkı ve o anın gezegenleri: ev, burç, asalet ve retro durumlarıyla.",
+   "hazir": "The chart wheel for the best moment and its planets, with their houses, signs, dignities and retrograde status."
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "En uygun anın gökyüzü çarkı ve o anın gezegenleri: ev, burç, asalet ve retro durumlarıyla."
+   "tr": "Seçilen anın çarkı",
+   "hazir": "The wheel of the chosen moment"
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "Seçilen anın çarkı"
+   "tr": "Ay'ın sıradaki açısı ve anlamı",
+   "hazir": "The Moon's next aspect and what it means"
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Ay'ın sıradaki açısı ve anlamı"
+   "tr": "Yükselen yöneticisi ve konunun evleri",
+   "hazir": "The Ascendant ruler and the houses of the matter"
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "Yükselen yöneticisi ve konunun evleri"
+   "tr": "Retro ve istasyon notları",
+   "hazir": "Retrograde and station notes"
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "Retro ve istasyon notları"
+   "tr": "III",
+   "hazir": "III"
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "III"
+   "tr": "Alternatif Tarihler",
+   "hazir": "Alternative Dates"
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "Alternatif Tarihler"
+   "tr": "Plan değişirse diye ikinci ve üçüncü seçenek; her biri kısa gerekçesiyle.",
+   "hazir": "A second and third option in case plans change, each with a short reason."
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "Plan değişirse diye ikinci ve üçüncü seçenek; her biri kısa gerekçesiyle."
+   "tr": "2. öneri: gün, saat, gerekçe",
+   "hazir": "Option 2: day, time, reason"
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "2. öneri: gün, saat, gerekçe"
+   "tr": "3. öneri: gün, saat, gerekçe",
+   "hazir": "Option 3: day, time, reason"
   },
   {
    "id": 77,
    "tur": "html",
-   "tr": "3. öneri: gün, saat, gerekçe"
+   "tr": "Hangi durumda hangisini seçmeli",
+   "hazir": "Which to choose in which situation"
   },
   {
    "id": 78,
    "tur": "html",
-   "tr": "Hangi durumda hangisini seçmeli"
+   "tr": "IV",
+   "hazir": "IV"
   },
   {
    "id": 79,
    "tur": "html",
-   "tr": "IV"
+   "tr": "Kaçınman Gereken Günler",
+   "hazir": "Days to Avoid"
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "Kaçınman Gereken Günler"
+   "tr": "Ay'ın boşta olduğu saatler, retrolar, tutulmalar ve elenen günler — gerçek tarihleriyle.",
+   "hazir": "Void-of-course Moon hours, retrogrades, eclipses and ruled-out days — with their real dates."
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "Ay'ın boşta olduğu saatler, retrolar, tutulmalar ve elenen günler — gerçek tarihleriyle."
+   "tr": "Retro dönemleri (gerçek başlangıç–bitiş)",
+   "hazir": "Retrograde periods (real start–end)"
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "Retro dönemleri (gerçek başlangıç–bitiş)"
+   "tr": "Tutulma dönemleri",
+   "hazir": "Eclipse periods"
   },
   {
    "id": 83,
    "tur": "html",
-   "tr": "Tutulma dönemleri"
+   "tr": "Merkür gölgesi ve istasyonlar",
+   "hazir": "Mercury's shadow and stations"
   },
   {
    "id": 84,
    "tur": "html",
-   "tr": "Merkür gölgesi ve istasyonlar"
+   "tr": "Tamamen elenen günler ve nedenleri",
+   "hazir": "Days ruled out entirely, and why"
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "Tamamen elenen günler ve nedenleri"
+   "tr": "V",
+   "hazir": "V"
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "V"
+   "tr": "Uygunluk Takvimi ve Pratik Rehber",
+   "hazir": "Suitability Calendar and Practical Guide"
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "Uygunluk Takvimi ve Pratik Rehber"
+   "tr": "Tüm aralığı gösteren renkli takvim ve seçilen anı doğru yakalamak için somut öneriler.",
+   "hazir": "A color calendar covering your whole range, plus concrete tips for catching the chosen moment exactly."
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "Tüm aralığı gösteren renkli takvim ve seçilen anı doğru yakalamak için somut öneriler."
+   "tr": "Aralığın tamamı için uygunluk takvimi",
+   "hazir": "Suitability calendar for the whole range"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "Aralığın tamamı için uygunluk takvimi"
+   "tr": "“Başlangıç anı” nedir: nikâhta kıyılma, sözleşmede ilk imza",
+   "hazir": "What the “moment of beginning” is: the vows at a wedding, the first signature on a contract"
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "“Başlangıç anı” nedir: nikâhta kıyılma, sözleşmede ilk imza"
+   "tr": "O anı pencerenin içine denk getirme yolları",
+   "hazir": "Ways to land that moment inside the window"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "O anı pencerenin içine denk getirme yolları"
+   "tr": "Doğum bilgini verirsen kendi haritana göre kişiselleştirme",
+   "hazir": "Personalization to your own chart if you give your birth details"
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Doğum bilgini verirsen kendi haritana göre kişiselleştirme"
+   "tr": "Seçebileceğin amaçlar: nikâh, nişan, şirket kurma/açılış, sözleşme, taşınma, ev alma, lansman, iş görüşmesi, önemli yolculuk ve büyük alım/yatırım kararı.",
+   "hazir": "Purposes you can choose: wedding, engagement, founding a company/opening, contract, moving, buying a home, launch, job interview, important journey, and a big purchase or investment decision."
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "Seçebileceğin amaçlar: nikâh, nişan, şirket kurma/açılış, sözleşme, taşınma, ev alma, lansman, iş görüşmesi, önemli yolculuk ve büyük alım/yatırım kararı."
+   "tr": "Satın almadan önce gör",
+   "hazir": "See it before you buy"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "Satın almadan önce gör"
+   "tr": "Raporun dilinden bir bölüm — hesaplanan her bulgu, sana ne söylediği ve ne yapabileceğinle birlikte anlatılıyor.",
+   "hazir": "A passage in the report's own voice: every calculated finding comes with what it tells you and what you can do with it."
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "Raporun dilinden bir bölüm — hesaplanan her bulgu, sana ne söylediği ve ne yapabileceğinle birlikte anlatılıyor."
+   "tr": "Rapordan bir bölüm",
+   "hazir": "An excerpt from the report"
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "Rapordan bir bölüm"
+   "tr": "En Uygun An: 19 Nisan 2027, 16:40",
+   "hazir": "The Best Moment: April 19, 2027, 16:40"
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "En Uygun An: 19 Nisan 2027, 16:40"
+   "tr": "Bu anda Ay büyüyen evresinde ve burcundan çıkmadan önceki son büyük buluşması Jüpiter'le uyumlu bir sekstil. Klasik seçim astrolojisinde bu, başlatılan işin kolay ve tatlı bir sonuca bağlanması demektir: nikâhtan sonra gelen ilk ayların huzurlu, destekleyici bir ritimle akması.",
+   "hazir": "At this moment the Moon is waxing, and its last major meeting before leaving its sign is a harmonious sextile to Jupiter. In classical electional astrology this means the venture you start reaches an easy, sweet outcome: the first months after the wedding flow at a peaceful, supportive rhythm."
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "Bu anda Ay büyüyen evresinde ve burcundan çıkmadan önceki son büyük buluşması Jüpiter'le uyumlu bir sekstil. Klasik seçim astrolojisinde bu, başlatılan işin kolay ve tatlı bir sonuca bağlanması demektir: nikâhtan sonra gelen ilk ayların huzurlu, destekleyici bir ritimle akması."
+   "tr": "Venüs, yani birlikteliğin doğal göstergesi, bu saatte 7. evde: ilişki evinin tam içinde. Yükselen Başak burcunda ve pencere boyunca burç değiştirmiyor; bu yüzden 16:30 ile 17:10 arasındaki her dakika aynı güçlü yapıyı korur.",
+   "hazir": "Venus, the natural significator of partnership, is in the 7th house at this hour: right inside the house of relationships. The Ascendant is in Virgo and doesn't change signs throughout the window, so every minute between 16:30 and 17:10 keeps the same strong structure."
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "Venüs, yani birlikteliğin doğal göstergesi, bu saatte 7. evde: ilişki evinin tam içinde. Yükselen Başak burcunda ve pencere boyunca burç değiştirmiyor; bu yüzden 16:30 ile 17:10 arasındaki her dakika aynı güçlü yapıyı korur."
+   "tr": "<span class=\"pill\">🌙 Ay'ın durumu</span><span class=\"pill\">🏛️ Ev ve köşeler</span><span class=\"pill\">⏱️ Saat penceresi</span>",
+   "hazir": "<span class=\"pill\">🌙 The Moon's condition</span><span class=\"pill\">🏛️ Houses and angles</span><span class=\"pill\">⏱️ Time window</span>"
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "<span class=\"pill\">🌙 Ay'ın durumu</span><span class=\"pill\">🏛️ Ev ve köşeler</span><span class=\"pill\">⏱️ Saat penceresi</span>"
+   "tr": "📄 3 sayfalık örnek raporu incele",
+   "hazir": "📄 See the 3-page sample report"
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "📄 3 sayfalık örnek raporu incele"
+   "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle",
+   "hazir": "A 3-page sample version · taken from a real report, using “Sample Person” details"
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle"
+   "tr": "Doğum bilgini verirsen daha da isabetli",
+   "hazir": "Even more precise with your birth details"
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Doğum bilgini verirsen daha da isabetli"
+   "tr": "İsteğe bağlı: doğum tarihi, saati ve yerini eklersen seçim senin haritana göre kişiselleşir.",
+   "hazir": "Optional: add your birth date, time and place and the election is personalized to your chart."
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "İsteğe bağlı: doğum tarihi, saati ve yerini eklersen seçim senin haritana göre kişiselleşir."
+   "tr": "Seçim haritasının Yükseleni ve Ay'ı, senin doğum haritandaki Güneş, Ay, Venüs ve Yükselen ile karşılaştırılır. Uyumlu temaslar puanı artırır; seçimdeki Satürn ya da Mars'ın senin kişisel noktalarına sert açı yaptığı saatler geri plana düşer. Rapor yalnızca gerçekten var olan uyumları anlatır.",
+   "hazir": "The Ascendant and Moon of the election chart are compared with the Sun, Moon, Venus and Ascendant in your birth chart. Harmonious contacts raise the score; hours when the election's Saturn or Mars makes a hard aspect to your personal points drop down the list. The report only describes harmonies that really exist."
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "Seçim haritasının Yükseleni ve Ay'ı, senin doğum haritandaki Güneş, Ay, Venüs ve Yükselen ile karşılaştırılır. Uyumlu temaslar puanı artırır; seçimdeki Satürn ya da Mars'ın senin kişisel noktalarına sert açı yaptığı saatler geri plana düşer. Rapor yalnızca gerçekten var olan uyumları anlatır."
+   "tr": "Peki bu rapor neye dayanıyor?",
+   "hazir": "So what is this report based on?"
   },
   {
    "id": 106,
    "tur": "html",
-   "tr": "Peki bu rapor neye dayanıyor?"
+   "tr": "Seçim astrolojisi titiz bir elemeyle çalışır: önce sakıncalı anlar elenir, kalan her an klasik kurallarla değerlendirilir.",
+   "hazir": "Electional astrology works by careful elimination: first the unfavorable moments are ruled out, then every remaining moment is weighed by the classical rules."
   },
   {
    "id": 107,
    "tur": "html",
-   "tr": "Seçim astrolojisi titiz bir elemeyle çalışır: önce sakıncalı anlar elenir, kalan her an klasik kurallarla değerlendirilir."
+   "tr": "10 dakikalık tarama",
+   "hazir": "10-minute scan"
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "10 dakikalık tarama"
+   "tr": "Verdiğin aralıktaki her gün, belirlediğin saatler arasında 10 dakikalık adımlarla taranır. Her gün için en iyi pencere bulunur.",
+   "hazir": "Every day in your range is scanned in 10-minute steps between the hours you set, and the best window is found for each day."
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Verdiğin aralıktaki her gün, belirlediğin saatler arasında 10 dakikalık adımlarla taranır. Her gün için en iyi pencere bulunur."
+   "tr": "Klasik kurallar",
+   "hazir": "Classical rules"
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "Klasik kurallar"
+   "tr": "Lilly, Bonatti ve Ibn Ezra geleneğinin kuralları: Ay boşta, Yanık Yol, retro ve istasyonlar, tutulmalar elenir; Ay'ın sıradaki açısı, asaletler ve köşeler değerlendirilir.",
+   "hazir": "The rules of the Lilly, Bonatti and Ibn Ezra tradition: the void-of-course Moon, the Via Combusta, retrogrades and stations, and eclipses are ruled out; the Moon's next aspect, dignities and angles are weighed."
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "Lilly, Bonatti ve Ibn Ezra geleneğinin kuralları: Ay boşta, Yanık Yol, retro ve istasyonlar, tutulmalar elenir; Ay'ın sıradaki açısı, asaletler ve köşeler değerlendirilir."
+   "tr": "Placidus evleri ve köşeler",
+   "hazir": "Placidus houses and angles"
   },
   {
    "id": 112,
    "tur": "html",
-   "tr": "Placidus evleri ve köşeler"
+   "tr": "Seçim haritası Placidus ev sistemiyle kurulur; Satürn ya da Mars'ın Yükselen, MC ya da Alçalan üzerinde olduğu anlar elenir.",
+   "hazir": "The election chart is built with the Placidus house system; moments when Saturn or Mars sits on the Ascendant, MC or Descendant are ruled out."
   },
   {
    "id": 113,
    "tur": "html",
-   "tr": "Seçim haritası Placidus ev sistemiyle kurulur; Satürn ya da Mars'ın Yükselen, MC ya da Alçalan üzerinde olduğu anlar elenir."
+   "tr": "Gerçek astronomik veri",
+   "hazir": "Real astronomical data"
   },
   {
    "id": 114,
    "tur": "html",
-   "tr": "Gerçek astronomik veri"
+   "tr": "Gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile yüksek hassasiyetle hesaplanır. Tahmin yok — gerçek gökyüzü.",
+   "hazir": "Planet positions are calculated with high precision using the <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b>, the standard in professional astrology software. No guesswork — the real sky."
   },
   {
    "id": 115,
    "tur": "html",
-   "tr": "Gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile yüksek hassasiyetle hesaplanır. Tahmin yok — gerçek gökyüzü."
+   "tr": "Kimler için?",
+   "hazir": "Who is it for?"
   },
   {
    "id": 116,
    "tur": "html",
-   "tr": "Kimler için?"
+   "tr": "Nikâh ya da nişan planlayan",
+   "hazir": "Planning a wedding or engagement"
   },
   {
    "id": 117,
    "tur": "html",
-   "tr": "Nikâh ya da nişan planlayan"
+   "tr": "Tarihi henüz kesinleşmemiş, en uygun günü bilmek isteyen çiftlere.",
+   "hazir": "For couples who haven't set a date yet and want to know the best day."
   },
   {
    "id": 118,
    "tur": "html",
-   "tr": "Tarihi henüz kesinleşmemiş, en uygun günü bilmek isteyen çiftlere."
+   "tr": "İş kuran ya da açılış yapan",
+   "hazir": "Starting a business or opening"
   },
   {
    "id": 119,
    "tur": "html",
-   "tr": "İş kuran ya da açılış yapan"
+   "tr": "Şirket kuruluşu, dükkân açılışı ya da ürün lansmanı için doğru anı arayanlara.",
+   "hazir": "For anyone looking for the right moment to found a company, open a shop or launch a product."
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "Şirket kuruluşu, dükkân açılışı ya da ürün lansmanı için doğru anı arayanlara."
+   "tr": "Önemli bir imza atacak",
+   "hazir": "About to sign something important"
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "Önemli bir imza atacak"
+   "tr": "Sözleşme, ev alımı, taşınma gibi geri dönüşü zor kararların zamanını seçmek isteyenlere.",
+   "hazir": "For anyone who wants to choose the timing of hard-to-reverse decisions like a contract, buying a home or moving."
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "Sözleşme, ev alımı, taşınma gibi geri dönüşü zor kararların zamanını seçmek isteyenlere."
+   "tr": "Nasıl çalışır?",
+   "hazir": "How does it work?"
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "Nasıl çalışır?"
+   "tr": "Üç adımda raporun e-postanda.",
+   "hazir": "Your report in your inbox in three steps."
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "Üç adımda raporun e-postanda."
+   "tr": "Bilgilerini gir",
+   "hazir": "Enter your details"
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "Bilgilerini gir"
+   "tr": "Amacın, tarih aralığın (en az 3 gün, en fazla 6 ay), işin yapılacağı şehir ve istersen günlük saat aralığın. Doğum bilgisi isteğe bağlıdır.",
+   "hazir": "Your purpose, your date range (at least 3 days, at most 6 months), the city where it will happen and, if you like, a daily time range. Birth details are optional."
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "Amacın, tarih aralığın (en az 3 gün, en fazla 6 ay), işin yapılacağı şehir ve istersen günlük saat aralığın. Doğum bilgisi isteğe bağlıdır."
+   "tr": "Güvenle öde",
+   "hazir": "Pay securely"
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "Güvenle öde"
+   "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz.",
+   "hazir": "Complete your payment by card through our secure checkout. Your card details are never stored."
   },
   {
    "id": 128,
    "tur": "html",
-   "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz."
+   "tr": "Hazır olunca e-postanda",
+   "hazir": "In your inbox when it’s ready"
   },
   {
    "id": 129,
    "tur": "html",
-   "tr": "Hazır olunca e-postanda"
+   "tr": "Raporun sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin.",
+   "hazir": "Your report is prepared just for you and sent to your inbox as a PDF when it’s ready. It’s yours to keep."
   },
   {
    "id": 130,
    "tur": "html",
-   "tr": "Raporun sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin."
+   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=secim\">✦ Raporumu Hazırlat — ₺450</a>\n  ",
+   "hazir": "\n    <a class=\"dh-btn\" href=\"order.html?type=secim\">✦ Get My Report — {{PRICE:secim}}</a>\n  "
   },
   {
    "id": 131,
-   "tur": "html",
-   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=secim\">✦ Raporumu Hazırlat — ₺450</a>\n  "
-  },
-  {
-   "id": 132,
    "tur": "html",
    "tr": "Sıkça sorulan sorular",
    "hazir": "Frequently asked questions"
   },
   {
+   "id": 132,
+   "tur": "html",
+   "tr": "Aklına takılanların cevabı burada.",
+   "hazir": "Answers to the questions on your mind."
+  },
+  {
    "id": 133,
    "tur": "html",
-   "tr": "Aklına takılanların cevabı burada."
+   "tr": "Satın almadan önce örnek rapor görebilir miyim?",
+   "hazir": "Can I see a sample report before I buy?"
   },
   {
    "id": 134,
    "tur": "html",
-   "tr": "Satın almadan önce örnek rapor görebilir miyim?"
+   "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır.",
+   "hazir": "Yes. Use the “See the 3-page sample report” button on this page to open a 3-page sample version taken from a real report, using “Sample Person” details. The sample shows you 3 pages of the report; yours is fully personalized and prepared at full length."
   },
   {
    "id": 135,
    "tur": "html",
-   "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır."
+   "tr": "Tarih aralığı ne kadar olmalı?",
+   "hazir": "How long should the date range be?"
   },
   {
    "id": 136,
    "tur": "html",
-   "tr": "Tarih aralığı ne kadar olmalı?"
+   "tr": "En az 3 gün, en fazla 6 ay. Aralık ne kadar genişse en uygun anı bulma şansı o kadar artar; 1–3 aylık bir aralık çoğu iş için idealdir.",
+   "hazir": "At least 3 days and at most 6 months. The wider the range, the better the chance of finding the best moment; a range of 1–3 months is ideal for most purposes."
   },
   {
    "id": 137,
    "tur": "html",
-   "tr": "En az 3 gün, en fazla 6 ay. Aralık ne kadar genişse en uygun anı bulma şansı o kadar artar; 1–3 aylık bir aralık çoğu iş için idealdir."
+   "tr": "Hangi saatler taranıyor?",
+   "hazir": "Which hours are scanned?"
   },
   {
    "id": 138,
    "tur": "html",
-   "tr": "Hangi saatler taranıyor?"
+   "tr": "Her amaç için makul bir varsayılan saat aralığı vardır (örneğin nikâh için 10:00–20:00). Sipariş formunda kendi saat aralığını da belirtebilirsin.",
+   "hazir": "Every purpose has a sensible default time range (for example 10:00–20:00 for a wedding). You can also set your own time range on the order form."
   },
   {
    "id": 139,
    "tur": "html",
-   "tr": "Her amaç için makul bir varsayılan saat aralığı vardır (örneğin nikâh için 10:00–20:00). Sipariş formunda kendi saat aralığını da belirtebilirsin."
+   "tr": "Saatler hangi şehre göre?",
+   "hazir": "Which city are the times based on?"
   },
   {
    "id": 140,
    "tur": "html",
-   "tr": "Saatler hangi şehre göre?"
+   "tr": "İşin yapılacağı şehrin yerel saatine göre. Farklı bir şehirde yapılacak iş için hesap o şehre göre değişir; bu yüzden formda şehri doğru yazman önemlidir.",
+   "hazir": "On the local time of the city where it will happen. If it's taking place in a different city, the calculation changes for that city, so it's important to enter the city correctly on the form."
   },
   {
    "id": 141,
    "tur": "html",
-   "tr": "İşin yapılacağı şehrin yerel saatine göre. Farklı bir şehirde yapılacak iş için hesap o şehre göre değişir; bu yüzden formda şehri doğru yazman önemlidir."
+   "tr": "Raporum ne kadar sürede gelir?",
+   "hazir": "How soon will I get my report?"
   },
   {
    "id": 142,
    "tur": "html",
-   "tr": "Raporum ne kadar sürede gelir?"
+   "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir. Gelen kutunda göremezsen spam / gereksiz ya da \"Tanıtımlar\" klasörünü kontrol etmeyi unutma.",
+   "hazir": "Once your payment is confirmed, your report is prepared just for you and emailed as a PDF as soon as it's ready. If you don't see it in your inbox, check your spam/junk or \"Promotions\" folder."
   },
   {
    "id": 143,
    "tur": "html",
-   "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir. Gelen kutunda göremezsen spam / gereksiz ya da \"Tanıtımlar\" klasörünü kontrol etmeyi unutma."
+   "tr": "Rapor hangi formatta ve ne kadar uzunlukta geliyor?",
+   "hazir": "What format is the report, and how long is it?"
   },
   {
    "id": 144,
    "tur": "html",
-   "tr": "Rapor hangi formatta ve ne kadar uzunlukta geliyor?"
+   "tr": "Rapor e-postana PDF olarak gelir ve 9+ sayfadır (tarih aralığının uzunluğuna göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsin.",
+   "hazir": "Your report is delivered to your inbox as a PDF and runs 9+ pages (it may be a little longer depending on the length of your date range). You can read it comfortably on a computer, on your phone or in print, and keep it forever."
   },
   {
    "id": 145,
    "tur": "html",
-   "tr": "Rapor e-postana PDF olarak gelir ve 9+ sayfadır (tarih aralığının uzunluğuna göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsin."
+   "tr": "Ödeme güvenli mi?",
+   "hazir": "Is payment secure?"
   },
   {
    "id": 146,
    "tur": "html",
-   "tr": "Ödeme güvenli mi?"
+   "tr": "Evet. Ödemen güvenli ödeme altyapısı üzerinden, SSL şifrelemeyle alınır; kart bilgilerin tarafımızca saklanmaz. Bilgilerin yalnızca raporunu hazırlamak için kullanılır, üçüncü kişilerle paylaşılmaz.",
+   "hazir": "Yes. Payment goes through secure checkout with SSL encryption, and we never store your card details. Your information is used only to prepare your report and is never shared with third parties."
   },
   {
    "id": 147,
    "tur": "html",
-   "tr": "Evet. Ödemen güvenli ödeme altyapısı üzerinden, SSL şifrelemeyle alınır; kart bilgilerin tarafımızca saklanmaz. Bilgilerin yalnızca raporunu hazırlamak için kullanılır, üçüncü kişilerle paylaşılmaz."
+   "tr": "İade veya iptal mümkün mü?",
+   "hazir": "Can I get a refund or cancel?"
   },
   {
    "id": 148,
    "tur": "html",
-   "tr": "İade veya iptal mümkün mü?"
+   "tr": "Raporlar sana özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>.",
+   "hazir": "Reports are personalized digital products created on demand, so they can't be refunded once they've been generated. But if a technical error means your report isn't generated or doesn't reach you, we'll generate it again or refund you. You'll find the details in our <a href=\"mesafeli-satis.html\">Terms of Sale</a>."
   },
   {
    "id": 149,
-   "tur": "html",
-   "tr": "Raporlar sana özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>."
+   "tur": "attr",
+   "tr": "Konuyu yakından tanı",
+   "ad": "aria-label",
+   "hazir": "Get to know the topic"
   },
   {
    "id": 150,
-   "tur": "attr",
+   "tur": "html",
    "tr": "Konuyu yakından tanı",
-   "ad": "aria-label"
+   "hazir": "Get to know the topic"
   },
   {
    "id": 151,
    "tur": "html",
-   "tr": "Konuyu yakından tanı"
+   "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır.",
+   "hazir": "Before you get your report, or while you read it, these guides and free tools explain the basics in plain language."
   },
   {
    "id": 152,
    "tur": "html",
-   "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır."
+   "tr": "<a href=\"/nikah-tarihi-nasil-secilir.html\">Nikâh tarihi nasıl seçilir?</a><a href=\"/dugun-tarihi-hesaplama.html\">Düğün tarihi hesaplama</a><a href=\"/bugun-gokyuzu.html\">Bugün gökyüzü (günlük veri)</a><a href=\"/merkur-retrosu-nedir.html\">Merkür retrosu nedir?</a><a href=\"/2027-evlenecek-burclar.html\">2027 evlenecek burçlar</a>",
+   "hazir": "<a href=\"/nikah-tarihi-nasil-secilir.html\">How to choose a wedding date</a><a href=\"/dugun-tarihi-hesaplama.html\">Wedding date calculator</a><a href=\"/bugun-gokyuzu.html\">Today's sky (daily data)</a><a href=\"/merkur-retrosu-nedir.html\">What is Mercury retrograde?</a><a href=\"/2027-evlenecek-burclar.html\">Signs most likely to marry in 2027</a>"
   },
   {
    "id": 153,
-   "tur": "html",
-   "tr": "<a href=\"/nikah-tarihi-nasil-secilir.html\">Nikâh tarihi nasıl seçilir?</a><a href=\"/dugun-tarihi-hesaplama.html\">Düğün tarihi hesaplama</a><a href=\"/bugun-gokyuzu.html\">Bugün gökyüzü (günlük veri)</a><a href=\"/merkur-retrosu-nedir.html\">Merkür retrosu nedir?</a><a href=\"/2027-evlenecek-burclar.html\">2027 evlenecek burçlar</a>"
-  },
-  {
-   "id": 154,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
+   "id": 154,
+   "tur": "html",
+   "tr": "Tamamlayıcı raporlar",
+   "hazir": "Complementary reports"
+  },
+  {
    "id": 155,
    "tur": "html",
-   "tr": "Tamamlayıcı raporlar"
+   "tr": "Bu raporla birlikte iyi gider",
+   "hazir": "Pairs well with this report"
   },
   {
    "id": 156,
    "tur": "html",
-   "tr": "Bu raporla birlikte iyi gider"
+   "tr": "<b>Soru Astrolojisi (Horary)</b><span>Aklındaki tek somut soruya, sorunun sorulduğu anın gökyüzünden en başta net bir cevapla başlayan okuma.</span><em>3–4 sayfa PDF · ₺350</em>",
+   "hazir": "<b>Horary Astrology</b><span>A reading that starts with a clear answer to the one concrete question on your mind, drawn from the sky at the moment you asked it.</span><em>3–4 page PDF · {{PRICE:horary}}</em>"
   },
   {
    "id": 157,
-   "tur": "html",
-   "tr": "<b>Soru Astrolojisi (Horary)</b><span>Aklındaki tek somut soruya, sorunun sorulduğu anın gökyüzünden en başta net bir cevapla başlayan okuma.</span><em>3–4 sayfa PDF · ₺350</em>"
-  },
-  {
-   "id": 158,
    "tur": "html",
    "tr": "<b>Aşk Haritası</b><span>Aşk dilin, partner profilin, tanışma ortamları ve önümüzdeki 24 ayın aşk dönemleri.</span><em>11+ sayfa PDF · ₺350</em>",
    "hazir": "<b>Love Chart</b><span>Your love language, your partner profile, where you’re likely to meet, and your love periods over the next 24 months.</span><em>11+ page PDF · {{PRICE:ask}}</em>"
   },
   {
-   "id": 159,
+   "id": 158,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 159,
+   "tur": "html",
+   "tr": "Doğru an, doğru başlangıç",
+   "hazir": "The right moment, the right start"
+  },
+  {
    "id": 160,
    "tur": "html",
-   "tr": "Doğru an, doğru başlangıç"
+   "tr": "Önemli bir işe gökyüzünün desteğiyle başlamak için en uygun anı birlikte seçelim.",
+   "hazir": "Let's choose the best moment together, so you can start something important with the sky on your side."
   },
   {
    "id": 161,
    "tur": "html",
-   "tr": "Önemli bir işe gökyüzünün desteğiyle başlamak için en uygun anı birlikte seçelim."
+   "tr": "<b>₺450</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:secim}}</b> · one-time payment"
   },
   {
    "id": 162,
    "tur": "html",
-   "tr": "<b>₺450</b> · tek seferlik ödeme"
+   "tr": "✦ Raporumu Hazırlat",
+   "hazir": "✦ Get My Report"
   },
   {
    "id": 163,
    "tur": "html",
-   "tr": "✦ Raporumu Hazırlat"
+   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin",
+   "hazir": "Delivered to your inbox when ready · a PDF that’s yours to keep"
   },
   {
    "id": 164,
    "tur": "html",
-   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin"
+   "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  ",
+   "hazir": "\n    Astro Yuvam reports are meant for self-awareness and guidance. They don't make definite predictions and are not a substitute for medical, psychological, legal or financial advice. Your decisions are always your own.\n  "
   },
   {
    "id": 165,
    "tur": "html",
-   "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  "
+   "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n",
+   "hazir": "\n  © 2026 Astro Yuvam — All rights reserved.<br>\n  <a href=\"/hakkimizda.html\">About Us</a> · <a href=\"/fiyatlar.html\">Prices</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Free Tools</a><br>\n  <a href=\"gizlilik-kvkk.html\">Privacy Policy</a> ·\n  <a href=\"mesafeli-satis.html\">Distance Sales Agreement</a>\n"
   },
   {
    "id": 166,
-   "tur": "html",
-   "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n"
-  },
-  {
-   "id": 167,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 168,
+   "id": 167,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 169,
+   "id": 168,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 170,
+   "id": 169,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"
+  },
+  {
+   "id": 170,
+   "tur": "js",
+   "tr": "\"ornek-secim-astrolojisi-raporu.pdf\"",
+   "baglam": "addEventListener(\"load\",function(){setTimeout(function(){try{fetch(\"ornek-secim-astrolojisi-raporu.pdf\",{method:\"HEAD\"}).then(function(r){if(r.ok)document.getElementById(\"ornek-pdf\")."
   }
  ]
 }

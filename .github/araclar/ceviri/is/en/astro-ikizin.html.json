@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,13 +35,15 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "✦ Astro İkizin — Mitolojik Kozmik İkizin Kim? | Astro Yuvam"
+   "tr": "✦ Astro İkizin — Mitolojik Kozmik İkizin Kim? | Astro Yuvam",
+   "hazir": "✦ Astro Twin: Who Is Your Mythological Cosmic Twin? | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Doğum tarihinle mitolojik kozmik ikizini keşfet. Burcunun efsanevi arketipi, ışığın, gölgen ve armağanın — ücretsiz, anında ve paylaşılası.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Discover your mythological cosmic twin from your birth date: your sign’s legendary archetype, your light, your shadow and your gift. Free and instant."
   },
   {
    "id": 7,
@@ -53,13 +56,15 @@
    "id": 8,
    "tur": "attr",
    "tr": "✦ Astro İkizin — Mitolojik Kozmik İkizin Kim? | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "✦ Astro Twin: Who Is Your Mythological Cosmic Twin? | Astro Yuvam"
   },
   {
    "id": 9,
    "tur": "attr",
    "tr": "Doğum tarihinle mitolojik kozmik ikizini keşfet. Burcunun efsanevi arketipi, ışığın, gölgen ve armağanın — ücretsiz, anında ve paylaşılası.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Discover your mythological cosmic twin from your birth date: your sign’s legendary archetype, your light, your shadow and your gift. Free and instant."
   },
   {
    "id": 10,
@@ -114,1467 +119,1401 @@
   {
    "id": 18,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 19,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 19,
+   "tur": "html",
+   "tr": "Astro İkizin",
+   "hazir": "Astro Twin"
+  },
+  {
    "id": 20,
    "tur": "html",
-   "tr": "Astro İkizin"
+   "tr": "Doğduğun gün gökyüzü sana hangi efsaneyi fısıldadı? Mitolojik kozmik ikizini keşfet.",
+   "hazir": "Which legend did the sky whisper to you on the day you were born? Discover your mythological cosmic twin."
   },
   {
    "id": 21,
    "tur": "html",
-   "tr": "Doğduğun gün gökyüzü sana hangi efsaneyi fısıldadı? Mitolojik kozmik ikizini keşfet."
+   "tr": "🌙 Kendim için",
+   "hazir": "🌙 Just me"
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "🌙 Kendim için"
+   "tr": "💞 İkimiz için",
+   "hazir": "💞 The two of us"
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "💞 İkimiz için"
+   "tr": "Sen",
+   "hazir": "You"
   },
   {
    "id": 24,
-   "tur": "html",
-   "tr": "Sen"
+   "tur": "attr",
+   "tr": "Adın",
+   "ad": "placeholder",
+   "hazir": "Your name"
   },
   {
    "id": 25,
-   "tur": "attr",
-   "tr": "Adın",
-   "ad": "placeholder"
+   "tur": "html",
+   "tr": "Kozmik İkizimi Bul ✦",
+   "hazir": "Find My Cosmic Twin ✦"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "Kozmik İkizimi Bul ✦"
+   "tr": "İlk kişi",
+   "hazir": "First person"
   },
   {
    "id": 27,
-   "tur": "html",
-   "tr": "İlk kişi"
+   "tur": "attr",
+   "tr": "Adı",
+   "ad": "placeholder",
+   "hazir": "Name"
   },
   {
    "id": 28,
-   "tur": "attr",
-   "tr": "Adı",
-   "ad": "placeholder"
+   "tur": "html",
+   "tr": "İkinci kişi",
+   "hazir": "Second person"
   },
   {
    "id": 29,
-   "tur": "html",
-   "tr": "İkinci kişi"
+   "tur": "attr",
+   "tr": "Adı",
+   "ad": "placeholder",
+   "hazir": "Name"
   },
   {
    "id": 30,
-   "tur": "attr",
-   "tr": "Adı",
-   "ad": "placeholder"
+   "tur": "html",
+   "tr": "İkinizin Efsanesini Bul 💞",
+   "hazir": "Find Your Shared Legend 💞"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "İkinizin Efsanesini Bul 💞"
+   "tr": "<b>Işığın</b><span id=\"isik\"></span>",
+   "hazir": "<b>Your light</b><span id=\"isik\"></span>"
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "<b>Işığın</b><span id=\"isik\"></span>"
+   "tr": "<b>Gölgen</b><span id=\"golge\"></span>",
+   "hazir": "<b>Your shadow</b><span id=\"golge\"></span>"
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "<b>Gölgen</b><span id=\"golge\"></span>"
+   "tr": "✦ Burcunun Efsanesi ✦",
+   "hazir": "✦ The Legend of Your Sign ✦"
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "✦ Burcunun Efsanesi ✦"
+   "tr": "🎴 İkiz Kartı Oluştur",
+   "hazir": "🎴 Create Twin Card"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "🎴 İkiz Kartı Oluştur"
+   "tr": "Metni Paylaş ✦",
+   "hazir": "Share Text ✦"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "Metni Paylaş ✦"
+   "tr": "Yeni",
+   "hazir": "New"
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Yeni"
+   "tr": "✦ İkinizin Efsanesi ✦",
+   "hazir": "✦ Your Shared Legend ✦"
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "✦ İkinizin Efsanesi ✦"
+   "tr": "💞 Aranızdaki Dinamik",
+   "hazir": "💞 The Dynamic Between You"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "💞 Aranızdaki Dinamik"
+   "tr": "🎴 Çift Kartı Oluştur",
+   "hazir": "🎴 Create Couple Card"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "🎴 Çift Kartı Oluştur"
+   "tr": "Metni Paylaş ✦",
+   "hazir": "Share Text ✦"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Metni Paylaş ✦"
+   "tr": "Yeni",
+   "hazir": "New"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "Yeni"
+   "tr": "Tüm haritanı gör: Natal Harita Raporu →",
+   "hazir": "See your whole chart: Birth Chart Report →"
   },
   {
    "id": 43,
-   "tur": "html",
-   "tr": "Tüm haritanı gör: Natal Harita Raporu →"
-  },
-  {
-   "id": 44,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 45,
+   "id": 44,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 46,
+   "id": 45,
    "tur": "html",
    "tr": "Kendi haritanın tamamını okumak ister misin?",
    "hazir": "Want a reading of your whole chart?"
   },
   {
-   "id": 47,
+   "id": 46,
    "tur": "html",
    "tr": "<b>Doğum Haritası Analizi (Haritanı Tanı)</b><span>Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.</span><em>20+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Birth Chart Report</b><span>Sun, Moon and rising sign, a reading of each of the 12 houses, love, career, money, life purpose and dated forecasts for the next 12 months.</span><em>20+ page PDF · {{PRICE:natal}}</em>"
   },
   {
-   "id": 48,
+   "id": 47,
    "tur": "html",
    "tr": "<b>Aşk Haritası</b><span>Aşk dilin, partner profilin, tanışma ortamları ve önümüzdeki 24 ayın aşk dönemleri.</span><em>11+ sayfa PDF · ₺350</em>",
    "hazir": "<b>Love Chart</b><span>Your love language, your partner profile, where you’re likely to meet, and your love periods over the next 24 months.</span><em>11+ page PDF · {{PRICE:ask}}</em>"
   },
   {
-   "id": 49,
+   "id": 48,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 50,
+   "id": 49,
    "tur": "html",
-   "tr": "\n      Bu deneyim <strong>eğlence ve ilham amaçlıdır</strong>; güneş burcuna dayalı sembolik bir arketip eşleştirmesidir.\n      Gerçek bir kişilik portresi, tüm gezegenlerini içeren doğum haritanı gerektirir. Yıldızlar yol gösterir;\n      kararlar her zaman senindir. 💫\n    "
+   "tr": "\n      Bu deneyim <strong>eğlence ve ilham amaçlıdır</strong>; güneş burcuna dayalı sembolik bir arketip eşleştirmesidir.\n      Gerçek bir kişilik portresi, tüm gezegenlerini içeren doğum haritanı gerektirir. Yıldızlar yol gösterir;\n      kararlar her zaman senindir. 💫\n    ",
+   "hazir": "\n      This experience is <strong>meant for fun and inspiration</strong>; it’s a symbolic archetype match based on your Sun sign.\n      A true personality portrait needs your birth chart, with all of your planets. The stars show the way;\n      the decisions are always yours. 💫\n    "
+  },
+  {
+   "id": 50,
+   "tur": "attr",
+   "tr": "Kozmik İkiz Kartı",
+   "ad": "alt",
+   "hazir": "Cosmic Twin Card"
   },
   {
    "id": 51,
-   "tur": "attr",
-   "tr": "Kozmik İkiz Kartı",
-   "ad": "alt"
+   "tur": "html",
+   "tr": "Paylaş ✦",
+   "hazir": "Share ✦"
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "Paylaş ✦"
+   "tr": "İndir 📥",
+   "hazir": "Download 📥"
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "İndir 📥"
+   "tr": "Kapat",
+   "hazir": "Close"
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "Kapat"
+   "tr": "İpucu: Telefonda görseli basılı tutarak da kaydedebilir, hikâyene ekleyebilirsin. 💫",
+   "hazir": "Tip: On your phone, you can also press and hold the image to save it or add it to your story. 💫"
   },
   {
    "id": 55,
-   "tur": "html",
-   "tr": "İpucu: Telefonda görseli basılı tutarak da kaydedebilir, hikâyene ekleyebilirsin. 💫"
-  },
-  {
-   "id": 56,
    "tur": "js",
    "tr": "\"Koç\"",
    "baglam": "  {ad:\"Koç\",glif:\"♈\",el:\"ates\",mod:\"oncu\"},{ad:\"Boğa\",glif:\"♉\",el:\"toprak\",mod:\"sabit\"},"
   },
   {
-   "id": 57,
+   "id": 56,
    "tur": "js",
    "tr": "\"Boğa\"",
    "baglam": "  {ad:\"Koç\",glif:\"♈\",el:\"ates\",mod:\"oncu\"},{ad:\"Boğa\",glif:\"♉\",el:\"toprak\",mod:\"sabit\"},"
   },
   {
+   "id": 57,
+   "tur": "js",
+   "tr": "\"toprak\"",
+   "baglam": "  {ad:\"Koç\",glif:\"♈\",el:\"ates\",mod:\"oncu\"},{ad:\"Boğa\",glif:\"♉\",el:\"toprak\",mod:\"sabit\"},"
+  },
+  {
    "id": 58,
+   "tur": "js",
+   "tr": "\"sabit\"",
+   "baglam": "  {ad:\"Koç\",glif:\"♈\",el:\"ates\",mod:\"oncu\"},{ad:\"Boğa\",glif:\"♉\",el:\"toprak\",mod:\"sabit\"},"
+  },
+  {
+   "id": 59,
    "tur": "js",
    "tr": "\"İkizler\"",
    "baglam": "  {ad:\"İkizler\",glif:\"♊\",el:\"hava\",mod:\"degisken\"},{ad:\"Yengeç\",glif:\"♋\",el:\"su\",mod:\"oncu\"},"
   },
   {
-   "id": 59,
+   "id": 60,
+   "tur": "js",
+   "tr": "\"hava\"",
+   "baglam": "  {ad:\"İkizler\",glif:\"♊\",el:\"hava\",mod:\"degisken\"},{ad:\"Yengeç\",glif:\"♋\",el:\"su\",mod:\"oncu\"},"
+  },
+  {
+   "id": 61,
    "tur": "js",
    "tr": "\"Yengeç\"",
    "baglam": "  {ad:\"İkizler\",glif:\"♊\",el:\"hava\",mod:\"degisken\"},{ad:\"Yengeç\",glif:\"♋\",el:\"su\",mod:\"oncu\"},"
   },
   {
-   "id": 60,
+   "id": 62,
    "tur": "js",
    "tr": "\"Aslan\"",
    "baglam": "  {ad:\"Aslan\",glif:\"♌\",el:\"ates\",mod:\"sabit\"},{ad:\"Başak\",glif:\"♍\",el:\"toprak\",mod:\"degisken\""
   },
   {
-   "id": 61,
+   "id": 63,
+   "tur": "js",
+   "tr": "\"sabit\"",
+   "baglam": "  {ad:\"Aslan\",glif:\"♌\",el:\"ates\",mod:\"sabit\"},{ad:\"Başak\",glif:\"♍\",el:\"toprak\",mod:\"degisken\"},"
+  },
+  {
+   "id": 64,
    "tur": "js",
    "tr": "\"Başak\"",
    "baglam": "  {ad:\"Aslan\",glif:\"♌\",el:\"ates\",mod:\"sabit\"},{ad:\"Başak\",glif:\"♍\",el:\"toprak\",mod:\"degisken\"},"
   },
   {
-   "id": 62,
+   "id": 65,
+   "tur": "js",
+   "tr": "\"toprak\"",
+   "baglam": "  {ad:\"Aslan\",glif:\"♌\",el:\"ates\",mod:\"sabit\"},{ad:\"Başak\",glif:\"♍\",el:\"toprak\",mod:\"degisken\"},"
+  },
+  {
+   "id": 66,
    "tur": "js",
    "tr": "\"Terazi\"",
    "baglam": "  {ad:\"Terazi\",glif:\"♎\",el:\"hava\",mod:\"oncu\"},{ad:\"Akrep\",glif:\"♏\",el:\"su\",mod:\"sabit\"},"
   },
   {
-   "id": 63,
+   "id": 67,
+   "tur": "js",
+   "tr": "\"hava\"",
+   "baglam": "  {ad:\"Terazi\",glif:\"♎\",el:\"hava\",mod:\"oncu\"},{ad:\"Akrep\",glif:\"♏\",el:\"su\",mod:\"sabit\"},"
+  },
+  {
+   "id": 68,
    "tur": "js",
    "tr": "\"Akrep\"",
    "baglam": "  {ad:\"Terazi\",glif:\"♎\",el:\"hava\",mod:\"oncu\"},{ad:\"Akrep\",glif:\"♏\",el:\"su\",mod:\"sabit\"},"
   },
   {
-   "id": 64,
+   "id": 69,
+   "tur": "js",
+   "tr": "\"sabit\"",
+   "baglam": "  {ad:\"Terazi\",glif:\"♎\",el:\"hava\",mod:\"oncu\"},{ad:\"Akrep\",glif:\"♏\",el:\"su\",mod:\"sabit\"},"
+  },
+  {
+   "id": 70,
    "tur": "js",
    "tr": "\"Yay\"",
    "baglam": "  {ad:\"Yay\",glif:\"♐\",el:\"ates\",mod:\"degisken\"},{ad:\"Oğlak\",glif:\"♑\",el:\"toprak\",mod:\"oncu\"}"
   },
   {
-   "id": 65,
+   "id": 71,
    "tur": "js",
    "tr": "\"Oğlak\"",
    "baglam": "  {ad:\"Yay\",glif:\"♐\",el:\"ates\",mod:\"degisken\"},{ad:\"Oğlak\",glif:\"♑\",el:\"toprak\",mod:\"oncu\"},"
   },
   {
-   "id": 66,
+   "id": 72,
+   "tur": "js",
+   "tr": "\"toprak\"",
+   "baglam": "  {ad:\"Yay\",glif:\"♐\",el:\"ates\",mod:\"degisken\"},{ad:\"Oğlak\",glif:\"♑\",el:\"toprak\",mod:\"oncu\"},"
+  },
+  {
+   "id": 73,
    "tur": "js",
    "tr": "\"Kova\"",
    "baglam": "  {ad:\"Kova\",glif:\"♒\",el:\"hava\",mod:\"sabit\"},{ad:\"Balık\",glif:\"♓\",el:\"su\",mod:\"degisken\"}"
   },
   {
-   "id": 67,
+   "id": 74,
+   "tur": "js",
+   "tr": "\"hava\"",
+   "baglam": "  {ad:\"Kova\",glif:\"♒\",el:\"hava\",mod:\"sabit\"},{ad:\"Balık\",glif:\"♓\",el:\"su\",mod:\"degisken\"}"
+  },
+  {
+   "id": 75,
+   "tur": "js",
+   "tr": "\"sabit\"",
+   "baglam": "  {ad:\"Kova\",glif:\"♒\",el:\"hava\",mod:\"sabit\"},{ad:\"Balık\",glif:\"♓\",el:\"su\",mod:\"degisken\"}"
+  },
+  {
+   "id": 76,
    "tur": "js",
    "tr": "\"Balık\"",
    "baglam": "  {ad:\"Kova\",glif:\"♒\",el:\"hava\",mod:\"sabit\"},{ad:\"Balık\",glif:\"♓\",el:\"su\",mod:\"degisken\"}"
   },
   {
-   "id": 68,
+   "id": 77,
    "tur": "js",
    "tr": "\"Ateş\"",
    "baglam": "const ELAD={ates:\"Ateş\",toprak:\"Toprak\",hava:\"Hava\",su:\"Su\"};"
   },
   {
-   "id": 69,
+   "id": 78,
    "tur": "js",
    "tr": "\"Toprak\"",
    "baglam": "const ELAD={ates:\"Ateş\",toprak:\"Toprak\",hava:\"Hava\",su:\"Su\"};"
   },
   {
-   "id": 70,
+   "id": 79,
    "tur": "js",
    "tr": "\"Hava\"",
    "baglam": "const ELAD={ates:\"Ateş\",toprak:\"Toprak\",hava:\"Hava\",su:\"Su\"};"
   },
   {
-   "id": 71,
+   "id": 80,
    "tur": "js",
    "tr": "\"Öncü\"",
    "baglam": "const MODAD={oncu:\"Öncü\",sabit:\"Sabit\",degisken:\"Değişken\"};"
   },
   {
-   "id": 72,
+   "id": 81,
    "tur": "js",
    "tr": "\"Sabit\"",
    "baglam": "const MODAD={oncu:\"Öncü\",sabit:\"Sabit\",degisken:\"Değişken\"};"
   },
   {
-   "id": 73,
+   "id": 82,
    "tur": "js",
    "tr": "\"Değişken\"",
    "baglam": "const MODAD={oncu:\"Öncü\",sabit:\"Sabit\",degisken:\"Değişken\"};"
   },
   {
-   "id": 74,
+   "id": 83,
    "tur": "js",
    "tr": "\"Yılmaz Kahraman\"",
    "baglam": "  {twin:\"HERAKLES\", epithet:\"Yılmaz Kahraman\","
   },
   {
-   "id": 75,
+   "id": 84,
    "tur": "js",
    "tr": "\"Herakles önüne çıkan her imkânsızı yürek gücüyle aştı. Tıpkı senin gibi: bir yol kapandığında geri dönmez, yenisini açarsın — korku seni durdurmadan önce sen çoktan ilk adımı atmışsındır.\"",
    "baglam": "   mitos:\"Herakles önüne çıkan her imkânsızı yürek gücüyle aştı. Tıpkı senin gibi: bir yol kapandığında geri dönmez, yenisini açarsın — korku seni durdurmadan önce sen çoktan ilk adımı atmışsındır.\","
   },
   {
-   "id": 76,
+   "id": 85,
    "tur": "js",
    "tr": "\"Cesaret · Öncülük\"",
    "baglam": "   isik:\"Cesaret · Öncülük\", golge:\"Sabırsızlık\","
   },
   {
-   "id": 77,
+   "id": 86,
    "tur": "js",
    "tr": "\"Sabırsızlık\"",
    "baglam": "   isik:\"Cesaret · Öncülük\", golge:\"Sabırsızlık\","
   },
   {
-   "id": 78,
+   "id": 87,
    "tur": "js",
    "tr": "\"Herkesin çekindiği o ilk adımı atma gücü.\"",
    "baglam": "   armagan:\"Herkesin çekindiği o ilk adımı atma gücü.\"},"
   },
   {
-   "id": 79,
+   "id": 88,
    "tur": "js",
    "tr": "\"Toprağın Bereketi\"",
    "baglam": "  {twin:\"DEMETER\", epithet:\"Toprağın Bereketi\","
   },
   {
-   "id": 80,
+   "id": 89,
    "tur": "js",
    "tr": "\"Demeter toprağı bereketlendiren, emeğiyle mevsimleri döndüren tanrıçadır. Sen de sabırla, sağlam ve şefkatli ellerle büyütürsün; acele etmez, kök salarsın — dokunduğun her şey zamanla meyveye durar.\"",
    "baglam": "   mitos:\"Demeter toprağı bereketlendiren, emeğiyle mevsimleri döndüren tanrıçadır. Sen de sabırla, sağlam ve şefkatli ellerle büyütürsün; acele etmez, kök salarsın — dokunduğun her şey zamanla meyveye durar.\","
   },
   {
-   "id": 81,
+   "id": 90,
    "tur": "js",
    "tr": "\"Sadakat · Kararlılık\"",
    "baglam": "   isik:\"Sadakat · Kararlılık\", golge:\"İnatçılık\","
   },
   {
-   "id": 82,
+   "id": 91,
    "tur": "js",
    "tr": "\"İnatçılık\"",
    "baglam": "   isik:\"Sadakat · Kararlılık\", golge:\"İnatçılık\","
   },
   {
-   "id": 83,
+   "id": 92,
    "tur": "js",
    "tr": "\"Fırtınada bile yerinde duran o sağlam zemin olmak.\"",
    "baglam": "   armagan:\"Fırtınada bile yerinde duran o sağlam zemin olmak.\"},"
   },
   {
-   "id": 84,
+   "id": 93,
    "tur": "js",
    "tr": "\"Kanatlı Haberci\"",
    "baglam": "  {twin:\"HERMES\", epithet:\"Kanatlı Haberci\","
   },
   {
-   "id": 85,
+   "id": 94,
    "tur": "js",
    "tr": "\"Hermes dünyalar arasında haber taşıyan, zekâsı ve diliyle her kapıyı açan tanrıdır. Sen de fikirden fikire bir kıvılcım gibi sıçrarsın; merakın hiç dinmez, her sohbetin küçük bir yolculuktur.\"",
    "baglam": "   mitos:\"Hermes dünyalar arasında haber taşıyan, zekâsı ve diliyle her kapıyı açan tanrıdır. Sen de fikirden fikire bir kıvılcım gibi sıçrarsın; merakın hiç dinmez, her sohbetin küçük bir yolculuktur.\","
   },
   {
-   "id": 86,
+   "id": 95,
    "tur": "js",
    "tr": "\"Zekâ · Uyum\"",
    "baglam": "   isik:\"Zekâ · Uyum\", golge:\"Dağınıklık\","
   },
   {
-   "id": 87,
+   "id": 96,
    "tur": "js",
    "tr": "\"Dağınıklık\"",
    "baglam": "   isik:\"Zekâ · Uyum\", golge:\"Dağınıklık\","
   },
   {
-   "id": 88,
+   "id": 97,
    "tur": "js",
    "tr": "\"En karmaşık şeyi herkesin anlayacağı dile çevirmek.\"",
    "baglam": "   armagan:\"En karmaşık şeyi herkesin anlayacağı dile çevirmek.\"},"
   },
   {
-   "id": 89,
+   "id": 98,
    "tur": "js",
    "tr": "\"Ayın Kızı\"",
    "baglam": "  {twin:\"SELENE\", epithet:\"Ayın Kızı\","
   },
   {
-   "id": 90,
+   "id": 99,
    "tur": "js",
    "tr": "\"Selene geceye ışığını serpen ay tanrıçasıdır; gelgitleri, duyguları o yönetir. Sen de içindeki med-cezirleri hisseder, sevdiklerini bir liman gibi sararsın — hafızan güçlü, şefkatin derindir.\"",
    "baglam": "   mitos:\"Selene geceye ışığını serpen ay tanrıçasıdır; gelgitleri, duyguları o yönetir. Sen de içindeki med-cezirleri hisseder, sevdiklerini bir liman gibi sararsın — hafızan güçlü, şefkatin derindir.\","
   },
   {
-   "id": 91,
+   "id": 100,
    "tur": "js",
    "tr": "\"Şefkat · Sezgi\"",
    "baglam": "   isik:\"Şefkat · Sezgi\", golge:\"Alınganlık\","
   },
   {
-   "id": 92,
+   "id": 101,
    "tur": "js",
    "tr": "\"Alınganlık\"",
    "baglam": "   isik:\"Şefkat · Sezgi\", golge:\"Alınganlık\","
   },
   {
-   "id": 93,
+   "id": 102,
    "tur": "js",
    "tr": "\"İnsanların yanında güvende hissettiği o sıcaklık olmak.\"",
    "baglam": "   armagan:\"İnsanların yanında güvende hissettiği o sıcaklık olmak.\"},"
   },
   {
-   "id": 94,
+   "id": 103,
+   "tur": "js",
+   "tr": "\"APOLLON\"",
+   "baglam": "  {twin:\"APOLLON\", epithet:\"Güneşin Çocuğu\","
+  },
+  {
+   "id": 104,
    "tur": "js",
    "tr": "\"Güneşin Çocuğu\"",
    "baglam": "  {twin:\"APOLLON\", epithet:\"Güneşin Çocuğu\","
   },
   {
-   "id": 95,
+   "id": 105,
    "tur": "js",
    "tr": "\"Apollon güneşin, sanatın ve ışığın tanrısıdır; girdiği her yeri aydınlatır. Sen de doğuştan bir sahne ışığı taşırsın; cömert, gururlu ve içten — parladığında etrafındakileri de ısıtırsın.\"",
    "baglam": "   mitos:\"Apollon güneşin, sanatın ve ışığın tanrısıdır; girdiği her yeri aydınlatır. Sen de doğuştan bir sahne ışığı taşırsın; cömert, gururlu ve içten — parladığında etrafındakileri de ısıtırsın.\","
   },
   {
-   "id": 96,
+   "id": 106,
    "tur": "js",
    "tr": "\"Cömertlik · Liderlik\"",
    "baglam": "   isik:\"Cömertlik · Liderlik\", golge:\"Gurur\","
   },
   {
-   "id": 97,
+   "id": 107,
    "tur": "js",
    "tr": "\"Gurur\"",
    "baglam": "   isik:\"Cömertlik · Liderlik\", golge:\"Gurur\","
   },
   {
-   "id": 98,
+   "id": 108,
    "tur": "js",
    "tr": "\"Varlığınla bir odayı canlandırıp ilham vermek.\"",
    "baglam": "   armagan:\"Varlığınla bir odayı canlandırıp ilham vermek.\"},"
   },
   {
-   "id": 99,
+   "id": 109,
    "tur": "js",
    "tr": "\"Şifanın Eli\"",
    "baglam": "  {twin:\"HYGIEIA\", epithet:\"Şifanın Eli\","
   },
   {
-   "id": 100,
+   "id": 110,
    "tur": "js",
    "tr": "\"Hygieia sağlığın, arınmanın ve özenli düzenin tanrıçasıdır. Sen de kaostan düzen çıkarır, ayrıntıda başkalarının göremediği çözümü fark edersin; sessizce iyileştirir, sessizce tamamlarsın.\"",
    "baglam": "   mitos:\"Hygieia sağlığın, arınmanın ve özenli düzenin tanrıçasıdır. Sen de kaostan düzen çıkarır, ayrıntıda başkalarının göremediği çözümü fark edersin; sessizce iyileştirir, sessizce tamamlarsın.\","
   },
   {
-   "id": 101,
+   "id": 111,
    "tur": "js",
    "tr": "\"Özen · Analiz\"",
    "baglam": "   isik:\"Özen · Analiz\", golge:\"Aşırı eleştiri\","
   },
   {
-   "id": 102,
+   "id": 112,
    "tur": "js",
    "tr": "\"Aşırı eleştiri\"",
    "baglam": "   isik:\"Özen · Analiz\", golge:\"Aşırı eleştiri\","
   },
   {
-   "id": 103,
+   "id": 113,
    "tur": "js",
    "tr": "\"Dağınık olanı derleyip toparlayan o usta el olmak.\"",
    "baglam": "   armagan:\"Dağınık olanı derleyip toparlayan o usta el olmak.\"},"
   },
   {
-   "id": 104,
+   "id": 114,
    "tur": "js",
    "tr": "\"Adaletin Terazisi\"",
    "baglam": "  {twin:\"THEMIS\", epithet:\"Adaletin Terazisi\","
   },
   {
-   "id": 105,
+   "id": 115,
    "tur": "js",
    "tr": "\"Themis elinde teraziyle dengeyi ve adaleti temsil eden bilge titandır. Sen de her tarafı tartar, kırılan uyumu onarır, güzelliğe ve hakkaniyete yönelirsin; kavga değil köprü kurarsın.\"",
    "baglam": "   mitos:\"Themis elinde teraziyle dengeyi ve adaleti temsil eden bilge titandır. Sen de her tarafı tartar, kırılan uyumu onarır, güzelliğe ve hakkaniyete yönelirsin; kavga değil köprü kurarsın.\","
   },
   {
-   "id": 106,
+   "id": 116,
    "tur": "js",
    "tr": "\"Uyum · Zarafet\"",
    "baglam": "   isik:\"Uyum · Zarafet\", golge:\"Kararsızlık\","
   },
   {
-   "id": 107,
+   "id": 117,
    "tur": "js",
    "tr": "\"Kararsızlık\"",
    "baglam": "   isik:\"Uyum · Zarafet\", golge:\"Kararsızlık\","
   },
   {
-   "id": 108,
+   "id": 118,
    "tur": "js",
    "tr": "\"En gergin masaya bile huzuru getirmek.\"",
    "baglam": "   armagan:\"En gergin masaya bile huzuru getirmek.\"},"
   },
   {
-   "id": 109,
+   "id": 119,
    "tur": "js",
    "tr": "\"Yeraltının Kraliçesi\"",
    "baglam": "  {twin:\"PERSEPHONE\", epithet:\"Yeraltının Kraliçesi\","
   },
   {
-   "id": 110,
+   "id": 120,
    "tur": "js",
    "tr": "\"Persephone hem baharın kızı hem yeraltının kraliçesidir; ölümle yeniden doğuş arasında yolculuk eder. Sen de yüzeyle yetinmez, derine iner, küllerinden yeniden doğmayı bilirsin — dönüşüm senin doğandır.\"",
    "baglam": "   mitos:\"Persephone hem baharın kızı hem yeraltının kraliçesidir; ölümle yeniden doğuş arasında yolculuk eder. Sen de yüzeyle yetinmez, derine iner, küllerinden yeniden doğmayı bilirsin — dönüşüm senin doğandır.\","
   },
   {
-   "id": 111,
+   "id": 121,
    "tur": "js",
    "tr": "\"Tutku · Derinlik\"",
    "baglam": "   isik:\"Tutku · Derinlik\", golge:\"Kıskançlık\","
   },
   {
-   "id": 112,
+   "id": 122,
    "tur": "js",
    "tr": "\"Kıskançlık\"",
    "baglam": "   isik:\"Tutku · Derinlik\", golge:\"Kıskançlık\","
   },
   {
-   "id": 113,
+   "id": 123,
    "tur": "js",
    "tr": "\"En karanlık dönemi bir yeniden doğuşa çevirmek.\"",
    "baglam": "   armagan:\"En karanlık dönemi bir yeniden doğuşa çevirmek.\"},"
   },
   {
-   "id": 114,
+   "id": 124,
    "tur": "js",
    "tr": "\"Yıldızlara Bakan Okçu\"",
    "baglam": "  {twin:\"CHIRON\", epithet:\"Yıldızlara Bakan Okçu\","
   },
   {
-   "id": 115,
+   "id": 125,
    "tur": "js",
    "tr": "\"Chiron bilge bir kentaur, kahramanların öğretmeni ve gökyüzüne çevrili okuyla hakikatin avcısıdır. Sen de ufka bakar, anlamın peşinden gider, öğrendiğini paylaşırsın; özgürlük senin pusulandır.\"",
    "baglam": "   mitos:\"Chiron bilge bir kentaur, kahramanların öğretmeni ve gökyüzüne çevrili okuyla hakikatin avcısıdır. Sen de ufka bakar, anlamın peşinden gider, öğrendiğini paylaşırsın; özgürlük senin pusulandır.\","
   },
   {
-   "id": 116,
+   "id": 126,
    "tur": "js",
    "tr": "\"İyimserlik · Bilgelik\"",
    "baglam": "   isik:\"İyimserlik · Bilgelik\", golge:\"Patavatsızlık\","
   },
   {
-   "id": 117,
+   "id": 127,
    "tur": "js",
    "tr": "\"Patavatsızlık\"",
    "baglam": "   isik:\"İyimserlik · Bilgelik\", golge:\"Patavatsızlık\","
   },
   {
-   "id": 118,
+   "id": 128,
    "tur": "js",
    "tr": "\"Herkese daha büyük resmi gösterip ufuk açmak.\"",
    "baglam": "   armagan:\"Herkese daha büyük resmi gösterip ufuk açmak.\"},"
   },
   {
-   "id": 119,
+   "id": 129,
    "tur": "js",
    "tr": "\"Zamanın Efendisi\"",
    "baglam": "  {twin:\"KRONOS\", epithet:\"Zamanın Efendisi\","
   },
   {
-   "id": 120,
+   "id": 130,
    "tur": "js",
    "tr": "\"Kronos zamanı ve hasadı yöneten titandır; sabrın ve yapının efendisidir. Sen de uzun yolu göze alır, tuğla tuğla zirveye tırmanırsın; disiplinin sarsılmaz, sözün senettir.\"",
    "baglam": "   mitos:\"Kronos zamanı ve hasadı yöneten titandır; sabrın ve yapının efendisidir. Sen de uzun yolu göze alır, tuğla tuğla zirveye tırmanırsın; disiplinin sarsılmaz, sözün senettir.\","
   },
   {
-   "id": 121,
+   "id": 131,
    "tur": "js",
    "tr": "\"Disiplin · Kararlılık\"",
    "baglam": "   isik:\"Disiplin · Kararlılık\", golge:\"Katılık\","
   },
   {
-   "id": 122,
+   "id": 132,
    "tur": "js",
    "tr": "\"Katılık\"",
    "baglam": "   isik:\"Disiplin · Kararlılık\", golge:\"Katılık\","
   },
   {
-   "id": 123,
+   "id": 133,
    "tur": "js",
    "tr": "\"Hayal edileni zamanla gerçeğe dönüştürmek.\"",
    "baglam": "   armagan:\"Hayal edileni zamanla gerçeğe dönüştürmek.\"},"
   },
   {
-   "id": 124,
+   "id": 134,
    "tur": "js",
    "tr": "\"İnsanlığın Ateşi\"",
    "baglam": "  {twin:\"PROMETHEUS\", epithet:\"İnsanlığın Ateşi\","
   },
   {
-   "id": 125,
+   "id": 135,
    "tur": "js",
    "tr": "\"Prometheus tanrılardan ateşi çalıp insanlığa armağan eden, geleceğe inanan isyankâr titandır. Sen de kalıpları kırar, herkesten önce yarını görür, iyilik uğruna sıra dışı olmayı göze alırsın.\"",
    "baglam": "   mitos:\"Prometheus tanrılardan ateşi çalıp insanlığa armağan eden, geleceğe inanan isyankâr titandır. Sen de kalıpları kırar, herkesten önce yarını görür, iyilik uğruna sıra dışı olmayı göze alırsın.\","
   },
   {
-   "id": 126,
+   "id": 136,
    "tur": "js",
    "tr": "\"Özgünlük · Vizyon\"",
    "baglam": "   isik:\"Özgünlük · Vizyon\", golge:\"Mesafe\","
   },
   {
-   "id": 127,
+   "id": 137,
    "tur": "js",
    "tr": "\"Mesafe\"",
    "baglam": "   isik:\"Özgünlük · Vizyon\", golge:\"Mesafe\","
   },
   {
-   "id": 128,
+   "id": 138,
    "tur": "js",
    "tr": "\"Henüz kimsenin düşünmediğini düşleyip ileriyi görmek.\"",
    "baglam": "   armagan:\"Henüz kimsenin düşünmediğini düşleyip ileriyi görmek.\"},"
   },
   {
-   "id": 129,
+   "id": 139,
    "tur": "js",
    "tr": "\"Yıldızların Ozanı\"",
    "baglam": "  {twin:\"ORPHEUS\", epithet:\"Yıldızların Ozanı\","
   },
   {
-   "id": 130,
+   "id": 140,
    "tur": "js",
    "tr": "\"Orpheus lirinden dökülen ezgiyle taşları bile yumuşatan, aşk için ölümü aşan ilahi ozandır. Sen de görünenin ötesini duyar, hayal ve şefkatle dünyaya dokunursun; sezginin ve merhametin dili sensin.\"",
    "baglam": "   mitos:\"Orpheus lirinden dökülen ezgiyle taşları bile yumuşatan, aşk için ölümü aşan ilahi ozandır. Sen de görünenin ötesini duyar, hayal ve şefkatle dünyaya dokunursun; sezginin ve merhametin dili sensin.\","
   },
   {
-   "id": 131,
+   "id": 141,
    "tur": "js",
    "tr": "\"Hayal gücü · Şefkat\"",
    "baglam": "   isik:\"Hayal gücü · Şefkat\", golge:\"Kaçış eğilimi\","
   },
   {
-   "id": 132,
+   "id": 142,
    "tur": "js",
    "tr": "\"Kaçış eğilimi\"",
    "baglam": "   isik:\"Hayal gücü · Şefkat\", golge:\"Kaçış eğilimi\","
   },
   {
-   "id": 133,
+   "id": 143,
    "tur": "js",
    "tr": "\"Kelimelerin yetmediği yeri hissettirerek doldurmak.\"",
    "baglam": "   armagan:\"Kelimelerin yetmediği yeri hissettirerek doldurmak.\"}"
   },
   {
-   "id": 134,
+   "id": 144,
    "tur": "js",
    "tr": "\"Chrysomallos — Altın Post\"",
    "baglam": "  {ad:\"Chrysomallos — Altın Post\", metin:\"Chrysomallos, altın postuyla parıldayan kanatlı bir koçtu. İki çocuğu, "
   },
   {
-   "id": 135,
+   "id": 145,
    "tur": "js",
    "tr": "\"Chrysomallos, altın postuyla parıldayan kanatlı bir koçtu. İki çocuğu, Phriksos ile Helle'yi sırtına alıp denizler aşırı taşıdı ve onları kötü bir kaderden kurtardı. Zeus bu cesur kurtarıcıyı ödüllendirip yıldızların arasına yerleştirdi; Koç burcu böyle doğdu. Tıpkı senin gibi: tehlikeyi görünce kaçmaz, öne atılır ve yol açarsın.\"",
    "baglam": "  {ad:\"Chrysomallos — Altın Post\", metin:\"Chrysomallos, altın postuyla parıldayan kanatlı bir koçtu. İki çocuğu, Phriksos ile Helle'yi sırtına alıp denizler aşırı taşıdı ve onları kötü bir kaderden kurtardı. Zeus bu cesur kurtarıcıyı ödüllendirip yıldızların arasına yerleştirdi; Koç burcu böyle doğdu. Tıpkı senin gibi: tehlikeyi görünce kaçmaz, öne atılır ve yol açarsın.\"},"
   },
   {
-   "id": 136,
+   "id": 146,
    "tur": "js",
    "tr": "\"Beyaz Boğa — Europa'nın Yolculuğu\"",
    "baglam": "  {ad:\"Beyaz Boğa — Europa'nın Yolculuğu\", metin:\"Zeus, güzel Europa'ya duyduğu sevgiyle bembeyaz, uysal bir boğaya dönüş"
   },
   {
-   "id": 137,
+   "id": 147,
    "tur": "js",
    "tr": "\"Zeus, güzel Europa'ya duyduğu sevgiyle bembeyaz, uysal bir boğaya dönüştü. Europa güvenle sırtına çıktığında boğa denizi yarıp onu ta Girit'e taşıdı. Gökyüzüne yükselen bu boğa, sarsılmaz gücü ve sadık doğasıyla Boğa burcu oldu. Sen de yumuşak ama sağlamsın; bir kez güvendiğinde sonuna kadar taşırsın.\"",
    "baglam": "  {ad:\"Beyaz Boğa — Europa'nın Yolculuğu\", metin:\"Zeus, güzel Europa'ya duyduğu sevgiyle bembeyaz, uysal bir boğaya dönüştü. Europa güvenle sırtına çıktığında boğa denizi yarıp onu ta Girit'e taşıdı. Gökyüzüne yükselen bu boğa, sarsılmaz gücü ve sadık doğasıyla Boğa burcu oldu. Sen de yumuşak ama sağlamsın; bir kez güvendiğinde sonuna kadar taşırsın.\"},"
   },
   {
-   "id": 138,
+   "id": 148,
    "tur": "js",
    "tr": "\"Kastor ve Polluks — Ölümsüz Kardeşlik\"",
    "baglam": "  {ad:\"Kastor ve Polluks — Ölümsüz Kardeşlik\", metin:\"Kastor ile Polluks, birbirine sıkıca bağlı ikiz kardeşlerdi; biri ölüml"
   },
   {
-   "id": 139,
+   "id": 149,
    "tur": "js",
    "tr": "\"Kastor ile Polluks, birbirine sıkıca bağlı ikiz kardeşlerdi; biri ölümlü, biri ölümsüz. Kastor öldüğünde Polluks, ölümsüzlüğünü kardeşiyle paylaşmak için Zeus'a yalvardı. Zeus ikisini de gökyüzüne çıkardı ki sonsuza dek birlikte kalsınlar; İkizler burcu bu kardeş sevgisinin yıldızıdır. Sen de bağ kurar, iki dünya arasında köprü olursun.\"",
    "baglam": "  {ad:\"Kastor ve Polluks — Ölümsüz Kardeşlik\", metin:\"Kastor ile Polluks, birbirine sıkıca bağlı ikiz kardeşlerdi; biri ölümlü, biri ölümsüz. Kastor öldüğünde Polluks, ölümsüzlüğünü kardeşiyle paylaşmak için Zeus'a yalvardı. Zeus ikisini de gökyüzüne çıkardı ki sonsuza dek birlikte kalsınlar; İkizler burcu bu kardeş sevgisinin yıldızıdır. Sen de bağ kurar, iki dünya arasında köprü olursun.\"},"
   },
   {
-   "id": 140,
+   "id": 150,
    "tur": "js",
    "tr": "\"Karkinos — Vefalı Yengeç\"",
    "baglam": "  {ad:\"Karkinos — Vefalı Yengeç\", metin:\"Karkinos, Herakles Hydra ile savaşırken onu oyalamak için gönderilen de"
   },
   {
-   "id": 141,
+   "id": 151,
    "tur": "js",
    "tr": "\"Karkinos, Herakles Hydra ile savaşırken onu oyalamak için gönderilen dev bir yengeçti. Ezildiği hâlde görevinden dönmedi; bu sadakati karşılıksız kalmadı ve Hera onu gökyüzüne aldı. Yengeç burcu, verdiği söz uğruna sonuna dek direnen bu vefanın yıldızıdır. Sen de sevdiklerini bir kabuk gibi korur, kolay kolay bırakmazsın.\"",
    "baglam": "  {ad:\"Karkinos — Vefalı Yengeç\", metin:\"Karkinos, Herakles Hydra ile savaşırken onu oyalamak için gönderilen dev bir yengeçti. Ezildiği hâlde görevinden dönmedi; bu sadakati karşılıksız kalmadı ve Hera onu gökyüzüne aldı. Yengeç burcu, verdiği söz uğruna sonuna dek direnen bu vefanın yıldızıdır. Sen de sevdiklerini bir kabuk gibi korur, kolay kolay bırakmazsın.\"},"
   },
   {
-   "id": 142,
+   "id": 152,
    "tur": "js",
    "tr": "\"Nemea Aslanı — Yenilmez İhtişam\"",
    "baglam": "  {ad:\"Nemea Aslanı — Yenilmez İhtişam\", metin:\"Nemea Aslanı, hiçbir silahın delemediği postuyla korku salan yenilmez b"
   },
   {
-   "id": 143,
+   "id": 153,
    "tur": "js",
    "tr": "\"Nemea Aslanı, hiçbir silahın delemediği postuyla korku salan yenilmez bir canavardı. Herakles onu çıplak elleriyle alt etti; öyle görkemliydi ki gökyüzüne yükseltildi. Aslan burcu, bu ihtişamın ve yılmaz gururun yıldızıdır. Sen de girdiğin yeri aydınlatır, doğuştan bir sahne ışığı taşırsın.\"",
    "baglam": "  {ad:\"Nemea Aslanı — Yenilmez İhtişam\", metin:\"Nemea Aslanı, hiçbir silahın delemediği postuyla korku salan yenilmez bir canavardı. Herakles onu çıplak elleriyle alt etti; öyle görkemliydi ki gökyüzüne yükseltildi. Aslan burcu, bu ihtişamın ve yılmaz gururun yıldızıdır. Sen de girdiğin yeri aydınlatır, doğuştan bir sahne ışığı taşırsın.\"},"
   },
   {
-   "id": 144,
+   "id": 154,
    "tur": "js",
    "tr": "\"Dike — Gökyüzüne Çekilen Adalet\"",
    "baglam": "  {ad:\"Dike — Gökyüzüne Çekilen Adalet\", metin:\"Dike, Altın Çağ'da insanların arasında yaşayan adalet tanrıçasıydı; doğ"
   },
   {
-   "id": 145,
+   "id": 155,
    "tur": "js",
    "tr": "\"Dike, Altın Çağ'da insanların arasında yaşayan adalet tanrıçasıydı; doğruyu, dürüstlüğü ve düzeni korurdu. İnsanlık açgözlülüğe ve kavgaya yenik düşünce Dike buna daha fazla dayanamadı ve gökyüzüne çekildi; bugün onu Başak takımyıldızı olarak görüyoruz. Sen de adaleti, özeni ve saflığı taşır; kırılan uyumu onarmaya çalışırsın.\"",
    "baglam": "  {ad:\"Dike — Gökyüzüne Çekilen Adalet\", metin:\"Dike, Altın Çağ'da insanların arasında yaşayan adalet tanrıçasıydı; doğruyu, dürüstlüğü ve düzeni korurdu. İnsanlık açgözlülüğe ve kavgaya yenik düşünce Dike buna daha fazla dayanamadı ve gökyüzüne çekildi; bugün onu Başak takımyıldızı olarak görüyoruz. Sen de adaleti, özeni ve saflığı taşır; kırılan uyumu onarmaya çalışırsın.\"},"
   },
   {
-   "id": 146,
+   "id": 156,
    "tur": "js",
    "tr": "\"Adaletin Terazisi\"",
    "baglam": "  {ad:\"Adaletin Terazisi\", metin:\"Terazi, gökyüzünün tek cansız burcudur; komşusu Başak'ın, yani adalet t"
   },
   {
-   "id": 147,
+   "id": 157,
    "tur": "js",
    "tr": "\"Terazi, gökyüzünün tek cansız burcudur; komşusu Başak'ın, yani adalet tanrıçası Dike'nin elindeki teraziyi temsil eder. İyiyle kötüyü, hakla haksızı tartan bu terazi; dengenin ve hakkaniyetin sembolüdür. Sen de her tarafı dinler, uyumu ve adaleti ararsın; kavga değil köprü kurarsın.\"",
    "baglam": "  {ad:\"Adaletin Terazisi\", metin:\"Terazi, gökyüzünün tek cansız burcudur; komşusu Başak'ın, yani adalet tanrıçası Dike'nin elindeki teraziyi temsil eder. İyiyle kötüyü, hakla haksızı tartan bu terazi; dengenin ve hakkaniyetin sembolüdür. Sen de her tarafı dinler, uyumu ve adaleti ararsın; kavga değil köprü kurarsın.\"},"
   },
   {
-   "id": 148,
+   "id": 158,
    "tur": "js",
    "tr": "\"Orion'un Akrebi\"",
    "baglam": "  {ad:\"Orion'un Akrebi\", metin:\"Bu akrep, kibirlenen dev avcı Orion'u durdurmak için gönderildi ve tek "
   },
   {
-   "id": 149,
+   "id": 159,
    "tur": "js",
    "tr": "\"Bu akrep, kibirlenen dev avcı Orion'u durdurmak için gönderildi ve tek bir sokuşuyla onu alt etti. İkisi de gökyüzüne çıkarıldı, ama karşılıklı iki uca; biri doğarken diğeri batar, hiç karşılaşmazlar. Akrep burcu, bu derin gücün ve dönüştürücü tutkunun yıldızıdır. Sen de yüzeyle yetinmez, en derine iner ve küllerinden yeniden doğmayı bilirsin.\"",
    "baglam": "  {ad:\"Orion'un Akrebi\", metin:\"Bu akrep, kibirlenen dev avcı Orion'u durdurmak için gönderildi ve tek bir sokuşuyla onu alt etti. İkisi de gökyüzüne çıkarıldı, ama karşılıklı iki uca; biri doğarken diğeri batar, hiç karşılaşmazlar. Akrep burcu, bu derin gücün ve dönüştürücü tutkunun yıldızıdır. Sen de yüzeyle yetinmez, en derine iner ve küllerinden yeniden doğmayı bilirsin.\"},"
   },
   {
-   "id": 150,
+   "id": 160,
    "tur": "js",
    "tr": "\"Gökyüzünün Okçusu\"",
    "baglam": "  {ad:\"Gökyüzünün Okçusu\", metin:\"Yay, yayını gerip okunu tam Akrep'in kalbine doğrultmuş ölümsüz bir okç"
   },
   {
-   "id": 151,
+   "id": 161,
    "tur": "js",
    "tr": "\"Yay, yayını gerip okunu tam Akrep'in kalbine doğrultmuş ölümsüz bir okçudur; çoğu zaman bilge kentaur Chiron ile anılır. Kahramanların öğretmeni olan bu okçu, hakikatin ve ufkun peşindeydi; gökyüzüne çıkıp yolculara yön gösterdi. Sen de ufka bakar, anlamın izini sürer, öğrendiğini paylaşırsın.\"",
    "baglam": "  {ad:\"Gökyüzünün Okçusu\", metin:\"Yay, yayını gerip okunu tam Akrep'in kalbine doğrultmuş ölümsüz bir okçudur; çoğu zaman bilge kentaur Chiron ile anılır. Kahramanların öğretmeni olan bu okçu, hakikatin ve ufkun peşindeydi; gökyüzüne çıkıp yolculara yön gösterdi. Sen de ufka bakar, anlamın izini sürer, öğrendiğini paylaşırsın.\"},"
   },
   {
-   "id": 152,
+   "id": 162,
    "tur": "js",
    "tr": "\"Deniz Keçisi — Pan'ın Kurtuluşu\"",
    "baglam": "  {ad:\"Deniz Keçisi — Pan'ın Kurtuluşu\", metin:\"Canavar Typhon saldırdığında tanrı Pan telaşla Nil'e atladı; suya giren"
   },
   {
-   "id": 153,
+   "id": 163,
    "tur": "js",
    "tr": "\"Canavar Typhon saldırdığında tanrı Pan telaşla Nil'e atladı; suya giren yarısı balığa, karada kalan yarısı keçiye dönüştü. Zeus bu tuhaf ama becerikli kurtuluşu beğenip deniz-keçisini gökyüzüne aldı; Oğlak burcu böyle doğdu. Sen de zorlukta soğukkanlılığını korur, sabır ve akılla zirveye tırmanırsın.\"",
    "baglam": "  {ad:\"Deniz Keçisi — Pan'ın Kurtuluşu\", metin:\"Canavar Typhon saldırdığında tanrı Pan telaşla Nil'e atladı; suya giren yarısı balığa, karada kalan yarısı keçiye dönüştü. Zeus bu tuhaf ama becerikli kurtuluşu beğenip deniz-keçisini gökyüzüne aldı; Oğlak burcu böyle doğdu. Sen de zorlukta soğukkanlılığını korur, sabır ve akılla zirveye tırmanırsın.\"},"
   },
   {
-   "id": 154,
+   "id": 164,
    "tur": "js",
    "tr": "\"Ganymedes — Gökyüzünün Sakisi\"",
    "baglam": "  {ad:\"Ganymedes — Gökyüzünün Sakisi\", metin:\"Ganymedes ölümlülerin en güzeliydi; Zeus onu gökyüzüne çıkarıp tanrılar"
   },
   {
-   "id": 155,
+   "id": 165,
    "tur": "js",
    "tr": "\"Ganymedes ölümlülerin en güzeliydi; Zeus onu gökyüzüne çıkarıp tanrıların sofrasına ölümsüzlük sunan sakisi yaptı. Elindeki testiden gökyüzüne hayat veren suları döktü. Kova burcu, bu cömert paylaşımın ve insanlığa akan ilhamın yıldızıdır. Sen de kalıpları aşar, herkese fayda olsun diye ileriyi görürsün.\"",
    "baglam": "  {ad:\"Ganymedes — Gökyüzünün Sakisi\", metin:\"Ganymedes ölümlülerin en güzeliydi; Zeus onu gökyüzüne çıkarıp tanrıların sofrasına ölümsüzlük sunan sakisi yaptı. Elindeki testiden gökyüzüne hayat veren suları döktü. Kova burcu, bu cömert paylaşımın ve insanlığa akan ilhamın yıldızıdır. Sen de kalıpları aşar, herkese fayda olsun diye ileriyi görürsün.\"},"
   },
   {
-   "id": 156,
+   "id": 166,
    "tur": "js",
    "tr": "\"Aphrodite ve Eros — Bağlı Kalan İki Balık\"",
    "baglam": "  {ad:\"Aphrodite ve Eros — Bağlı Kalan İki Balık\", metin:\"Canavar Typhon'dan kaçmak için Aphrodite ile oğlu Eros iki balığa dönüş"
   },
   {
-   "id": 157,
+   "id": 167,
    "tur": "js",
    "tr": "\"Canavar Typhon'dan kaçmak için Aphrodite ile oğlu Eros iki balığa dönüştü; birbirlerini kaybetmemek için kuyruklarını bir iple bağladılar. Böylece hep birlikte, hep bağlı kaldılar; Balık burcu bu koşulsuz sevginin ve bağın yıldızıdır. Sen de görünenin ötesini hisseder, şefkat ve hayalle dünyaya dokunursun.\"",
    "baglam": "  {ad:\"Aphrodite ve Eros — Bağlı Kalan İki Balık\", metin:\"Canavar Typhon'dan kaçmak için Aphrodite ile oğlu Eros iki balığa dönüştü; birbirlerini kaybetmemek için kuyruklarını bir iple bağladılar. Böylece hep birlikte, hep bağlı kaldılar; Balık burcu bu koşulsuz sevginin ve bağın yıldızıdır. Sen de görünenin ötesini hisseder, şefkat ve hayalle dünyaya dokunursun.\"}"
   },
   {
-   "id": 158,
+   "id": 168,
+   "tur": "js",
+   "tr": "\"ikizler\"",
+   "baglam": "const SLUG = [\"koc\",\"boga\",\"ikizler\",\"yengec\",\"aslan\",\"basak\",\"terazi\",\"akrep\",\"yay\",\"oglak\",\"kova\",\"balik\"];"
+  },
+  {
+   "id": 169,
    "tur": "js",
    "tr": "\"Doğduğun an gökyüzü tam da bu tohumu senin avucuna bıraktı.\"",
    "baglam": "  \"Doğduğun an gökyüzü tam da bu tohumu senin avucuna bıraktı.\","
   },
   {
-   "id": 159,
+   "id": 170,
    "tur": "js",
    "tr": "\"Bu arketip senin gölgende değil, ışığında yaşıyor.\"",
    "baglam": "  \"Bu arketip senin gölgende değil, ışığında yaşıyor.\","
   },
   {
-   "id": 160,
+   "id": 171,
    "tur": "js",
    "tr": "\"Yıldızlar seni bu enerjiyle mühürlemiş; nasıl taşıyacağın sana kalmış.\"",
    "baglam": "  \"Yıldızlar seni bu enerjiyle mühürlemiş; nasıl taşıyacağın sana kalmış.\","
   },
   {
-   "id": 161,
+   "id": 172,
    "tur": "js",
    "tr": "\"Bu ikiz sana bir kader değil, bir ayna tutuyor.\"",
    "baglam": "  \"Bu ikiz sana bir kader değil, bir ayna tutuyor.\","
   },
   {
-   "id": 162,
+   "id": 173,
    "tur": "js",
    "tr": "\"İçindeki bu figürü tanıdıkça kendi hikâyeni daha net yazarsın.\"",
    "baglam": "  \"İçindeki bu figürü tanıdıkça kendi hikâyeni daha net yazarsın.\","
   },
   {
-   "id": 163,
+   "id": 174,
    "tur": "js",
    "tr": "\"Gökyüzü herkese farklı bir mit fısıldar; seninki bu.\"",
    "baglam": "  \"Gökyüzü herkese farklı bir mit fısıldar; seninki bu.\","
   },
   {
-   "id": 164,
+   "id": 175,
    "tur": "js",
    "tr": "\"Bu enerji senin ham cevherin — onu neye dönüştüreceğin senin elinde.\"",
    "baglam": "  \"Bu enerji senin ham cevherin — onu neye dönüştüreceğin senin elinde.\","
   },
   {
-   "id": 165,
+   "id": 176,
    "tur": "js",
    "tr": "\"Yıldızların dilinde sen işte bu arketiple anılırsın.\""
   },
   {
-   "id": 166,
+   "id": 177,
    "tur": "js",
    "tr": "\"Lütfen adını yaz.\"",
    "baglam": "  if(!ad){ err.textContent=\"Lütfen adını yaz.\"; return; }"
   },
   {
-   "id": 167,
+   "id": 178,
    "tur": "js",
    "tr": "\"Lütfen doğum tarihini seç.\"",
    "baglam": "  if(!t){ err.textContent=\"Lütfen doğum tarihini seç.\"; return; }"
   },
   {
-   "id": 168,
+   "id": 179,
    "tur": "js",
    "tr": "`${ad}, kozmik ikizin…`",
    "baglam": "  $(\"#intro\").textContent = `${ad}, kozmik ikizin…`;"
   },
   {
-   "id": 169,
-   "tur": "js",
-   "tr": "`${b.glif} ${b.ad}  ·  ${ELAD[b.el]}  ·  ${MODAD[b.mod]}`",
-   "baglam": "  $(\"#burcsatir\").textContent = `${b.glif} ${b.ad}  ·  ${ELAD[b.el]}  ·  ${MODAD[b.mod]}`;"
-  },
-  {
-   "id": 170,
+   "id": 180,
    "tur": "js",
    "tr": "`<b>Armağanın:</b> ${a.armagan}`",
    "baglam": "  $(\"#armagan\").innerHTML = `<b>Armağanın:</b> ${a.armagan}`;"
   },
   {
-   "id": 171,
+   "id": 181,
    "tur": "js",
    "tr": "`${ad}'ın kozmik ikizi: ${a.twin} — \"${a.epithet}\" (${b.ad}) ✦ Sen de bul:`",
    "baglam": "  $(\"#paylas\").dataset.metin = `${ad}'ın kozmik ikizi: ${a.twin} — \"${a.epithet}\" (${b.ad}) ✦ Sen de bul:`;"
   },
   {
-   "id": 172,
+   "id": 182,
    "tur": "js",
    "tr": "\"Astro İkizin — Astro Yuvam\"",
    "baglam": "  if(navigator.share){ try{ await navigator.share({title:\"Astro İkizin — Astro Yuvam\",text:metin,url}); return; }catch(e){} }"
   },
   {
-   "id": 173,
+   "id": 183,
    "tur": "js",
    "tr": "\"Kopyalandı! Paylaşabilirsin. ✦\"",
    "baglam": "  try{ await navigator.clipboard.writeText(metin+\" \"+url); toast.textContent=\"Kopyalandı! Paylaşabilirsin. ✦\"; }"
   },
   {
-   "id": 174,
-   "tur": "js",
-   "tr": "'600 30px \"Segoe UI\",system-ui,sans-serif'",
-   "baglam": "  g.fillStyle=goldS; g.font='600 30px \"Segoe UI\",system-ui,sans-serif';"
-  },
-  {
-   "id": 175,
-   "tur": "js",
-   "tr": "'27px \"Segoe UI\",system-ui,sans-serif'",
-   "baglam": "  g.fillStyle=muted; g.font='27px \"Segoe UI\",system-ui,sans-serif';"
-  },
-  {
-   "id": 176,
+   "id": 184,
    "tur": "js",
    "tr": "'K O Z M İ K   İ K İ Z İ N'",
    "baglam": "  g.fillText('K O Z M İ K   İ K İ Z İ N', cx, 228);"
   },
   {
-   "id": 177,
-   "tur": "js",
-   "tr": "'150px Georgia,serif'",
-   "baglam": "    g.fillStyle=gold; g.font='150px Georgia,serif'; g.textBaseline='middle';"
-  },
-  {
-   "id": 178,
-   "tur": "js",
-   "tr": "'italic 30px Georgia,serif'",
-   "baglam": "  g.fillStyle=muted; g.font='italic 30px Georgia,serif';"
-  },
-  {
-   "id": 179,
+   "id": 185,
    "tur": "js",
    "tr": "`${d.ad}'ın kozmik ikizi`",
    "baglam": "  g.fillText(`${d.ad}'ın kozmik ikizi`, cx, 622);"
   },
   {
-   "id": 180,
-   "tur": "js",
-   "tr": "'italic 40px Georgia,serif'",
-   "baglam": "  g.fillStyle=goldS; g.font='italic 40px Georgia,serif';"
-  },
-  {
-   "id": 181,
-   "tur": "js",
-   "tr": "'30px \"Segoe UI\",system-ui,sans-serif'",
-   "baglam": "  g.fillStyle=cream; g.font='30px \"Segoe UI\",system-ui,sans-serif';"
-  },
-  {
-   "id": 182,
-   "tur": "js",
-   "tr": "`${d.glif}  ${d.burcAd}   ·   ${d.el}   ·   ${d.mod}`",
-   "baglam": "  g.fillText(`${d.glif}  ${d.burcAd}   ·   ${d.el}   ·   ${d.mod}`, cx, 846);"
-  },
-  {
-   "id": 183,
-   "tur": "js",
-   "tr": "'30px Georgia,serif'",
-   "baglam": "  g.fillStyle='rgba(217,185,106,.6)'; g.font='30px Georgia,serif';"
-  },
-  {
-   "id": 184,
-   "tur": "js",
-   "tr": "'31px Georgia,serif'",
-   "baglam": "  g.fillStyle='#e9dff5'; g.font='31px Georgia,serif';"
-  },
-  {
-   "id": 185,
+   "id": 186,
    "tur": "js",
    "tr": "'IŞIĞIN'",
    "baglam": "  [['IŞIĞIN', d.isik, goldS, bx1],['GÖLGEN', d.golge, rose, bx2]].forEach(([et,val,col,bx])="
   },
   {
-   "id": 186,
+   "id": 187,
    "tur": "js",
    "tr": "'GÖLGEN'",
    "baglam": "  [['IŞIĞIN', d.isik, goldS, bx1],['GÖLGEN', d.golge, rose, bx2]].forEach(([et,val,col,bx])=>{"
   },
   {
-   "id": 187,
-   "tur": "js",
-   "tr": "'600 22px \"Segoe UI\",system-ui,sans-serif'",
-   "baglam": "    g.fillStyle=col; g.font='600 22px \"Segoe UI\",system-ui,sans-serif';"
-  },
-  {
    "id": 188,
-   "tur": "js",
-   "tr": "'28px \"Segoe UI\",system-ui,sans-serif'",
-   "baglam": "    g.fillStyle=cream; g.font='28px \"Segoe UI\",system-ui,sans-serif';"
-  },
-  {
-   "id": 189,
-   "tur": "js",
-   "tr": "'\"Segoe UI\",system-ui,sans-serif'",
-   "baglam": "    const vf=kFit(g,val,boxW-40,28,'','\"Segoe UI\",system-ui,sans-serif');"
-  },
-  {
-   "id": 190,
-   "tur": "js",
-   "tr": "'px \"Segoe UI\",system-ui,sans-serif'",
-   "baglam": "    g.font=vf+'px \"Segoe UI\",system-ui,sans-serif';"
-  },
-  {
-   "id": 191,
-   "tur": "js",
-   "tr": "'600 28px \"Segoe UI\",system-ui,sans-serif'",
-   "baglam": "  g.fillStyle=goldS; g.font='600 28px \"Segoe UI\",system-ui,sans-serif';"
-  },
-  {
-   "id": 192,
    "tur": "js",
    "tr": "'ARMAĞANIN'",
    "baglam": "  g.fillText('ARMAĞANIN', cx, y); y+=48;"
   },
   {
-   "id": 193,
-   "tur": "js",
-   "tr": "'italic 31px Georgia,serif'",
-   "baglam": "  g.fillStyle=cream; g.font='italic 31px Georgia,serif';"
-  },
-  {
-   "id": 194,
-   "tur": "js",
-   "tr": "'30px Georgia,serif'",
-   "baglam": "  g.fillStyle=goldS; g.font='30px Georgia,serif'; g.fillText('✦', cx, 1770);"
-  },
-  {
-   "id": 195,
-   "tur": "js",
-   "tr": "'600 34px \"Segoe UI\",system-ui,sans-serif'",
-   "baglam": "  g.fillStyle=gold; g.font='600 34px \"Segoe UI\",system-ui,sans-serif';"
-  },
-  {
-   "id": 196,
-   "tur": "js",
-   "tr": "'23px \"Segoe UI\",system-ui,sans-serif'",
-   "baglam": "  g.fillStyle=muted; g.font='23px \"Segoe UI\",system-ui,sans-serif';"
-  },
-  {
-   "id": 197,
+   "id": 189,
    "tur": "js",
    "tr": "'Astro İkizin · Mitolojik Arketipin'",
    "baglam": "  g.fillText('Astro İkizin · Mitolojik Arketipin', cx, 1862);"
   },
   {
-   "id": 198,
+   "id": 190,
    "tur": "js",
    "tr": "\"Hazırlanıyor…\"",
    "baglam": "  const btn=$(\"#kartBtn\"); const eski=btn.textContent; btn.textContent=\"Hazırlanıyor…\"; btn.disabled=true;"
   },
   {
-   "id": 199,
+   "id": 191,
    "tur": "js",
    "tr": "\"Görsel oluşturulamadı, tekrar dene.\"",
    "baglam": "        if(!b){ $(\"#toast\").textContent=\"Görsel oluşturulamadı, tekrar dene.\"; return; }"
   },
   {
-   "id": 200,
+   "id": 192,
    "tur": "js",
    "tr": "`${sonKart.ad}'ın kozmik ikizi: ${sonKart.twin} — \"${sonKart.epithet}\" ✦ astroyuvam.com`",
    "baglam": "        kartMeta={name:\"kozmik-ikiz-karti.png\", text:`${sonKart.ad}'ın kozmik ikizi: ${sonKart.twin} — \"${sonKart.epithet}\" ✦ astroyuvam.com`};"
   },
   {
-   "id": 201,
+   "id": 193,
    "tur": "js",
    "tr": "\"Görsel oluşturulamadı, tekrar dene.\"",
    "baglam": "    }catch(e){ btn.textContent=eski; btn.disabled=false; $(\"#toast\").textContent=\"Görsel oluşturulamadı, tekrar dene.\"; }"
   },
   {
-   "id": 202,
+   "id": 194,
    "tur": "js",
    "tr": "\"İndirildi! 📥\"",
    "baglam": "  $(\"#kartToast\").textContent=\"İndirildi! 📥\"; setTimeout(()=>$(\"#kartToast\").textContent=\"\",4000);"
   },
   {
-   "id": 203,
+   "id": 195,
    "tur": "js",
    "tr": "`${sonKart.ad}'ın kozmik ikizi: ${sonKart.twin} — \"${sonKart.epithet}\" ✦ astroyuvam.com`",
    "baglam": "  const metin=sonKart?`${sonKart.ad}'ın kozmik ikizi: ${sonKart.twin} — \"${sonKart.epithet}\" ✦ astroyuvam.com`:\"\";"
   },
   {
-   "id": 204,
-   "tur": "js",
-   "tr": "\"Astro Yuvam\"",
-   "baglam": "  try{ await navigator.share({files:[f], title:\"Astro Yuvam\", text:kartMeta.text}); }catch(e){}"
-  },
-  {
-   "id": 205,
+   "id": 196,
    "tur": "js",
    "tr": "\"Enter\"",
    "baglam": "[ \"#ad\",\"#tarih\" ].forEach(s=>$(s).addEventListener(\"keydown\",e=>{ if(e.key===\"Enter\") hesapla(); }));"
   },
   {
-   "id": 206,
+   "id": 197,
    "tur": "js",
    "tr": "\"cesur bir kurtarıcının atılganlığını\"",
    "baglam": "  \"cesur bir kurtarıcının atılganlığını\",\"sarsılmaz, sadık bir gücü\",\"ölümsüz bir kardeşlik bağını\","
   },
   {
-   "id": 207,
+   "id": 198,
    "tur": "js",
    "tr": "\"sarsılmaz, sadık bir gücü\"",
    "baglam": "  \"cesur bir kurtarıcının atılganlığını\",\"sarsılmaz, sadık bir gücü\",\"ölümsüz bir kardeşlik bağını\","
   },
   {
-   "id": 208,
+   "id": 199,
    "tur": "js",
    "tr": "\"ölümsüz bir kardeşlik bağını\"",
    "baglam": "  \"cesur bir kurtarıcının atılganlığını\",\"sarsılmaz, sadık bir gücü\",\"ölümsüz bir kardeşlik bağını\","
   },
   {
-   "id": 209,
+   "id": 200,
    "tur": "js",
    "tr": "\"sonuna dek vazgeçmeyen bir vefayı\"",
    "baglam": "  \"sonuna dek vazgeçmeyen bir vefayı\",\"yenilmez, görkemli bir gururu\",\"gökyüzüne çekilen bir adaleti\","
   },
   {
-   "id": 210,
+   "id": 201,
    "tur": "js",
    "tr": "\"yenilmez, görkemli bir gururu\"",
    "baglam": "  \"sonuna dek vazgeçmeyen bir vefayı\",\"yenilmez, görkemli bir gururu\",\"gökyüzüne çekilen bir adaleti\","
   },
   {
-   "id": 211,
+   "id": 202,
    "tur": "js",
    "tr": "\"gökyüzüne çekilen bir adaleti\"",
    "baglam": "  \"sonuna dek vazgeçmeyen bir vefayı\",\"yenilmez, görkemli bir gururu\",\"gökyüzüne çekilen bir adaleti\","
   },
   {
-   "id": 212,
+   "id": 203,
    "tur": "js",
    "tr": "\"her şeyi tartan bir dengeyi\"",
    "baglam": "  \"her şeyi tartan bir dengeyi\",\"derin, dönüştürücü bir gücü\",\"ufka çevrili bir arayışı\","
   },
   {
-   "id": 213,
+   "id": 204,
    "tur": "js",
    "tr": "\"derin, dönüştürücü bir gücü\"",
    "baglam": "  \"her şeyi tartan bir dengeyi\",\"derin, dönüştürücü bir gücü\",\"ufka çevrili bir arayışı\","
   },
   {
-   "id": 214,
+   "id": 205,
    "tur": "js",
    "tr": "\"ufka çevrili bir arayışı\"",
    "baglam": "  \"her şeyi tartan bir dengeyi\",\"derin, dönüştürücü bir gücü\",\"ufka çevrili bir arayışı\","
   },
   {
-   "id": 215,
+   "id": 206,
    "tur": "js",
    "tr": "\"sabırla zirveye tırmanan bir aklı\"",
    "baglam": "  \"sabırla zirveye tırmanan bir aklı\",\"cömertçe akan bir ilhamı\",\"birbirine bağlı, koşulsuz bir sevgiyi\""
   },
   {
-   "id": 216,
+   "id": 207,
    "tur": "js",
    "tr": "\"cömertçe akan bir ilhamı\"",
    "baglam": "  \"sabırla zirveye tırmanan bir aklı\",\"cömertçe akan bir ilhamı\",\"birbirine bağlı, koşulsuz bir sevgiyi\""
   },
   {
-   "id": 217,
+   "id": 208,
    "tur": "js",
    "tr": "\"birbirine bağlı, koşulsuz bir sevgiyi\"",
    "baglam": "  \"sabırla zirveye tırmanan bir aklı\",\"cömertçe akan bir ilhamı\",\"birbirine bağlı, koşulsuz bir sevgiyi\""
   },
   {
-   "id": 218,
+   "id": 209,
    "tur": "js",
    "tr": "\"İkiniz de ateş taşıyorsunuz: tutku, cesaret ve canlılık. Birlikte parlak bir alev olur, birbirinizi hep ileri iter, kolay kolay sönmezsiniz — yeter ki alevi paylaşmayı unutmayın.\"",
    "baglam": "  \"ates|ates\":\"İkiniz de ateş taşıyorsunuz: tutku, cesaret ve canlılık. Birlikte parlak bir alev olur, birbirinizi hep ileri iter, kolay kolay sönmezsiniz — yeter ki alevi paylaşmayı unutmayın.\","
   },
   {
-   "id": 219,
+   "id": 210,
+   "tur": "js",
+   "tr": "\"ates|toprak\"",
+   "baglam": "  \"ates|toprak\":\"Ateş ile toprak: biriniz kıvılcım, diğeriniz sağlam zemin. Ateşin heyecanı top"
+  },
+  {
+   "id": 211,
    "tur": "js",
    "tr": "\"Ateş ile toprak: biriniz kıvılcım, diğeriniz sağlam zemin. Ateşin heyecanı toprağın sabrıyla buluşunca hayaller gerçeğe dönüşür; biri ilham verir, diğeri kök salar.\"",
    "baglam": "  \"ates|toprak\":\"Ateş ile toprak: biriniz kıvılcım, diğeriniz sağlam zemin. Ateşin heyecanı toprağın sabrıyla buluşunca hayaller gerçeğe dönüşür; biri ilham verir, diğeri kök salar.\","
   },
   {
-   "id": 220,
+   "id": 212,
+   "tur": "js",
+   "tr": "\"ates|hava\"",
+   "baglam": "  \"ates|hava\":\"Ateş ile hava: hava ateşi büyütür, ateş havaya yön verir. Birlikte fikir ve he"
+  },
+  {
+   "id": 213,
    "tur": "js",
    "tr": "\"Ateş ile hava: hava ateşi büyütür, ateş havaya yön verir. Birlikte fikir ve heyecan dolu, canlı ve ilham veren bir bağ kurarsınız — ne sohbetiniz biter ne tutkunuz.\"",
    "baglam": "  \"ates|hava\":\"Ateş ile hava: hava ateşi büyütür, ateş havaya yön verir. Birlikte fikir ve heyecan dolu, canlı ve ilham veren bir bağ kurarsınız — ne sohbetiniz biter ne tutkunuz.\","
   },
   {
-   "id": 221,
+   "id": 214,
    "tur": "js",
    "tr": "\"Ateş ile su: biri alev, biri derin deniz. Tutku ile duygu buluşunca yoğun bir bağ doğar; bazen buhar, bazen denge — birbirinizi anlamaya çalıştıkça büyürsünüz.\"",
    "baglam": "  \"ates|su\":\"Ateş ile su: biri alev, biri derin deniz. Tutku ile duygu buluşunca yoğun bir bağ doğar; bazen buhar, bazen denge — birbirinizi anlamaya çalıştıkça büyürsünüz.\","
   },
   {
-   "id": 222,
+   "id": 215,
+   "tur": "js",
+   "tr": "\"toprak|toprak\"",
+   "baglam": "  \"toprak|toprak\":\"İkiniz de toprak: sağlamlık, sadakat ve güven. Acele etmeden, sağlam temeller "
+  },
+  {
+   "id": 216,
    "tur": "js",
    "tr": "\"İkiniz de toprak: sağlamlık, sadakat ve güven. Acele etmeden, sağlam temeller üzerine kurulan, yıllara meydan okuyan bir bağınız olur.\"",
    "baglam": "  \"toprak|toprak\":\"İkiniz de toprak: sağlamlık, sadakat ve güven. Acele etmeden, sağlam temeller üzerine kurulan, yıllara meydan okuyan bir bağınız olur.\","
   },
   {
-   "id": 223,
+   "id": 217,
+   "tur": "js",
+   "tr": "\"hava|toprak\"",
+   "baglam": "  \"hava|toprak\":\"Toprak ile hava: biri gökte fikir, biri yerde eylem. Hayaller ile pratiklik bu"
+  },
+  {
+   "id": 218,
    "tur": "js",
    "tr": "\"Toprak ile hava: biri gökte fikir, biri yerde eylem. Hayaller ile pratiklik buluşunca havanın ilhamı toprakta somut bir şeye dönüşür; birbirinizi güzelce dengelersiniz.\"",
    "baglam": "  \"hava|toprak\":\"Toprak ile hava: biri gökte fikir, biri yerde eylem. Hayaller ile pratiklik buluşunca havanın ilhamı toprakta somut bir şeye dönüşür; birbirinizi güzelce dengelersiniz.\","
   },
   {
-   "id": 224,
+   "id": 219,
+   "tur": "js",
+   "tr": "\"su|toprak\"",
+   "baglam": "  \"su|toprak\":\"Toprak ile su: su toprağı besler, toprak suya yatak olur. Şefkat ile güven bul"
+  },
+  {
+   "id": 220,
    "tur": "js",
    "tr": "\"Toprak ile su: su toprağı besler, toprak suya yatak olur. Şefkat ile güven buluşunca sıcak, besleyici ve huzurlu bir bağ doğar — birbirinizin limanı olursunuz.\"",
    "baglam": "  \"su|toprak\":\"Toprak ile su: su toprağı besler, toprak suya yatak olur. Şefkat ile güven buluşunca sıcak, besleyici ve huzurlu bir bağ doğar — birbirinizin limanı olursunuz.\","
   },
   {
-   "id": 225,
+   "id": 221,
+   "tur": "js",
+   "tr": "\"hava|hava\"",
+   "baglam": "  \"hava|hava\":\"İkiniz de hava: fikir, merak ve özgürlük. Sohbetiniz hiç bitmez, birbirinizin "
+  },
+  {
+   "id": 222,
    "tur": "js",
    "tr": "\"İkiniz de hava: fikir, merak ve özgürlük. Sohbetiniz hiç bitmez, birbirinizin zihnini beslersiniz; hafif, eğlenceli ve ilham dolu bir bağınız olur.\"",
    "baglam": "  \"hava|hava\":\"İkiniz de hava: fikir, merak ve özgürlük. Sohbetiniz hiç bitmez, birbirinizin zihnini beslersiniz; hafif, eğlenceli ve ilham dolu bir bağınız olur.\","
   },
   {
-   "id": 226,
+   "id": 223,
+   "tur": "js",
+   "tr": "\"hava|su\"",
+   "baglam": "  \"hava|su\":\"Hava ile su: biri düşünce, biri duygu. Fikirler ile hisler buluşunca hayal güc"
+  },
+  {
+   "id": 224,
    "tur": "js",
    "tr": "\"Hava ile su: biri düşünce, biri duygu. Fikirler ile hisler buluşunca hayal gücü yüksek, şiirsel bir bağ doğar; kelimeler ile kalp arasında köprü kurarsınız.\"",
    "baglam": "  \"hava|su\":\"Hava ile su: biri düşünce, biri duygu. Fikirler ile hisler buluşunca hayal gücü yüksek, şiirsel bir bağ doğar; kelimeler ile kalp arasında köprü kurarsınız.\","
   },
   {
-   "id": 227,
+   "id": 225,
    "tur": "js",
    "tr": "\"İkiniz de su: derin duygular, güçlü sezgiler. Birbirinizi kelimesiz anlar, aynı derinlikte buluşursunuz — şefkatli, sezgisel ve derin bir bağınız olur.\"",
    "baglam": "  \"su|su\":\"İkiniz de su: derin duygular, güçlü sezgiler. Birbirinizi kelimesiz anlar, aynı derinlikte buluşursunuz — şefkatli, sezgisel ve derin bir bağınız olur.\""
   },
   {
-   "id": 228,
+   "id": 226,
    "tur": "js",
    "tr": "\"İki ayrı efsane, tek bir gökyüzünde buluştu.\"",
    "baglam": "  \"İki ayrı efsane, tek bir gökyüzünde buluştu.\","
   },
   {
-   "id": 229,
+   "id": 227,
    "tur": "js",
    "tr": "\"Yıldızlar ikinizi aynı hikâyenin iki satırı yapmış.\"",
    "baglam": "  \"Yıldızlar ikinizi aynı hikâyenin iki satırı yapmış.\","
   },
   {
-   "id": 230,
+   "id": 228,
    "tur": "js",
    "tr": "\"Bu bir kader değil; birlikte yazacağınız bir efsanenin başlangıcı.\"",
    "baglam": "  \"Bu bir kader değil; birlikte yazacağınız bir efsanenin başlangıcı.\","
   },
   {
-   "id": 231,
+   "id": 229,
    "tur": "js",
    "tr": "\"Gökyüzü herkese bir mit fısıldar; ikinize aynı anda fısıldadı.\""
   },
   {
-   "id": 232,
-   "tur": "js",
-   "tr": "'600 30px \"Segoe UI\",system-ui,sans-serif'",
-   "baglam": "  g.fillStyle=goldS; g.font='600 30px \"Segoe UI\",system-ui,sans-serif'; g.fillText('✦   A S T R O   Y U V A M   ✦', cx, 150);"
-  },
-  {
-   "id": 233,
-   "tur": "js",
-   "tr": "'26px \"Segoe UI\",system-ui,sans-serif'",
-   "baglam": "  g.fillStyle=muted; g.font='26px \"Segoe UI\",system-ui,sans-serif'; g.fillText('İ K İ N İ Z İ N   E F S A N E S İ', cx, 226);"
-  },
-  {
-   "id": 234,
+   "id": 230,
    "tur": "js",
    "tr": "'İ K İ N İ Z İ N   E F S A N E S İ'",
    "baglam": "  g.fillStyle=muted; g.font='26px \"Segoe UI\",system-ui,sans-serif'; g.fillText('İ K İ N İ Z İ N   E F S A N E S İ', cx, 226);"
   },
   {
-   "id": 235,
-   "tur": "js",
-   "tr": "'118px Georgia,serif'",
-   "baglam": "      g.save(); g.fillStyle=gold; g.font='118px Georgia,serif'; g.textBaseline='middle'; g.fillText(glif,pcx,ey+4); g.restore(); g.textBaselin"
-  },
-  {
-   "id": 236,
-   "tur": "js",
-   "tr": "`${d.ad1}  &  ${d.ad2}`",
-   "baglam": "  const adlar=`${d.ad1}  &  ${d.ad2}`;"
-  },
-  {
-   "id": 237,
-   "tur": "js",
-   "tr": "'30px \"Segoe UI\",system-ui,sans-serif'",
-   "baglam": "  g.fillStyle=cream; g.font='30px \"Segoe UI\",system-ui,sans-serif'; g.fillText(`${d.b1glif} ${d.b1ad}    ·    ${d.b2glif} ${d.b2ad}`, cx, 760);"
-  },
-  {
-   "id": 238,
-   "tur": "js",
-   "tr": "`${d.b1glif} ${d.b1ad}    ·    ${d.b2glif} ${d.b2ad}`",
-   "baglam": "  g.fillStyle=cream; g.font='30px \"Segoe UI\",system-ui,sans-serif'; g.fillText(`${d.b1glif} ${d.b1ad}    ·    ${d.b2glif} ${d.b2ad}`, cx, 760);"
-  },
-  {
-   "id": 239,
-   "tur": "js",
-   "tr": "'30px Georgia,serif'",
-   "baglam": "  g.fillStyle='rgba(217,185,106,.6)'; g.font='30px Georgia,serif'; g.fillText('✦', cx, 818);"
-  },
-  {
-   "id": 240,
-   "tur": "js",
-   "tr": "'30px Georgia,serif'",
-   "baglam": "  g.fillStyle='#e9dff5'; g.font='30px Georgia,serif';"
-  },
-  {
-   "id": 241,
-   "tur": "js",
-   "tr": "'600 25px \"Segoe UI\",system-ui,sans-serif'",
-   "baglam": "  y+=30; g.fillStyle=goldS; g.font='600 25px \"Segoe UI\",system-ui,sans-serif'; g.fillText('A R A N I Z D A K İ   D İ N A M İ K', cx, y); y+=48;"
-  },
-  {
-   "id": 242,
+   "id": 231,
    "tur": "js",
    "tr": "'A R A N I Z D A K İ   D İ N A M İ K'",
    "baglam": "  y+=30; g.fillStyle=goldS; g.font='600 25px \"Segoe UI\",system-ui,sans-serif'; g.fillText('A R A N I Z D A K İ   D İ N A M İ K', cx, y); y+=48;"
   },
   {
-   "id": 243,
-   "tur": "js",
-   "tr": "'italic 29px Georgia,serif'",
-   "baglam": "  g.fillStyle=cream; g.font='italic 29px Georgia,serif';"
-  },
-  {
-   "id": 244,
-   "tur": "js",
-   "tr": "'italic 26px Georgia,serif'",
-   "baglam": "  y+=26; g.fillStyle=muted; g.font='italic 26px Georgia,serif';"
-  },
-  {
-   "id": 245,
-   "tur": "js",
-   "tr": "'30px Georgia,serif'",
-   "baglam": "  g.fillStyle=goldS; g.font='30px Georgia,serif'; g.fillText('✦', cx, 1772);"
-  },
-  {
-   "id": 246,
-   "tur": "js",
-   "tr": "'600 34px \"Segoe UI\",system-ui,sans-serif'",
-   "baglam": "  g.fillStyle=gold; g.font='600 34px \"Segoe UI\",system-ui,sans-serif'; g.fillText('astroyuvam.com', cx, 1826);"
-  },
-  {
-   "id": 247,
-   "tur": "js",
-   "tr": "'23px \"Segoe UI\",system-ui,sans-serif'",
-   "baglam": "  g.fillStyle=muted; g.font='23px \"Segoe UI\",system-ui,sans-serif'; g.fillText('Astro İkizin · İkinizin Efsanesi', cx, 1864);"
-  },
-  {
-   "id": 248,
+   "id": 232,
    "tur": "js",
    "tr": "'Astro İkizin · İkinizin Efsanesi'",
    "baglam": "  g.fillStyle=muted; g.font='23px \"Segoe UI\",system-ui,sans-serif'; g.fillText('Astro İkizin · İkinizin Efsanesi', cx, 1864);"
   },
   {
-   "id": 249,
+   "id": 233,
    "tur": "js",
    "tr": "\"Hazırlanıyor…\"",
    "baglam": "  const btn=$(\"#ciftKartBtn\"); const eski=btn.textContent; btn.textContent=\"Hazırlanıyor…\"; btn.disabled=true;"
   },
   {
-   "id": 250,
+   "id": 234,
    "tur": "js",
    "tr": "\"Görsel oluşturulamadı, tekrar dene.\"",
    "baglam": "        if(!b){ $(\"#ciftToast\").textContent=\"Görsel oluşturulamadı, tekrar dene.\"; return; }"
   },
   {
-   "id": 251,
+   "id": 235,
    "tur": "js",
    "tr": "`${sonCift.ad1} & ${sonCift.ad2}'ın kozmik efsanesi ✦ astroyuvam.com`",
    "baglam": "        kartMeta={name:\"ikinizin-efsanesi.png\", text:`${sonCift.ad1} & ${sonCift.ad2}'ın kozmik efsanesi ✦ astroyuvam.com`};"
   },
   {
-   "id": 252,
+   "id": 236,
    "tur": "js",
    "tr": "\"Görsel oluşturulamadı, tekrar dene.\"",
    "baglam": "    }catch(e){ btn.textContent=eski; btn.disabled=false; $(\"#ciftToast\").textContent=\"Görsel oluşturulamadı, tekrar dene.\"; }"
   },
   {
-   "id": 253,
+   "id": 237,
    "tur": "js",
    "tr": "`${sonCift.ad1} & ${sonCift.ad2}'ın kozmik efsanesi ✦ Sen de bul:`",
    "baglam": "  const metin=sonCift?`${sonCift.ad1} & ${sonCift.ad2}'ın kozmik efsanesi ✦ Sen de bul:`:\"\";"
   },
   {
-   "id": 254,
+   "id": 238,
    "tur": "js",
    "tr": "\"İkinizin Efsanesi — Astro Yuvam\"",
    "baglam": "  if(navigator.share){ try{ await navigator.share({title:\"İkinizin Efsanesi — Astro Yuvam\",text:metin,url}); return; }catch(e){} }"
   },
   {
-   "id": 255,
+   "id": 239,
    "tur": "js",
    "tr": "\"Kopyalandı! Paylaşabilirsin. ✦\"",
    "baglam": "  try{ await navigator.clipboard.writeText(metin+\" \"+url); toast.textContent=\"Kopyalandı! Paylaşabilirsin. ✦\"; setTimeout(()=>toast.textContent=\"\",4000); }"
   },
   {
-   "id": 256,
+   "id": 240,
    "tur": "js",
    "tr": "\"Lütfen iki isim de yaz.\"",
    "baglam": "  if(!ad1||!ad2){ err.textContent=\"Lütfen iki isim de yaz.\"; return; }"
   },
   {
-   "id": 257,
+   "id": 241,
    "tur": "js",
    "tr": "\"Lütfen iki doğum tarihini de seç.\"",
    "baglam": "  if(!t1||!t2){ err.textContent=\"Lütfen iki doğum tarihini de seç.\"; return; }"
   },
   {
-   "id": 258,
+   "id": 242,
    "tur": "js",
    "tr": "`${ad1}, ${b1.ad} burcunun yıldızını taşır — efsanesinde ${OZ[i1]}. ${ad2} ise ${b2.ad}; ${OZ[i2]}. Gökyüzü bu iki kadim hikâyeyi aynı gecede buluşturmuş: ${efAd1} ile ${efAd2} yan yana parlıyor.`",
    "baglam": "  const ciftEfsane=`${ad1}, ${b1.ad} burcunun yıldızını taşır — efsanesinde ${OZ[i1]}. ${ad2} ise ${b2.ad}; ${OZ[i2]}. Gökyüzü bu iki kadim hikâyeyi aynı gecede buluşturmuş: ${efAd1} ile ${efAd2} yan yana parlıyor.`;"
   },
   {
-   "id": 259,
+   "id": 243,
    "tur": "js",
    "tr": "`${ad1} & ${ad2}, kozmik efsaneniz…`",
    "baglam": "  $(\"#introCift\").textContent=`${ad1} & ${ad2}, kozmik efsaneniz…`;"
   },
   {
-   "id": 260,
+   "id": 244,
    "tur": "js",
-   "tr": "`${ad1} & ${ad2}`",
-   "baglam": "  $(\"#ciftAdlar\").textContent=`${ad1} & ${ad2}`;"
+   "tr": "\"aktif\"",
+   "baglam": "  $(\"#modCift\").classList.toggle(\"aktif\",cift);"
   },
   {
-   "id": 261,
+   "id": 245,
    "tur": "js",
-   "tr": "`${b1.glif} ${b1.ad}   💞   ${b2.glif} ${b2.ad}`",
-   "baglam": "  $(\"#ciftBurclar\").textContent=`${b1.glif} ${b1.ad}   💞   ${b2.glif} ${b2.ad}`;"
+   "tr": "\"aktif\"",
+   "baglam": "  $(\"#modBireysel\").classList.toggle(\"aktif\",!cift);"
   },
   {
-   "id": 262,
+   "id": 246,
    "tur": "js",
    "tr": "\"Enter\"",
    "baglam": "[ \"#ad1\",\"#tarih1\",\"#ad2\",\"#tarih2\" ].forEach(s=>$(s).addEventListener(\"keydown\",e=>{ if(e.key===\"Enter\") ciftHesapla(); }));"
   },
   {
-   "id": 263,
+   "id": 247,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 264,
+   "id": 248,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 265,
+   "id": 249,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 266,
+   "id": 250,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

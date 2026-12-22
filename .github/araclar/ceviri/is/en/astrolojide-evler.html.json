@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Astrolojide Evler Nedir? 12 Evin Anlamı (Etkileşimli Rehber) | Astro Yuvam"
+   "tr": "Astrolojide Evler Nedir? 12 Evin Anlamı (Etkileşimli Rehber) | Astro Yuvam",
+   "hazir": "Houses in Astrology: The 12 Houses Explained (Interactive) | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Astrolojide 12 ev nedir ve her ev neyi temsil eder? 1'den 12'ye evleri tıklayarak keşfedebileceğin etkileşimli çark, her evin detayı, köşe-ardıl-gerileyen evler ve ev sistemleri.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "What are the 12 houses in astrology, and what does each one mean? Explore houses 1 to 12 on an interactive wheel, plus angular houses and house systems."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Astrolojide Evler Nedir? 12 Evin Anlamı",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Houses in Astrology: What the 12 Houses Mean"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Astrolojide 12 ev nedir ve her ev neyi temsil eder? Etkileşimli çark, her evin detayı, köşe-ardıl-gerileyen evler ve ev sistemleriyle kapsamlı rehber.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "What are the 12 houses in astrology and what does each one represent? An interactive wheel, every house in detail, house types and house systems in one guide."
   },
   {
    "id": 9,
@@ -60,6 +65,12 @@
    "tr": [
     "Astrolojide Evler Nedir? 12 Evin Anlamı (Etkileşimli Rehber)",
     "Astrolojide 12 ev nedir ve her ev neyi temsil eder? Etkileşimli çark, her evin detayı, köşe-ardıl-gerileyen evler ve ev sistemleriyle kapsamlı rehber.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Houses in Astrology: The 12 Houses Explained (Interactive Guide)",
+    "What are the 12 houses in astrology and what does each one represent? An interactive wheel, every house in detail, house types and house systems in one guide.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -78,6 +89,18 @@
     "Birden fazla ev sistemi vardır; en yaygınları Placidus, Whole Sign (Tam Burç), Koch ve Eşit Ev sistemleridir. Her biri ev sınırlarını biraz farklı hesaplar.",
     "Evleri hesaplamak için doğum saati gerekir mi?",
     "Evet. Evler, yükselen gibi doğum saatine ve yerine bağlıdır; saat bilinmeden evler kesin olarak yerleştirilemez."
+   ],
+   "hazir": [
+    "What is a house in astrology?",
+    "A house is one of the twelve sections that divide a birth chart. Each house stands for a particular theme of life (such as identity, money, relationships or career), and whichever house a planet sits in is largely where its energy shows up.",
+    "What does the 8th house represent?",
+    "The 8th house represents transformation, crisis and rebirth, sexuality, themes of death and inheritance, and shared resources (joint money, inheritance, debt). It is the house of depth and psychological transformation.",
+    "What does the 10th house represent?",
+    "The 10th house represents your career, profession, public role, reputation and long-term goals. The highest point of the chart, the Midheaven (MC), sits here and shows the mark you leave on the world.",
+    "How many house systems are there?",
+    "There are several house systems. The most common are Placidus, Whole Sign, Koch and Equal House. Each one calculates the house boundaries a little differently.",
+    "Do you need a birth time to calculate the houses?",
+    "Yes. Like the rising sign, the houses depend on your time and place of birth; without the time, the houses can’t be placed accurately."
    ]
   },
   {
@@ -94,6 +117,11 @@
     "Astro Yuvam",
     "Yıldız Günlüğü",
     "Astrolojide Evler Nedir?"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Star Journal",
+    "What Are the Houses in Astrology?"
    ]
   },
   {
@@ -149,841 +177,970 @@
   {
    "id": 21,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 22,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 23,
+   "id": 22,
    "tur": "attr",
    "tr": "Sayfa yolu",
-   "ad": "aria-label"
+   "ad": "aria-label",
+   "hazir": "Breadcrumb"
+  },
+  {
+   "id": 23,
+   "tur": "html",
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#burclar\">Burçlar &amp; Doğum Haritası</a><span class=\"ay\">›</span><span aria-current=\"page\">Astrolojide Evler Nedir?</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Star Journal</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#burclar\">Signs &amp; Birth Chart</a><span class=\"ay\">›</span><span aria-current=\"page\">What Are the Houses in Astrology?</span>"
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#burclar\">Burçlar &amp; Doğum Haritası</a><span class=\"ay\">›</span><span aria-current=\"page\">Astrolojide Evler Nedir?</span>"
+   "tr": "Yıldız Günlüğü · Etkileşimli Rehber",
+   "hazir": "Star Journal · Interactive Guide"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "Yıldız Günlüğü · Etkileşimli Rehber"
+   "tr": "Astrolojide Evler Nedir? 12 Evin Anlamı",
+   "hazir": "Houses in Astrology: What the 12 Houses Mean"
   },
   {
    "id": 26,
    "tur": "html",
-   "tr": "Astrolojide Evler Nedir? 12 Evin Anlamı"
+   "tr": "Güncelleme: 24 Eylül 2026 · 12 dk okuma",
+   "hazir": "Updated: September 24, 2026 · 12 min read"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "Güncelleme: 24 Eylül 2026 · 12 dk okuma"
+   "tr": "<span>Temeller</span><span>Doğum Haritası</span><span>Evler</span><span>Etkileşimli</span>",
+   "hazir": "<span>Basics</span><span>Birth Chart</span><span>Houses</span><span>Interactive</span>"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "<span>Temeller</span><span>Doğum Haritası</span><span>Evler</span><span>Etkileşimli</span>"
+   "tr": "Gezegenler \"ne\", burçlar \"nasıl\", evler ise \"nerede\" sorusunu yanıtlar. Aşağıdaki etkileşimli çarkla 12 evi tek tek keşfedebilir, her evin hayatının hangi alanını temsil ettiğini görebilirsin.",
+   "hazir": "Planets answer “what,” signs answer “how,” and houses answer “where.” With the interactive wheel below, you can explore the 12 houses one by one and see which area of your life each house represents."
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Gezegenler \"ne\", burçlar \"nasıl\", evler ise \"nerede\" sorusunu yanıtlar. Aşağıdaki etkileşimli çarkla 12 evi tek tek keşfedebilir, her evin hayatının hangi alanını temsil ettiğini görebilirsin."
+   "tr": "Doğum haritanı okumanın üç anahtarı vardır: gezegenler, burçlar ve evler. Gezegenler hangi enerjinin devrede olduğunu (\"ne\"), burçlar bu enerjinin hangi üslupla ifade edildiğini (\"nasıl\"), evler ise bunun hayatının hangi alanında yaşandığını (\"nerede\") gösterir. Bu rehberde 12 evin her birinin ne anlattığını — aşağıdaki <strong>etkileşimli çarkla</strong> ve tek tek detaylarıyla —, evlerin köşe/ardıl/gerileyen sınıflarını, ev sistemlerini ve neden doğum saati gerektiğini ele alıyoruz.",
+   "hazir": "There are three keys to reading your birth chart: planets, signs and houses. Planets show which energy is at work (“what”), signs show the style in which that energy expresses itself (“how”), and houses show which area of your life it plays out in (“where”). In this guide we cover what each of the 12 houses describes, with the <strong>interactive wheel</strong> below and in detail one by one, along with the angular, succedent and cadent house types, house systems and why you need a birth time."
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Doğum haritanı okumanın üç anahtarı vardır: gezegenler, burçlar ve evler. Gezegenler hangi enerjinin devrede olduğunu (\"ne\"), burçlar bu enerjinin hangi üslupla ifade edildiğini (\"nasıl\"), evler ise bunun hayatının hangi alanında yaşandığını (\"nerede\") gösterir. Bu rehberde 12 evin her birinin ne anlattığını — aşağıdaki <strong>etkileşimli çarkla</strong> ve tek tek detaylarıyla —, evlerin köşe/ardıl/gerileyen sınıflarını, ev sistemlerini ve neden doğum saati gerektiğini ele alıyoruz."
+   "tr": "Astrolojide Ev Ne Demek?",
+   "hazir": "What Is a House in Astrology?"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "Astrolojide Ev Ne Demek?"
+   "tr": "Kısa cevap",
+   "hazir": "Short answer"
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Kısa cevap"
+   "tr": "Ev, doğum haritasını 12 dilime bölen yaşam alanlarından biridir. Her ev hayatın bir temasını (kimlik, para, ilişkiler, kariyer…) temsil eder. Bir gezegen hangi evdeyse, enerjisi büyük ölçüde o yaşam alanında görünür.",
+   "hazir": "A house is one of the 12 life areas that divide a birth chart. Each house stands for one theme of life (identity, money, relationships, career…). Whichever house a planet sits in is largely where its energy shows up."
   },
   {
    "id": 33,
    "tur": "html",
-   "tr": "Ev, doğum haritasını 12 dilime bölen yaşam alanlarından biridir. Her ev hayatın bir temasını (kimlik, para, ilişkiler, kariyer…) temsil eder. Bir gezegen hangi evdeyse, enerjisi büyük ölçüde o yaşam alanında görünür."
+   "tr": "Evler, soyut gökyüzünü senin somut hayatına bağlar. Doğduğun anda doğu ufkundan yükselen burç 1. evi başlatır ve harita saat yönünün tersine 12 eve bölünür. Bir gezegenin burcu onu <em>nasıl</em> ifade ettiğini söylerken, bulunduğu ev o enerjinin hayatının <em>hangi alanında</em> sahne aldığını gösterir. İşte tam da bu yüzden aynı burca sahip iki kişi bambaşka hayatlar yaşayabilir — gezegenleri farklı evlere düşer.",
+   "hazir": "Houses connect the abstract sky to your real, everyday life. The sign rising on the eastern horizon at the moment you were born begins the 1st house, and the chart is divided into 12 houses running counterclockwise. A planet’s sign tells you <em>how</em> it expresses itself, while the house it sits in shows <em>which area of your life</em> that energy plays out in. That’s exactly why two people with the same sign can live completely different lives: their planets fall into different houses."
   },
   {
    "id": 34,
    "tur": "html",
-   "tr": "Evler, soyut gökyüzünü senin somut hayatına bağlar. Doğduğun anda doğu ufkundan yükselen burç 1. evi başlatır ve harita saat yönünün tersine 12 eve bölünür. Bir gezegenin burcu onu <em>nasıl</em> ifade ettiğini söylerken, bulunduğu ev o enerjinin hayatının <em>hangi alanında</em> sahne aldığını gösterir. İşte tam da bu yüzden aynı burca sahip iki kişi bambaşka hayatlar yaşayabilir — gezegenleri farklı evlere düşer."
+   "tr": "12 Evi Keşfet",
+   "hazir": "Explore the 12 Houses"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "12 Evi Keşfet"
+   "tr": "Nasıl kullanılır",
+   "hazir": "How to use it"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "Nasıl kullanılır"
+   "tr": "Aşağıdaki çarkta bir eve (dilime) ya da numaraya tıkla; o evin kısa özeti yanda belirir. \"Detayına in\" ile o evin tam açıklamasına geçebilirsin.",
+   "hazir": "Tap a house (a slice) or a number on the wheel below, and a short summary of that house appears beside it. Use “See details” to jump to that house’s full description."
   },
   {
    "id": 37,
-   "tur": "html",
-   "tr": "Aşağıdaki çarkta bir eve (dilime) ya da numaraya tıkla; o evin kısa özeti yanda belirir. \"Detayına in\" ile o evin tam açıklamasına geçebilirsin."
+   "tur": "attr",
+   "tr": "12 evi tıklanabilir olan etkileşimli astroloji ev çarkı",
+   "ad": "aria-label",
+   "hazir": "Interactive astrology house wheel with all 12 houses clickable"
   },
   {
    "id": 38,
-   "tur": "attr",
-   "tr": "12 evi tıklanabilir olan etkileşimli astroloji ev çarkı",
-   "ad": "aria-label"
+   "tur": "html",
+   "tr": "AC",
+   "hazir": "AC"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "AC"
+   "tr": "DC",
+   "hazir": "DC"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "DC"
+   "tr": "MC",
+   "hazir": "MC"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "MC"
+   "tr": "IC",
+   "hazir": "IC"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "IC"
+   "tr": "12 EV",
+   "hazir": "12 HOUSES"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "12 EV"
+   "tr": "<span class=\"no\" id=\"ev-no\">1. Ev</span><b id=\"ev-ad\">Kimlik &amp; Görünüm</b>",
+   "hazir": "<span class=\"no\" id=\"ev-no\">1H</span><b id=\"ev-ad\">Identity &amp; Appearance</b>"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "<span class=\"no\" id=\"ev-no\">1. Ev</span><b id=\"ev-ad\">Kimlik &amp; Görünüm</b>"
+   "tr": "Kim olduğun, bedenin ve dışa yansıyan tavrın. Yükselen burç burada başlar.",
+   "hazir": "Who you are, your body and the way you come across. The rising sign begins here."
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "Kim olduğun, bedenin ve dışa yansıyan tavrın. Yükselen burç burada başlar."
+   "tr": "Detayına in →",
+   "hazir": "See details →"
   },
   {
    "id": 46,
-   "tur": "html",
-   "tr": "Detayına in →"
+   "tur": "attr",
+   "tr": "Ev seç",
+   "ad": "aria-label",
+   "hazir": "Choose a house"
   },
   {
    "id": 47,
-   "tur": "attr",
-   "tr": "Ev seç",
-   "ad": "aria-label"
+   "tur": "html",
+   "tr": "Etkileşimli ev çarkı: 1. ev solda (yükselen/AC) başlar, evler saat yönünün tersine ilerler — altta 4 (IC), sağda 7 (DC), üstte 10 (MC).",
+   "hazir": "Interactive house wheel: the 1st house begins on the left (the rising sign/AC), and the houses run counterclockwise: 4 (IC) at the bottom, 7 (DC) on the right, 10 (MC) at the top."
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Etkileşimli ev çarkı: 1. ev solda (yükselen/AC) başlar, evler saat yönünün tersine ilerler — altta 4 (IC), sağda 7 (DC), üstte 10 (MC)."
+   "tr": "12 Evin Detaylı Anlamı",
+   "hazir": "What Each of the 12 Houses Means"
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "12 Evin Detaylı Anlamı"
+   "tr": "Her evin hayatının hangi alanını temsil ettiğini, doğal yöneticisini ve öne çıkan temalarını aşağıda tek tek bulabilirsin.",
+   "hazir": "Below you’ll find, one by one, which area of your life each house represents, its natural ruler and its main themes."
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Her evin hayatının hangi alanını temsil ettiğini, doğal yöneticisini ve öne çıkan temalarını aşağıda tek tek bulabilirsin."
+   "tr": "1. Ev — Kimlik, Beden ve Yükselen",
+   "hazir": "1st House — Identity, Body and the Rising Sign"
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "1. Ev — Kimlik, Beden ve Yükselen"
+   "tr": "<b>1. ev neyi temsil eder?</b> Kim olduğunu, bedenini, dış görünüşünü, ilk izlenimini ve hayata yaklaşım tarzını temsil eder. Yükselen burç (AC) burada başlar.",
+   "hazir": "<b>What does the 1st house represent?</b> It represents who you are, your body, your appearance, the first impression you make and the way you approach life. The rising sign (AC) begins here."
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "<b>1. ev neyi temsil eder?</b> Kim olduğunu, bedenini, dış görünüşünü, ilk izlenimini ve hayata yaklaşım tarzını temsil eder. Yükselen burç (AC) burada başlar."
+   "tr": "Kişisel haritanın \"kapısı\"dır: insanların seni ilk nasıl algıladığı, enerjini dünyaya nasıl taşıdığın buradan okunur. Buradaki gezegenler kişiliğine güçlü bir renk katar.",
+   "hazir": "It’s the “front door” of your chart: how people first perceive you and how you carry your energy into the world are read here. Planets in this house add a strong color to your personality."
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "Kişisel haritanın \"kapısı\"dır: insanların seni ilk nasıl algıladığı, enerjini dünyaya nasıl taşıdığın buradan okunur. Buradaki gezegenler kişiliğine güçlü bir renk katar."
+   "tr": "<b>Doğal yönetici:</b> Koç / Mars &nbsp;·&nbsp; <b>Köşe evi</b>",
+   "hazir": "<b>Natural ruler:</b> Aries / Mars &nbsp;·&nbsp; <b>Angular house</b>"
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "<b>Doğal yönetici:</b> Koç / Mars &nbsp;·&nbsp; <b>Köşe evi</b>"
+   "tr": "2. Ev — Para, Değerler ve Öz-değer",
+   "hazir": "2nd House — Money, Values and Self-Worth"
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "2. Ev — Para, Değerler ve Öz-değer"
+   "tr": "<b>2. ev neyi temsil eder?</b> Sahip olduklarını, kazancını, maddi güvenliğini, yeteneklerini ve öz-değer duygunu temsil eder.",
+   "hazir": "<b>What does the 2nd house represent?</b> It represents what you own, your income, your financial security, your talents and your sense of self-worth."
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "<b>2. ev neyi temsil eder?</b> Sahip olduklarını, kazancını, maddi güvenliğini, yeteneklerini ve öz-değer duygunu temsil eder."
+   "tr": "Yalnızca para değil, \"neye değer veriyorum ve kendime ne kadar değer biçiyorum\" sorusunun da evidir. Kaynaklarını nasıl kazanıp koruduğunu anlatır.",
+   "hazir": "It’s not only about money; it’s also the house of “what do I value, and how much do I value myself?” It describes how you earn and protect your resources."
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "Yalnızca para değil, \"neye değer veriyorum ve kendime ne kadar değer biçiyorum\" sorusunun da evidir. Kaynaklarını nasıl kazanıp koruduğunu anlatır."
+   "tr": "<b>Doğal yönetici:</b> Boğa / Venüs &nbsp;·&nbsp; <b>Ardıl ev</b>",
+   "hazir": "<b>Natural ruler:</b> Taurus / Venus &nbsp;·&nbsp; <b>Succedent house</b>"
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "<b>Doğal yönetici:</b> Boğa / Venüs &nbsp;·&nbsp; <b>Ardıl ev</b>"
+   "tr": "3. Ev — İletişim, Zihin ve Kardeşler",
+   "hazir": "3rd House — Communication, Mind and Siblings"
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "3. Ev — İletişim, Zihin ve Kardeşler"
+   "tr": "<b>3. ev neyi temsil eder?</b> İletişim tarzını, öğrenme biçimini, düşünme hızını, kardeşlerini, yakın çevreni ve kısa yolculukları temsil eder.",
+   "hazir": "<b>What does the 3rd house represent?</b> It represents your communication style, the way you learn, how quickly you think, your siblings, your immediate surroundings and short trips."
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "<b>3. ev neyi temsil eder?</b> İletişim tarzını, öğrenme biçimini, düşünme hızını, kardeşlerini, yakın çevreni ve kısa yolculukları temsil eder."
+   "tr": "Günlük zihninin ve merakının evidir: nasıl konuşur, yazar, öğrenir ve komşuluk kurarsın. Buradaki vurgu, meraklı ve hareketli bir zihin anlamına gelebilir.",
+   "hazir": "It’s the house of your everyday mind and curiosity: how you talk, write, learn and get along with the people around you. Emphasis here can point to a curious, active mind."
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "Günlük zihninin ve merakının evidir: nasıl konuşur, yazar, öğrenir ve komşuluk kurarsın. Buradaki vurgu, meraklı ve hareketli bir zihin anlamına gelebilir."
+   "tr": "<b>Doğal yönetici:</b> İkizler / Merkür &nbsp;·&nbsp; <b>Gerileyen ev</b>",
+   "hazir": "<b>Natural ruler:</b> Gemini / Mercury &nbsp;·&nbsp; <b>Cadent house</b>"
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "<b>Doğal yönetici:</b> İkizler / Merkür &nbsp;·&nbsp; <b>Gerileyen ev</b>"
+   "tr": "4. Ev — Yuva, Aile ve Kökler (IC)",
+   "hazir": "4th House — Home, Family and Roots (IC)"
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "4. Ev — Yuva, Aile ve Kökler (IC)"
+   "tr": "<b>4. ev neyi temsil eder?</b> Evini, aileni, köklerini, geçmişini ve iç güvenlik duygunu temsil eder. Haritanın dip noktası (IC) buradadır.",
+   "hazir": "<b>What does the 4th house represent?</b> It represents your home, your family, your roots, your past and your inner sense of security. The lowest point of the chart (IC) is here."
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "<b>4. ev neyi temsil eder?</b> Evini, aileni, köklerini, geçmişini ve iç güvenlik duygunu temsil eder. Haritanın dip noktası (IC) buradadır."
+   "tr": "Duygusal temelin, \"nereden geldiğin\" ve kendini güvende hissettiğin özel alandır. Buradaki gezegenler aile ve iç dünyanla derinden ilişkilidir.",
+   "hazir": "It’s your emotional foundation, “where you come from” and the private space where you feel safe. Planets here are deeply tied to your family and your inner world."
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "Duygusal temelin, \"nereden geldiğin\" ve kendini güvende hissettiğin özel alandır. Buradaki gezegenler aile ve iç dünyanla derinden ilişkilidir."
+   "tr": "<b>Doğal yönetici:</b> Yengeç / Ay &nbsp;·&nbsp; <b>Köşe evi</b>",
+   "hazir": "<b>Natural ruler:</b> Cancer / Moon &nbsp;·&nbsp; <b>Angular house</b>"
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "<b>Doğal yönetici:</b> Yengeç / Ay &nbsp;·&nbsp; <b>Köşe evi</b>"
+   "tr": "5. Ev — Aşk, Yaratıcılık ve Çocuklar",
+   "hazir": "5th House — Love, Creativity and Children"
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "5. Ev — Aşk, Yaratıcılık ve Çocuklar"
+   "tr": "<b>5. ev neyi temsil eder?</b> Romantizmi, flörtü, yaratıcılığı, kendini ifadeyi, çocukları, hobileri ve haz aldığın her şeyi temsil eder.",
+   "hazir": "<b>What does the 5th house represent?</b> It represents romance, flirting, creativity, self-expression, children, hobbies and everything you take pleasure in."
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "<b>5. ev neyi temsil eder?</b> Romantizmi, flörtü, yaratıcılığı, kendini ifadeyi, çocukları, hobileri ve haz aldığın her şeyi temsil eder."
+   "tr": "Kalbinin ışıldadığı, oyun oynadığın ve kendini ortaya koyduğun evdir. Sanat, aşk ve neşe buradan doğar.",
+   "hazir": "It’s the house where your heart lights up, where you play and put yourself out there. Art, love and joy are born here."
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "Kalbinin ışıldadığı, oyun oynadığın ve kendini ortaya koyduğun evdir. Sanat, aşk ve neşe buradan doğar."
+   "tr": "<b>Doğal yönetici:</b> Aslan / Güneş &nbsp;·&nbsp; <b>Ardıl ev</b>",
+   "hazir": "<b>Natural ruler:</b> Leo / Sun &nbsp;·&nbsp; <b>Succedent house</b>"
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "<b>Doğal yönetici:</b> Aslan / Güneş &nbsp;·&nbsp; <b>Ardıl ev</b>"
+   "tr": "6. Ev — İş, Sağlık ve Rutin",
+   "hazir": "6th House — Work, Health and Routine"
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "6. Ev — İş, Sağlık ve Rutin"
+   "tr": "<b>6. ev neyi temsil eder?</b> Günlük işini, rutinlerini, düzenini, hizmeti ve beden sağlığını temsil eder.",
+   "hazir": "<b>What does the 6th house represent?</b> It represents your daily work, your routines, your sense of order, service and your physical health."
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "<b>6. ev neyi temsil eder?</b> Günlük işini, rutinlerini, düzenini, hizmeti ve beden sağlığını temsil eder."
+   "tr": "\"Nasıl çalışır, kendine ve başkalarına nasıl bakarsın\" sorusunun evidir. Küçük alışkanlıklar ve düzen burada şekillenir.",
+   "hazir": "It’s the house of “how do you work, and how do you take care of yourself and others?” Small habits and daily order take shape here."
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "\"Nasıl çalışır, kendine ve başkalarına nasıl bakarsın\" sorusunun evidir. Küçük alışkanlıklar ve düzen burada şekillenir."
+   "tr": "<b>Doğal yönetici:</b> Başak / Merkür &nbsp;·&nbsp; <b>Gerileyen ev</b>",
+   "hazir": "<b>Natural ruler:</b> Virgo / Mercury &nbsp;·&nbsp; <b>Cadent house</b>"
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "<b>Doğal yönetici:</b> Başak / Merkür &nbsp;·&nbsp; <b>Gerileyen ev</b>"
+   "tr": "7. Ev — İlişkiler, Evlilik ve Ortaklık (DC)",
+   "hazir": "7th House — Relationships, Marriage and Partnership (DC)"
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "7. Ev — İlişkiler, Evlilik ve Ortaklık (DC)"
+   "tr": "<b>7. ev neyi temsil eder?</b> Yakın ilişkilerini, evliliği, iş ortaklıklarını ve \"öteki\" ile kurduğun bağı temsil eder. Alçalan burç (DC) buradadır.",
+   "hazir": "<b>What does the 7th house represent?</b> It represents your close relationships, marriage, business partnerships and the bond you form with “the other.” The Descendant (DC) is here."
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "<b>7. ev neyi temsil eder?</b> Yakın ilişkilerini, evliliği, iş ortaklıklarını ve \"öteki\" ile kurduğun bağı temsil eder. Alçalan burç (DC) buradadır."
+   "tr": "Bir başkasıyla yüz yüze geldiğin yerdir: neyi tamamlayıcı bulduğun, ilişkilerde neyi aradığın buradan okunur. 1. evin (ben) karşısındaki \"biz\" evidir.",
+   "hazir": "It’s where you come face to face with someone else: what you find complementary and what you look for in relationships are read here. Opposite the 1st house (“me”), it’s the house of “us.”"
   },
   {
    "id": 77,
    "tur": "html",
-   "tr": "Bir başkasıyla yüz yüze geldiğin yerdir: neyi tamamlayıcı bulduğun, ilişkilerde neyi aradığın buradan okunur. 1. evin (ben) karşısındaki \"biz\" evidir."
+   "tr": "<b>Doğal yönetici:</b> Terazi / Venüs &nbsp;·&nbsp; <b>Köşe evi</b>",
+   "hazir": "<b>Natural ruler:</b> Libra / Venus &nbsp;·&nbsp; <b>Angular house</b>"
   },
   {
    "id": 78,
    "tur": "html",
-   "tr": "<b>Doğal yönetici:</b> Terazi / Venüs &nbsp;·&nbsp; <b>Köşe evi</b>"
+   "tr": "8. Ev — Dönüşüm, Paylaşım ve Krizler",
+   "hazir": "8th House — Transformation, Sharing and Crisis"
   },
   {
    "id": 79,
    "tur": "html",
-   "tr": "8. Ev — Dönüşüm, Paylaşım ve Krizler"
+   "tr": "<b>8. ev neyi temsil eder?</b> Derin dönüşümü, krizleri ve yeniden doğuşu, cinselliği, ölüm-miras temalarını ve paylaşılan kaynakları (ortak para, miras, borç, kredi) temsil eder.",
+   "hazir": "<b>What does the 8th house represent?</b> It represents deep transformation, crisis and rebirth, sexuality, themes of death and inheritance, and shared resources (joint money, inheritance, debt, credit)."
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "<b>8. ev neyi temsil eder?</b> Derin dönüşümü, krizleri ve yeniden doğuşu, cinselliği, ölüm-miras temalarını ve paylaşılan kaynakları (ortak para, miras, borç, kredi) temsil eder."
+   "tr": "Astrolojinin en yoğun evlerinden biridir: yüzeyin altındaki güç, tutku ve psikolojik dönüşüm burada yaşanır. Bırakıp yeniden doğmanın evidir.",
+   "hazir": "It’s one of the most intense houses in astrology: the power, passion and psychological transformation beneath the surface play out here. It’s the house of letting go and being reborn."
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "Astrolojinin en yoğun evlerinden biridir: yüzeyin altındaki güç, tutku ve psikolojik dönüşüm burada yaşanır. Bırakıp yeniden doğmanın evidir."
+   "tr": "<b>Doğal yönetici:</b> Akrep / Mars-Plüton &nbsp;·&nbsp; <b>Ardıl ev</b>",
+   "hazir": "<b>Natural ruler:</b> Scorpio / Mars-Pluto &nbsp;·&nbsp; <b>Succedent house</b>"
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "<b>Doğal yönetici:</b> Akrep / Mars-Plüton &nbsp;·&nbsp; <b>Ardıl ev</b>"
+   "tr": "9. Ev — İnanç, Felsefe ve Yolculuk",
+   "hazir": "9th House — Beliefs, Philosophy and Travel"
   },
   {
    "id": 83,
    "tur": "html",
-   "tr": "9. Ev — İnanç, Felsefe ve Yolculuk"
+   "tr": "<b>9. ev neyi temsil eder?</b> İnançlarını, felsefeni, dünya görüşünü, yüksek öğrenimi, uzak yolculukları ve anlam arayışını temsil eder.",
+   "hazir": "<b>What does the 9th house represent?</b> It represents your beliefs, your philosophy, your worldview, higher education, long-distance travel and your search for meaning."
   },
   {
    "id": 84,
    "tur": "html",
-   "tr": "<b>9. ev neyi temsil eder?</b> İnançlarını, felsefeni, dünya görüşünü, yüksek öğrenimi, uzak yolculukları ve anlam arayışını temsil eder."
+   "tr": "Ufkunu genişlettiğin evdir: hayatın büyük sorularını sorduğun, öğrendiğin, seyahat ettiğin ve inandığın şeyleri aradığın alan.",
+   "hazir": "It’s the house where you broaden your horizons: the area where you ask life’s big questions, learn, travel and search for what you believe in."
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "Ufkunu genişlettiğin evdir: hayatın büyük sorularını sorduğun, öğrendiğin, seyahat ettiğin ve inandığın şeyleri aradığın alan."
+   "tr": "<b>Doğal yönetici:</b> Yay / Jüpiter &nbsp;·&nbsp; <b>Gerileyen ev</b>",
+   "hazir": "<b>Natural ruler:</b> Sagittarius / Jupiter &nbsp;·&nbsp; <b>Cadent house</b>"
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "<b>Doğal yönetici:</b> Yay / Jüpiter &nbsp;·&nbsp; <b>Gerileyen ev</b>"
+   "tr": "10. Ev — Kariyer, İtibar ve Hedefler (MC)",
+   "hazir": "10th House — Career, Reputation and Goals (MC)"
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "10. Ev — Kariyer, İtibar ve Hedefler (MC)"
+   "tr": "<b>10. ev neyi temsil eder?</b> Kariyerini, mesleğini, toplumsal rolünü, itibarını ve uzun vadeli hedeflerini temsil eder. Haritanın tepe noktası (MC) buradadır.",
+   "hazir": "<b>What does the 10th house represent?</b> It represents your career, your profession, your public role, your reputation and your long-term goals. The highest point of the chart (MC) is here."
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "<b>10. ev neyi temsil eder?</b> Kariyerini, mesleğini, toplumsal rolünü, itibarını ve uzun vadeli hedeflerini temsil eder. Haritanın tepe noktası (MC) buradadır."
+   "tr": "Dünyaya bıraktığın izin evidir: nasıl tanınmak istediğin, hangi zirveye tırmandığın ve kamusal kimliğin buradan okunur.",
+   "hazir": "It’s the house of the mark you leave on the world: how you want to be known, which summit you’re climbing and your public identity are read here."
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "Dünyaya bıraktığın izin evidir: nasıl tanınmak istediğin, hangi zirveye tırmandığın ve kamusal kimliğin buradan okunur."
+   "tr": "<b>Doğal yönetici:</b> Oğlak / Satürn &nbsp;·&nbsp; <b>Köşe evi</b>",
+   "hazir": "<b>Natural ruler:</b> Capricorn / Saturn &nbsp;·&nbsp; <b>Angular house</b>"
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "<b>Doğal yönetici:</b> Oğlak / Satürn &nbsp;·&nbsp; <b>Köşe evi</b>"
+   "tr": "11. Ev — Dostluk, Topluluk ve İdealler",
+   "hazir": "11th House — Friendship, Community and Ideals"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "11. Ev — Dostluk, Topluluk ve İdealler"
+   "tr": "<b>11. ev neyi temsil eder?</b> Arkadaşlarını, ait olduğun toplulukları, grupları, gelecek ideallerini ve umutlarını temsil eder.",
+   "hazir": "<b>What does the 11th house represent?</b> It represents your friends, the communities and groups you belong to, your ideals for the future and your hopes."
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "<b>11. ev neyi temsil eder?</b> Arkadaşlarını, ait olduğun toplulukları, grupları, gelecek ideallerini ve umutlarını temsil eder."
+   "tr": "\"Kabilenin\" evidir: benzer değerleri paylaştığın insanlar, ortak hedefler ve yarına dair hayaller burada toplanır.",
+   "hazir": "It’s the house of your “tribe”: the people who share your values, common goals and dreams for tomorrow gather here."
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "\"Kabilenin\" evidir: benzer değerleri paylaştığın insanlar, ortak hedefler ve yarına dair hayaller burada toplanır."
+   "tr": "<b>Doğal yönetici:</b> Kova / Satürn-Uranüs &nbsp;·&nbsp; <b>Ardıl ev</b>",
+   "hazir": "<b>Natural ruler:</b> Aquarius / Saturn-Uranus &nbsp;·&nbsp; <b>Succedent house</b>"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "<b>Doğal yönetici:</b> Kova / Satürn-Uranüs &nbsp;·&nbsp; <b>Ardıl ev</b>"
+   "tr": "12. Ev — Bilinçdışı, İnziva ve Ruhsallık",
+   "hazir": "12th House — The Unconscious, Retreat and Spirituality"
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "12. Ev — Bilinçdışı, İnziva ve Ruhsallık"
+   "tr": "<b>12. ev neyi temsil eder?</b> Bilinçdışını, rüyaları, gizli olanı, geri çekilmeyi, ruhsal çözülmeyi ve arkanda bıraktıklarını temsil eder.",
+   "hazir": "<b>What does the 12th house represent?</b> It represents the unconscious, dreams, what is hidden, withdrawal, spiritual surrender and what you leave behind."
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "<b>12. ev neyi temsil eder?</b> Bilinçdışını, rüyaları, gizli olanı, geri çekilmeyi, ruhsal çözülmeyi ve arkanda bıraktıklarını temsil eder."
+   "tr": "Haritanın en içteki, en görünmez alanıdır: sezgi, teslimiyet, yalnızlık ve ruhsal derinlik burada yaşanır. Perde arkasının evidir.",
+   "hazir": "It’s the innermost, least visible area of the chart: intuition, surrender, solitude and spiritual depth live here. It’s the house of what happens behind the curtain."
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "Haritanın en içteki, en görünmez alanıdır: sezgi, teslimiyet, yalnızlık ve ruhsal derinlik burada yaşanır. Perde arkasının evidir."
+   "tr": "<b>Doğal yönetici:</b> Balık / Jüpiter-Neptün &nbsp;·&nbsp; <b>Gerileyen ev</b>",
+   "hazir": "<b>Natural ruler:</b> Pisces / Jupiter-Neptune &nbsp;·&nbsp; <b>Cadent house</b>"
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "<b>Doğal yönetici:</b> Balık / Jüpiter-Neptün &nbsp;·&nbsp; <b>Gerileyen ev</b>"
+   "tr": "Ev Sınıfları: Köşe, Ardıl, Gerileyen",
+   "hazir": "House Types: Angular, Succedent, Cadent"
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "Ev Sınıfları: Köşe, Ardıl, Gerileyen"
+   "tr": "Kısa cevap",
+   "hazir": "Short answer"
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "Kısa cevap"
+   "tr": "12 ev üç sınıfa ayrılır. Köşe evler (1, 4, 7, 10) en güçlü ve harekete geçiren; ardıl evler (2, 5, 8, 11) sabitleyen ve kaynak toplayan; gerileyen evler (3, 6, 9, 12) uyum sağlayan ve öğrenen evlerdir.",
+   "hazir": "The 12 houses fall into three types. Angular houses (1, 4, 7, 10) are the strongest and most action-oriented; succedent houses (2, 5, 8, 11) stabilize and gather resources; cadent houses (3, 6, 9, 12) adapt and learn."
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "12 ev üç sınıfa ayrılır. Köşe evler (1, 4, 7, 10) en güçlü ve harekete geçiren; ardıl evler (2, 5, 8, 11) sabitleyen ve kaynak toplayan; gerileyen evler (3, 6, 9, 12) uyum sağlayan ve öğrenen evlerdir."
+   "tr": "Köşe Evler",
+   "hazir": "Angular Houses"
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "Köşe Evler"
+   "tr": "Haritanın dört köşesi (AC, IC, DC, MC). En güçlü, başlatıcı ve görünür evler; buradaki gezegenler hayatında belirgin rol oynar.",
+   "hazir": "The four angles of the chart (AC, IC, DC, MC). These are the strongest, most initiating and most visible houses; planets here play a prominent role in your life."
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Haritanın dört köşesi (AC, IC, DC, MC). En güçlü, başlatıcı ve görünür evler; buradaki gezegenler hayatında belirgin rol oynar."
+   "tr": "Ardıl Evler",
+   "hazir": "Succedent Houses"
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "Ardıl Evler"
+   "tr": "Köşe evleri izler; başlayanı sabitler, kaynak ve istikrar toplar. İstek, değer ve sürdürme temaları öne çıkar.",
+   "hazir": "They follow the angular houses: they stabilize what has begun and gather resources and stability. Themes of desire, value and keeping things going come to the fore."
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "Köşe evleri izler; başlayanı sabitler, kaynak ve istikrar toplar. İstek, değer ve sürdürme temaları öne çıkar."
+   "tr": "Gerileyen Evler",
+   "hazir": "Cadent Houses"
   },
   {
    "id": 106,
    "tur": "html",
-   "tr": "Gerileyen Evler"
+   "tr": "Uyum sağlayan, öğrenen ve dağıtan evler. Zihin, hizmet, anlam ve içe dönüş burada işlenir; daha akışkandırlar.",
+   "hazir": "Houses that adapt, learn and distribute. The mind, service, meaning and turning inward are worked through here; they are more fluid."
   },
   {
    "id": 107,
    "tur": "html",
-   "tr": "Uyum sağlayan, öğrenen ve dağıtan evler. Zihin, hizmet, anlam ve içe dönüş burada işlenir; daha akışkandırlar."
+   "tr": "Ev Sistemleri Nedir?",
+   "hazir": "What Are House Systems?"
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "Ev Sistemleri Nedir?"
+   "tr": "Kısa cevap",
+   "hazir": "Short answer"
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Kısa cevap"
+   "tr": "Ev sistemi, çarkın 12 eve nasıl bölüneceğini belirleyen yöntemdir. En yaygınları Placidus, Whole Sign (Tam Burç), Koch ve Eşit Ev'dir. Sistem değiştikçe bazı gezegenlerin ev yerleşimi kayabilir; ama yükselen ve burçlar değişmez.",
+   "hazir": "A house system is the method that decides how the wheel is divided into 12 houses. The most common are Placidus, Whole Sign, Koch and Equal House. When you switch systems, some planets may shift houses, but your rising sign and the signs themselves stay the same."
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "Ev sistemi, çarkın 12 eve nasıl bölüneceğini belirleyen yöntemdir. En yaygınları Placidus, Whole Sign (Tam Burç), Koch ve Eşit Ev'dir. Sistem değiştikçe bazı gezegenlerin ev yerleşimi kayabilir; ama yükselen ve burçlar değişmez."
+   "tr": "Sistem",
+   "hazir": "System"
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "Sistem"
+   "tr": "Özellik",
+   "hazir": "Feature"
   },
   {
    "id": 112,
    "tur": "html",
-   "tr": "Özellik"
+   "tr": "Placidus",
+   "hazir": "Placidus"
   },
   {
    "id": 113,
    "tur": "html",
-   "tr": "Placidus"
+   "tr": "En yaygın modern sistem; zaman temellidir, ev genişlikleri değişir.",
+   "hazir": "The most widely used modern system; it’s time-based, and house sizes vary."
   },
   {
    "id": 114,
    "tur": "html",
-   "tr": "En yaygın modern sistem; zaman temellidir, ev genişlikleri değişir."
+   "tr": "Whole Sign",
+   "hazir": "Whole Sign"
   },
   {
    "id": 115,
    "tur": "html",
-   "tr": "Whole Sign"
+   "tr": "En eski sistemlerden; her burç bir tam evdir, sade ve nettir.",
+   "hazir": "One of the oldest systems; each sign is one whole house, simple and clear."
   },
   {
    "id": 116,
    "tur": "html",
-   "tr": "En eski sistemlerden; her burç bir tam evdir, sade ve nettir."
+   "tr": "Koch",
+   "hazir": "Koch"
   },
   {
    "id": 117,
    "tur": "html",
-   "tr": "Koch"
+   "tr": "Placidus'a benzer, farklı bir zaman hesabı kullanır.",
+   "hazir": "Similar to Placidus, but uses a different time calculation."
   },
   {
    "id": 118,
    "tur": "html",
-   "tr": "Placidus'a benzer, farklı bir zaman hesabı kullanır."
+   "tr": "Eşit Ev",
+   "hazir": "Equal House"
   },
   {
    "id": 119,
    "tur": "html",
-   "tr": "Eşit Ev"
+   "tr": "Yükselenden başlayarak her ev tam 30°'dir.",
+   "hazir": "Starting from the Ascendant, every house is exactly 30°."
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "Yükselenden başlayarak her ev tam 30°'dir."
+   "tr": "Hiçbiri \"tek doğru\" değildir; astrologlar tercih ettikleri sistemle çalışır. Astro Yuvam raporlarında yaygın standart olan Placidus kullanılır. Çarkın bütününü nasıl okuyacağını <a href=\"/dogum-haritasi-carki.html\">Doğum haritası çarkı</a> yazısında etkileşimli olarak gösteriyoruz.",
+   "hazir": "None of them is “the one right system”; astrologers work with the system they prefer. Astro Yuvam reports use Placidus, the common standard. We show how to read the whole wheel, interactively, in our <a href=\"/dogum-haritasi-carki.html\">Birth chart wheel</a> guide."
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "Hiçbiri \"tek doğru\" değildir; astrologlar tercih ettikleri sistemle çalışır. Astro Yuvam raporlarında yaygın standart olan Placidus kullanılır. Çarkın bütününü nasıl okuyacağını <a href=\"/dogum-haritasi-carki.html\">Doğum haritası çarkı</a> yazısında etkileşimli olarak gösteriyoruz."
+   "tr": "Evler Neden Doğum Saati İster?",
+   "hazir": "Why Do Houses Need a Birth Time?"
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "Evler Neden Doğum Saati İster?"
+   "tr": "Kısa cevap",
+   "hazir": "Short answer"
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "Kısa cevap"
+   "tr": "Evler, tıpkı yükselen gibi doğum saatine ve yerine bağlıdır. Gökyüzü gün boyunca döndüğü için ev sınırları sürekli değişir; saat bilinmeden evler kesin yerleştirilemez.",
+   "hazir": "Like the rising sign, the houses depend on your time and place of birth. Because the sky turns throughout the day, the house boundaries keep changing; without the time, the houses can’t be placed accurately."
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "Evler, tıpkı yükselen gibi doğum saatine ve yerine bağlıdır. Gökyüzü gün boyunca döndüğü için ev sınırları sürekli değişir; saat bilinmeden evler kesin yerleştirilemez."
+   "tr": "Yükselen burç yaklaşık iki saatte bir değişir ve evlerin tamamı ona göre dizilir. Bu yüzden doğum saatini bilmek, evleri (ve dolayısıyla gezegenlerin hangi yaşam alanına düştüğünü) isabetli görmenin anahtarıdır. Saatini bilmiyorsan gezegenlerin burçları yine okunabilir; ama ev yerleşimleri \"sınırlı\" kalır. Yükselenin evlerle ilişkisini <a href=\"/yukselen-burc-nedir.html\">yükselen burç nedir?</a> yazısında ele alıyoruz.",
+   "hazir": "The rising sign changes roughly every two hours, and all the houses line up from it. That’s why knowing your birth time is the key to seeing the houses (and so which life area each planet falls into) accurately. If you don’t know your time, your planets’ signs can still be read, but house placements stay “limited.” We cover how the rising sign relates to the houses in <a href=\"/yukselen-burc-nedir.html\">What is a rising sign?</a>"
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "Yükselen burç yaklaşık iki saatte bir değişir ve evlerin tamamı ona göre dizilir. Bu yüzden doğum saatini bilmek, evleri (ve dolayısıyla gezegenlerin hangi yaşam alanına düştüğünü) isabetli görmenin anahtarıdır. Saatini bilmiyorsan gezegenlerin burçları yine okunabilir; ama ev yerleşimleri \"sınırlı\" kalır. Yükselenin evlerle ilişkisini <a href=\"/yukselen-burc-nedir.html\">yükselen burç nedir?</a> yazısında ele alıyoruz."
+   "tr": "Evlerin bir de görünmeyen bir ayrımı var: 1. ve 7. evin başlangıcı doğduğun andaki ufuk çizgisidir. 1.–6. evler ufkun altında, 7.–12. evler ufkun üstünde kalır. Güneş üst yarıdaki evlerdeyse gündüz haritan, alt yarıdakilerdeyse gece haritan vardır; antik astrolojide buna <a href=\"/sekt-gunduz-gece-haritasi.html\">sekt (sect)</a> denir ve hangi gezegenin seni en çok zorlayacağını değiştirir.",
+   "hazir": "The houses also carry an invisible division: the start of the 1st and 7th houses is the horizon line at the moment you were born. Houses 1–6 lie below the horizon, and houses 7–12 lie above it. If the Sun is in one of the upper houses, you have a day chart; if it’s in one of the lower houses, you have a night chart. In ancient astrology this is called <a href=\"/sekt-gunduz-gece-haritasi.html\">sect</a>, and it changes which planet will challenge you the most."
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "Evlerin bir de görünmeyen bir ayrımı var: 1. ve 7. evin başlangıcı doğduğun andaki ufuk çizgisidir. 1.–6. evler ufkun altında, 7.–12. evler ufkun üstünde kalır. Güneş üst yarıdaki evlerdeyse gündüz haritan, alt yarıdakilerdeyse gece haritan vardır; antik astrolojide buna <a href=\"/sekt-gunduz-gece-haritasi.html\">sekt (sect)</a> denir ve hangi gezegenin seni en çok zorlayacağını değiştirir."
+   "tr": "Evler, gökyüzünün enerjilerini hayatının somut alanlarına yerleştiren haritadır. Bir gezegenin hangi evde olduğunu bilmek, onu gerçek hayatına bağlamanın en doğrudan yoludur. Kendi evlerinin haritasını görmek istersen, doğum saatini de içeren kişisel bir harita tüm tabloyu ortaya koyar.",
+   "hazir": "The houses are the map that places the sky’s energies into the concrete areas of your life. Knowing which house a planet is in is the most direct way to connect it to your real life. If you want to see the map of your own houses, a personal chart that includes your birth time lays out the whole picture."
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "Evler, gökyüzünün enerjilerini hayatının somut alanlarına yerleştiren haritadır. Bir gezegenin hangi evde olduğunu bilmek, onu gerçek hayatına bağlamanın en doğrudan yoludur. Kendi evlerinin haritasını görmek istersen, doğum saatini de içeren kişisel bir harita tüm tabloyu ortaya koyar."
+   "tr": "Kendi evlerini haritanda gör",
+   "hazir": "See your own houses in your chart"
   },
   {
    "id": 128,
    "tur": "html",
-   "tr": "Kendi evlerini haritanda gör"
+   "tr": "Ücretsiz doğum haritanı çıkar →",
+   "hazir": "Get your free birth chart →"
   },
   {
    "id": 129,
    "tur": "html",
-   "tr": "Ücretsiz doğum haritanı çıkar →"
+   "tr": "Sıkça Sorulan Sorular",
+   "hazir": "Frequently Asked Questions"
   },
   {
    "id": 130,
    "tur": "html",
-   "tr": "Sıkça Sorulan Sorular"
+   "tr": "Astrolojide ev ne demek?",
+   "hazir": "What is a house in astrology?"
   },
   {
    "id": 131,
    "tur": "html",
-   "tr": "Astrolojide ev ne demek?"
+   "tr": "Ev, doğum haritasını on iki dilime bölen yaşam alanlarından biridir. Her ev hayatın belirli bir temasını (kimlik, para, ilişkiler, kariyer gibi) temsil eder ve bir gezegen hangi evdeyse enerjisi büyük ölçüde o alanda görünür.",
+   "hazir": "A house is one of the twelve life areas that divide a birth chart. Each house stands for a particular theme of life (such as identity, money, relationships or career), and whichever house a planet sits in is largely where its energy shows up."
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "Ev, doğum haritasını on iki dilime bölen yaşam alanlarından biridir. Her ev hayatın belirli bir temasını (kimlik, para, ilişkiler, kariyer gibi) temsil eder ve bir gezegen hangi evdeyse enerjisi büyük ölçüde o alanda görünür."
+   "tr": "8. ev neyi temsil eder?",
+   "hazir": "What does the 8th house represent?"
   },
   {
    "id": 133,
    "tur": "html",
-   "tr": "8. ev neyi temsil eder?"
+   "tr": "8. ev; derin dönüşümü, krizleri ve yeniden doğuşu, cinselliği, ölüm-miras temalarını ve paylaşılan kaynakları (ortak para, miras, borç) temsil eder. Astrolojinin en yoğun, psikolojik olarak en derin evlerinden biridir.",
+   "hazir": "The 8th house represents deep transformation, crisis and rebirth, sexuality, themes of death and inheritance, and shared resources (joint money, inheritance, debt). It’s one of the most intense and psychologically deepest houses in astrology."
   },
   {
    "id": 134,
    "tur": "html",
-   "tr": "8. ev; derin dönüşümü, krizleri ve yeniden doğuşu, cinselliği, ölüm-miras temalarını ve paylaşılan kaynakları (ortak para, miras, borç) temsil eder. Astrolojinin en yoğun, psikolojik olarak en derin evlerinden biridir."
+   "tr": "10. ev neyi temsil eder?",
+   "hazir": "What does the 10th house represent?"
   },
   {
    "id": 135,
    "tur": "html",
-   "tr": "10. ev neyi temsil eder?"
+   "tr": "10. ev; kariyerini, mesleğini, toplumsal rolünü, itibarını ve hedeflerini temsil eder. Haritanın tepe noktası (MC) burada yer alır ve dünyaya bıraktığın izi gösterir.",
+   "hazir": "The 10th house represents your career, profession, public role, reputation and goals. The highest point of the chart, the Midheaven (MC), sits here and shows the mark you leave on the world."
   },
   {
    "id": 136,
    "tur": "html",
-   "tr": "10. ev; kariyerini, mesleğini, toplumsal rolünü, itibarını ve hedeflerini temsil eder. Haritanın tepe noktası (MC) burada yer alır ve dünyaya bıraktığın izi gösterir."
+   "tr": "Boş bir ev kötü müdür?",
+   "hazir": "Is an empty house bad?"
   },
   {
    "id": 137,
    "tur": "html",
-   "tr": "Boş bir ev kötü müdür?"
+   "tr": "Hayır. Her evde gezegen olması gerekmez; boş ev, o yaşam alanının \"eksik\" olduğu anlamına gelmez. O alan, evin başındaki burç ve onun yöneticisi üzerinden okunur.",
+   "hazir": "No. Not every house needs a planet; an empty house doesn’t mean that area of life is “missing.” That area is read through the sign on the house cusp and its ruler."
   },
   {
    "id": 138,
    "tur": "html",
-   "tr": "Hayır. Her evde gezegen olması gerekmez; boş ev, o yaşam alanının \"eksik\" olduğu anlamına gelmez. O alan, evin başındaki burç ve onun yöneticisi üzerinden okunur."
+   "tr": "Evleri hesaplamak için doğum saati gerekir mi?",
+   "hazir": "Do you need a birth time to calculate the houses?"
   },
   {
    "id": 139,
    "tur": "html",
-   "tr": "Evleri hesaplamak için doğum saati gerekir mi?"
+   "tr": "Evet. Evler, yükselen gibi doğum saatine ve yerine bağlıdır; saat bilinmeden evler kesin olarak yerleştirilemez.",
+   "hazir": "Yes. Like the rising sign, the houses depend on your time and place of birth; without the time, the houses can’t be placed accurately."
   },
   {
    "id": 140,
-   "tur": "html",
-   "tr": "Evet. Evler, yükselen gibi doğum saatine ve yerine bağlıdır; saat bilinmeden evler kesin olarak yerleştirilemez."
-  },
-  {
-   "id": 141,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 142,
+   "id": 141,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 143,
+   "id": 142,
    "tur": "html",
    "tr": "Kendi haritanın tamamını okumak ister misin?",
    "hazir": "Want a reading of your whole chart?"
   },
   {
-   "id": 144,
+   "id": 143,
    "tur": "html",
    "tr": "<b>Doğum Haritası Analizi (Haritanı Tanı)</b><span>Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.</span><em>20+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Birth Chart Report</b><span>Sun, Moon and rising sign, a reading of each of the 12 houses, love, career, money, life purpose and dated forecasts for the next 12 months.</span><em>20+ page PDF · {{PRICE:natal}}</em>"
   },
   {
-   "id": 145,
+   "id": 144,
    "tur": "html",
-   "tr": "<b>Kariyer ve Meslek Haritası</b><span>Sana uygun 3 meslek alanı, çalışma tarzı, para kazanma yolu ve önümüzdeki 24 ayın kariyer dönemleri.</span><em>14+ sayfa PDF · ₺350</em>"
+   "tr": "<b>Kariyer ve Meslek Haritası</b><span>Sana uygun 3 meslek alanı, çalışma tarzı, para kazanma yolu ve önümüzdeki 24 ayın kariyer dönemleri.</span><em>14+ sayfa PDF · ₺350</em>",
+   "hazir": "<b>Career &amp; Vocation Chart</b><span>3 career fields that suit you, your working style, how you make money and your career periods over the next 24 months.</span><em>14+ page PDF · {{PRICE:kariyer}}</em>"
   },
   {
-   "id": 146,
+   "id": 145,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 146,
+   "tur": "html",
+   "tr": "İlgili İçerikler",
+   "hazir": "Related Reading"
+  },
+  {
    "id": 147,
    "tur": "html",
-   "tr": "İlgili İçerikler"
+   "tr": "\n      <a href=\"/dogum-haritasi-carki.html\">Doğum haritası çarkı</a>\n      <a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir?</a>\n      <a href=\"/yukselen-burc-nedir.html\">Yükselen burç nedir?</a>\n      <a href=\"/acilar-aspektler.html\">Açılar (aspektler)</a>\n      <a href=\"/astroloji-nedir.html\">Astroloji nedir?</a>\n    <!--AYBAG:ilgili--><a href=\"/dogum-haritasi-analizi.html\">Doğum Haritası Analizi (Haritanı Tanı)</a><a href=\"/kariyer-haritasi-analizi.html\">Kariyer ve Meslek Haritası</a><a href=\"/hangi-meslegi-secmeliyim.html\">Hangi mesleği seçmeliyim?</a><!--/AYBAG:ilgili-->",
+   "hazir": "\n      <a href=\"/dogum-haritasi-carki.html\">Birth chart wheel</a>\n      <a href=\"/dogum-haritasi-nedir.html\">What is a birth chart?</a>\n      <a href=\"/yukselen-burc-nedir.html\">What is a rising sign?</a>\n      <a href=\"/acilar-aspektler.html\">Aspects</a>\n      <a href=\"/astroloji-nedir.html\">What is astrology?</a>\n    <!--AYBAG:ilgili--><a href=\"/dogum-haritasi-analizi.html\">Birth Chart Report</a><a href=\"/kariyer-haritasi-analizi.html\">Career &amp; Vocation Chart</a><a href=\"/hangi-meslegi-secmeliyim.html\">Which career should I choose?</a><!--/AYBAG:ilgili-->"
   },
   {
    "id": 148,
    "tur": "html",
-   "tr": "\n      <a href=\"/dogum-haritasi-carki.html\">Doğum haritası çarkı</a>\n      <a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir?</a>\n      <a href=\"/yukselen-burc-nedir.html\">Yükselen burç nedir?</a>\n      <a href=\"/acilar-aspektler.html\">Açılar (aspektler)</a>\n      <a href=\"/astroloji-nedir.html\">Astroloji nedir?</a>\n    <!--AYBAG:ilgili--><a href=\"/dogum-haritasi-analizi.html\">Doğum Haritası Analizi (Haritanı Tanı)</a><a href=\"/kariyer-haritasi-analizi.html\">Kariyer ve Meslek Haritası</a><a href=\"/hangi-meslegi-secmeliyim.html\">Hangi mesleği seçmeliyim?</a><!--/AYBAG:ilgili-->"
+   "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz, tıbbi, hukuki veya finansal tavsiye yerine geçmez. Astroloji bir öz-tanıma dilidir. Kararlar her zaman senindir.",
+   "hazir": "Astro Yuvam content is meant for self-awareness and guidance. It is not a definitive prediction and is not a substitute for medical, legal or financial advice. Astrology is a language of self-understanding. The decisions are always yours."
   },
   {
    "id": 149,
    "tur": "html",
-   "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz, tıbbi, hukuki veya finansal tavsiye yerine geçmez. Astroloji bir öz-tanıma dilidir. Kararlar her zaman senindir."
+   "tr": "← Tüm yazılar: Yıldız Günlüğü",
+   "hazir": "← All articles: Star Journal"
   },
   {
    "id": 150,
-   "tur": "html",
-   "tr": "← Tüm yazılar: Yıldız Günlüğü"
-  },
-  {
-   "id": 151,
    "tur": "js",
    "tr": "'Kimlik & Görünüm'",
    "baglam": "    1:['Kimlik & Görünüm','Kim olduğun, bedenin ve dışa yansıyan tavrın. Yükselen burç burada başlar.'],"
   },
   {
-   "id": 152,
+   "id": 151,
    "tur": "js",
    "tr": "'Kim olduğun, bedenin ve dışa yansıyan tavrın. Yükselen burç burada başlar.'",
    "baglam": "    1:['Kimlik & Görünüm','Kim olduğun, bedenin ve dışa yansıyan tavrın. Yükselen burç burada başlar.'],"
   },
   {
-   "id": 153,
+   "id": 152,
    "tur": "js",
    "tr": "'Para & Değerler'",
    "baglam": "    2:['Para & Değerler','Sahip oldukların, kazancın, maddi güvenliğin ve öz-değerin.'],"
   },
   {
-   "id": 154,
+   "id": 153,
    "tur": "js",
    "tr": "'Sahip oldukların, kazancın, maddi güvenliğin ve öz-değerin.'",
    "baglam": "    2:['Para & Değerler','Sahip oldukların, kazancın, maddi güvenliğin ve öz-değerin.'],"
   },
   {
-   "id": 155,
+   "id": 154,
    "tur": "js",
    "tr": "'İletişim & Kardeşler'",
    "baglam": "    3:['İletişim & Kardeşler','Zihnin, konuşma-öğrenme tarzın, kardeşlerin ve yakın çevren.'],"
   },
   {
-   "id": 156,
+   "id": 155,
    "tur": "js",
    "tr": "'Zihnin, konuşma-öğrenme tarzın, kardeşlerin ve yakın çevren.'",
    "baglam": "    3:['İletişim & Kardeşler','Zihnin, konuşma-öğrenme tarzın, kardeşlerin ve yakın çevren.'],"
   },
   {
-   "id": 157,
+   "id": 156,
    "tur": "js",
    "tr": "'Yuva & Kökler'",
    "baglam": "    4:['Yuva & Kökler','Ailen, evin, geçmişin ve iç güvenliğin. Dip nokta (IC) burada.'],"
   },
   {
-   "id": 158,
+   "id": 157,
    "tur": "js",
    "tr": "'Ailen, evin, geçmişin ve iç güvenliğin. Dip nokta (IC) burada.'",
    "baglam": "    4:['Yuva & Kökler','Ailen, evin, geçmişin ve iç güvenliğin. Dip nokta (IC) burada.'],"
   },
   {
-   "id": 159,
+   "id": 158,
    "tur": "js",
    "tr": "'Aşk & Yaratıcılık'",
    "baglam": "    5:['Aşk & Yaratıcılık','Romantizm, kendini ifade, çocuklar, hobiler ve haz.'],"
   },
   {
-   "id": 160,
+   "id": 159,
    "tur": "js",
    "tr": "'Romantizm, kendini ifade, çocuklar, hobiler ve haz.'",
    "baglam": "    5:['Aşk & Yaratıcılık','Romantizm, kendini ifade, çocuklar, hobiler ve haz.'],"
   },
   {
-   "id": 161,
+   "id": 160,
    "tur": "js",
    "tr": "'İş & Sağlık'",
    "baglam": "    6:['İş & Sağlık','Günlük rutin, hizmet, düzen ve beden sağlığı.'],"
   },
   {
-   "id": 162,
+   "id": 161,
    "tur": "js",
    "tr": "'Günlük rutin, hizmet, düzen ve beden sağlığı.'",
    "baglam": "    6:['İş & Sağlık','Günlük rutin, hizmet, düzen ve beden sağlığı.'],"
   },
   {
-   "id": 163,
+   "id": 162,
    "tur": "js",
    "tr": "'İlişkiler & Ortaklık'",
    "baglam": "    7:['İlişkiler & Ortaklık','Evlilik, iş ortaklıkları ve \"öteki\". Alçalan (DC) burada.'],"
   },
   {
-   "id": 164,
+   "id": 163,
    "tur": "js",
    "tr": "'Evlilik, iş ortaklıkları ve \"öteki\". Alçalan (DC) burada.'",
    "baglam": "    7:['İlişkiler & Ortaklık','Evlilik, iş ortaklıkları ve \"öteki\". Alçalan (DC) burada.'],"
   },
   {
-   "id": 165,
+   "id": 164,
    "tur": "js",
    "tr": "'Dönüşüm & Paylaşım'",
    "baglam": "    8:['Dönüşüm & Paylaşım','Krizler, cinsellik, derin değişim ve paylaşılan kaynaklar.'],"
   },
   {
-   "id": 166,
+   "id": 165,
    "tur": "js",
    "tr": "'Krizler, cinsellik, derin değişim ve paylaşılan kaynaklar.'",
    "baglam": "    8:['Dönüşüm & Paylaşım','Krizler, cinsellik, derin değişim ve paylaşılan kaynaklar.'],"
   },
   {
-   "id": 167,
+   "id": 166,
    "tur": "js",
    "tr": "'İnanç & Yolculuk'",
    "baglam": "    9:['İnanç & Yolculuk','Felsefe, yüksek öğrenim, uzak yolculuklar ve anlam arayışı.'],"
   },
   {
-   "id": 168,
+   "id": 167,
    "tur": "js",
    "tr": "'Felsefe, yüksek öğrenim, uzak yolculuklar ve anlam arayışı.'",
    "baglam": "    9:['İnanç & Yolculuk','Felsefe, yüksek öğrenim, uzak yolculuklar ve anlam arayışı.'],"
   },
   {
-   "id": 169,
+   "id": 168,
    "tur": "js",
    "tr": "'Kariyer & İtibar'",
    "baglam": "    10:['Kariyer & İtibar','Mesleğin, toplumsal rolün ve hedeflerin. Tepe nokta (MC) burada.'],"
   },
   {
-   "id": 170,
+   "id": 169,
    "tur": "js",
    "tr": "'Mesleğin, toplumsal rolün ve hedeflerin. Tepe nokta (MC) burada.'",
    "baglam": "    10:['Kariyer & İtibar','Mesleğin, toplumsal rolün ve hedeflerin. Tepe nokta (MC) burada.'],"
   },
   {
-   "id": 171,
+   "id": 170,
    "tur": "js",
    "tr": "'Dostluk & İdealler'",
    "baglam": "    11:['Dostluk & İdealler','Arkadaşlar, topluluklar, gruplar ve gelecek idealleri.'],"
   },
   {
-   "id": 172,
+   "id": 171,
    "tur": "js",
    "tr": "'Arkadaşlar, topluluklar, gruplar ve gelecek idealleri.'",
    "baglam": "    11:['Dostluk & İdealler','Arkadaşlar, topluluklar, gruplar ve gelecek idealleri.'],"
   },
   {
-   "id": 173,
+   "id": 172,
    "tur": "js",
    "tr": "'Bilinçdışı & İnziva'",
    "baglam": "    12:['Bilinçdışı & İnziva','Saklı olan, rüyalar, geri çekilme ve ruhsal çözülme.']"
   },
   {
-   "id": 174,
+   "id": 173,
    "tur": "js",
    "tr": "'Saklı olan, rüyalar, geri çekilme ve ruhsal çözülme.'",
    "baglam": "    12:['Bilinçdışı & İnziva','Saklı olan, rüyalar, geri çekilme ve ruhsal çözülme.']"
   },
   {
-   "id": 175,
+   "id": 174,
    "tur": "js",
    "tr": "'. Ev'",
    "baglam": "    if(ev[n]){ noEl.textContent=n+'. Ev'; adEl.textContent=ev[n][0]; descEl.textContent=ev[n][1]; gitEl.setAttribute('hr"
   },
   {
-   "id": 176,
+   "id": 175,
    "tur": "js",
    "tr": "'. ev'",
    "baglam": "    btn.setAttribute('aria-label', n+'. ev'); btn.addEventListener('click', function(){ sec(n); });"
   },
   {
+   "id": 176,
+   "tur": "js",
+   "tr": "'vurgu'",
+   "baglam": "    if(el){ el.classList.add('vurgu'); setTimeout(function(){ el.classList.remove('vurgu'); }, 1600); }"
+  },
+  {
    "id": 177,
+   "tur": "js",
+   "tr": "'vurgu'",
+   "baglam": "    if(el){ el.classList.add('vurgu'); setTimeout(function(){ el.classList.remove('vurgu'); }, 1600); }"
+  },
+  {
+   "id": 178,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 178,
+   "id": 179,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 179,
+   "id": 180,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 180,
+   "id": 181,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

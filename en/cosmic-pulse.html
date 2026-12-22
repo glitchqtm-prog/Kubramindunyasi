@@ -189,7 +189,7 @@ body{
 /* ============ NABIZ VERİSİ (kelime + renk + yansıma) ============ */
 const NABIZ = [
  {kelime:"Awakening",     renk:"Dawn Gold",   hex:"#f2c14e", yansima:"A new awareness is stirring inside you today. The thing you’ve opened a crack wants to grow."},
- {kelime:"Flow",       renk:"River Blue",   hex:"#5aa9e6", yansima:"Let go today instead of resisting. Like water, ease your way around the stone in front of you."},
+ {kelime:"Flow",       renk:"Nehir Mavisi",   hex:"#5aa9e6", yansima:"Let go today instead of resisting. Like water, ease your way around the stone in front of you."},
  {kelime:"Passion",      renk:"Fire Red",    hex:"#e8544e", yansima:"The spark inside you burns higher today. Move closer to what truly makes you feel alive."},
  {kelime:"Stillness",  renk:"Moon Pearl",      hex:"#cfd8e3", yansima:"Discover the power of silence today. The more you slow down, the more clearly you see."},
  {kelime:"Courage",    renk:"Ruby",          hex:"#e0556a", yansima:"Walk toward a small fear today. Once you take the step, it shrinks."},
@@ -200,7 +200,7 @@ const NABIZ = [
  {kelime:"Balance",      renk:"Olive Green",  hex:"#a6c56a", yansima:"See both sides of the scale today. Standing in the middle isn’t weakness, it’s mastery."},
  {kelime:"Compassion",     renk:"Dusty Rose",     hex:"#e79cb0", yansima:"Be gentle with yourself first today. You can only give as much as you’ve filled up."},
  {kelime:"Freedom",   renk:"Sky Blue", hex:"#6cb2eb", yansima:"Loosen a thought that’s holding you back today. Lightness lifts you up."},
- {kelime:"Patience",      renk:"Sand Beige",       hex:"#d9c6a5", yansima:"Don’t rush today. Remember that a seed works quietly under the soil."},
+ {kelime:"Patience",      renk:"Kum Beji",       hex:"#d9c6a5", yansima:"Don’t rush today. Remember that a seed works quietly under the soil."},
  {kelime:"Intuition",      renk:"Night Purple",      hex:"#8b7fe0", yansima:"Trust your first feeling today. The compass inside you knows more than you can see."},
  {kelime:"Joy",      renk:"Coral",         hex:"#ff8c61", yansima:"Don’t hold back your joy today. It’s the kind of thing that grows when you share it."},
  {kelime:"Grounding",   renk:"Earth Brown", hex:"#cf9a63", yansima:"Plant your feet firmly today. Remember where you belong."},
@@ -211,10 +211,10 @@ const NABIZ = [
  {kelime:"Focus",       renk:"Amber",       hex:"#e6a532", yansima:"Gather your scattered energy into one point today. Focused light can burn."},
  {kelime:"Delight",       renk:"Lemon",          hex:"#f0d84a", yansima:"Look for a small joy today. Smiling is a kind of courage too."},
  {kelime:"Depth",   renk:"Ocean",        hex:"#4a9ec4", yansima:"Don’t settle for the surface today. The most valuable things are often hidden a little deeper."},
- {kelime:"Connection",        renk:"Blush Pink",  hex:"#e69ab8", yansima:"Reach out to someone today. A small touch warms both hearts."},
+ {kelime:"Connection",        renk:"Amber Pembesi",  hex:"#e69ab8", yansima:"Reach out to someone today. A small touch warms both hearts."},
  {kelime:"Abundance",     renk:"Golden Wheat",    hex:"#e3b04b", yansima:"Look at what you have plenty of today, not what you lack. What you notice grows."},
  {kelime:"Hope",       renk:"Dawn Pink",  hex:"#f4a6a0", yansima:"There’s a light on the horizon today. Darkness doesn’t mean the day is over."},
- {kelime:"Release",     renk:"Ice Blue",     hex:"#a5d8e6", yansima:"Put down a weight that isn’t yours to carry today. Lightening your load is a kind of strength too."},
+ {kelime:"Release",     renk:"Buz Mavisi",     hex:"#a5d8e6", yansima:"Put down a weight that isn’t yours to carry today. Lightening your load is a kind of strength too."},
  {kelime:"Resolve", renk:"Bronze",          hex:"#d29a68", yansima:"Keep one promise today. A little consistency builds a lot of trust."},
  {kelime:"Grace",    renk:"Pearl",           hex:"#e8dcc8", yansima:"Be kind but clear today. Softness is never weakness."},
  {kelime:"Revival",   renk:"Pomegranate Blossom",     hex:"#ee6c4d", yansima:"Get your body and spirit moving today. A small spark can turn the whole day around."}
@@ -322,7 +322,7 @@ function kartCiz(ctx, data, ad, dateStr){
     $("p-kelime").textContent = v.kelime;
     $("p-renk").textContent = v.renk;
     $("p-yansima").textContent = v.yansima;
-    $("p-back").textContent = "Tomorrow your pulse will beat again, with a new word and a new color waiting for you. 🌙";
+    $("p-back").textContent = "Your pulse beats again tomorrow — a new word and a new color will be waiting for you. 🌙";
     $("form-panel").style.display="none";
     const rev=$("reveal"); rev.style.display="block";
     rev.classList.remove("reveal-in"); void rev.offsetWidth; rev.classList.add("reveal-in");
@@ -339,7 +339,7 @@ function kartCiz(ctx, data, ad, dateStr){
       $("ovl-img").src=url; $("ovl").classList.add("on");
       const file=new File([blob],"kozmik-nabiz.png",{type:"image/png"});
       const sb=$("ovl-share");
-      if(navigator.canShare && navigator.canShare({files:[file]})){ sb.style.display="block"; sb.onclick=()=>navigator.share({files:[file],title:"My Cosmic Pulse",text:"My cosmic pulse today ✦"}).catch(()=>{}); }
+      if(navigator.canShare && navigator.canShare({files:[file]})){ sb.style.display="block"; sb.onclick=()=>navigator.share({files:[file],title:"My Cosmic Pulse",text:"Today's cosmic pulse ✦"}).catch(()=>{}); }
       else sb.style.display="none";
       $("ovl-dl").onclick=()=>{ const a=document.createElement("a"); a.href=url; a.download="kozmik-nabiz.png"; a.click(); };
     },"image/png");

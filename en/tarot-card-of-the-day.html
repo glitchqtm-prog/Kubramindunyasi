@@ -498,7 +498,7 @@ function albumeEkle(kartNo, gun){
   if(!kutu){ kutu = document.createElement("p"); kutu.id = "album-not"; kutu.style.cssText = "text-align:center;font-size:14px;color:#e7cf95;margin:14px auto 0;max-width:520px"; var cb = document.getElementById("c-back"); cb.parentNode.insertBefore(kutu, cb.nextSibling); }
   var t = null, uid = null;
   try{ for(var i=0;i<localStorage.length;i++){ var k=localStorage.key(i); if(k && /^sb-.*-auth-token$/.test(k)){ var o=JSON.parse(localStorage.getItem(k)||"{}"), s=o.currentSession||o; if(s.access_token && (!s.expires_at || s.expires_at*1000 > Date.now())){ t=s.access_token; uid=s.user && s.user.id; } break; } } }catch(e){}
-  if(!t || !uid){ kutu.innerHTML = '🃏 <a href="/en/login.html?geri=%2Fgunun-kartin.html" style="color:#e7cf95">Sign up free</a> and the cards you draw will collect in your Arcana Album; try to collect all 22.'; return; }
+  if(!t || !uid){ kutu.innerHTML = '🃏 <a href="/en/login.html?geri=%2Fgunun-kartin.html" style="color:#e7cf95">Sign up for free</a> and the cards you draw will collect in your Arcana Album; try to collect all 22.'; return; }
   var U = "https://htyywgmgbmzhrqtgihqd.supabase.co/rest/v1/arkana_albumu", H = { apikey: "sb_publishable_S1Bm79ihKGNyjY7R7yIwfQ_U4K6JJYM", Authorization: "Bearer " + t, "Content-Type": "application/json" };
   fetch(U + "?on_conflict=user_id,gun", { method: "POST", headers: Object.assign({ Prefer: "resolution=ignore-duplicates,return=minimal" }, H), body: JSON.stringify({ user_id: uid, gun: gun, kart: kartNo }) })
     .then(function(){ return fetch(U + "?select=kart&limit=2000", { headers: H }); })
@@ -567,7 +567,7 @@ function albumeEkle(kartNo, gun){
       const file = new File([blob], "gunun-karti.png", {type:"image/png"});
       if(navigator.canShare && navigator.canShare({files:[file]})){
         shareBtn.style.display="block";
-        shareBtn.onclick = ()=> navigator.share({files:[file], title:"My Card of the Day", text:"This card is walking with me today 🎴"}).catch(()=>{});
+        shareBtn.onclick = ()=> navigator.share({files:[file], title:"My Card of the Day", text:"This is the card walking with me today 🎴"}).catch(()=>{});
       } else shareBtn.style.display="none";
       $("ovl-dl").onclick = ()=>{
         const a=document.createElement("a"); a.href=url; a.download="gunun-karti.png"; a.click();

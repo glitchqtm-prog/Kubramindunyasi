@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Solar Return Raporu – Kişisel Yılın Haritası (14+ Sayfa) | Astro Yuvam"
+   "tr": "Solar Return Raporu – Kişisel Yılın Haritası (14+ Sayfa) | Astro Yuvam",
+   "hazir": "Solar Return Report: Your Personal Year Ahead (14+ Pages) | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Güneşin her yıl doğum derecene döndüğü an: kişisel yeni yılın. 14+ sayfalık Solar Return raporu önündeki 12 ayın temalarını, fırsatlarını ve büyüme çağrılarını okur. Gün içinde e-postanda PDF.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Your personal new year starts when the Sun returns to your birth degree. This 14+ page Solar Return report reads the themes of your next 12 months. PDF by email."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Solar Return Raporu – Kişisel Yılın Haritası | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Solar Return Report: Your Personal Year Ahead | Astro Yuvam"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Güneşin doğum derecene döndüğü anla hazırlanan 14+ sayfalık kişisel yıl raporu. 7 bölüm, 12 ev, yıllık yol haritası.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "A 14+ page personal year report built on the moment the Sun returns to your birth degree. 7 sections, 12 houses, a roadmap for your year."
   },
   {
    "id": 9,
@@ -60,6 +65,11 @@
    "tr": [
     "Solar Return (Kişisel Yıl) Raporu",
     "Güneşin doğum derecene döndüğü anla hazırlanan, kişisel yılını okuyan 14+ sayfalık Solar Return raporu. 7 bölüm: yıla genel bakış, ilişkiler, kariyer, finans, kritik açılar, natal temalar ve yıllık yol haritası. Swiss Ephemeris + Placidus.",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Solar Return (Personal Year) Report",
+    "A 14+ page Solar Return report that reads your personal year, built on the moment the Sun returns to your birth degree. 7 sections: year overview, relationships, career, finances, critical aspects, natal themes and an annual roadmap. Swiss Ephemeris + Placidus.",
     "Astro Yuvam"
    ]
   },
@@ -123,901 +133,992 @@
   {
    "id": 19,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 20,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 20,
+   "tur": "html",
+   "tr": "Solar Return · Kişisel Yıl Raporu",
+   "hazir": "Solar Return · Personal Year Report"
+  },
+  {
    "id": 21,
    "tur": "html",
-   "tr": "Solar Return · Kişisel Yıl Raporu"
+   "tr": "Yeni güneş yılın <em>sana ne getiriyor?</em>",
+   "hazir": "What is your new solar year <em>bringing you?</em>"
   },
   {
    "id": 22,
    "tur": "html",
-   "tr": "Yeni güneş yılın <em>sana ne getiriyor?</em>"
+   "tr": "Güneş her yıl, doğduğun andaki tam dereceye geri döner — işte o an, senin <b style=\"color:var(--dh-ink)\">kişisel yeni yılının</b> başlangıcıdır. Solar Return haritası, bu yeni yılın kapısını hangi enerjiyle açtığını; önündeki 12 ayın temalarını, fırsatlarını ve büyüme çağrılarını gösterir. Kaderini çizmez — güçlü bir kalem verir.",
+   "hazir": "Every year, the Sun returns to the exact degree it held when you were born — and that moment is the start of your <b style=\"color:var(--dh-ink)\">personal new year</b>. The Solar Return chart shows the energy this new year opens with, along with the themes, opportunities and calls to grow that the next 12 months hold. It doesn't write your fate — it hands you a strong pen."
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "Güneş her yıl, doğduğun andaki tam dereceye geri döner — işte o an, senin <b style=\"color:var(--dh-ink)\">kişisel yeni yılının</b> başlangıcıdır. Solar Return haritası, bu yeni yılın kapısını hangi enerjiyle açtığını; önündeki 12 ayın temalarını, fırsatlarını ve büyüme çağrılarını gösterir. Kaderini çizmez — güçlü bir kalem verir."
+   "tr": "\n    <span><b>14+</b> sayfa</span>\n    <span><b>7</b> ana bölüm</span>\n    <span><b>12</b> ev + kritik açılar</span>\n    <span>Doğum günün <b>çevresinde</b></span>\n    <span>E-postana <b>PDF</b></span>\n    <span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  ",
+   "hazir": "\n    <span><b>14+</b> pages</span>\n    <span><b>7</b> main sections</span>\n    <span><b>12</b> houses + critical aspects</span>\n    <span><b>Around</b> your birthday</span>\n    <span><b>PDF</b> to your inbox</span>\n    <span>📄 <b>3</b>-page sample version</span>\n  "
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "\n    <span><b>14+</b> sayfa</span>\n    <span><b>7</b> ana bölüm</span>\n    <span><b>12</b> ev + kritik açılar</span>\n    <span>Doğum günün <b>çevresinde</b></span>\n    <span>E-postana <b>PDF</b></span>\n    <span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  "
+   "tr": "<b>₺200</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:solar_return}}</b> · one-time payment"
   },
   {
    "id": 25,
    "tur": "html",
-   "tr": "<b>₺200</b> · tek seferlik ödeme"
+   "tr": "✦ Yıl Raporumu Hazırlat",
+   "hazir": "✦ Get My Solar Return Report"
   },
   {
    "id": 26,
-   "tur": "html",
-   "tr": "✦ Yıl Raporumu Hazırlat"
-  },
-  {
-   "id": 27,
    "tur": "html",
    "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin",
    "hazir": "Delivered to your inbox when ready · a PDF that’s yours to keep"
   },
   {
+   "id": 27,
+   "tur": "html",
+   "tr": "Kişisel yıl haritası",
+   "hazir": "Personal year chart"
+  },
+  {
    "id": 28,
    "tur": "html",
-   "tr": "Kişisel yıl haritası"
+   "tr": "Güneşin doğum derecene döndüğü an",
+   "hazir": "The moment the Sun returns to your birth degree"
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Güneşin doğum derecene döndüğü an"
+   "tr": "Yıllık tema & fırsat",
+   "hazir": "Themes & opportunities of the year"
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "Yıllık tema & fırsat"
+   "tr": "Önündeki 12 ayı okur",
+   "hazir": "Reads the 12 months ahead"
   },
   {
    "id": 31,
-   "tur": "html",
-   "tr": "Önündeki 12 ayı okur"
-  },
-  {
-   "id": 32,
    "tur": "html",
    "tr": "E-postana PDF",
    "hazir": "PDF to your inbox"
   },
   {
-   "id": 33,
+   "id": 32,
    "tur": "html",
    "tr": "Hazır olduğunda e-postana gönderilir",
    "hazir": "Sent to your inbox as soon as it’s ready"
   },
   {
-   "id": 34,
+   "id": 33,
    "tur": "html",
    "tr": "Güvenli ödeme",
    "hazir": "Secure checkout"
   },
   {
-   "id": 35,
+   "id": 34,
    "tur": "html",
    "tr": "SSL şifreli · kart bilgisi saklanmaz",
    "hazir": "SSL encrypted · card details never stored"
   },
   {
+   "id": 35,
+   "tur": "html",
+   "tr": "Solar Return nedir?",
+   "hazir": "What is a Solar Return?"
+  },
+  {
    "id": 36,
    "tur": "html",
-   "tr": "Solar Return nedir?"
+   "tr": "Güneş, doğum gününün her yıl dönümünde tam olarak doğumundaki dereceye geri döner. İşte o anın gökyüzü, o yaşının \"yıllık fotoğrafıdır\" — hangi temaların önüne çıkacağını ve hangi potansiyellerini uyandırmaya çağrıldığını anlatır.",
+   "hazir": "Each year, around your birthday, the Sun returns to the exact degree it held at your birth. The sky at that moment is the \"annual snapshot\" of that year of your life — it describes the themes you'll meet and the potential you're being called to wake up."
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Güneş, doğum gününün her yıl dönümünde tam olarak doğumundaki dereceye geri döner. İşte o anın gökyüzü, o yaşının \"yıllık fotoğrafıdır\" — hangi temaların önüne çıkacağını ve hangi potansiyellerini uyandırmaya çağrıldığını anlatır."
+   "tr": "Doğum haritan \"kim olduğunu\" anlatır ve ömür boyu değişmez. Solar Return ise <b style=\"color:var(--dh-ink)\">\"bu yıl ne olacak\"</b> sorusuna bakar: her yıl yeniden çıkarılır, her yıl farklı bir kapı açar. Raporun, o yılın Solar Return haritasını doğum haritanla birlikte okur — ikisinin nasıl konuştuğunu görürsün.",
+   "hazir": "Your birth chart describes \"who you are\" and stays the same for life. A Solar Return looks at the question <b style=\"color:var(--dh-ink)\">\"what will this year bring?\"</b>: it's cast fresh every year, and every year it opens a different door. Your report reads that year's Solar Return chart together with your birth chart, so you see how the two talk to each other."
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "Doğum haritan \"kim olduğunu\" anlatır ve ömür boyu değişmez. Solar Return ise <b style=\"color:var(--dh-ink)\">\"bu yıl ne olacak\"</b> sorusuna bakar: her yıl yeniden çıkarılır, her yıl farklı bir kapı açar. Raporun, o yılın Solar Return haritasını doğum haritanla birlikte okur — ikisinin nasıl konuştuğunu görürsün."
+   "tr": "En anlamlı zamanı doğum günün çevresidir; ama yılın herhangi bir noktasında da alabilir, içinde bulunduğun kişisel yılın haritasını okuyabilirsin.",
+   "hazir": "The most meaningful time is around your birthday, but you can also order it at any point in the year and read the chart of the personal year you're in."
   },
   {
    "id": 39,
-   "tur": "html",
-   "tr": "En anlamlı zamanı doğum günün çevresidir; ama yılın herhangi bir noktasında da alabilir, içinde bulunduğun kişisel yılın haritasını okuyabilirsin."
-  },
-  {
-   "id": 40,
    "tur": "html",
    "tr": "Tam olarak ne alıyorsun?",
    "hazir": "What exactly do you get?"
   },
   {
-   "id": 41,
+   "id": 40,
    "tur": "html",
-   "tr": "Belirsizlik yok. Raporundaki her bölümü satın almadan önce burada görüyorsun. Yılının her alanı — ilişkiden kariyere, paradan ruhsal büyümeye — kendi başlığı altında derinlemesine ele alınıyor."
+   "tr": "Belirsizlik yok. Raporundaki her bölümü satın almadan önce burada görüyorsun. Yılının her alanı — ilişkiden kariyere, paradan ruhsal büyümeye — kendi başlığı altında derinlemesine ele alınıyor.",
+   "hazir": "No guesswork. You see every section of your report here before you buy. Every area of your year — from relationships to career, from money to spiritual growth — is covered in depth under its own heading."
   },
   {
-   "id": 42,
+   "id": 41,
    "tur": "html",
    "tr": "sayfa",
    "hazir": "pages"
   },
   {
-   "id": 43,
+   "id": 42,
    "tur": "html",
    "tr": "ana bölüm",
    "hazir": "main sections"
   },
   {
-   "id": 44,
+   "id": 43,
    "tur": "html",
    "tr": "evin analizi",
    "hazir": "houses analyzed"
   },
   {
-   "id": 45,
+   "id": 44,
    "tur": "html",
    "tr": "Gün içinde",
    "hazir": "Same day"
   },
   {
-   "id": 46,
+   "id": 45,
    "tur": "html",
    "tr": "PDF e-postanda",
    "hazir": "PDF in your inbox"
   },
   {
-   "id": 47,
+   "id": 46,
    "tur": "html",
    "tr": "I",
    "hazir": "I"
   },
   {
+   "id": 47,
+   "tur": "html",
+   "tr": "Yıla Genel Bakış",
+   "hazir": "Year Overview"
+  },
+  {
    "id": 48,
    "tur": "html",
-   "tr": "Yıla Genel Bakış"
+   "tr": "Yılın kapısını hangi burcun açtığı ve genel ruhun ne olduğu — yılın çatısı bu bölümde kuruluyor.",
+   "hazir": "Which sign opens the door to your year and what its overall spirit is — this section builds the frame of the year."
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "Yılın kapısını hangi burcun açtığı ve genel ruhun ne olduğu — yılın çatısı bu bölümde kuruluyor."
+   "tr": "SR Yükselen — \"yılın kapısı\" ve genel tonu",
+   "hazir": "SR Ascendant — \"the door to the year\" and its overall tone"
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "SR Yükselen — \"yılın kapısı\" ve genel tonu"
+   "tr": "SR Yükselen yöneticisi — \"yılın kaptanı\"",
+   "hazir": "The ruler of the SR Ascendant — \"the captain of the year\""
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "SR Yükselen yöneticisi — \"yılın kaptanı\""
+   "tr": "SR Güneş'in evi — yılın özü ve odağı",
+   "hazir": "The house of the SR Sun — the year's essence and focus"
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "SR Güneş'in evi — yılın özü ve odağı"
+   "tr": "SR Ay'ın evi — yılın duygusal gündemi",
+   "hazir": "The house of the SR Moon — the year's emotional agenda"
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "SR Ay'ın evi — yılın duygusal gündemi"
+   "tr": "Element ve nitelik dengesi (SR ↔ natal karşılaştırması)",
+   "hazir": "Element and modality balance (SR ↔ natal comparison)"
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "Element ve nitelik dengesi (SR ↔ natal karşılaştırması)"
+   "tr": "Yılın tek cümlelik ana teması",
+   "hazir": "The year's main theme in one sentence"
   },
   {
    "id": 55,
-   "tur": "html",
-   "tr": "Yılın tek cümlelik ana teması"
-  },
-  {
-   "id": 56,
    "tur": "html",
    "tr": "II",
    "hazir": "II"
   },
   {
+   "id": 56,
+   "tur": "html",
+   "tr": "Aşk ve İlişkiler",
+   "hazir": "Love and Relationships"
+  },
+  {
    "id": 57,
    "tur": "html",
-   "tr": "Aşk ve İlişkiler"
+   "tr": "Bu yıl ilişkilerinde hangi enerjinin baskın olduğu; sınav mı, büyüme mi, yeni bir kapı mı?",
+   "hazir": "Which energy dominates your relationships this year: a test, growth or a new door?"
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "Bu yıl ilişkilerinde hangi enerjinin baskın olduğu; sınav mı, büyüme mi, yeni bir kapı mı?"
+   "tr": "SR 7. ev ve içindeki gezegenler",
+   "hazir": "The SR 7th house and the planets in it"
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "SR 7. ev ve içindeki gezegenler"
+   "tr": "Bu yılın ilişki dinamiği (olgunlaşma / idealizm / çekim)",
+   "hazir": "This year's relationship dynamic (maturing / idealism / attraction)"
   },
   {
    "id": 60,
-   "tur": "html",
-   "tr": "Bu yılın ilişki dinamiği (olgunlaşma / idealizm / çekim)"
-  },
-  {
-   "id": 61,
    "tur": "html",
    "tr": "\"Şu olaylar yaşanabilir…\" — somut senaryolar",
    "hazir": "“What may happen…” — concrete scenarios"
   },
   {
+   "id": 61,
+   "tur": "html",
+   "tr": "SR Venüs'ün konumu ve kritik açıları",
+   "hazir": "The position of SR Venus and its critical aspects"
+  },
+  {
    "id": 62,
    "tur": "html",
-   "tr": "SR Venüs'ün konumu ve kritik açıları"
+   "tr": "SR 5. ev — flört, yaratıcılık ve romantik deneyimler",
+   "hazir": "SR 5th house — dating, creativity and romantic experiences"
   },
   {
    "id": 63,
-   "tur": "html",
-   "tr": "SR 5. ev — flört, yaratıcılık ve romantik deneyimler"
-  },
-  {
-   "id": 64,
    "tur": "html",
    "tr": "III",
    "hazir": "III"
   },
   {
+   "id": 64,
+   "tur": "html",
+   "tr": "Kariyer ve İş Hayatı",
+   "hazir": "Career and Work Life"
+  },
+  {
    "id": 65,
    "tur": "html",
-   "tr": "Kariyer ve İş Hayatı"
+   "tr": "Yılın mesleki kimliği, görünürlüğün ve kariyer ivmesini besleyen hareketler.",
+   "hazir": "Your professional identity for the year, your visibility, and the moves that fuel your career momentum."
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "Yılın mesleki kimliği, görünürlüğün ve kariyer ivmesini besleyen hareketler."
+   "tr": "SR MC — yılın mesleki yüzü",
+   "hazir": "SR MC — the year's professional face"
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "SR MC — yılın mesleki yüzü"
+   "tr": "SR Venüs / 10. ev — kariyer cazibesi ve görünürlük",
+   "hazir": "SR Venus / 10th house — career appeal and visibility"
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "SR Venüs / 10. ev — kariyer cazibesi ve görünürlük"
+   "tr": "10. ev yöneticisinin yılki konumu",
+   "hazir": "This year's position of the 10th house ruler"
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "10. ev yöneticisinin yılki konumu"
+   "tr": "SR 6. ev — günlük iş rutini ve sağlık",
+   "hazir": "SR 6th house — daily work routine and health"
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "SR 6. ev — günlük iş rutini ve sağlık"
+   "tr": "Olası kariyer senaryoları + çözüm önerileri",
+   "hazir": "Possible career scenarios + suggested solutions"
   },
   {
    "id": 71,
-   "tur": "html",
-   "tr": "Olası kariyer senaryoları + çözüm önerileri"
-  },
-  {
-   "id": 72,
    "tur": "html",
    "tr": "IV",
    "hazir": "IV"
   },
   {
+   "id": 72,
+   "tur": "html",
+   "tr": "Finansal ve Maddi Konular",
+   "hazir": "Money and Material Matters"
+  },
+  {
    "id": 73,
    "tur": "html",
-   "tr": "Finansal ve Maddi Konular"
+   "tr": "Gelir, öz-değer, ortak kaynaklar ve bu yıl dikkat gerektiren finansal eğilimler.",
+   "hazir": "Income, self-worth, shared resources and the financial trends that need attention this year."
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "Gelir, öz-değer, ortak kaynaklar ve bu yıl dikkat gerektiren finansal eğilimler."
+   "tr": "SR 2. ev — gelir ve değerler",
+   "hazir": "SR 2nd house — income and values"
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "SR 2. ev — gelir ve değerler"
+   "tr": "SR 8. ev — ortak kaynaklar, borç, dönüşüm",
+   "hazir": "SR 8th house — shared resources, debt, transformation"
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "SR 8. ev — ortak kaynaklar, borç, dönüşüm"
+   "tr": "Finansal fırsatlar ve dikkat noktaları",
+   "hazir": "Financial opportunities and points to watch"
   },
   {
    "id": 77,
    "tur": "html",
-   "tr": "Finansal fırsatlar ve dikkat noktaları"
+   "tr": "SR 4. ev — ev, aile ve kökler",
+   "hazir": "SR 4th house — home, family and roots"
   },
   {
    "id": 78,
-   "tur": "html",
-   "tr": "SR 4. ev — ev, aile ve kökler"
-  },
-  {
-   "id": 79,
    "tur": "html",
    "tr": "V",
    "hazir": "V"
   },
   {
+   "id": 79,
+   "tur": "html",
+   "tr": "Gezegen Vurguları ve Kritik Açılar",
+   "hazir": "Planetary Emphases and Critical Aspects"
+  },
+  {
    "id": 80,
    "tur": "html",
-   "tr": "Gezegen Vurguları ve Kritik Açılar"
+   "tr": "Yılın en belirleyici gökyüzü açıları — her biri ayrı ayrı, en dar orblarıyla ve günlük hayata dokunan yorumuyla; ayrıca bunların doğum haritanla kurduğu, doğrudan çekirdeğine dokunan en güçlü köprüler.",
+   "hazir": "The year's most defining aspects — each one on its own, with its tightest orb and a reading that touches daily life; plus the strongest bridges these make with your birth chart, the ones that reach straight to your core."
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "Yılın en belirleyici gökyüzü açıları — her biri ayrı ayrı, en dar orblarıyla ve günlük hayata dokunan yorumuyla; ayrıca bunların doğum haritanla kurduğu, doğrudan çekirdeğine dokunan en güçlü köprüler."
+   "tr": "Yılın en güçlü SR açıları tek tek",
+   "hazir": "The year's strongest SR aspects, one by one"
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "Yılın en güçlü SR açıları tek tek"
+   "tr": "Her açı için \"şu olaylar yaşanabilir / sorun / ders / çözüm\"",
+   "hazir": "For each aspect: \"what may happen / the problem / the lesson / the solution\""
   },
   {
    "id": 83,
    "tur": "html",
-   "tr": "Her açı için \"şu olaylar yaşanabilir / sorun / ders / çözüm\""
+   "tr": "En dar orblu, en etkili temaslar öne çıkarılır",
+   "hazir": "The tightest, most powerful contacts are put first"
   },
   {
    "id": 84,
    "tur": "html",
-   "tr": "En dar orblu, en etkili temaslar öne çıkarılır"
+   "tr": "SR gezegenlerinin natal haritanla en dar açıları",
+   "hazir": "The tightest aspects between the SR planets and your natal chart"
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "SR gezegenlerinin natal haritanla en dar açıları"
+   "tr": "Kimlik, sınav, özgürlük ve şifa temaları",
+   "hazir": "Themes of identity, testing, freedom and healing"
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "Kimlik, sınav, özgürlük ve şifa temaları"
+   "tr": "Yılın en önemli natal temaları — özetle",
+   "hazir": "The year's most important natal themes — in brief"
   },
   {
    "id": 87,
-   "tur": "html",
-   "tr": "Yılın en önemli natal temaları — özetle"
-  },
-  {
-   "id": 88,
    "tur": "html",
    "tr": "VI",
    "hazir": "VI"
   },
   {
+   "id": 88,
+   "tur": "html",
+   "tr": "Büyüme, Dönüşüm ve Ruhsal Gelişim",
+   "hazir": "Growth, Transformation and Spiritual Development"
+  },
+  {
    "id": 89,
    "tur": "html",
-   "tr": "Büyüme, Dönüşüm ve Ruhsal Gelişim"
+   "tr": "Bu yılın karmik pusulası: nereye doğru büyümeye davet edildiğin ve hangi tuzaklara dikkat etmen gerektiği.",
+   "hazir": "This year's karmic compass: the direction you're being invited to grow in and the traps to watch out for."
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "Bu yılın karmik pusulası: nereye doğru büyümeye davet edildiğin ve hangi tuzaklara dikkat etmen gerektiği."
+   "tr": "Kuzey Düğüm — yılın büyüme daveti",
+   "hazir": "North Node — the year's invitation to grow"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "Kuzey Düğüm — yılın büyüme daveti"
+   "tr": "Güney Düğüm — dikkat edilmesi gereken tuzak",
+   "hazir": "South Node — the trap to watch out for"
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Güney Düğüm — dikkat edilmesi gereken tuzak"
+   "tr": "SR Chiron — yaraların ve şifa alanın",
+   "hazir": "SR Chiron — your wounds and your area of healing"
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "SR Chiron — yaraların ve şifa alanın"
+   "tr": "Yılın parlak evi ve zenginlikleri",
+   "hazir": "The year's brightest house and its riches"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "Yılın parlak evi ve zenginlikleri"
+   "tr": "Topluluk, aidiyet ve sosyal alan",
+   "hazir": "Community, belonging and your social sphere"
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "Topluluk, aidiyet ve sosyal alan"
+   "tr": "Ruhsal büyüme için pratik öneriler",
+   "hazir": "Practical suggestions for spiritual growth"
   },
   {
    "id": 96,
-   "tur": "html",
-   "tr": "Ruhsal büyüme için pratik öneriler"
-  },
-  {
-   "id": 97,
    "tur": "html",
    "tr": "VII",
    "hazir": "VII"
   },
   {
+   "id": 97,
+   "tur": "html",
+   "tr": "Sonuç, Yıllık Yol Haritası ve Teknik Ek",
+   "hazir": "Conclusion, Annual Roadmap and Technical Appendix"
+  },
+  {
    "id": 98,
    "tur": "html",
-   "tr": "Sonuç, Yıllık Yol Haritası ve Teknik Ek"
+   "tr": "Raporu bütünleştiren kapanış — ve önündeki yılı dönem dönem ele alan somut bir yol haritası.",
+   "hazir": "A closing that ties the report together — and a concrete roadmap that takes the year ahead period by period."
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "Raporu bütünleştiren kapanış — ve önündeki yılı dönem dönem ele alan somut bir yol haritası."
+   "tr": "Yılın 3 ana teması",
+   "hazir": "The year's 3 main themes"
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "Yılın 3 ana teması"
+   "tr": "Fırsatlar ve dikkat gerektiren eğilimler",
+   "hazir": "Opportunities and trends that need attention"
   },
   {
    "id": 101,
-   "tur": "html",
-   "tr": "Fırsatlar ve dikkat gerektiren eğilimler"
-  },
-  {
-   "id": 102,
    "tur": "html",
    "tr": "Kişisel potansiyel metrikleri (görsel göstergeler)",
    "hazir": "Personal potential metrics (visual indicators)"
   },
   {
+   "id": 102,
+   "tur": "html",
+   "tr": "Dönem dönem kişisel yıllık yol haritası",
+   "hazir": "A personal annual roadmap, period by period"
+  },
+  {
    "id": 103,
    "tur": "html",
-   "tr": "Dönem dönem kişisel yıllık yol haritası"
+   "tr": "12 evin özet tablosu + rehber cümle",
+   "hazir": "Summary table of the 12 houses + a guiding sentence"
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "12 evin özet tablosu + rehber cümle"
+   "tr": "Teknik ek: konumlar, ev çizgileri, açı tablosu",
+   "hazir": "Technical appendix: positions, house cusps, aspect table"
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "Teknik ek: konumlar, ev çizgileri, açı tablosu"
+   "tr": "Her raporda, sana özel çizilmiş <b style=\"color:var(--dh-ink)\">Solar Return çarkın</b> ve karşılaştırma için <b style=\"color:var(--dh-ink)\">doğum haritan</b> da yer alır.",
+   "hazir": "Every report also includes your own <b style=\"color:var(--dh-ink)\">Solar Return wheel</b>, drawn just for you, and your <b style=\"color:var(--dh-ink)\">birth chart</b> for comparison."
   },
   {
    "id": 106,
-   "tur": "html",
-   "tr": "Her raporda, sana özel çizilmiş <b style=\"color:var(--dh-ink)\">Solar Return çarkın</b> ve karşılaştırma için <b style=\"color:var(--dh-ink)\">doğum haritan</b> da yer alır."
-  },
-  {
-   "id": 107,
    "tur": "html",
    "tr": "Satın almadan önce gör",
    "hazir": "See it before you buy"
   },
   {
-   "id": 108,
+   "id": 107,
    "tur": "html",
-   "tr": "Ne aldığını merak etmene gerek yok. İşte raporun dilinden gerçek bir bölüm — her yerleşim, o yıl sana ne söylediği ve ne yapabileceğinle birlikte anlatılıyor."
+   "tr": "Ne aldığını merak etmene gerek yok. İşte raporun dilinden gerçek bir bölüm — her yerleşim, o yıl sana ne söylediği ve ne yapabileceğinle birlikte anlatılıyor.",
+   "hazir": "No need to wonder what you're getting. Here's a real section in the report's own voice — each placement is explained with what it tells you that year and what you can do with it."
   },
   {
-   "id": 109,
+   "id": 108,
    "tur": "html",
    "tr": "Rapordan bir bölüm",
    "hazir": "An excerpt from the report"
   },
   {
+   "id": 109,
+   "tur": "html",
+   "tr": "SR Yükselen — Yılın Kapısı",
+   "hazir": "SR Ascendant — The Door to the Year"
+  },
+  {
    "id": 110,
    "tur": "html",
-   "tr": "SR Yükselen — Yılın Kapısı"
+   "tr": "Bu yılın kapısını Başak burcu açıyor; eşikte duruyorsun. Başak Yükselen, yılın genel ruhuna titizlik, sağlık farkındalığı, hizmet ve ayırt etme gücünü damgalıyor. \"Neyin gerçekten işe yaradığını, neyin yalnızca alışkanlıktan sürdürüldüğünü\" sorgulayan bir yıl bu. Her sistemin, her ilişkinin, her alışkanlığın altını mercekle inceleyeceksin — bu mercek sana hem rahatsızlık hem de netlik getirecek…",
+   "hazir": "Virgo opens the door to this year; you're standing on the threshold. Virgo rising stamps the year's overall spirit with precision, health awareness, service and discernment. This is a year for asking \"what actually works, and what am I only keeping up out of habit?\" You'll put every system, every relationship and every habit under the magnifying glass — and that lens will bring you both discomfort and clarity…"
   },
   {
    "id": 111,
-   "tur": "html",
-   "tr": "Bu yılın kapısını Başak burcu açıyor; eşikte duruyorsun. Başak Yükselen, yılın genel ruhuna titizlik, sağlık farkındalığı, hizmet ve ayırt etme gücünü damgalıyor. \"Neyin gerçekten işe yaradığını, neyin yalnızca alışkanlıktan sürdürüldüğünü\" sorgulayan bir yıl bu. Her sistemin, her ilişkinin, her alışkanlığın altını mercekle inceleyeceksin — bu mercek sana hem rahatsızlık hem de netlik getirecek…"
-  },
-  {
-   "id": 112,
    "tur": "html",
    "tr": "\n      <span class=\"pill\">🔮 Şu olaylar yaşanabilir…</span>\n      <span class=\"pill\">⚠️ Sorun ne olabilir…</span>\n      <span class=\"pill\">🌱 Bu sana ne öğretmek istiyor…</span>\n      <span class=\"pill\">✅ Çözüm ne olabilir…</span>\n    ",
    "hazir": "\n      <span class=\"pill\">🔮 What may happen…</span>\n      <span class=\"pill\">⚠️ What the problem may be…</span>\n      <span class=\"pill\">🌱 What this wants to teach you…</span>\n      <span class=\"pill\">✅ What the solution may be…</span>\n    "
   },
   {
-   "id": 113,
+   "id": 112,
    "tur": "html",
    "tr": "📄 3 sayfalık örnek raporu incele",
    "hazir": "📄 See the 3-page sample report"
   },
   {
-   "id": 114,
+   "id": 113,
    "tur": "html",
    "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle",
    "hazir": "A 3-page sample version · taken from a real report, using “Sample Person” details"
   },
   {
-   "id": 115,
+   "id": 114,
    "tur": "html",
    "tr": "Peki bu rapor neye dayanıyor?",
    "hazir": "So what is this report based on?"
   },
   {
-   "id": 116,
+   "id": 115,
    "tur": "html",
-   "tr": "Yorumun güvenilir olması için önce hesabın doğru olması gerekir. Raporun, tahminle değil; Güneşin doğum derecene döndüğü tam anın gerçek gökyüzüyle hazırlanır."
+   "tr": "Yorumun güvenilir olması için önce hesabın doğru olması gerekir. Raporun, tahminle değil; Güneşin doğum derecene döndüğü tam anın gerçek gökyüzüyle hazırlanır.",
+   "hazir": "For a reading to be reliable, the calculation has to be right first. Your report isn't built on guesswork; it's prepared with the real sky at the exact moment the Sun returns to your birth degree."
   },
   {
-   "id": 117,
+   "id": 116,
    "tur": "html",
    "tr": "Gerçek astronomik veri",
    "hazir": "Real astronomical data"
   },
   {
-   "id": 118,
+   "id": 117,
    "tur": "html",
    "tr": "Gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile, yüksek hassasiyetle hesaplanır. Tahmin yok.",
    "hazir": "Planet positions are calculated with high precision using the <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b>, the standard in professional astrology software. No guesswork."
   },
   {
+   "id": 118,
+   "tur": "html",
+   "tr": "Solar Return anı",
+   "hazir": "The Solar Return moment"
+  },
+  {
    "id": 119,
    "tur": "html",
-   "tr": "Solar Return anı"
+   "tr": "Güneşin, doğduğun andaki dereceye <b style=\"color:var(--dh-ink)\">tam olarak geri döndüğü an</b> hesaplanır — kişisel yılının başladığı gerçek an. Rapor bu haritayı okur.",
+   "hazir": "We calculate the moment the Sun <b style=\"color:var(--dh-ink)\">returns exactly to the degree</b> it held when you were born — the real moment your personal year begins. The report reads that chart."
   },
   {
    "id": 120,
-   "tur": "html",
-   "tr": "Güneşin, doğduğun andaki dereceye <b style=\"color:var(--dh-ink)\">tam olarak geri döndüğü an</b> hesaplanır — kişisel yılının başladığı gerçek an. Rapor bu haritayı okur."
-  },
-  {
-   "id": 121,
    "tur": "html",
    "tr": "En yaygın kullanılan yöntem",
    "hazir": "The most widely used method"
   },
   {
-   "id": 122,
+   "id": 121,
    "tur": "html",
    "tr": "Harita, dünya genelinde astrologların en çok tercih ettiği <b style=\"color:var(--dh-ink)\">Placidus ev sistemi</b> ve tropikal zodyak ile kurulur.",
    "hazir": "The chart is set up with the <b style=\"color:var(--dh-ink)\">Placidus house system</b>, the one astrologers around the world use most, and the tropical zodiac."
   },
   {
-   "id": 123,
+   "id": 122,
    "tur": "html",
    "tr": "Doğum haritanla birlikte",
    "hazir": "Together with your birth chart"
   },
   {
-   "id": 124,
+   "id": 123,
    "tur": "html",
-   "tr": "Solar Return haritan tek başına değil, <b style=\"color:var(--dh-ink)\">doğum haritanla karşılaştırmalı</b> okunur — bu yılki enerjilerin senin çekirdeğine nasıl dokunduğunu görürsün."
+   "tr": "Solar Return haritan tek başına değil, <b style=\"color:var(--dh-ink)\">doğum haritanla karşılaştırmalı</b> okunur — bu yılki enerjilerin senin çekirdeğine nasıl dokunduğunu görürsün.",
+   "hazir": "Your Solar Return chart isn't read on its own; it's read <b style=\"color:var(--dh-ink)\">side by side with your birth chart</b> — so you see how this year's energies touch your core."
   },
   {
-   "id": 125,
+   "id": 124,
    "tur": "html",
    "tr": "Sadece metin değil — görsel bir bütün",
    "hazir": "Not just text — a visual whole"
   },
   {
+   "id": 125,
+   "tur": "html",
+   "tr": "Raporda, o yılın vurgularını tek bakışta gösteren kişisel potansiyel göstergelerin yer alır. (Aşağıdaki değerler örnektir; seninkiler haritana göre hesaplanır.)",
+   "hazir": "The report includes personal potential indicators that show the year's emphases at a glance. (The values below are examples; yours are calculated from your chart.)"
+  },
+  {
    "id": 126,
    "tur": "html",
-   "tr": "Raporda, o yılın vurgularını tek bakışta gösteren kişisel potansiyel göstergelerin yer alır. (Aşağıdaki değerler örnektir; seninkiler haritana göre hesaplanır.)"
+   "tr": "Dönüşüm Kapasitesi<small>Yılın derin değişim gücü</small>",
+   "hazir": "Capacity for Transformation<small>The year's power for deep change</small>"
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "Dönüşüm Kapasitesi<small>Yılın derin değişim gücü</small>"
+   "tr": "Zihinsel Çeviklik<small>Öğrenme ve iletişim yılı</small>",
+   "hazir": "Mental Agility<small>A year of learning and communication</small>"
   },
   {
    "id": 128,
    "tur": "html",
-   "tr": "Zihinsel Çeviklik<small>Öğrenme ve iletişim yılı</small>"
+   "tr": "Kariyer Yönelim Netliği<small>Mesleki görünürlük</small>",
+   "hazir": "Career Direction Clarity<small>Professional visibility</small>"
   },
   {
    "id": 129,
    "tur": "html",
-   "tr": "Kariyer Yönelim Netliği<small>Mesleki görünürlük</small>"
+   "tr": "İlişki Büyüme Alanı<small>Bu yıl aktif çalışma alanı</small>",
+   "hazir": "Room for Growth in Relationships<small>An active area of work this year</small>"
   },
   {
    "id": 130,
-   "tur": "html",
-   "tr": "İlişki Büyüme Alanı<small>Bu yıl aktif çalışma alanı</small>"
-  },
-  {
-   "id": 131,
    "tur": "html",
    "tr": "Bu oranlar bir ölçüm değil; haritandaki vurguları görselleştiren sembolik göstergelerdir.",
    "hazir": "These percentages aren't a measurement; they're symbolic indicators that visualize the emphases in your chart."
   },
   {
-   "id": 132,
+   "id": 131,
    "tur": "html",
    "tr": "Kimler için?",
    "hazir": "Who is it for?"
   },
   {
+   "id": 132,
+   "tur": "html",
+   "tr": "Yeni yaşına hazırlanan",
+   "hazir": "Getting ready for a new age"
+  },
+  {
    "id": 133,
    "tur": "html",
-   "tr": "Yeni yaşına hazırlanan"
+   "tr": "Doğum günü çevresinde, önündeki yılın haritasını görmek isteyenler için.",
+   "hazir": "For anyone who wants to see the chart of the year ahead around their birthday."
   },
   {
    "id": 134,
    "tur": "html",
-   "tr": "Doğum günü çevresinde, önündeki yılın haritasını görmek isteyenler için."
+   "tr": "Yıllık yol haritası isteyen",
+   "hazir": "Wanting an annual roadmap"
   },
   {
    "id": 135,
    "tur": "html",
-   "tr": "Yıllık yol haritası isteyen"
+   "tr": "Önündeki 12 ayı tema tema, dönem dönem planlamak isteyenlere.",
+   "hazir": "For anyone who wants to plan the next 12 months theme by theme, period by period."
   },
   {
    "id": 136,
    "tur": "html",
-   "tr": "Önündeki 12 ayı tema tema, dönem dönem planlamak isteyenlere."
+   "tr": "Anlamlı bir doğum günü hediyesi arayan",
+   "hazir": "Looking for a meaningful birthday gift"
   },
   {
    "id": 137,
    "tur": "html",
-   "tr": "Anlamlı bir doğum günü hediyesi arayan"
+   "tr": "Sevdiğin biri için: yeni yaşına özel, kişisel bir yıl haritası.",
+   "hazir": "For someone you love: a personal year chart made for their new age."
   },
   {
    "id": 138,
-   "tur": "html",
-   "tr": "Sevdiğin biri için: yeni yaşına özel, kişisel bir yıl haritası."
-  },
-  {
-   "id": 139,
    "tur": "html",
    "tr": "Nasıl çalışır?",
    "hazir": "How does it work?"
   },
   {
-   "id": 140,
+   "id": 139,
    "tur": "html",
    "tr": "Üç adımda raporun e-postanda.",
    "hazir": "Your report in your inbox in three steps."
   },
   {
-   "id": 141,
+   "id": 140,
    "tur": "html",
    "tr": "Bilgilerini gir",
    "hazir": "Enter your details"
   },
   {
-   "id": 142,
+   "id": 141,
    "tur": "html",
    "tr": "Doğum tarihi, saati ve yerin — 30 saniye sürer. Saatini bilmiyorsan da alabilirsin.",
    "hazir": "Your birth date, time and place — it takes 30 seconds. You can order even if you don’t know your birth time."
   },
   {
-   "id": 143,
+   "id": 142,
    "tur": "html",
    "tr": "Güvenle öde",
    "hazir": "Pay securely"
   },
   {
-   "id": 144,
+   "id": 143,
    "tur": "html",
    "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz.",
    "hazir": "Complete your payment by card through our secure checkout. Your card details are never stored."
   },
   {
-   "id": 145,
+   "id": 144,
    "tur": "html",
    "tr": "Hazır olunca e-postanda",
    "hazir": "In your inbox when it’s ready"
   },
   {
-   "id": 146,
+   "id": 145,
    "tur": "html",
    "tr": "Raporun sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin.",
    "hazir": "Your report is prepared just for you and sent to your inbox as a PDF when it’s ready. It’s yours to keep."
   },
   {
-   "id": 147,
+   "id": 146,
    "tur": "html",
-   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=solar_return\">✦ Yıl Raporumu Hazırlat — ₺200</a>\n  "
+   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=solar_return\">✦ Yıl Raporumu Hazırlat — ₺200</a>\n  ",
+   "hazir": "\n    <a class=\"dh-btn\" href=\"order.html?type=solar_return\">✦ Get My Solar Return Report — {{PRICE:solar_return}}</a>\n  "
   },
   {
-   "id": 148,
+   "id": 147,
    "tur": "html",
    "tr": "Sıkça sorulan sorular",
    "hazir": "Frequently asked questions"
   },
   {
-   "id": 149,
+   "id": 148,
    "tur": "html",
    "tr": "Aklına takılanların cevabı burada.",
    "hazir": "Answers to the questions on your mind."
   },
   {
-   "id": 150,
+   "id": 149,
    "tur": "html",
    "tr": "Satın almadan önce örnek rapor görebilir miyim?",
    "hazir": "Can I see a sample report before I buy?"
   },
   {
-   "id": 151,
+   "id": 150,
    "tur": "html",
    "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır.",
    "hazir": "Yes. Use the “See the 3-page sample report” button on this page to open a 3-page sample version taken from a real report, using “Sample Person” details. The sample shows you 3 pages of the report; yours is fully personalized and prepared at full length."
   },
   {
+   "id": 151,
+   "tur": "html",
+   "tr": "Solar Return raporunu ne zaman almalıyım?",
+   "hazir": "When should I get a Solar Return report?"
+  },
+  {
    "id": 152,
    "tur": "html",
-   "tr": "Solar Return raporunu ne zaman almalıyım?"
+   "tr": "En anlamlı zamanı doğum günün çevresidir (birkaç hafta öncesi ya da sonrası), çünkü kişisel yılın o dönemde başlar. Ancak yılın herhangi bir noktasında da alabilirsin — rapor, içinde bulunduğun kişisel yılın haritasını okur.",
+   "hazir": "The most meaningful time is around your birthday (a few weeks before or after), because that's when your personal year begins. But you can order it at any point in the year — the report reads the chart of the personal year you're in."
   },
   {
    "id": 153,
    "tur": "html",
-   "tr": "En anlamlı zamanı doğum günün çevresidir (birkaç hafta öncesi ya da sonrası), çünkü kişisel yılın o dönemde başlar. Ancak yılın herhangi bir noktasında da alabilirsin — rapor, içinde bulunduğun kişisel yılın haritasını okur."
+   "tr": "Doğum haritası (natal) raporundan farkı ne?",
+   "hazir": "How is it different from a birth chart (natal) report?"
   },
   {
    "id": 154,
    "tur": "html",
-   "tr": "Doğum haritası (natal) raporundan farkı ne?"
+   "tr": "Doğum haritası \"kim olduğunu\" anlatır ve ömür boyu sabittir. Solar Return ise \"bu yıl ne olacak\" sorusuna bakar: her yıl yeniden çıkarılır ve o yıla özel temaları, fırsatları gösterir. İkisi birbirini tamamlar — Solar Return, doğum haritanın üzerine o yılın enerjisini yerleştirir.",
+   "hazir": "Your birth chart describes \"who you are\" and is fixed for life. A Solar Return looks at \"what will this year bring?\": it's cast fresh every year and shows the themes and opportunities specific to that year. The two complement each other — the Solar Return lays that year's energy over your birth chart."
   },
   {
    "id": 155,
-   "tur": "html",
-   "tr": "Doğum haritası \"kim olduğunu\" anlatır ve ömür boyu sabittir. Solar Return ise \"bu yıl ne olacak\" sorusuna bakar: her yıl yeniden çıkarılır ve o yıla özel temaları, fırsatları gösterir. İkisi birbirini tamamlar — Solar Return, doğum haritanın üzerine o yılın enerjisini yerleştirir."
-  },
-  {
-   "id": 156,
    "tur": "html",
    "tr": "Doğum saatimi bilmiyorum, yine de alabilir miyim?",
    "hazir": "I don’t know my birth time. Can I still order?"
   },
   {
-   "id": 157,
+   "id": 156,
    "tur": "html",
    "tr": "Alabilirsin. Saatini bilmiyorsan varsayılan olarak 12:00 kullanılır; gezegen konumların doğru hesaplanır. Yalnızca yükselen ve ev konumları saate bağlı olduğu için tam kesinlik taşımayabilir. Saatini biliyorsan girmen raporu belirgin şekilde isabetli kılar.",
    "hazir": "Yes. If you don't know your birth time, 12:00 noon is used by default and your planet positions are still calculated correctly. Only the rising sign and house positions depend on the time, so they may not be fully precise. If you do know your time, entering it makes the report noticeably more accurate."
   },
   {
+   "id": 157,
+   "tur": "html",
+   "tr": "Her yıl farklı mı çıkıyor?",
+   "hazir": "Is it different every year?"
+  },
+  {
    "id": 158,
    "tur": "html",
-   "tr": "Her yıl farklı mı çıkıyor?"
+   "tr": "Evet. Güneş her yıl aynı dereceye dönse de gökyüzünün geri kalanı (Ay, gezegenler, yükselen, evler) her yıl tamamen farklıdır. Bu yüzden her yılın Solar Return'ü kendine özgü bir hikâye anlatır.",
+   "hazir": "Yes. Even though the Sun returns to the same degree every year, the rest of the sky (the Moon, the planets, the Ascendant, the houses) is completely different each time. That's why every year's Solar Return tells a story of its own."
   },
   {
    "id": 159,
-   "tur": "html",
-   "tr": "Evet. Güneş her yıl aynı dereceye dönse de gökyüzünün geri kalanı (Ay, gezegenler, yükselen, evler) her yıl tamamen farklıdır. Bu yüzden her yılın Solar Return'ü kendine özgü bir hikâye anlatır."
-  },
-  {
-   "id": 160,
    "tur": "html",
    "tr": "Raporum ne kadar sürede ve hangi formatta gelir?",
    "hazir": "How soon will my report arrive, and in what format?"
   },
   {
-   "id": 161,
+   "id": 160,
    "tur": "html",
-   "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir (14+ sayfa). Gelen kutunda göremezsen spam / gereksiz klasörünü kontrol etmeyi unutma."
+   "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir (14+ sayfa). Gelen kutunda göremezsen spam / gereksiz klasörünü kontrol etmeyi unutma.",
+   "hazir": "Once your payment is confirmed, your report is prepared just for you and emailed to you as a PDF when it's ready (14+ pages). If you don't see it in your inbox, remember to check your spam or junk folder."
   },
   {
-   "id": 162,
+   "id": 161,
    "tur": "html",
    "tr": "İade veya iptal mümkün mü?",
    "hazir": "Can I get a refund or cancel?"
   },
   {
-   "id": 163,
+   "id": 162,
    "tur": "html",
    "tr": "Raporlar sana özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>.",
    "hazir": "Reports are personalized digital products created on demand, so they can't be refunded once they've been generated. But if a technical error means your report isn't generated or doesn't reach you, we'll generate it again or refund you. You'll find the details in our <a href=\"mesafeli-satis.html\">Terms of Sale</a>."
   },
   {
-   "id": 164,
+   "id": 163,
    "tur": "attr",
    "tr": "Konuyu yakından tanı",
    "ad": "aria-label",
    "hazir": "Get to know the topic"
   },
   {
-   "id": 165,
+   "id": 164,
    "tur": "html",
    "tr": "Konuyu yakından tanı",
    "hazir": "Get to know the topic"
   },
   {
-   "id": 166,
+   "id": 165,
    "tur": "html",
    "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır.",
    "hazir": "Before you get your report, or while you read it, these guides and free tools explain the basics in plain language."
   },
   {
-   "id": 167,
+   "id": 166,
    "tur": "html",
-   "tr": "<a href=\"/2027-burc-yorumlari.html\">2027 burç yorumları</a><a href=\"/jupiter-astrolojide.html\">Jüpiter astrolojide</a><a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir?</a>"
+   "tr": "<a href=\"/2027-burc-yorumlari.html\">2027 burç yorumları</a><a href=\"/jupiter-astrolojide.html\">Jüpiter astrolojide</a><a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir?</a>",
+   "hazir": "<a href=\"/2027-burc-yorumlari.html\">2027 horoscopes</a><a href=\"/jupiter-astrolojide.html\">Jupiter in astrology</a><a href=\"/dogum-haritasi-nedir.html\">What is a birth chart?</a>"
   },
   {
-   "id": 168,
+   "id": 167,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 169,
+   "id": 168,
    "tur": "html",
    "tr": "Tamamlayıcı raporlar",
    "hazir": "Complementary reports"
   },
   {
-   "id": 170,
+   "id": 169,
    "tur": "html",
    "tr": "Bu raporla birlikte iyi gider",
    "hazir": "Pairs well with this report"
   },
   {
-   "id": 171,
+   "id": 170,
    "tur": "html",
    "tr": "<b>Progresyon — Ruhsal Olgunlaşma Haritası</b><span>Hayat döngündeki evren, progres Ay&#x27;ın 3 yıllık takvimi ve yaklaşan dönüm noktaları.</span><em>12+ sayfa PDF · ₺300</em>",
    "hazir": "<b>Progressions — Your Inner Growth Chart</b><span>The stage you’re at in your life cycle, a 3-year calendar of your progressed Moon and the turning points coming up.</span><em>12+ page PDF · {{PRICE:progresyon}}</em>"
   },
   {
-   "id": 172,
+   "id": 171,
    "tur": "html",
    "tr": "<b>Transit Raporu (12 Aylık Öngörü)</b><span>Önümüzdeki 12 ayı ev geçişleri ve açılarla tarih tarih anlatan öngörü raporu.</span><em>11+ sayfa PDF · ₺250</em>",
    "hazir": "<b>Transit Report (12-Month Forecast)</b><span>A forecast report that walks you through the next 12 months date by date, with house transits and aspects.</span><em>11+ page PDF · {{PRICE:transit}}</em>"
   },
   {
-   "id": 173,
+   "id": 172,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
+   "id": 173,
+   "tur": "html",
+   "tr": "Yeni yılına hazırlıklı başla",
+   "hazir": "Start your new year prepared"
+  },
+  {
    "id": 174,
    "tur": "html",
-   "tr": "Yeni yılına hazırlıklı başla"
+   "tr": "Güneşin doğum derecene döndüğü an, önündeki 12 ayın tohumunu taşıyor. Gel, birlikte okuyalım.",
+   "hazir": "The moment the Sun returns to your birth degree carries the seeds of the 12 months ahead. Come, let's read it together."
   },
   {
    "id": 175,
    "tur": "html",
-   "tr": "Güneşin doğum derecene döndüğü an, önündeki 12 ayın tohumunu taşıyor. Gel, birlikte okuyalım."
+   "tr": "<b>₺200</b> · tek seferlik ödeme",
+   "hazir": "<b>{{PRICE:solar_return}}</b> · one-time payment"
   },
   {
    "id": 176,
    "tur": "html",
-   "tr": "<b>₺200</b> · tek seferlik ödeme"
+   "tr": "✦ Yıl Raporumu Hazırlat",
+   "hazir": "✦ Get My Solar Return Report"
   },
   {
    "id": 177,
-   "tur": "html",
-   "tr": "✦ Yıl Raporumu Hazırlat"
-  },
-  {
-   "id": 178,
    "tur": "html",
    "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin",
    "hazir": "Delivered to your inbox when ready · a PDF that’s yours to keep"
   },
   {
-   "id": 179,
+   "id": 178,
    "tur": "html",
    "tr": "\n    Bu rapor öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  ",
    "hazir": "\n    This report is meant for self-awareness and guidance. It is not a definitive prediction and is not a substitute for medical, psychological, legal or financial advice. Your decisions are always your own.\n  "
   },
   {
-   "id": 180,
+   "id": 179,
    "tur": "html",
    "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n",
    "hazir": "\n  © 2026 Astro Yuvam — All rights reserved.<br>\n  <a href=\"/hakkimizda.html\">About Us</a> · <a href=\"/fiyatlar.html\">Prices</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Free Tools</a><br>\n  <a href=\"gizlilik-kvkk.html\">Privacy Policy</a> ·\n  <a href=\"mesafeli-satis.html\">Distance Sales Agreement</a>\n"
   },
   {
-   "id": 181,
+   "id": 180,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 182,
+   "id": 181,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 183,
+   "id": 182,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 184,
+   "id": 183,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

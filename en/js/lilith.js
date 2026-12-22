@@ -156,7 +156,7 @@
         var d = Math.abs(fark(lm, hedef[a]));
         if (d <= 5) acilar.push({ a: a, t: "conjunction", o: d });
         else if (Math.abs(d - 180) <= 5) acilar.push({ a: a, t: "opposition", o: Math.abs(d - 180) });
-        else if (Math.abs(d - 90) <= 3) acilar.push({ a: a, t: "kare", o: Math.abs(d - 90) });
+        else if (Math.abs(d - 90) <= 3) acilar.push({ a: a, t: "square", o: Math.abs(d - 90) });
         else if (Math.abs(d - 120) <= 3) acilar.push({ a: a, t: "trine", o: Math.abs(d - 120) });
       });
       acilar.sort(function (x, y) { return x.o - y.o; });
@@ -169,7 +169,7 @@
         else if (x.t === "opposition" && x.a === "Ascendant") yorum = "Lilith sits exactly opposite your Ascendant, which puts it on the Descendant (the start of the 7th house). Relationships, marriage and partnerships are an intense, transformative area of your life: you may meet strong, unconventional partners, and you learn to hold on to equality and to yourself in a relationship.";
         else if (x.t === "opposition" && x.a === "MC") yorum = "Lilith sits exactly opposite your MC, which puts it on the IC (the start of the 4th house). Family, home and roots run deep and intense for you; building your own home on your own terms is a freeing path.";
         else if (x.t === "opposition") yorum = "Lilith, " + tm + ": these two face each other across your chart. This tension often plays out through relationships and the people you meet: an intensity in others that bothers or fascinates you can point to a side of yourself you haven’t owned. Once you find the balance, this axis becomes a powerful source of self-awareness.";
-        else if (x.t === "kare") yorum = "Lilith, " + tm + ": these two form a square. There’s tension inside you, and a strong driving force. Something you’ve pushed down in this area resurfaces from time to time; used consciously, that energy turns into real motivation.";
+        else if (x.t === "square") yorum = "Lilith, " + tm + ": these two form a square. There’s tension inside you, and a strong driving force. Something you’ve pushed down in this area resurfaces from time to time; used consciously, that energy turns into real motivation.";
         else yorum = "Lilith, " + tm + ": these two form a trine and flow together easily. You can express Lilith’s courage and originality naturally in this area.";
         return '<div class="li-kart"><div class="li-kb">' + esc(x.a) + " · " + x.t + " · " + x.o.toFixed(1).replace(".", ",") + "°</div><p>" + esc(yorum) + "</p></div>";
       }).join("") : '<p class="li-kucuk">Lilith makes no tight aspects to the Sun, Moon, planets, Ascendant or MC. In that case, Lilith’s sign and house carry the most weight.</p>');
@@ -191,7 +191,7 @@
       Object.keys(hedefler).forEach(function (a) { var t = ulas(hedefler[a], bugun - 20); if (t - bugun < 3652) olay.push({ jd: t, a: a }); });
       olay.sort(function (x, y) { return x.jd - y.jd; });
       trHtml = '<div class="li-bolum-b">Lilith crossing key points in your chart in the years ahead</div><ol class="li-liste">' + olay.map(function (o) {
-        return "<li><time>" + trT(dateOf(o.jd)) + "</time><div><b>Transit Lilith on your natal " + esc(o.a) + "</b><span>" + esc(TRANSIT[o.a] || "") + "</span></div></li>";
+        return "<li><time>" + trT(dateOf(o.jd)) + "</time><div><b>Transit Lilith, natal " + esc(o.a) + "</b><span>" + esc(TRANSIT[o.a] || "") + "</span></div></li>";
       }).join("") + "</ol>";
     }
     var ozet = "Lilith'im " + BN[bm] + (ev ? ", " + ev + "H" : "");
@@ -296,7 +296,7 @@
         var i = Math.max(0, Math.min(365, Math.round((px - sol) / iw * 365))), p = veri[i], x = X(i), y = Y(p[1]);
         gx.setAttribute("x1", x); gx.setAttribute("x2", x); gx.setAttribute("visibility", "visible"); gn.setAttribute("cx", x); gn.setAttribute("cy", y); gn.setAttribute("visibility", "visible");
         var lt = gercek(p[0]), lm = ortalama(p[0]);
-        ip.innerHTML = "<b>" + trT(dateOf(p[0])) + "</b><br>True: " + BN[sg(lt)] + " " + derece(lt) + "<br>Ortalama: " + BN[sg(lm)] + " " + derece(lm) + "<br>Fark: " + (p[1] > 0 ? "+" : "") + p[1].toFixed(1).replace(".", ",") + "°";
+        ip.innerHTML = "<b>" + trT(dateOf(p[0])) + "</b><br>True: " + BN[sg(lt)] + " " + derece(lt) + "<br>Mean: " + BN[sg(lm)] + " " + derece(lm) + "<br>Difference: " + (p[1] > 0 ? "+" : "") + p[1].toFixed(1).replace(".", ",") + "°";
         ip.style.left = Math.max(16, Math.min(84, x / W * 100)) + "%"; ip.style.top = Math.max(78, y / H * r.height) + "px"; ip.style.opacity = 1;
       }
       function gizle() { gx.setAttribute("visibility", "hidden"); gn.setAttribute("visibility", "hidden"); ip.style.opacity = 0; }

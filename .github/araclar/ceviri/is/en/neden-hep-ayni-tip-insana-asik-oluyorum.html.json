@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Neden Hep Aynı Tip İnsana Âşık Oluyorum? Venüs Burcuna Göre Aşk Döngün | Astro Yuvam"
+   "tr": "Neden Hep Aynı Tip İnsana Âşık Oluyorum? Venüs Burcuna Göre Aşk Döngün | Astro Yuvam",
+   "hazir": "Why Do I Keep Falling for the Same Type? Venus Sign Guide | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Neden hep aynı tip insana âşık oluyorum, neden ilişkilerim hep aynı yerde bitiyor? Venüs burcun, Mars, Ay ve 7. evin aşk döngünü nasıl anlattığını keşfet; 12 Venüs burcu için etkileşimli rehber.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Why do I keep falling for the same type? See what your Venus sign, Mars, Moon and 7th house say about your love pattern, with a guide to all 12 Venus signs."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Neden Hep Aynı Tip İnsana Âşık Oluyorum?",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Why Do I Keep Falling for the Same Type?"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Neden hep aynı tip insana âşık oluyorum, neden ilişkilerim hep aynı yerde bitiyor? Venüs burcun, Mars, Ay ve 7. evin aşk döngünü nasıl anlattığını keşfet; 12 Venüs burcu için etkileşimli rehber.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Why do I keep falling for the same type? See what your Venus sign, Mars, Moon and 7th house say about your love pattern, with a guide to all 12 Venus signs."
   },
   {
    "id": 9,
@@ -66,6 +71,16 @@
     "astroyuvam.com",
     "TR",
     "tr"
+   ],
+   "hazir": [
+    "Why Do I Keep Falling for the Same Type?",
+    "Why do I keep falling for the same type? See what your Venus sign, Mars, Moon and 7th house say about your love pattern, with a guide to all 12 Venus signs.",
+    "Astro Yuvam",
+    "Astro Yuvam",
+    "AstroYuvam",
+    "astroyuvam.com",
+    "Worldwide",
+    "en"
    ]
   },
   {
@@ -80,6 +95,16 @@
     "7. ev evliliğin ve ciddi ilişkilerin evidir; Alçalan burç, karşında görmeyi beklediğin ama çoğu zaman kendinde bastırdığın özellikleri temsil eder. Bu yüzden insanlar sık sık Alçalan burçlarının özelliklerini taşıyan partnerlere çekilir.",
     "Döngüyü kırmak mümkün mü?",
     "Evet. Harita bir kader değil, bir ayna gibidir. Hangi özelliklere neden çekildiğini, hangi ihtiyacını karşılamaya çalıştığını gördüğünde, aynı çekimi sağlıklı bir seçime dönüştürmek mümkün olur."
+   ],
+   "hazir": [
+    "Why do I keep falling for the same type of person?",
+    "In astrology, who you're drawn to in love is described mostly by your Venus sign and house, your desire by Mars, your emotional needs by the Moon, and the type of person who shows up in your life by the 7th house (the Descendant). When these placements stay unconscious, people live through the same kind of relationship again and again. Noticing the pattern is the first step to changing it.",
+    "How do I find my Venus sign?",
+    "Your Venus sign is determined by your birth date; it's usually accurate even if you don't know your birth time. In our free birth chart tool you can see Venus's sign, degree and house along with all your other planets. We also cover both planets together in our article on Venus and Mars signs.",
+    "What do the 7th house and the Descendant say about love?",
+    "The 7th house is the house of marriage and serious relationships; the Descendant represents the qualities you expect to see in a partner but often push down in yourself. That's why people are so often drawn to partners who carry the traits of their Descendant sign.",
+    "Is it possible to break the cycle?",
+    "Yes. A chart isn't a fate; it's more like a mirror. Once you see which qualities you're drawn to and why, and which need you're trying to meet, you can turn that same pull into a healthy choice."
    ]
   },
   {
@@ -96,6 +121,11 @@
     "Astro Yuvam",
     "Yıldız Günlüğü",
     "Neden Hep Aynı Tip İnsana Âşık Oluyorum?"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Star Journal",
+    "Why Do I Keep Falling for the Same Type?"
    ]
   },
   {
@@ -151,488 +181,512 @@
   {
    "id": 21,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 22,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 23,
+   "id": 22,
    "tur": "attr",
    "tr": "Sayfa yolu",
    "ad": "aria-label",
    "hazir": "Breadcrumb"
   },
   {
-   "id": 24,
+   "id": 23,
    "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#ask-iliski\">Aşk &amp; İlişki</a><span class=\"ay\">›</span><span aria-current=\"page\">Neden Hep Aynı Tip İnsana Âşık Oluyorum?</span>"
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#ask-iliski\">Aşk &amp; İlişki</a><span class=\"ay\">›</span><span aria-current=\"page\">Neden Hep Aynı Tip İnsana Âşık Oluyorum?</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Star Journal</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#ask-iliski\">Love &amp; Relationships</a><span class=\"ay\">›</span><span aria-current=\"page\">Why Do I Keep Falling for the Same Type?</span>"
   },
   {
-   "id": 25,
+   "id": 24,
    "tur": "html",
    "tr": "Hayat Soruları",
    "hazir": "Life Questions"
   },
   {
-   "id": 26,
+   "id": 25,
    "tur": "html",
-   "tr": "Neden Hep Aynı Tip İnsana Âşık Oluyorum?"
+   "tr": "Neden Hep Aynı Tip İnsana Âşık Oluyorum?",
+   "hazir": "Why Do I Keep Falling for the Same Type?"
   },
   {
-   "id": 27,
+   "id": 26,
    "tur": "html",
    "tr": "Güncelleme: 29 Eylül 2026",
    "hazir": "Updated: September 29, 2026"
   },
   {
+   "id": 27,
+   "tur": "html",
+   "tr": "Farklı isimler, farklı şehirler… ama hikâye hep aynı yerde düğümleniyor. Astroloji bu tekrarın arkasındaki çekimi Venüs, Mars ve 7. ev üzerinden okur.",
+   "hazir": "Different names, different cities… but the story always gets tangled in the same place. Astrology reads the pull behind this repetition through Venus, Mars and the 7th house."
+  },
+  {
    "id": 28,
    "tur": "html",
-   "tr": "Farklı isimler, farklı şehirler… ama hikâye hep aynı yerde düğümleniyor. Astroloji bu tekrarın arkasındaki çekimi Venüs, Mars ve 7. ev üzerinden okur."
+   "tr": "<b>Kısa cevap:</b> Aşkta kime çekildiğini en çok <b>Venüs burcun</b>, arzunu <b>Mars</b>, duygusal ihtiyaçlarını <b>Ay</b> ve karşına çıkan insan tipini <b>7. ev</b> anlatır. Bu yerleşimler fark edilmediğinde aynı tip ilişki tekrar eder. Aşağıdan Venüs burcunu seç; çekildiğin tipi, tekrarlayan döngünü ve seni gerçekten besleyeni gör.",
+   "hazir": "<b>Short answer:</b> who you're drawn to in love is described mostly by your <b>Venus sign</b>, your desire by <b>Mars</b>, your emotional needs by the <b>Moon</b>, and the type of person who shows up in your life by the <b>7th house</b>. When these placements go unnoticed, the same kind of relationship repeats. Pick your Venus sign below to see the type you're drawn to, the cycle you keep repeating and what truly nourishes you."
   },
   {
    "id": 29,
-   "tur": "html",
-   "tr": "<b>Kısa cevap:</b> Aşkta kime çekildiğini en çok <b>Venüs burcun</b>, arzunu <b>Mars</b>, duygusal ihtiyaçlarını <b>Ay</b> ve karşına çıkan insan tipini <b>7. ev</b> anlatır. Bu yerleşimler fark edilmediğinde aynı tip ilişki tekrar eder. Aşağıdan Venüs burcunu seç; çekildiğin tipi, tekrarlayan döngünü ve seni gerçekten besleyeni gör."
-  },
-  {
-   "id": 30,
    "tur": "html",
    "tr": "Etkileşimli rehber",
    "hazir": "Interactive guide"
   },
   {
+   "id": 30,
+   "tur": "html",
+   "tr": "Venüs burcun hangisi?",
+   "hazir": "What's your Venus sign?"
+  },
+  {
    "id": 31,
    "tur": "html",
-   "tr": "Venüs burcun hangisi?"
+   "tr": "♈︎ Koç",
+   "hazir": "♈︎ Aries"
   },
   {
    "id": 32,
-   "tur": "html",
-   "tr": "♈︎ Koç",
-   "hazir": "♈︎ The Ram"
-  },
-  {
-   "id": 33,
    "tur": "html",
    "tr": "♉︎ Boğa",
    "hazir": "♉︎ Taurus"
   },
   {
-   "id": 34,
+   "id": 33,
    "tur": "html",
    "tr": "♊︎ İkizler",
-   "hazir": "♊︎ The Twins"
+   "hazir": "♊︎ Gemini"
   },
   {
-   "id": 35,
+   "id": 34,
    "tur": "html",
    "tr": "♋︎ Yengeç",
    "hazir": "♋︎ The Crab"
   },
   {
-   "id": 36,
+   "id": 35,
    "tur": "html",
    "tr": "♌︎ Aslan",
    "hazir": "♌︎ Leo"
   },
   {
-   "id": 37,
+   "id": 36,
    "tur": "html",
    "tr": "♍︎ Başak",
    "hazir": "♍︎ Virgo"
   },
   {
-   "id": 38,
+   "id": 37,
    "tur": "html",
    "tr": "♎︎ Terazi",
    "hazir": "♎︎ The Scales"
   },
   {
-   "id": 39,
+   "id": 38,
    "tur": "html",
    "tr": "♏︎ Akrep",
    "hazir": "♏︎ Scorpio"
   },
   {
-   "id": 40,
+   "id": 39,
    "tur": "html",
    "tr": "♐︎ Yay",
    "hazir": "♐︎ The Archer"
   },
   {
-   "id": 41,
+   "id": 40,
    "tur": "html",
    "tr": "♑︎ Oğlak",
    "hazir": "♑︎ The Sea-Goat"
   },
   {
-   "id": 42,
+   "id": 41,
    "tur": "html",
    "tr": "♒︎ Kova",
-   "hazir": "♒︎ The Water Bearer"
+   "hazir": "♒︎ Aquarius"
   },
   {
-   "id": 43,
+   "id": 42,
    "tur": "html",
    "tr": "♓︎ Balık",
    "hazir": "♓︎ Pisces"
   },
   {
+   "id": 43,
+   "tur": "html",
+   "tr": "♈︎ Venüs Koç: Heyecan ve kovalamaca",
+   "hazir": "♈︎ Venus in Aries: Excitement and the chase"
+  },
+  {
    "id": 44,
    "tur": "html",
-   "tr": "♈︎ Venüs Koç: Heyecan ve kovalamaca"
+   "tr": "<b>Çekildiğin:</b> Cesur, doğrudan, enerjik insanlara; ilk kıvılcıma.",
+   "hazir": "<b>What draws you:</b> Bold, direct, energetic people; that first spark."
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "<b>Çekildiğin:</b> Cesur, doğrudan, enerjik insanlara; ilk kıvılcıma."
+   "tr": "<b>Tekrarlayan döngü:</b> Heyecan bitince ilginin de bitmesi; ‘ulaşılmaz olanı’ kovalamak.",
+   "hazir": "<b>The cycle you repeat:</b> Losing interest once the excitement fades; chasing ‘the one you can't have.’"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "<b>Tekrarlayan döngü:</b> Heyecan bitince ilginin de bitmesi; ‘ulaşılmaz olanı’ kovalamak."
+   "tr": "<b>Seni gerçekten besleyen:</b> Kıvılcımın yanında sabrı da seven biri seni uzun vadede besler.",
+   "hazir": "<b>What truly nourishes you:</b> Someone who loves patience as much as the spark will nourish you in the long run."
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "<b>Seni gerçekten besleyen:</b> Kıvılcımın yanında sabrı da seven biri seni uzun vadede besler."
+   "tr": "Venüs burcunu bilmiyorsan <a href=\"/dogum-haritasi-hesaplama.html\">ücretsiz doğum haritanda</a> hemen görebilirsin; doğum saati bilinmese de çoğu zaman doğru çıkar.",
+   "hazir": "If you don't know your Venus sign, you can see it right away in your <a href=\"/dogum-haritasi-hesaplama.html\">free birth chart</a>; it's usually accurate even without a birth time."
   },
   {
    "id": 48,
-   "tur": "html",
-   "tr": "Venüs burcunu bilmiyorsan <a href=\"/dogum-haritasi-hesaplama.html\">ücretsiz doğum haritanda</a> hemen görebilirsin; doğum saati bilinmese de çoğu zaman doğru çıkar."
-  },
-  {
-   "id": 49,
    "tur": "js",
    "tr": "\"Koç\"",
    "baglam": "(function(){var V={\"Koç\": \"<p class=\\\"hy-bs\\\">♈︎ Venüs Koç: Heyecan ve kovalamaca</p><p><b>Çekildiğin:</"
   },
   {
-   "id": 50,
+   "id": 49,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">♈︎ Venüs Koç: Heyecan ve kovalamaca</p><p><b>Çekildiğin:</b> Cesur, doğrudan, enerjik insanlara; ilk kıvılcıma.</p><p class=\\\"dikkat\\\"><b>Tekrarlayan döngü:</b> Heyecan bitince ilginin de bitmesi; ‘ulaşılmaz olanı’ kovalamak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Kıvılcımın yanında sabrı da seven biri seni uzun vadede besler.</p>\"",
    "baglam": "(function(){var V={\"Koç\": \"<p class=\\\"hy-bs\\\">♈︎ Venüs Koç: Heyecan ve kovalamaca</p><p><b>Çekildiğin:</b> Cesur, doğrudan, enerjik insanlara; ilk kıvılcıma.</p><p class=\\\"dikkat\\\"><b>Tekrarlayan döngü:</b> Heyecan bitince ilginin de bitmesi; ‘ulaşılmaz olanı’ kovalamak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Kıvılcımın yanında sabrı da seven biri seni uzun vadede besler.</p>\", \"Boğa\": \"<p class=\\\"hy-bs\\\">♉︎ Venüs Boğa: Güven ve dokunuş</p><p><b>Çekildiği"
   },
   {
-   "id": 51,
+   "id": 50,
    "tur": "js",
    "tr": "\"Boğa\"",
    "baglam": "olanı’ kovalamak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Kıvılcımın yanında sabrı da seven biri seni uzun vadede besler.</p>\", \"Boğa\": \"<p class=\\\"hy-bs\\\">♉︎ Venüs Boğa: Güven ve dokunuş</p><p><b>Çekildiğin:</b> S"
   },
   {
-   "id": 52,
+   "id": 51,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">♉︎ Venüs Boğa: Güven ve dokunuş</p><p><b>Çekildiğin:</b> Sakin, sadık, güven veren ve duyularına hitap eden insanlara.</p><p class=\\\"dikkat\\\"><b>Tekrarlayan döngü:</b> Rahatlık uğruna seni artık mutlu etmeyen ilişkide kalmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Konforla birlikte büyümeyi de getiren biri.</p>\"",
    "baglam": "ovalamak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Kıvılcımın yanında sabrı da seven biri seni uzun vadede besler.</p>\", \"Boğa\": \"<p class=\\\"hy-bs\\\">♉︎ Venüs Boğa: Güven ve dokunuş</p><p><b>Çekildiğin:</b> Sakin, sadık, güven veren ve duyularına hitap eden insanlara.</p><p class=\\\"dikkat\\\"><b>Tekrarlayan döngü:</b> Rahatlık uğruna seni artık mutlu etmeyen ilişkide kalmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Konforla birlikte büyümeyi de getiren biri.</p>\", \"İkizler\": \"<p class=\\\"hy-bs\\\">♊︎ Venüs İkizler: Zihin ve sohbet</p><p><b>Çeki"
   },
   {
-   "id": 53,
+   "id": 52,
    "tur": "js",
    "tr": "\"İkizler\"",
    "baglam": " artık mutlu etmeyen ilişkide kalmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Konforla birlikte büyümeyi de getiren biri.</p>\", \"İkizler\": \"<p class=\\\"hy-bs\\\">♊︎ Venüs İkizler: Zihin ve sohbet</p><p><b>Çekildiğin:</b>"
   },
   {
-   "id": 54,
+   "id": 53,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">♊︎ Venüs İkizler: Zihin ve sohbet</p><p><b>Çekildiğin:</b> Esprili, meraklı, konuşmaktan sıkılmadığın insanlara.</p><p class=\\\"dikkat\\\"><b>Tekrarlayan döngü:</b> Kararsız ya da duygusal olarak kaçamak insanlara bağlanmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Zihnini açık tutarken kalbini de gösterebilen biri.</p>\"",
    "baglam": "u etmeyen ilişkide kalmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Konforla birlikte büyümeyi de getiren biri.</p>\", \"İkizler\": \"<p class=\\\"hy-bs\\\">♊︎ Venüs İkizler: Zihin ve sohbet</p><p><b>Çekildiğin:</b> Esprili, meraklı, konuşmaktan sıkılmadığın insanlara.</p><p class=\\\"dikkat\\\"><b>Tekrarlayan döngü:</b> Kararsız ya da duygusal olarak kaçamak insanlara bağlanmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Zihnini açık tutarken kalbini de gösterebilen biri.</p>\", \"Yengeç\": \"<p class=\\\"hy-bs\\\">♋︎ Venüs Yengeç: Şefkat ve yuva</p><p><b>Çekildi"
   },
   {
-   "id": 55,
+   "id": 54,
    "tur": "js",
    "tr": "\"Yengeç\"",
    "baglam": " kaçamak insanlara bağlanmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Zihnini açık tutarken kalbini de gösterebilen biri.</p>\", \"Yengeç\": \"<p class=\\\"hy-bs\\\">♋︎ Venüs Yengeç: Şefkat ve yuva</p><p><b>Çekildiğin:</b> K"
   },
   {
-   "id": 56,
+   "id": 55,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">♋︎ Venüs Yengeç: Şefkat ve yuva</p><p><b>Çekildiğin:</b> Korumacı, duygusal, aileye önem veren insanlara.</p><p class=\\\"dikkat\\\"><b>Tekrarlayan döngü:</b> Kurtarıcı rolüne girmek; ihtiyaç duyulmayı sevilmekle karıştırmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Senin de kollanmana izin veren, karşılıklı bir yuva.</p>\"",
    "baglam": "nsanlara bağlanmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Zihnini açık tutarken kalbini de gösterebilen biri.</p>\", \"Yengeç\": \"<p class=\\\"hy-bs\\\">♋︎ Venüs Yengeç: Şefkat ve yuva</p><p><b>Çekildiğin:</b> Korumacı, duygusal, aileye önem veren insanlara.</p><p class=\\\"dikkat\\\"><b>Tekrarlayan döngü:</b> Kurtarıcı rolüne girmek; ihtiyaç duyulmayı sevilmekle karıştırmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Senin de kollanmana izin veren, karşılıklı bir yuva.</p>\", \"Aslan\": \"<p class=\\\"hy-bs\\\">♌︎ Venüs Aslan: Hayranlık ve parıltı</p><p><b>Çek"
   },
   {
-   "id": 57,
+   "id": 56,
    "tur": "js",
    "tr": "\"Aslan\"",
    "baglam": "mayı sevilmekle karıştırmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Senin de kollanmana izin veren, karşılıklı bir yuva.</p>\", \"Aslan\": \"<p class=\\\"hy-bs\\\">♌︎ Venüs Aslan: Hayranlık ve parıltı</p><p><b>Çekildiğin:<"
   },
   {
-   "id": 58,
+   "id": 57,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">♌︎ Venüs Aslan: Hayranlık ve parıltı</p><p><b>Çekildiğin:</b> Karizmatik, cömert, sahnede duran insanlara.</p><p class=\\\"dikkat\\\"><b>Tekrarlayan döngü:</b> Takdir görmediğinde kırılmak; gösterişe kanmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Seni kalabalıkta da, sessizlikte de gören biri.</p>\"",
    "baglam": "lmekle karıştırmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Senin de kollanmana izin veren, karşılıklı bir yuva.</p>\", \"Aslan\": \"<p class=\\\"hy-bs\\\">♌︎ Venüs Aslan: Hayranlık ve parıltı</p><p><b>Çekildiğin:</b> Karizmatik, cömert, sahnede duran insanlara.</p><p class=\\\"dikkat\\\"><b>Tekrarlayan döngü:</b> Takdir görmediğinde kırılmak; gösterişe kanmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Seni kalabalıkta da, sessizlikte de gören biri.</p>\", \"Başak\": \"<p class=\\\"hy-bs\\\">♍︎ Venüs Başak: Özen ve güvenilirlik</p><p><b>Çek"
   },
   {
-   "id": 59,
+   "id": 58,
    "tur": "js",
    "tr": "\"Başak\"",
    "baglam": "ğinde kırılmak; gösterişe kanmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Seni kalabalıkta da, sessizlikte de gören biri.</p>\", \"Başak\": \"<p class=\\\"hy-bs\\\">♍︎ Venüs Başak: Özen ve güvenilirlik</p><p><b>Çekildiğin:<"
   },
   {
-   "id": 60,
+   "id": 59,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">♍︎ Venüs Başak: Özen ve güvenilirlik</p><p><b>Çekildiğin:</b> Düzenli, yardımsever, küçük jestlerle sevgisini gösteren insanlara.</p><p class=\\\"dikkat\\\"><b>Tekrarlayan döngü:</b> ‘Düzeltilecek’ insanlara çekilmek; fazla eleştirel olmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Mükemmellik değil, birlikte gelişmek isteyen biri.</p>\"",
    "baglam": "ılmak; gösterişe kanmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Seni kalabalıkta da, sessizlikte de gören biri.</p>\", \"Başak\": \"<p class=\\\"hy-bs\\\">♍︎ Venüs Başak: Özen ve güvenilirlik</p><p><b>Çekildiğin:</b> Düzenli, yardımsever, küçük jestlerle sevgisini gösteren insanlara.</p><p class=\\\"dikkat\\\"><b>Tekrarlayan döngü:</b> ‘Düzeltilecek’ insanlara çekilmek; fazla eleştirel olmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Mükemmellik değil, birlikte gelişmek isteyen biri.</p>\", \"Terazi\": \"<p class=\\\"hy-bs\\\">♎︎ Venüs Terazi: Uyum ve estetik</p><p><b>Çekild"
   },
   {
-   "id": 61,
+   "id": 60,
    "tur": "js",
    "tr": "\"Terazi\"",
    "baglam": "kilmek; fazla eleştirel olmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Mükemmellik değil, birlikte gelişmek isteyen biri.</p>\", \"Terazi\": \"<p class=\\\"hy-bs\\\">♎︎ Venüs Terazi: Uyum ve estetik</p><p><b>Çekildiğin:</b> "
   },
   {
-   "id": 62,
+   "id": 61,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">♎︎ Venüs Terazi: Uyum ve estetik</p><p><b>Çekildiğin:</b> Zarif, kibar, dengeli ve sosyal insanlara.</p><p class=\\\"dikkat\\\"><b>Tekrarlayan döngü:</b> Çatışmadan kaçmak için kendi ihtiyaçlarını susturmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Uyumu seven ama zor konuları da konuşabilen biri.</p>\"",
    "baglam": "zla eleştirel olmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Mükemmellik değil, birlikte gelişmek isteyen biri.</p>\", \"Terazi\": \"<p class=\\\"hy-bs\\\">♎︎ Venüs Terazi: Uyum ve estetik</p><p><b>Çekildiğin:</b> Zarif, kibar, dengeli ve sosyal insanlara.</p><p class=\\\"dikkat\\\"><b>Tekrarlayan döngü:</b> Çatışmadan kaçmak için kendi ihtiyaçlarını susturmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Uyumu seven ama zor konuları da konuşabilen biri.</p>\", \"Akrep\": \"<p class=\\\"hy-bs\\\">♏︎ Venüs Akrep: Yoğunluk ve derinlik</p><p><b>Çek"
   },
   {
-   "id": 63,
+   "id": 62,
    "tur": "js",
    "tr": "\"Akrep\"",
    "baglam": " kendi ihtiyaçlarını susturmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Uyumu seven ama zor konuları da konuşabilen biri.</p>\", \"Akrep\": \"<p class=\\\"hy-bs\\\">♏︎ Venüs Akrep: Yoğunluk ve derinlik</p><p><b>Çekildiğin:<"
   },
   {
-   "id": 64,
+   "id": 63,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">♏︎ Venüs Akrep: Yoğunluk ve derinlik</p><p><b>Çekildiğin:</b> Gizemli, tutkulu, derin bağ kuran insanlara.</p><p class=\\\"dikkat\\\"><b>Tekrarlayan döngü:</b> Yoğunluğu sevgi sanmak; kıskançlık ve güç oyunlarına girmek.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Derinliği güvenle birleştiren, açık bir bağ.</p>\"",
    "baglam": "tiyaçlarını susturmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Uyumu seven ama zor konuları da konuşabilen biri.</p>\", \"Akrep\": \"<p class=\\\"hy-bs\\\">♏︎ Venüs Akrep: Yoğunluk ve derinlik</p><p><b>Çekildiğin:</b> Gizemli, tutkulu, derin bağ kuran insanlara.</p><p class=\\\"dikkat\\\"><b>Tekrarlayan döngü:</b> Yoğunluğu sevgi sanmak; kıskançlık ve güç oyunlarına girmek.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Derinliği güvenle birleştiren, açık bir bağ.</p>\", \"Yay\": \"<p class=\\\"hy-bs\\\">♐︎ Venüs Yay: Macera ve özgürlük</p><p><b>Çekildiği"
   },
   {
-   "id": 65,
+   "id": 64,
    "tur": "js",
    "tr": "\"Yay\"",
    "baglam": "kıskançlık ve güç oyunlarına girmek.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Derinliği güvenle birleştiren, açık bir bağ.</p>\", \"Yay\": \"<p class=\\\"hy-bs\\\">♐︎ Venüs Yay: Macera ve özgürlük</p><p><b>Çekildiğin:</b> "
   },
   {
-   "id": 66,
+   "id": 65,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">♐︎ Venüs Yay: Macera ve özgürlük</p><p><b>Çekildiğin:</b> Özgür ruhlu, esprili, ufkunu genişleten insanlara.</p><p class=\\\"dikkat\\\"><b>Tekrarlayan döngü:</b> Bağlanmaktan kaçan insanlara ya da bağlanınca daralmaya.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Özgürlüğüne saygı duyan ama yolda yanında kalan biri.</p>\"",
    "baglam": "lık ve güç oyunlarına girmek.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Derinliği güvenle birleştiren, açık bir bağ.</p>\", \"Yay\": \"<p class=\\\"hy-bs\\\">♐︎ Venüs Yay: Macera ve özgürlük</p><p><b>Çekildiğin:</b> Özgür ruhlu, esprili, ufkunu genişleten insanlara.</p><p class=\\\"dikkat\\\"><b>Tekrarlayan döngü:</b> Bağlanmaktan kaçan insanlara ya da bağlanınca daralmaya.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Özgürlüğüne saygı duyan ama yolda yanında kalan biri.</p>\", \"Oğlak\": \"<p class=\\\"hy-bs\\\">♑︎ Venüs Oğlak: Olgunluk ve güvence</p><p><b>Çeki"
   },
   {
-   "id": 67,
+   "id": 66,
    "tur": "js",
    "tr": "\"Oğlak\"",
    "baglam": "ya da bağlanınca daralmaya.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Özgürlüğüne saygı duyan ama yolda yanında kalan biri.</p>\", \"Oğlak\": \"<p class=\\\"hy-bs\\\">♑︎ Venüs Oğlak: Olgunluk ve güvence</p><p><b>Çekildiğin:</"
   },
   {
-   "id": 68,
+   "id": 67,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">♑︎ Venüs Oğlak: Olgunluk ve güvence</p><p><b>Çekildiğin:</b> Ciddi, başarılı, sorumluluk alan insanlara.</p><p class=\\\"dikkat\\\"><b>Tekrarlayan döngü:</b> Duygusal olarak mesafeli insanlarda onay aramak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Güvenin yanında sıcaklık ve oyunbazlık da sunan biri.</p>\"",
    "baglam": "lanınca daralmaya.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Özgürlüğüne saygı duyan ama yolda yanında kalan biri.</p>\", \"Oğlak\": \"<p class=\\\"hy-bs\\\">♑︎ Venüs Oğlak: Olgunluk ve güvence</p><p><b>Çekildiğin:</b> Ciddi, başarılı, sorumluluk alan insanlara.</p><p class=\\\"dikkat\\\"><b>Tekrarlayan döngü:</b> Duygusal olarak mesafeli insanlarda onay aramak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Güvenin yanında sıcaklık ve oyunbazlık da sunan biri.</p>\", \"Kova\": \"<p class=\\\"hy-bs\\\">♒︎ Venüs Kova: Farklılık ve arkadaşlık</p><p><b>Çe"
   },
   {
-   "id": 69,
+   "id": 68,
    "tur": "js",
    "tr": "\"Kova\"",
    "baglam": "eli insanlarda onay aramak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Güvenin yanında sıcaklık ve oyunbazlık da sunan biri.</p>\", \"Kova\": \"<p class=\\\"hy-bs\\\">♒︎ Venüs Kova: Farklılık ve arkadaşlık</p><p><b>Çekildiğin"
   },
   {
-   "id": 70,
+   "id": 69,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">♒︎ Venüs Kova: Farklılık ve arkadaşlık</p><p><b>Çekildiğin:</b> Sıra dışı, bağımsız, zihnen özgür insanlara.</p><p class=\\\"dikkat\\\"><b>Tekrarlayan döngü:</b> Yakınlık artınca mesafe koymak; ‘ulaşılamaz’ olanı seçmek.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Arkadaşlıkla başlayıp duygusal yakınlığa açılan bir bağ.</p>\"",
    "baglam": "nlarda onay aramak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Güvenin yanında sıcaklık ve oyunbazlık da sunan biri.</p>\", \"Kova\": \"<p class=\\\"hy-bs\\\">♒︎ Venüs Kova: Farklılık ve arkadaşlık</p><p><b>Çekildiğin:</b> Sıra dışı, bağımsız, zihnen özgür insanlara.</p><p class=\\\"dikkat\\\"><b>Tekrarlayan döngü:</b> Yakınlık artınca mesafe koymak; ‘ulaşılamaz’ olanı seçmek.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Arkadaşlıkla başlayıp duygusal yakınlığa açılan bir bağ.</p>\", \"Balık\": \"<p class=\\\"hy-bs\\\">♓︎ Venüs Balık: Romantizm ve ruh eşi</p><p><b>Çek"
   },
   {
-   "id": 71,
+   "id": 70,
    "tur": "js",
    "tr": "\"Balık\"",
    "baglam": "laşılamaz’ olanı seçmek.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Arkadaşlıkla başlayıp duygusal yakınlığa açılan bir bağ.</p>\", \"Balık\": \"<p class=\\\"hy-bs\\\">♓︎ Venüs Balık: Romantizm ve ruh eşi</p><p><b>Çekildiğin:<"
   },
   {
-   "id": 72,
+   "id": 71,
    "tur": "js",
    "tr": "\"<p class=\\\"hy-bs\\\">♓︎ Venüs Balık: Romantizm ve ruh eşi</p><p><b>Çekildiğin:</b> Hassas, sanatçı ruhlu, şefkatli insanlara.</p><p class=\\\"dikkat\\\"><b>Tekrarlayan döngü:</b> İnsanları olduklarından farklı idealize etmek; fedakârlıkta kaybolmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Hayalleri paylaşırken ayakları yere basan biri.</p>\"",
    "baglam": "’ olanı seçmek.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Arkadaşlıkla başlayıp duygusal yakınlığa açılan bir bağ.</p>\", \"Balık\": \"<p class=\\\"hy-bs\\\">♓︎ Venüs Balık: Romantizm ve ruh eşi</p><p><b>Çekildiğin:</b> Hassas, sanatçı ruhlu, şefkatli insanlara.</p><p class=\\\"dikkat\\\"><b>Tekrarlayan döngü:</b> İnsanları olduklarından farklı idealize etmek; fedakârlıkta kaybolmak.</p><p class=\\\"iyi\\\"><b>Seni gerçekten besleyen:</b> Hayalleri paylaşırken ayakları yere basan biri.</p>\"},k=document.getElementById(\"venus\"),s=k.querySelector(\".hy-sonuc\");k.querySelec"
   },
   {
+   "id": 72,
+   "tur": "html",
+   "tr": "Aşk döngüsünün dört katmanı",
+   "hazir": "The four layers of your love pattern"
+  },
+  {
    "id": 73,
    "tur": "html",
-   "tr": "Aşk döngüsünün dört katmanı"
+   "tr": "<b>Venüs: nasıl severim?</b><span>Sevgiyi nasıl verdiğin ve nasıl almak istediğin, kime hayranlık duyduğun.</span>",
+   "hazir": "<b>Venus: how do I love?</b><span>How you give love and how you want to receive it, and whom you admire.</span>"
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "<b>Venüs: nasıl severim?</b><span>Sevgiyi nasıl verdiğin ve nasıl almak istediğin, kime hayranlık duyduğun.</span>"
+   "tr": "<b>Mars: neyi arzularım?</b><span>Çekimin, tutkunun ve peşinden gitme biçimin. Venüs ile uyumu ilişkinin kimyasını belirler.</span>",
+   "hazir": "<b>Mars: what do I desire?</b><span>Your attraction, your passion and the way you go after what you want. How it gets along with Venus shapes a relationship's chemistry.</span>"
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "<b>Mars: neyi arzularım?</b><span>Çekimin, tutkunun ve peşinden gitme biçimin. Venüs ile uyumu ilişkinin kimyasını belirler.</span>"
+   "tr": "<b>Ay: neye ihtiyacım var?</b><span>Güvende hissetmek için gerekenler. Çekildiğin kişi Ay'ını beslemiyorsa ilişki yorar.</span>",
+   "hazir": "<b>Moon: what do I need?</b><span>What it takes for you to feel safe. If the person you're drawn to doesn't nourish your Moon, the relationship wears you out.</span>"
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "<b>Ay: neye ihtiyacım var?</b><span>Güvende hissetmek için gerekenler. Çekildiğin kişi Ay'ını beslemiyorsa ilişki yorar.</span>"
+   "tr": "<b>7. ev: kimi çekerim?</b><span>Karşına çıkan insan tipi ve ortaklıklardan beklentin; çoğu zaman kendinde bastırdığın yönler.</span>",
+   "hazir": "<b>7th house: whom do I attract?</b><span>The type of person who shows up in your life and what you expect from partnerships; often the sides of yourself you've pushed down.</span>"
   },
   {
    "id": 77,
    "tur": "html",
-   "tr": "<b>7. ev: kimi çekerim?</b><span>Karşına çıkan insan tipi ve ortaklıklardan beklentin; çoğu zaman kendinde bastırdığın yönler.</span>"
+   "tr": "Döngüyü fark etmek için üç soru",
+   "hazir": "Three questions to spot the pattern"
   },
   {
    "id": 78,
    "tur": "html",
-   "tr": "Döngüyü fark etmek için üç soru"
+   "tr": "<b>İlk çekim anında ne hissediyorum?</b> Heyecan mı, güven mi, hayranlık mı? Bu, Venüs ve Mars'ının dilidir.",
+   "hazir": "<b>What do I feel in that first moment of attraction?</b> Excitement, security, admiration? That's the language of your Venus and Mars."
   },
   {
    "id": 79,
    "tur": "html",
-   "tr": "<b>İlk çekim anında ne hissediyorum?</b> Heyecan mı, güven mi, hayranlık mı? Bu, Venüs ve Mars'ının dilidir."
+   "tr": "<b>İlişkiler hep aynı noktada mı bitiyor?</b> Bitiş anları çoğu zaman Ay'ın karşılanmayan ihtiyacını gösterir.",
+   "hazir": "<b>Do my relationships always end at the same point?</b> The moments things end often point to a Moon need that wasn't met."
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "<b>İlişkiler hep aynı noktada mı bitiyor?</b> Bitiş anları çoğu zaman Ay'ın karşılanmayan ihtiyacını gösterir."
+   "tr": "<b>Partnerlerimde kendimde görmediğim ne var?</b> Bu soru 7. evin kapısını açar.",
+   "hazir": "<b>What do my partners have that I don't see in myself?</b> This question opens the door to the 7th house."
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "<b>Partnerlerimde kendimde görmediğim ne var?</b> Bu soru 7. evin kapısını açar."
+   "tr": "Aşk Haritası raporu ne verir?",
+   "hazir": "What does the Love Chart report give you?"
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "Aşk Haritası raporu ne verir?"
+   "tr": "<a href=\"/ask-haritasi-analizi.html\">Aşk Haritası</a>, nasıl sevdiğini, kime çekildiğini ve seni mutlu edecek partner tipini anlatır; karşılaşma ihtimalinin en yüksek olduğu ortamları söyler ve önümüzdeki 24 ayda aşk kapılarının açıldığı dönemleri tarihleriyle verir. İlişkideysen iki haritanın uyumunu gösteren <a href=\"/sinastri-uyum-analizi.html\">Sinastri</a> ya da ilişkinin kendi haritasını okuyan <a href=\"/iliski-haritasi-analizi.html\">İlişki Haritası</a> daha uygun olabilir.",
+   "hazir": "The <a href=\"/ask-haritasi-analizi.html\">Love Chart</a> describes how you love, whom you're drawn to and the type of partner who would make you happy; it tells you the settings where you're most likely to meet someone and gives you the dates of the periods over the next 24 months when love's doors open. If you're in a relationship, <a href=\"/sinastri-uyum-analizi.html\">Synastry</a>, which shows how two charts fit together, or the <a href=\"/iliski-haritasi-analizi.html\">Relationship Chart</a>, which reads the relationship's own chart, may be a better fit."
   },
   {
    "id": 83,
-   "tur": "html",
-   "tr": "<a href=\"/ask-haritasi-analizi.html\">Aşk Haritası</a>, nasıl sevdiğini, kime çekildiğini ve seni mutlu edecek partner tipini anlatır; karşılaşma ihtimalinin en yüksek olduğu ortamları söyler ve önümüzdeki 24 ayda aşk kapılarının açıldığı dönemleri tarihleriyle verir. İlişkideysen iki haritanın uyumunu gösteren <a href=\"/sinastri-uyum-analizi.html\">Sinastri</a> ya da ilişkinin kendi haritasını okuyan <a href=\"/iliski-haritasi-analizi.html\">İlişki Haritası</a> daha uygun olabilir."
-  },
-  {
-   "id": 84,
    "tur": "html",
    "tr": "Sıkça sorulan sorular",
    "hazir": "Frequently asked questions"
   },
   {
+   "id": 84,
+   "tur": "html",
+   "tr": "Neden hep aynı tip insana âşık oluyorum?",
+   "hazir": "Why do I keep falling for the same type of person?"
+  },
+  {
    "id": 85,
    "tur": "html",
-   "tr": "Neden hep aynı tip insana âşık oluyorum?"
+   "tr": "Astrolojide aşkta kime çekildiğini en çok Venüs burcu ve evi, arzunu Mars, duygusal ihtiyaçlarını Ay, karşına çıkan insan tipini ise 7. ev (Alçalan) anlatır. Bu yerleşimlerin bilinçsiz kaldığı durumlarda insan aynı tip ilişkiyi tekrar tekrar yaşar. Döngüyü fark etmek, onu değiştirmenin ilk adımıdır.",
+   "hazir": "In astrology, who you're drawn to in love is described mostly by your Venus sign and house, your desire by Mars, your emotional needs by the Moon, and the type of person who shows up in your life by the 7th house (the Descendant). When these placements stay unconscious, people live through the same kind of relationship again and again. Noticing the pattern is the first step to changing it."
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "Astrolojide aşkta kime çekildiğini en çok Venüs burcu ve evi, arzunu Mars, duygusal ihtiyaçlarını Ay, karşına çıkan insan tipini ise 7. ev (Alçalan) anlatır. Bu yerleşimlerin bilinçsiz kaldığı durumlarda insan aynı tip ilişkiyi tekrar tekrar yaşar. Döngüyü fark etmek, onu değiştirmenin ilk adımıdır."
+   "tr": "Venüs burcumu nasıl öğrenirim?",
+   "hazir": "How do I find my Venus sign?"
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "Venüs burcumu nasıl öğrenirim?"
+   "tr": "Venüs burcu doğum tarihine göre belirlenir; saat bilinmese de çoğu zaman doğru çıkar. Ücretsiz doğum haritası aracımızda tüm gezegenlerinle birlikte Venüs'ün burcunu, derecesini ve evini görebilirsin. Venüs–Mars burcu yazımızda da iki gezegeni birlikte anlattık.",
+   "hazir": "Your Venus sign is determined by your birth date; it's usually accurate even if you don't know your birth time. In our free birth chart tool you can see Venus's sign, degree and house along with all your other planets. We also cover both planets together in our article on Venus and Mars signs."
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "Venüs burcu doğum tarihine göre belirlenir; saat bilinmese de çoğu zaman doğru çıkar. Ücretsiz doğum haritası aracımızda tüm gezegenlerinle birlikte Venüs'ün burcunu, derecesini ve evini görebilirsin. Venüs–Mars burcu yazımızda da iki gezegeni birlikte anlattık."
+   "tr": "7. ev ve Alçalan burç aşkta ne anlatır?",
+   "hazir": "What do the 7th house and the Descendant say about love?"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "7. ev ve Alçalan burç aşkta ne anlatır?"
+   "tr": "7. ev evliliğin ve ciddi ilişkilerin evidir; Alçalan burç, karşında görmeyi beklediğin ama çoğu zaman kendinde bastırdığın özellikleri temsil eder. Bu yüzden insanlar sık sık Alçalan burçlarının özelliklerini taşıyan partnerlere çekilir.",
+   "hazir": "The 7th house is the house of marriage and serious relationships; the Descendant represents the qualities you expect to see in a partner but often push down in yourself. That's why people are so often drawn to partners who carry the traits of their Descendant sign."
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "7. ev evliliğin ve ciddi ilişkilerin evidir; Alçalan burç, karşında görmeyi beklediğin ama çoğu zaman kendinde bastırdığın özellikleri temsil eder. Bu yüzden insanlar sık sık Alçalan burçlarının özelliklerini taşıyan partnerlere çekilir."
+   "tr": "Döngüyü kırmak mümkün mü?",
+   "hazir": "Is it possible to break the cycle?"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "Döngüyü kırmak mümkün mü?"
+   "tr": "Evet. Harita bir kader değil, bir ayna gibidir. Hangi özelliklere neden çekildiğini, hangi ihtiyacını karşılamaya çalıştığını gördüğünde, aynı çekimi sağlıklı bir seçime dönüştürmek mümkün olur.",
+   "hazir": "Yes. A chart isn't a fate; it's more like a mirror. Once you see which qualities you're drawn to and why, and which need you're trying to meet, you can turn that same pull into a healthy choice."
   },
   {
    "id": 92,
-   "tur": "html",
-   "tr": "Evet. Harita bir kader değil, bir ayna gibidir. Hangi özelliklere neden çekildiğini, hangi ihtiyacını karşılamaya çalıştığını gördüğünde, aynı çekimi sağlıklı bir seçime dönüştürmek mümkün olur."
-  },
-  {
-   "id": 93,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 94,
+   "id": 93,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 95,
+   "id": 94,
    "tur": "html",
    "tr": "Aşkta seni neyin beklediğini merak ediyor musun?",
    "hazir": "Curious what's waiting for you in love?"
   },
   {
-   "id": 96,
+   "id": 95,
    "tur": "html",
    "tr": "<b>Aşk Haritası</b><span>Aşk dilin, partner profilin, tanışma ortamları ve önümüzdeki 24 ayın aşk dönemleri.</span><em>11+ sayfa PDF · ₺350</em>",
    "hazir": "<b>Love Chart</b><span>Your love language, your partner profile, where you’re likely to meet, and your love periods over the next 24 months.</span><em>11+ page PDF · {{PRICE:ask}}</em>"
   },
   {
-   "id": 97,
+   "id": 96,
    "tur": "html",
    "tr": "<b>Karmik Harita</b><span>Ay Düğümleri, Satürn, Chiron ve 12. ev ile ruh görevin; karmik eşiklerin yaşlarıyla birlikte.</span><em>13+ sayfa PDF · ₺300</em>",
    "hazir": "<b>Karmic Chart</b><span>Your soul's task through the lunar nodes, Saturn, Chiron and the 12th house, with your karmic thresholds and the ages they fall at.</span><em>13+ page PDF · {{PRICE:karmik}}</em>"
   },
   {
-   "id": 98,
+   "id": 97,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 99,
+   "id": 98,
    "tur": "html",
    "tr": "İlgili İçerikler",
    "hazir": "Related Reading"
   },
   {
-   "id": 100,
+   "id": 99,
    "tur": "html",
-   "tr": "<a href=\"/venus-mars-burcu.html\">Venüs ve Mars burcu</a><a href=\"/haritada-evlilik-gostergeleri.html\">Evlilik göstergeleri</a><a href=\"/juno-nedir.html\">Juno nedir?</a><a href=\"/sinastri-nedir.html\">Sinastri nedir?</a><!--AYBAG:ilgili--><a href=\"/ask-haritasi-analizi.html\">Aşk Haritası</a><a href=\"/karmik-harita-analizi.html\">Karmik Harita</a><!--/AYBAG:ilgili-->"
+   "tr": "<a href=\"/venus-mars-burcu.html\">Venüs ve Mars burcu</a><a href=\"/haritada-evlilik-gostergeleri.html\">Evlilik göstergeleri</a><a href=\"/juno-nedir.html\">Juno nedir?</a><a href=\"/sinastri-nedir.html\">Sinastri nedir?</a><!--AYBAG:ilgili--><a href=\"/ask-haritasi-analizi.html\">Aşk Haritası</a><a href=\"/karmik-harita-analizi.html\">Karmik Harita</a><!--/AYBAG:ilgili-->",
+   "hazir": "<a href=\"/venus-mars-burcu.html\">Venus and Mars signs</a><a href=\"/haritada-evlilik-gostergeleri.html\">Marriage indicators</a><a href=\"/juno-nedir.html\">What is Juno?</a><a href=\"/sinastri-nedir.html\">What is synastry?</a><!--AYBAG:ilgili--><a href=\"/ask-haritasi-analizi.html\">Love Chart</a><a href=\"/karmik-harita-analizi.html\">Karmic Chart</a><!--/AYBAG:ilgili-->"
   },
   {
-   "id": 101,
+   "id": 100,
    "tur": "html",
    "tr": "Astro Yuvam raporları ve araçları öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlar her zaman senindir.",
    "hazir": "Astro Yuvam reports and tools are meant for self-awareness and guidance. They are not definitive predictions and are not a substitute for medical, psychological, legal or financial advice. The decisions are always yours."
   },
   {
-   "id": 102,
+   "id": 101,
    "tur": "html",
    "tr": "<a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Rapor fiyatları</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz araçlar</a> · <a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a>",
    "hazir": "<a href=\"/hakkimizda.html\">About Us</a> · <a href=\"/fiyatlar.html\">Report prices</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Free tools</a> · <a href=\"/yildiz-gunlugu.html\">Star Journal</a>"
   },
   {
-   "id": 103,
+   "id": 102,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 104,
+   "id": 103,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 105,
+   "id": 104,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 106,
+   "id": 105,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

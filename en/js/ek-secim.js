@@ -40,7 +40,7 @@
     var h = '<summary>✦ Extra points and fixed stars <span class="ek-say" id="ek-say"></span></summary><div class="ek-ic">';
     h += '<p class="ek-ac">Add asteroids like Eros, Psyche, Hekate and Karma, and calculated points like the Vertex and Part of Fortune, to your chart. Whatever you pick is added to the wheel, the placements table and the interpretations. You can choose up to <b>' + K.maks + '</b> points at a time.</p>';
     h += '<div class="ek-hz">' + K.hazir.map(function (p) { return '<button type="button" data-hz="' + p[0] + '">' + esc(p[1]) + '</button>'; }).join("") + '</div>';
-    h += '<input type="search" class="ek-ara" id="ek-ara" placeholder="Search: Eros, Hekate, Vertex, Sedna…" autocomplete="off" aria-label="Search extra points">';
+    h += '<input type="search" class="ek-ara" id="ek-ara" placeholder="Ara: Eros, Hekate, Vertex, Sedna…" autocomplete="off" aria-label="Ek nokta ara">';
     h += '<div class="ek-liste" id="ek-liste"></div>';
     h += '<div class="ek-yz"><label class="ek-i"><input type="checkbox" id="ek-yildiz"' + (yildiz ? " checked" : "") + '><span><b>★ My fixed star conjunctions</b><span>Which of the ' + K.yildizlar.length + ' bright stars, including Regulus, Spica, Algol, Sirius and Antares, fall within 1° of your planets or angles? These don\'t count toward your limit.</span></span></label></div>';
     h += '<div class="ek-alt"><span class="ek-dur" id="ek-dur"></span><button type="button" id="ek-temiz">Clear</button><button type="button" class="ek-gun" id="ek-gun" hidden>Update my chart with these points</button></div>';
@@ -82,7 +82,7 @@
   });
   function durum() {
     var s = document.getElementById("ek-say"), d = document.getElementById("ek-dur"), u = document.getElementById("ek-uyari"), g = document.getElementById("ek-gun");
-    var metin = sec.length ? sec.length + " / " + K.maks + " nokta" : "none selected";
+    var metin = sec.length ? sec.length + " / " + K.maks + " points" : "none selected";
     if (yildiz) metin += " · ★ stars";
     s.textContent = metin; d.textContent = sec.length ? sec.map(function (id) { return BY[id].ad; }).join(", ") : "You haven't picked any points yet.";
     u.hidden = sec.length < K.maks; u.textContent = "You've reached the maximum of " + K.maks + " points. To add another, remove one first; this limit keeps the wheel readable.";

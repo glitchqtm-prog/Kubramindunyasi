@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,25 +35,29 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Astro Yuvam Astroloji Uygulaması: Ücretsiz, Türkçe, ChatGPT'de | Astro Yuvam"
+   "tr": "Astro Yuvam Astroloji Uygulaması: Ücretsiz, Türkçe, ChatGPT'de | Astro Yuvam",
+   "hazir": "Free Astrology App for Android, iPhone &amp; ChatGPT | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Astro Yuvam'ı telefonuna ücretsiz astroloji uygulaması olarak ekle: Android ve iPhone adımları, doğum haritası, haftalık burç yorumları, 34 araç ve ChatGPT uygulaması.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Add Astro Yuvam to your phone as a free astrology app: Android and iPhone steps, birth chart, weekly horoscopes, 34 free tools and our ChatGPT app."
   },
   {
    "id": 7,
    "tur": "attr",
    "tr": "Astro Yuvam Astroloji Uygulaması: Telefonuna Ücretsiz Ekle",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Astro Yuvam Astrology App: Add It to Your Phone for Free"
   },
   {
    "id": 8,
    "tur": "attr",
    "tr": "Astro Yuvam'ı telefonuna ücretsiz astroloji uygulaması olarak ekle: Android ve iPhone adımları, doğum haritası, haftalık burç yorumları, 34 araç ve ChatGPT uygulaması.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Add Astro Yuvam to your phone as a free astrology app: Android and iPhone steps, birth chart, weekly horoscopes, 34 free tools and our ChatGPT app."
   },
   {
    "id": 9,
@@ -81,6 +86,24 @@
     "34 ücretsiz astroloji ve numeroloji aracı",
     "Kişiye özel PDF raporlar",
     "Astro Yuvam"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Astro Yuvam astrology app",
+    "AstroYuvam",
+    "LifestyleApplication",
+    "Astrology and numerology",
+    "Android, iOS, Windows, macOS (in the browser)",
+    "An up-to-date web browser",
+    "Astrology and numerology app: free birth chart (14 house systems), weekly horoscopes, My Cosmic Panel, today's sky and 34 free tools; added to your phone from the home screen.",
+    "Free birth chart calculator",
+    "Weekly horoscopes",
+    "My Cosmic Panel",
+    "Today's sky",
+    "Daylight saving time check",
+    "34 free astrology and numerology tools",
+    "Personalized PDF reports",
+    "Astro Yuvam"
    ]
   },
   {
@@ -88,6 +111,10 @@
    "tur": "jsonld",
    "tr": [
     "Astro Yuvam Astroloji Uygulaması",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Astro Yuvam Astrology App",
     "Astro Yuvam"
    ]
   },
@@ -107,6 +134,20 @@
     "Hesaplar sunucuda yapıldığı için doğum haritası ve raporlar internet ister. İnternet yokken açarsan, bağlantı geldiğinde kaldığın yerden devam edebileceğini söyleyen bir sayfa görürsün.",
     "ChatGPT'deki Astro Yuvam uygulaması bilgilerimi saklıyor mu?",
     "Hayır. Gönderilen doğum bilgileri ve sorular yalnızca o hesap için kullanılır, veritabanına ya da kayıt dosyasına yazılmaz. Uygulama hesap, giriş, ödeme ya da reklam içermez."
+   ],
+   "hazir": [
+    "Is the Astro Yuvam app free?",
+    "Yes. Adding Astro Yuvam to your phone and using the 34 free tools costs nothing, and there's no subscription. Only the personalized PDF reports are paid, with a one-time payment.",
+    "Is Astro Yuvam on Google Play or the App Store?",
+    "We don't have a separate app in the stores. You use Astro Yuvam like an app by adding it to your home screen from Chrome on Android or Safari on iPhone. There's also an Astro Yuvam app inside ChatGPT.",
+    "Is Astro Yuvam available in English?",
+    "Yes. Astro Yuvam is an astrology and numerology site and app available in English and Turkish. Calculations use the correct time zone and historical daylight saving time rules for cities around the world, including all 81 provinces of Turkey.",
+    "How do I remove the app after adding it?",
+    "On Android, press and hold the icon and choose \"Uninstall\"; on iPhone, press and hold the icon and choose \"Delete App.\" Nothing else is left on your phone.",
+    "Does it work without internet?",
+    "Because the calculations run on our server, the birth chart and reports need an internet connection. If you open it while offline, you'll see a page telling you that you can pick up where you left off once you're back online.",
+    "Does the Astro Yuvam app in ChatGPT store my information?",
+    "No. The birth details and questions you send are used only for that calculation and are never written to a database or log file. The app has no account, login, payments or ads."
    ]
   },
   {
@@ -118,6 +159,13 @@
     "Sağ üstteki üç nokta menüsüne dokun.",
     "\"Uygulamayı yükle\" ya da \"Ana ekrana ekle\" seçeneğine dokun. Telefonun modeline göre ikisinden biri görünür.",
     "Açılan pencerede \"Yükle\"ye dokun. Astro Yuvam simgesi ana ekranına ve uygulama listene eklenir."
+   ],
+   "hazir": [
+    "How to Add Astro Yuvam to an Android Phone",
+    "Open Chrome on your phone and go to astroyuvam.com.",
+    "Tap the three-dot menu in the top right.",
+    "Tap \"Install app\" or \"Add to Home screen.\" Depending on your phone model, you'll see one or the other.",
+    "Tap \"Install\" in the window that opens. The Astro Yuvam icon is added to your home screen and app list."
    ]
   },
   {
@@ -129,6 +177,13 @@
     "Alttaki Paylaş düğmesine dokun (yukarı ok çıkan kare).",
     "Listeyi aşağı kaydırıp \"Ana Ekrana Ekle\"yi seç.",
     "Sağ üstteki \"Ekle\"ye dokun. Astro Yuvam simgesi ana ekranında belirir ve dokunduğunda adres çubuğu olmadan tam ekran açılır."
+   ],
+   "hazir": [
+    "How to Add Astro Yuvam to Your iPhone",
+    "Open Safari on your iPhone and go to astroyuvam.com.",
+    "Tap the Share button at the bottom (the square with an arrow pointing up).",
+    "Scroll down the list and choose \"Add to Home Screen.\"",
+    "Tap \"Add\" in the top right. The Astro Yuvam icon appears on your home screen, and when you tap it, it opens full screen without the address bar."
    ]
   },
   {
@@ -138,6 +193,11 @@
     "Astro Yuvam",
     "Ücretsiz Araçlar",
     "Astro Yuvam uygulaması"
+   ],
+   "hazir": [
+    "Astro Yuvam",
+    "Free Tools",
+    "Astro Yuvam app"
    ]
   },
   {
@@ -193,448 +253,524 @@
   {
    "id": 24,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 25,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
-   "id": 26,
+   "id": 25,
    "tur": "attr",
    "tr": "Sayfa yolu",
-   "ad": "aria-label"
+   "ad": "aria-label",
+   "hazir": "Breadcrumb"
+  },
+  {
+   "id": 26,
+   "tur": "html",
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><span class=\"ay\">›</span><span aria-current=\"page\">Astro Yuvam uygulaması</span>",
+   "hazir": "<a href=\"/\">Home</a><span class=\"ay\">›</span><a href=\"/ucretsiz-astroloji-araclari.html\">Free Tools</a><span class=\"ay\">›</span><span aria-current=\"page\">Astro Yuvam app</span>"
   },
   {
    "id": 27,
    "tur": "html",
-   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><span class=\"ay\">›</span><span aria-current=\"page\">Astro Yuvam uygulaması</span>"
+   "tr": "Astro Yuvam · Uygulama",
+   "hazir": "Astro Yuvam · App"
   },
   {
    "id": 28,
    "tur": "html",
-   "tr": "Astro Yuvam · Uygulama"
+   "tr": "Astro Yuvam Astroloji Uygulaması: Telefonuna Ücretsiz Ekle, ChatGPT'de Kullan",
+   "hazir": "Astro Yuvam Astrology App: Add It to Your Phone for Free, Use It in ChatGPT"
   },
   {
    "id": 29,
    "tur": "html",
-   "tr": "Astro Yuvam Astroloji Uygulaması: Telefonuna Ücretsiz Ekle, ChatGPT'de Kullan"
+   "tr": "24 Kasım 2026 · 9 dk okuma · Astro Yuvam",
+   "hazir": "November 24, 2026 · 9 min read · Astro Yuvam"
   },
   {
    "id": 30,
    "tur": "html",
-   "tr": "24 Kasım 2026 · 9 dk okuma · Astro Yuvam"
+   "tr": "<span>Astroloji uygulaması</span><span>Türkçe</span><span>Ücretsiz</span><span>Android</span><span>iPhone</span><span>ChatGPT</span>",
+   "hazir": "<span>Astrology app</span><span>English</span><span>Free</span><span>Android</span><span>iPhone</span><span>ChatGPT</span>"
   },
   {
    "id": 31,
    "tur": "html",
-   "tr": "<span>Astroloji uygulaması</span><span>Türkçe</span><span>Ücretsiz</span><span>Android</span><span>iPhone</span><span>ChatGPT</span>"
+   "tr": "Astro Yuvam'ı kullanmak için mağazadan bir şey indirmen, hesap açman ya da abonelik başlatman gerekmiyor. Siteyi telefonunun ana ekranına eklediğinde kendi simgesiyle, tam ekran bir uygulama gibi açılır. Doğum haritanı, haftalık burç yorumlarını ve 34 ücretsiz aracı tek dokunuşla açarsın. ChatGPT kullanıyorsan, Astro Yuvam'ı orada da uygulama olarak çalıştırabilirsin.",
+   "hazir": "To use Astro Yuvam, you don't need to download anything from a store, create an account or start a subscription. Once you add the site to your phone's home screen, it opens full screen with its own icon, just like an app. Your birth chart, weekly horoscopes and 34 free tools are one tap away. If you use ChatGPT, you can run Astro Yuvam there as an app too."
   },
   {
    "id": 32,
    "tur": "html",
-   "tr": "Astro Yuvam'ı kullanmak için mağazadan bir şey indirmen, hesap açman ya da abonelik başlatman gerekmiyor. Siteyi telefonunun ana ekranına eklediğinde kendi simgesiyle, tam ekran bir uygulama gibi açılır. Doğum haritanı, haftalık burç yorumlarını ve 34 ücretsiz aracı tek dokunuşla açarsın. ChatGPT kullanıyorsan, Astro Yuvam'ı orada da uygulama olarak çalıştırabilirsin."
+   "tr": "Astro Yuvam'ı telefonuna ekle",
+   "hazir": "Add Astro Yuvam to your phone"
   },
   {
    "id": 33,
-   "tur": "html",
-   "tr": "Astro Yuvam'ı telefonuna ekle"
+   "tur": "attr",
+   "tr": "Astro Yuvam uygulama simgesi",
+   "ad": "alt",
+   "hazir": "Astro Yuvam app icon"
   },
   {
    "id": 34,
-   "tur": "attr",
-   "tr": "Astro Yuvam uygulama simgesi",
-   "ad": "alt"
+   "tur": "html",
+   "tr": "Astro Yuvam",
+   "hazir": "Astro Yuvam"
   },
   {
    "id": 35,
    "tur": "html",
-   "tr": "Astro Yuvam"
+   "tr": "Astroloji ve numeroloji · Türkçe · Ücretsiz",
+   "hazir": "Astrology and numerology · English · Free"
   },
   {
    "id": 36,
    "tur": "html",
-   "tr": "Astroloji ve numeroloji · Türkçe · Ücretsiz"
+   "tr": "Telefonunu tanıyınca burada sana uygun ekleme yolu çıkacak. Bilgisayardaysan aşağıdaki adımları telefonunda izleyebilirsin.",
+   "hazir": "Once we recognize your phone, the right way to add the app will appear here. If you're on a computer, you can follow the steps below on your phone."
   },
   {
    "id": 37,
    "tur": "html",
-   "tr": "Telefonunu tanıyınca burada sana uygun ekleme yolu çıkacak. Bilgisayardaysan aşağıdaki adımları telefonunda izleyebilirsin."
+   "tr": "<b>Kısaca:</b> Astro Yuvam, Türkçe bir astroloji ve numeroloji sitesidir ve telefonuna uygulama olarak eklenebilir. Android'de Chrome menüsünden \"Uygulamayı yükle\" ya da \"Ana ekrana ekle\", iPhone'da Safari'de Paylaş düğmesinden \"Ana Ekrana Ekle\" seçilir. Ekleme ücretsizdir, hesap açmayı ve mağaza indirmesini gerektirmez. Ayrıca ChatGPT içinde Astro Yuvam uygulaması vardır: doğum haritanı, o anki gökyüzünü, yaşam yolu sayını, yaz saati kontrolünü ve \"Gökyüzüne Sor\" cevaplarını doğrudan sohbette verir.",
+   "hazir": "<b>In short:</b> Astro Yuvam is an astrology and numerology site that you can add to your phone as an app. On Android, choose \"Install app\" or \"Add to Home screen\" from the Chrome menu; on iPhone, choose \"Add to Home Screen\" from the Share button in Safari. Adding it is free and needs no account or store download. There's also an Astro Yuvam app inside ChatGPT: it gives you your birth chart, the current sky, your Life Path Number, a daylight saving time check and \"Ask the Sky\" answers right in the chat."
   },
   {
    "id": 38,
    "tur": "html",
-   "tr": "<b>Kısaca:</b> Astro Yuvam, Türkçe bir astroloji ve numeroloji sitesidir ve telefonuna uygulama olarak eklenebilir. Android'de Chrome menüsünden \"Uygulamayı yükle\" ya da \"Ana ekrana ekle\", iPhone'da Safari'de Paylaş düğmesinden \"Ana Ekrana Ekle\" seçilir. Ekleme ücretsizdir, hesap açmayı ve mağaza indirmesini gerektirmez. Ayrıca ChatGPT içinde Astro Yuvam uygulaması vardır: doğum haritanı, o anki gökyüzünü, yaşam yolu sayını, yaz saati kontrolünü ve \"Gökyüzüne Sor\" cevaplarını doğrudan sohbette verir."
+   "tr": "Bu sayfada",
+   "hazir": "On this page"
   },
   {
    "id": 39,
    "tur": "html",
-   "tr": "Bu sayfada"
+   "tr": "<a href=\"#icinde-ne-var\">Uygulamada neler var?</a>",
+   "hazir": "<a href=\"#icinde-ne-var\">What's in the app?</a>"
   },
   {
    "id": 40,
    "tur": "html",
-   "tr": "<a href=\"#icinde-ne-var\">Uygulamada neler var?</a>"
+   "tr": "<a href=\"#android\">Android'e ekleme</a>",
+   "hazir": "<a href=\"#android\">Adding it on Android</a>"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "<a href=\"#android\">Android'e ekleme</a>"
+   "tr": "<a href=\"#iphone\">iPhone'a ekleme</a>",
+   "hazir": "<a href=\"#iphone\">Adding it on iPhone</a>"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "<a href=\"#iphone\">iPhone'a ekleme</a>"
+   "tr": "<a href=\"#chatgpt\">ChatGPT'de Astro Yuvam</a>",
+   "hazir": "<a href=\"#chatgpt\">Astro Yuvam in ChatGPT</a>"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "<a href=\"#chatgpt\">ChatGPT'de Astro Yuvam</a>"
+   "tr": "<a href=\"#neden\">Neden mağaza uygulaması değil?</a>",
+   "hazir": "<a href=\"#neden\">Why not a store app?</a>"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "<a href=\"#neden\">Neden mağaza uygulaması değil?</a>"
+   "tr": "<a href=\"#gizlilik\">Gizlilik</a>",
+   "hazir": "<a href=\"#gizlilik\">Privacy</a>"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "<a href=\"#gizlilik\">Gizlilik</a>"
+   "tr": "<a href=\"#sss\">Sıkça sorulan sorular</a>",
+   "hazir": "<a href=\"#sss\">Frequently asked questions</a>"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "<a href=\"#sss\">Sıkça sorulan sorular</a>"
+   "tr": "Astro Yuvam Uygulamasında Neler Var?",
+   "hazir": "What's in the Astro Yuvam App?"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Astro Yuvam Uygulamasında Neler Var?"
+   "tr": "Uygulama, sitenin kendisi. Bu yüzden sitede ne varsa uygulamada da var ve her yenilik ikisine aynı anda gelir. Android'de ana ekrandaki simgeye uzun bastığında en çok kullanılan dört bölüme kısayol açılır: Haftalık Burç Yorumları, Kozmik Panelim, Doğum Haritası Hesaplama ve Raporlar.",
+   "hazir": "The app is the site itself. So whatever is on the site is in the app too, and every new feature reaches both at the same time. On Android, pressing and holding the home screen icon opens shortcuts to the four most-used sections: Weekly Horoscopes, My Cosmic Panel, Birth Chart Calculator and Reports."
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "Uygulama, sitenin kendisi. Bu yüzden sitede ne varsa uygulamada da var ve her yenilik ikisine aynı anda gelir. Android'de ana ekrandaki simgeye uzun bastığında en çok kullanılan dört bölüme kısayol açılır: Haftalık Burç Yorumları, Kozmik Panelim, Doğum Haritası Hesaplama ve Raporlar."
+   "tr": "\n    <a class=\"ap-kart\" href=\"/dogum-haritasi-hesaplama.html\"><b>Ücretsiz doğum haritası</b><span>14 ev sistemi, tropikal, sideral ve drakonik zodyak, 50'den fazla asteroit, tüm açılar ve derece-dakika tabloları. Üyelik gerekmez.</span></a>\n    <a class=\"ap-kart\" href=\"/haftalik-burc-yorumlari.html\"><b>Haftalık burç yorumları</b><span>12 burç için her hafta, o haftanın gerçek gökyüzüne göre yazılan yorumlar.</span></a>\n    <a class=\"ap-kart\" href=\"/panelim.html\"><b>Kozmik Panelim</b><span>Bugün Ay hangi evinde, kişisel gün sayın, haritana dokunan açılar ve 30 günlük kişisel gökyüzü takvimin. Ücretsiz üyelikle.</span></a>\n    <a class=\"ap-kart\" href=\"/bugun-gokyuzu.html\"><b>Bugün gökyüzü</b><span>Her gün güncellenen gezegen dereceleri, retrolar, Yeni Ay ve Dolunay takvimi.</span></a>\n    <a class=\"ap-kart\" href=\"/ucretsiz-astroloji-araclari.html\"><b>34 ücretsiz araç</b><span>Yükselen burç, Lilith, sekt, yaz saati kontrolü, uyum testi, yaşam yolu, isim titreşimi ve daha fazlası.</span></a>\n    <a class=\"ap-kart\" href=\"/fiyatlar.html\"><b>Kişiye özel raporlar</b><span>Doğum haritası, aşk, kariyer, çocuk, sinastri, numeroloji ve diğerleri: tek seferlik, e-postana PDF olarak.</span></a>\n  ",
+   "hazir": "\n    <a class=\"ap-kart\" href=\"/dogum-haritasi-hesaplama.html\"><b>Free birth chart</b><span>14 house systems, tropical, sidereal and draconic zodiacs, more than 50 asteroids, all aspects and degree-and-minute tables. No sign-up needed.</span></a>\n    <a class=\"ap-kart\" href=\"/haftalik-burc-yorumlari.html\"><b>Weekly horoscopes</b><span>Horoscopes for all 12 signs every week, written from that week's actual sky.</span></a>\n    <a class=\"ap-kart\" href=\"/panelim.html\"><b>My Cosmic Panel</b><span>Which of your houses the Moon is in today, your personal day number, the aspects touching your chart and your 30-day personal sky calendar. With a free account.</span></a>\n    <a class=\"ap-kart\" href=\"/bugun-gokyuzu.html\"><b>Today's sky</b><span>Planet degrees, retrogrades and a New Moon and Full Moon calendar, updated every day.</span></a>\n    <a class=\"ap-kart\" href=\"/ucretsiz-astroloji-araclari.html\"><b>34 free tools</b><span>Rising sign, Lilith, sect, daylight saving time check, compatibility test, Life Path, name vibration and more.</span></a>\n    <a class=\"ap-kart\" href=\"/fiyatlar.html\"><b>Personalized reports</b><span>Birth chart, love, career, child, synastry, numerology and more: a one-time payment, delivered to your inbox as a PDF.</span></a>\n  "
   },
   {
    "id": 49,
    "tur": "html",
-   "tr": "\n    <a class=\"ap-kart\" href=\"/dogum-haritasi-hesaplama.html\"><b>Ücretsiz doğum haritası</b><span>14 ev sistemi, tropikal, sideral ve drakonik zodyak, 50'den fazla asteroit, tüm açılar ve derece-dakika tabloları. Üyelik gerekmez.</span></a>\n    <a class=\"ap-kart\" href=\"/haftalik-burc-yorumlari.html\"><b>Haftalık burç yorumları</b><span>12 burç için her hafta, o haftanın gerçek gökyüzüne göre yazılan yorumlar.</span></a>\n    <a class=\"ap-kart\" href=\"/panelim.html\"><b>Kozmik Panelim</b><span>Bugün Ay hangi evinde, kişisel gün sayın, haritana dokunan açılar ve 30 günlük kişisel gökyüzü takvimin. Ücretsiz üyelikle.</span></a>\n    <a class=\"ap-kart\" href=\"/bugun-gokyuzu.html\"><b>Bugün gökyüzü</b><span>Her gün güncellenen gezegen dereceleri, retrolar, Yeni Ay ve Dolunay takvimi.</span></a>\n    <a class=\"ap-kart\" href=\"/ucretsiz-astroloji-araclari.html\"><b>34 ücretsiz araç</b><span>Yükselen burç, Lilith, sekt, yaz saati kontrolü, uyum testi, yaşam yolu, isim titreşimi ve daha fazlası.</span></a>\n    <a class=\"ap-kart\" href=\"/fiyatlar.html\"><b>Kişiye özel raporlar</b><span>Doğum haritası, aşk, kariyer, çocuk, sinastri, numeroloji ve diğerleri: tek seferlik, e-postana PDF olarak.</span></a>\n  "
+   "tr": "Android Telefona Astro Yuvam Nasıl Eklenir?",
+   "hazir": "How to Add Astro Yuvam to an Android Phone"
   },
   {
    "id": 50,
    "tur": "html",
-   "tr": "Android Telefona Astro Yuvam Nasıl Eklenir?"
+   "tr": "Telefonunda <b>Chrome</b>'u aç ve astroyuvam.com adresine gir.",
+   "hazir": "Open <b>Chrome</b> on your phone and go to astroyuvam.com."
   },
   {
    "id": 51,
    "tur": "html",
-   "tr": "Telefonunda <b>Chrome</b>'u aç ve astroyuvam.com adresine gir."
+   "tr": "Sağ üstteki <b>üç nokta</b> menüsüne dokun.",
+   "hazir": "Tap the <b>three-dot</b> menu in the top right."
   },
   {
    "id": 52,
    "tur": "html",
-   "tr": "Sağ üstteki <b>üç nokta</b> menüsüne dokun."
+   "tr": "<b>\"Uygulamayı yükle\"</b> ya da <b>\"Ana ekrana ekle\"</b> seçeneğine dokun. Telefonun modeline göre ikisinden biri görünür.",
+   "hazir": "Tap <b>\"Install app\"</b> or <b>\"Add to Home screen.\"</b> Depending on your phone model, you'll see one or the other."
   },
   {
    "id": 53,
    "tur": "html",
-   "tr": "<b>\"Uygulamayı yükle\"</b> ya da <b>\"Ana ekrana ekle\"</b> seçeneğine dokun. Telefonun modeline göre ikisinden biri görünür."
+   "tr": "Açılan pencerede <b>\"Yükle\"</b>ye dokun. Astro Yuvam simgesi ana ekranına ve uygulama listene eklenir.",
+   "hazir": "Tap <b>\"Install\"</b> in the window that opens. The Astro Yuvam icon is added to your home screen and app list."
   },
   {
    "id": 54,
    "tur": "html",
-   "tr": "Açılan pencerede <b>\"Yükle\"</b>ye dokun. Astro Yuvam simgesi ana ekranına ve uygulama listene eklenir."
+   "tr": "Samsung İnternet kullanıyorsan menüdeki <b>\"Sayfayı ekle\"</b> → <b>\"Ana ekran\"</b> yolunu izleyebilirsin. Bu sayfayı telefonundan açtıysan, yukarıdaki kutuda doğrudan \"Yükle\" düğmesi de görünebilir.",
+   "hazir": "If you use Samsung Internet, go to <b>\"Add page to\"</b> → <b>\"Home screen\"</b> in the menu. If you opened this page on your phone, you may also see an \"Install\" button right in the box above."
   },
   {
    "id": 55,
    "tur": "html",
-   "tr": "Samsung İnternet kullanıyorsan menüdeki <b>\"Sayfayı ekle\"</b> → <b>\"Ana ekran\"</b> yolunu izleyebilirsin. Bu sayfayı telefonundan açtıysan, yukarıdaki kutuda doğrudan \"Yükle\" düğmesi de görünebilir."
+   "tr": "iPhone'a Astro Yuvam Nasıl Eklenir?",
+   "hazir": "How to Add Astro Yuvam to Your iPhone"
   },
   {
    "id": 56,
    "tur": "html",
-   "tr": "iPhone'a Astro Yuvam Nasıl Eklenir?"
+   "tr": "iPhone'unda <b>Safari</b>'yi aç ve astroyuvam.com adresine gir.",
+   "hazir": "Open <b>Safari</b> on your iPhone and go to astroyuvam.com."
   },
   {
    "id": 57,
    "tur": "html",
-   "tr": "iPhone'unda <b>Safari</b>'yi aç ve astroyuvam.com adresine gir."
+   "tr": "Alttaki <b>Paylaş</b> düğmesine dokun (yukarı ok çıkan kare).",
+   "hazir": "Tap the <b>Share</b> button at the bottom (the square with an arrow pointing up)."
   },
   {
    "id": 58,
    "tur": "html",
-   "tr": "Alttaki <b>Paylaş</b> düğmesine dokun (yukarı ok çıkan kare)."
+   "tr": "Listeyi aşağı kaydırıp <b>\"Ana Ekrana Ekle\"</b>yi seç.",
+   "hazir": "Scroll down the list and choose <b>\"Add to Home Screen.\"</b>"
   },
   {
    "id": 59,
    "tur": "html",
-   "tr": "Listeyi aşağı kaydırıp <b>\"Ana Ekrana Ekle\"</b>yi seç."
+   "tr": "Sağ üstteki <b>\"Ekle\"</b>ye dokun. Astro Yuvam simgesi ana ekranında belirir ve dokunduğunda adres çubuğu olmadan tam ekran açılır.",
+   "hazir": "Tap <b>\"Add\"</b> in the top right. The Astro Yuvam icon appears on your home screen, and when you tap it, it opens full screen without the address bar."
   },
   {
    "id": 60,
    "tur": "html",
-   "tr": "Sağ üstteki <b>\"Ekle\"</b>ye dokun. Astro Yuvam simgesi ana ekranında belirir ve dokunduğunda adres çubuğu olmadan tam ekran açılır."
+   "tr": "iPad'de de aynı adımlar geçerli. Safari dışındaki tarayıcılarda bu seçenek iOS sürümüne göre görünmeyebilir; en sorunsuz yol Safari'dir.",
+   "hazir": "The same steps work on iPad. In browsers other than Safari, this option may not appear depending on your iOS version; Safari is the smoothest way."
   },
   {
    "id": 61,
    "tur": "html",
-   "tr": "iPad'de de aynı adımlar geçerli. Safari dışındaki tarayıcılarda bu seçenek iOS sürümüne göre görünmeyebilir; en sorunsuz yol Safari'dir."
+   "tr": "ChatGPT'de Astro Yuvam Uygulaması",
+   "hazir": "The Astro Yuvam App in ChatGPT"
   },
   {
    "id": 62,
    "tur": "html",
-   "tr": "ChatGPT'de Astro Yuvam Uygulaması"
+   "tr": "ChatGPT gibi yapay zekâ asistanları gezegen konumlarını kendi başlarına güvenilir şekilde hesaplayamaz; yükseleni ve evleri çoğu zaman tahmin eder. Astro Yuvam'ın ChatGPT uygulaması bu açığı kapatır: senin sorduğun şeyi Astro Yuvam'ın hesap motoruna gönderir, Swiss Ephemeris ve tarihsel saat dilimi kurallarıyla hesaplanmış gerçek sonucu ChatGPT'ye verir. ChatGPT de yorumunu o gerçek veriye dayanarak yapar.",
+   "hazir": "AI assistants like ChatGPT can't reliably calculate planetary positions on their own; they often guess the rising sign and the houses. Astro Yuvam's ChatGPT app closes that gap: it sends your question to Astro Yuvam's calculation engine and hands ChatGPT the real result, calculated with the Swiss Ephemeris and historical time zone rules. ChatGPT then bases its interpretation on that real data."
   },
   {
    "id": 63,
    "tur": "html",
-   "tr": "ChatGPT gibi yapay zekâ asistanları gezegen konumlarını kendi başlarına güvenilir şekilde hesaplayamaz; yükseleni ve evleri çoğu zaman tahmin eder. Astro Yuvam'ın ChatGPT uygulaması bu açığı kapatır: senin sorduğun şeyi Astro Yuvam'ın hesap motoruna gönderir, Swiss Ephemeris ve tarihsel saat dilimi kurallarıyla hesaplanmış gerçek sonucu ChatGPT'ye verir. ChatGPT de yorumunu o gerçek veriye dayanarak yapar."
+   "tr": "Araç",
+   "hazir": "Tool"
   },
   {
    "id": 64,
    "tur": "html",
-   "tr": "Araç"
+   "tr": "Ne yapar?",
+   "hazir": "What does it do?"
   },
   {
    "id": 65,
    "tur": "html",
-   "tr": "Ne yapar?"
+   "tr": "<b>Doğum Haritası</b>",
+   "hazir": "<b>Birth Chart</b>"
   },
   {
    "id": 66,
    "tur": "html",
-   "tr": "<b>Doğum Haritası</b>"
+   "tr": "Doğum tarihin, saatin ve şehrinle haritanı çark ve derece tablosu olarak çıkarır; istersen ev sistemini seçebilirsin.",
+   "hazir": "Draws your chart as a wheel and a degree table from your date, time and city of birth; you can choose the house system if you like."
   },
   {
    "id": 67,
    "tur": "html",
-   "tr": "Doğum tarihin, saatin ve şehrinle haritanı çark ve derece tablosu olarak çıkarır; istersen ev sistemini seçebilirsin."
+   "tr": "<b>Şu An Gökyüzü</b>",
+   "hazir": "<b>Sky Right Now</b>"
   },
   {
    "id": 68,
    "tur": "html",
-   "tr": "<b>Şu An Gökyüzü</b>"
+   "tr": "Gezegenlerin şu anki konumlarını, retroları ve Ay'ın evresini verir.",
+   "hazir": "Gives the current positions of the planets, retrogrades and the Moon's phase."
   },
   {
    "id": 69,
    "tur": "html",
-   "tr": "Gezegenlerin şu anki konumlarını, retroları ve Ay'ın evresini verir."
+   "tr": "<b>Yaşam Yolu ve İsim Sayıları</b>",
+   "hazir": "<b>Life Path and Name Numbers</b>"
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "<b>Yaşam Yolu ve İsim Sayıları</b>"
+   "tr": "Doğum tarihinden yaşam yolu sayını, istersen isminden numeroloji sayılarını hesaplar.",
+   "hazir": "Calculates your Life Path Number from your date of birth and, if you like, your numerology numbers from your name."
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "Doğum tarihinden yaşam yolu sayını, istersen isminden numeroloji sayılarını hesaplar."
+   "tr": "<b>Yaz Saati Kontrolü</b>",
+   "hazir": "<b>Daylight Saving Time Check</b>"
   },
   {
    "id": 72,
    "tur": "html",
-   "tr": "<b>Yaz Saati Kontrolü</b>"
+   "tr": "Bir tarihte ve saatte Türkiye'de ya da başka bir şehirde yaz saati uygulanıp uygulanmadığını söyler.",
+   "hazir": "Tells you whether daylight saving time was in effect in Turkey or another city on a given date and time."
   },
   {
    "id": 73,
    "tur": "html",
-   "tr": "Bir tarihte ve saatte Türkiye'de ya da başka bir şehirde yaz saati uygulanıp uygulanmadığını söyler."
+   "tr": "<b>Gökyüzüne Sor</b>",
+   "hazir": "<b>Ask the Sky</b>"
   },
   {
    "id": 74,
    "tur": "html",
-   "tr": "<b>Gökyüzüne Sor</b>"
+   "tr": "Aklındaki net bir soruya, sorunun sorulduğu anın gökyüzünden geleneksel soru astrolojisiyle (horary) cevap verir.",
+   "hazir": "Answers a clear question on your mind with traditional horary astrology, using the sky at the moment the question was asked."
   },
   {
    "id": 75,
    "tur": "html",
-   "tr": "Aklındaki net bir soruya, sorunun sorulduğu anın gökyüzünden geleneksel soru astrolojisiyle (horary) cevap verir."
+   "tr": "<b>Nasıl eklenir?</b> ChatGPT'ye giriş yapmışken <a href=\"https://chatgpt.com/plugins/plugin_asdk_app_6ad8c6bedb848191b5e9c49e56d84e7e\" rel=\"noopener\" target=\"_blank\">Astro Yuvam'ın ChatGPT sayfasını</a> aç ve uygulamayı bağla. Sonra sohbette doğum haritanı sorman yeterli. Uygulamanın hesabı, giriş istemez, ücret almaz ve reklam göstermez.",
+   "hazir": "<b>How to add it:</b> While logged in to ChatGPT, open <a href=\"https://chatgpt.com/plugins/plugin_asdk_app_6ad8c6bedb848191b5e9c49e56d84e7e\" rel=\"noopener\" target=\"_blank\">Astro Yuvam's ChatGPT page</a> and connect the app. Then just ask about your birth chart in the chat. The app needs no account or login, charges nothing and shows no ads."
   },
   {
    "id": 76,
    "tur": "html",
-   "tr": "<b>Nasıl eklenir?</b> ChatGPT'ye giriş yapmışken <a href=\"https://chatgpt.com/plugins/plugin_asdk_app_6ad8c6bedb848191b5e9c49e56d84e7e\" rel=\"noopener\" target=\"_blank\">Astro Yuvam'ın ChatGPT sayfasını</a> aç ve uygulamayı bağla. Sonra sohbette doğum haritanı sorman yeterli. Uygulamanın hesabı, giriş istemez, ücret almaz ve reklam göstermez."
+   "tr": "Uygulamayı eklemek istemiyorsan başka bir yol da var: <a href=\"/dogum-haritasi-hesaplama.html\">doğum haritası aracımızda</a> haritanı çıkardıktan sonra \"Yapay zekâna haritanı öğret\" bölümündeki hazır metni kopyalayıp kullandığın asistana verebilirsin. Böylece asistan sonraki sorularını tahmin ettiği bir haritayla değil, senin gerçek haritanla cevaplar.",
+   "hazir": "If you'd rather not add the app, there's another way: after creating your chart with our <a href=\"/dogum-haritasi-hesaplama.html\">birth chart tool</a>, copy the ready-made text in the \"Teach your AI your chart\" section and give it to the assistant you use. That way, the assistant answers your next questions with your real chart, not one it guessed."
   },
   {
    "id": 77,
    "tur": "html",
-   "tr": "Uygulamayı eklemek istemiyorsan başka bir yol da var: <a href=\"/dogum-haritasi-hesaplama.html\">doğum haritası aracımızda</a> haritanı çıkardıktan sonra \"Yapay zekâna haritanı öğret\" bölümündeki hazır metni kopyalayıp kullandığın asistana verebilirsin. Böylece asistan sonraki sorularını tahmin ettiği bir haritayla değil, senin gerçek haritanla cevaplar."
+   "tr": "Neden Mağaza Uygulaması Değil de Ana Ekrana Eklenen Uygulama?",
+   "hazir": "Why a Home Screen App Instead of a Store App?"
   },
   {
    "id": 78,
    "tur": "html",
-   "tr": "Neden Mağaza Uygulaması Değil de Ana Ekrana Eklenen Uygulama?"
+   "tr": "Ana ekrana eklenen bu tür uygulamalara \"web uygulaması\" ya da \"PWA\" denir. Mağaza uygulamasıyla aynı şekilde kendi simgesiyle ve tam ekran açılır, ama bazı farkları var:",
+   "hazir": "Apps added to the home screen like this are called \"web apps\" or \"PWAs.\" They open full screen with their own icon, just like store apps, but there are a few differences:"
   },
   {
    "id": 79,
    "tur": "html",
-   "tr": "Ana ekrana eklenen bu tür uygulamalara \"web uygulaması\" ya da \"PWA\" denir. Mağaza uygulamasıyla aynı şekilde kendi simgesiyle ve tam ekran açılır, ama bazı farkları var:"
+   "tr": "<b>İndirme ve güncelleme yok.</b> Telefonuna büyük bir dosya inmez; her açtığında en güncel sürümü görürsün.",
+   "hazir": "<b>No downloads or updates.</b> No big file lands on your phone; every time you open it, you see the latest version."
   },
   {
    "id": 80,
    "tur": "html",
-   "tr": "<b>İndirme ve güncelleme yok.</b> Telefonuna büyük bir dosya inmez; her açtığında en güncel sürümü görürsün."
+   "tr": "<b>Hesap şart değil.</b> Mağaza hesabı, uygulama içi üyelik ya da ödeme bilgisi istemez. Kozmik Panelim gibi kişisel bölümler için ücretsiz üyelik isteğe bağlıdır.",
+   "hazir": "<b>No account required.</b> No store account, in-app membership or payment details. A free account is optional, for personal sections like My Cosmic Panel."
   },
   {
    "id": 81,
    "tur": "html",
-   "tr": "<b>Hesap şart değil.</b> Mağaza hesabı, uygulama içi üyelik ya da ödeme bilgisi istemez. Kozmik Panelim gibi kişisel bölümler için ücretsiz üyelik isteğe bağlıdır."
+   "tr": "<b>Telefonunda izin istemez.</b> Rehber, konum ya da fotoğraf erişimi istemez.",
+   "hazir": "<b>No permissions on your phone.</b> It doesn't ask for access to your contacts, location or photos."
   },
   {
    "id": 82,
    "tur": "html",
-   "tr": "<b>Telefonunda izin istemez.</b> Rehber, konum ya da fotoğraf erişimi istemez."
+   "tr": "<b>Her cihazda aynı.</b> Bilgisayarda, tablette ve telefonda aynı içerik ve aynı araçlar.",
+   "hazir": "<b>The same on every device.</b> The same content and the same tools on your computer, tablet and phone."
   },
   {
    "id": 83,
    "tur": "html",
-   "tr": "<b>Her cihazda aynı.</b> Bilgisayarda, tablette ve telefonda aynı içerik ve aynı araçlar."
+   "tr": "<b>Abonelik yok.</b> Ücretsiz araçlar ücretsizdir; kişiye özel raporlar tek seferlik ödenir, otomatik yenileme yoktur.",
+   "hazir": "<b>No subscription.</b> The free tools are free; personalized reports are a one-time payment, with no automatic renewal."
   },
   {
    "id": 84,
    "tur": "html",
-   "tr": "<b>Abonelik yok.</b> Ücretsiz araçlar ücretsizdir; kişiye özel raporlar tek seferlik ödenir, otomatik yenileme yoktur."
+   "tr": "Bir astroloji uygulamasını seçerken başka nelere bakılacağını <a href=\"/astroloji-sitesi-nasil-secilir.html\">en iyi astroloji sitesi ve uygulaması nasıl seçilir</a> rehberimizde dokuz ölçütle anlattık.",
+   "hazir": "We cover nine more things to look for when choosing an astrology app in our guide <a href=\"/astroloji-sitesi-nasil-secilir.html\">how to choose the best astrology site and app</a>."
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "Bir astroloji uygulamasını seçerken başka nelere bakılacağını <a href=\"/astroloji-sitesi-nasil-secilir.html\">en iyi astroloji sitesi ve uygulaması nasıl seçilir</a> rehberimizde dokuz ölçütle anlattık."
+   "tr": "Astro Yuvam Uygulamasında Gizlilik",
+   "hazir": "Privacy in the Astro Yuvam App"
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "Astro Yuvam Uygulamasında Gizlilik"
+   "tr": "Ücretsiz araçlara girdiğin doğum bilgileri hesap için kullanılır ve üyelik istemez. Kişiye özel rapor siparişlerinde bilgilerin yalnızca raporu hazırlamak ve sana ulaştırmak için kullanılır; pazarlama amacıyla üçüncü kişilerle paylaşılmaz veya satılmaz. ChatGPT uygulamamız ise gönderilen hiçbir bilgiyi kaydetmez; hesap bittiğinde veriler silinir. Ayrıntılar <a href=\"/gizlilik-kvkk.html\">Gizlilik ve KVKK</a> metnimizde.",
+   "hazir": "The birth details you enter in the free tools are used for the calculation and don't require an account. For personalized report orders, your information is used only to prepare your report and deliver it to you; it is never shared with or sold to third parties for marketing. Our ChatGPT app doesn't store anything you send; the data is deleted once the calculation is done. Details are in our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "Ücretsiz araçlara girdiğin doğum bilgileri hesap için kullanılır ve üyelik istemez. Kişiye özel rapor siparişlerinde bilgilerin yalnızca raporu hazırlamak ve sana ulaştırmak için kullanılır; pazarlama amacıyla üçüncü kişilerle paylaşılmaz veya satılmaz. ChatGPT uygulamamız ise gönderilen hiçbir bilgiyi kaydetmez; hesap bittiğinde veriler silinir. Ayrıntılar <a href=\"/gizlilik-kvkk.html\">Gizlilik ve KVKK</a> metnimizde."
+   "tr": "Astro Yuvam Uygulaması Hakkında Sıkça Sorulan Sorular",
+   "hazir": "Astro Yuvam App: Frequently Asked Questions"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "Astro Yuvam Uygulaması Hakkında Sıkça Sorulan Sorular"
+   "tr": "Astro Yuvam uygulaması ücretli mi?",
+   "hazir": "Is the Astro Yuvam app free?"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "Astro Yuvam uygulaması ücretli mi?"
+   "tr": "Hayır. Astro Yuvam'ı telefonuna eklemek ve 34 ücretsiz aracı kullanmak ücretsizdir; abonelik yoktur. Yalnızca kişiye özel PDF raporlar ücretlidir ve tek seferlik ödenir.",
+   "hazir": "Yes. Adding Astro Yuvam to your phone and using the 34 free tools costs nothing, and there's no subscription. Only the personalized PDF reports are paid, with a one-time payment."
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "Hayır. Astro Yuvam'ı telefonuna eklemek ve 34 ücretsiz aracı kullanmak ücretsizdir; abonelik yoktur. Yalnızca kişiye özel PDF raporlar ücretlidir ve tek seferlik ödenir."
+   "tr": "Astro Yuvam Google Play veya App Store'da var mı?",
+   "hazir": "Is Astro Yuvam on Google Play or the App Store?"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "Astro Yuvam Google Play veya App Store'da var mı?"
+   "tr": "Mağazalarda ayrı bir uygulamamız yok. Astro Yuvam, Android'de Chrome'dan, iPhone'da Safari'den ana ekrana eklenerek uygulama gibi kullanılır. Ayrıca ChatGPT içinde Astro Yuvam uygulaması vardır.",
+   "hazir": "We don't have a separate app in the stores. You use Astro Yuvam like an app by adding it to your home screen from Chrome on Android or Safari on iPhone. There's also an Astro Yuvam app inside ChatGPT."
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Mağazalarda ayrı bir uygulamamız yok. Astro Yuvam, Android'de Chrome'dan, iPhone'da Safari'den ana ekrana eklenerek uygulama gibi kullanılır. Ayrıca ChatGPT içinde Astro Yuvam uygulaması vardır."
+   "tr": "Türkçe bir astroloji uygulaması arıyorum, Astro Yuvam tamamen Türkçe mi?",
+   "hazir": "Is Astro Yuvam available in English?"
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "Türkçe bir astroloji uygulaması arıyorum, Astro Yuvam tamamen Türkçe mi?"
+   "tr": "Evet. Astro Yuvam Türkiye'ye yönelik, tamamen Türkçe bir astroloji ve numeroloji sitesi ve uygulamasıdır. Hesaplar Türkiye'nin 81 ili ve dünya şehirleri için doğru saat dilimi ve tarihsel yaz saati kurallarıyla yapılır.",
+   "hazir": "Yes. Astro Yuvam is an astrology and numerology site and app available in English and Turkish. Calculations use the correct time zone and historical daylight saving time rules for cities around the world, including all 81 provinces of Turkey."
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "Evet. Astro Yuvam Türkiye'ye yönelik, tamamen Türkçe bir astroloji ve numeroloji sitesi ve uygulamasıdır. Hesaplar Türkiye'nin 81 ili ve dünya şehirleri için doğru saat dilimi ve tarihsel yaz saati kurallarıyla yapılır."
+   "tr": "Uygulamayı ekledikten sonra nasıl kaldırırım?",
+   "hazir": "How do I remove the app after adding it?"
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "Uygulamayı ekledikten sonra nasıl kaldırırım?"
+   "tr": "Android'de simgeye uzun basıp \"Kaldır\"ı, iPhone'da simgeye uzun basıp \"Uygulamayı Sil\"i seçmen yeterli. Telefonunda başka bir dosya kalmaz.",
+   "hazir": "On Android, press and hold the icon and choose \"Uninstall\"; on iPhone, press and hold the icon and choose \"Delete App.\" Nothing else is left on your phone."
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "Android'de simgeye uzun basıp \"Kaldır\"ı, iPhone'da simgeye uzun basıp \"Uygulamayı Sil\"i seçmen yeterli. Telefonunda başka bir dosya kalmaz."
+   "tr": "İnternet olmadan çalışır mı?",
+   "hazir": "Does it work without internet?"
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "İnternet olmadan çalışır mı?"
+   "tr": "Hesaplar sunucuda yapıldığı için doğum haritası ve raporlar internet ister. İnternet yokken açarsan, bağlantı geldiğinde kaldığın yerden devam edebileceğini söyleyen bir sayfa görürsün.",
+   "hazir": "Because the calculations run on our server, the birth chart and reports need an internet connection. If you open it while offline, you'll see a page telling you that you can pick up where you left off once you're back online."
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "Hesaplar sunucuda yapıldığı için doğum haritası ve raporlar internet ister. İnternet yokken açarsan, bağlantı geldiğinde kaldığın yerden devam edebileceğini söyleyen bir sayfa görürsün."
+   "tr": "ChatGPT'deki Astro Yuvam uygulaması bilgilerimi saklıyor mu?",
+   "hazir": "Does the Astro Yuvam app in ChatGPT store my information?"
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "ChatGPT'deki Astro Yuvam uygulaması bilgilerimi saklıyor mu?"
+   "tr": "Hayır. Gönderilen doğum bilgileri ve sorular yalnızca o hesap için kullanılır, veritabanına ya da kayıt dosyasına yazılmaz. Uygulama hesap, giriş, ödeme ya da reklam içermez.",
+   "hazir": "No. The birth details and questions you send are used only for that calculation and are never written to a database or log file. The app has no account, login, payments or ads."
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "Hayır. Gönderilen doğum bilgileri ve sorular yalnızca o hesap için kullanılır, veritabanına ya da kayıt dosyasına yazılmaz. Uygulama hesap, giriş, ödeme ya da reklam içermez."
+   "tr": "Uygulamayı ekledin, şimdi ilk haritanı çıkar",
+   "hazir": "You've added the app; now create your first chart"
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "Uygulamayı ekledin, şimdi ilk haritanı çıkar"
+   "tr": "Doğum tarihin, saatin ve yerinle haritanı ücretsiz hesapla; ev sistemini, açıları ve tüm dereceleri gör.",
+   "hazir": "Calculate your chart for free with your date, time and place of birth; see the house system, aspects and every degree."
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "Doğum tarihin, saatin ve yerinle haritanı ücretsiz hesapla; ev sistemini, açıları ve tüm dereceleri gör."
+   "tr": "Ücretsiz doğum haritanı hesapla →",
+   "hazir": "Calculate your free birth chart →"
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Ücretsiz doğum haritanı hesapla →"
+   "tr": "İlgili İçerikler",
+   "hazir": "Related Reading"
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "İlgili İçerikler"
+   "tr": "<a href=\"/astroloji-sitesi-nasil-secilir.html\">Astroloji sitesi nasıl seçilir?</a><a href=\"/ucretsiz-astroloji-araclari.html\">34 ücretsiz araç</a><a href=\"/haftalik-burc-yorumlari.html\">Haftalık burç yorumları</a><a href=\"/bugun-gokyuzu.html\">Bugün gökyüzü</a><a href=\"/hakkimizda.html\">Astro Yuvam nedir?</a><a href=\"/fiyatlar.html\">Rapor fiyatları</a>",
+   "hazir": "<a href=\"/astroloji-sitesi-nasil-secilir.html\">How to choose an astrology site</a><a href=\"/ucretsiz-astroloji-araclari.html\">34 free tools</a><a href=\"/haftalik-burc-yorumlari.html\">Weekly horoscopes</a><a href=\"/bugun-gokyuzu.html\">Today's sky</a><a href=\"/hakkimizda.html\">What is Astro Yuvam?</a><a href=\"/fiyatlar.html\">Report prices</a>"
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "<a href=\"/astroloji-sitesi-nasil-secilir.html\">Astroloji sitesi nasıl seçilir?</a><a href=\"/ucretsiz-astroloji-araclari.html\">34 ücretsiz araç</a><a href=\"/haftalik-burc-yorumlari.html\">Haftalık burç yorumları</a><a href=\"/bugun-gokyuzu.html\">Bugün gökyüzü</a><a href=\"/hakkimizda.html\">Astro Yuvam nedir?</a><a href=\"/fiyatlar.html\">Rapor fiyatları</a>"
+   "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz. Kararlar her zaman senindir.",
+   "hazir": "Astro Yuvam content is meant for self-awareness and guidance; it is not a definitive prediction. The decisions are always yours."
   },
   {
    "id": 106,
    "tur": "html",
-   "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz. Kararlar her zaman senindir."
+   "tr": "← Tüm ücretsiz araçlar",
+   "hazir": "← All free tools"
   },
   {
    "id": 107,
-   "tur": "html",
-   "tr": "← Tüm ücretsiz araçlar"
-  },
-  {
-   "id": 108,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 109,
+   "id": 108,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 110,
+   "id": 109,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 111,
+   "id": 110,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

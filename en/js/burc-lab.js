@@ -157,7 +157,7 @@
       + '<h3 class="bas">' + esc(aktif.ad) + ': Where Does It Sit?</h3>'
       + '<p class="ipu">Every sign sits in a single square, defined by one <b style="color:var(--bl-gold2)">element</b> and one <b style="color:var(--bl-gold2)">modality</b>. ' + esc(aktif.ad) + ': <b style="color:' + EL[aktif.el].renk + '">' + EL[aktif.el].ad + ' · ' + esc(aktif.nitelik) + '</b>. Tap a square to open that sign’s page.</p>'
       + '<table class="mtablo"><tr><th></th><th>' + NITELIK.join("</th><th>") + '</th></tr>' + satirlar + '</table>'
-      + '<div class="mnot" id="mnot">✦ <b>' + esc(aktif.ad) + '</b>, ' + EL[aktif.el].ad.toLowerCase() + ' elementinin ' + esc(aktif.nitelik).toLowerCase() + ' burcudur.</div></div>';
+      + '<div class="mnot" id="mnot">✦ <b>' + esc(aktif.ad) + '</b>, ' + EL[aktif.el].ad.toLowerCase() + ' element’s ' + esc(aktif.nitelik).toLowerCase() + ' sign.</div></div>';
   }
 
   // ——— UYUM GEZGİNİ ———

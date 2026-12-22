@@ -130,10 +130,10 @@
     +   '<div class="ay">✦</div>'
     +   '<div><div class="ad">Asterna</div><div class="alt">Your astrology &amp; numerology guide</div></div>'
     +   '<button class="yeni" aria-label="Start a new chat" title="New chat">↺</button>'
-    +   '<button class="kapat" aria-label="Close">×</button>'
+    +   '<button class="kapat" aria-label="Kapat">×</button>'
     + '</div>'
     + '<div class="ast-akis" id="ast-akis"></div>'
-    + '<div class="ast-rapor-serit" id="ast-rapor-serit">📄 Report analysis mode on <button id="ast-rapor-kaldir">turn off</button></div>'
+    + '<div class="ast-rapor-serit" id="ast-rapor-serit">📄 Report analysis mode is on <button id="ast-rapor-kaldir">turn off</button></div>'
     + '<div class="ast-alt">'
     +   '<div class="ast-cips" id="ast-cips"></div>'
     +   '<div class="ast-giris">'
@@ -196,9 +196,9 @@
   var DUSUNME_SOZLERI = [
     "Asterna is thinking…",
     "Analyzing…",
-    "Preparing your answer…",
+    "Writing a reply…",
     "Gathering her thoughts…",
-    "Reading the stars…"
+    "Scanning the stars…"
   ];
   function yaziyorGoster() {
     var d = document.createElement("div");
@@ -264,7 +264,7 @@
       .then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
       .then(function (data) {
         yaziyorGizle();
-        var cevap = (data && (data.cevap || data.mesaj)) || "I couldn't answer just now. Could you try again in a moment? ✦";
+        var cevap = (data && (data.cevap || data.mesaj)) || "I couldn’t answer just now. Could you try again in a moment? ✦";
         ekle("asistan", cevap);
         mesajlar.push({ rol: "asistan", metin: cevap });
         ilkYanitYapildi = true; hafizaYaz();
@@ -324,7 +324,7 @@
   function raporModalKapat() { modal.classList.remove("acik"); modal.innerHTML = ""; }
   function raporKaldir() {
     raporId = ""; raporBaslik = ""; raporSerit.classList.remove("acik"); raporSerit.innerHTML = ""; hafizaYaz();
-    ekle("asistan", "We've left report analysis mode. You can pick another report or ask me anything else. ✦");
+    ekle("asistan", "We’ve left report analysis mode. You can pick another report or ask me anything else. ✦");
   }
   function raporSec(id, ad) {
     raporId = id; raporBaslik = ad;
@@ -332,18 +332,18 @@
     raporSerit.classList.add("acik");
     raporSerit.querySelector("#ast-rapor-kaldir").onclick = raporKaldir;
     raporModalKapat();
-    ekle("asistan", ad + " — let's go through it together ✦ Ask about any section you're curious about, or just say 'can you give me an overall reading?'");
-    mesajlar.push({ rol: "asistan", metin: ad + " opened in analysis mode." }); hafizaYaz();
+    ekle("asistan", ad + " is ready for us to go through together ✦ Ask about any section you’re curious about, or just say 'can you give me an overall reading?'");
+    mesajlar.push({ rol: "asistan", metin: ad + " is now in analysis mode." }); hafizaYaz();
   }
   function raporModalAc() {
-    modal.innerHTML = '<p style="color:#a39db6;font-size:13px">Checking…</p>';
+    modal.innerHTML = '<p style="color:#a39db6;font-size:13px">Kontrol ediliyor…</p>';
     modal.classList.add("acik");
     oturumAl().then(function (o) {
       if (!o) {
         modal.innerHTML = ''
-          + '<h4>My Reports — members only</h4>'
+          + '<h4>My Reports (members only)</h4>'
           + '<div class="giris-uyari">To see your reports and go through them together, you need to log in. '
-          + 'For your security, you can only review reports you bought from us that are linked to your account.</div>'
+          + 'For security, you can only review reports you bought from us that are linked to your account.</div>'
           + '<div class="btnsatir">'
           +   '<button class="kaydet" onclick="location.href=\'/en/login.html\'">Log in / Sign up</button>'
           +   '<button class="vazgec" id="ast-modal-kapat">Cancel</button>'
@@ -352,7 +352,7 @@
         return;
       }
       raporToken = o.token;
-      modal.innerHTML = '<p style="color:#a39db6;font-size:13px">Loading your reports…</p>';
+      modal.innerHTML = '<p style="color:#a39db6;font-size:13px">Fetching your reports…</p>';
       fetch(API_LISTE, { headers: { Authorization: "Bearer " + o.token } })
         .then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
         .then(function (data) {
@@ -360,9 +360,9 @@
           if (!liste.length) {
             modal.innerHTML = ''
               + '<h4>No reports yet</h4>'
-              + '<p>I couldn\'t find any reports linked to this account. If you\'ve ordered a report from us, make sure you\'re logged in with the email you used at checkout. If you\'d like a new one, I can help you find the best fit.</p>'
+              + '<p>I couldn’t find any reports linked to this account. If you’ve bought a report from us, make sure you’re logged in with the email you used for the order. If you’d like a new one, I can help you find the best fit.</p>'
               + '<div class="btnsatir">'
-              +   '<button class="kaydet" onclick="location.href=\'/#cards\'">Browse reports</button>'
+              +   '<button class="kaydet" onclick="location.href=\'/en/#cards\'">Browse reports</button>'
               +   '<button class="vazgec" id="ast-modal-kapat">Close</button>'
               + '</div>';
             modal.querySelector("#ast-modal-kapat").onclick = raporModalKapat;
@@ -376,7 +376,7 @@
           }).join("");
           modal.innerHTML = ''
             + '<h4>My Reports</h4>'
-            + '<p>Choose the report you\'d like to go through together:</p>'
+            + '<p>Choose the report you’d like to go through together:</p>'
             + '<div class="ast-rapor-liste">' + satirlar + '</div>'
             + '<div class="btnsatir"><button class="vazgec" id="ast-modal-kapat">Cancel</button></div>';
           modal.querySelector("#ast-modal-kapat").onclick = raporModalKapat;
@@ -385,7 +385,7 @@
           });
         })
         .catch(function () {
-          modal.innerHTML = '<h4>Something went wrong</h4><p>We couldn\'t load your reports right now. Please try again in a moment.</p>'
+          modal.innerHTML = '<h4>Something went wrong</h4><p>Your reports couldn’t be loaded right now. Please try again in a moment.</p>'
             + '<div class="btnsatir"><button class="vazgec" id="ast-modal-kapat">Close</button></div>';
           modal.querySelector("#ast-modal-kapat").onclick = raporModalKapat;
         });
@@ -395,7 +395,7 @@
   // ---------- Aç/Kapat ----------
   function ilkKarsilama() {
     if (mesajlar.length) return;
-    var k = "Hi, I'm Asterna ✦ I know every branch of astrology and numerology, and I've been trained on Astro Yuvam's reports and tools. I can explain any concept you're curious about, help you find the reading that suits you best, or show you around our free tools. If you're a member, we can go through your own report line by line. What's on your mind?\n\n✦ Why use me, and what can I do? If you'd like to get to know me first: https://astroyuvam.com/en/asterna.html";
+    var k = "Hi, I’m Asterna ✦ I know every branch of astrology and numerology, and I’ve learned from Astro Yuvam’s reports and tools. I can explain any concept you’re curious about, help you find the reading that suits you best, or show you around the free tools. If you’re a member, we can go through your own report line by line. What’s on your mind?\n\n✦ Why use me, and what can I do? If you like, let’s get to know each other first: https://astroyuvam.com/en/asterna.html";
     ekle("asistan", k); mesajlar.push({ rol: "asistan", metin: k, karsilama: true }); hafizaYaz();
   }
   function ac() {

@@ -22,8 +22,9 @@
   {
    "id": 3,
    "tur": "js",
-   "tr": "\"ay-tema-css\"",
-   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+   "tr": "'id=\"ay-tema-css\" '",
+   "baglam": "try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventListe",
+   "hazir": "KEEP"
   },
   {
    "id": 4,
@@ -34,13 +35,15 @@
   {
    "id": 5,
    "tur": "title",
-   "tr": "Boğa Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu | Astro Yuvam"
+   "tr": "Boğa Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu | Astro Yuvam",
+   "hazir": "Taurus Traits: Woman, Man, Dates &amp; Compatibility | Astro Yuvam"
   },
   {
    "id": 6,
    "tur": "attr",
    "tr": "Boğa burcu özellikleri: karakteri, kadını ve erkeği, hangi ay/tarihleri, hangi element ve grup, sembolü, İngilizcesi (Taurus), aşk ve kariyer, uyumlu ve zorlu burçları, yükselen Boğa. Etkileşimli kişilik radarı, zodyak matrisi ve uyum gezgini ile dürüst, sembolik bir rehber.",
-   "ad": "meta:description"
+   "ad": "meta:description",
+   "hazir": "Taurus traits: dates (April 20 – May 20), earth element, symbol, the Taurus woman and man, love, career, rising sign and compatibility, plus interactive tools."
   },
   {
    "id": 7,
@@ -48,6 +51,12 @@
    "tr": [
     "Boğa Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu",
     "Boğa burcunun karakteri, kadını ve erkeği, hangi ay/tarihleri, elementi ve niteliği, sembolü, İngilizcesi, aşk ve kariyer hayatı, uyumlu ve zorlu burçları, yükselen Boğa ve sık sorulan sorular.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ],
+   "hazir": [
+    "Taurus Traits: Woman, Man, Dates & Compatibility",
+    "The Taurus personality, the Taurus woman and man, dates and season, element and modality, symbol, name origin, love and career, best and most challenging matches, Taurus rising and frequently asked questions.",
     "Astro Yuvam",
     "Astro Yuvam"
    ]
@@ -72,6 +81,24 @@
     "Boğa burcu erkeği güvenilir, sabırlı ve sağlamdır.",
     "Boğa burcu hangi burçlarla zorlanır?",
     "Boğa; Aslan ve Kova ve benzeri farklı ritimli burçlarla daha çok sabır ve anlayış gerektiren bir dinamik yaşayabilir. Ancak astrolojide uyumsuzluk bir kader değil, farklı ritimlerin karşılaşmasıdır."
+   ],
+   "hazir": [
+    "What are the Taurus dates?",
+    "Taurus covers people born between April 20 and May 20. It falls in the middle of spring, belongs to the earth element and the fixed modality, and is ruled by Venus.",
+    "What element is Taurus?",
+    "Taurus is an earth sign. Earth stands for practicality, patience, reliability and productivity. The other earth signs are Virgo and Capricorn.",
+    "Is Taurus cardinal, fixed or mutable?",
+    "Taurus is a fixed sign. Fixed signs sustain what has been started, put down roots and make things last; they carry the energy of stability and determination.",
+    "What does Taurus mean?",
+    "Taurus is Latin for “bull,” and its symbol is ♉. In Turkish the sign is called Boğa, which also means bull.",
+    "Who is Taurus most compatible with?",
+    "Taurus tends to get along naturally with Virgo, Capricorn, Cancer and Pisces. Still, real compatibility depends on both people’s full birth charts, not just their Sun signs.",
+    "What is a Taurus woman like?",
+    "The Taurus woman is calm, attractive and extremely determined.",
+    "What is a Taurus man like?",
+    "The Taurus man is reliable, patient and solid.",
+    "Which signs are least compatible with Taurus?",
+    "With Leo, Aquarius and other signs that move at a different rhythm, Taurus may face a dynamic that calls for more patience and understanding. In astrology, though, incompatibility isn’t fate; it’s two different rhythms meeting."
    ]
   },
   {
@@ -85,13 +112,15 @@
    "id": 10,
    "tur": "attr",
    "tr": "Boğa Burcu Özellikleri: Kadını, Erkeği, Element, Tarihleri ve Uyumu | Astro Yuvam",
-   "ad": "meta:og:title"
+   "ad": "meta:og:title",
+   "hazir": "Taurus Traits: Woman, Man, Dates & Compatibility | Astro Yuvam"
   },
   {
    "id": 11,
    "tur": "attr",
    "tr": "Boğa burcu özellikleri: karakteri, kadını ve erkeği, hangi ay/tarihleri, hangi element ve grup, sembolü, İngilizcesi (Taurus), aşk ve kariyer, uyumlu ve zorlu burçları, yükselen Boğa. Etkileşimli kişilik radarı, zodyak matrisi ve uyum gezgini ile dürüst, sembolik bir rehber.",
-   "ad": "meta:og:description"
+   "ad": "meta:og:description",
+   "hazir": "Taurus traits: dates (April 20 – May 20), earth element, symbol, the Taurus woman and man, love, career, rising sign and compatibility, plus interactive tools."
   },
   {
    "id": 12,
@@ -146,927 +175,1035 @@
   {
    "id": 20,
    "tur": "js",
-   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
-   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
-  },
-  {
-   "id": 21,
-   "tur": "js",
    "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
    "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
   },
   {
+   "id": 21,
+   "tur": "html",
+   "tr": "Boğa Burcu",
+   "hazir": "Taurus"
+  },
+  {
    "id": 22,
    "tur": "html",
-   "tr": "Boğa Burcu"
+   "tr": "<b>Toprak</b> · <b>Sabit</b> · Yönetici: <b>Venüs</b> · 20 Nisan – 20 Mayıs · <b>Taurus</b>",
+   "hazir": "<b>Earth</b> · <b>Fixed</b> · Ruler: <b>Venus</b> · April 20 – May 20 · <b>The Bull</b>"
   },
   {
    "id": 23,
    "tur": "html",
-   "tr": "<b>Toprak</b> · <b>Sabit</b> · Yönetici: <b>Venüs</b> · 20 Nisan – 20 Mayıs · <b>Taurus</b>"
+   "tr": "<span>Sabırlı</span><span>Sadık</span><span>İstikrarlı</span><span>Zevk sahibi</span>",
+   "hazir": "<span>Patient</span><span>Loyal</span><span>Steady</span><span>Refined</span>"
   },
   {
    "id": 24,
    "tur": "html",
-   "tr": "<span>Sabırlı</span><span>Sadık</span><span>İstikrarlı</span><span>Zevk sahibi</span>"
+   "tr": "Boğa, toprağın sabit ve verimli gücüdür; Venüs tarafından yönetilir. İstikrarın, hazzın ve sarsılmaz kararlılığın burcudur.",
+   "hazir": "Taurus is the steady, fertile power of earth, ruled by Venus. It is the sign of stability, pleasure and unshakable determination."
   },
   {
    "id": 25,
-   "tur": "html",
-   "tr": "Boğa, toprağın sabit ve verimli gücüdür; Venüs tarafından yönetilir. İstikrarın, hazzın ve sarsılmaz kararlılığın burcudur."
-  },
-  {
-   "id": 26,
    "tur": "html",
    "tr": "<span class=\"bi-kicker\">✦ Burç İmzası</span><span class=\"bi-ipucu\">Çarktaki bir sembole dokun → o burcun künyesini ve element üçgenini gör</span>",
    "hazir": "<span class=\"bi-kicker\">✦ Sign Signature</span><span class=\"bi-ipucu\">Tap a symbol on the wheel → see that sign’s profile and its element triangle</span>"
   },
   {
-   "id": 27,
+   "id": 26,
    "tur": "attr",
    "tr": "Boğa burcu ve Toprak element üçgeni",
-   "ad": "aria-label"
+   "ad": "aria-label",
+   "hazir": "Taurus and the earth element triangle"
   },
   {
-   "id": 28,
+   "id": 27,
    "tur": "attr",
    "tr": "Koç",
    "ad": "aria-label",
    "hazir": "Aries"
   },
   {
-   "id": 29,
+   "id": 28,
    "tur": "attr",
    "tr": "Boğa",
    "ad": "aria-label",
    "hazir": "Taurus"
   },
   {
-   "id": 30,
+   "id": 29,
    "tur": "attr",
    "tr": "İkizler",
    "ad": "aria-label",
    "hazir": "Gemini"
   },
   {
-   "id": 31,
+   "id": 30,
    "tur": "attr",
    "tr": "Yengeç",
    "ad": "aria-label",
    "hazir": "Cancer"
   },
   {
-   "id": 32,
+   "id": 31,
    "tur": "attr",
    "tr": "Aslan",
    "ad": "aria-label",
    "hazir": "Leo"
   },
   {
-   "id": 33,
+   "id": 32,
    "tur": "attr",
    "tr": "Başak",
    "ad": "aria-label",
    "hazir": "Virgo"
   },
   {
-   "id": 34,
+   "id": 33,
    "tur": "attr",
    "tr": "Terazi",
    "ad": "aria-label",
    "hazir": "Libra"
   },
   {
-   "id": 35,
+   "id": 34,
    "tur": "attr",
    "tr": "Akrep",
    "ad": "aria-label",
    "hazir": "Scorpio"
   },
   {
-   "id": 36,
+   "id": 35,
    "tur": "attr",
    "tr": "Yay",
    "ad": "aria-label",
    "hazir": "Sagittarius"
   },
   {
-   "id": 37,
+   "id": 36,
    "tur": "attr",
    "tr": "Oğlak",
    "ad": "aria-label",
    "hazir": "Capricorn"
   },
   {
-   "id": 38,
+   "id": 37,
    "tur": "attr",
    "tr": "Kova",
    "ad": "aria-label",
    "hazir": "Aquarius"
   },
   {
-   "id": 39,
+   "id": 38,
    "tur": "attr",
    "tr": "Balık",
    "ad": "aria-label",
    "hazir": "Pisces"
   },
   {
+   "id": 39,
+   "tur": "html",
+   "tr": "Boğa",
+   "hazir": "Taurus"
+  },
+  {
    "id": 40,
    "tur": "html",
-   "tr": "Boğa"
+   "tr": "Boğa Burcu",
+   "hazir": "Taurus"
   },
   {
    "id": 41,
    "tur": "html",
-   "tr": "Boğa Burcu"
+   "tr": "20 Nisan – 20 Mayıs",
+   "hazir": "April 20 – May 20"
   },
   {
    "id": 42,
    "tur": "html",
-   "tr": "20 Nisan – 20 Mayıs"
+   "tr": "<span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:#8fb98a\"></span>Toprak</span>",
+   "hazir": "<span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:#8fb98a\"></span>Earth</span>"
   },
   {
    "id": 43,
    "tur": "html",
-   "tr": "<span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:#8fb98a\"></span>Toprak</span>"
+   "tr": "<span class=\"bi-et\">Nitelik</span><span class=\"bi-vl\" id=\"bi-nit\">Sabit</span>",
+   "hazir": "<span class=\"bi-et\">Modality</span><span class=\"bi-vl\" id=\"bi-nit\">Fixed</span>"
   },
   {
    "id": 44,
    "tur": "html",
-   "tr": "<span class=\"bi-et\">Nitelik</span><span class=\"bi-vl\" id=\"bi-nit\">Sabit</span>"
+   "tr": "<span class=\"bi-et\">Yönetici</span><span class=\"bi-vl\" id=\"bi-yon\">Venüs</span>",
+   "hazir": "<span class=\"bi-et\">Ruler</span><span class=\"bi-vl\" id=\"bi-yon\">Venus</span>"
   },
   {
    "id": 45,
    "tur": "html",
-   "tr": "<span class=\"bi-et\">Yönetici</span><span class=\"bi-vl\" id=\"bi-yon\">Venüs</span>"
+   "tr": "<span class=\"bi-et\">Kutup</span><span class=\"bi-vl\" id=\"bi-kut\">Negatif · dişil</span>",
+   "hazir": "<span class=\"bi-et\">Polarity</span><span class=\"bi-vl\" id=\"bi-kut\">Negative · feminine</span>"
   },
   {
    "id": 46,
    "tur": "html",
-   "tr": "<span class=\"bi-et\">Kutup</span><span class=\"bi-vl\" id=\"bi-kut\">Negatif · dişil</span>"
+   "tr": "Element kardeşleri (Toprak üçgeni)",
+   "hazir": "Element siblings (earth triangle)"
   },
   {
    "id": 47,
    "tur": "html",
-   "tr": "Element kardeşleri (Toprak üçgeni)"
+   "tr": "<a class=\"bi-cip\" href=\"/basak-burcu.html\"><b style=\"color:#8fb98a\">♍︎</b> Başak</a><a class=\"bi-cip\" href=\"/oglak-burcu.html\"><b style=\"color:#8fb98a\">♑︎</b> Oğlak</a>",
+   "hazir": "<a class=\"bi-cip\" href=\"/basak-burcu.html\"><b style=\"color:#8fb98a\">♍︎</b> Virgo</a><a class=\"bi-cip\" href=\"/oglak-burcu.html\"><b style=\"color:#8fb98a\">♑︎</b> Capricorn</a>"
   },
   {
    "id": 48,
    "tur": "html",
-   "tr": "<a class=\"bi-cip\" href=\"/basak-burcu.html\"><b style=\"color:#8fb98a\">♍︎</b> Başak</a><a class=\"bi-cip\" href=\"/oglak-burcu.html\"><b style=\"color:#8fb98a\">♑︎</b> Oğlak</a>"
+   "tr": "Boğa burcu sayfası →",
+   "hazir": "Taurus sign page →"
   },
   {
    "id": 49,
-   "tur": "html",
-   "tr": "Boğa burcu sayfası →"
-  },
-  {
-   "id": 50,
    "tur": "attr",
    "tr": "İçindekiler",
    "ad": "aria-label",
    "hazir": "Table of contents"
   },
   {
-   "id": 51,
+   "id": 50,
    "tur": "html",
    "tr": "İçindekiler",
    "hazir": "Contents"
   },
   {
+   "id": 51,
+   "tur": "html",
+   "tr": "<a href=\"#ozellikleri\">Boğa Burcu Özellikleri</a>",
+   "hazir": "<a href=\"#ozellikleri\">Taurus Traits</a>"
+  },
+  {
    "id": 52,
    "tur": "html",
-   "tr": "<a href=\"#ozellikleri\">Boğa Burcu Özellikleri</a>"
+   "tr": "<a href=\"#hangi-ay\">Hangi Ay? Tarihleri</a>",
+   "hazir": "<a href=\"#hangi-ay\">Cancer Dates</a>"
   },
   {
    "id": 53,
-   "tur": "html",
-   "tr": "<a href=\"#hangi-ay\">Hangi Ay? Tarihleri</a>",
-   "hazir": "<a href=\"#hangi-ay\">Aries Dates</a>"
-  },
-  {
-   "id": 54,
    "tur": "html",
    "tr": "<a href=\"#element\">Hangi Element?</a>",
    "hazir": "<a href=\"#element\">Element</a>"
   },
   {
-   "id": 55,
+   "id": 54,
    "tur": "html",
    "tr": "<a href=\"#grup\">Hangi Grup? (Nitelik)</a>",
    "hazir": "<a href=\"#grup\">Modality</a>"
   },
   {
-   "id": 56,
+   "id": 55,
    "tur": "html",
    "tr": "<a href=\"#sembol\">Sembolü ve Anlamı</a>",
    "hazir": "<a href=\"#sembol\">Symbol and Meaning</a>"
   },
   {
-   "id": 57,
+   "id": 56,
    "tur": "html",
    "tr": "<a href=\"#ingilizce\">İngilizcesi</a>",
    "hazir": "<a href=\"#ingilizce\">Name and Origin</a>"
   },
   {
-   "id": 58,
+   "id": 57,
    "tur": "html",
    "tr": "<a href=\"#radar\">Kişilik Radarı</a>",
    "hazir": "<a href=\"#radar\">Personality Radar</a>"
   },
   {
-   "id": 59,
+   "id": 58,
    "tur": "html",
    "tr": "<a href=\"#matris\">Zodyak Matrisi</a>",
    "hazir": "<a href=\"#matris\">Zodiac Matrix</a>"
   },
   {
+   "id": 59,
+   "tur": "html",
+   "tr": "<a href=\"#kadin\">Boğa Burcu Kadını</a>",
+   "hazir": "<a href=\"#kadin\">The Taurus Woman</a>"
+  },
+  {
    "id": 60,
    "tur": "html",
-   "tr": "<a href=\"#kadin\">Boğa Burcu Kadını</a>"
+   "tr": "<a href=\"#erkek\">Boğa Burcu Erkeği</a>",
+   "hazir": "<a href=\"#erkek\">The Taurus Man</a>"
   },
   {
    "id": 61,
-   "tur": "html",
-   "tr": "<a href=\"#erkek\">Boğa Burcu Erkeği</a>"
-  },
-  {
-   "id": 62,
    "tur": "html",
    "tr": "<a href=\"#ask\">Aşk ve İlişkiler</a>",
    "hazir": "<a href=\"#ask\">Love and Relationships</a>"
   },
   {
-   "id": 63,
+   "id": 62,
    "tur": "html",
    "tr": "<a href=\"#kariyer\">Kariyer ve Para</a>",
    "hazir": "<a href=\"#kariyer\">Career and Money</a>"
   },
   {
-   "id": 64,
+   "id": 63,
    "tur": "html",
-   "tr": "<a href=\"#yukselen\">Yükselen Boğa</a>"
+   "tr": "<a href=\"#yukselen\">Yükselen Boğa</a>",
+   "hazir": "<a href=\"#yukselen\">Taurus Rising</a>"
   },
   {
-   "id": 65,
+   "id": 64,
    "tur": "html",
    "tr": "<a href=\"#uyum\">Uyumlu &amp; Zorlu Burçlar</a>",
    "hazir": "<a href=\"#uyum\">Best &amp; Challenging Matches</a>"
   },
   {
-   "id": 66,
+   "id": 65,
    "tur": "html",
-   "tr": "<a href=\"#unluler\">Ünlü Boğa Burçları</a>"
+   "tr": "<a href=\"#unluler\">Ünlü Boğa Burçları</a>",
+   "hazir": "<a href=\"#unluler\">Famous Taureans</a>"
   },
   {
-   "id": 67,
+   "id": 66,
    "tur": "html",
    "tr": "<a href=\"#gunluk\">Günlük &amp; Haftalık Yorum</a>",
    "hazir": "<a href=\"#gunluk\">Weekly &amp; Yearly Horoscope</a>"
   },
   {
-   "id": 68,
+   "id": 67,
    "tur": "html",
    "tr": "<a href=\"#sss\">Sık Sorulan Sorular</a>",
    "hazir": "<a href=\"#sss\">FAQ</a>"
   },
   {
+   "id": 68,
+   "tur": "html",
+   "tr": "Boğa Burcu Özellikleri ve Karakteri",
+   "hazir": "Taurus Traits and Personality"
+  },
+  {
    "id": 69,
    "tur": "html",
-   "tr": "Boğa Burcu Özellikleri ve Karakteri"
+   "tr": "Boğa enerjisi köklü, sakin ve güvenilirdir. Acele etmez; kalıcı, sağlam ve gerçek olanı kurmak ister. Bir kez yön belirledi mi, onu yolundan döndürmek neredeyse imkânsızdır.",
+   "hazir": "Taurus energy is grounded, calm and reliable. It doesn’t rush; it wants to build something lasting, solid and real. Once it has chosen a direction, turning it from its path is almost impossible."
   },
   {
    "id": 70,
    "tur": "html",
-   "tr": "Boğa enerjisi köklü, sakin ve güvenilirdir. Acele etmez; kalıcı, sağlam ve gerçek olanı kurmak ister. Bir kez yön belirledi mi, onu yolundan döndürmek neredeyse imkânsızdır."
+   "tr": "Yönetici gezegeni Venüs, Boğa&#x27;ya güzelliğe, konfora ve duyulara dönük bir sevgi kazandırır. İyi yemek, dokunuş, doğa ve huzur onun dünyasının merkezindedir; hayatı tüm duyularıyla yaşar.",
+   "hazir": "Its ruling planet, Venus, gives Taurus a love of beauty, comfort and the senses. Good food, touch, nature and peace sit at the center of its world; it experiences life with all of its senses."
   },
   {
    "id": 71,
    "tur": "html",
-   "tr": "Yönetici gezegeni Venüs, Boğa&#x27;ya güzelliğe, konfora ve duyulara dönük bir sevgi kazandırır. İyi yemek, dokunuş, doğa ve huzur onun dünyasının merkezindedir; hayatı tüm duyularıyla yaşar."
+   "tr": "En büyük gücü sabrı ve sadakatidir; verdiği söze ve sevdiğine sonuna kadar bağlıdır. Zorlandığı nokta ise inatçılık — bir kez kapandığında, değişime direnmek onu tıkayabilir.",
+   "hazir": "Its greatest strengths are patience and loyalty: it stays true to its word and to the people it loves until the very end. Where it struggles is stubbornness. Once it closes up, resisting change can leave it stuck."
   },
   {
    "id": 72,
-   "tur": "html",
-   "tr": "En büyük gücü sabrı ve sadakatidir; verdiği söze ve sevdiğine sonuna kadar bağlıdır. Zorlandığı nokta ise inatçılık — bir kez kapandığında, değişime direnmek onu tıkayabilir."
-  },
-  {
-   "id": 73,
    "tur": "html",
    "tr": "Element",
    "hazir": "Element"
   },
   {
-   "id": 74,
+   "id": 73,
    "tur": "html",
-   "tr": "Toprak"
+   "tr": "Toprak",
+   "hazir": "Earth"
   },
   {
-   "id": 75,
+   "id": 74,
    "tur": "html",
    "tr": "Nitelik",
    "hazir": "Modality"
   },
   {
-   "id": 76,
+   "id": 75,
    "tur": "html",
-   "tr": "Sabit"
+   "tr": "Sabit",
+   "hazir": "Fixed"
   },
   {
-   "id": 77,
+   "id": 76,
    "tur": "html",
    "tr": "Yönetici",
    "hazir": "Ruler"
   },
   {
-   "id": 78,
+   "id": 77,
    "tur": "html",
-   "tr": "Venüs"
+   "tr": "Venüs",
+   "hazir": "Venus"
   },
   {
-   "id": 79,
+   "id": 78,
    "tur": "html",
    "tr": "Tarihler",
    "hazir": "Dates"
   },
   {
-   "id": 80,
+   "id": 79,
    "tur": "html",
-   "tr": "20 Nisan – 20 Mayıs"
+   "tr": "20 Nisan – 20 Mayıs",
+   "hazir": "April 20 – May 20"
   },
   {
-   "id": 81,
+   "id": 80,
    "tur": "html",
    "tr": "Sembol",
    "hazir": "Symbol"
   },
   {
-   "id": 82,
+   "id": 81,
    "tur": "html",
-   "tr": "♉︎ Boğa"
+   "tr": "♉︎ Boğa",
+   "hazir": "♉︎ Taurus"
   },
   {
-   "id": 83,
+   "id": 82,
    "tur": "html",
    "tr": "İngilizce",
    "hazir": "Latin name"
   },
   {
+   "id": 83,
+   "tur": "html",
+   "tr": "Taurus",
+   "hazir": "Taurus"
+  },
+  {
    "id": 84,
    "tur": "html",
-   "tr": "Taurus"
+   "tr": "Boğa Burcu Hangi Ay? Tarihleri ve Mevsimi",
+   "hazir": "Taurus Dates: When Is Taurus Season?"
   },
   {
    "id": 85,
    "tur": "html",
-   "tr": "Boğa Burcu Hangi Ay? Tarihleri ve Mevsimi"
+   "tr": "<b>Boğa burcu 20 Nisan – 20 Mayıs</b> tarihleri arasında doğanları kapsar ve <b>İlkbaharın ortası</b>na denk gelir.",
+   "hazir": "<b>Taurus runs from April 20 to May 20</b> and falls in <b>the middle of spring</b>."
   },
   {
    "id": 86,
    "tur": "html",
-   "tr": "<b>Boğa burcu 20 Nisan – 20 Mayıs</b> tarihleri arasında doğanları kapsar ve <b>İlkbaharın ortası</b>na denk gelir."
+   "tr": "İlkbaharın ortası döneminde doğan Boğa, toprak elementinin ve sabit niteliğin enerjisini taşır. Bu mevsimsel zemin, burcun temel karakterini besleyen ilk katmandır.",
+   "hazir": "Born in the middle of spring, Taurus carries the energy of the earth element and the fixed modality. This seasonal backdrop is the first layer that shapes the sign’s core character."
   },
   {
    "id": 87,
    "tur": "html",
-   "tr": "İlkbaharın ortası döneminde doğan Boğa, toprak elementinin ve sabit niteliğin enerjisini taşır. Bu mevsimsel zemin, burcun temel karakterini besleyen ilk katmandır."
+   "tr": "Boğa Burcu Hangi Element?",
+   "hazir": "What Element Is Taurus?"
   },
   {
    "id": 88,
    "tur": "html",
-   "tr": "Boğa Burcu Hangi Element?"
+   "tr": "Boğa bir <b>toprak burcudur</b>. Toprak elementi somutluk, sabır, güven ve üretkenlik enerjisini temsil eder. Diğer toprak burçları <a href=\"/basak-burcu.html\">Başak</a> ve <a href=\"/oglak-burcu.html\">Oğlak</a>'dır — bu üçü birlikte \"toprak üçgenini\" oluşturur.",
+   "hazir": "Taurus is an <b>earth sign</b>. The earth element stands for practicality, patience, reliability and productivity. The other earth signs are <a href=\"/basak-burcu.html\">Virgo</a> and <a href=\"/oglak-burcu.html\">Capricorn</a>, and together the three form the “earth triangle.”"
   },
   {
    "id": 89,
    "tur": "html",
-   "tr": "Boğa bir <b>toprak burcudur</b>. Toprak elementi somutluk, sabır, güven ve üretkenlik enerjisini temsil eder. Diğer toprak burçları <a href=\"/basak-burcu.html\">Başak</a> ve <a href=\"/oglak-burcu.html\">Oğlak</a>'dır — bu üçü birlikte \"toprak üçgenini\" oluşturur."
+   "tr": "Toprak elementi Boğa&#x27;ya somutluk, güven ve üretkenlik verir. Fikirden çok sonuca, sözden çok kalıcı esere değer verir; ayakları hep yere basar.",
+   "hazir": "Earth gives Taurus practicality, reliability and productivity. It values results over ideas and lasting work over words, and it always keeps its feet on the ground."
   },
   {
    "id": 90,
    "tur": "html",
-   "tr": "Toprak elementi Boğa&#x27;ya somutluk, güven ve üretkenlik verir. Fikirden çok sonuca, sözden çok kalıcı esere değer verir; ayakları hep yere basar."
+   "tr": "Boğa Burcu Hangi Grup? (Nitelik)",
+   "hazir": "What Modality Is Taurus? (Fixed)"
   },
   {
    "id": 91,
    "tur": "html",
-   "tr": "Boğa Burcu Hangi Grup? (Nitelik)"
+   "tr": "Boğa <b>sabit</b> gruptandır. Sabit burçlar başlananı sürdürür, kök salar ve sağlamlaştırır; istikrar ve kararlılık enerjisi taşır. Diğer sabit burçları <a href=\"/aslan-burcu.html\">Aslan</a>, <a href=\"/akrep-burcu.html\">Akrep</a>, <a href=\"/kova-burcu.html\">Kova</a>'dır.",
+   "hazir": "Taurus is a <b>fixed</b> sign. Fixed signs sustain what has been started, put down roots and make things last; they carry the energy of stability and determination. The other fixed signs are <a href=\"/aslan-burcu.html\">Leo</a>, <a href=\"/akrep-burcu.html\">Scorpio</a> and <a href=\"/kova-burcu.html\">Aquarius</a>."
   },
   {
    "id": 92,
    "tur": "html",
-   "tr": "Boğa <b>sabit</b> gruptandır. Sabit burçlar başlananı sürdürür, kök salar ve sağlamlaştırır; istikrar ve kararlılık enerjisi taşır. Diğer sabit burçları <a href=\"/aslan-burcu.html\">Aslan</a>, <a href=\"/akrep-burcu.html\">Akrep</a>, <a href=\"/kova-burcu.html\">Kova</a>'dır."
+   "tr": "Boğa sabit bir burç olduğu için başlananı sürdürür, korur ve sağlamlaştırır. İstikrar onun süper gücüdür; ama aynı istikrar, gerektiğinde bırakmayı zorlaştırabilir. Aşağıdaki <b>Zodyak Konum Matrisi</b>'nde Boğa'ın element ve niteliğe göre nerede durduğunu görebilirsin.",
+   "hazir": "As a fixed sign, Taurus sustains, protects and strengthens what has been started. Stability is its superpower, but the same stability can make letting go hard when the time comes. In the <b>Zodiac Position Matrix</b> below, you can see where Taurus sits by element and modality."
   },
   {
    "id": 93,
    "tur": "html",
-   "tr": "Boğa sabit bir burç olduğu için başlananı sürdürür, korur ve sağlamlaştırır. İstikrar onun süper gücüdür; ama aynı istikrar, gerektiğinde bırakmayı zorlaştırabilir. Aşağıdaki <b>Zodyak Konum Matrisi</b>'nde Boğa'ın element ve niteliğe göre nerede durduğunu görebilirsin."
+   "tr": "Boğa Burcu Sembolü ve Anlamı",
+   "hazir": "Taurus Symbol and Meaning"
   },
   {
    "id": 94,
    "tur": "html",
-   "tr": "Boğa Burcu Sembolü ve Anlamı"
+   "tr": "Boğa burcunun sembolü, bir <b>boğanın başını ve boynuzlarını</b> temsil eder. Güç, dayanıklılık ve toprağa kök salmış sarsılmaz bir duruşun simgesidir.",
+   "hazir": "The Taurus symbol represents <b>the head and horns of a bull</b>. It stands for strength, endurance and an unshakable stance rooted in the earth."
   },
   {
    "id": 95,
    "tur": "html",
-   "tr": "Boğa burcunun sembolü, bir <b>boğanın başını ve boynuzlarını</b> temsil eder. Güç, dayanıklılık ve toprağa kök salmış sarsılmaz bir duruşun simgesidir."
+   "tr": "Boğa Burcu İngilizce (Taurus)",
+   "hazir": "What Does Taurus Mean? Name and Origin"
   },
   {
    "id": 96,
    "tur": "html",
-   "tr": "Boğa Burcu İngilizce (Taurus)"
+   "tr": "<b>Taurus</b><span>— \"boğa\" anlamına gelir · sembolü ♉ · telaffuz: \"Toris\"</span>",
+   "hazir": "<b>Taurus</b><span>— Latin for “bull” · symbol ♉ · pronounced “TOR-us”</span>"
   },
   {
    "id": 97,
    "tur": "html",
-   "tr": "<b>Taurus</b><span>— \"boğa\" anlamına gelir · sembolü ♉ · telaffuz: \"Toris\"</span>"
+   "tr": "Boğa burcu İngilizce <b>Taurus</b> olarak yazılır. Uluslararası astroloji kaynaklarında burcu bu adla arayabilirsin.",
+   "hazir": "The name <b>Taurus</b> is Latin for “bull.” In Turkish, the sign is called Boğa, which also means bull."
   },
   {
    "id": 98,
    "tur": "html",
-   "tr": "Boğa burcu İngilizce <b>Taurus</b> olarak yazılır. Uluslararası astroloji kaynaklarında burcu bu adla arayabilirsin."
+   "tr": "Boğa Burcu Kişilik Radarı",
+   "hazir": "Taurus Personality Radar"
   },
   {
    "id": 99,
    "tur": "html",
-   "tr": "Boğa Burcu Kişilik Radarı"
+   "tr": "Boğa'ın baskın enerjilerini altı eksende görselleştirdik. Bu değerler kesin bir ölçüm değil; burcun arketip eğilimlerini gösteren sembolik bir haritadır.",
+   "hazir": "We’ve mapped the dominant energies of Taurus across six axes. These values aren’t a precise measurement; they’re a symbolic map of the sign’s archetypal tendencies."
   },
   {
    "id": 100,
    "tur": "html",
-   "tr": "Boğa'ın baskın enerjilerini altı eksende görselleştirdik. Bu değerler kesin bir ölçüm değil; burcun arketip eğilimlerini gösteren sembolik bir haritadır."
+   "tr": "Zodyak Konum Matrisi — Boğa Nerede?",
+   "hazir": "Zodiac Position Matrix — Where Does Taurus Sit?"
   },
   {
    "id": 101,
    "tur": "html",
-   "tr": "Zodyak Konum Matrisi — Boğa Nerede?"
+   "tr": "Her burç bir element ve bir niteliğin kesişiminde tek bir kareye oturur. Aşağıdaki matriste herhangi bir kareye dokunarak o burcun sayfasına gidebilirsin.",
+   "hazir": "Every sign occupies a single square where one element meets one modality. Tap any square in the matrix below to go to that sign’s page."
   },
   {
    "id": 102,
    "tur": "html",
-   "tr": "Her burç bir element ve bir niteliğin kesişiminde tek bir kareye oturur. Aşağıdaki matriste herhangi bir kareye dokunarak o burcun sayfasına gidebilirsin."
+   "tr": "Boğa Burcu Kadını",
+   "hazir": "The Taurus Woman"
   },
   {
    "id": 103,
    "tur": "html",
-   "tr": "Boğa Burcu Kadını"
+   "tr": "Boğa burcu kadını sakin, çekici ve son derece kararlıdır. Sıcak, güven veren bir enerjisi vardır; aceleye gelmez, ne istediğini bilir ve sabırla ona doğru ilerler.",
+   "hazir": "The Taurus woman is calm, attractive and extremely determined. Her energy is warm and reassuring; she doesn’t rush, she knows what she wants and moves toward it patiently."
   },
   {
    "id": 104,
    "tur": "html",
-   "tr": "Boğa burcu kadını sakin, çekici ve son derece kararlıdır. Sıcak, güven veren bir enerjisi vardır; aceleye gelmez, ne istediğini bilir ve sabırla ona doğru ilerler."
+   "tr": "İlişkilerde sadık, şefkatli ve tutarlıdır; güveni ve istikrarı her şeyin üstünde tutar. Konforu ve güzelliği sever; kendini güvende hissettiğinde en cömert haliyle sevgiyle kucaklar.",
+   "hazir": "In relationships she is loyal, affectionate and consistent, and she values trust and stability above everything. She loves comfort and beauty, and when she feels safe she embraces the people she loves with great generosity."
   },
   {
    "id": 105,
    "tur": "html",
-   "tr": "İlişkilerde sadık, şefkatli ve tutarlıdır; güveni ve istikrarı her şeyin üstünde tutar. Konforu ve güzelliği sever; kendini güvende hissettiğinde en cömert haliyle sevgiyle kucaklar."
+   "tr": "Boğa Burcu Erkeği",
+   "hazir": "The Taurus Man"
   },
   {
    "id": 106,
    "tur": "html",
-   "tr": "Boğa Burcu Erkeği"
+   "tr": "Boğa burcu erkeği güvenilir, sabırlı ve sağlamdır. Sözünün eri olmayı, adım adım ilerlemeyi ve kalıcı bir şeyler inşa etmeyi sever. Sarsılmaz bir dayanıklılığı vardır.",
+   "hazir": "The Taurus man is reliable, patient and solid. He likes being a man of his word, moving forward step by step and building something that lasts. His endurance is unshakable."
   },
   {
    "id": 107,
    "tur": "html",
-   "tr": "Boğa burcu erkeği güvenilir, sabırlı ve sağlamdır. Sözünün eri olmayı, adım adım ilerlemeyi ve kalıcı bir şeyler inşa etmeyi sever. Sarsılmaz bir dayanıklılığı vardır."
+   "tr": "Aşkta yavaş ama derinden bağlanır; bir kez gönül verdiğinde son derece sadıktır. Somut jestlerle, istikrarla ve şefkatle sever. Güven sarsıldığında ise affetmesi zaman alabilir.",
+   "hazir": "In love he bonds slowly but deeply; once he gives his heart, he is extremely loyal. He loves through tangible gestures, stability and affection. When his trust is shaken, though, forgiveness can take time."
   },
   {
    "id": 108,
    "tur": "html",
-   "tr": "Aşkta yavaş ama derinden bağlanır; bir kez gönül verdiğinde son derece sadıktır. Somut jestlerle, istikrarla ve şefkatle sever. Güven sarsıldığında ise affetmesi zaman alabilir."
+   "tr": "Aşk ve İlişkilerde Boğa",
+   "hazir": "Taurus in Love and Relationships"
   },
   {
    "id": 109,
    "tur": "html",
-   "tr": "Aşk ve İlişkilerde Boğa"
+   "tr": "Aşkta Boğa sadık, şefkatli ve duyusaldır. İlişkiyi bir güven yuvası olarak kurar; ani sürprizlerden çok istikrarı ve derinleşmeyi sever. Dokunuş, ilgi ve tutarlılık onun aşk dilidir.",
+   "hazir": "In love, Taurus is loyal, affectionate and sensual. It builds a relationship like a safe home and prefers stability and growing closer over sudden surprises. Touch, attention and consistency are its love language."
   },
   {
    "id": 110,
    "tur": "html",
-   "tr": "Aşkta Boğa sadık, şefkatli ve duyusaldır. İlişkiyi bir güven yuvası olarak kurar; ani sürprizlerden çok istikrarı ve derinleşmeyi sever. Dokunuş, ilgi ve tutarlılık onun aşk dilidir."
+   "tr": "Kıskançlığa ve sahiplenmeye eğilimli olabilir; güvenlik ihtiyacı bazen esnekliğini kısıtlar. Ona güven veren, sabrına saygı gösteren bir partnerle en huzurlu ve cömert halindedir.",
+   "hazir": "It can lean toward jealousy and possessiveness, and its need for security sometimes limits its flexibility. With a partner who makes it feel safe and respects its patience, Taurus is at its most at peace and generous."
   },
   {
    "id": 111,
    "tur": "html",
-   "tr": "Kıskançlığa ve sahiplenmeye eğilimli olabilir; güvenlik ihtiyacı bazen esnekliğini kısıtlar. Ona güven veren, sabrına saygı gösteren bir partnerle en huzurlu ve cömert halindedir."
+   "tr": "Kariyer ve Para Hayatında Boğa",
+   "hazir": "Taurus Career and Money"
   },
   {
    "id": 112,
    "tur": "html",
-   "tr": "Kariyer ve Para Hayatında Boğa"
+   "tr": "Boğa; istikrar, kalite ve somut sonuç gerektiren alanlarda parlar. Finans, gayrimenkul, gastronomi, sanat, tasarım, tarım ve güzellik sektörleri doğal alanlarıdır. Başladığı işi sağlam bitirir.",
+   "hazir": "Taurus shines in fields that call for stability, quality and tangible results. Finance, real estate, food and gastronomy, art, design, agriculture and beauty are its natural territory. It finishes what it starts, and finishes it well."
   },
   {
    "id": 113,
    "tur": "html",
-   "tr": "Boğa; istikrar, kalite ve somut sonuç gerektiren alanlarda parlar. Finans, gayrimenkul, gastronomi, sanat, tasarım, tarım ve güzellik sektörleri doğal alanlarıdır. Başladığı işi sağlam bitirir."
+   "tr": "Kaotik, sürekli değişen ve belirsiz ortamlarda zorlanabilir. En iyi, kendi temposunda ve güvenli bir çerçevede çalışabildiği işlerde performans gösterir; sabrı uzun vadede büyük kazanç getirir.",
+   "hazir": "It can struggle in chaotic, constantly changing or uncertain settings. Taurus performs best in jobs where it can work at its own pace within a secure framework; over the long run, its patience pays off handsomely."
   },
   {
    "id": 114,
-   "tur": "html",
-   "tr": "Kaotik, sürekli değişen ve belirsiz ortamlarda zorlanabilir. En iyi, kendi temposunda ve güvenli bir çerçevede çalışabildiği işlerde performans gösterir; sabrı uzun vadede büyük kazanç getirir."
-  },
-  {
-   "id": 115,
    "tur": "html",
    "tr": "Işık Yanı",
    "hazir": "Light Side"
   },
   {
-   "id": 116,
+   "id": 115,
    "tur": "html",
-   "tr": "Sadakat, sabır, istikrar, güvenilirlik, pratiklik, şefkat, kararlılık"
+   "tr": "Sadakat, sabır, istikrar, güvenilirlik, pratiklik, şefkat, kararlılık",
+   "hazir": "Loyalty, patience, stability, reliability, practicality, affection, determination"
   },
   {
-   "id": 117,
+   "id": 116,
    "tur": "html",
    "tr": "Gölge Yanı",
    "hazir": "Shadow Side"
   },
   {
+   "id": 117,
+   "tur": "html",
+   "tr": "İnatçılık, değişime direnç, sahiplenme, konfora fazla bağlılık, tembelliğe kayma",
+   "hazir": "Stubbornness, resistance to change, possessiveness, too much attachment to comfort, a slide into laziness"
+  },
+  {
    "id": 118,
    "tur": "html",
-   "tr": "İnatçılık, değişime direnç, sahiplenme, konfora fazla bağlılık, tembelliğe kayma"
+   "tr": "Yükselen Boğa",
+   "hazir": "Taurus Rising"
   },
   {
    "id": 119,
    "tur": "html",
-   "tr": "Yükselen Boğa"
+   "tr": "Yükselen Boğa olan kişiler sakin, güven veren ve çekici bir ilk izlenim bırakır. Aceleci değil, sağlam ve huzurlu bir duruşları vardır; çevrelerine bir denge hissi yayarlar.",
+   "hazir": "People with Taurus rising make a calm, reassuring and attractive first impression. They come across as unhurried, solid and at peace, and they spread a sense of balance around them."
   },
   {
    "id": 120,
    "tur": "html",
-   "tr": "Yükselen Boğa olan kişiler sakin, güven veren ve çekici bir ilk izlenim bırakır. Aceleci değil, sağlam ve huzurlu bir duruşları vardır; çevrelerine bir denge hissi yayarlar."
+   "tr": "Genellikle zarif, toprağa basan ve tutarlı görünürler. Hayata sabırlı ve gerçekçi bir tavırla yaklaşırlar.",
+   "hazir": "They usually look graceful, grounded and consistent, and they approach life with a patient, realistic attitude."
   },
   {
    "id": 121,
    "tur": "html",
-   "tr": "Genellikle zarif, toprağa basan ve tutarlı görünürler. Hayata sabırlı ve gerçekçi bir tavırla yaklaşırlar."
+   "tr": "Not: Yükselen burç yalnızca doğum tarihinden hesaplanamaz; doğduğun saat ve yer de gerekir. Yükselenin hakkında daha fazlası için <a href=\"/yukselen-burc-nedir.html\">Yükselen Burç Nedir?</a> yazımıza göz atabilir, ücretsiz <a href=\"/dogum-haritasi-hesaplama.html\">doğum haritanı</a> çıkarabilirsin.",
+   "hazir": "Note: Your rising sign can’t be calculated from your birth date alone; you also need your time and place of birth. To learn more, read our <a href=\"/yukselen-burc-nedir.html\">What Is a Rising Sign?</a> guide, or calculate your free <a href=\"/dogum-haritasi-hesaplama.html\">birth chart</a>."
   },
   {
    "id": 122,
    "tur": "html",
-   "tr": "Not: Yükselen burç yalnızca doğum tarihinden hesaplanamaz; doğduğun saat ve yer de gerekir. Yükselenin hakkında daha fazlası için <a href=\"/yukselen-burc-nedir.html\">Yükselen Burç Nedir?</a> yazımıza göz atabilir, ücretsiz <a href=\"/dogum-haritasi-hesaplama.html\">doğum haritanı</a> çıkarabilirsin."
+   "tr": "Boğa ile Uyumlu ve Zorlu Burçlar",
+   "hazir": "Taurus Compatibility: Best and Most Challenging Matches"
   },
   {
    "id": 123,
    "tur": "html",
-   "tr": "Boğa ile Uyumlu ve Zorlu Burçlar"
+   "tr": "Astrolojide uyum, yalnızca güneş burcuna bakılarak kesin belirlenmez; iki kişinin tüm doğum haritası önemlidir. Yine de güneş burçları sembolik bir çerçeve sunar. Aşağıdaki <b>Uyum Gezgini</b> ile herhangi bir burca dokunup Boğa ile uyumunu keşfedebilirsin.",
+   "hazir": "In astrology, compatibility can’t be settled by looking at Sun signs alone; both people’s full birth charts matter. Still, Sun signs offer a symbolic frame. With the <b>Compatibility Explorer</b> below, tap any sign to explore its compatibility with Taurus."
   },
   {
    "id": 124,
    "tur": "html",
-   "tr": "Astrolojide uyum, yalnızca güneş burcuna bakılarak kesin belirlenmez; iki kişinin tüm doğum haritası önemlidir. Yine de güneş burçları sembolik bir çerçeve sunar. Aşağıdaki <b>Uyum Gezgini</b> ile herhangi bir burca dokunup Boğa ile uyumunu keşfedebilirsin."
+   "tr": "Boğa ile Doğal Akan Burçlar",
+   "hazir": "Natural Matches for Taurus"
   },
   {
    "id": 125,
    "tur": "html",
-   "tr": "Boğa ile Doğal Akan Burçlar"
+   "tr": "<span class=\"g\">♍︎</span><a href=\"/basak-burcu.html\">Başak</a>",
+   "hazir": "<span class=\"g\">♍︎</span><a href=\"/basak-burcu.html\">Virgo</a>"
   },
   {
    "id": 126,
    "tur": "html",
-   "tr": "<span class=\"g\">♍︎</span><a href=\"/basak-burcu.html\">Başak</a>"
+   "tr": "İkisi de toprak burcu — Boğa ve Başak aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır.",
+   "hazir": "Both are earth signs, so Taurus and Virgo speak the same language. The pairing leans toward a natural flow, a shared rhythm and a warm, easy harmony."
   },
   {
    "id": 127,
    "tur": "html",
-   "tr": "İkisi de toprak burcu — Boğa ve Başak aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır."
+   "tr": "<span class=\"g\">♑︎</span><a href=\"/oglak-burcu.html\">Oğlak</a>",
+   "hazir": "<span class=\"g\">♑︎</span><a href=\"/oglak-burcu.html\">Capricorn</a>"
   },
   {
    "id": 128,
    "tur": "html",
-   "tr": "<span class=\"g\">♑︎</span><a href=\"/oglak-burcu.html\">Oğlak</a>"
+   "tr": "İkisi de toprak burcu — Boğa ve Oğlak aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır.",
+   "hazir": "Both are earth signs, so Taurus and Capricorn speak the same language. The pairing leans toward a natural flow, a shared rhythm and a warm, easy harmony."
   },
   {
    "id": 129,
    "tur": "html",
-   "tr": "İkisi de toprak burcu — Boğa ve Oğlak aynı dili konuşur; doğal bir akış, ortak bir ritim ve sıcak, rahat bir uyum eğilimi taşır."
+   "tr": "<span class=\"g\">♋︎</span><a href=\"/yengec-burcu.html\">Yengeç</a>",
+   "hazir": "<span class=\"g\">♋︎</span><a href=\"/yengec-burcu.html\">Cancer</a>"
   },
   {
    "id": 130,
    "tur": "html",
-   "tr": "<span class=\"g\">♋︎</span><a href=\"/yengec-burcu.html\">Yengeç</a>"
+   "tr": "Toprak ve Su birbirini körükler; Boğa ile Yengeç arasında kolay iletişim ve destekleyici, canlı bir çekim doğar.",
+   "hazir": "Earth and water feed each other: between Taurus and Cancer there’s easy communication and a lively, supportive attraction."
   },
   {
    "id": 131,
    "tur": "html",
-   "tr": "Toprak ve Su birbirini körükler; Boğa ile Yengeç arasında kolay iletişim ve destekleyici, canlı bir çekim doğar."
+   "tr": "<span class=\"g\">♓︎</span><a href=\"/balik-burcu.html\">Balık</a>",
+   "hazir": "<span class=\"g\">♓︎</span><a href=\"/balik-burcu.html\">Pisces</a>"
   },
   {
    "id": 132,
    "tur": "html",
-   "tr": "<span class=\"g\">♓︎</span><a href=\"/balik-burcu.html\">Balık</a>"
+   "tr": "Toprak ve Su birbirini körükler; Boğa ile Balık arasında kolay iletişim ve destekleyici, canlı bir çekim doğar.",
+   "hazir": "Earth and water feed each other: between Taurus and Pisces there’s easy communication and a lively, supportive attraction."
   },
   {
    "id": 133,
    "tur": "html",
-   "tr": "Toprak ve Su birbirini körükler; Boğa ile Balık arasında kolay iletişim ve destekleyici, canlı bir çekim doğar."
+   "tr": "<span class=\"g\">♏︎</span><a href=\"/akrep-burcu.html\">Akrep</a>",
+   "hazir": "<span class=\"g\">♏︎</span><a href=\"/akrep-burcu.html\">Scorpio</a>"
   },
   {
    "id": 134,
    "tur": "html",
-   "tr": "<span class=\"g\">♏︎</span><a href=\"/akrep-burcu.html\">Akrep</a>"
+   "tr": "Zodyağın karşıt uçları: Boğa ile Akrep birbirini hem güçlü biçimde çeker hem dengeler; farklarını kabul ederlerse birbirini tamamlar.",
+   "hazir": "Opposite ends of the zodiac: Taurus and Scorpio pull strongly toward each other and balance each other too. If they accept their differences, they complete each other."
   },
   {
    "id": 135,
    "tur": "html",
-   "tr": "Zodyağın karşıt uçları: Boğa ile Akrep birbirini hem güçlü biçimde çeker hem dengeler; farklarını kabul ederlerse birbirini tamamlar."
+   "tr": "Boğa'ın Sabır İsteyeceği Burçlar",
+   "hazir": "Signs That Test Taurus’ Patience"
   },
   {
    "id": 136,
-   "tur": "html",
-   "tr": "Boğa'ın Sabır İsteyeceği Burçlar"
-  },
-  {
-   "id": 137,
    "tur": "html",
    "tr": "Zorlu eşleşmeler çoğu zaman en çok büyüme getiren ilişkilerdir; emek ve anlayışla, gerilim bir öğretmene dönüşebilir.",
    "hazir": "Challenging matches are often the relationships that bring the most growth. With effort and understanding, tension can become a teacher."
   },
   {
+   "id": 137,
+   "tur": "html",
+   "tr": "<span class=\"g\">♌︎</span><a href=\"/aslan-burcu.html\">Aslan</a>",
+   "hazir": "<span class=\"g\">♌︎</span><a href=\"/aslan-burcu.html\">Leo</a>"
+  },
+  {
    "id": 138,
    "tur": "html",
-   "tr": "<span class=\"g\">♌︎</span><a href=\"/aslan-burcu.html\">Aslan</a>"
+   "tr": "Boğa ve Aslan farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir.",
+   "hazir": "Taurus and Leo move at different rhythms. It’s a spark-filled bond that helps both grow, and it gets stronger with patience and mutual understanding."
   },
   {
    "id": 139,
    "tur": "html",
-   "tr": "Boğa ve Aslan farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir."
+   "tr": "<span class=\"g\">♒︎</span><a href=\"/kova-burcu.html\">Kova</a>",
+   "hazir": "<span class=\"g\">♒︎</span><a href=\"/kova-burcu.html\">Aquarius</a>"
   },
   {
    "id": 140,
    "tur": "html",
-   "tr": "<span class=\"g\">♒︎</span><a href=\"/kova-burcu.html\">Kova</a>"
+   "tr": "Boğa ve Kova farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir.",
+   "hazir": "Taurus and Aquarius move at different rhythms. It’s a spark-filled bond that helps both grow, and it gets stronger with patience and mutual understanding."
   },
   {
    "id": 141,
    "tur": "html",
-   "tr": "Boğa ve Kova farklı ritimlerde ilerler; kıvılcımlı ama büyütücü bir bağ — sabır ve karşılıklı anlayışla güçlenir."
+   "tr": "<span class=\"g\">♎︎</span><a href=\"/terazi-burcu.html\">Terazi</a>",
+   "hazir": "<span class=\"g\">♎︎</span><a href=\"/terazi-burcu.html\">Libra</a>"
   },
   {
    "id": 142,
    "tur": "html",
-   "tr": "<span class=\"g\">♎︎</span><a href=\"/terazi-burcu.html\">Terazi</a>"
+   "tr": "Boğa ile Terazi farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler.",
+   "hazir": "Taurus and Libra speak different languages. Getting in sync takes some fine-tuning, but they can teach each other a lot."
   },
   {
    "id": 143,
    "tur": "html",
-   "tr": "Boğa ile Terazi farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler."
+   "tr": "<span class=\"g\">♐︎</span><a href=\"/yay-burcu.html\">Yay</a>",
+   "hazir": "<span class=\"g\">♐︎</span><a href=\"/yay-burcu.html\">Sagittarius</a>"
   },
   {
    "id": 144,
    "tur": "html",
-   "tr": "<span class=\"g\">♐︎</span><a href=\"/yay-burcu.html\">Yay</a>"
+   "tr": "Boğa ile Yay farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler.",
+   "hazir": "Taurus and Sagittarius speak different languages. Getting in sync takes some fine-tuning, but they can teach each other a lot."
   },
   {
    "id": 145,
    "tur": "html",
-   "tr": "Boğa ile Yay farklı diller konuşur; uyum biraz ayar ister ama birbirlerine çok şey öğretebilirler."
+   "tr": "<span class=\"g\">♊︎</span><a href=\"/ikizler-burcu.html\">İkizler</a>",
+   "hazir": "<span class=\"g\">♊︎</span><a href=\"/ikizler-burcu.html\">Gemini</a>"
   },
   {
    "id": 146,
    "tur": "html",
-   "tr": "<span class=\"g\">♊︎</span><a href=\"/ikizler-burcu.html\">İkizler</a>"
+   "tr": "Komşu burçlar Boğa ve İkizler: tanıdık ama farklı enerjiler; küçük ayarlarla yumuşayan, öğretici bir bağ.",
+   "hazir": "Neighboring signs Taurus and Gemini: familiar yet different energies. It’s a bond that softens with small adjustments and teaches them both something."
   },
   {
    "id": 147,
-   "tur": "html",
-   "tr": "Komşu burçlar Boğa ve İkizler: tanıdık ama farklı enerjiler; küçük ayarlarla yumuşayan, öğretici bir bağ."
-  },
-  {
-   "id": 148,
    "tur": "html",
    "tr": "İkinizin uyumunu merak mı ediyorsun?",
    "hazir": "Curious how compatible you two are?"
   },
   {
-   "id": 149,
+   "id": 148,
    "tur": "html",
    "tr": "İki isim ve iki doğum tarihiyle sembolik uyum yorumunu hemen keşfet — ya da tüm haritayı kapsayan detaylı sinastri raporunu al.",
    "hazir": "Get a symbolic compatibility reading right away with two names and two birth dates, or order a detailed synastry report that covers both full charts."
   },
   {
-   "id": 150,
+   "id": 149,
    "tur": "html",
    "tr": "Ücretsiz Uyum Testi'ni dene →",
    "hazir": "Try the free Compatibility Test →"
   },
   {
-   "id": 151,
+   "id": 150,
    "tur": "html",
    "tr": "Detaylı Sinastri (İlişki) Raporu →",
    "hazir": "Detailed Synastry Report →"
   },
   {
+   "id": 151,
+   "tur": "html",
+   "tr": "Ünlü Boğa Burçları",
+   "hazir": "Famous Taureans"
+  },
+  {
    "id": 152,
    "tur": "html",
-   "tr": "Ünlü Boğa Burçları"
+   "tr": "Boğa burcunun karakterini taşıyan tanınmış isimlerden bazıları:",
+   "hazir": "Some well-known people who carry the Taurus character:"
   },
   {
    "id": 153,
    "tur": "html",
-   "tr": "Boğa burcunun karakterini taşıyan tanınmış isimlerden bazıları:"
+   "tr": "<span><b>Cem Yılmaz</b> · 23 Nisan</span><span><b>Halit Ergenç</b> · 30 Nisan</span><span><b>Şahan Gökbakar</b> · 12 Mayıs</span><span><b>Adele</b> · 5 Mayıs</span><span><b>Dwayne Johnson</b> · 2 Mayıs</span><span><b>Mark Zuckerberg</b> · 14 Mayıs</span>",
+   "hazir": "<span><b>Queen Elizabeth II</b> · April 21</span><span><b>Audrey Hepburn</b> · May 4</span><span><b>David Beckham</b> · May 2</span><span><b>Adele</b> · May 5</span><span><b>Dwayne Johnson</b> · May 2</span><span><b>Mark Zuckerberg</b> · May 14</span>"
   },
   {
    "id": 154,
    "tur": "html",
-   "tr": "<span><b>Cem Yılmaz</b> · 23 Nisan</span><span><b>Halit Ergenç</b> · 30 Nisan</span><span><b>Şahan Gökbakar</b> · 12 Mayıs</span><span><b>Adele</b> · 5 Mayıs</span><span><b>Dwayne Johnson</b> · 2 Mayıs</span><span><b>Mark Zuckerberg</b> · 14 Mayıs</span>"
+   "tr": "Boğa Burcu Günlük ve Haftalık Yorum",
+   "hazir": "Taurus Weekly and Yearly Horoscope"
   },
   {
    "id": 155,
    "tur": "html",
-   "tr": "Boğa Burcu Günlük ve Haftalık Yorum"
+   "tr": "Boğa'ın genel karakteri kalıcıdır; ama gökyüzü her gün değişir. Bu haftanın ve önümüzdeki yılın enerjisini gerçek gökyüzüne dayalı okumak istersen:",
+   "hazir": "The core Taurus character stays the same, but the sky changes every day. If you want a reading of this week’s energy and the year ahead, based on the real sky:"
   },
   {
    "id": 156,
    "tur": "html",
-   "tr": "Boğa'ın genel karakteri kalıcıdır; ama gökyüzü her gün değişir. Bu haftanın ve önümüzdeki yılın enerjisini gerçek gökyüzüne dayalı okumak istersen:"
+   "tr": "<a href=\"/haftalik-burc-yorumlari/boga.html\"><b>Boğa Haftalık Yorum →</b><small>Boğa için bu haftanın enerjisi</small></a><a href=\"/2027-burc-yorumlari.html\"><b>2027 Burç Yorumları →</b><small>12 burç için yıl boyu rehber</small></a>",
+   "hazir": "<a href=\"/haftalik-burc-yorumlari/boga.html\"><b>Taurus Weekly Horoscope →</b><small>This week’s energy for Taurus</small></a><a href=\"/2027-burc-yorumlari.html\"><b>2027 Horoscopes →</b><small>A year-long guide for all 12 signs</small></a>"
   },
   {
    "id": 157,
    "tur": "html",
-   "tr": "<a href=\"/haftalik-burc-yorumlari/boga.html\"><b>Boğa Haftalık Yorum →</b><small>Boğa için bu haftanın enerjisi</small></a><a href=\"/2027-burc-yorumlari.html\"><b>2027 Burç Yorumları →</b><small>12 burç için yıl boyu rehber</small></a>"
+   "tr": "Boğa Burcu Hakkında Sık Sorulan Sorular",
+   "hazir": "Frequently Asked Questions About Taurus"
   },
   {
    "id": 158,
    "tur": "html",
-   "tr": "Boğa Burcu Hakkında Sık Sorulan Sorular"
+   "tr": "Boğa burcu hangi tarihler arasıdır?",
+   "hazir": "What are the Taurus dates?"
   },
   {
    "id": 159,
    "tur": "html",
-   "tr": "Boğa burcu hangi tarihler arasıdır?"
+   "tr": "Boğa burcu 20 Nisan – 20 Mayıs tarihleri arasında doğanları kapsar. İlkbaharın ortası&#x27;na denk gelir; toprak elementine ve sabit niteliğe bağlıdır, yöneticisi Venüs.",
+   "hazir": "Taurus covers people born between April 20 and May 20. It falls in the middle of spring, belongs to the earth element and the fixed modality, and is ruled by Venus."
   },
   {
    "id": 160,
    "tur": "html",
-   "tr": "Boğa burcu 20 Nisan – 20 Mayıs tarihleri arasında doğanları kapsar. İlkbaharın ortası&#x27;na denk gelir; toprak elementine ve sabit niteliğe bağlıdır, yöneticisi Venüs."
+   "tr": "Boğa burcu hangi element?",
+   "hazir": "What element is Taurus?"
   },
   {
    "id": 161,
    "tur": "html",
-   "tr": "Boğa burcu hangi element?"
+   "tr": "Boğa bir toprak burcudur. Toprak elementi somutluk, sabır, güven ve üretkenlik enerjisini temsil eder. Diğer toprak burçları Başak ve Oğlak&#x27;dır.",
+   "hazir": "Taurus is an earth sign. Earth stands for practicality, patience, reliability and productivity. The other earth signs are Virgo and Capricorn."
   },
   {
    "id": 162,
    "tur": "html",
-   "tr": "Boğa bir toprak burcudur. Toprak elementi somutluk, sabır, güven ve üretkenlik enerjisini temsil eder. Diğer toprak burçları Başak ve Oğlak&#x27;dır."
+   "tr": "Boğa burcu hangi grup? (nitelik)",
+   "hazir": "Is Taurus cardinal, fixed or mutable?"
   },
   {
    "id": 163,
    "tur": "html",
-   "tr": "Boğa burcu hangi grup? (nitelik)"
+   "tr": "Boğa sabit (kardinal/sabit/değişken) gruptandır. Sabit burçlar başlananı sürdürür, kök salar ve sağlamlaştırır; istikrar ve kararlılık enerjisi taşır.",
+   "hazir": "Taurus is a fixed sign. Fixed signs sustain what has been started, put down roots and make things last; they carry the energy of stability and determination."
   },
   {
    "id": 164,
    "tur": "html",
-   "tr": "Boğa sabit (kardinal/sabit/değişken) gruptandır. Sabit burçlar başlananı sürdürür, kök salar ve sağlamlaştırır; istikrar ve kararlılık enerjisi taşır."
+   "tr": "Boğa burcu İngilizce nasıl yazılır?",
+   "hazir": "What does Taurus mean?"
   },
   {
    "id": 165,
    "tur": "html",
-   "tr": "Boğa burcu İngilizce nasıl yazılır?"
+   "tr": "Boğa burcu İngilizce &quot;Taurus&quot; olarak yazılır; sembolü ♉&#x27;dir.",
+   "hazir": "Taurus is Latin for “bull,” and its symbol is ♉. In Turkish the sign is called Boğa, which also means bull."
   },
   {
    "id": 166,
    "tur": "html",
-   "tr": "Boğa burcu İngilizce &quot;Taurus&quot; olarak yazılır; sembolü ♉&#x27;dir."
+   "tr": "Boğa burcu hangi burçla anlaşır?",
+   "hazir": "Who is Taurus most compatible with?"
   },
   {
    "id": 167,
    "tur": "html",
-   "tr": "Boğa burcu hangi burçla anlaşır?"
+   "tr": "Boğa; özellikle Başak, Oğlak, Yengeç, Balık ile doğal bir uyum eğilimi taşır. Yine de gerçek uyum yalnızca güneş burcuna değil, iki kişinin tüm doğum haritasına bağlıdır.",
+   "hazir": "Taurus tends to get along naturally with Virgo, Capricorn, Cancer and Pisces. Still, real compatibility depends on both people’s full birth charts, not just their Sun signs."
   },
   {
    "id": 168,
    "tur": "html",
-   "tr": "Boğa; özellikle Başak, Oğlak, Yengeç, Balık ile doğal bir uyum eğilimi taşır. Yine de gerçek uyum yalnızca güneş burcuna değil, iki kişinin tüm doğum haritasına bağlıdır."
+   "tr": "Boğa burcu kadını nasıldır?",
+   "hazir": "What is a Taurus woman like?"
   },
   {
    "id": 169,
    "tur": "html",
-   "tr": "Boğa burcu kadını nasıldır?"
+   "tr": "Boğa burcu kadını sakin, çekici ve son derece kararlıdır.",
+   "hazir": "The Taurus woman is calm, attractive and extremely determined."
   },
   {
    "id": 170,
    "tur": "html",
-   "tr": "Boğa burcu kadını sakin, çekici ve son derece kararlıdır."
+   "tr": "Boğa burcu erkeği nasıldır?",
+   "hazir": "What is a Taurus man like?"
   },
   {
    "id": 171,
    "tur": "html",
-   "tr": "Boğa burcu erkeği nasıldır?"
+   "tr": "Boğa burcu erkeği güvenilir, sabırlı ve sağlamdır.",
+   "hazir": "The Taurus man is reliable, patient and solid."
   },
   {
    "id": 172,
    "tur": "html",
-   "tr": "Boğa burcu erkeği güvenilir, sabırlı ve sağlamdır."
+   "tr": "Boğa burcu hangi burçlarla zorlanır?",
+   "hazir": "Which signs are least compatible with Taurus?"
   },
   {
    "id": 173,
    "tur": "html",
-   "tr": "Boğa burcu hangi burçlarla zorlanır?"
+   "tr": "Boğa; Aslan ve Kova ve benzeri farklı ritimli burçlarla daha çok sabır ve anlayış gerektiren bir dinamik yaşayabilir. Ancak astrolojide uyumsuzluk bir kader değil, farklı ritimlerin karşılaşmasıdır.",
+   "hazir": "With Leo, Aquarius and other signs that move at a different rhythm, Taurus may face a dynamic that calls for more patience and understanding. In astrology, though, incompatibility isn’t fate; it’s two different rhythms meeting."
   },
   {
    "id": 174,
-   "tur": "html",
-   "tr": "Boğa; Aslan ve Kova ve benzeri farklı ritimli burçlarla daha çok sabır ve anlayış gerektiren bir dinamik yaşayabilir. Ancak astrolojide uyumsuzluk bir kader değil, farklı ritimlerin karşılaşmasıdır."
-  },
-  {
-   "id": 175,
    "tur": "html",
    "tr": "Peki ya senin haritan?",
    "hazir": "What about your own chart?"
   },
   {
-   "id": 176,
+   "id": 175,
    "tur": "html",
    "tr": "Güneş burcun buzdağının yalnızca görünen ucu. Ay'ın, yükselenin ve tüm gezegenlerin senin için ne söylüyor?",
    "hazir": "Your Sun sign is only the tip of the iceberg. What do your Moon, your rising sign and all your planets say about you?"
   },
   {
-   "id": 177,
+   "id": 176,
    "tur": "html",
    "tr": "Kişiye özel doğum haritası raporunu al →",
    "hazir": "Get your personal birth chart report →"
   },
   {
-   "id": 178,
+   "id": 177,
    "tur": "attr",
    "tr": "Bu konuyla ilgili kişiye özel raporlar",
    "ad": "aria-label",
    "hazir": "Personal reports on this topic"
   },
   {
-   "id": 179,
+   "id": 178,
    "tur": "html",
    "tr": "Bu konuda sana özel",
    "hazir": "Made for you"
   },
   {
-   "id": 180,
+   "id": 179,
    "tur": "html",
    "tr": "Kendi haritanın tamamını okumak ister misin?",
    "hazir": "Want a reading of your whole chart?"
   },
   {
-   "id": 181,
+   "id": 180,
    "tur": "html",
    "tr": "<b>Doğum Haritası Analizi (Haritanı Tanı)</b><span>Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.</span><em>20+ sayfa PDF · ₺400</em>",
    "hazir": "<b>Birth Chart Report</b><span>Sun, Moon and rising sign, a reading of each of the 12 houses, love, career, money, life purpose and dated forecasts for the next 12 months.</span><em>20+ page PDF · {{PRICE:natal}}</em>"
   },
   {
-   "id": 182,
+   "id": 181,
    "tur": "html",
    "tr": "<b>Aşk Haritası</b><span>Aşk dilin, partner profilin, tanışma ortamları ve önümüzdeki 24 ayın aşk dönemleri.</span><em>11+ sayfa PDF · ₺350</em>",
    "hazir": "<b>Love Chart</b><span>Your love language, your partner profile, where you’re likely to meet, and your love periods over the next 24 months.</span><em>11+ page PDF · {{PRICE:ask}}</em>"
   },
   {
-   "id": 183,
+   "id": 182,
    "tur": "html",
    "tr": "Tüm raporlar ve fiyatları →",
    "hazir": "All reports and prices →"
   },
   {
-   "id": 184,
+   "id": 183,
    "tur": "html",
    "tr": "Astroloji binlerce yıllık sembolik bir gelenektir; kesin bir kader iddiası değil, öz-farkındalık aracıdır.",
    "hazir": "Astrology is a symbolic tradition thousands of years old. It doesn’t claim to predict a fixed fate; it’s a tool for self-awareness."
   },
   {
-   "id": 185,
+   "id": 184,
    "tur": "html",
    "tr": "Tüm Burçlar",
    "hazir": "All Zodiac Signs"
   },
   {
-   "id": 186,
+   "id": 185,
    "tur": "html",
-   "tr": "<a href=\"/koc-burcu.html\"><span class=\"g\">♈︎</span>Koç</a><a href=\"/boga-burcu.html\" class=\"aktif\"><span class=\"g\">♉︎</span>Boğa</a><a href=\"/ikizler-burcu.html\"><span class=\"g\">♊︎</span>İkizler</a><a href=\"/yengec-burcu.html\"><span class=\"g\">♋︎</span>Yengeç</a><a href=\"/aslan-burcu.html\"><span class=\"g\">♌︎</span>Aslan</a><a href=\"/basak-burcu.html\"><span class=\"g\">♍︎</span>Başak</a><a href=\"/terazi-burcu.html\"><span class=\"g\">♎︎</span>Terazi</a><a href=\"/akrep-burcu.html\"><span class=\"g\">♏︎</span>Akrep</a><a href=\"/yay-burcu.html\"><span class=\"g\">♐︎</span>Yay</a><a href=\"/oglak-burcu.html\"><span class=\"g\">♑︎</span>Oğlak</a><a href=\"/kova-burcu.html\"><span class=\"g\">♒︎</span>Kova</a><a href=\"/balik-burcu.html\"><span class=\"g\">♓︎</span>Balık</a>"
+   "tr": "<a href=\"/koc-burcu.html\"><span class=\"g\">♈︎</span>Koç</a><a href=\"/boga-burcu.html\" class=\"aktif\"><span class=\"g\">♉︎</span>Boğa</a><a href=\"/ikizler-burcu.html\"><span class=\"g\">♊︎</span>İkizler</a><a href=\"/yengec-burcu.html\"><span class=\"g\">♋︎</span>Yengeç</a><a href=\"/aslan-burcu.html\"><span class=\"g\">♌︎</span>Aslan</a><a href=\"/basak-burcu.html\"><span class=\"g\">♍︎</span>Başak</a><a href=\"/terazi-burcu.html\"><span class=\"g\">♎︎</span>Terazi</a><a href=\"/akrep-burcu.html\"><span class=\"g\">♏︎</span>Akrep</a><a href=\"/yay-burcu.html\"><span class=\"g\">♐︎</span>Yay</a><a href=\"/oglak-burcu.html\"><span class=\"g\">♑︎</span>Oğlak</a><a href=\"/kova-burcu.html\"><span class=\"g\">♒︎</span>Kova</a><a href=\"/balik-burcu.html\"><span class=\"g\">♓︎</span>Balık</a>",
+   "hazir": "<a href=\"/koc-burcu.html\"><span class=\"g\">♈︎</span>Aries</a><a href=\"/boga-burcu.html\" class=\"aktif\"><span class=\"g\">♉︎</span>Taurus</a><a href=\"/ikizler-burcu.html\"><span class=\"g\">♊︎</span>Gemini</a><a href=\"/yengec-burcu.html\"><span class=\"g\">♋︎</span>Cancer</a><a href=\"/aslan-burcu.html\"><span class=\"g\">♌︎</span>Leo</a><a href=\"/basak-burcu.html\"><span class=\"g\">♍︎</span>Virgo</a><a href=\"/terazi-burcu.html\"><span class=\"g\">♎︎</span>Libra</a><a href=\"/akrep-burcu.html\"><span class=\"g\">♏︎</span>Scorpio</a><a href=\"/yay-burcu.html\"><span class=\"g\">♐︎</span>Sagittarius</a><a href=\"/oglak-burcu.html\"><span class=\"g\">♑︎</span>Capricorn</a><a href=\"/kova-burcu.html\"><span class=\"g\">♒︎</span>Aquarius</a><a href=\"/balik-burcu.html\"><span class=\"g\">♓︎</span>Pisces</a>"
   },
   {
-   "id": 187,
+   "id": 186,
    "tur": "attr",
    "tr": "Çerez bilgilendirmesi",
    "ad": "aria-label",
    "hazir": "Cookie notice"
   },
   {
-   "id": 188,
+   "id": 187,
    "tur": "html",
    "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
    "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
   },
   {
-   "id": 189,
+   "id": 188,
    "tur": "html",
    "tr": "Tamam",
    "hazir": "Got it"
   },
   {
-   "id": 190,
+   "id": 189,
    "tur": "js",
    "tr": "\"ay-cerez\"",
    "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"

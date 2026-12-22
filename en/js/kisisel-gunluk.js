@@ -69,7 +69,7 @@
       btn.disabled=false; btn.textContent=eski;
       if(!d||!d.ok){ if(sonuc) sonuc.innerHTML='<div class="ky-hata">'+esc((d&&d.mesaj)||"We couldn’t create it right now. Could you try again in a moment?")+'</div>'; return; }
       if(sonuc){
-        sonuc.innerHTML='<div class="ky-baslik">✦ Your personal '+turAd+' horoscope</div><div class="ky-metin">'+parasHTML(d.content)+'</div>';
+        sonuc.innerHTML='<div class="ky-baslik">✦ Your personal '+turAd+' yorumun</div><div class="ky-metin">'+parasHTML(d.content)+'</div>';
         try{ sonuc.scrollIntoView({ behavior:"smooth", block:"nearest" }); }catch(e){}
       }
     })
