@@ -1,5 +1,5 @@
-/* /ek-secim.js — Ücretsiz doğum haritası: isteğe bağlı ek noktalar (asteroitler, hesaplanan noktalar, sabit yıldızlar) seçimi.
- * Liste: /ek-katalog.js (sunucudaki katalogdan üretilir). Seçim tarayıcıda hatırlanır (yalnızca bu cihazda).
+/* /glitchqtm-prog/Kubramindunyasi/onizleme-en/ek-secim.js — Ücretsiz doğum haritası: isteğe bağlı ek noktalar (asteroitler, hesaplanan noktalar, sabit yıldızlar) seçimi.
+ * Liste: /glitchqtm-prog/Kubramindunyasi/onizleme-en/ek-katalog.js (sunucudaki katalogdan üretilir). Seçim tarayıcıda hatırlanır (yalnızca bu cihazda).
  * Sayfa betiği window.AYEK.secili() / .yildiz() ile okur; harita varken "Haritayı güncelle" window.AYEK.yenile'yi çağırır. */
 (function () {
   "use strict";

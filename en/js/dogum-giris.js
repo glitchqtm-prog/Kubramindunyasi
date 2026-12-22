@@ -223,7 +223,7 @@
   var ilcePromise = null;
   function sadeYaz(x) { return String(x || "").toLocaleLowerCase("tr").replace(/ı/g, "i").normalize("NFD").replace(/[̀-ͯ]/g, "").trim(); }
   function ilceler() {
-    if (!ilcePromise) ilcePromise = fetch("/ilceler.json").then(function (r) { return r.json(); }).then(function (j) {
+    if (!ilcePromise) ilcePromise = fetch("/glitchqtm-prog/Kubramindunyasi/onizleme-en/ilceler.json").then(function (r) { return r.json(); }).then(function (j) {
       var l = []; Object.keys(j).forEach(function (il) { j[il].forEach(function (ilce) { l.push({ n: ilce, s: sadeYaz(ilce), il: il }); }); }); return l;
     }).catch(function () { ilcePromise = null; return []; });
     return ilcePromise;

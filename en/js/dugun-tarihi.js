@@ -1,4 +1,4 @@
-/* /dugun-tarihi.js — Astro Yuvam astrolojik düğün, nikah ve nişan tarihi hesaplayıcı (Ekim 2026 – Aralık 2028).
+/* /glitchqtm-prog/Kubramindunyasi/onizleme-en/dugun-tarihi.js — Astro Yuvam astrolojik düğün, nikah ve nişan tarihi hesaplayıcı (Ekim 2026 – Aralık 2028).
  * Günlük puanlar astronomy-engine ile hesaplanan gezegen konumlarından üretilip aşağıya gömülmüştür. */
 (function () {
   "use strict";
@@ -82,7 +82,7 @@
   function ics() {
     takvimAc({ ad: "Astro Yuvam · The big day", olaylar: [[iso(sec), "The big day", "Astro Yuvam wedding date check"]], dosya: "buyuk-gun-" + iso(sec) + ".ics", url: "https://astroyuvam.com/en/wedding-date-calculator.html#t=" + iso(sec) });
   }
-  function takvimAc(opt) { if (window.AYTakvim) return window.AYTakvim.ac(opt); var s = document.createElement("script"); s.src = "/en/js/takvim-ekle.js"; s.onload = function () { window.AYTakvim.ac(opt); }; document.head.appendChild(s); }
+  function takvimAc(opt) { if (window.AYTakvim) return window.AYTakvim.ac(opt); var s = document.createElement("script"); s.src = "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/js/takvim-ekle.js"; s.onload = function () { window.AYTakvim.ac(opt); }; document.head.appendChild(s); }
   /* ---------- en iyi günleri bul ---------- */
   function bul(k) {
     var yil = k.querySelector(".dt-f-yil").value, ay = k.querySelector(".dt-f-ay").value, tip = k.querySelector(".dt-f-tip").value, l = [];

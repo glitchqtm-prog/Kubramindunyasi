@@ -1,8 +1,8 @@
-/* /asterna-widget.js — Astro Yuvam sağ-alt köşe yardımcı balonu "Asterna"
+/* /glitchqtm-prog/Kubramindunyasi/onizleme-en/asterna-widget.js — Astro Yuvam sağ-alt köşe yardımcı balonu "Asterna"
  * Herkese açık: site rehberi + astroloji/numeroloji sohbeti (hazır cevaplar + AI).
  * Üyeye özel: giriş yapan üye "Raporlarım"dan kendi saklı raporunu seçip birlikte analiz eder (yapıştırma YOK).
  * Backend: POST https://astro-rapor.onrender.com/api/asterna  { mesajlar, raporId, token }  +  GET /api/raporlarim
- * Tek dosya, kendine yeter; /menu.js üzerinden tüm sayfalara tek satırla yüklenir.
+ * Tek dosya, kendine yeter; /glitchqtm-prog/Kubramindunyasi/onizleme-en/menu.js üzerinden tüm sayfalara tek satırla yüklenir.
  * Görselsiz v1 — Asterna'nın yüzü/animasyonu sonraki aşamada eklenecek.
  */
 (function () {
@@ -345,7 +345,7 @@
           + '<div class="giris-uyari">To see your reports and go through them together, you need to log in. '
           + 'For security, you can only review reports you bought from us that are linked to your account.</div>'
           + '<div class="btnsatir">'
-          +   '<button class="kaydet" onclick="location.href=\'/en/login.html\'">Log in / Sign up</button>'
+          +   '<button class="kaydet" onclick="location.href=\'/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/login.html\'">Log in / Sign up</button>'
           +   '<button class="vazgec" id="ast-modal-kapat">Cancel</button>'
           + '</div>';
         modal.querySelector("#ast-modal-kapat").onclick = raporModalKapat;
@@ -362,7 +362,7 @@
               + '<h4>No reports yet</h4>'
               + '<p>I couldn’t find any reports linked to this account. If you’ve bought a report from us, make sure you’re logged in with the email you used for the order. If you’d like a new one, I can help you find the best fit.</p>'
               + '<div class="btnsatir">'
-              +   '<button class="kaydet" onclick="location.href=\'/en/#cards\'">Browse reports</button>'
+              +   '<button class="kaydet" onclick="location.href=\'/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/#cards\'">Browse reports</button>'
               +   '<button class="vazgec" id="ast-modal-kapat">Close</button>'
               + '</div>';
             modal.querySelector("#ast-modal-kapat").onclick = raporModalKapat;

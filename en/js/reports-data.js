@@ -1,7 +1,7 @@
 const REPORTS = [
   {
     id: "pusula_butun",
-    page: "/en/compass-series.html",
+    page: "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/compass-series.html",
     title: "Gold Compass — Your Whole-Life Roadmap",
     short: "Career, love, money, skills and daily life: five areas read from one chart and tied together in one plan.",
     price: 1490,
@@ -9,7 +9,7 @@ const REPORTS = [
   },
   {
     id: "pusula_is",
-    page: "/en/compass-series.html",
+    page: "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/compass-series.html",
     title: "Career Compass",
     short: "The work your chart points to, with a step-by-step plan.",
     price: 590,
@@ -17,7 +17,7 @@ const REPORTS = [
   },
   {
     id: "pusula_ask",
-    page: "/en/compass-series.html",
+    page: "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/compass-series.html",
     title: "Love Compass",
     short: "The relationship path that suits you, and a plan to follow it.",
     price: 590,
@@ -25,7 +25,7 @@ const REPORTS = [
   },
   {
     id: "pusula_para",
-    page: "/en/compass-series.html",
+    page: "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/compass-series.html",
     title: "Money Compass",
     short: "A plan for earning and saving.",
     price: 590,
@@ -33,7 +33,7 @@ const REPORTS = [
   },
   {
     id: "pusula_beceri",
-    page: "/en/compass-series.html",
+    page: "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/compass-series.html",
     title: "Skills Compass",
     short: "The skills worth learning, and a plan to learn them.",
     price: 590,
@@ -41,7 +41,7 @@ const REPORTS = [
   },
   {
     id: "pusula_yasam",
-    page: "/en/compass-series.html",
+    page: "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/compass-series.html",
     title: "Life Compass",
     short: "A plan for your daily routine and your living space.",
     price: 590,
@@ -49,7 +49,7 @@ const REPORTS = [
   },
   {
     id: "natal",
-    page: "/en/birth-chart-reading.html",
+    page: "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/birth-chart-reading.html",
     title: "Birth Chart Report",
     short: "A 20+ page in-depth reading of your whole birth chart, covering your relationships, career and talents.",
     price: 400,
@@ -57,7 +57,7 @@ const REPORTS = [
   },
   {
     id: "cocuk",
-    page: "/en/child-astrology-reading.html",
+    page: "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/child-astrology-reading.html",
     title: "Child Astrology Report",
     short: "A 14+ page report on your child's growth and learning that reads their birth chart for their age: learning style, strengths, emotional needs, social development and talents, closing with a practical guide written for parents.",
     price: 400,
@@ -65,7 +65,7 @@ const REPORTS = [
   },
   {
     id: "solar_return",
-    page: "/en/solar-return-reading.html",
+    page: "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/solar-return-reading.html",
     title: "Solar Return Report",
     short: "A 14+ page report on your personal new year, cast for the moment the Sun returns to its natal position.",
     price: 200,
@@ -73,7 +73,7 @@ const REPORTS = [
   },
   {
     id: "lunar_return",
-    page: "/en/lunar-return-reading.html",
+    page: "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/lunar-return-reading.html",
     title: "Lunar Return Report",
     short: "A 12+ page report on your monthly emotional cycle, cast for the moment the Moon returns to its natal position.",
     price: 120,
@@ -81,7 +81,7 @@ const REPORTS = [
   },
   {
     id: "sinastri",
-    page: "/en/synastry-compatibility-reading.html",
+    page: "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/synastry-compatibility-reading.html",
     title: "Synastry Report",
     short: "An 18+ page compatibility report that analyzes how two people's birth charts interact.",
     price: 400,
@@ -89,7 +89,7 @@ const REPORTS = [
   },
   {
     id: "matrix",
-    page: "/en/destiny-matrix-reading.html",
+    page: "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/destiny-matrix-reading.html",
     title: "Destiny Matrix Report",
     short: "A 24+ page numerology report built on the 22 Arcana octagram (Ladini method) calculated from your birth date. It works through your character, karmic tail, love, money and talent line combinations, chakras, life blocks and age periods one by one.",
     price: 300,
@@ -97,7 +97,7 @@ const REPORTS = [
   },
   {
     id: "matrix_uyum",
-    page: "/en/destiny-matrix-compatibility-reading.html",
+    page: "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/destiny-matrix-compatibility-reading.html",
     title: "Destiny Matrix Compatibility Report",
     short: "A 30+ page compatibility report on the shared energies created when two octagrams combine. It looks closely at both people's line combinations, attachment dynamics, relationship, money and karmic-bond blocks, and the karmic mission of the relationship.",
     price: 400,
@@ -105,7 +105,7 @@ const REPORTS = [
   },
   {
     id: "transit",
-    page: "/en/transit-reading.html",
+    page: "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/transit-reading.html",
     title: "Transit Report",
     short: "An 11+ page forecast that reads the next 12 months date by date through house transits, aspects and house rulerships.",
     price: 250,
@@ -113,7 +113,7 @@ const REPORTS = [
   },
   {
     id: "horary",
-    page: "/en/horary-astrology-reading.html",
+    page: "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/horary-astrology-reading.html",
     title: "Horary Astrology Report",
     short: "An age-old method that answers one specific question using the sky at the exact moment you ask it. No birth details needed, just a clear question. Where a lost item is, whether something will work out, which of two options to choose, how a situation will unfold: a 3–4 page report that answers it with a personal, readable and honest reading. It isn't a fixed prediction; when the sky isn't clear, we tell you that honestly too.",
     price: 350,
@@ -121,7 +121,7 @@ const REPORTS = [
   },
   {
     id: "astrokartografi",
-    page: "/en/astrocartography-reading.html",
+    page: "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/astrocartography-reading.html",
     title: "Astrocartography — Your Place in the World",
     short: "Maps the sky of your birth moment onto the globe: shows 40 planetary lines on world and Turkey–Europe maps and scans Turkey's 81 provinces and 170 world cities by real distance in km. It tells you clearly which cities are best for love, career, money and peace of mind, which places call for care, and what the cities you have in mind would bring you. Birth time required. 13+ page PDF report.",
     price: 450,
@@ -129,7 +129,7 @@ const REPORTS = [
   },
   {
     id: "kariyer",
-    page: "/en/career-astrology-reading.html",
+    page: "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/career-astrology-reading.html",
     title: "Career & Vocation Chart",
     short: "Finds the 3 career fields that suit you best from the career indicators in your birth chart, with concrete job examples, and describes your working style, how you make money and your career superpower. Gives the opportunity and caution periods of the next 24 months, date by date, from real planetary movements. 14+ page PDF report.",
     price: 350,
@@ -137,7 +137,7 @@ const REPORTS = [
   },
   {
     id: "ask",
-    page: "/en/love-birth-chart-reading.html",
+    page: "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/love-birth-chart-reading.html",
     title: "Love Chart",
     short: "Describes how you love, who you're drawn to and the kind of partner who will make you happy, and tells you where you're most likely to meet them. Gives the periods in the next 24 months when love opens up, with dates. The reading adapts to your relationship status (single, in a relationship, married). 11+ page PDF report.",
     price: 350,
@@ -145,7 +145,7 @@ const REPORTS = [
   },
   {
     id: "iliski_haritasi",
-    page: "/en/relationship-chart-reading.html",
+    page: "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/relationship-chart-reading.html",
     title: "Relationship Chart — Composite & Davison",
     short: "Synastry compares two people; this report reads the relationship itself. Using composite and Davison charts, it describes the core of your relationship, its greatest strength, its biggest test and the direction you grow in together, and gives the strong and sensitive periods of the next 15 months with dates. 14+ page PDF report.",
     price: 400,
@@ -153,7 +153,7 @@ const REPORTS = [
   },
   {
     id: "progresyon",
-    page: "/en/secondary-progressions-reading.html",
+    page: "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/secondary-progressions-reading.html",
     title: "Progressions — Your Inner Growth Chart",
     short: "If your birth chart is the seed, progressions show what stage it has reached today. With dates, it describes where you are in your life cycle, the progressed Moon's emotional calendar for the next 3 years, the big thresholds where your identity matures and the turning points ahead. 12+ page PDF report.",
     price: 300,
@@ -161,7 +161,7 @@ const REPORTS = [
   },
   {
     id: "secim",
-    page: "/en/electional-astrology-reading.html",
+    page: "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/electional-astrology-reading.html",
     title: "Electional Astrology — The Best Date and Time",
     short: "For an important event such as a wedding, engagement, opening, contract signing, move or launch, it scans every day in the date range you give in 10-minute steps, rules out unfavorable moments like a void-of-course Moon, retrogrades and eclipses, and gives you the best day and time window. Two alternatives and the days to avoid are included too. 9+ page PDF report.",
     price: 450,
@@ -169,7 +169,7 @@ const REPORTS = [
   },
   {
     id: "karmik",
-    page: "/en/karmic-astrology-reading.html",
+    page: "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/karmic-astrology-reading.html",
     title: "Karmic Chart — Your Soul's Path",
     short: "Through the lunar nodes, Saturn, Chiron and the 12th house, it describes your soul's task in this life, the gifts you bring from the past and your life's main lesson. Your karmic thresholds, such as nodal returns and Saturn and Chiron returns, are shown on a timeline with your age at each. 13+ page PDF report.",
     price: 300,
@@ -177,7 +177,7 @@ const REPORTS = [
   },
   {
     id: "vedik",
-    page: "/en/vedic-birth-chart-reading.html",
+    page: "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/vedic-birth-chart-reading.html",
     title: "Vedic Birth Chart (Jyotiṣa)",
     short: "Your chart cast in the sidereal zodiac of Indian astrology: your Vedic ascendant (Lagna), Moon sign and birth nakshatra; Rasi and Navamsa charts in the North Indian style; your yogas, Mangal dosha and Sade Sati status. It gives the planetary periods of your life (dashas) with real dates and tells you which one you're in now. 12+ page PDF report.",
     price: 350,
@@ -185,7 +185,7 @@ const REPORTS = [
   },
   {
     id: "numeroloji",
-    page: "/en/numerology-reading.html",
+    page: "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/numerology-reading.html",
     title: "Personal Numerology Report",
     short: "Every number of Pythagorean numerology from your full birth name and birth date: Life Path, Expression, Soul Urge, Personality and Maturity; karmic debts and missing numbers, your birth date grid, the 4 pinnacles and challenges of your life, and your personal numbers for this year and the next 12 months. 13+ page PDF report.",
     price: 250,

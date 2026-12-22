@@ -1,9 +1,9 @@
-/* /ay-defteri.js — Kozmik Panel'in "Ay Defteri" bölümü (yalnızca üyeler).
+/* /glitchqtm-prog/Kubramindunyasi/onizleme-en/ay-defteri.js — Kozmik Panel'in "Ay Defteri" bölümü (yalnızca üyeler).
  * Üye her gün tek dokunuşla hâlini işaretler (isterse kısa bir not ekler).
  * Kayıtlar Supabase "ay_defteri" tablosunda, yalnızca sahibinin görebileceği şekilde (RLS) saklanır.
  * Her kaydın gününde Ay'ın burcu, üyenin hangi evinde olduğu ve evresi CİHAZDA hesaplanır;
  * yeterli kayıt birikince üyenin KENDİ kayıtlarından çıkan örüntüler gösterilir. Yapay zekâ kullanılmaz.
- * /en/my-cosmic-panel.html, panel açılınca window.AYDefter.baslat(ctx) çağırır. */
+ * /glitchqtm-prog/Kubramindunyasi/onizleme-en/en/my-cosmic-panel.html, panel açılınca window.AYDefter.baslat(ctx) çağırır. */
 (function () {
   "use strict";
   var BN = ["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"];
@@ -319,7 +319,7 @@
     var burc = Math.floor(norm(g.lon) / 30);
     function gonder() { if (window.AYNabiz) window.AYNabiz.oyVer(burc, hal).then(function () {
     }).catch(function () {}); }
-    if (window.AYNabiz) gonder(); else { var s = document.createElement("script"); s.src = "/en/js/burc-nabzi.js?v=1"; s.onload = gonder; document.head.appendChild(s); }
+    if (window.AYNabiz) gonder(); else { var s = document.createElement("script"); s.src = "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/js/burc-nabzi.js?v=1"; s.onload = gonder; document.head.appendChild(s); }
   }
   function bagla() {
     $("adHal").onclick = function (ev) {

@@ -103,7 +103,7 @@
   function sonuc(k, j, v) {
     var N = hazirla(j), out = $(".ev-sonuc", k), gs = N.p["Güneş"];
     if (!N.saat || !gs || !gs.ev || N.asc == null) {
-      out.innerHTML = '<div class="ev-uyari">To tell whether your chart is a day or night chart, you need your birth time: someone born in the morning and someone born in the evening of the same day have a different sect. If you don\'t know your time, use the sky simulator below to see when the Sun set in the month you were born, and read our <a href="/en/how-to-find-your-birth-time.html">guide to finding your birth time</a>.</div>';
+      out.innerHTML = '<div class="ev-uyari">To tell whether your chart is a day or night chart, you need your birth time: someone born in the morning and someone born in the evening of the same day have a different sect. If you don\'t know your time, use the sky simulator below to see when the Sun set in the month you were born, and read our <a href="/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/how-to-find-your-birth-time.html">guide to finding your birth time</a>.</div>';
       out.hidden = false; out.scrollIntoView({ behavior: "smooth", block: "start" }); return;
     }
     var gunduz = gs.ev >= 7;
@@ -114,7 +114,7 @@
     var h = '<div class="sk-hukum ' + (gunduz ? "gun" : "gece") + '"><span class="sk-ikon">' + (gunduz ? "☉" : "☽") + VS + '</span><div><div class="sk-hk">' + ad + "your chart</div>" +
       '<div class="sk-ht">' + (gunduz ? "Day chart" : "Night chart") + "</div>" +
       '<div class="sk-ha">Sun ' + konum(gs) + " · " + (gunduz ? "above the horizon" : "below the horizon") + "</div></div></div>";
-    if (yakin < 5) h += '<div class="ev-uyari">The Sun is very close to the horizon (about ' + Math.max(1, Math.round(yakin)) + '°). If your birth time is off by a few minutes, the result could change; if you\'re not sure of your time, also run the <a href="/en/daylight-saving-time-and-birth-time.html">daylight saving time check</a>.</div>';
+    if (yakin < 5) h += '<div class="ev-uyari">The Sun is very close to the horizon (about ' + Math.max(1, Math.round(yakin)) + '°). If your birth time is off by a few minutes, the result could change; if you\'re not sure of your time, also run the <a href="/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/daylight-saving-time-and-birth-time.html">daylight saving time check</a>.</div>';
     h += '<div class="ev-ust"><div class="ev-cark">' + cark(N, gunduz) + '<div class="ev-lej"><span style="color:#f3d27a">☉' + VS + ' Sun</span><span style="color:#e5624e">◯ toughest planet</span></div></div><div class="ev-kartlar">' +
       kart("Your sect light", g(isik) + " " + isik + " · " + konum(N.p[isik]), gunduz ? "You were born during the day, so the Sun is the main light of your chart. Your Sun sign describes you well, and your goals and the side of you others see come first." : "You were born at night, so the Moon is the main light of your chart. Your Moon sign and the Moon's house may describe you better than your Sun sign; your emotional needs set the tone.") +
       kart("Your helper", g(yard) + " " + yard + " · " + konum(N.p[yard]), YARDIM[yard], N.p[yard] && N.p[yard].ev ? "This area: " + ALAN[N.p[yard].ev - 1] + "." : "") +
@@ -127,7 +127,7 @@
     h += '<div class="ev-zaman-b">Three small tips for you</div><ul class="y-l iyi">' + (gunduz ?
       "<li><b>Sleep on quick decisions.</b> Mars's speed causes the most trouble in snap reactions.</li><li><b>Put your day in order.</b> Lists and plans bring out Saturn's good side.</li><li><b>Ask for advice when you're unsure.</b> Input from someone you trust opens Jupiter's door.</li>" :
       "<li><b>Don't hesitate to ask for help.</b> Saturn's load gets lighter when it's shared.</li><li><b>Don't wait for perfect.</b> Good enough is usually exactly that.</li><li><b>Spend time with someone you love.</b> Venus restores you most through conversation and closeness.</li>") + "</ul>";
-    h += '<div class="ev-btns"><button type="button" class="ev-btn ev-ghost sk-paylas">Share my result</button><a class="ev-btn" href="/en/birth-chart-reading.html">Read your full chart →</a></div>';
+    h += '<div class="ev-btns"><button type="button" class="ev-btn ev-ghost sk-paylas">Share my result</button><a class="ev-btn" href="/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/birth-chart-reading.html">Read your full chart →</a></div>';
     out.innerHTML = h; out.hidden = false;
     $(".sk-paylas", out).onclick = function () {
       var m = "My chart is a " + (gunduz ? "day chart ☉" : "night chart ☽") + ", and the planet that challenges me most is " + zor + ". Which one is yours? astroyuvam.com/en/sect-day-and-night-charts.html";
@@ -197,7 +197,7 @@
         ". That day the Sun rises at " + sat(G.dog) + " and sets at " + sat(G.bat) + ".";
     }
     ["change", "input"].forEach(function (ev) { k.addEventListener(ev, ciz); });
-    function basla() { yukle("/astronomy.browser.min.js").then(function () { hazir = true; ciz(); }).catch(function () { $(".sk-sim-s", k).textContent = "The simulator couldn't load just now."; }); }
+    function basla() { yukle("/glitchqtm-prog/Kubramindunyasi/onizleme-en/astronomy.browser.min.js").then(function () { hazir = true; ciz(); }).catch(function () { $(".sk-sim-s", k).textContent = "The simulator couldn't load just now."; }); }
     ciz();
     if ("IntersectionObserver" in window) { var io = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { io.disconnect(); basla(); } }, { rootMargin: "300px" }); io.observe(k); } else basla();
   }

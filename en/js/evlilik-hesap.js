@@ -1,4 +1,4 @@
-/* /evlilik-hesap.js — Astro Yuvam "Haritada evlilik göstergeleri" hesaplayıcısı.
+/* /glitchqtm-prog/Kubramindunyasi/onizleme-en/evlilik-hesap.js — Astro Yuvam "Haritada evlilik göstergeleri" hesaplayıcısı.
  * Doğum haritası Astro Yuvam sunucusunda (Placidus) hesaplanır; Juno için gömülü efemeris tablosu (Swiss Ephemeris'ten üretildi),
  * Vertex ve transitler tarayıcıda astronomy-engine ile hesaplanır. */
 (function () {
@@ -139,17 +139,17 @@
     var partner = $(".ev-partner", k).value, pHtml = "";
     if (partner !== "" && saat) {
       var ps = +partner, ds = sg(N.cusp[6]), ayni = ps === ds, el = ps % 4 === ds % 4, zit = norm((ps - ds) * 30) === 180;
-      pHtml = '<div class="ev-partner-sonuc">' + (ayni ? "✦ Your partner's Sun sign is exactly your 7th house sign: " + BN[ps] + ". In astrology this strong match is read as “finding the one you were looking for.”" : el ? "✦ Your partner's sign (" + BN[ps] + ") shares an element with your 7th house sign (" + EL[ps % 4] + "). There's a natural fit with the qualities you're looking for." : zit ? "✦ Your partner's Sun sign (" + BN[ps] + ") is the same as your rising sign. You may see yourselves in each other and feel a very familiar energy." : "Your partner's sign (" + BN[ps] + ") carries a different energy from your 7th house sign. That doesn't mean you're incompatible; in synastry, Moon, Venus and Mars contacts matter far more.") + ' You can also try our <a href="/en/zodiac-compatibility-test.html">free compatibility test</a>.</div>';
+      pHtml = '<div class="ev-partner-sonuc">' + (ayni ? "✦ Your partner's Sun sign is exactly your 7th house sign: " + BN[ps] + ". In astrology this strong match is read as “finding the one you were looking for.”" : el ? "✦ Your partner's sign (" + BN[ps] + ") shares an element with your 7th house sign (" + EL[ps % 4] + "). There's a natural fit with the qualities you're looking for." : zit ? "✦ Your partner's Sun sign (" + BN[ps] + ") is the same as your rising sign. You may see yourselves in each other and feel a very familiar energy." : "Your partner's sign (" + BN[ps] + ") carries a different energy from your 7th house sign. That doesn't mean you're incompatible; in synastry, Moon, Venus and Mars contacts matter far more.") + ' You can also try our <a href="/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/zodiac-compatibility-test.html">free compatibility test</a>.</div>';
     }
     var ekler = [];
     if (saat) { if (ven) ekler.push({ l: ven.lon, g: "♀" + VS, renk: "#f3b6c8" }); ekler.push({ l: ju, g: "⚵", renk: "#a99cf0" }); ekler.push({ l: vertex(N.asc, N.mc, jd), g: "Vx", renk: "#8fd8b0" }); }
     out.innerHTML = (saat ? "" : '<div class="ev-uyari">Because you didn\'t enter a birth time, your 7th house, its ruler and the Vertex couldn\'t be calculated. Venus and Juno still tell you a lot; add your birth time for the full result.</div>') +
       (saat ? '<div class="ev-ust"><div class="ev-cark">' + cark(N, ekler) + '<div class="ev-lej"><span style="color:#f3b6c8">♀' + VS + ' Venus</span><span style="color:#a99cf0">⚵ Juno</span><span style="color:#8fd8b0">Vx Vertex</span><span style="color:#e7cf95">▮ 7th house</span></div></div><div class="ev-kartlar">' + kartlar.slice(0, 2).join("") + "</div></div>" + '<div class="ev-kartlar ev-iki">' + kartlar.slice(2).join("") + "</div>" : '<div class="ev-kartlar ev-iki">' + kartlar.join("") + "</div>") + pHtml +
       (saat ? '<div class="ev-zaman-b">Your strongest periods for relationships in the next 6 years</div><ol class="ev-zaman"><li class="yuk">Calculating…</li></ol><p class="ev-kucuk">These dates don\'t guarantee a marriage; they show the periods when the sky supports relationships most. Eclipses and Saturn periods aren\'t easy, but they are decisive.</p>' : "") +
-      '<div class="ev-btns"><button type="button" class="ev-btn ev-paylas">Share my result</button><a class="ev-btn ev-ghost" href="/en/synastry-compatibility-reading.html">Analyze our compatibility →</a></div>';
+      '<div class="ev-btns"><button type="button" class="ev-btn ev-paylas">Share my result</button><a class="ev-btn ev-ghost" href="/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/synastry-compatibility-reading.html">Analyze our compatibility →</a></div>';
     out.hidden = false;
     $(".ev-paylas", out).onclick = function () { var m = ozet.join(", ") + ". What do the marriage indicators in your chart say? astroyuvam.com/en/marriage-indicators-in-the-birth-chart.html"; if (navigator.share) navigator.share({ text: m }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(m).then(function () { $(".ev-paylas", out).textContent = "Copied ✓"; }); };
-    if (saat) yukle("/astronomy.browser.min.js").then(function () {
+    if (saat) yukle("/glitchqtm-prog/Kubramindunyasi/onizleme-en/astronomy.browser.min.js").then(function () {
       var E = zaman(N), ol = $(".ev-zaman", out);
       ol.innerHTML = E.length ? E.slice(0, 14).map(function (e) { return '<li class="' + e.tip + '"><time>' + trT(e.d) + "</time><div><b>" + esc(e.b) + "</b><span>" + esc(e.a) + "</span></div></li>"; }).join("") : "<li>In the next 6 years neither Jupiter nor Saturn passes through your 7th house, and no eclipse falls on your 1st–7th house axis. In that case it's more useful to look at Venus and Juno transits and at your personal year starting from your birthday (Solar Return).</li>";
     }).catch(function () { $(".ev-zaman", out).innerHTML = "<li>The timing couldn't be calculated right now.</li>"; });
@@ -177,7 +177,7 @@
       if (!/^\d{4}-\d{2}-\d{2}$/.test(g.birthDate)) { msg.textContent = "Please choose your date of birth."; return; }
       if (!g.birthPlace) { msg.textContent = "Please enter your place of birth."; return; }
       var btn = $(".ev-btn", f); btn.disabled = true; msg.textContent = "Calculating your chart…";
-      Promise.all([haritaGetir(g), yukle("/juno-veri.js")]).then(function (r) {
+      Promise.all([haritaGetir(g), yukle("/glitchqtm-prog/Kubramindunyasi/onizleme-en/juno-veri.js")]).then(function (r) {
         btn.disabled = false; var j = r[0];
         if (!j || !j.ok) { msg.textContent = (j && (j.mesaj || (j.errors && j.errors.join(" ")))) || "Your chart couldn't be calculated right now. Could you try again in a moment?"; return; }
         msg.textContent = ""; sonuc(k, j, g);

@@ -1,4 +1,4 @@
-/* /lilith.js — Astro Yuvam "Lilith burcu hesaplama" sayfası.
+/* /glitchqtm-prog/Kubramindunyasi/onizleme-en/lilith.js — Astro Yuvam "Lilith burcu hesaplama" sayfası.
  * Ortalama Lilith: analitik formül (Meeus ortalama perije + 180°, Ay yörüngesinden ekliptiğe izdüşüm) — Swiss Ephemeris ile ±0,005°.
  * Gerçek (salınımlı) Lilith: Ay'ın anlık konum/hız vektöründen oskülasyon elipsinin apojesi (astronomy-engine) — Swiss Ephemeris ile ort. ±0,06°.
  * Evler: Astro Yuvam sunucusu (Placidus). */
@@ -33,7 +33,7 @@
       var s = document.createElement("script"); s.src = src; s.async = true; s.onload = ok; s.onerror = no; document.head.appendChild(s);
     });
   }
-  function astro() { return yukle("/astronomy.browser.min.js", function () { return !!window.Astronomy; }); }
+  function astro() { return yukle("/glitchqtm-prog/Kubramindunyasi/onizleme-en/astronomy.browser.min.js", function () { return !!window.Astronomy; }); }
 
   /* ---------- Lilith hesapları ---------- */
   function ortalama(jd) {
@@ -198,7 +198,7 @@
     out.innerHTML = '<div class="li-ust"><div class="li-cark">' + cark(N, lm, lt) + '<p class="li-kucuk" style="text-align:center">' + LIL + " mean Lilith" + (lt != null && Math.abs(fark(lt, lm)) > 4 ? " · grey: true Lilith" : "") + (N && N.cusp ? " · Ascendant on the left" : "") + '</p></div><div class="li-kartlar">' + h.join("") + "</div></div>" +
       (!saat ? '<p class="li-not">Add your birth time and place to see which house Lilith is in and the aspects it makes to your planets.</p>' : "") +
       aciHtml + trHtml + donHtml +
-      '<div class="li-btns"><button type="button" class="li-btn li-paylas">Share my result</button><a class="li-btn li-ghost" href="/en/birth-chart-reading.html">Read my whole chart →</a></div>';
+      '<div class="li-btns"><button type="button" class="li-btn li-paylas">Share my result</button><a class="li-btn li-ghost" href="/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/birth-chart-reading.html">Read my whole chart →</a></div>';
     out.hidden = false;
     $(".li-paylas", out).onclick = function () { var m = ozet + ". What’s your Lilith sign? astroyuvam.com/en/black-moon-lilith-calculator.html"; if (navigator.share) navigator.share({ text: m }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(m).then(function () { $(".li-paylas", out).textContent = "Copied ✓"; }); };
     out.scrollIntoView({ behavior: "smooth", block: "start" });

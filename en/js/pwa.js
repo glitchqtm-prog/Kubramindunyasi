@@ -1,6 +1,6 @@
-/* /pwa.js — Astro Yuvam'ı telefona uygulama gibi ekleme.
-   /menu.js tarafından sayfa tamamen yüklendikten birkaç saniye sonra yüklenir (ilk görüntüyü ve hız puanını etkilemez).
-   - Service worker'ı kaydeder (/sw.js)
+/* /glitchqtm-prog/Kubramindunyasi/onizleme-en/pwa.js — Astro Yuvam'ı telefona uygulama gibi ekleme.
+   /glitchqtm-prog/Kubramindunyasi/onizleme-en/menu.js tarafından sayfa tamamen yüklendikten birkaç saniye sonra yüklenir (ilk görüntüyü ve hız puanını etkilemez).
+   - Service worker'ı kaydeder (/glitchqtm-prog/Kubramindunyasi/onizleme-en/sw.js)
    - İkinci ziyaretten itibaren, telefonda, kibar bir "Ana ekrana ekle" daveti gösterir (30 gün içinde bir kez)
    - Menüdeki Keşfet listesine "Uygulama olarak ekle" bağlantısı ekler */
 (function () {
@@ -13,7 +13,7 @@
 
   // 1) Service worker
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
-    navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch(function () {});
+    navigator.serviceWorker.register("/glitchqtm-prog/Kubramindunyasi/onizleme-en/sw.js", { scope: "/" }).catch(function () {});
   }
 
   var standalone = (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone === true;
@@ -104,7 +104,7 @@
     gosterildi = true; try { SS.setItem("ay_pwa_gosterildi", "1"); } catch (e) {}
     stil();
     var d = document.createElement("div"); d.id = "ay-pwa"; d.setAttribute("role", "dialog"); d.setAttribute("aria-label", "Add as an app");
-    d.innerHTML = '<div class="ust"><img src="/icon-192.png" alt="" width="46" height="46"><div><b>Add Astro Yuvam to your home screen</b><p>Open your daily horoscope, My Cosmic Panel and your reports in one tap, just like an app. Free, and it takes up no space.</p></div></div>'
+    d.innerHTML = '<div class="ust"><img src="/glitchqtm-prog/Kubramindunyasi/onizleme-en/icon-192.png" alt="" width="46" height="46"><div><b>Add Astro Yuvam to your home screen</b><p>Open your daily horoscope, My Cosmic Panel and your reports in one tap, just like an app. Free, and it takes up no space.</p></div></div>'
       + '<div class="bt"><button type="button" class="hayir">Not now</button><button type="button" class="evet">✦ Add</button></div>';
     document.body.appendChild(d);
     requestAnimationFrame(function () { requestAnimationFrame(function () { d.classList.add("ac"); }); });

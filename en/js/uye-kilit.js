@@ -1,4 +1,4 @@
-/* /uye-kilit.js — Herkese açık burç yorumu sayfalarında "görünür kilit": üye olmayanlara, Kozmik Panel'deki
+/* /glitchqtm-prog/Kubramindunyasi/onizleme-en/uye-kilit.js — Herkese açık burç yorumu sayfalarında "görünür kilit": üye olmayanlara, Kozmik Panel'deki
  * kişisel haftanın bulanık bir önizlemesini ve ücretsiz üyelik çağrısını gösterir; üyelere doğrudan panel bağlantısı verir.
  * Sayfada <div id="uyeKilit"></div> olması yeterli. Önizlemedeki günler gerçek tarihlerdir; içerik bilerek bulanıktır. */
 (function () {
@@ -24,9 +24,9 @@
     ".uk-uye{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border:1px solid rgba(217,185,106,.35);background:rgba(217,185,106,.07);border-radius:16px;padding:14px 18px}" +
     ".uk-uye b{color:#e7cf95}.uk-uye span{font-size:14px;color:#e2d9ee}";
   document.head.appendChild(st);
-  var geri = encodeURIComponent("/en/my-cosmic-panel.html");
+  var geri = encodeURIComponent("/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/my-cosmic-panel.html");
   if (uye) {
-    K.innerHTML = '<div class="uk-uye"><span><b>✦ This horoscope is a general reading for your Sun sign.</b> Your day-by-day week, based on your own chart, is ready in My Cosmic Panel.</span><a class="uk-btn" href="/en/my-cosmic-panel.html">Go to my panel →</a></div>';
+    K.innerHTML = '<div class="uk-uye"><span><b>✦ This horoscope is a general reading for your Sun sign.</b> Your day-by-day week, based on your own chart, is ready in My Cosmic Panel.</span><a class="uk-btn" href="/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/my-cosmic-panel.html">Go to my panel →</a></div>';
     return;
   }
   var GUN = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], ET = ["love & fun", "rest", "goals", "friends", "home & family", "money", "deep talks"], h = "";
@@ -34,6 +34,6 @@
   K.innerHTML = '<div class="uk-kutu"><div class="uk-on" aria-hidden="true">' + h + '</div><div class="uk-ust"><div class="uk-kart">' +
     '<div class="k">Members only · Free</div><h3>So what does this week look like for your chart?</h3>' +
     '<p>This horoscope is a general reading for your Sun sign. In My Cosmic Panel you can see which of your houses the Moon is moving through each day, which days are better for love and which for rest, and the aspects touching your chart.</p>' +
-    '<a class="uk-btn" href="/en/login.html?geri=' + geri + '">Sign up free and see my week →</a><a class="uk-link" href="/en/login.html?geri=' + geri + '">Already a member? Log in</a></div></div></div>';
+    '<a class="uk-btn" href="/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/login.html?geri=' + geri + '">Sign up free and see my week →</a><a class="uk-link" href="/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/login.html?geri=' + geri + '">Already a member? Log in</a></div></div></div>';
   if (window.gtag) gtag("event", "uye_kilit_goruntulendi");
 })();

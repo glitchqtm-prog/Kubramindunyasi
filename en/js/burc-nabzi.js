@@ -1,4 +1,4 @@
-/* /burc-nabzi.js — "Burçların Nabzı": her gün tek soru (bugün nasılsın?), herkese açık.
+/* /glitchqtm-prog/Kubramindunyasi/onizleme-en/burc-nabzi.js — "Burçların Nabzı": her gün tek soru (bugün nasılsın?), herkese açık.
  * Ziyaretçi burcunu ve hâlini seçer; oy Supabase'deki nabiz_oy fonksiyonuna gider (cihaz başına günde 1 oy,
  * gün içinde değiştirilebilir). Bugünün sonuçları oy verince açılır; dünün özeti herkese görünür.
  * Kütüphane yok (düz fetch), stil kendi içinde. Sayfada <div id="burcNabzi"></div> olması yeterli.

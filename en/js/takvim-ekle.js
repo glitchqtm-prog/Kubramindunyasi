@@ -1,4 +1,4 @@
-/* /takvim-ekle.js — Astro Yuvam "Takvimime ekle" penceresi.
+/* /glitchqtm-prog/Kubramindunyasi/onizleme-en/takvim-ekle.js — Astro Yuvam "Takvimime ekle" penceresi.
  * iPhone/iPad/Mac: sunucudan gerçek takvim dosyası açılır, Apple Takvim "ekle" ekranını gösterir.
  * Google Takvim: tek tarih için doğrudan etkinlik ekleme; çok tarih için tek tek ekleme ya da abonelik.
  * Diğer: .ics dosyası indirilir (Outlook, Samsung Takvim, bilgisayar).

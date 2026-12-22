@@ -1,4 +1,4 @@
-/* /kisisel-gunluk.js — Günlük/Haftalık burç yorumu sayfalarındaki "Sana Özel" bölümü.
+/* /glitchqtm-prog/Kubramindunyasi/onizleme-en/kisisel-gunluk.js — Günlük/Haftalık burç yorumu sayfalarındaki "Sana Özel" bölümü.
  * Üye girişi (Supabase) varsa profil bilgisiyle /api/kisisel-yorum'dan kişisel yorum getirir;
  * yoksa buton "Giriş yap" olur. Bölüm data-tur="gunluk|haftalik" ile çalışır. Kendine yeter. */
 (function () {
@@ -54,7 +54,7 @@
 
   form.addEventListener("submit", function(e){
     e.preventDefault();
-    if(mod==="giris"){ location.href="/en/login.html"; return; }
+    if(mod==="giris"){ location.href="/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/login.html"; return; }
     var bd=dEl?dEl.value:"";
     if(!/^\d{4}-\d{2}-\d{2}$/.test(bd)){ if(notEl) notEl.textContent="Please enter your birth date first."; return; }
     var yer=(profil&&profil.birthPlace)?profil.birthPlace:"Türkiye";

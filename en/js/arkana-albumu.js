@@ -1,7 +1,7 @@
-/* /arkana-albumu.js — Kozmik Panel: "Arkana Albümü" (yalnızca üyeler).
- * Üye Günün Kartın sayfasında her gün kart çektiğinde (/en/tarot-card-of-the-day.html) kart "arkana_albumu" tablosuna yazılır.
+/* /glitchqtm-prog/Kubramindunyasi/onizleme-en/arkana-albumu.js — Kozmik Panel: "Arkana Albümü" (yalnızca üyeler).
+ * Üye Günün Kartın sayfasında her gün kart çektiğinde (/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/tarot-card-of-the-day.html) kart "arkana_albumu" tablosuna yazılır.
  * Burada 22 Majör Arkana'dan hangilerinin toplandığı, kaç kez çekildiği ve en son ne zaman geldiği görünür.
- * /en/my-cosmic-panel.html, panel açılınca window.AYAlbum.baslat(ctx) çağırır. */
+ * /glitchqtm-prog/Kubramindunyasi/onizleme-en/en/my-cosmic-panel.html, panel açılınca window.AYAlbum.baslat(ctx) çağırır. */
 (function () {
   "use strict";
   var K = [["0","The Fool","arkana-22-aptal"],["I","The Magician","arkana-1-buyucu"],["II","The High Priestess","arkana-2-bas-rahibe"],["III","The Empress","arkana-3-imparatorice"],
@@ -38,10 +38,10 @@
     var izgara = K.map(function (c, i) {
       var v = say[i]; if (!v) return '<div class="aa-k" title="Not drawn yet"><b>' + c[0] + '</b>?</div>';
       var g = son[i].split("-");
-      return '<a class="aa-k var' + (enSon && enSon.kart === i ? " son" : "") + '" href="/en/' + c[2] + '.html" title="' + c[1] + ' · ' + v + '× · last ' + (+g[2]) + " " + AYL[+g[1] - 1] + '">' + (v > 1 ? '<span class="x">×' + v + '</span>' : "") + '<b>' + c[0] + '</b>' + c[1] + '</a>';
+      return '<a class="aa-k var' + (enSon && enSon.kart === i ? " son" : "") + '" href="/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/' + c[2] + '.html" title="' + c[1] + ' · ' + v + '× · last ' + (+g[2]) + " " + AYL[+g[1] - 1] + '">' + (v > 1 ? '<span class="x">×' + v + '</span>' : "") + '<b>' + c[0] + '</b>' + c[1] + '</a>';
     }).join("");
     var ust = '<div class="aa-ust"><div class="aa-sayac">' + n + '<small> / 22</small></div><div class="aa-bar"><i style="width:' + Math.round(n / 22 * 100) + '%"></i></div>' +
-      '<a class="btn ghost" href="/en/tarot-card-of-the-day.html">Draw today’s card →</a></div>' +
+      '<a class="btn ghost" href="/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/tarot-card-of-the-day.html">Draw today’s card →</a></div>' +
       '<p class="not" style="margin:0 0 12px">' + (tam ? "Congratulations, you’ve collected all 22 Major Arcana cards ✦ Tap any card to read its meaning." : !L.length ? "Every card you draw on the Card of the Day page is added here. How many days will it take you to collect all 22?" : "The card that comes up most often may be the energy speaking loudest in your life right now. Tap a card to read its meaning.") + '</p>';
     k.innerHTML = '<div class="bolum-b"><h2>My Arcana Album</h2><span>The cards you draw on Card of the Day collect here</span></div>' + ust + '<div class="aa-g">' + izgara + '</div>';
     k.classList.remove("gizli");

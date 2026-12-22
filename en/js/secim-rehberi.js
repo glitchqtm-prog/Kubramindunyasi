@@ -11,37 +11,37 @@
       t: "A tool that calculates your birth chart",
       d: "What matters most here is accurate math. A tool that draws a beautiful chart wheel but gets your rising sign wrong puts every reading that follows on the wrong footing.",
       o: [1, 2, 3, 4],
-      l: [["/en/birth-chart-calculator.html", "Calculate your birth chart for free"], ["/en/daylight-saving-time-and-birth-time.html", "Was daylight saving time in effect on the day you were born?"]]
+      l: [["/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/birth-chart-calculator.html", "Calculate your birth chart for free"], ["/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/daylight-saving-time-and-birth-time.html", "Was daylight saving time in effect on the day you were born?"]]
     },
     yorum: {
       t: "A site, report or astrologer offering personal readings",
       d: "Just as important as the math: does the reading look at the chart as a whole, and is it clear who or what wrote it? You also have every right to see a sample before you pay.",
       o: [1, 5, 6, 7, 8],
-      l: [["/en/birth-chart-reading.html", "Birth Chart Report and its 3-page sample"], ["/en/pricing.html", "All report prices"]]
+      l: [["/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/birth-chart-reading.html", "Birth Chart Report and its 3-page sample"], ["/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/pricing.html", "All report prices"]]
     },
     iliski: {
       t: "A compatibility tool that compares two charts",
       d: "Real relationship compatibility looks at the aspects two birth charts make to each other, not at two people’s Sun signs. Sign-matching quizzes are fun, but they aren’t synastry.",
       o: [1, 3, 5, 9],
-      l: [["/en/zodiac-compatibility-test.html", "Free compatibility test"], ["/en/synastry-compatibility-reading.html", "Synastry (relationship compatibility) report"]]
+      l: [["/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/zodiac-compatibility-test.html", "Free compatibility test"], ["/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/synastry-compatibility-reading.html", "Synastry (relationship compatibility) report"]]
     },
     burc: {
       t: "A source that publishes regular horoscopes",
       d: "A good horoscope is based on the actual sky for that period and tells you what you can do; it doesn’t hand everyone the same stock phrases every week. Watch out for fear-based language in particular.",
       o: [6, 7],
-      l: [["/en/weekly-horoscope.html", "Weekly horoscopes"], ["/en/2027-horoscope.html", "2027 horoscopes"]]
+      l: [["/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/weekly-horoscope.html", "Weekly horoscopes"], ["/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/2027-horoscope.html", "2027 horoscopes"]]
     },
     ogren: {
       t: "A guide that explains concepts plainly, plus tools to try things out",
       d: "The fastest way to learn astrology is to see what you read in your own chart. A tool that lets you change the settings and compare the results makes this much easier.",
       o: [1, 4],
-      l: [["/en/what-is-astrology.html", "What is astrology?"], ["/en/astrology-houses.html", "Houses in astrology"], ["/en/blog.html", "Star Journal: all articles"]]
+      l: [["/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/what-is-astrology.html", "What is astrology?"], ["/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/astrology-houses.html", "Houses in astrology"], ["/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/blog.html", "Star Journal: all articles"]]
     },
     telefon: {
       t: "An app that opens easily on your phone",
       d: "An app-store app, or a web app added to your home screen? Either way, check the subscription terms and the permissions it asks for.",
       o: [7, 9],
-      l: [["/en/astrology-app.html", "Add Astro Yuvam to your phone"], ["/en/free-astrology-tools.html", "34 free tools"]]
+      l: [["/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/astrology-app.html", "Add Astro Yuvam to your phone"], ["/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/free-astrology-tools.html", "34 free tools"]]
     }
   };
   var OLCUT = ["", "Calculation source", "Turkey’s time-zone history", "Warning when birth time is unknown", "Visible settings", "Who writes the readings", "Fear and certainty language", "Price and subscription", "Sample before you buy", "Protection of your birth data"];

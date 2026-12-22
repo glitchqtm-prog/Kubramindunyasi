@@ -31,7 +31,7 @@
       var s = D.createElement("script"); s.src = src; s.async = true; s.onload = ok; s.onerror = no; D.head.appendChild(s);
     });
   }
-  function astro() { return yukle("/astronomy.browser.min.js", function () { return !!window.Astronomy; }); }
+  function astro() { return yukle("/glitchqtm-prog/Kubramindunyasi/onizleme-en/astronomy.browser.min.js", function () { return !!window.Astronomy; }); }
   function depo(k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem(k) || "null"); localStorage.setItem(k, JSON.stringify(v)); } catch (e) { return null; } }
   function gor(el, fn) {
     if (!el) return;
@@ -276,7 +276,7 @@
           kart("Moon’s age", r.ay.yas.toFixed(1).replace(".", ",") + " days", "Since the last new moon") +
           kart("Moon sign", dYaz(r.ay.lon), "Its position at your birth") +
           kart("Lunar mansion", (r.ay.mz + 1) + ". " + mz[0], mz[1]) + "</div>");
-        h.push('<p class="at-k">That night the Moon was in <b>mansion ' + (r.ay.mz + 1) + " of 28, " + esc(mz[0]) + "</b> (" + esc(mzAralik(r.ay.mz)) + "). The marker star of this mansion: " + esc(mz[2]) + '. <a href="/en/ruzname.html#menzil-' + (r.ay.mz + 1) + '">Read about the Moon’s 28 mansions →</a></p>');
+        h.push('<p class="at-k">That night the Moon was in <b>mansion ' + (r.ay.mz + 1) + " of 28, " + esc(mz[0]) + "</b> (" + esc(mzAralik(r.ay.mz)) + "). The marker star of this mansion: " + esc(mz[2]) + '. <a href="/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/ruzname.html#menzil-' + (r.ay.mz + 1) + '">Read about the Moon’s 28 mansions →</a></p>');
       }
       // komşu günler
       var jb = r.aksam ? r.j + 1 : r.j, on = hicriJ(jb - 1), so = hicriJ(jb + 1);

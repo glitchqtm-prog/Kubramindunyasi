@@ -3,7 +3,7 @@
      <div class="burc-lab" data-sign="0" data-comp="radar"></div>
      <div class="burc-lab" data-sign="0" data-comp="matris"></div>
      <div class="burc-lab" data-sign="0" data-comp="uyum"></div>
-   ve bir kez:  <script src="/en/js/burc-lab.js" defer></script>
+   ve bir kez:  <script src="/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/js/burc-lab.js" defer></script>
    data-sign: 0=Koç … 11=Balık.  CSS'ini kendi enjekte eder; sayfa temasından bağımsız çalışır.
    prefers-reduced-motion'a saygılıdır. */
 (function () {
@@ -146,7 +146,7 @@
     ELSIRA.forEach(function (el) {
       var hucreler = NITELIK.map(function (nit) {
         var idx = bul(el, nit), c = B[idx], on = (idx === i);
-        return '<td><a class="hucre' + (on ? " akt" : "") + '" href="/en/' + c.slug + '-burcu.html" data-i="' + idx + '" '
+        return '<td><a class="hucre' + (on ? " akt" : "") + '" href="/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/' + c.slug + '-burcu.html" data-i="' + idx + '" '
           + 'style="border-color:' + (on ? EL[el].renk : "var(--bl-line)") + '">'
           + '<span class="hg" style="color:' + EL[el].renk + '">' + c.glif + '</span>'
           + '<span class="hn">' + esc(c.ad) + '</span></a></td>';

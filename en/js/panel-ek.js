@@ -1,10 +1,10 @@
-/* /panel-ek.js — Kozmik Panel'in üyelere özel ek bölümleri.
+/* /glitchqtm-prog/Kubramindunyasi/onizleme-en/panel-ek.js — Kozmik Panel'in üyelere özel ek bölümleri.
  * 1) Haritan seni nasıl anlatıyor: Chiron / Ay / Venüs / Lilith burcundan "ayna cümleleri" + hikâye kartı (1080×1920 PNG)
  * 2) Hayatının dönüm yılları (sunucuda Swiss Ephemeris ile hesaplanır, cihazda saklanır)
  * 3) Doğum günü sürprizi: Güneş'in doğduğun dereceye döndüğü an + yeni yaşın havası
  * 4) Kayıtlı kişiyle ortak hafta
  * 5) Pazartesi e-postası izni
- * /en/my-cosmic-panel.html, panel açılınca window.AYPanelEk.baslat(ctx) çağırır. Yapay zekâ kullanılmaz. */
+ * /glitchqtm-prog/Kubramindunyasi/onizleme-en/en/my-cosmic-panel.html, panel açılınca window.AYPanelEk.baslat(ctx) çağırır. Yapay zekâ kullanılmaz. */
 (function () {
   "use strict";
   var BN = ["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"];
@@ -335,7 +335,7 @@
       '<div class="an">The Sun returns to the exact degree it held when you were born on ' + an.getDate() + " " + AYL[an.getMonth()] + " " + an.getFullYear() + ", at " + saat + " (your device’s time). Your new year begins at that very moment.</div>" +
       '<p><b style="color:var(--gold-soft)">The mood of your new year:</b> ' + DG_AY[burcI(ml)] + ' <span class="an">(at that moment the Moon is ' + BDA[burcI(ml)] + ')</span></p>' +
       '<p><b style="color:var(--gold-soft)">Where your luck lies this year:</b> Jupiter is in house ' + jev + ' of your chart, which covers ' + esc(C.EVS[jev]) + '.</p>' +
-      '<div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="/en/solar-return-reading.html">The full chart for your new year →</a><span class="not" style="margin:0;align-self:center">Solar Return Report: the 12 months of your new year, month by month.</span></div></div>';
+      '<div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/solar-return-reading.html">The full chart for your new year →</a><span class="not" style="margin:0;align-self:center">Solar Return Report: the 12 months of your new year, month by month.</span></div></div>';
     k.classList.remove("gizli");
   }
 
@@ -347,7 +347,7 @@
     C.sb.from("charts").select("*").order("created_at", { ascending: true }).then(function(r){
       var L = (r && r.data || []).filter(function(x){ return x && x.birth_date && x.birth_place; });
       if (!L.length){
-        k.innerHTML = '<div class="bolum-b"><h2>This week with someone you love</h2><span>See the days you share with one of your saved people</span></div><div class="bos">You haven’t saved anyone yet. Add your partner, spouse or best friend in <a href="/en/profile.html">your profile</a> to see your week together here.</div>';
+        k.innerHTML = '<div class="bolum-b"><h2>This week with someone you love</h2><span>See the days you share with one of your saved people</span></div><div class="bos">You haven’t saved anyone yet. Add your partner, spouse or best friend in <a href="/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/profile.html">your profile</a> to see your week together here.</div>';
         k.classList.remove("gizli"); return;
       }
       var son = lsAl("ay_ortak_son");

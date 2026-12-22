@@ -1,4 +1,4 @@
-/* /yil2027.js — Astro Yuvam 2027 sayfaları için etkileşimli araçlar.
+/* /glitchqtm-prog/Kubramindunyasi/onizleme-en/yil2027.js — Astro Yuvam 2027 sayfaları için etkileşimli araçlar.
  * Gökyüzü verisi astronomy-engine ile hesaplanıp aşağıya gömülmüştür (dış bağlantı yok).
  * Araçlar: burcunu seç + kişisel özet, aydan aya gezegen çarkı, takvime ekle (.ics),
  * hikaye kartı (PNG), düğün tarihi kontrolü + renkli yıl takvimi, 2 Ağustos tutulması il seçici,
@@ -73,7 +73,7 @@
         '<div class="y-oz-t">Your 2027 calendar</div><ol class="y-tk">' + takvim + "</ol>" +
         (P.tarih.length > 6 ? '<button type="button" class="y-link y-hepsi">Show all dates (' + P.tarih.length + ")</button>" : "") +
         '<div class="y-btns"><button type="button" class="y-btn y-ics">Add the dates to my calendar</button><button type="button" class="y-btn y-kart">Create my story card</button>' +
-        (mod === "hub" ? '<a class="y-btn y-ghost" href="#' + SL[s] + '">Go to my full forecast ↓</a>' : '<a class="y-btn y-ghost" href="/en/2027-horoscope.html#' + SL[s] + '">' + BN[s] + " 2027: read the full forecast →</a>") +
+        (mod === "hub" ? '<a class="y-btn y-ghost" href="#' + SL[s] + '">Go to my full forecast ↓</a>' : '<a class="y-btn y-ghost" href="/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/2027-horoscope.html#' + SL[s] + '">' + BN[s] + " 2027: read the full forecast →</a>") +
         '</div><div class="y-onizle"></div>';
       var hb = k.querySelector(".y-hepsi"); if (hb) hb.onclick = function () { k.querySelectorAll(".y-gizli").forEach(function (x) { x.classList.remove("y-gizli"); }); hb.remove(); };
       k.querySelector(".y-ics").onclick = function () { ics(s); };
@@ -92,10 +92,10 @@
     out.push(cur); return out.join("\r\n ");
   }
   function ics(s) {
-    takvimAc({ ad: "Astro Yuvam 2027 · " + BN[s], olaylar: D.P[s].tarih, dosya: "astroyuvam-2027-" + SL[s] + ".ics", url: SITE + "/en/2027-horoscope.html#" + SL[s] });
+    takvimAc({ ad: "Astro Yuvam 2027 · " + BN[s], olaylar: D.P[s].tarih, dosya: "astroyuvam-2027-" + SL[s] + ".ics", url: SITE + "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/2027-horoscope.html#" + SL[s] });
     if (window.gtag) gtag("event", "y27_ics", { burc: SL[s] });
   }
-  function takvimAc(opt) { if (window.AYTakvim) return window.AYTakvim.ac(opt); var s = document.createElement("script"); s.src = "/en/js/takvim-ekle.js"; s.onload = function () { window.AYTakvim.ac(opt); }; document.head.appendChild(s); }
+  function takvimAc(opt) { if (window.AYTakvim) return window.AYTakvim.ac(opt); var s = document.createElement("script"); s.src = "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/js/takvim-ekle.js"; s.onload = function () { window.AYTakvim.ac(opt); }; document.head.appendChild(s); }
   function indir(blob, ad) {
     var u = URL.createObjectURL(blob), a = document.createElement("a"); a.href = u; a.download = ad; document.body.appendChild(a); a.click();
     setTimeout(function () { URL.revokeObjectURL(u); a.remove(); }, 4000);

@@ -1,8 +1,8 @@
-/* /menu.js — Astro Yuvam ortak üst menüsü.
+/* /glitchqtm-prog/Kubramindunyasi/onizleme-en/menu.js — Astro Yuvam ortak üst menüsü.
    Tek kaynak: yeni bir ücretsiz araç eklemek için yalnızca aşağıdaki GRUPLAR
    dizisinde ilgili grubun items dizisine tek satır ekle; menü tüm sayfalarda
    otomatik güncellenir.
-   Her sayfada iki şey bulunur: bir "astro-menu" kimlikli boş div, ve /menu.js
+   Her sayfada iki şey bulunur: bir "astro-menu" kimlikli boş div, ve /glitchqtm-prog/Kubramindunyasi/onizleme-en/menu.js
    dosyasını defer ile yükleyen bir script etiketi.
 
    KEŞFET MENÜSÜ = AKORDİYON: menü açıldığında yalnızca kategori başlıkları
@@ -12,7 +12,7 @@
    BURÇ YORUMLARI MENÜSÜ = BASİT AÇILIR: tıklayınca doğrudan iki seçenek
    görünür — Günlük ve Haftalık. Kategori/akordiyon yoktur. */
 (function(){
-  // ——— Uygulama olarak ekleme (PWA): Android'in kurulum sinyalini erkenden yakala; davet /en/js/pwa.js'te ———
+  // ——— Uygulama olarak ekleme (PWA): Android'in kurulum sinyalini erkenden yakala; davet /glitchqtm-prog/Kubramindunyasi/onizleme-en/en/js/pwa.js'te ———
   window.addEventListener("beforeinstallprompt", function(e){ e.preventDefault(); window.__ayKurulum = e; try{ document.dispatchEvent(new Event("ay-kurulum")); }catch(x){} });
 
   // ——— Google Analytics 4 — tüm ziyaretçilerde çalışır (bilgilendirme modu) ———
@@ -75,7 +75,7 @@
     bar.setAttribute("aria-label","Cookie notice");
     bar.innerHTML =
         '<div class="ay-cerez-in">'
-      +   '<p class="ay-cerez-tx">We use cookies to improve your experience and to measure site visits. For details, see our <a href="/en/privacy-policy.html">Privacy Policy</a>.</p>'
+      +   '<p class="ay-cerez-tx">We use cookies to improve your experience and to measure site visits. For details, see our <a href="/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/privacy-policy.html">Privacy Policy</a>.</p>'
       +   '<div class="ay-cerez-bt">'
       +     '<button type="button" class="ay-cerez-kabul">Got it</button>'
       +   '</div>'
@@ -117,57 +117,57 @@
   // Kategorili menü: her yeni araç ilgili grubun items dizisine tek satır.
   var GRUPLAR = [
     { baslik:"Sky & Moon", items:[
-      { href:"/en/birth-chart-calculator.html", ad:"✦ Birth Chart", alt:"Calculate your chart for free" },
-      { href:"/en/sky.html",        ad:"✦ The Sky Now",                alt:"Live sky & today’s whisper" },
-      { href:"/en/sky-today.html",  ad:"✦ Today’s Sky",          alt:"Planet degrees, retrogrades, full moon calendar" },
-      { href:"/en/moon-calendar.html",     ad:"✦ Moon Calendar",             alt:"Today’s moon phase and ritual" },
-      { href:"/en/sky-time-machine.html", ad:"✦ Sky Time Machine", alt:"What did the sky look like that day?" },
-      { href:"/en/wedding-date-calculator.html", ad:"✦ Wedding Date Calculator", alt:"The best day to marry or get engaged" },
-      { href:"/en/marriage-indicators-in-the-birth-chart.html", ad:"✦ My Marriage Indicators", alt:"7th house, Juno and Vertex calculator" },
-      { href:"/en/black-moon-lilith-calculator.html", ad:"✦ Lilith Sign Calculator", alt:"Which sign and house is your Black Moon Lilith in?" },
-      { href:"/en/sect-day-and-night-charts.html", ad:"✦ Is My Chart Day or Night?", alt:"Sect: which planet challenges you most?" },
-      { href:"/en/hijri-birthday-calculator.html", ad:"✦ My Lunar Calendar Birthday", alt:"Your birth date on the Hijri calendar" },
-      { href:"/en/daylight-saving-time-and-birth-time.html", ad:"✦ DST on My Birth Date", alt:"Your birth time in UTC"  }
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/birth-chart-calculator.html", ad:"✦ Birth Chart", alt:"Calculate your chart for free" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/sky.html",        ad:"✦ The Sky Now",                alt:"Live sky & today’s whisper" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/sky-today.html",  ad:"✦ Today’s Sky",          alt:"Planet degrees, retrogrades, full moon calendar" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/moon-calendar.html",     ad:"✦ Moon Calendar",             alt:"Today’s moon phase and ritual" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/sky-time-machine.html", ad:"✦ Sky Time Machine", alt:"What did the sky look like that day?" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/wedding-date-calculator.html", ad:"✦ Wedding Date Calculator", alt:"The best day to marry or get engaged" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/marriage-indicators-in-the-birth-chart.html", ad:"✦ My Marriage Indicators", alt:"7th house, Juno and Vertex calculator" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/black-moon-lilith-calculator.html", ad:"✦ Lilith Sign Calculator", alt:"Which sign and house is your Black Moon Lilith in?" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/sect-day-and-night-charts.html", ad:"✦ Is My Chart Day or Night?", alt:"Sect: which planet challenges you most?" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/hijri-birthday-calculator.html", ad:"✦ My Lunar Calendar Birthday", alt:"Your birth date on the Hijri calendar" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/daylight-saving-time-and-birth-time.html", ad:"✦ DST on My Birth Date", alt:"Your birth time in UTC"  }
     ]},
     { baslik:"Ask & Interpret", items:[
-      { href:"/en/asterna.html",        ad:"✦ Asterna",        alt:"Your AI astrology guide — ask anything" },
-      { href:"/en/dream-symbol.html",   ad:"✦ Dream Symbols",   alt:"What is the symbol in your dream telling you?" },
-      { href:"/en/tarot-card-of-the-day.html",   ad:"✦ Your Card of the Day",   alt:"Your arcana card for today" },
-       { href:"/en/cosmic-pulse.html",   ad:"✦ Your Cosmic Pulse",      alt:"Your word, color and reflection for today" }
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/asterna.html",        ad:"✦ Asterna",        alt:"Your AI astrology guide — ask anything" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/dream-symbol.html",   ad:"✦ Dream Symbols",   alt:"What is the symbol in your dream telling you?" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/tarot-card-of-the-day.html",   ad:"✦ Your Card of the Day",   alt:"Your arcana card for today" },
+       { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/cosmic-pulse.html",   ad:"✦ Your Cosmic Pulse",      alt:"Your word, color and reflection for today" }
     ]},
     { baslik:"Quizzes & Numbers", items:[
-      { href:"/en/what-is-my-zodiac-sign.html",  ad:"✦ Which Sign Are You?",    alt:"A fun 10-question quiz" },
-      { href:"/en/zodiac-compatibility-test.html",     ad:"✦ Compatibility Test",        alt:"How compatible are you two?" },
-      { href:"/en/who-is-coming-into-my-life.html", ad:"✦ Who’s Entering Your Life?", alt:"Which of your houses do their planets fall in?" },
-      { href:"/en/where-will-i-meet-my-future-spouse.html", ad:"✦ Where Will You Meet?", alt:"Where you’ll meet the person you marry" },
-      { href:"/en/will-my-ex-come-back.html", ad:"✦ Will My Ex Come Back?", alt:"How they might return, and when" },
-      { href:"/en/life-path-number-calculator.html",     ad:"✦ Your Life Path Number",  alt:"Instantly, from your birth date" },
-      { href:"/en/name-vibration.html", ad:"✦ Your Name’s Vibration", alt:"The numerical vibration of a name" },
-      { href:"/en/astro-twin.html",   ad:"✦ Your Astro Twin",      alt:"The mythological twin of your birthday" }
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/what-is-my-zodiac-sign.html",  ad:"✦ Which Sign Are You?",    alt:"A fun 10-question quiz" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/zodiac-compatibility-test.html",     ad:"✦ Compatibility Test",        alt:"How compatible are you two?" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/who-is-coming-into-my-life.html", ad:"✦ Who’s Entering Your Life?", alt:"Which of your houses do their planets fall in?" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/where-will-i-meet-my-future-spouse.html", ad:"✦ Where Will You Meet?", alt:"Where you’ll meet the person you marry" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/will-my-ex-come-back.html", ad:"✦ Will My Ex Come Back?", alt:"How they might return, and when" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/life-path-number-calculator.html",     ad:"✦ Your Life Path Number",  alt:"Instantly, from your birth date" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/name-vibration.html", ad:"✦ Your Name’s Vibration", alt:"The numerical vibration of a name" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/astro-twin.html",   ad:"✦ Your Astro Twin",      alt:"The mythological twin of your birthday" }
     ]},
     { baslik:"Guides", items:[
-      { href:"/en/zodiac-signs.html",   ad:"✦ Zodiac Sign Profiles",   alt:"Personality and traits of all 12 signs" },
-      { href:"/en/major-arcana-tarot-cards.html", ad:"✦ Arcana Profiles", alt:"The 22 Major Arcana and their meanings" }
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/zodiac-signs.html",   ad:"✦ Zodiac Sign Profiles",   alt:"Personality and traits of all 12 signs" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/major-arcana-tarot-cards.html", ad:"✦ Arcana Profiles", alt:"The 22 Major Arcana and their meanings" }
     ]},
     { baslik:"About", items:[
-      { href:"/en/about.html", ad:"✦ What Is Astro Yuvam?", alt:"How we calculate, how we write" },
-      { href:"/en/pricing.html", ad:"✦ Report Prices", alt:"24 reports, prices and page counts" },
-      { href:"/en/free-astrology-tools.html", ad:"✦ All Free Tools", alt:"34 tools, no sign-up needed" },
-      { href:"/en/astrology-app.html", ad:"✦ The Astro Yuvam App", alt:"Add it to your phone, use it in ChatGPT" },
-      { href:"/en/how-to-choose-an-astrology-website.html", ad:"✦ How to Choose an Astrology Site", alt:"9 criteria and a site scorecard" },
-      { href:"/en/#nasil-calisir", ad:"✦ How It Works", alt:"Your personal report in 4 steps" },
-      { href:"/en/#sss",           ad:"✦ FAQ", alt:"Answers to common questions" }
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/about.html", ad:"✦ What Is Astro Yuvam?", alt:"How we calculate, how we write" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/pricing.html", ad:"✦ Report Prices", alt:"24 reports, prices and page counts" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/free-astrology-tools.html", ad:"✦ All Free Tools", alt:"34 tools, no sign-up needed" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/astrology-app.html", ad:"✦ The Astro Yuvam App", alt:"Add it to your phone, use it in ChatGPT" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/how-to-choose-an-astrology-website.html", ad:"✦ How to Choose an Astrology Site", alt:"9 criteria and a site scorecard" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/#nasil-calisir", ad:"✦ How It Works", alt:"Your personal report in 4 steps" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/#sss",           ad:"✦ FAQ", alt:"Answers to common questions" }
     ]}
   ];
 
   // ——— BURÇ YORUMLARI açılır menüsü (basit — doğrudan seçenekler; günlük yorumlar Ekim 2026'da kaldırıldı) ———
   var BURC = [
-    { href:"/en/weekly-horoscope.html", ad:"✦ Weekly Horoscopes", alt:"This week’s overall outlook" },
-    { href:"/en/2027-horoscope.html",     ad:"✦ 2027 Horoscopes",     alt:"A year-long guide for all 12 signs" }
+    { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/weekly-horoscope.html", ad:"✦ Weekly Horoscopes", alt:"This week’s overall outlook" },
+    { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/2027-horoscope.html",     ad:"✦ 2027 Horoscopes",     alt:"A year-long guide for all 12 signs" }
   ];
 
   var LINKLER = [
-    { href:"/en/blog.html", ad:"Star Journal" }
+    { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/blog.html", ad:"Star Journal" }
   ];
 
   var CSS = ''
@@ -250,7 +250,7 @@
     sonraYukle(function(){
       if(document.getElementById("asterna-widget-js")) return;
       var aw = document.createElement("script");
-      aw.id = "asterna-widget-js"; aw.src = "/en/js/asterna-widget.js"; aw.async = true;
+      aw.id = "asterna-widget-js"; aw.src = "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/js/asterna-widget.js"; aw.async = true;
       document.body.appendChild(aw);
     }, 0, true);
 
@@ -258,12 +258,12 @@
     sonraYukle(function(){
       if(document.getElementById("ay-pwa-js")) return;
       var pw = document.createElement("script");
-      pw.id = "ay-pwa-js"; pw.src = "/en/js/pwa.js"; pw.async = true;
+      pw.id = "ay-pwa-js"; pw.src = "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/js/pwa.js"; pw.async = true;
       document.body.appendChild(pw);
     }, 3000, false);
 
     // Şu anki sayfa (aria-current için)
-    var simdi = (location.pathname.split("/").pop() || "/en/").toLowerCase();
+    var simdi = (location.pathname.split("/").pop() || "/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/").toLowerCase();
 
     // Keşfet: her kategori = tıklanınca açılıp kapanan bir blok
     var araclarHTML = GRUPLAR.map(function(g){
@@ -285,20 +285,20 @@
 
     // Giriş yapılmışsa "Günlük Yorumum" + "Profilim", yapılmamışsa "Giriş"
     var HESAP = [
-      { href:"/en/my-cosmic-panel.html",        ad:"✦ My Cosmic Panel",  alt:"Today’s sky, for you" },
-      { href:"/en/my-daily-horoscope.html", ad:"✦ My Daily Horoscope",  alt:"A daily reading just for you" },
-      { href:"/en/profile.html",         ad:"✦ My Profile",        alt:"My details and saved people" }
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/my-cosmic-panel.html",        ad:"✦ My Cosmic Panel",  alt:"Today’s sky, for you" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/my-daily-horoscope.html", ad:"✦ My Daily Horoscope",  alt:"A daily reading just for you" },
+      { href:"/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/profile.html",         ad:"✦ My Profile",        alt:"My details and saved people" }
     ];
     var hesapHTML = oturumAcikMi()
       ? '<div class="am-dropdown">'
         + '<button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">My Account <span class="am-caret">▾</span></button>'
         + '<div class="am-drop-menu" role="menu">'+linkItemsHTML(HESAP, simdi)+'</div>'
         + '</div>'
-      : '<a href="/en/login.html">Log in</a>';
+      : '<a href="/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/login.html">Log in</a>';
 
     var html = ''
     + '<nav class="am-nav">'
-    +   '<a class="am-brand" href="/en/">✦ ASTRO YUVAM</a>'
+    +   '<a class="am-brand" href="/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/">✦ ASTRO YUVAM</a>'
     +   '<div class="am-links">'
     +     '<div class="am-dropdown">'
     +       '<button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">Explore <span class="am-caret">▾</span></button>'
@@ -310,7 +310,7 @@
     +     '</div>'
     +     linklerHTML
     +     hesapHTML
-    +     '<a href="/en/#cards" class="am-cta">Reports</a>'
+    +     '<a href="/glitchqtm-prog/Kubramindunyasi/onizleme-en/en/#cards" class="am-cta">Reports</a>'
     +     '<button type="button" class="am-tema" aria-label="Switch between light and dark theme" title="Light / dark theme"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><g class="am-tema-g" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.1M12 19.3v2.1M2.6 12h2.1M19.3 12h2.1M5.4 5.4l1.5 1.5M17.1 17.1l1.5 1.5M5.4 18.6l1.5-1.5M17.1 6.9l1.5-1.5"/></g><path class="am-tema-a" d="M20.2 14.6A8.4 8.4 0 0 1 9.4 3.8a8.4 8.4 0 1 0 10.8 10.8z" fill="currentColor"/></svg></button>'
     +   '</div>'
     + '</nav>';
