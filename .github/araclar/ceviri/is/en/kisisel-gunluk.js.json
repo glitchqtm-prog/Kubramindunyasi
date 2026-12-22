@@ -1,0 +1,107 @@
+{
+ "kaynak": "kisisel-gunluk.js",
+ "parcalar": [
+  {
+   "id": 0,
+   "tur": "js",
+   "tr": "\"haftalık\"",
+   "baglam": "  var turAd = tur === \"weekly\" ? \"haftalık\" : \"günlük\";"
+  },
+  {
+   "id": 1,
+   "tur": "js",
+   "tr": "\"günlük\"",
+   "baglam": "  var turAd = tur === \"weekly\" ? \"haftalık\" : \"günlük\";"
+  },
+  {
+   "id": 2,
+   "tur": "js",
+   "tr": "\"Haftalık\"",
+   "baglam": "  var turBtn = tur === \"weekly\" ? \"Haftalık\" : \"Günlük\";"
+  },
+  {
+   "id": 3,
+   "tur": "js",
+   "tr": "\"Günlük\"",
+   "baglam": "  var turBtn = tur === \"weekly\" ? \"Haftalık\" : \"Günlük\";"
+  },
+  {
+   "id": 4,
+   "tur": "js",
+   "tr": "\"]/g, function(c){ return {\"",
+   "baglam": "  function esc(s){ return String(s).replace(/[&<>\"]/g, function(c){ return {\"&\":\"&amp;\",\"<\":\"&lt;\",\">\":\"&gt;\",'\"':\"&quot;\"}[c]; }); }"
+  },
+  {
+   "id": 5,
+   "tur": "js",
+   "tr": "\"Giriş yap ✦\"",
+   "baglam": "  function setGiris(){ mod=\"giris\"; btn.textContent=\"Giriş yap ✦\"; }"
+  },
+  {
+   "id": 6,
+   "tur": "js",
+   "tr": "\" yorumumu oluştur ✦\"",
+   "baglam": "  function setUret(){ mod=\"uret\"; btn.textContent=turBtn+\" yorumumu oluştur ✦\"; }"
+  },
+  {
+   "id": 7,
+   "tur": "js",
+   "tr": "\"İpucu: Daha isabetli bir okuma için profiline doğum yerini ekleyebilirsin.\"",
+   "baglam": "      if(!profil.birthPlace && notEl) notEl.textContent=\"İpucu: Daha isabetli bir okuma için profiline doğum yerini ekleyebilirsin.\";"
+  },
+  {
+   "id": 8,
+   "tur": "js",
+   "tr": "\"Lütfen önce doğum tarihini gir.\"",
+   "baglam": "    if(!/^\\d{4}-\\d{2}-\\d{2}$/.test(bd)){ if(notEl) notEl.textContent=\"Lütfen önce doğum tarihini gir.\"; return; }"
+  },
+  {
+   "id": 9,
+   "tur": "js",
+   "tr": "\"Türkiye\"",
+   "baglam": "    var yer=(profil&&profil.birthPlace)?profil.birthPlace:\"Türkiye\";"
+  },
+  {
+   "id": 10,
+   "tur": "js",
+   "tr": "\"Yıldızlar okunuyor…\"",
+   "baglam": "    var eski=btn.textContent; btn.disabled=true; btn.textContent=\"Yıldızlar okunuyor…\";"
+  },
+  {
+   "id": 11,
+   "tur": "js",
+   "tr": "'<div class=\"ky-yukleniyor\">Gökyüzü hesaplanıyor, birkaç saniye sürebilir… ✦</div>'",
+   "baglam": "    if(sonuc){ sonuc.hidden=false; sonuc.innerHTML='<div class=\"ky-yukleniyor\">Gökyüzü hesaplanıyor, birkaç saniye sürebilir… ✦</div>'; }"
+  },
+  {
+   "id": 12,
+   "tur": "js",
+   "tr": "'<div class=\"ky-hata\">'",
+   "baglam": "      if(!d||!d.ok){ if(sonuc) sonuc.innerHTML='<div class=\"ky-hata\">'+esc((d&&d.mesaj)||\"Şu an oluşturulamadı, birazdan tekrar dener misin?\")+'</div>"
+  },
+  {
+   "id": 13,
+   "tur": "js",
+   "tr": "\"Şu an oluşturulamadı, birazdan tekrar dener misin?\"",
+   "baglam": "      if(!d||!d.ok){ if(sonuc) sonuc.innerHTML='<div class=\"ky-hata\">'+esc((d&&d.mesaj)||\"Şu an oluşturulamadı, birazdan tekrar dener misin?\")+'</div>'; return; }"
+  },
+  {
+   "id": 14,
+   "tur": "js",
+   "tr": "'<div class=\"ky-baslik\">✦ Sana özel '",
+   "baglam": "        sonuc.innerHTML='<div class=\"ky-baslik\">✦ Sana özel '+turAd+' yorumun</div><div class=\"ky-metin\">'+parasHTML(d.content)+'</div>';"
+  },
+  {
+   "id": 15,
+   "tur": "js",
+   "tr": "' yorumun</div><div class=\"ky-metin\">'",
+   "baglam": "        sonuc.innerHTML='<div class=\"ky-baslik\">✦ Sana özel '+turAd+' yorumun</div><div class=\"ky-metin\">'+parasHTML(d.content)+'</div>';"
+  },
+  {
+   "id": 16,
+   "tur": "js",
+   "tr": "'<div class=\"ky-hata\">Bağlantı kurulamadı, tekrar dener misin?</div>'",
+   "baglam": "    .catch(function(){ btn.disabled=false; btn.textContent=eski; if(sonuc) sonuc.innerHTML='<div class=\"ky-hata\">Bağlantı kurulamadı, tekrar dener misin?</div>'; });"
+  }
+ ]
+}

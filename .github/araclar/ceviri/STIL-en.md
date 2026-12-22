@@ -121,3 +121,14 @@ it — never like a translation, never like generic AI copy.
   to the server, localStorage keys. Read `baglam` (the code around it) to decide. If a Turkish word is both
   shown and used as a lookup key, KEEP it and list it in your report.
 - If a part already has `hazir` (from the translation memory) and it fits, you may omit it.
+
+## Decisions from the pilot
+- Reports are delivered in English to English-site customers. You may say "delivered as a PDF in English".
+- Price ranges ("from {{PRICE:lunar_return}} to {{PRICE:astrokartografi}}") are fine; dollar prices keep the same order as lira prices.
+- Celebrity lists ("Ünlü Koçlar" etc.): replace the Turkish celebrities with internationally famous people of the
+  same sign whose full birth date is certain (widely documented, not disputed). Keep the same number of people
+  and the same format (name + date). If you are not completely sure of a date, use fewer names. Never guess.
+- Sign pages' "X burcu İngilizcesi" sections become "What Does <Sign> Mean? Name and Origin" (Latin/Greek meaning,
+  pronunciation, and one line noting the Turkish name). Fact-box label "İngilizcesi" → "Latin name".
+- Turkey-only facts stay facts; frame them as "in Turkey". Don't invent equivalents for other countries.
+- Keep HTML spacing as it is; don't worry about a space before punctuation that comes from inline tags.

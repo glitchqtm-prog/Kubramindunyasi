@@ -41,6 +41,7 @@ def baglantilar(s, dil, slugs, jsler):
     # ana sayfa: href="/" ve "/#..."
     s = re.sub(r'(href=["\'])/(#[^"\']*)?(["\'])', lambda m: "%s/%s/%s%s" % (m.group(1), dil, m.group(2) or "", m.group(3)), s)
     s = re.sub(r'(href=["\'])https://astroyuvam\.com/?(["\'])', r'\1%s/%s/\2' % (SITE, dil), s)
+    s = re.sub(r'(["\'])/#([\w-]*)\1', lambda m: "%s/%s/#%s%s" % (m.group(1), dil, m.group(2), m.group(1)), s)
     # göreli dosya yolları kök yola (sayfa artık /<dil>/ altında)
     UZ = r"(?:js|css|png|webp|jpe?g|gif|svg|json|woff2?|mp4|webm|pdf|ico|webmanifest|xml|txt|avif|mp3)"
     s = re.sub(r"(?<=[\"'(=,\s])(?!https?:|//|/|#|data:|mailto:|tel:|javascript:)((?:[\w-]+/)*[\w.-]+\.%s)(?=[?#\"')\s,])" % UZ,
@@ -82,6 +83,22 @@ def yerlestir(src, seg, ceviri, kaynak_adi):
     out.append(src[imlec:])
     return "".join(out), eksik
 
+def jsonld_temizle(js):
+    """Türkiye'ye özel alanlar: TL fiyatlı teklifler (dolar fiyatları belli olunca eklenecek), Shopier, areaServed TR."""
+    try: v = json.loads(js)
+    except Exception: return js
+    def g(x):
+        if isinstance(x, dict):
+            for k in list(x):
+                if k in ("offers", "aggregateOffer") and "TRY" in json.dumps(x[k]): del x[k]; continue
+                if k == "areaServed" and x[k] in ("TR", "Türkiye", "Turkey", {"@type": "Country", "name": "Türkiye"}): del x[k]; continue
+                if k == "sameAs" and isinstance(x[k], list): x[k] = [u for u in x[k] if "shopier" not in str(u)]
+                g(x[k])
+        elif isinstance(x, list):
+            for y in x: g(y)
+    g(v)
+    return "\n" + json.dumps(v, ensure_ascii=False, indent=1) + "\n"
+
 def sabitler(s, yol, dil, slugs):
     tr_url = "%s/%s" % (SITE, "" if yol == "index.html" else yol)
     hedef = slugs[yol]
@@ -89,6 +106,7 @@ def sabitler(s, yol, dil, slugs):
     s = re.sub(r'<html lang="tr"', '<html lang="%s"' % dil, s, count=1)
     s = re.sub(r'(<meta property="og:locale" content=")tr_TR(")', r"\g<1>%s\2" % DIL_AYAR[dil]["locale"], s)
     s = re.sub(r'"inLanguage"\s*:\s*"tr(-TR)?"', '"inLanguage": "%s"' % dil, s)
+    s = re.sub(r'(<script[^>]*ld\+json[^>]*>)(.*?)(</script>)', lambda m: m.group(1) + jsonld_temizle(m.group(2)) + m.group(3), s, flags=re.S)
     # hreflang (varsa eskisini kaldır)
     s = re.sub(r'\s*<link rel="alternate" hreflang="[^"]*" href="[^"]*">', "", s)
     alt = '\n<link rel="alternate" hreflang="tr" href="%s">\n<link rel="alternate" hreflang="%s" href="%s">\n<link rel="alternate" hreflang="x-default" href="%s">' % (tr_url, dil, en_url, en_url)
@@ -112,8 +130,8 @@ def main(yol, dil="en"):
         hedef = os.path.join(KOK, dil, "js", os.path.basename(yol))
         yeni = baglantilar(yeni, dil, slugs, cevrilmis_jsler(dil))
     else:
-        yeni, _, _ = sabitler(yeni, yol, dil, slugs)
         yeni = baglantilar(yeni, dil, slugs, cevrilmis_jsler(dil))
+        yeni, _, _ = sabitler(yeni, yol, dil, slugs)
         hedef = os.path.join(KOK, dil, slugs[yol])
     os.makedirs(os.path.dirname(hedef), exist_ok=True)
     open(hedef, "w", encoding="utf-8").write(yeni)

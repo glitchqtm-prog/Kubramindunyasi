@@ -90,9 +90,19 @@ def blok_var(d):
     return False
 
 def gez(src, d, out):
-    if d.ad in ("script", "style", "svg", "template", "head", "noscript", "code", "pre"):
+    if d.ad in ("script", "style", "template", "head", "code", "pre"):
         return
     if d.ad == "textarea":
+        return
+    if d.ad == "svg":
+        def svg_gez(x):
+            for c in x.cocuk:
+                if c.ad in ("text", "title", "desc"):
+                    ic = src[c.ic_bas:c.ic_son]
+                    if ic.strip() and metinli(ic): out.append(("html", c.ic_bas, c.ic_son, ic))
+                else:
+                    svg_gez(c)
+        svg_gez(d)
         return
     if d.ad != "#kok" and d.ad not in ("html", "body") and not blok_var(d):
         ic = src[d.ic_bas:d.ic_son]
@@ -130,9 +140,10 @@ def js_dizeleri(kod, taban):
         ic = ham[1:-1]
         if len(ic) < 2 or not HARF.search(ic): continue
         turkce = bool(re.search(r"[çğıöşüÇĞİÖŞÜ]", ic)) or bool(TR_KELIME.search(ic))
-        cumle = (" " in ic.strip() and re.search(r"[A-Za-z]{2}", ic)) or turkce
+        cumle = (" " in ic.strip() and re.search(r"[A-Za-z]{2}", ic)) or turkce or bool(re.fullmatch(r"[A-ZÇĞİÖŞÜ][a-zçğıöşü]{2,}[.!?:]?", ic))
         if not cumle: continue
-        if re.fullmatch(r"[\w\-./:#?=&%]+", ic) and not turkce: continue   # adres / anahtar
+        kelime = bool(re.fullmatch(r"[A-ZÇĞİÖŞÜ][a-zçğıöşü]{2,}[.!?:]?", ic))
+        if re.fullmatch(r"[\w\-./:#?=&%]+", ic) and not turkce and not kelime: continue   # adres / anahtar
         if re.match(r"^(https?:|/|#|data:|mailto:)", ic) and " " not in ic: continue
         if re.fullmatch(r"[\s\w\-:;.,#()%!]+", ic) and re.search(r"\b(px|rem|em|rgba?|solid|flex|none|auto|absolute|relative)\b", ic) and not turkce: continue  # css
         satir_bas = kod.rfind("\n", 0, m.start()) + 1

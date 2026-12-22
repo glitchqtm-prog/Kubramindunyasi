@@ -1,0 +1,941 @@
+{
+ "kaynak": "transit-analizi.html",
+ "parcalar": [
+  {
+   "id": 0,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "p[0]+\"__x\":(p[0]||\"index\")),u=[h+\"tema-acik.css\"].concat(/index$/.test(k)?[]:[h+\"tema/\"+k+\".css\"]);function y(){if(!document.getElementById(\"ay-tema-css\"))u.forEach(function(f,i){var l=document.createElement(\"link\");if(!i)l.id=\"ay-te"
+  },
+  {
+   "id": 1,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "+k+\".css\"]);function y(){if(!document.getElementById(\"ay-tema-css\"))u.forEach(function(f,i){var l=document.createElement(\"link\");if(!i)l.id=\"ay-tema-css\";l.rel=\"stylesheet\";l.href=f;document.head.appendChild(l)})}try{if(localStorage."
+  },
+  {
+   "id": 2,
+   "tur": "js",
+   "tr": "\"ay-tema\"",
+   "baglam": "ument.createElement(\"link\");if(!i)l.id=\"ay-tema-css\";l.rel=\"stylesheet\";l.href=f;document.head.appendChild(l)})}try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i"
+  },
+  {
+   "id": 3,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+  },
+  {
+   "id": 4,
+   "tur": "js",
+   "tr": "\"ay-tema\"",
+   "baglam": "etAttribute(\"data-tema\")!==\"acik\";if(a){y();d.setAttribute(\"data-tema\",\"acik\")}else d.removeAttribute(\"data-tema\");try{localStorage.setItem(\"ay-tema\",a?\"acik\":\"koyu\")}catch(x){}})})();"
+  },
+  {
+   "id": 5,
+   "tur": "title",
+   "tr": "Transit Raporu – Önümüzdeki 12 Ayın Gökyüzü Öngörüsü (11+ Sayfa) | Astro Yuvam"
+  },
+  {
+   "id": 6,
+   "tur": "attr",
+   "tr": "Bugünün gökyüzünü doğum haritanın üzerine koyup önündeki yaklaşık 12 ayı tarih tarih okuyan transit öngörü raporu. Fırsat pencereleri, sınav dönemleri ve dönüşüm eşikleri. Gün içinde e-postanda PDF.",
+   "ad": "meta:description"
+  },
+  {
+   "id": 7,
+   "tur": "attr",
+   "tr": "Transit Raporu – Önümüzdeki 12 Ayın Gökyüzü Öngörüsü | Astro Yuvam",
+   "ad": "meta:og:title"
+  },
+  {
+   "id": 8,
+   "tur": "attr",
+   "tr": "Bugünden itibaren ~12 ayı tarih tarih okuyan transit öngörü raporu. 7 bölüm, tarihli dönem takvimi, natal + transit çark.",
+   "ad": "meta:og:description"
+  },
+  {
+   "id": 9,
+   "tur": "jsonld",
+   "tr": [
+    "Transit (Zamanın Enerjisi) Raporu",
+    "Bugünün gökyüzünü doğum haritanın üzerine yerleştirip önündeki yaklaşık 12 ayı tarih tarih okuyan 11+ sayfalık transit öngörü raporu. 7 bölüm ve tarihli dönem takvimi: dönemin havası, ilişkiler, iş, dönüşüm ve fırsat transitleri. Swiss Ephemeris + Placidus.",
+    "Astro Yuvam"
+   ]
+  },
+  {
+   "id": 10,
+   "tur": "attr",
+   "tr": "Astro Yuvam",
+   "ad": "meta:apple-mobile-web-app-title",
+   "hazir": "Astro Yuvam"
+  },
+  {
+   "id": 11,
+   "tur": "html",
+   "tr": "✦ ASTRO YUVAM",
+   "hazir": "✦ ASTRO YUVAM"
+  },
+  {
+   "id": 12,
+   "tur": "html",
+   "tr": "Keşfet <span class=\"am-caret\">▾</span>",
+   "hazir": "Explore <span class=\"am-caret\">▾</span>"
+  },
+  {
+   "id": 13,
+   "tur": "html",
+   "tr": "Burç Yorumları <span class=\"am-caret\">▾</span>",
+   "hazir": "Horoscopes <span class=\"am-caret\">▾</span>"
+  },
+  {
+   "id": 14,
+   "tur": "html",
+   "tr": "Yıldız Günlüğü",
+   "hazir": "Star Journal"
+  },
+  {
+   "id": 15,
+   "tur": "html",
+   "tr": "Giriş",
+   "hazir": "Log in"
+  },
+  {
+   "id": 16,
+   "tur": "html",
+   "tr": "Raporlar",
+   "hazir": "Reports"
+  },
+  {
+   "id": 17,
+   "tur": "attr",
+   "tr": "Aydınlık veya karanlık tema",
+   "ad": "aria-label",
+   "hazir": "Switch between light and dark theme"
+  },
+  {
+   "id": 18,
+   "tur": "attr",
+   "tr": "Aydınlık / karanlık tema",
+   "ad": "title",
+   "hazir": "Light / dark theme"
+  },
+  {
+   "id": 19,
+   "tur": "js",
+   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
+   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
+  },
+  {
+   "id": 20,
+   "tur": "js",
+   "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
+   "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
+  },
+  {
+   "id": 21,
+   "tur": "html",
+   "tr": "Transit · Zamanın Enerjisi Raporu"
+  },
+  {
+   "id": 22,
+   "tur": "html",
+   "tr": "Önümüzdeki bir yıl <em>sana ne getiriyor?</em>"
+  },
+  {
+   "id": 23,
+   "tur": "html",
+   "tr": "Gezegenler sürekli hareket eder; bugünkü konumları doğum haritanın üzerinden geçerken (transit) belirli dönemleri aktive eder. Bu rapor, <b style=\"color:var(--dh-ink)\">bugünden itibaren yaklaşık 12 ayı tarih tarih</b> okur: fırsat pencerelerini, sınav dönemlerini ve dönüşüm eşiklerini. Yıldızlar yönü gösterir — direksiyonu tutan her zaman sensin."
+  },
+  {
+   "id": 24,
+   "tur": "html",
+   "tr": "\n    <span><b>11+</b> sayfa</span>\n    <span><b>7</b> ana bölüm</span>\n    <span><b>12</b> ay tarih tarih</span>\n    <span>Natal + transit <b>çark</b></span>\n    <span>E-postana <b>PDF</b></span>\n    <span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  "
+  },
+  {
+   "id": 25,
+   "tur": "html",
+   "tr": "<b>₺250</b> · tek seferlik ödeme"
+  },
+  {
+   "id": 26,
+   "tur": "html",
+   "tr": "✦ Transit Raporumu Hazırlat"
+  },
+  {
+   "id": 27,
+   "tur": "html",
+   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin"
+  },
+  {
+   "id": 28,
+   "tur": "html",
+   "tr": "12 ay öngörü"
+  },
+  {
+   "id": 29,
+   "tur": "html",
+   "tr": "Bugünden itibaren önündeki dönem"
+  },
+  {
+   "id": 30,
+   "tur": "html",
+   "tr": "Tarih tarih takvim"
+  },
+  {
+   "id": 31,
+   "tur": "html",
+   "tr": "Dönem dönem, tarihli yorum"
+  },
+  {
+   "id": 32,
+   "tur": "html",
+   "tr": "E-postana PDF"
+  },
+  {
+   "id": 33,
+   "tur": "html",
+   "tr": "Hazır olduğunda e-postana gönderilir"
+  },
+  {
+   "id": 34,
+   "tur": "html",
+   "tr": "Güvenli ödeme"
+  },
+  {
+   "id": 35,
+   "tur": "html",
+   "tr": "SSL şifreli · kart bilgisi saklanmaz"
+  },
+  {
+   "id": 36,
+   "tur": "html",
+   "tr": "Transit nedir?"
+  },
+  {
+   "id": 37,
+   "tur": "html",
+   "tr": "Doğum haritan, doğduğun andaki gökyüzünü dondurur ve ömür boyu değişmez. Ama gökyüzü durmaz: gezegenler hareketine devam eder. Bugünkü gezegenlerin, senin doğum haritandaki noktaların üzerinden geçmesine \"transit\" denir — ve her geçiş, hayatının bir alanını belirli bir dönemde aktive eder."
+  },
+  {
+   "id": 38,
+   "tur": "html",
+   "tr": "Bu rapor, <b style=\"color:var(--dh-ink)\">bugünün gökyüzünü doğum haritanın üzerine yerleştirir</b> (içte doğum haritan, dışta bugünün gezegenleri = bi-wheel çark) ve önündeki yaklaşık bir yılın en önemli geçişlerini okur. Hangi kapı ne zaman aralanıyor, hangi dönem seni sınıyor, hangi eşikte dönüşüyorsun?"
+  },
+  {
+   "id": 39,
+   "tur": "html",
+   "tr": "En güçlü yanı: soyut kalmaz. Son bölümde önündeki 12 ayı <b style=\"color:var(--dh-ink)\">dönem dönem, tarih vererek</b> anlatır — her dönemin temasıyla, fırsatıyla ve dikkat noktasıyla."
+  },
+  {
+   "id": 40,
+   "tur": "html",
+   "tr": "Tam olarak ne alıyorsun?"
+  },
+  {
+   "id": 41,
+   "tur": "html",
+   "tr": "Belirsizlik yok. Raporundaki her bölümü satın almadan önce burada görüyorsun. Önündeki dönemin her katmanı — duygusal alandan işe, dönüşümden fırsatlara — kendi başlığı altında, tarihleriyle ele alınıyor."
+  },
+  {
+   "id": 42,
+   "tur": "html",
+   "tr": "sayfa"
+  },
+  {
+   "id": 43,
+   "tur": "html",
+   "tr": "ana bölüm"
+  },
+  {
+   "id": 44,
+   "tur": "html",
+   "tr": "12 ay"
+  },
+  {
+   "id": 45,
+   "tur": "html",
+   "tr": "tarih tarih"
+  },
+  {
+   "id": 46,
+   "tur": "html",
+   "tr": "Gün içinde"
+  },
+  {
+   "id": 47,
+   "tur": "html",
+   "tr": "PDF e-postanda"
+  },
+  {
+   "id": 48,
+   "tur": "html",
+   "tr": "I"
+  },
+  {
+   "id": 49,
+   "tur": "html",
+   "tr": "Dönemin Genel Havası"
+  },
+  {
+   "id": 50,
+   "tur": "html",
+   "tr": "Önündeki dönemin çatısı: en güçlü birkaç transit ve hepsini birbirine bağlayan tema."
+  },
+  {
+   "id": 51,
+   "tur": "html",
+   "tr": "Dönemin en öne çıkan transitleri"
+  },
+  {
+   "id": 52,
+   "tur": "html",
+   "tr": "Bunların kurduğu ortak tema örgüsü"
+  },
+  {
+   "id": 53,
+   "tur": "html",
+   "tr": "Dönemin tek cümlelik sloganı"
+  },
+  {
+   "id": 54,
+   "tur": "html",
+   "tr": "II"
+  },
+  {
+   "id": 55,
+   "tur": "html",
+   "tr": "Duygusal Alan ve İlişkiler"
+  },
+  {
+   "id": 56,
+   "tur": "html",
+   "tr": "Bu dönem ilişkilerinde ve kalp konularında hangi kapıların açıldığı, hangi sınırların netleştiği."
+  },
+  {
+   "id": 57,
+   "tur": "html",
+   "tr": "İlişki alanını etkileyen transitler tek tek"
+  },
+  {
+   "id": 58,
+   "tur": "html",
+   "tr": "\"Şu olaylar yaşanabilir…\" — somut senaryolar"
+  },
+  {
+   "id": 59,
+   "tur": "html",
+   "tr": "Fırsatlar, tuzaklar ve çözüm önerileri"
+  },
+  {
+   "id": 60,
+   "tur": "html",
+   "tr": "III"
+  },
+  {
+   "id": 61,
+   "tur": "html",
+   "tr": "İş, Sorumluluk ve Günlük Hayat"
+  },
+  {
+   "id": 62,
+   "tur": "html",
+   "tr": "Kariyer hamleleri, sorumluluklar ve günlük rutininde hangi enerjinin çalıştığı."
+  },
+  {
+   "id": 63,
+   "tur": "html",
+   "tr": "İş ve sorumluluk transitleri"
+  },
+  {
+   "id": 64,
+   "tur": "html",
+   "tr": "Kariyer fırsatı pencereleri"
+  },
+  {
+   "id": 65,
+   "tur": "html",
+   "tr": "Dikkat edilmesi gereken eğilimler"
+  },
+  {
+   "id": 66,
+   "tur": "html",
+   "tr": "IV"
+  },
+  {
+   "id": 67,
+   "tur": "html",
+   "tr": "Dönüşüm Transitları"
+  },
+  {
+   "id": 68,
+   "tur": "html",
+   "tr": "Derinlerdeki yeniden yapılanma — kimlik, güç ve köklü değişim getiren yavaş ama derin geçişler."
+  },
+  {
+   "id": 69,
+   "tur": "html",
+   "tr": "Plüton, Satürn ve düğüm geçişleri"
+  },
+  {
+   "id": 70,
+   "tur": "html",
+   "tr": "Karmik olgunlaşma noktaları"
+  },
+  {
+   "id": 71,
+   "tur": "html",
+   "tr": "Eski kalıpların bırakılma çağrısı"
+  },
+  {
+   "id": 72,
+   "tur": "html",
+   "tr": "V"
+  },
+  {
+   "id": 73,
+   "tur": "html",
+   "tr": "Fırsat Transitları"
+  },
+  {
+   "id": 74,
+   "tur": "html",
+   "tr": "Aralanan kapılar — büyüme, iyileşme ve şansın öne çıktığı destekleyici geçişler."
+  },
+  {
+   "id": 75,
+   "tur": "html",
+   "tr": "Jüpiter ve uyumlu açıların açtığı kapılar"
+  },
+  {
+   "id": 76,
+   "tur": "html",
+   "tr": "İyileşme ve genişleme pencereleri"
+  },
+  {
+   "id": 77,
+   "tur": "html",
+   "tr": "Değerlendirilmesi gereken anlar"
+  },
+  {
+   "id": 78,
+   "tur": "html",
+   "tr": "VI"
+  },
+  {
+   "id": 79,
+   "tur": "html",
+   "tr": "Önümüzdeki 12 Ay — Tarihli Dönem Takvimi"
+  },
+  {
+   "id": 80,
+   "tur": "html",
+   "tr": "Raporun kalbi. Önündeki bir yılı <b style=\"color:var(--dh-ink)\">dönem dönem, tarih vererek</b> geziyoruz — her dönemin kendi teması, \"şu olaylar yaşanabilir\", olası sorunu, öğrettiği ders ve somut çözümüyle. Soyut değil; takvimine işleyebileceğin bir yol haritası."
+  },
+  {
+   "id": 81,
+   "tur": "html",
+   "tr": "Her dönem net tarih aralığıyla"
+  },
+  {
+   "id": 82,
+   "tur": "html",
+   "tr": "Döneme özel bir başlık ve tema"
+  },
+  {
+   "id": 83,
+   "tur": "html",
+   "tr": "\"Şu olaylar yaşanabilir…\" senaryoları"
+  },
+  {
+   "id": 84,
+   "tur": "html",
+   "tr": "Dönemin olası zorluğu ve dersi"
+  },
+  {
+   "id": 85,
+   "tur": "html",
+   "tr": "Her döneme somut çözüm önerisi"
+  },
+  {
+   "id": 86,
+   "tur": "html",
+   "tr": "Fırsat ve sınav pencereleri ayrı ayrı"
+  },
+  {
+   "id": 87,
+   "tur": "html",
+   "tr": "VII"
+  },
+  {
+   "id": 88,
+   "tur": "html",
+   "tr": "Kapanış, Bütüncül Bakış ve Teknik Ek"
+  },
+  {
+   "id": 89,
+   "tur": "html",
+   "tr": "Tüm dönemi bir araya getiren kapanış — ve meraklısı için tekniğin açıldığı ek."
+  },
+  {
+   "id": 90,
+   "tur": "html",
+   "tr": "Bir yıla bütüncül bakış"
+  },
+  {
+   "id": 91,
+   "tur": "html",
+   "tr": "Seni en çok destekleyecek alışkanlıklar"
+  },
+  {
+   "id": 92,
+   "tur": "html",
+   "tr": "Sana özel rehber cümle"
+  },
+  {
+   "id": 93,
+   "tur": "html",
+   "tr": "Kişisel potansiyel metrikleri (görsel)"
+  },
+  {
+   "id": 94,
+   "tur": "html",
+   "tr": "Sana özel natal + transit çarkın"
+  },
+  {
+   "id": 95,
+   "tur": "html",
+   "tr": "Teknik ek: konumlar ve ev çizgileri"
+  },
+  {
+   "id": 96,
+   "tur": "html",
+   "tr": "Her raporda, içte doğum haritan dışta bugünün gökyüzü olacak şekilde çizilmiş <b style=\"color:var(--dh-ink)\">natal + transit çarkın</b> da yer alır."
+  },
+  {
+   "id": 97,
+   "tur": "html",
+   "tr": "Satın almadan önce gör"
+  },
+  {
+   "id": 98,
+   "tur": "html",
+   "tr": "Ne aldığını merak etmene gerek yok. İşte tarihli dönem takviminden gerçek bir bölüm — her dönem, tarihi, teması ve sana ne söylediğiyle birlikte anlatılıyor."
+  },
+  {
+   "id": 99,
+   "tur": "html",
+   "tr": "Rapordan bir bölüm"
+  },
+  {
+   "id": 100,
+   "tur": "html",
+   "tr": "Dönem 1: Eylül 2026 — Ekim 2026 Ortası · \"Zemin Hazırlanıyor\""
+  },
+  {
+   "id": 101,
+   "tur": "html",
+   "tr": "Bu dönem, birden fazla güçlü transitin aynı anda aktif olduğu bir başlangıç noktasıdır. Sosyal çevrende ya da bir etkinlikte biriyle beklenmedik ama anlamlı bir bağ kurabilirsin. Zihninde uzun süredir dolaşan bir fikir, artık somutlaşmak için baskı yapmaya başlıyor olabilir — bir iş fikri, bir eğitim planı ya da yaratıcı bir proje. İş yerinde ya da bir ağ içinde seni gören ve değer veren biriyle tanışma olasılığı yüksek…"
+  },
+  {
+   "id": 102,
+   "tur": "html",
+   "tr": "\n      <span class=\"pill\">🔮 Şu olaylar yaşanabilir…</span>\n      <span class=\"pill\">⚠️ Sorun ne olabilir…</span>\n      <span class=\"pill\">🌱 Bu sana ne öğretmek istiyor…</span>\n      <span class=\"pill\">✅ Çözüm ne olabilir…</span>\n    "
+  },
+  {
+   "id": 103,
+   "tur": "html",
+   "tr": "📄 3 sayfalık örnek raporu incele"
+  },
+  {
+   "id": 104,
+   "tur": "html",
+   "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle"
+  },
+  {
+   "id": 105,
+   "tur": "html",
+   "tr": "Peki bu rapor neye dayanıyor?"
+  },
+  {
+   "id": 106,
+   "tur": "html",
+   "tr": "Yorumun güvenilir olması için önce hesabın doğru olması gerekir. Raporun, tahminle değil; bugünün gerçek gökyüzü ile doğum haritanın karşılaştırmasıyla hazırlanır."
+  },
+  {
+   "id": 107,
+   "tur": "html",
+   "tr": "Gerçek astronomik veri"
+  },
+  {
+   "id": 108,
+   "tur": "html",
+   "tr": "Hem doğum hem bugünün gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile yüksek hassasiyetle hesaplanır."
+  },
+  {
+   "id": 109,
+   "tur": "html",
+   "tr": "Bugünün gökyüzü, senin haritan"
+  },
+  {
+   "id": 110,
+   "tur": "html",
+   "tr": "Rapor, <b style=\"color:var(--dh-ink)\">bugünün gerçek gezegen konumlarını doğum haritanın üzerine</b> yerleştirir ve geçişleri (transitleri) tarih tarih hesaplar."
+  },
+  {
+   "id": 111,
+   "tur": "html",
+   "tr": "En yaygın kullanılan yöntem"
+  },
+  {
+   "id": 112,
+   "tur": "html",
+   "tr": "Harita, dünya genelinde astrologların en çok tercih ettiği <b style=\"color:var(--dh-ink)\">Placidus ev sistemi</b> ve tropikal zodyak ile kurulur."
+  },
+  {
+   "id": 113,
+   "tur": "html",
+   "tr": "Açı orbları hassas hesaplanır"
+  },
+  {
+   "id": 114,
+   "tur": "html",
+   "tr": "Her transitin doğum noktana ne kadar yaklaştığı (orb) tek tek hesaplanır — en dar orblu, en etkili geçişler öne çıkarılır."
+  },
+  {
+   "id": 115,
+   "tur": "html",
+   "tr": "Geleceğe dair konuşur — ama kesin kader dayatmaz"
+  },
+  {
+   "id": 116,
+   "tur": "html",
+   "tr": "Bu rapor baştan sona bir öngörü raporudur; ama öngörülerini her zaman dürüst bir dille verir."
+  },
+  {
+   "id": 117,
+   "tur": "html",
+   "tr": "Her dönemde <b style=\"color:var(--dh-ink)\">\"şu olaylar yaşanabilir…\"</b> başlığıyla, günlük hayatına dokunan somut senaryolar bulursun. Ama bunları bir kehanet gibi değil, bir <b style=\"color:var(--dh-ink)\">eğilim</b> gibi okuruz."
+  },
+  {
+   "id": 118,
+   "tur": "html",
+   "tr": "\"Bu dönemde iç dünyanla dışarıya yansıttığın arasındaki tutarsızlık yüzeye çıkabilir; sürtüşmeler anlamsız tartışmalar olarak dışa vurabilir. Düzenli hareket ve dürüst ifade bu dönemde sağaltıcı olabilir…\""
+  },
+  {
+   "id": 119,
+   "tur": "html",
+   "tr": "Öngörülerimizi her zaman gerekçesiyle ve <b style=\"color:var(--dh-ink)\">\"olabilir / yaşanabilir / denk gelebilir\"</b> diliyle veririz — çünkü gökyüzü bir eğilim gösterir, kesin bir kader dayatmaz. Kararlar her zaman senindir."
+  },
+  {
+   "id": 120,
+   "tur": "html",
+   "tr": "Sadece metin değil — görsel bir bütün"
+  },
+  {
+   "id": 121,
+   "tur": "html",
+   "tr": "Raporda, bu dönemin vurgularını tek bakışta gösteren kişisel potansiyel göstergelerin yer alır. (Aşağıdaki değerler örnektir; seninkiler haritana göre hesaplanır.)"
+  },
+  {
+   "id": 122,
+   "tur": "html",
+   "tr": "Dönüşüm Kapasitesi<small>Bu dönemin derin değişim gücü</small>"
+  },
+  {
+   "id": 123,
+   "tur": "html",
+   "tr": "Duygusal Yoğunluk<small>Dönemin hissiyat tonu</small>"
+  },
+  {
+   "id": 124,
+   "tur": "html",
+   "tr": "Fırsat Açıklığı<small>Aralanan kapılar</small>"
+  },
+  {
+   "id": 125,
+   "tur": "html",
+   "tr": "Sınav / Olgunlaşma Basıncı<small>Zorlayan ama büyüten geçişler</small>"
+  },
+  {
+   "id": 126,
+   "tur": "html",
+   "tr": "Bu oranlar bir ölçüm değil; bu dönemin vurgularını görselleştiren sembolik göstergelerdir."
+  },
+  {
+   "id": 127,
+   "tur": "html",
+   "tr": "Kimler için?"
+  },
+  {
+   "id": 128,
+   "tur": "html",
+   "tr": "Yılını planlamak isteyen"
+  },
+  {
+   "id": 129,
+   "tur": "html",
+   "tr": "Önündeki 12 ayın fırsat ve sınav dönemlerini tarih tarih görmek isteyenler için."
+  },
+  {
+   "id": 130,
+   "tur": "html",
+   "tr": "Bir dönemece hazırlanan"
+  },
+  {
+   "id": 131,
+   "tur": "html",
+   "tr": "Kariyer, ilişki ya da hayatında bir eşikte olan; ne zaman ne olacağını merak edenlere."
+  },
+  {
+   "id": 132,
+   "tur": "html",
+   "tr": "Zamanlamayı önemseyen"
+  },
+  {
+   "id": 133,
+   "tur": "html",
+   "tr": "Doğru adımı doğru zamanda atmak; enerjinin ne zaman lehine olduğunu bilmek isteyenlere."
+  },
+  {
+   "id": 134,
+   "tur": "html",
+   "tr": "Nasıl çalışır?"
+  },
+  {
+   "id": 135,
+   "tur": "html",
+   "tr": "Üç adımda raporun e-postanda."
+  },
+  {
+   "id": 136,
+   "tur": "html",
+   "tr": "Bilgilerini gir"
+  },
+  {
+   "id": 137,
+   "tur": "html",
+   "tr": "Doğum tarihi, saati ve yerin — 30 saniye sürer. Saatini bilmiyorsan da alabilirsin."
+  },
+  {
+   "id": 138,
+   "tur": "html",
+   "tr": "Güvenle öde"
+  },
+  {
+   "id": 139,
+   "tur": "html",
+   "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz."
+  },
+  {
+   "id": 140,
+   "tur": "html",
+   "tr": "Hazır olunca e-postanda"
+  },
+  {
+   "id": 141,
+   "tur": "html",
+   "tr": "Raporun sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin."
+  },
+  {
+   "id": 142,
+   "tur": "html",
+   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=transit\">✦ Transit Raporumu Hazırlat — ₺250</a>\n  "
+  },
+  {
+   "id": 143,
+   "tur": "html",
+   "tr": "Sıkça sorulan sorular",
+   "hazir": "Frequently asked questions"
+  },
+  {
+   "id": 144,
+   "tur": "html",
+   "tr": "Aklına takılanların cevabı burada."
+  },
+  {
+   "id": 145,
+   "tur": "html",
+   "tr": "Satın almadan önce örnek rapor görebilir miyim?"
+  },
+  {
+   "id": 146,
+   "tur": "html",
+   "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır."
+  },
+  {
+   "id": 147,
+   "tur": "html",
+   "tr": "Transit raporu hangi dönemi kapsıyor?"
+  },
+  {
+   "id": 148,
+   "tur": "html",
+   "tr": "Raporun hazırlandığı günden itibaren yaklaşık 12 ayı kapsar. Bu dönem, tarihli bir dönem takvimiyle (dönem dönem, tarih verilerek) ele alınır — böylece ne zaman ne olabileceğini takvimine işleyebilirsin."
+  },
+  {
+   "id": 149,
+   "tur": "html",
+   "tr": "Doğum haritası ve Solar Return'den farkı ne?"
+  },
+  {
+   "id": 150,
+   "tur": "html",
+   "tr": "Doğum haritası \"kim olduğunu\" (sabit) anlatır; Solar Return bir yılın genel temasını çıkarır. Transit ise bugünün gökyüzünü doğum haritanın üzerine koyup önündeki dönemi tarih tarih, geçiş geçiş okur — \"ne zaman ne olabilir\" sorusuna en doğrudan yanıt veren rapordur."
+  },
+  {
+   "id": 151,
+   "tur": "html",
+   "tr": "Doğum saatimi bilmiyorum, yine de alabilir miyim?"
+  },
+  {
+   "id": 152,
+   "tur": "html",
+   "tr": "Alabilirsin. Saatini bilmiyorsan varsayılan olarak 12:00 kullanılır; gezegen geçişleri yine doğru hesaplanır. Yalnızca yükselen ve evlere bağlı transitler saate bağlı olduğu için tam kesinlik taşımayabilir. Saatini biliyorsan girmen raporu belirgin şekilde isabetli kılar."
+  },
+  {
+   "id": 153,
+   "tur": "html",
+   "tr": "Rapor kesin olayları mı söylüyor?"
+  },
+  {
+   "id": 154,
+   "tur": "html",
+   "tr": "Hayır. Her dönemi \"şu olaylar yaşanabilir…\" gibi bir eğilim diliyle, gerekçesiyle veririz. Gökyüzü bir eğilim gösterir; kesin bir kader dayatmaz. Rapor sana zamanlamayı ve olası temaları gösterir, kararlar her zaman sana aittir."
+  },
+  {
+   "id": 155,
+   "tur": "html",
+   "tr": "Raporum ne kadar sürede ve hangi formatta gelir?"
+  },
+  {
+   "id": 156,
+   "tur": "html",
+   "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir (11+ sayfa). Gelen kutunda göremezsen spam / gereksiz klasörünü kontrol etmeyi unutma."
+  },
+  {
+   "id": 157,
+   "tur": "html",
+   "tr": "İade veya iptal mümkün mü?"
+  },
+  {
+   "id": 158,
+   "tur": "html",
+   "tr": "Raporlar sana özel, o güne özgü olarak üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>."
+  },
+  {
+   "id": 159,
+   "tur": "attr",
+   "tr": "Konuyu yakından tanı",
+   "ad": "aria-label"
+  },
+  {
+   "id": 160,
+   "tur": "html",
+   "tr": "Konuyu yakından tanı"
+  },
+  {
+   "id": 161,
+   "tur": "html",
+   "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır."
+  },
+  {
+   "id": 162,
+   "tur": "html",
+   "tr": "<a href=\"/bugun-gokyuzu.html\">Bugün gökyüzü (günlük veri)</a><a href=\"/retrograd-nedir.html\">Retrograd nedir?</a><a href=\"/merkur-retrosu-nedir.html\">Merkür retrosu nedir?</a><a href=\"/jupiter-astrolojide.html\">Jüpiter astrolojide</a>"
+  },
+  {
+   "id": 163,
+   "tur": "attr",
+   "tr": "Bu konuyla ilgili kişiye özel raporlar",
+   "ad": "aria-label",
+   "hazir": "Personal reports on this topic"
+  },
+  {
+   "id": 164,
+   "tur": "html",
+   "tr": "Tamamlayıcı raporlar"
+  },
+  {
+   "id": 165,
+   "tur": "html",
+   "tr": "Bu raporla birlikte iyi gider"
+  },
+  {
+   "id": 166,
+   "tur": "html",
+   "tr": "<b>Progresyon — Ruhsal Olgunlaşma Haritası</b><span>Hayat döngündeki evren, progres Ay&#x27;ın 3 yıllık takvimi ve yaklaşan dönüm noktaları.</span><em>12+ sayfa PDF · ₺300</em>"
+  },
+  {
+   "id": 167,
+   "tur": "html",
+   "tr": "<b>Solar Return (Kişisel Yıl Haritası)</b><span>Doğum gününden doğum gününe kişisel yeni yılının haritası ve temaları.</span><em>14+ sayfa PDF · ₺200</em>"
+  },
+  {
+   "id": 168,
+   "tur": "html",
+   "tr": "Tüm raporlar ve fiyatları →",
+   "hazir": "All reports and prices →"
+  },
+  {
+   "id": 169,
+   "tur": "html",
+   "tr": "Önündeki yolu önceden gör"
+  },
+  {
+   "id": 170,
+   "tur": "html",
+   "tr": "Gökyüzü önümüzdeki bir yılda hangi kapıları aralıyor? Gel, tarih tarih birlikte okuyalım."
+  },
+  {
+   "id": 171,
+   "tur": "html",
+   "tr": "<b>₺250</b> · tek seferlik ödeme"
+  },
+  {
+   "id": 172,
+   "tur": "html",
+   "tr": "✦ Transit Raporumu Hazırlat"
+  },
+  {
+   "id": 173,
+   "tur": "html",
+   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin"
+  },
+  {
+   "id": 174,
+   "tur": "html",
+   "tr": "\n    Bu rapor öz-farkındalık ve rehberlik amaçlıdır; kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  "
+  },
+  {
+   "id": 175,
+   "tur": "html",
+   "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n"
+  },
+  {
+   "id": 176,
+   "tur": "attr",
+   "tr": "Çerez bilgilendirmesi",
+   "ad": "aria-label",
+   "hazir": "Cookie notice"
+  },
+  {
+   "id": 177,
+   "tur": "html",
+   "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
+   "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
+  },
+  {
+   "id": 178,
+   "tur": "html",
+   "tr": "Tamam",
+   "hazir": "Got it"
+  },
+  {
+   "id": 179,
+   "tur": "js",
+   "tr": "\"ay-cerez\"",
+   "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"
+  }
+ ]
+}

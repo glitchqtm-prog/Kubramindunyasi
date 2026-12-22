@@ -1,0 +1,992 @@
+{
+ "kaynak": "cocugunu-tani-analizi.html",
+ "parcalar": [
+  {
+   "id": 0,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "p[0]+\"__x\":(p[0]||\"index\")),u=[h+\"tema-acik.css\"].concat(/index$/.test(k)?[]:[h+\"tema/\"+k+\".css\"]);function y(){if(!document.getElementById(\"ay-tema-css\"))u.forEach(function(f,i){var l=document.createElement(\"link\");if(!i)l.id=\"ay-te"
+  },
+  {
+   "id": 1,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "+k+\".css\"]);function y(){if(!document.getElementById(\"ay-tema-css\"))u.forEach(function(f,i){var l=document.createElement(\"link\");if(!i)l.id=\"ay-tema-css\";l.rel=\"stylesheet\";l.href=f;document.head.appendChild(l)})}try{if(localStorage."
+  },
+  {
+   "id": 2,
+   "tur": "js",
+   "tr": "\"ay-tema\"",
+   "baglam": "ument.createElement(\"link\");if(!i)l.id=\"ay-tema-css\";l.rel=\"stylesheet\";l.href=f;document.head.appendChild(l)})}try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i"
+  },
+  {
+   "id": 3,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+  },
+  {
+   "id": 4,
+   "tur": "js",
+   "tr": "\"ay-tema\"",
+   "baglam": "etAttribute(\"data-tema\")!==\"acik\";if(a){y();d.setAttribute(\"data-tema\",\"acik\")}else d.removeAttribute(\"data-tema\");try{localStorage.setItem(\"ay-tema\",a?\"acik\":\"koyu\")}catch(x){}})})();"
+  },
+  {
+   "id": 5,
+   "tur": "title",
+   "tr": "Çocuğunu Tanı – Doğum Haritasıyla Gelişim ve Eğitim Raporu | Astro Yuvam"
+  },
+  {
+   "id": 6,
+   "tur": "attr",
+   "tr": "Çocuğunun doğum haritasını yaşına göre yorumlayan, 14+ sayfalık gelişim ve eğitim raporu. Öğrenme biçimi, duygusal ihtiyaçlar, sosyal gelişim, yetenekler ve ebeveyne özel uygulama rehberi. Gün içinde e-postanda PDF.",
+   "ad": "meta:description"
+  },
+  {
+   "id": 7,
+   "tur": "attr",
+   "tr": "Çocuğunu Tanı – Gelişim ve Eğitim Raporu | Astro Yuvam",
+   "ad": "meta:og:title"
+  },
+  {
+   "id": 8,
+   "tur": "attr",
+   "tr": "Çocuğunun gerçek doğum haritasından hazırlanan 14+ sayfalık gelişim ve eğitim raporu. Öğrenme biçimi, duygusal ihtiyaçlar, yetenekler ve ebeveyne özel uygulama rehberi.",
+   "ad": "meta:og:description"
+  },
+  {
+   "id": 9,
+   "tur": "jsonld",
+   "tr": [
+    "Çocuğunu Tanı — Gelişim ve Eğitim Raporu",
+    "Çocuğun doğum haritasını yaşına göre yorumlayan, 14+ sayfalık gelişim ve eğitim raporu. Öğrenme biçimi, duygusal ihtiyaçlar, sosyal gelişim, yetenekler ve ebeveyne özel uygulama rehberi. Placidus + Swiss Ephemeris.",
+    "Astro Yuvam"
+   ]
+  },
+  {
+   "id": 10,
+   "tur": "attr",
+   "tr": "Astro Yuvam",
+   "ad": "meta:apple-mobile-web-app-title",
+   "hazir": "Astro Yuvam"
+  },
+  {
+   "id": 11,
+   "tur": "html",
+   "tr": "✦ ASTRO YUVAM",
+   "hazir": "✦ ASTRO YUVAM"
+  },
+  {
+   "id": 12,
+   "tur": "html",
+   "tr": "Keşfet <span class=\"am-caret\">▾</span>",
+   "hazir": "Explore <span class=\"am-caret\">▾</span>"
+  },
+  {
+   "id": 13,
+   "tur": "html",
+   "tr": "Burç Yorumları <span class=\"am-caret\">▾</span>",
+   "hazir": "Horoscopes <span class=\"am-caret\">▾</span>"
+  },
+  {
+   "id": 14,
+   "tur": "html",
+   "tr": "Yıldız Günlüğü",
+   "hazir": "Star Journal"
+  },
+  {
+   "id": 15,
+   "tur": "html",
+   "tr": "Giriş",
+   "hazir": "Log in"
+  },
+  {
+   "id": 16,
+   "tur": "html",
+   "tr": "Raporlar",
+   "hazir": "Reports"
+  },
+  {
+   "id": 17,
+   "tur": "attr",
+   "tr": "Aydınlık veya karanlık tema",
+   "ad": "aria-label",
+   "hazir": "Switch between light and dark theme"
+  },
+  {
+   "id": 18,
+   "tur": "attr",
+   "tr": "Aydınlık / karanlık tema",
+   "ad": "title",
+   "hazir": "Light / dark theme"
+  },
+  {
+   "id": 19,
+   "tur": "js",
+   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
+   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
+  },
+  {
+   "id": 20,
+   "tur": "js",
+   "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
+   "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
+  },
+  {
+   "id": 21,
+   "tur": "html",
+   "tr": "Çocuğunu Tanı &middot; Gelişim ve Eğitim Raporu &middot; PDF"
+  },
+  {
+   "id": 22,
+   "tur": "html",
+   "tr": "Çocuğun <em>sana ne anlatmak istiyor?</em>"
+  },
+  {
+   "id": 23,
+   "tur": "html",
+   "tr": "Çocuğunun doğduğu andaki <b style=\"color:var(--dh-ink)\">gerçek gökyüzünden</b> yola çıkarak; öğrenme biçimini, duygusal ihtiyaçlarını, sosyal dünyasını ve yeteneklerini okuruz. Amaç etiketlemek değil — onu daha derinden anlaman ve doğru şekilde desteklemen için sana bir ayna tutmak."
+  },
+  {
+   "id": 24,
+   "tur": "html",
+   "tr": "\n    <span><b>14+</b> sayfa</span>\n    <span><b>10</b> bölüm</span>\n    <span><b>Ebeveyn</b> uygulama rehberi</span>\n    <span><b>Yaşına göre</b> yorum</span>\n    <span>E-postana <b>PDF</b></span>\n    <span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  "
+  },
+  {
+   "id": 25,
+   "tur": "html",
+   "tr": "<b>&#8378;400</b> &middot; tek seferlik ödeme"
+  },
+  {
+   "id": 26,
+   "tur": "html",
+   "tr": "✦ Raporu Hazırlat"
+  },
+  {
+   "id": 27,
+   "tur": "html",
+   "tr": "Gün içinde e-postanda &middot; PDF olarak ömür boyu senin"
+  },
+  {
+   "id": 28,
+   "tur": "html",
+   "tr": "Yaşına göre yorumlanır"
+  },
+  {
+   "id": 29,
+   "tur": "html",
+   "tr": "Okul öncesinden ergenliğe, gelişim dönemine uygun"
+  },
+  {
+   "id": 30,
+   "tur": "html",
+   "tr": "E-postana PDF"
+  },
+  {
+   "id": 31,
+   "tur": "html",
+   "tr": "Hazır olduğunda e-postana gönderilir"
+  },
+  {
+   "id": 32,
+   "tur": "html",
+   "tr": "Güvenli ödeme"
+  },
+  {
+   "id": 33,
+   "tur": "html",
+   "tr": "SSL şifreli &middot; kart bilgisi saklanmaz"
+  },
+  {
+   "id": 34,
+   "tur": "html",
+   "tr": "Ömür boyu erişim"
+  },
+  {
+   "id": 35,
+   "tur": "html",
+   "tr": "PDF senin — istediğin zaman tekrar oku"
+  },
+  {
+   "id": 36,
+   "tur": "html",
+   "tr": "Tam olarak ne alıyorsun?"
+  },
+  {
+   "id": 37,
+   "tur": "html",
+   "tr": "Belirsizlik yok. Raporun içindeki her bölümü satın almadan önce burada görüyorsun. Çocuğunun zihinsel yapısından duygusal dünyasına, arkadaşlıklarından yeteneklerine kadar her alan kendi başlığı altında ele alınıyor — ve sonunda sana özel, uygulanabilir bir rehber var."
+  },
+  {
+   "id": 38,
+   "tur": "html",
+   "tr": "sayfa"
+  },
+  {
+   "id": 39,
+   "tur": "html",
+   "tr": "ana bölüm"
+  },
+  {
+   "id": 40,
+   "tur": "html",
+   "tr": "alanlı ebeveyn rehberi"
+  },
+  {
+   "id": 41,
+   "tur": "html",
+   "tr": "Yaşa"
+  },
+  {
+   "id": 42,
+   "tur": "html",
+   "tr": "göre yorum"
+  },
+  {
+   "id": 43,
+   "tur": "html",
+   "tr": "I"
+  },
+  {
+   "id": 44,
+   "tur": "html",
+   "tr": "Zihinsel Yapı ve Öğrenme Biçimi"
+  },
+  {
+   "id": 45,
+   "tur": "html",
+   "tr": "Çocuğunun nasıl düşündüğünü ve bilgiyi nasıl işlediğini gösteren temel bölüm. Onun öğrenme ritmini anlamanın anahtarı."
+  },
+  {
+   "id": 46,
+   "tur": "html",
+   "tr": "Nasıl düşünür, bilgiyi nasıl işler"
+  },
+  {
+   "id": 47,
+   "tur": "html",
+   "tr": "Öğrenme ritmi: hızlı mı, derinlemesine mi"
+  },
+  {
+   "id": 48,
+   "tur": "html",
+   "tr": "Güçlü yanları ve olası zorlanma noktaları"
+  },
+  {
+   "id": 49,
+   "tur": "html",
+   "tr": "Ona en iyi neyin öğrettiği (somut senaryolar)"
+  },
+  {
+   "id": 50,
+   "tur": "html",
+   "tr": "II"
+  },
+  {
+   "id": 51,
+   "tur": "html",
+   "tr": "Dersler ve Akademik Eğilimler"
+  },
+  {
+   "id": 52,
+   "tur": "html",
+   "tr": "Hangi alanlara doğal yatkınlık gösterebileceği, hangi ders türlerinde zorlanabileceği ve nasıl anlatılırsa daha iyi öğrendiği."
+  },
+  {
+   "id": 53,
+   "tur": "html",
+   "tr": "Doğal yatkınlık gösterebileceği alanlar"
+  },
+  {
+   "id": 54,
+   "tur": "html",
+   "tr": "Zorlanabileceği ders türleri ve nedenleri"
+  },
+  {
+   "id": 55,
+   "tur": "html",
+   "tr": "\"Neden öğreniyorum?\" ihtiyacı ve motivasyonu"
+  },
+  {
+   "id": 56,
+   "tur": "html",
+   "tr": "Öğretmeniyle paylaşabileceğin pratik notlar"
+  },
+  {
+   "id": 57,
+   "tur": "html",
+   "tr": "III"
+  },
+  {
+   "id": 58,
+   "tur": "html",
+   "tr": "Dikkat, Çalışma Düzeni ve Motivasyon"
+  },
+  {
+   "id": 59,
+   "tur": "html",
+   "tr": "Çocuğunun doğal çalışma stili, dikkatinin nasıl işlediği ve onu gerçekten harekete geçiren şeyler."
+  },
+  {
+   "id": 60,
+   "tur": "html",
+   "tr": "Doğal çalışma stili ve dikkat ritmi"
+  },
+  {
+   "id": 61,
+   "tur": "html",
+   "tr": "Motivasyonunu artıran ve düşüren şeyler"
+  },
+  {
+   "id": 62,
+   "tur": "html",
+   "tr": "Başlangıç direnci ve rutinle ilişkisi"
+  },
+  {
+   "id": 63,
+   "tur": "html",
+   "tr": "Ona uygun çalışma yöntemleri"
+  },
+  {
+   "id": 64,
+   "tur": "html",
+   "tr": "IV"
+  },
+  {
+   "id": 65,
+   "tur": "html",
+   "tr": "Duygusal Güvenlik ve Okul Deneyimi"
+  },
+  {
+   "id": 66,
+   "tur": "html",
+   "tr": "Çocuğunun duygusal ihtiyaçları, ev ortamının okul başarısına etkisi ve stresi nasıl gösterdiği."
+  },
+  {
+   "id": 67,
+   "tur": "html",
+   "tr": "Duygusal ihtiyaçları ve güvenlik dili"
+  },
+  {
+   "id": 68,
+   "tur": "html",
+   "tr": "Ev ortamının okul başarısına etkisi"
+  },
+  {
+   "id": 69,
+   "tur": "html",
+   "tr": "Stresi nasıl gösterir, nasıl fark edilir"
+  },
+  {
+   "id": 70,
+   "tur": "html",
+   "tr": "Duygusal olarak nasıl desteklenir"
+  },
+  {
+   "id": 71,
+   "tur": "html",
+   "tr": "V"
+  },
+  {
+   "id": 72,
+   "tur": "html",
+   "tr": "Sosyal Çevre, Arkadaşlık ve Otorite"
+  },
+  {
+   "id": 73,
+   "tur": "html",
+   "tr": "Arkadaşlık kurma biçimi, grup içinde davranışı ve öğretmen gibi otorite figürleriyle ilişkisi."
+  },
+  {
+   "id": 74,
+   "tur": "html",
+   "tr": "Arkadaşlık kurma biçimi ve sosyal ihtiyaçları"
+  },
+  {
+   "id": 75,
+   "tur": "html",
+   "tr": "Grup içinde nasıl davranır"
+  },
+  {
+   "id": 76,
+   "tur": "html",
+   "tr": "Öğretmen ve otoriteyle ilişkisi"
+  },
+  {
+   "id": 77,
+   "tur": "html",
+   "tr": "Sosyal zorlukları nasıl yaşar ve desteklenir"
+  },
+  {
+   "id": 78,
+   "tur": "html",
+   "tr": "VI"
+  },
+  {
+   "id": 79,
+   "tur": "html",
+   "tr": "Özgüven, Yetenek ve Yaratıcılık"
+  },
+  {
+   "id": 80,
+   "tur": "html",
+   "tr": "Özgüveninin yapısı, hassas noktaları, doğuştan gelen yeteneklerine işaretler ve yaratıcı ifade ihtiyacı."
+  },
+  {
+   "id": 81,
+   "tur": "html",
+   "tr": "Özgüveninin yapısı ve hassas noktaları"
+  },
+  {
+   "id": 82,
+   "tur": "html",
+   "tr": "Doğuştan gelen yeteneklerine işaretler"
+  },
+  {
+   "id": 83,
+   "tur": "html",
+   "tr": "Yaratıcı ifade ve oyun ihtiyacı"
+  },
+  {
+   "id": 84,
+   "tur": "html",
+   "tr": "Özgüvenini besleyen yaklaşımlar"
+  },
+  {
+   "id": 85,
+   "tur": "html",
+   "tr": "VII"
+  },
+  {
+   "id": 86,
+   "tur": "html",
+   "tr": "Disiplin, Sınır İhtiyacı ve Önümüzdeki Dönem"
+  },
+  {
+   "id": 87,
+   "tur": "html",
+   "tr": "Çocuğunun kural ve sınırla ilişkisi; disiplini nasıl öğrendiği — ve önündeki dönemin gelişimsel temaları."
+  },
+  {
+   "id": 88,
+   "tur": "html",
+   "tr": "Kural ve sınır ihtiyacı"
+  },
+  {
+   "id": 89,
+   "tur": "html",
+   "tr": "Disiplini nasıl öğrenir (baskı değil, anlaşma)"
+  },
+  {
+   "id": 90,
+   "tur": "html",
+   "tr": "Sınır koymanın ona işleyen yolu"
+  },
+  {
+   "id": 91,
+   "tur": "html",
+   "tr": "Önümüzdeki döneme dair gelişimsel temalar (tarih aralıklı)"
+  },
+  {
+   "id": 92,
+   "tur": "html",
+   "tr": "Her dönemin fırsatları ve dikkat noktaları"
+  },
+  {
+   "id": 93,
+   "tur": "html",
+   "tr": "Öngörüler \"olabilir / yaşanabilir\" diliyle, kehanet değil"
+  },
+  {
+   "id": 94,
+   "tur": "html",
+   "tr": "VIII"
+  },
+  {
+   "id": 95,
+   "tur": "html",
+   "tr": "Kişisel Potansiyel Metrikleri ve Ebeveyn İçin Uygulama Rehberi"
+  },
+  {
+   "id": 96,
+   "tur": "html",
+   "tr": "Raporun kalbi: tüm bulguları somut ebeveynlik adımlarına dönüştüren, çocuğunuza özel hazırlanmış uygulama rehberi."
+  },
+  {
+   "id": 97,
+   "tur": "html",
+   "tr": "Kişisel potansiyel göstergeleri (görsel metrikler)"
+  },
+  {
+   "id": 98,
+   "tur": "html",
+   "tr": "✅ Şunları yapın &middot; ⚠️ Dikkat edin &middot; ❌ Kaçının"
+  },
+  {
+   "id": 99,
+   "tur": "html",
+   "tr": "📖 Ders çalışırken denenebilecek yöntemler"
+  },
+  {
+   "id": 100,
+   "tur": "html",
+   "tr": "🗣️ İletişimde yapıcı yaklaşım"
+  },
+  {
+   "id": 101,
+   "tur": "html",
+   "tr": "🎯 Motivasyon ve ❤️ özgüven için somut adımlar"
+  },
+  {
+   "id": 102,
+   "tur": "html",
+   "tr": "Teknik ek: gezegen konumları, ev çizgileri ve açı tablosu"
+  },
+  {
+   "id": 103,
+   "tur": "html",
+   "tr": "Her raporun başında, çocuğunuza özel çizilmiş <b style=\"color:var(--dh-ink)\">doğum haritası çarkı</b> da yer alır."
+  },
+  {
+   "id": 104,
+   "tur": "html",
+   "tr": "Satın almadan önce gör"
+  },
+  {
+   "id": 105,
+   "tur": "html",
+   "tr": "Ne aldığını merak etmene gerek yok. İşte raporun dilinden gerçek bir bölüm — çocuğun öğrenme biçimini nasıl ele aldığımızı gösteren bir alıntı."
+  },
+  {
+   "id": 106,
+   "tur": "html",
+   "tr": "Rapordan bir bölüm"
+  },
+  {
+   "id": 107,
+   "tur": "html",
+   "tr": "Çocuğunun Öğrenme Biçimi"
+  },
+  {
+   "id": 108,
+   "tur": "html",
+   "tr": "Çocuğunun öğrenme ritmi içe dönük ve derinlemesine bir biçim alabilir. \"Daha hızlı ol\" baskısı yerine \"nasıl anladın, bana anlat\" sorusu çoğu zaman çok daha besleyici olur. Böyle bir çocuğun bilgeliği çoğu zaman sessizlikte ve zamanda mayalanır — sınıfta bir problemi çözerken herkesten uzun düşünüyor görünebilir, oysa zihninde konuyu çoktan çözmüştür…"
+  },
+  {
+   "id": 109,
+   "tur": "html",
+   "tr": "\n      <span class=\"pill\">🔮 Şu olaylar yaşanabilir…</span>\n      <span class=\"pill\">⚠️ Sorun ne olabilir…</span>\n      <span class=\"pill\">🌱 Bu size ne öğretmek istiyor…</span>\n      <span class=\"pill\">✅ Çözüm ne olabilir…</span>\n    "
+  },
+  {
+   "id": 110,
+   "tur": "html",
+   "tr": "📄 3 sayfalık örnek raporu incele"
+  },
+  {
+   "id": 111,
+   "tur": "html",
+   "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle"
+  },
+  {
+   "id": 112,
+   "tur": "html",
+   "tr": "Peki bu rapor neye dayanıyor?"
+  },
+  {
+   "id": 113,
+   "tur": "html",
+   "tr": "Yorumun güvenilir olması için, önce hesabın doğru olması gerekir. Raporun, tahmini ya da hazır kalıplarla değil; çocuğunun doğduğu andaki gerçek gökyüzüyle hazırlanır."
+  },
+  {
+   "id": 114,
+   "tur": "html",
+   "tr": "Gerçek astronomik veri"
+  },
+  {
+   "id": 115,
+   "tur": "html",
+   "tr": "Gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile, yüksek hassasiyetle hesaplanır. Tahmin yok — doğduğu anki gökyüzü."
+  },
+  {
+   "id": 116,
+   "tur": "html",
+   "tr": "Yaşına göre yorumlanır"
+  },
+  {
+   "id": 117,
+   "tur": "html",
+   "tr": "Çocuğunun doğum tarihinden yaşı hesaplanır; içerik <b style=\"color:var(--dh-ink)\">okul öncesi, ilkokul–ortaokul ve ergenlik</b> dönemlerine göre kendini ayarlar. Yetişkin diliyle değil, onun dönemine uygun bir dille yazılır."
+  },
+  {
+   "id": 118,
+   "tur": "html",
+   "tr": "En yaygın kullanılan yöntem"
+  },
+  {
+   "id": 119,
+   "tur": "html",
+   "tr": "Harita, dünya genelinde astrologların en çok tercih ettiği <b style=\"color:var(--dh-ink)\">Placidus ev sistemi</b> ve tropikal zodyak ile kurulur — en yaygın kabul gören çerçeve."
+  },
+  {
+   "id": 120,
+   "tur": "html",
+   "tr": "Saat dilimi doğru işlenir"
+  },
+  {
+   "id": 121,
+   "tur": "html",
+   "tr": "Doğum yerine ve tarihine göre tarihsel saat dilimi ve yaz saati farkları hesaba katılır. Doğum saati biliniyorsa yükselen ve ev konumları güvenle yorumlanır."
+  },
+  {
+   "id": 122,
+   "tur": "html",
+   "tr": "\n    Yorumları, bu gerçek verilere dayanarak hazırlarız. Her rapor hazır bir kalıp değil, çocuğunun haritasındaki gerçek yerleşimlere göre baştan yazılır.\n  "
+  },
+  {
+   "id": 123,
+   "tur": "html",
+   "tr": "Sadece metin değil — görsel bir bütün"
+  },
+  {
+   "id": 124,
+   "tur": "html",
+   "tr": "Raporun içinde, çocuğunun haritasındaki vurguları tek bakışta gösteren potansiyel göstergeleri yer alır. (Aşağıdaki değerler örnektir; çocuğununkiler haritasına göre hesaplanır.)"
+  },
+  {
+   "id": 125,
+   "tur": "html",
+   "tr": "Öğrenme Merakı<small>11. ev Güneş–Merkür–Jüpiter</small>"
+  },
+  {
+   "id": 126,
+   "tur": "html",
+   "tr": "Duygusal Denge İhtiyacı<small>4. ev Ay–Neptün</small>"
+  },
+  {
+   "id": 127,
+   "tur": "html",
+   "tr": "Yaratıcı İfade<small>5. ev Chiron &amp; Venüs</small>"
+  },
+  {
+   "id": 128,
+   "tur": "html",
+   "tr": "Odak / Çalışma Ritmi<small>Mars–Merkür &amp; Uranüs</small>"
+  },
+  {
+   "id": 129,
+   "tur": "html",
+   "tr": "Bu oranlar bir ölçüm ya da bir başarı notu değil; çocuğunuzun haritasındaki vurguları görselleştiren sembolik göstergelerdir."
+  },
+  {
+   "id": 130,
+   "tur": "html",
+   "tr": "Önündeki döneme de bakar"
+  },
+  {
+   "id": 131,
+   "tur": "html",
+   "tr": "Rapor yalnızca \"çocuğun şu an kim\" demez; \"önündeki dönemde neye ihtiyaç duyabilir\" sorusuna da yanıt arar."
+  },
+  {
+   "id": 132,
+   "tur": "html",
+   "tr": "Son bölümde, gezegensel hareketlerin çocuğunun haritasıyla kurduğu etkileşimlerden <b style=\"color:var(--dh-ink)\">tarih aralıklı gelişimsel temalar</b> çıkarılır. Her tema, hem olası zorlukları hem de büyüme fırsatlarını birlikte gösterir."
+  },
+  {
+   "id": 133,
+   "tur": "html",
+   "tr": "\"Bu dönem, çocuğunun okulda ve sosyal çevrede daha görünür olabileceği, sorumluluk alarak özgüveninin artabileceği bir tema taşıyabilir…\""
+  },
+  {
+   "id": 134,
+   "tur": "html",
+   "tr": "Bunlar tarih ya da olay kehaneti <b style=\"color:var(--dh-ink)\">değildir</b>; dönemin genel tonunu ve büyüme fırsatlarını işaret eden temalardır. Çocuğunuz hakkındaki kararlar her zaman ailenize aittir."
+  },
+  {
+   "id": 135,
+   "tur": "html",
+   "tr": "Kimler için?"
+  },
+  {
+   "id": 136,
+   "tur": "html",
+   "tr": "Çocuğunu daha iyi anlamak isteyen"
+  },
+  {
+   "id": 137,
+   "tur": "html",
+   "tr": "Neden böyle davrandığını, neye ihtiyaç duyduğunu merak eden ebeveynler için bir ayna."
+  },
+  {
+   "id": 138,
+   "tur": "html",
+   "tr": "Okul sürecinde destek arayan"
+  },
+  {
+   "id": 139,
+   "tur": "html",
+   "tr": "Çocuğunun nasıl öğrendiğini bilerek ona doğru şekilde yaklaşmak isteyenlere."
+  },
+  {
+   "id": 140,
+   "tur": "html",
+   "tr": "Anlamlı bir hediye arayan"
+  },
+  {
+   "id": 141,
+   "tur": "html",
+   "tr": "Yeni ebeveynlere, anneanne–babaanne–dede–teyzelere: sadece doğum bilgileri yeterli."
+  },
+  {
+   "id": 142,
+   "tur": "html",
+   "tr": "Nasıl çalışır?"
+  },
+  {
+   "id": 143,
+   "tur": "html",
+   "tr": "Üç adımda raporun e-postanda."
+  },
+  {
+   "id": 144,
+   "tur": "html",
+   "tr": "Çocuğunun bilgisini gir"
+  },
+  {
+   "id": 145,
+   "tur": "html",
+   "tr": "Doğum tarihi, saati, yeri ve cinsiyeti — 30 saniye sürer. Saatini bilmiyorsan da alabilirsin."
+  },
+  {
+   "id": 146,
+   "tur": "html",
+   "tr": "Güvenle öde"
+  },
+  {
+   "id": 147,
+   "tur": "html",
+   "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz."
+  },
+  {
+   "id": 148,
+   "tur": "html",
+   "tr": "Hazır olunca e-postanda"
+  },
+  {
+   "id": 149,
+   "tur": "html",
+   "tr": "Raporun sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin."
+  },
+  {
+   "id": 150,
+   "tur": "html",
+   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=cocuk\">✦ Raporu Hazırlat — &#8378;400</a>\n  "
+  },
+  {
+   "id": 151,
+   "tur": "html",
+   "tr": "Sıkça sorulan sorular",
+   "hazir": "Frequently asked questions"
+  },
+  {
+   "id": 152,
+   "tur": "html",
+   "tr": "Aklına takılanların cevabı burada."
+  },
+  {
+   "id": 153,
+   "tur": "html",
+   "tr": "Satın almadan önce örnek rapor görebilir miyim?"
+  },
+  {
+   "id": 154,
+   "tur": "html",
+   "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır."
+  },
+  {
+   "id": 155,
+   "tur": "html",
+   "tr": "Çocuğumun doğum saatini bilmiyorum, yine de alabilir miyim?"
+  },
+  {
+   "id": 156,
+   "tur": "html",
+   "tr": "Alabilirsin. Saat bilinmiyorsa varsayılan olarak 12:00 kullanılır; gezegen konumları ve burçlar yine doğru hesaplanır. Yalnızca yükselen burç ve ev konumları saate bağlı olduğu için sınırlı yorumlanır. Saatini biliyorsan girmen raporu belirgin şekilde isabetli kılar."
+  },
+  {
+   "id": 157,
+   "tur": "html",
+   "tr": "Hangi yaşlar için uygun?"
+  },
+  {
+   "id": 158,
+   "tur": "html",
+   "tr": "Okul öncesinden (0–6) ergenliğe (13–17) kadar uygundur; içerik çocuğunun yaşına göre kendini ayarlar. Özellikle ilkokul–ortaokul çağında (7–12) eğitim ve öğrenme odağı en güçlü şekilde işler. 18 yaş ve üzeri için yetişkin doğum haritası raporunu öneririz."
+  },
+  {
+   "id": 159,
+   "tur": "html",
+   "tr": "Bu bir tıbbi ya da eğitsel tanı mı?"
+  },
+  {
+   "id": 160,
+   "tur": "html",
+   "tr": "Hayır. Rapor DEHB, disleksi gibi tanılar koymaz, çocuğu bir kalıba sokmaz ve onun ne olacağını söylemez. Öz-farkındalık ve ebeveyn rehberliği amaçlıdır; bir uzmanın (öğretmen, psikolog, pedagog) görüşünün yerine geçmez, onu tamamlayabilir."
+  },
+  {
+   "id": 161,
+   "tur": "html",
+   "tr": "Rapor kime hitap ediyor?"
+  },
+  {
+   "id": 162,
+   "tur": "html",
+   "tr": "Sana, ebeveyne. Çocuğundan üçüncü kişi olarak söz eder; \"sen\" diye çocuğa hitap etmez. Sonunda sana özel, uygulanabilir bir \"Ebeveyn İçin Uygulama Rehberi\" sunar."
+  },
+  {
+   "id": 163,
+   "tur": "html",
+   "tr": "Raporun ne kadar sürede gelir?"
+  },
+  {
+   "id": 164,
+   "tur": "html",
+   "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir. Gelen kutunda göremezsen spam / gereksiz klasörünü kontrol etmeyi unutma."
+  },
+  {
+   "id": 165,
+   "tur": "html",
+   "tr": "Rapor hangi formatta ve ne kadar uzunlukta geliyor?"
+  },
+  {
+   "id": 166,
+   "tur": "html",
+   "tr": "Rapor, e-postana PDF olarak gelir ve 14+ sayfadır (çocuğunun haritasına ve yaşına göre biraz daha uzun olabilir). İçinde doğum haritası çarkı, 10 bölüm ve ebeveyn uygulama rehberi yer alır. Ömür boyu saklayabilirsin."
+  },
+  {
+   "id": 167,
+   "tur": "html",
+   "tr": "İade veya iptal mümkün mü?"
+  },
+  {
+   "id": 168,
+   "tur": "html",
+   "tr": "Raporlar sana özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>."
+  },
+  {
+   "id": 169,
+   "tur": "attr",
+   "tr": "Konuyu yakından tanı",
+   "ad": "aria-label"
+  },
+  {
+   "id": 170,
+   "tur": "html",
+   "tr": "Konuyu yakından tanı"
+  },
+  {
+   "id": 171,
+   "tur": "html",
+   "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır."
+  },
+  {
+   "id": 172,
+   "tur": "html",
+   "tr": "<a href=\"/cocugum-nasil-ogrenir.html\">Çocuğum nasıl öğrenir?</a><a href=\"/dogum-haritasi-nedir.html\">Doğum haritası nedir?</a><a href=\"/ay-burcu-nedir.html\">Ay burcu nedir?</a><a href=\"/dogum-haritasinda-kardesler.html\">Haritada kardeşler (3. ev)</a><a href=\"/dogum-haritasi-hesaplama.html\">Ücretsiz doğum haritası</a>"
+  },
+  {
+   "id": 173,
+   "tur": "attr",
+   "tr": "Bu konuyla ilgili kişiye özel raporlar",
+   "ad": "aria-label",
+   "hazir": "Personal reports on this topic"
+  },
+  {
+   "id": 174,
+   "tur": "html",
+   "tr": "Tamamlayıcı raporlar"
+  },
+  {
+   "id": 175,
+   "tur": "html",
+   "tr": "Bu raporla birlikte iyi gider"
+  },
+  {
+   "id": 176,
+   "tur": "html",
+   "tr": "<b>Kişisel Numeroloji</b><span>Yaşam Yolu, İfade, Ruh Güdüsü, karmik borçlar, 4 zirve ve bu yılın kişisel sayıları (Pisagor).</span><em>13+ sayfa PDF · ₺250</em>"
+  },
+  {
+   "id": 177,
+   "tur": "html",
+   "tr": "<b>Doğum Haritası Analizi (Haritanı Tanı)</b><span>Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.</span><em>20+ sayfa PDF · ₺400</em>",
+   "hazir": "<b>Birth Chart Report</b><span>Sun, Moon and rising sign, a reading of each of the 12 houses, love, career, money, life purpose and dated forecasts for the next 12 months.</span><em>20+ page PDF · {{PRICE:natal}}</em>"
+  },
+  {
+   "id": 178,
+   "tur": "html",
+   "tr": "Tüm raporlar ve fiyatları →",
+   "hazir": "All reports and prices →"
+  },
+  {
+   "id": 179,
+   "tur": "html",
+   "tr": "Çocuğunu, onun dilinden tanı"
+  },
+  {
+   "id": 180,
+   "tur": "html",
+   "tr": "Çocuğunun doğduğu andaki gökyüzü, onun nasıl öğrendiği ve neye ihtiyaç duyduğu hakkında düşündüğünden fazlasını söylüyor. Gel, birlikte okuyalım."
+  },
+  {
+   "id": 181,
+   "tur": "html",
+   "tr": "<b>&#8378;400</b> &middot; tek seferlik ödeme"
+  },
+  {
+   "id": 182,
+   "tur": "html",
+   "tr": "✦ Raporu Hazırlat"
+  },
+  {
+   "id": 183,
+   "tur": "html",
+   "tr": "Gün içinde e-postanda &middot; PDF olarak ömür boyu senin"
+  },
+  {
+   "id": 184,
+   "tur": "html",
+   "tr": "\n    Astro Yuvam raporları öz-farkındalık ve ebeveyn rehberliği amaçlıdır. Kesin kehanet ya da tıbbi/psikolojik/eğitsel bir tanı değildir, uzman görüşünün yerine geçmez ve çocuğunuzu bir kalıba sokmaz — kararlar her zaman ailenize aittir.\n  "
+  },
+  {
+   "id": 185,
+   "tur": "html",
+   "tr": "\n  &copy; 2026 Astro Yuvam &mdash; T&uuml;m haklar&#305; sakl&#305;d&#305;r.<br>\n  <a href=\"/hakkimizda.html\">Hakk&#305;m&#305;zda</a> &middot; <a href=\"/fiyatlar.html\">Fiyatlar</a> &middot; <a href=\"/ucretsiz-astroloji-araclari.html\">&Uuml;cretsiz Ara&ccedil;lar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Ayd&#305;nlatma Metni</a> &middot;\n  <a href=\"mesafeli-satis.html\">Mesafeli Sat&#305;&#351; S&ouml;zle&#351;mesi</a>\n"
+  },
+  {
+   "id": 186,
+   "tur": "attr",
+   "tr": "Çerez bilgilendirmesi",
+   "ad": "aria-label",
+   "hazir": "Cookie notice"
+  },
+  {
+   "id": 187,
+   "tur": "html",
+   "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
+   "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
+  },
+  {
+   "id": 188,
+   "tur": "html",
+   "tr": "Tamam",
+   "hazir": "Got it"
+  },
+  {
+   "id": 189,
+   "tur": "js",
+   "tr": "\"ay-cerez\"",
+   "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"
+  }
+ ]
+}

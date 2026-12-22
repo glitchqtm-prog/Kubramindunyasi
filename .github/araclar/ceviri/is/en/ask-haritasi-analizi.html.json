@@ -1,0 +1,896 @@
+{
+ "kaynak": "ask-haritasi-analizi.html",
+ "parcalar": [
+  {
+   "id": 0,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "p[0]+\"__x\":(p[0]||\"index\")),u=[h+\"tema-acik.css\"].concat(/index$/.test(k)?[]:[h+\"tema/\"+k+\".css\"]);function y(){if(!document.getElementById(\"ay-tema-css\"))u.forEach(function(f,i){var l=document.createElement(\"link\");if(!i)l.id=\"ay-te"
+  },
+  {
+   "id": 1,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "+k+\".css\"]);function y(){if(!document.getElementById(\"ay-tema-css\"))u.forEach(function(f,i){var l=document.createElement(\"link\");if(!i)l.id=\"ay-tema-css\";l.rel=\"stylesheet\";l.href=f;document.head.appendChild(l)})}try{if(localStorage."
+  },
+  {
+   "id": 2,
+   "tur": "js",
+   "tr": "\"ay-tema\"",
+   "baglam": "ument.createElement(\"link\");if(!i)l.id=\"ay-tema-css\";l.rel=\"stylesheet\";l.href=f;document.head.appendChild(l)})}try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i"
+  },
+  {
+   "id": 3,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+  },
+  {
+   "id": 4,
+   "tur": "js",
+   "tr": "\"ay-tema\"",
+   "baglam": "etAttribute(\"data-tema\")!==\"acik\";if(a){y();d.setAttribute(\"data-tema\",\"acik\")}else d.removeAttribute(\"data-tema\");try{localStorage.setItem(\"ay-tema\",a?\"acik\":\"koyu\")}catch(x){}})})();"
+  },
+  {
+   "id": 5,
+   "tur": "title",
+   "tr": "Aşk Haritası Raporu – Aşk Dilin, Partner Profilin ve Aşk Takvimin, 11+ Sayfa PDF | Astro Yuvam"
+  },
+  {
+   "id": 6,
+   "tur": "attr",
+   "tr": "Nasıl sevdiğini, kime çekildiğini, seni mutlu edecek partner tipini ve onunla nerede karşılaşabileceğini anlatan kişiye özel aşk haritası raporu. Önümüzdeki 24 ayın aşk takvimi tarihleriyle.",
+   "ad": "meta:description"
+  },
+  {
+   "id": 7,
+   "tur": "attr",
+   "tr": "Aşk Haritası Raporu – Aşk Dilin, Partner Profilin ve Aşk Takvimin, 11+ Sayfa PDF | Astro Yuvam",
+   "ad": "meta:og:title"
+  },
+  {
+   "id": 8,
+   "tur": "attr",
+   "tr": "Nasıl sevdiğini, kime çekildiğini, seni mutlu edecek partner tipini ve onunla nerede karşılaşabileceğini anlatan kişiye özel aşk haritası raporu. Önümüzdeki 24 ayın aşk takvimi tarihleriyle.",
+   "ad": "meta:og:description"
+  },
+  {
+   "id": 9,
+   "tur": "jsonld",
+   "tr": [
+    "Kişiye Özel Aşk Haritası Raporu",
+    "Nasıl sevdiğini, kime çekildiğini, seni mutlu edecek partner tipini ve onunla nerede karşılaşabileceğini anlatan kişiye özel aşk haritası raporu. Önümüzdeki 24 ayın aşk takvimi tarihleriyle.",
+    "Astro Yuvam"
+   ]
+  },
+  {
+   "id": 10,
+   "tur": "attr",
+   "tr": "Astro Yuvam",
+   "ad": "meta:apple-mobile-web-app-title",
+   "hazir": "Astro Yuvam"
+  },
+  {
+   "id": 11,
+   "tur": "html",
+   "tr": "✦ ASTRO YUVAM",
+   "hazir": "✦ ASTRO YUVAM"
+  },
+  {
+   "id": 12,
+   "tur": "html",
+   "tr": "Keşfet <span class=\"am-caret\">▾</span>",
+   "hazir": "Explore <span class=\"am-caret\">▾</span>"
+  },
+  {
+   "id": 13,
+   "tur": "html",
+   "tr": "Burç Yorumları <span class=\"am-caret\">▾</span>",
+   "hazir": "Horoscopes <span class=\"am-caret\">▾</span>"
+  },
+  {
+   "id": 14,
+   "tur": "html",
+   "tr": "Yıldız Günlüğü",
+   "hazir": "Star Journal"
+  },
+  {
+   "id": 15,
+   "tur": "html",
+   "tr": "Giriş",
+   "hazir": "Log in"
+  },
+  {
+   "id": 16,
+   "tur": "html",
+   "tr": "Raporlar",
+   "hazir": "Reports"
+  },
+  {
+   "id": 17,
+   "tur": "attr",
+   "tr": "Aydınlık veya karanlık tema",
+   "ad": "aria-label",
+   "hazir": "Switch between light and dark theme"
+  },
+  {
+   "id": 18,
+   "tur": "attr",
+   "tr": "Aydınlık / karanlık tema",
+   "ad": "title",
+   "hazir": "Light / dark theme"
+  },
+  {
+   "id": 19,
+   "tur": "js",
+   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
+   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
+  },
+  {
+   "id": 20,
+   "tur": "js",
+   "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
+   "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
+  },
+  {
+   "id": 21,
+   "tur": "html",
+   "tr": "Aşk Haritası · PDF Rapor"
+  },
+  {
+   "id": 22,
+   "tur": "html",
+   "tr": "Kalbinin <em>haritası</em>"
+  },
+  {
+   "id": 23,
+   "tur": "html",
+   "tr": "Nasıl seversin, kime çekilirsin, aşk kapın ne zaman açılır? Bu rapor <b style=\"color:var(--dh-ink)\">Venüs, Mars, Ay ve ilişki evlerini</b> okuyarak kalbinin haritasını çıkarır."
+  },
+  {
+   "id": 24,
+   "tur": "html",
+   "tr": "\n    <span><b>11+</b> sayfa</span><span>Aşk dilin ve partner profilin</span><span>Tanışma ortamın</span><span><b>24</b> aylık aşk takvimi</span><span>E-postana <b>PDF</b></span><span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  "
+  },
+  {
+   "id": 25,
+   "tur": "html",
+   "tr": "<b>₺350</b> · tek seferlik ödeme"
+  },
+  {
+   "id": 26,
+   "tur": "html",
+   "tr": "✦ Raporumu Hazırlat"
+  },
+  {
+   "id": 27,
+   "tur": "html",
+   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin"
+  },
+  {
+   "id": 28,
+   "tur": "html",
+   "tr": "Tamamen kişiye özel"
+  },
+  {
+   "id": 29,
+   "tur": "html",
+   "tr": "Senin gerçek verinle baştan hesaplanır"
+  },
+  {
+   "id": 30,
+   "tur": "html",
+   "tr": "E-postana PDF"
+  },
+  {
+   "id": 31,
+   "tur": "html",
+   "tr": "Hazır olduğunda e-postana gönderilir"
+  },
+  {
+   "id": 32,
+   "tur": "html",
+   "tr": "Güvenli ödeme"
+  },
+  {
+   "id": 33,
+   "tur": "html",
+   "tr": "SSL şifreli · kart bilgisi saklanmaz"
+  },
+  {
+   "id": 34,
+   "tur": "html",
+   "tr": "Ömür boyu erişim"
+  },
+  {
+   "id": 35,
+   "tur": "html",
+   "tr": "PDF senin — istediğin zaman tekrar oku"
+  },
+  {
+   "id": 36,
+   "tur": "html",
+   "tr": "İlk sayfada net cevabın"
+  },
+  {
+   "id": 37,
+   "tur": "html",
+   "tr": "Raporun ilk sayfasında cevabın hazır: aşk için en güçlü dönemin, seni mutlu edecek partner tipi, onunla karşılaşma ihtimalinin en yüksek olduğu ortam ve aşk dilin."
+  },
+  {
+   "id": 38,
+   "tur": "html",
+   "tr": "Kısa ve net cevap"
+  },
+  {
+   "id": 39,
+   "tur": "html",
+   "tr": "Kalbinin kısa cevabı"
+  },
+  {
+   "id": 40,
+   "tur": "html",
+   "tr": "Aşk için en güçlü dönemin"
+  },
+  {
+   "id": 41,
+   "tur": "html",
+   "tr": "Kasım 2027 – Aralık 2027"
+  },
+  {
+   "id": 42,
+   "tur": "html",
+   "tr": "Transit Jüpiter → Venüs sekstil"
+  },
+  {
+   "id": 43,
+   "tur": "html",
+   "tr": "Seni mutlu edecek partner"
+  },
+  {
+   "id": 44,
+   "tur": "html",
+   "tr": "Sadık, sakin ve güven veren biri"
+  },
+  {
+   "id": 45,
+   "tur": "html",
+   "tr": "Boğa Alçalan · 7. ev yöneticisi Venüs"
+  },
+  {
+   "id": 46,
+   "tur": "html",
+   "tr": "Onunla karşılaşacağın ortam"
+  },
+  {
+   "id": 47,
+   "tur": "html",
+   "tr": "Arkadaş grupları ve topluluklar"
+  },
+  {
+   "id": 48,
+   "tur": "html",
+   "tr": "Aşk dilin"
+  },
+  {
+   "id": 49,
+   "tur": "html",
+   "tr": "Sohbet ve zihinsel bağ"
+  },
+  {
+   "id": 50,
+   "tur": "html",
+   "tr": "Venüs hava burcunda"
+  },
+  {
+   "id": 51,
+   "tur": "html",
+   "tr": "Örnek görünüm — seninki kendi doğum bilgilerinden hesaplanır."
+  },
+  {
+   "id": 52,
+   "tur": "html",
+   "tr": "Tam olarak ne alıyorsun?"
+  },
+  {
+   "id": 53,
+   "tur": "html",
+   "tr": "Raporun içindeki her bölümü satın almadan önce burada görüyorsun. Anlatım ilişki durumuna göre (bekâr, ilişkide, evli) değişir."
+  },
+  {
+   "id": 54,
+   "tur": "html",
+   "tr": "sayfa"
+  },
+  {
+   "id": 55,
+   "tur": "html",
+   "tr": "ana bölüm"
+  },
+  {
+   "id": 56,
+   "tur": "html",
+   "tr": "aylık aşk takvimi"
+  },
+  {
+   "id": 57,
+   "tur": "html",
+   "tr": "güçlü dönem"
+  },
+  {
+   "id": 58,
+   "tur": "html",
+   "tr": "I"
+  },
+  {
+   "id": 59,
+   "tur": "html",
+   "tr": "Nasıl Seversin: Aşk Dilin"
+  },
+  {
+   "id": 60,
+   "tur": "html",
+   "tr": "Venüs ve Ay: sevgiyi nasıl gösterdiğin ve nasıl almak istediğin."
+  },
+  {
+   "id": 61,
+   "tur": "html",
+   "tr": "Venüs'ün burcu, evi ve açıları"
+  },
+  {
+   "id": 62,
+   "tur": "html",
+   "tr": "Duygusal ihtiyacın (Ay)"
+  },
+  {
+   "id": 63,
+   "tur": "html",
+   "tr": "Sevgiyi gösterme ve alma biçimin"
+  },
+  {
+   "id": 64,
+   "tur": "html",
+   "tr": "II"
+  },
+  {
+   "id": 65,
+   "tur": "html",
+   "tr": "Arzu ve Çekim"
+  },
+  {
+   "id": 66,
+   "tur": "html",
+   "tr": "Mars, Venüs–Mars ilişkisi ve 5. ev: seni ne heyecanlandırır, nasıl kovalarsın."
+  },
+  {
+   "id": 67,
+   "tur": "html",
+   "tr": "Tutku ve kovalama biçimin"
+  },
+  {
+   "id": 68,
+   "tur": "html",
+   "tr": "Venüs–Mars dengesi"
+  },
+  {
+   "id": 69,
+   "tur": "html",
+   "tr": "Flört ve romantizm alanın"
+  },
+  {
+   "id": 70,
+   "tur": "html",
+   "tr": "III"
+  },
+  {
+   "id": 71,
+   "tur": "html",
+   "tr": "Sana Uygun Partner"
+  },
+  {
+   "id": 72,
+   "tur": "html",
+   "tr": "Alçalan, 7. ev ve yöneticisi, köşelerdeki gezegenler ve Juno: karakter portresi."
+  },
+  {
+   "id": 73,
+   "tur": "html",
+   "tr": "Partnerinin karakteri ve enerjisi"
+  },
+  {
+   "id": 74,
+   "tur": "html",
+   "tr": "İlişkide ona ne verirsin, ondan ne beklersin"
+  },
+  {
+   "id": 75,
+   "tur": "html",
+   "tr": "Bağlılık beklentin (Juno)"
+  },
+  {
+   "id": 76,
+   "tur": "html",
+   "tr": "IV"
+  },
+  {
+   "id": 77,
+   "tur": "html",
+   "tr": "Onunla Nerede Karşılaşırsın"
+  },
+  {
+   "id": 78,
+   "tur": "html",
+   "tr": "7. ev yöneticisinin bulunduğu ev, tanışma ihtimalinin en yüksek olduğu ortamı söyler."
+  },
+  {
+   "id": 79,
+   "tur": "html",
+   "tr": "Tanışma ortamın, somut örneklerle"
+  },
+  {
+   "id": 80,
+   "tur": "html",
+   "tr": "İlişkideysen: ilişkinize yeni soluk getirecek ortamlar"
+  },
+  {
+   "id": 81,
+   "tur": "html",
+   "tr": "V"
+  },
+  {
+   "id": 82,
+   "tur": "html",
+   "tr": "Aşkta Tekrar Eden Kalıpların ve Şifası"
+  },
+  {
+   "id": 83,
+   "tur": "html",
+   "tr": "Venüs'ün zorlu açıları, 8. ev, Lilith ve Satürn temasları: döngüyü fark et ve kır."
+  },
+  {
+   "id": 84,
+   "tur": "html",
+   "tr": "Geçmiş ilişkilerdeki olası döngü"
+  },
+  {
+   "id": 85,
+   "tur": "html",
+   "tr": "Derin bağ ve yakınlık (8. ev)"
+  },
+  {
+   "id": 86,
+   "tur": "html",
+   "tr": "Bastırılmış arzular ve sınırlar (Lilith)"
+  },
+  {
+   "id": 87,
+   "tur": "html",
+   "tr": "Kalıbı kırmanın yolu"
+  },
+  {
+   "id": 88,
+   "tur": "html",
+   "tr": "VI"
+  },
+  {
+   "id": 89,
+   "tur": "html",
+   "tr": "Önümüzdeki 24 Ay: Aşk Takvimin"
+  },
+  {
+   "id": 90,
+   "tur": "html",
+   "tr": "Gerçek gezegen hareketlerinden hesaplanan aşk kapıları ve dikkat dönemleri."
+  },
+  {
+   "id": 91,
+   "tur": "html",
+   "tr": "En güçlü 3 aşk dönemi, tarihleriyle"
+  },
+  {
+   "id": 92,
+   "tur": "html",
+   "tr": "Jüpiter'in 5. ve 7. ev geçişleri"
+  },
+  {
+   "id": 93,
+   "tur": "html",
+   "tr": "Progres Ay'ın romantik evlere girişi"
+  },
+  {
+   "id": 94,
+   "tur": "html",
+   "tr": "Dikkat dönemleri"
+  },
+  {
+   "id": 95,
+   "tur": "html",
+   "tr": "Zaman çizelgesi (görsel)"
+  },
+  {
+   "id": 96,
+   "tur": "html",
+   "tr": "Aşk için kişisel rehberin"
+  },
+  {
+   "id": 97,
+   "tur": "html",
+   "tr": "Satın almadan önce gör"
+  },
+  {
+   "id": 98,
+   "tur": "html",
+   "tr": "Raporun dilinden bir bölüm — hesaplanan her bulgu, sana ne söylediği ve ne yapabileceğinle birlikte anlatılıyor."
+  },
+  {
+   "id": 99,
+   "tur": "html",
+   "tr": "Rapordan bir bölüm"
+  },
+  {
+   "id": 100,
+   "tur": "html",
+   "tr": "Sana Uygun Partner: Alçalan'daki Venüs"
+  },
+  {
+   "id": 101,
+   "tur": "html",
+   "tr": "Venüs, doğum anında tam Alçalan'ın üzerindeydi: ilişkiler senin hayatında kenarda duran bir konu değil, merkezde duran bir sahne. Çoğu zaman uyumlu, zarif ve sosyal yönü güçlü insanlar karşına çıkar; ilişkilerde karşı tarafın seni yumuşattığını, dengelediğini hissedersin."
+  },
+  {
+   "id": 102,
+   "tur": "html",
+   "tr": "Bu yerleşimin tek riski, uyumu korumak için kendi isteklerini fazla geri plana atmak. Seni en mutlu edecek ilişki, “evet” kadar rahatça “hayır” da diyebildiğin ilişki olacak."
+  },
+  {
+   "id": 103,
+   "tur": "html",
+   "tr": "<span class=\"pill\">💘 Partner portresi</span><span class=\"pill\">📍 Tanışma ortamı</span><span class=\"pill\">🗓️ Aşk dönemleri</span>"
+  },
+  {
+   "id": 104,
+   "tur": "html",
+   "tr": "📄 3 sayfalık örnek raporu incele"
+  },
+  {
+   "id": 105,
+   "tur": "html",
+   "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle"
+  },
+  {
+   "id": 106,
+   "tur": "html",
+   "tr": "Peki bu rapor neye dayanıyor?"
+  },
+  {
+   "id": 107,
+   "tur": "html",
+   "tr": "Aşk astrolojisi haritadaki ilişki göstergelerini bir arada okur ve zamanlamayı gerçek gezegen hareketlerinden hesaplar."
+  },
+  {
+   "id": 108,
+   "tur": "html",
+   "tr": "Gerçek astronomik veri"
+  },
+  {
+   "id": 109,
+   "tur": "html",
+   "tr": "Gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile yüksek hassasiyetle hesaplanır. Tahmin yok — gerçek gökyüzü."
+  },
+  {
+   "id": 110,
+   "tur": "html",
+   "tr": "İlişki göstergeleri"
+  },
+  {
+   "id": 111,
+   "tur": "html",
+   "tr": "Venüs, Mars, Ay, Alçalan, 5., 7. ve 8. evler, Juno ve Lilith tek tek hesaplanır; köşelere yakın gezegenler ayrıca tespit edilir."
+  },
+  {
+   "id": 112,
+   "tur": "html",
+   "tr": "Üç teknikle zamanlama"
+  },
+  {
+   "id": 113,
+   "tur": "html",
+   "tr": "Önümüzdeki 24 ay; transitler, Güneş yayı ve sekonder progresyonla hesaplanır. Her aşk kapısı gerçek tarihleriyle verilir."
+  },
+  {
+   "id": 114,
+   "tur": "html",
+   "tr": "İlişki durumuna göre"
+  },
+  {
+   "id": 115,
+   "tur": "html",
+   "tr": "Sipariş formunda seçtiğin ilişki durumuna göre anlatım değişir: bekâr biri için tanışma, ilişkideki biri için derinleşme, evli biri için tazelenme."
+  },
+  {
+   "id": 116,
+   "tur": "html",
+   "tr": "Kimler için?"
+  },
+  {
+   "id": 117,
+   "tur": "html",
+   "tr": "Aşkı bekleyen"
+  },
+  {
+   "id": 118,
+   "tur": "html",
+   "tr": "Kime çekildiğini, ne zaman ve nerede karşılaşabileceğini merak edenlere."
+  },
+  {
+   "id": 119,
+   "tur": "html",
+   "tr": "İlişkisi olan"
+  },
+  {
+   "id": 120,
+   "tur": "html",
+   "tr": "İlişkisinin kritik dönemlerini ve derinleşme fırsatlarını görmek isteyenlere."
+  },
+  {
+   "id": 121,
+   "tur": "html",
+   "tr": "Aynı kalıpları yaşayan"
+  },
+  {
+   "id": 122,
+   "tur": "html",
+   "tr": "Aşkta neden hep benzer şeyleri yaşadığını anlamak isteyenlere."
+  },
+  {
+   "id": 123,
+   "tur": "html",
+   "tr": "Nasıl çalışır?"
+  },
+  {
+   "id": 124,
+   "tur": "html",
+   "tr": "Üç adımda raporun e-postanda."
+  },
+  {
+   "id": 125,
+   "tur": "html",
+   "tr": "Bilgilerini gir"
+  },
+  {
+   "id": 126,
+   "tur": "html",
+   "tr": "Doğum tarihi, saati ve yerin ile ilişki durumun. Alçalan ve ilişki evleri doğum saatine bağlı olduğu için doğum saati zorunludur."
+  },
+  {
+   "id": 127,
+   "tur": "html",
+   "tr": "Güvenle öde"
+  },
+  {
+   "id": 128,
+   "tur": "html",
+   "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz."
+  },
+  {
+   "id": 129,
+   "tur": "html",
+   "tr": "Hazır olunca e-postanda"
+  },
+  {
+   "id": 130,
+   "tur": "html",
+   "tr": "Raporun sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin."
+  },
+  {
+   "id": 131,
+   "tur": "html",
+   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=ask\">✦ Raporumu Hazırlat — ₺350</a>\n  "
+  },
+  {
+   "id": 132,
+   "tur": "html",
+   "tr": "Sıkça sorulan sorular",
+   "hazir": "Frequently asked questions"
+  },
+  {
+   "id": 133,
+   "tur": "html",
+   "tr": "Aklına takılanların cevabı burada."
+  },
+  {
+   "id": 134,
+   "tur": "html",
+   "tr": "Satın almadan önce örnek rapor görebilir miyim?"
+  },
+  {
+   "id": 135,
+   "tur": "html",
+   "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır."
+  },
+  {
+   "id": 136,
+   "tur": "html",
+   "tr": "Doğum saatim olmadan alabilir miyim?"
+  },
+  {
+   "id": 137,
+   "tur": "html",
+   "tr": "Bu rapor için doğum saati zorunludur. Alçalan (7. ev ucu) ve ilişki evleri doğum saatine bağlıdır; partner profili ve tanışma ortamı bu noktalardan hesaplanır."
+  },
+  {
+   "id": 138,
+   "tur": "html",
+   "tr": "Evliyim, bu rapor bana uygun mu?"
+  },
+  {
+   "id": 139,
+   "tur": "html",
+   "tr": "Evet. İlişki durumunu “Evli” seçtiğinde anlatım evlilik içi tazelenme, yakınlık ve birlikte büyüme üzerine kurulur; “evleneceğin kişi” gibi ifadeler kullanılmaz."
+  },
+  {
+   "id": 140,
+   "tur": "html",
+   "tr": "Partnerimin bilgileriyle ilişkimize bakmak istiyorum"
+  },
+  {
+   "id": 141,
+   "tur": "html",
+   "tr": "Bu rapor tek kişilik aşk haritasıdır. İki kişinin uyumu için <a href=\"sinastri-uyum-analizi.html\">Sinastri Raporu</a>'nu, ilişkinin kendi haritası için <a href=\"iliski-haritasi-analizi.html\">İlişki Haritası Raporu</a>'nu öneririz."
+  },
+  {
+   "id": 142,
+   "tur": "html",
+   "tr": "Raporum ne kadar sürede gelir?"
+  },
+  {
+   "id": 143,
+   "tur": "html",
+   "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir. Gelen kutunda göremezsen spam / gereksiz ya da \"Tanıtımlar\" klasörünü kontrol etmeyi unutma."
+  },
+  {
+   "id": 144,
+   "tur": "html",
+   "tr": "Rapor hangi formatta ve ne kadar uzunlukta geliyor?"
+  },
+  {
+   "id": 145,
+   "tur": "html",
+   "tr": "Rapor e-postana PDF olarak gelir ve 11+ sayfadır (verinin yoğunluğuna göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsin."
+  },
+  {
+   "id": 146,
+   "tur": "html",
+   "tr": "Ödeme güvenli mi?"
+  },
+  {
+   "id": 147,
+   "tur": "html",
+   "tr": "Evet. Ödemen güvenli ödeme altyapısı üzerinden, SSL şifrelemeyle alınır; kart bilgilerin tarafımızca saklanmaz. Bilgilerin yalnızca raporunu hazırlamak için kullanılır, üçüncü kişilerle paylaşılmaz."
+  },
+  {
+   "id": 148,
+   "tur": "html",
+   "tr": "İade veya iptal mümkün mü?"
+  },
+  {
+   "id": 149,
+   "tur": "html",
+   "tr": "Raporlar sana özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>."
+  },
+  {
+   "id": 150,
+   "tur": "attr",
+   "tr": "Konuyu yakından tanı",
+   "ad": "aria-label"
+  },
+  {
+   "id": 151,
+   "tur": "html",
+   "tr": "Konuyu yakından tanı"
+  },
+  {
+   "id": 152,
+   "tur": "html",
+   "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır."
+  },
+  {
+   "id": 153,
+   "tur": "html",
+   "tr": "<a href=\"/neden-hep-ayni-tip-insana-asik-oluyorum.html\">Neden hep aynı tip insana âşık oluyorum?</a><a href=\"/venus-mars-burcu.html\">Venüs ve Mars burcu</a><a href=\"/juno-nedir.html\">Juno nedir?</a><a href=\"/haritada-evlilik-gostergeleri.html\">Evlilik göstergeleri hesaplama</a><a href=\"/lilith-burcu-hesaplama.html\">Lilith burcu hesaplama</a>"
+  },
+  {
+   "id": 154,
+   "tur": "attr",
+   "tr": "Bu konuyla ilgili kişiye özel raporlar",
+   "ad": "aria-label",
+   "hazir": "Personal reports on this topic"
+  },
+  {
+   "id": 155,
+   "tur": "html",
+   "tr": "Tamamlayıcı raporlar"
+  },
+  {
+   "id": 156,
+   "tur": "html",
+   "tr": "Bu raporla birlikte iyi gider"
+  },
+  {
+   "id": 157,
+   "tur": "html",
+   "tr": "<b>Sinastri (İlişki Uyumu)</b><span>İki haritanın karşılaştırması: duygusal, fiziksel, zihinsel uyum ve 12 aylık tarihli ilişki öngörüleri.</span><em>18+ sayfa PDF · ₺400</em>"
+  },
+  {
+   "id": 158,
+   "tur": "html",
+   "tr": "<b>İlişki Haritası — Kompozit ve Davison</b><span>İlişkinin kendi haritası: özü, en güçlü yanı, en büyük sınavı ve önümüzdeki 15 ay.</span><em>14+ sayfa PDF · ₺400</em>"
+  },
+  {
+   "id": 159,
+   "tur": "html",
+   "tr": "Tüm raporlar ve fiyatları →",
+   "hazir": "All reports and prices →"
+  },
+  {
+   "id": 160,
+   "tur": "html",
+   "tr": "Kalbin bir harita çiziyor"
+  },
+  {
+   "id": 161,
+   "tur": "html",
+   "tr": "Nasıl sevdiğini, kimi aradığını ve aşk kapının ne zaman açılacağını birlikte okuyalım."
+  },
+  {
+   "id": 162,
+   "tur": "html",
+   "tr": "<b>₺350</b> · tek seferlik ödeme"
+  },
+  {
+   "id": 163,
+   "tur": "html",
+   "tr": "✦ Raporumu Hazırlat"
+  },
+  {
+   "id": 164,
+   "tur": "html",
+   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin"
+  },
+  {
+   "id": 165,
+   "tur": "html",
+   "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  "
+  },
+  {
+   "id": 166,
+   "tur": "html",
+   "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n"
+  },
+  {
+   "id": 167,
+   "tur": "attr",
+   "tr": "Çerez bilgilendirmesi",
+   "ad": "aria-label",
+   "hazir": "Cookie notice"
+  },
+  {
+   "id": 168,
+   "tur": "html",
+   "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
+   "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
+  },
+  {
+   "id": 169,
+   "tur": "html",
+   "tr": "Tamam",
+   "hazir": "Got it"
+  },
+  {
+   "id": 170,
+   "tur": "js",
+   "tr": "\"ay-cerez\"",
+   "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"
+  }
+ ]
+}

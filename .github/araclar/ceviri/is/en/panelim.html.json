@@ -1,0 +1,3767 @@
+{
+ "kaynak": "panelim.html",
+ "parcalar": [
+  {
+   "id": 0,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "p[0]+\"__x\":(p[0]||\"index\")),u=[h+\"tema-acik.css\"].concat(/index$/.test(k)?[]:[h+\"tema/\"+k+\".css\"]);function y(){if(!document.getElementById(\"ay-tema-css\"))u.forEach(function(f,i){var l=document.createElement(\"link\");if(!i)l.id=\"ay-te"
+  },
+  {
+   "id": 1,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "+k+\".css\"]);function y(){if(!document.getElementById(\"ay-tema-css\"))u.forEach(function(f,i){var l=document.createElement(\"link\");if(!i)l.id=\"ay-tema-css\";l.rel=\"stylesheet\";l.href=f;document.head.appendChild(l)})}try{if(localStorage."
+  },
+  {
+   "id": 2,
+   "tur": "js",
+   "tr": "\"ay-tema\"",
+   "baglam": "ument.createElement(\"link\");if(!i)l.id=\"ay-tema-css\";l.rel=\"stylesheet\";l.href=f;document.head.appendChild(l)})}try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i"
+  },
+  {
+   "id": 3,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+  },
+  {
+   "id": 4,
+   "tur": "js",
+   "tr": "\"ay-tema\"",
+   "baglam": "etAttribute(\"data-tema\")!==\"acik\";if(a){y();d.setAttribute(\"data-tema\",\"acik\")}else d.removeAttribute(\"data-tema\");try{localStorage.setItem(\"ay-tema\",a?\"acik\":\"koyu\")}catch(x){}})})();"
+  },
+  {
+   "id": 5,
+   "tur": "title",
+   "tr": "Kozmik Panelim · Astro Yuvam"
+  },
+  {
+   "id": 6,
+   "tur": "attr",
+   "tr": "Astro Yuvam üyelerine özel Kozmik Panel: bugün Ay hangi evinde, kişisel gün sayın, haritana dokunan açılar ve 30 günlük kişisel gökyüzü takvimin.",
+   "ad": "meta:description"
+  },
+  {
+   "id": 7,
+   "tur": "attr",
+   "tr": "Astro Yuvam",
+   "ad": "meta:apple-mobile-web-app-title",
+   "hazir": "Astro Yuvam"
+  },
+  {
+   "id": 8,
+   "tur": "attr",
+   "tr": "Kozmik Panelim · Astro Yuvam",
+   "ad": "meta:og:title"
+  },
+  {
+   "id": 9,
+   "tur": "attr",
+   "tr": "Astro Yuvam üyelerine özel Kozmik Panel: bugün Ay hangi evinde, kişisel gün sayın, haritana dokunan açılar ve 30 günlük kişisel gökyüzü takvimin.",
+   "ad": "meta:og:description"
+  },
+  {
+   "id": 10,
+   "tur": "html",
+   "tr": "✦ ASTRO YUVAM",
+   "hazir": "✦ ASTRO YUVAM"
+  },
+  {
+   "id": 11,
+   "tur": "html",
+   "tr": "Keşfet <span class=\"am-caret\">▾</span>",
+   "hazir": "Explore <span class=\"am-caret\">▾</span>"
+  },
+  {
+   "id": 12,
+   "tur": "html",
+   "tr": "Burç Yorumları <span class=\"am-caret\">▾</span>",
+   "hazir": "Horoscopes <span class=\"am-caret\">▾</span>"
+  },
+  {
+   "id": 13,
+   "tur": "html",
+   "tr": "Yıldız Günlüğü",
+   "hazir": "Star Journal"
+  },
+  {
+   "id": 14,
+   "tur": "html",
+   "tr": "Giriş",
+   "hazir": "Log in"
+  },
+  {
+   "id": 15,
+   "tur": "html",
+   "tr": "Raporlar",
+   "hazir": "Reports"
+  },
+  {
+   "id": 16,
+   "tur": "attr",
+   "tr": "Aydınlık veya karanlık tema",
+   "ad": "aria-label",
+   "hazir": "Switch between light and dark theme"
+  },
+  {
+   "id": 17,
+   "tur": "attr",
+   "tr": "Aydınlık / karanlık tema",
+   "ad": "title",
+   "hazir": "Light / dark theme"
+  },
+  {
+   "id": 18,
+   "tur": "js",
+   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
+   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
+  },
+  {
+   "id": 19,
+   "tur": "js",
+   "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
+   "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
+  },
+  {
+   "id": 20,
+   "tur": "html",
+   "tr": "Gökyüzün hazırlanıyor…"
+  },
+  {
+   "id": 21,
+   "tur": "attr",
+   "tr": "Asterna",
+   "ad": "alt"
+  },
+  {
+   "id": 22,
+   "tur": "html",
+   "tr": "Kozmik Panel üyelere özel"
+  },
+  {
+   "id": 23,
+   "tur": "html",
+   "tr": "Her sabah gökyüzünü senin haritana göre okuyan kişisel bir ekran. Ücretsiz üye ol, 30 saniyede hazır."
+  },
+  {
+   "id": 24,
+   "tur": "html",
+   "tr": "<b>Ay bugün hangi evinde?</b>Duygusal havanı ve günün temasını gösterir."
+  },
+  {
+   "id": 25,
+   "tur": "html",
+   "tr": "<b>Bu hafta gün gün</b>Aşk, iş ya da dinlenmek için hangi gün daha uygun, haritana göre."
+  },
+  {
+   "id": 26,
+   "tur": "html",
+   "tr": "<b>Kişisel gün sayın</b>Numerolojiye göre bugünün enerjisi ve önerisi."
+  },
+  {
+   "id": 27,
+   "tur": "html",
+   "tr": "<b>Haritana dokunan açılar</b>Bugün gökyüzünün seni en çok etkileyen noktaları."
+  },
+  {
+   "id": 28,
+   "tur": "html",
+   "tr": "<b>30 günlük kişisel takvim</b>Sana özel tarihler, tek tıkla telefonuna."
+  },
+  {
+   "id": 29,
+   "tur": "html",
+   "tr": "✦ Ücretsiz üye ol"
+  },
+  {
+   "id": 30,
+   "tur": "html",
+   "tr": "Zaten üye misin? <a href=\"/giris.html?mod=giris&amp;geri=%2Fpanelim.html\">Giriş yap</a>"
+  },
+  {
+   "id": 31,
+   "tur": "html",
+   "tr": "Haritanı hazırlayalım"
+  },
+  {
+   "id": 32,
+   "tur": "html",
+   "tr": "Panelinin sana özel olması için doğum bilgilerin gerekiyor. Bir kez gir, her gün kullan. Bilgilerin yalnızca sende görünür."
+  },
+  {
+   "id": 33,
+   "tur": "html",
+   "tr": "Doğum tarihi<input type=\"date\" id=\"dTarih\" data-dg min=\"1900-01-01\" max=\"2030-12-31\" required>"
+  },
+  {
+   "id": 34,
+   "tur": "html",
+   "tr": "Doğum saati (biliyorsan)<input type=\"time\" id=\"dSaat\" data-dg>"
+  },
+  {
+   "id": 35,
+   "tur": "html",
+   "tr": "Doğum yeri<input type=\"text\" id=\"dYer\" data-yer placeholder=\"Örn. İstanbul\" required>"
+  },
+  {
+   "id": 36,
+   "tur": "html",
+   "tr": "Kaydet ve panelimi aç"
+  },
+  {
+   "id": 37,
+   "tur": "html",
+   "tr": "Kozmik Panelim"
+  },
+  {
+   "id": 38,
+   "tur": "html",
+   "tr": "Merhaba"
+  },
+  {
+   "id": 39,
+   "tur": "attr",
+   "tr": "Güneş, Ay ve Yükselen burcun",
+   "ad": "aria-label"
+  },
+  {
+   "id": 40,
+   "tur": "attr",
+   "tr": "Paneline üst üste kaç gündür uğruyorsun",
+   "ad": "title"
+  },
+  {
+   "id": 41,
+   "tur": "html",
+   "tr": "<b id=\"seriN\">1</b><span id=\"seriT\">gündür<br>buradasın</span>"
+  },
+  {
+   "id": 42,
+   "tur": "attr",
+   "tr": "Panel bölümleri",
+   "ad": "aria-label"
+  },
+  {
+   "id": 43,
+   "tur": "html",
+   "tr": "Bugün"
+  },
+  {
+   "id": 44,
+   "tur": "html",
+   "tr": "Haftam ve takvimim"
+  },
+  {
+   "id": 45,
+   "tur": "html",
+   "tr": "Haritam"
+  },
+  {
+   "id": 46,
+   "tur": "html",
+   "tr": "İlişkiler"
+  },
+  {
+   "id": 47,
+   "tur": "html",
+   "tr": "Defterim"
+  },
+  {
+   "id": 48,
+   "tur": "html",
+   "tr": "Yolculuğum"
+  },
+  {
+   "id": 49,
+   "tur": "html",
+   "tr": "Doğum saatin kayıtlı olmadığı için evler Güneş burcuna göre yaklaşık hesaplandı. Kesin sonuç için <a href=\"/profil.html\">profilinden saatini ekle</a>."
+  },
+  {
+   "id": 50,
+   "tur": "attr",
+   "tr": "Doğum günü",
+   "ad": "aria-label"
+  },
+  {
+   "id": 51,
+   "tur": "attr",
+   "tr": "Bugün Ay",
+   "ad": "aria-label"
+  },
+  {
+   "id": 52,
+   "tur": "html",
+   "tr": "Bugün Ay"
+  },
+  {
+   "id": 53,
+   "tur": "attr",
+   "tr": "Kişisel gün sayın",
+   "ad": "aria-label"
+  },
+  {
+   "id": 54,
+   "tur": "html",
+   "tr": "Kişisel gün sayın"
+  },
+  {
+   "id": 55,
+   "tur": "attr",
+   "tr": "Günlük yorum",
+   "ad": "aria-label"
+  },
+  {
+   "id": 56,
+   "tur": "html",
+   "tr": "Sana özel günlük yorum"
+  },
+  {
+   "id": 57,
+   "tur": "html",
+   "tr": "Bugün gökyüzü senin için ne söylüyor?"
+  },
+  {
+   "id": 58,
+   "tur": "html",
+   "tr": "Doğum haritan ve bugünün transitleriyle, sadece senin için yazılır."
+  },
+  {
+   "id": 59,
+   "tur": "html",
+   "tr": "Bugünkü yorumumu oku →"
+  },
+  {
+   "id": 60,
+   "tur": "html",
+   "tr": "Bugün haritana dokunan gökyüzü"
+  },
+  {
+   "id": 61,
+   "tur": "html",
+   "tr": "Gezegenlerin bugünkü konumu ile doğum haritan arasındaki en güçlü açılar"
+  },
+  {
+   "id": 62,
+   "tur": "attr",
+   "tr": "Geri giden gezegenler",
+   "ad": "aria-label"
+  },
+  {
+   "id": 63,
+   "tur": "html",
+   "tr": "Geri giden gezegenler"
+  },
+  {
+   "id": 64,
+   "tur": "html",
+   "tr": "Şu an geri giden gezegenler ve haritanda dokundukları alan"
+  },
+  {
+   "id": 65,
+   "tur": "attr",
+   "tr": "Bu hafta gün gün",
+   "ad": "aria-label"
+  },
+  {
+   "id": 66,
+   "tur": "html",
+   "tr": "Bu hafta gün gün"
+  },
+  {
+   "id": 67,
+   "tur": "html",
+   "tr": "Ay her 2-3 günde bir evini değiştirir; hangi gün ne için daha uygun, buradan bak"
+  },
+  {
+   "id": 68,
+   "tur": "html",
+   "tr": "Önümüzdeki 30 gün"
+  },
+  {
+   "id": 69,
+   "tur": "html",
+   "tr": "Tümü"
+  },
+  {
+   "id": 70,
+   "tur": "html",
+   "tr": "Ay"
+  },
+  {
+   "id": 71,
+   "tur": "html",
+   "tr": "Geçişler"
+  },
+  {
+   "id": 72,
+   "tur": "html",
+   "tr": "Açılar"
+  },
+  {
+   "id": 73,
+   "tur": "html",
+   "tr": "Retrolar"
+  },
+  {
+   "id": 74,
+   "tur": "html",
+   "tr": "Tümünü takvimime ekle"
+  },
+  {
+   "id": 75,
+   "tur": "html",
+   "tr": "Her tarih için bir gün önce hatırlatma kurulur."
+  },
+  {
+   "id": 76,
+   "tur": "html",
+   "tr": "Haritan ve bugünün gökyüzü"
+  },
+  {
+   "id": 77,
+   "tur": "html",
+   "tr": "İç halka doğum haritan, dış halka bugünkü gezegenler"
+  },
+  {
+   "id": 78,
+   "tur": "html",
+   "tr": "<span><i style=\"background:#f0e6d2\"></i>Doğum haritan</span><span><i style=\"background:#d9b96a\"></i>Bugünkü gökyüzü</span>"
+  },
+  {
+   "id": 79,
+   "tur": "attr",
+   "tr": "Element dengen",
+   "ad": "aria-label"
+  },
+  {
+   "id": 80,
+   "tur": "html",
+   "tr": "Element dengen"
+  },
+  {
+   "id": 81,
+   "tur": "html",
+   "tr": "Güneş, Ay ve Yükselen iki, diğer gezegenler bir puan sayılır"
+  },
+  {
+   "id": 82,
+   "tur": "attr",
+   "tr": "Haritan seni nasıl anlatıyor",
+   "ad": "aria-label"
+  },
+  {
+   "id": 83,
+   "tur": "attr",
+   "tr": "Sevdiğinle bu hafta",
+   "ad": "aria-label"
+  },
+  {
+   "id": 84,
+   "tur": "attr",
+   "tr": "Aşk haritam",
+   "ad": "aria-label"
+  },
+  {
+   "id": 85,
+   "tur": "html",
+   "tr": "Aşk haritam"
+  },
+  {
+   "id": 86,
+   "tur": "html",
+   "tr": "Serendip, 7. ev, Vertex ve Groom: evleneceğin kişiyle tanışma işaretlerin"
+  },
+  {
+   "id": 87,
+   "tur": "html",
+   "tr": "<a class=\"btn ghost\" href=\"/evlenecegin-kisiyle-nerede-tanisirsin.html\">Tamamını oku ve paylaş →</a><span class=\"not\" style=\"margin:0\">Haritan değişmediği için bu sonuç hep aynı kalır.</span>"
+  },
+  {
+   "id": 88,
+   "tur": "html",
+   "tr": "Sevdiğin birini <a href=\"/profil.html#peopleCard\">Hesabım</a> sayfasından eklediğinde, haftanız burada gün gün yan yana görünür."
+  },
+  {
+   "id": 89,
+   "tur": "attr",
+   "tr": "Ay Defteri",
+   "ad": "aria-label"
+  },
+  {
+   "id": 90,
+   "tur": "attr",
+   "tr": "Kozmik Zaman Kapsülü",
+   "ad": "aria-label"
+  },
+  {
+   "id": 91,
+   "tur": "attr",
+   "tr": "Arkana Albümüm",
+   "ad": "aria-label"
+  },
+  {
+   "id": 92,
+   "tur": "attr",
+   "tr": "Hayatının dönüm yılları",
+   "ad": "aria-label"
+  },
+  {
+   "id": 93,
+   "tur": "html",
+   "tr": "Senin için"
+  },
+  {
+   "id": 94,
+   "tur": "html",
+   "tr": "\n        <a href=\"/gunluk-yorumum.html\">Günlük yorumum<small>Bugüne özel</small></a>\n        <a href=\"/profil.html\">Hesabım ve ayarlar<small>Bilgilerim ve kişilerim</small></a>\n        <a href=\"/dogum-haritasi-hesaplama.html\">Doğum haritam<small>Asteroitler ve ek noktalarla</small></a>\n        <a href=\"/2027-burc-yorumlari.html\" id=\"k2027\">2027 yorumum<small>Yıl boyu rehber</small></a>\n        <a href=\"/evlenecegin-kisiyle-nerede-tanisirsin.html\">Nerede tanışacaksın?<small>Evleneceğin kişiyle</small></a>\n        <a href=\"/eski-sevgili-geri-doner-mi.html\">Eski sevgili geri döner mi?<small>Dönüşlerin şifresi</small></a>\n        <a href=\"/hayatina-kim-giriyor.html\">Hayatına kim giriyor?<small>Onun gezegenleri senin evlerinde</small></a>\n        <a href=\"/#cards\">Kişisel raporlar<small>Derin okumalar</small></a>\n      "
+  },
+  {
+   "id": 95,
+   "tur": "js",
+   "tr": "\"use strict\"",
+   "baglam": "  \"use strict\";"
+  },
+  {
+   "id": 96,
+   "tur": "js",
+   "tr": "\"Koç\"",
+   "baglam": "  var BN = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\""
+  },
+  {
+   "id": 97,
+   "tur": "js",
+   "tr": "\"Boğa\"",
+   "baglam": "  var BN = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık"
+  },
+  {
+   "id": 98,
+   "tur": "js",
+   "tr": "\"İkizler\"",
+   "baglam": "  var BN = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
+  },
+  {
+   "id": 99,
+   "tur": "js",
+   "tr": "\"Yengeç\"",
+   "baglam": "  var BN = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
+  },
+  {
+   "id": 100,
+   "tur": "js",
+   "tr": "\"Aslan\"",
+   "baglam": "  var BN = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
+  },
+  {
+   "id": 101,
+   "tur": "js",
+   "tr": "\"Başak\"",
+   "baglam": "  var BN = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
+  },
+  {
+   "id": 102,
+   "tur": "js",
+   "tr": "\"Terazi\"",
+   "baglam": "  var BN = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
+  },
+  {
+   "id": 103,
+   "tur": "js",
+   "tr": "\"Akrep\"",
+   "baglam": "  var BN = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
+  },
+  {
+   "id": 104,
+   "tur": "js",
+   "tr": "\"Yay\"",
+   "baglam": "  var BN = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
+  },
+  {
+   "id": 105,
+   "tur": "js",
+   "tr": "\"Oğlak\"",
+   "baglam": "  var BN = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
+  },
+  {
+   "id": 106,
+   "tur": "js",
+   "tr": "\"Kova\"",
+   "baglam": "  var BN = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
+  },
+  {
+   "id": 107,
+   "tur": "js",
+   "tr": "\"Balık\"",
+   "baglam": "  var BN = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
+  },
+  {
+   "id": 108,
+   "tur": "js",
+   "tr": "\"Ocak\"",
+   "baglam": "  var AYL = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kas"
+  },
+  {
+   "id": 109,
+   "tur": "js",
+   "tr": "\"Şubat\"",
+   "baglam": "  var AYL = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Ara"
+  },
+  {
+   "id": 110,
+   "tur": "js",
+   "tr": "\"Mart\"",
+   "baglam": "  var AYL = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
+  },
+  {
+   "id": 111,
+   "tur": "js",
+   "tr": "\"Nisan\"",
+   "baglam": "  var AYL = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
+  },
+  {
+   "id": 112,
+   "tur": "js",
+   "tr": "\"Mayıs\"",
+   "baglam": "  var AYL = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
+  },
+  {
+   "id": 113,
+   "tur": "js",
+   "tr": "\"Haziran\"",
+   "baglam": "  var AYL = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
+  },
+  {
+   "id": 114,
+   "tur": "js",
+   "tr": "\"Temmuz\"",
+   "baglam": "  var AYL = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
+  },
+  {
+   "id": 115,
+   "tur": "js",
+   "tr": "\"Ağustos\"",
+   "baglam": "  var AYL = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
+  },
+  {
+   "id": 116,
+   "tur": "js",
+   "tr": "\"Eylül\"",
+   "baglam": "  var AYL = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
+  },
+  {
+   "id": 117,
+   "tur": "js",
+   "tr": "\"Ekim\"",
+   "baglam": "  var AYL = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
+  },
+  {
+   "id": 118,
+   "tur": "js",
+   "tr": "\"Kasım\"",
+   "baglam": "  var AYL = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
+  },
+  {
+   "id": 119,
+   "tur": "js",
+   "tr": "\"Aralık\"",
+   "baglam": "  var AYL = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
+  },
+  {
+   "id": 120,
+   "tur": "js",
+   "tr": "\"Pazar\"",
+   "baglam": "  var GUN = [\"Pazar\",\"Pazartesi\",\"Salı\",\"Çarşamba\",\"Perşembe\",\"Cuma\",\"Cumartesi\"];"
+  },
+  {
+   "id": 121,
+   "tur": "js",
+   "tr": "\"Pazartesi\"",
+   "baglam": "  var GUN = [\"Pazar\",\"Pazartesi\",\"Salı\",\"Çarşamba\",\"Perşembe\",\"Cuma\",\"Cumartesi\"];"
+  },
+  {
+   "id": 122,
+   "tur": "js",
+   "tr": "\"Salı\"",
+   "baglam": "  var GUN = [\"Pazar\",\"Pazartesi\",\"Salı\",\"Çarşamba\",\"Perşembe\",\"Cuma\",\"Cumartesi\"];"
+  },
+  {
+   "id": 123,
+   "tur": "js",
+   "tr": "\"Çarşamba\"",
+   "baglam": "  var GUN = [\"Pazar\",\"Pazartesi\",\"Salı\",\"Çarşamba\",\"Perşembe\",\"Cuma\",\"Cumartesi\"];"
+  },
+  {
+   "id": 124,
+   "tur": "js",
+   "tr": "\"Perşembe\"",
+   "baglam": "  var GUN = [\"Pazar\",\"Pazartesi\",\"Salı\",\"Çarşamba\",\"Perşembe\",\"Cuma\",\"Cumartesi\"];"
+  },
+  {
+   "id": 125,
+   "tur": "js",
+   "tr": "\"Cuma\"",
+   "baglam": "  var GUN = [\"Pazar\",\"Pazartesi\",\"Salı\",\"Çarşamba\",\"Perşembe\",\"Cuma\",\"Cumartesi\"];"
+  },
+  {
+   "id": 126,
+   "tur": "js",
+   "tr": "\"Cumartesi\"",
+   "baglam": "  var GUN = [\"Pazar\",\"Pazartesi\",\"Salı\",\"Çarşamba\",\"Perşembe\",\"Cuma\",\"Cumartesi\"];"
+  },
+  {
+   "id": 127,
+   "tur": "js",
+   "tr": "\"Kendin ve görünüşün\"",
+   "baglam": "  var EV = [\"\",\"Kendin ve görünüşün\",\"Para ve alışveriş\",\"Mesajlar ve yakın çevre\",\"Ev ve aile\",\"Aşk ve keyif\",\"Günl"
+  },
+  {
+   "id": 128,
+   "tur": "js",
+   "tr": "\"Para ve alışveriş\"",
+   "baglam": "  var EV = [\"\",\"Kendin ve görünüşün\",\"Para ve alışveriş\",\"Mesajlar ve yakın çevre\",\"Ev ve aile\",\"Aşk ve keyif\",\"Günlük düzen ve sağlık\","
+  },
+  {
+   "id": 129,
+   "tur": "js",
+   "tr": "\"Mesajlar ve yakın çevre\"",
+   "baglam": "  var EV = [\"\",\"Kendin ve görünüşün\",\"Para ve alışveriş\",\"Mesajlar ve yakın çevre\",\"Ev ve aile\",\"Aşk ve keyif\",\"Günlük düzen ve sağlık\",\"İlişki ve evlilik\",\"Güven"
+  },
+  {
+   "id": 130,
+   "tur": "js",
+   "tr": "\"Ev ve aile\"",
+   "baglam": "  var EV = [\"\",\"Kendin ve görünüşün\",\"Para ve alışveriş\",\"Mesajlar ve yakın çevre\",\"Ev ve aile\",\"Aşk ve keyif\",\"Günlük düzen ve sağlık\",\"İlişki ve evlilik\",\"Güven ve yakınlık\""
+  },
+  {
+   "id": 131,
+   "tur": "js",
+   "tr": "\"Aşk ve keyif\"",
+   "baglam": "  var EV = [\"\",\"Kendin ve görünüşün\",\"Para ve alışveriş\",\"Mesajlar ve yakın çevre\",\"Ev ve aile\",\"Aşk ve keyif\",\"Günlük düzen ve sağlık\",\"İlişki ve evlilik\",\"Güven ve yakınlık\",\"Yolculuk ve ö"
+  },
+  {
+   "id": 132,
+   "tur": "js",
+   "tr": "\"Günlük düzen ve sağlık\"",
+   "baglam": "  var EV = [\"\",\"Kendin ve görünüşün\",\"Para ve alışveriş\",\"Mesajlar ve yakın çevre\",\"Ev ve aile\",\"Aşk ve keyif\",\"Günlük düzen ve sağlık\",\"İlişki ve evlilik\",\"Güven ve yakınlık\",\"Yolculuk ve öğrenme\",\"Hedefler ve emek"
+  },
+  {
+   "id": 133,
+   "tur": "js",
+   "tr": "\"İlişki ve evlilik\"",
+   "baglam": "  var EV = [\"\",\"Kendin ve görünüşün\",\"Para ve alışveriş\",\"Mesajlar ve yakın çevre\",\"Ev ve aile\",\"Aşk ve keyif\",\"Günlük düzen ve sağlık\",\"İlişki ve evlilik\",\"Güven ve yakınlık\",\"Yolculuk ve öğrenme\",\"Hedefler ve emek\",\"Arkadaşlar\",\"Dinl"
+  },
+  {
+   "id": 134,
+   "tur": "js",
+   "tr": "\"Güven ve yakınlık\"",
+   "baglam": "Kendin ve görünüşün\",\"Para ve alışveriş\",\"Mesajlar ve yakın çevre\",\"Ev ve aile\",\"Aşk ve keyif\",\"Günlük düzen ve sağlık\",\"İlişki ve evlilik\",\"Güven ve yakınlık\",\"Yolculuk ve öğrenme\",\"Hedefler ve emek\",\"Arkadaşlar\",\"Dinlenme ve iç dünya\"];"
+  },
+  {
+   "id": 135,
+   "tur": "js",
+   "tr": "\"Yolculuk ve öğrenme\"",
+   "baglam": ",\"Para ve alışveriş\",\"Mesajlar ve yakın çevre\",\"Ev ve aile\",\"Aşk ve keyif\",\"Günlük düzen ve sağlık\",\"İlişki ve evlilik\",\"Güven ve yakınlık\",\"Yolculuk ve öğrenme\",\"Hedefler ve emek\",\"Arkadaşlar\",\"Dinlenme ve iç dünya\"];"
+  },
+  {
+   "id": 136,
+   "tur": "js",
+   "tr": "\"Hedefler ve emek\"",
+   "baglam": "Mesajlar ve yakın çevre\",\"Ev ve aile\",\"Aşk ve keyif\",\"Günlük düzen ve sağlık\",\"İlişki ve evlilik\",\"Güven ve yakınlık\",\"Yolculuk ve öğrenme\",\"Hedefler ve emek\",\"Arkadaşlar\",\"Dinlenme ve iç dünya\"];"
+  },
+  {
+   "id": 137,
+   "tur": "js",
+   "tr": "\"Arkadaşlar\"",
+   "baglam": "evre\",\"Ev ve aile\",\"Aşk ve keyif\",\"Günlük düzen ve sağlık\",\"İlişki ve evlilik\",\"Güven ve yakınlık\",\"Yolculuk ve öğrenme\",\"Hedefler ve emek\",\"Arkadaşlar\",\"Dinlenme ve iç dünya\"];"
+  },
+  {
+   "id": 138,
+   "tur": "js",
+   "tr": "\"Dinlenme ve iç dünya\"",
+   "baglam": "aile\",\"Aşk ve keyif\",\"Günlük düzen ve sağlık\",\"İlişki ve evlilik\",\"Güven ve yakınlık\",\"Yolculuk ve öğrenme\",\"Hedefler ve emek\",\"Arkadaşlar\",\"Dinlenme ve iç dünya\"];"
+  },
+  {
+   "id": 139,
+   "tur": "js",
+   "tr": "\"para ve öz değer\"",
+   "baglam": "  var EVK = [\"\",\"kimlik\",\"para ve öz değer\",\"iletişim ve öğrenme\",\"ev ve aile\",\"aşk ve yaratıcılık\",\"iş düzeni ve sağlık\",\""
+  },
+  {
+   "id": 140,
+   "tur": "js",
+   "tr": "\"iletişim ve öğrenme\"",
+   "baglam": "  var EVK = [\"\",\"kimlik\",\"para ve öz değer\",\"iletişim ve öğrenme\",\"ev ve aile\",\"aşk ve yaratıcılık\",\"iş düzeni ve sağlık\",\"ilişki\",\"ortak kaynakl"
+  },
+  {
+   "id": 141,
+   "tur": "js",
+   "tr": "\"ev ve aile\"",
+   "baglam": "  var EVK = [\"\",\"kimlik\",\"para ve öz değer\",\"iletişim ve öğrenme\",\"ev ve aile\",\"aşk ve yaratıcılık\",\"iş düzeni ve sağlık\",\"ilişki\",\"ortak kaynaklar\",\"yolculuk"
+  },
+  {
+   "id": 142,
+   "tur": "js",
+   "tr": "\"aşk ve yaratıcılık\"",
+   "baglam": "  var EVK = [\"\",\"kimlik\",\"para ve öz değer\",\"iletişim ve öğrenme\",\"ev ve aile\",\"aşk ve yaratıcılık\",\"iş düzeni ve sağlık\",\"ilişki\",\"ortak kaynaklar\",\"yolculuk ve eğitim\",\"kariyer\""
+  },
+  {
+   "id": 143,
+   "tur": "js",
+   "tr": "\"iş düzeni ve sağlık\"",
+   "baglam": "  var EVK = [\"\",\"kimlik\",\"para ve öz değer\",\"iletişim ve öğrenme\",\"ev ve aile\",\"aşk ve yaratıcılık\",\"iş düzeni ve sağlık\",\"ilişki\",\"ortak kaynaklar\",\"yolculuk ve eğitim\",\"kariyer\",\"arkadaşlık ve toplul"
+  },
+  {
+   "id": 144,
+   "tur": "js",
+   "tr": "\"ilişki\"",
+   "baglam": "  var EVK = [\"\",\"kimlik\",\"para ve öz değer\",\"iletişim ve öğrenme\",\"ev ve aile\",\"aşk ve yaratıcılık\",\"iş düzeni ve sağlık\",\"ilişki\",\"ortak kaynaklar\",\"yolculuk ve eğitim\",\"kariyer\",\"arkadaşlık ve topluluk\",\"iç d"
+  },
+  {
+   "id": 145,
+   "tur": "js",
+   "tr": "\"ortak kaynaklar\"",
+   "baglam": "  var EVK = [\"\",\"kimlik\",\"para ve öz değer\",\"iletişim ve öğrenme\",\"ev ve aile\",\"aşk ve yaratıcılık\",\"iş düzeni ve sağlık\",\"ilişki\",\"ortak kaynaklar\",\"yolculuk ve eğitim\",\"kariyer\",\"arkadaşlık ve topluluk\",\"iç dünya\"];"
+  },
+  {
+   "id": 146,
+   "tur": "js",
+   "tr": "\"yolculuk ve eğitim\"",
+   "baglam": " = [\"\",\"kimlik\",\"para ve öz değer\",\"iletişim ve öğrenme\",\"ev ve aile\",\"aşk ve yaratıcılık\",\"iş düzeni ve sağlık\",\"ilişki\",\"ortak kaynaklar\",\"yolculuk ve eğitim\",\"kariyer\",\"arkadaşlık ve topluluk\",\"iç dünya\"];"
+  },
+  {
+   "id": 147,
+   "tur": "js",
+   "tr": "\"arkadaşlık ve topluluk\"",
+   "baglam": "er\",\"iletişim ve öğrenme\",\"ev ve aile\",\"aşk ve yaratıcılık\",\"iş düzeni ve sağlık\",\"ilişki\",\"ortak kaynaklar\",\"yolculuk ve eğitim\",\"kariyer\",\"arkadaşlık ve topluluk\",\"iç dünya\"];"
+  },
+  {
+   "id": 148,
+   "tur": "js",
+   "tr": "\"iç dünya\"",
+   "baglam": ",\"ev ve aile\",\"aşk ve yaratıcılık\",\"iş düzeni ve sağlık\",\"ilişki\",\"ortak kaynaklar\",\"yolculuk ve eğitim\",\"kariyer\",\"arkadaşlık ve topluluk\",\"iç dünya\"];"
+  },
+  {
+   "id": 149,
+   "tur": "js",
+   "tr": "\"Duyguların bugün yüzünden okunur. Kendine iyi bakmak, sevdiğin bir şeyi giymek ya da saçınla ilgilenmek iyi gelir.\"",
+   "baglam": "    \"Duyguların bugün yüzünden okunur. Kendine iyi bakmak, sevdiğin bir şeyi giymek ya da saçınla ilgilenmek iyi gelir.\","
+  },
+  {
+   "id": 150,
+   "tur": "js",
+   "tr": "\"Aklın bugün parada ve konforda olabilir. Harcamalarına bir göz atmak ya da evine küçük bir dokunuş yapmak içini rahatlatır.\"",
+   "baglam": "    \"Aklın bugün parada ve konforda olabilir. Harcamalarına bir göz atmak ya da evine küçük bir dokunuş yapmak içini rahatlatır.\","
+  },
+  {
+   "id": 151,
+   "tur": "js",
+   "tr": "\"Telefonun sık çalabilir, mesajlar artar. Kardeşinle ya da bir arkadaşınla laflamak, kısa bir yere gidip gelmek günün havası.\"",
+   "baglam": "    \"Telefonun sık çalabilir, mesajlar artar. Kardeşinle ya da bir arkadaşınla laflamak, kısa bir yere gidip gelmek günün havası.\","
+  },
+  {
+   "id": 152,
+   "tur": "js",
+   "tr": "\"Evde olmak isteyeceğin bir gün. Annenle ya da ailenden biriyle konuşmak, evi toparlamak, erkenden eve dönmek iyi gelir.\"",
+   "baglam": "    \"Evde olmak isteyeceğin bir gün. Annenle ya da ailenden biriyle konuşmak, evi toparlamak, erkenden eve dönmek iyi gelir.\","
+  },
+  {
+   "id": 153,
+   "tur": "js",
+   "tr": "\"Keyif ve flört günü. Bir buluşma, sevdiğin bir dizi, bir hobi ya da çocuklarla oyun kalbini hafifletir.\"",
+   "baglam": "    \"Keyif ve flört günü. Bir buluşma, sevdiğin bir dizi, bir hobi ya da çocuklarla oyun kalbini hafifletir.\","
+  },
+  {
+   "id": 154,
+   "tur": "js",
+   "tr": "\"İşler ve günlük düzen ön planda. Ertelediğin küçük işleri bitirmek, kısa bir yürüyüş ya da düzgün bir öğün iyi gelir.\"",
+   "baglam": "    \"İşler ve günlük düzen ön planda. Ertelediğin küçük işleri bitirmek, kısa bir yürüyüş ya da düzgün bir öğün iyi gelir.\","
+  },
+  {
+   "id": 155,
+   "tur": "js",
+   "tr": "\"Gün karşındaki insanlarla geçer. Sevgilinle ya da eşinle konuşmak, birlikte karar vermek bugün daha kolay.\"",
+   "baglam": "    \"Gün karşındaki insanlarla geçer. Sevgilinle ya da eşinle konuşmak, birlikte karar vermek bugün daha kolay.\","
+  },
+  {
+   "id": 156,
+   "tur": "js",
+   "tr": "\"Duyguların derinleşir; yüzeysel sohbetler bugün sana yetmeyebilir. Güvendiğin biriyle içini dökmek iyi gelir.\"",
+   "baglam": "    \"Duyguların derinleşir; yüzeysel sohbetler bugün sana yetmeyebilir. Güvendiğin biriyle içini dökmek iyi gelir.\","
+  },
+  {
+   "id": 157,
+   "tur": "js",
+   "tr": "\"Rutinden çıkma isteği var. Yeni bir yer görmek, bir şey öğrenmek ya da uzakta yaşayan birini aramak iyi gelir.\"",
+   "baglam": "    \"Rutinden çıkma isteği var. Yeni bir yer görmek, bir şey öğrenmek ya da uzakta yaşayan birini aramak iyi gelir.\","
+  },
+  {
+   "id": 158,
+   "tur": "js",
+   "tr": "\"Emeğin ve sorumlulukların ön planda; ne iş yapıyor olursan ol, gösterdiğin çaba fark edilir. Duygularını bir kenara koyup yapman gerekeni bitirmek iyi gelir.\"",
+   "baglam": "    \"Emeğin ve sorumlulukların ön planda; ne iş yapıyor olursan ol, gösterdiğin çaba fark edilir. Duygularını bir kenara koyup yapman gerekeni bitirmek iyi gelir.\","
+  },
+  {
+   "id": 159,
+   "tur": "js",
+   "tr": "\"Arkadaşlar günü. Grup sohbetinde canlanmak, bir arkadaşla buluşmak ya da bir hayalini paylaşmak iyi gelir.\"",
+   "baglam": "    \"Arkadaşlar günü. Grup sohbetinde canlanmak, bir arkadaşla buluşmak ya da bir hayalini paylaşmak iyi gelir.\","
+  },
+  {
+   "id": 160,
+   "tur": "js",
+   "tr": "\"Biraz geri çekilme günü. Dinlenmek, erken yatmak, kimseye bir şey açıklamadan kendi başına kalmak iyi gelir.\"",
+   "baglam": "    \"Biraz geri çekilme günü. Dinlenmek, erken yatmak, kimseye bir şey açıklamadan kendi başına kalmak iyi gelir.\"];"
+  },
+  {
+   "id": 161,
+   "tur": "js",
+   "tr": "\"görünüşün, tarzın ve kendine ayırdığın zaman\"",
+   "baglam": "  var EVS = [\"\",\"görünüşün, tarzın ve kendine ayırdığın zaman\",\"paran, harcamaların ve alışverişlerin\",\"mesajların, telefonların, kardeşlerin "
+  },
+  {
+   "id": 162,
+   "tur": "js",
+   "tr": "\"paran, harcamaların ve alışverişlerin\"",
+   "baglam": "  var EVS = [\"\",\"görünüşün, tarzın ve kendine ayırdığın zaman\",\"paran, harcamaların ve alışverişlerin\",\"mesajların, telefonların, kardeşlerin ve komşuların\",\"evin ve ailen\",\"aşk haya"
+  },
+  {
+   "id": 163,
+   "tur": "js",
+   "tr": "\"mesajların, telefonların, kardeşlerin ve komşuların\"",
+   "baglam": "  var EVS = [\"\",\"görünüşün, tarzın ve kendine ayırdığın zaman\",\"paran, harcamaların ve alışverişlerin\",\"mesajların, telefonların, kardeşlerin ve komşuların\",\"evin ve ailen\",\"aşk hayatın, eğlencen ve hobilerin\",\"günlük düzenin, temponun "
+  },
+  {
+   "id": 164,
+   "tur": "js",
+   "tr": "\"evin ve ailen\"",
+   "baglam": "görünüşün, tarzın ve kendine ayırdığın zaman\",\"paran, harcamaların ve alışverişlerin\",\"mesajların, telefonların, kardeşlerin ve komşuların\",\"evin ve ailen\",\"aşk hayatın, eğlencen ve hobilerin\",\"günlük düzenin, temponun ve sağlığın\",\"se"
+  },
+  {
+   "id": 165,
+   "tur": "js",
+   "tr": "\"aşk hayatın, eğlencen ve hobilerin\"",
+   "baglam": "n ve kendine ayırdığın zaman\",\"paran, harcamaların ve alışverişlerin\",\"mesajların, telefonların, kardeşlerin ve komşuların\",\"evin ve ailen\",\"aşk hayatın, eğlencen ve hobilerin\",\"günlük düzenin, temponun ve sağlığın\",\"sevgilin ya da eşin ve yakın ilişkileri"
+  },
+  {
+   "id": 166,
+   "tur": "js",
+   "tr": "\"günlük düzenin, temponun ve sağlığın\"",
+   "baglam": " harcamaların ve alışverişlerin\",\"mesajların, telefonların, kardeşlerin ve komşuların\",\"evin ve ailen\",\"aşk hayatın, eğlencen ve hobilerin\",\"günlük düzenin, temponun ve sağlığın\",\"sevgilin ya da eşin ve yakın ilişkilerin\",\"güven, yakınlık ve ortak paran\",\"yo"
+  },
+  {
+   "id": 167,
+   "tur": "js",
+   "tr": "\"sevgilin ya da eşin ve yakın ilişkilerin\"",
+   "baglam": "ların, telefonların, kardeşlerin ve komşuların\",\"evin ve ailen\",\"aşk hayatın, eğlencen ve hobilerin\",\"günlük düzenin, temponun ve sağlığın\",\"sevgilin ya da eşin ve yakın ilişkilerin\",\"güven, yakınlık ve ortak paran\",\"yolculukların, okulun ve öğrendiğin şeyler\",\""
+  },
+  {
+   "id": 168,
+   "tur": "js",
+   "tr": "\"güven, yakınlık ve ortak paran\"",
+   "baglam": "rın\",\"evin ve ailen\",\"aşk hayatın, eğlencen ve hobilerin\",\"günlük düzenin, temponun ve sağlığın\",\"sevgilin ya da eşin ve yakın ilişkilerin\",\"güven, yakınlık ve ortak paran\",\"yolculukların, okulun ve öğrendiğin şeyler\",\"hedeflerin, sorumlulukların ve em"
+  },
+  {
+   "id": 169,
+   "tur": "js",
+   "tr": "\"yolculukların, okulun ve öğrendiğin şeyler\"",
+   "baglam": ", eğlencen ve hobilerin\",\"günlük düzenin, temponun ve sağlığın\",\"sevgilin ya da eşin ve yakın ilişkilerin\",\"güven, yakınlık ve ortak paran\",\"yolculukların, okulun ve öğrendiğin şeyler\",\"hedeflerin, sorumlulukların ve emeğinin görünmesi\",\"arkadaşların, arkadaş grub"
+  },
+  {
+   "id": 170,
+   "tur": "js",
+   "tr": "\"hedeflerin, sorumlulukların ve emeğinin görünmesi\"",
+   "baglam": "ponun ve sağlığın\",\"sevgilin ya da eşin ve yakın ilişkilerin\",\"güven, yakınlık ve ortak paran\",\"yolculukların, okulun ve öğrendiğin şeyler\",\"hedeflerin, sorumlulukların ve emeğinin görünmesi\",\"arkadaşların, arkadaş grubun ve gelecek hayallerin\",\"iç dünyan, uykun ve dinle"
+  },
+  {
+   "id": 171,
+   "tur": "js",
+   "tr": "\"arkadaşların, arkadaş grubun ve gelecek hayallerin\"",
+   "baglam": "şkilerin\",\"güven, yakınlık ve ortak paran\",\"yolculukların, okulun ve öğrendiğin şeyler\",\"hedeflerin, sorumlulukların ve emeğinin görünmesi\",\"arkadaşların, arkadaş grubun ve gelecek hayallerin\",\"iç dünyan, uykun ve dinlenme ihtiyacın\"];"
+  },
+  {
+   "id": 172,
+   "tur": "js",
+   "tr": "\"iç dünyan, uykun ve dinlenme ihtiyacın\"",
+   "baglam": "arın, okulun ve öğrendiğin şeyler\",\"hedeflerin, sorumlulukların ve emeğinin görünmesi\",\"arkadaşların, arkadaş grubun ve gelecek hayallerin\",\"iç dünyan, uykun ve dinlenme ihtiyacın\"];"
+  },
+  {
+   "id": 173,
+   "tur": "js",
+   "tr": "\"kendine bakım\"",
+   "baglam": "  var GUNET = [\"\",\"kendine bakım\",\"para ve alışveriş\",\"mesajlar, sohbet\",\"ev ve aile\",\"aşk ve keyif\",\"günlük düze"
+  },
+  {
+   "id": 174,
+   "tur": "js",
+   "tr": "\"para ve alışveriş\"",
+   "baglam": "  var GUNET = [\"\",\"kendine bakım\",\"para ve alışveriş\",\"mesajlar, sohbet\",\"ev ve aile\",\"aşk ve keyif\",\"günlük düzen\",\"ilişki, birlikte"
+  },
+  {
+   "id": 175,
+   "tur": "js",
+   "tr": "\"mesajlar, sohbet\"",
+   "baglam": "  var GUNET = [\"\",\"kendine bakım\",\"para ve alışveriş\",\"mesajlar, sohbet\",\"ev ve aile\",\"aşk ve keyif\",\"günlük düzen\",\"ilişki, birliktelik\",\"derin sohbet\""
+  },
+  {
+   "id": 176,
+   "tur": "js",
+   "tr": "\"ev ve aile\"",
+   "baglam": "  var GUNET = [\"\",\"kendine bakım\",\"para ve alışveriş\",\"mesajlar, sohbet\",\"ev ve aile\",\"aşk ve keyif\",\"günlük düzen\",\"ilişki, birliktelik\",\"derin sohbet\",\"yeni yerler"
+  },
+  {
+   "id": 177,
+   "tur": "js",
+   "tr": "\"aşk ve keyif\"",
+   "baglam": "  var GUNET = [\"\",\"kendine bakım\",\"para ve alışveriş\",\"mesajlar, sohbet\",\"ev ve aile\",\"aşk ve keyif\",\"günlük düzen\",\"ilişki, birliktelik\",\"derin sohbet\",\"yeni yerler, öğrenme\",\"hed"
+  },
+  {
+   "id": 178,
+   "tur": "js",
+   "tr": "\"günlük düzen\"",
+   "baglam": "  var GUNET = [\"\",\"kendine bakım\",\"para ve alışveriş\",\"mesajlar, sohbet\",\"ev ve aile\",\"aşk ve keyif\",\"günlük düzen\",\"ilişki, birliktelik\",\"derin sohbet\",\"yeni yerler, öğrenme\",\"hedefler ve emek\","
+  },
+  {
+   "id": 179,
+   "tur": "js",
+   "tr": "\"ilişki, birliktelik\"",
+   "baglam": "  var GUNET = [\"\",\"kendine bakım\",\"para ve alışveriş\",\"mesajlar, sohbet\",\"ev ve aile\",\"aşk ve keyif\",\"günlük düzen\",\"ilişki, birliktelik\",\"derin sohbet\",\"yeni yerler, öğrenme\",\"hedefler ve emek\",\"arkadaşlar\",\"dinlenme"
+  },
+  {
+   "id": 180,
+   "tur": "js",
+   "tr": "\"derin sohbet\"",
+   "baglam": "  var GUNET = [\"\",\"kendine bakım\",\"para ve alışveriş\",\"mesajlar, sohbet\",\"ev ve aile\",\"aşk ve keyif\",\"günlük düzen\",\"ilişki, birliktelik\",\"derin sohbet\",\"yeni yerler, öğrenme\",\"hedefler ve emek\",\"arkadaşlar\",\"dinlenme\"];"
+  },
+  {
+   "id": 181,
+   "tur": "js",
+   "tr": "\"yeni yerler, öğrenme\"",
+   "baglam": " [\"\",\"kendine bakım\",\"para ve alışveriş\",\"mesajlar, sohbet\",\"ev ve aile\",\"aşk ve keyif\",\"günlük düzen\",\"ilişki, birliktelik\",\"derin sohbet\",\"yeni yerler, öğrenme\",\"hedefler ve emek\",\"arkadaşlar\",\"dinlenme\"];"
+  },
+  {
+   "id": 182,
+   "tur": "js",
+   "tr": "\"hedefler ve emek\"",
+   "baglam": "ara ve alışveriş\",\"mesajlar, sohbet\",\"ev ve aile\",\"aşk ve keyif\",\"günlük düzen\",\"ilişki, birliktelik\",\"derin sohbet\",\"yeni yerler, öğrenme\",\"hedefler ve emek\",\"arkadaşlar\",\"dinlenme\"];"
+  },
+  {
+   "id": 183,
+   "tur": "js",
+   "tr": "\"arkadaşlar\"",
+   "baglam": "mesajlar, sohbet\",\"ev ve aile\",\"aşk ve keyif\",\"günlük düzen\",\"ilişki, birliktelik\",\"derin sohbet\",\"yeni yerler, öğrenme\",\"hedefler ve emek\",\"arkadaşlar\",\"dinlenme\"];"
+  },
+  {
+   "id": 184,
+   "tur": "js",
+   "tr": "\"Başlangıç günü\"",
+   "baglam": "  var GS = [null,[\"Başlangıç günü\",\"Yeni bir işe ilk adımı at, inisiyatif al. Bugün başlattığın şey ivme kazanır.\""
+  },
+  {
+   "id": 185,
+   "tur": "js",
+   "tr": "\"Yeni bir işe ilk adımı at, inisiyatif al. Bugün başlattığın şey ivme kazanır.\"",
+   "baglam": "  var GS = [null,[\"Başlangıç günü\",\"Yeni bir işe ilk adımı at, inisiyatif al. Bugün başlattığın şey ivme kazanır.\"],[\"İş birliği ve sabır\",\"Dinle, uzlaş, acele etme. İlişkilerde küçük incelikler"
+  },
+  {
+   "id": 186,
+   "tur": "js",
+   "tr": "\"İş birliği ve sabır\"",
+   "baglam": "  var GS = [null,[\"Başlangıç günü\",\"Yeni bir işe ilk adımı at, inisiyatif al. Bugün başlattığın şey ivme kazanır.\"],[\"İş birliği ve sabır\",\"Dinle, uzlaş, acele etme. İlişkilerde küçük incelikler büyük fark yaratır.\"],["
+  },
+  {
+   "id": 187,
+   "tur": "js",
+   "tr": "\"Dinle, uzlaş, acele etme. İlişkilerde küçük incelikler büyük fark yaratır.\"",
+   "baglam": "  var GS = [null,[\"Başlangıç günü\",\"Yeni bir işe ilk adımı at, inisiyatif al. Bugün başlattığın şey ivme kazanır.\"],[\"İş birliği ve sabır\",\"Dinle, uzlaş, acele etme. İlişkilerde küçük incelikler büyük fark yaratır.\"],[\"İfade ve neşe\",\"Yaz, konuş, paylaş, sosyalleş. Yaratıcı bir şey ortaya koyma"
+  },
+  {
+   "id": 188,
+   "tur": "js",
+   "tr": "\"İfade ve neşe\"",
+   "baglam": "Bugün başlattığın şey ivme kazanır.\"],[\"İş birliği ve sabır\",\"Dinle, uzlaş, acele etme. İlişkilerde küçük incelikler büyük fark yaratır.\"],[\"İfade ve neşe\",\"Yaz, konuş, paylaş, sosyalleş. Yaratıcı bir şey ortaya koymak için ideal.\"],[\""
+  },
+  {
+   "id": 189,
+   "tur": "js",
+   "tr": "\"Yaz, konuş, paylaş, sosyalleş. Yaratıcı bir şey ortaya koymak için ideal.\"",
+   "baglam": "n şey ivme kazanır.\"],[\"İş birliği ve sabır\",\"Dinle, uzlaş, acele etme. İlişkilerde küçük incelikler büyük fark yaratır.\"],[\"İfade ve neşe\",\"Yaz, konuş, paylaş, sosyalleş. Yaratıcı bir şey ortaya koymak için ideal.\"],[\"Düzen ve emek\",\"Planla, sağlam temel at, detaylara bak. Bugünkü disiplin yar"
+  },
+  {
+   "id": 190,
+   "tur": "js",
+   "tr": "\"Düzen ve emek\"",
+   "baglam": "lerde küçük incelikler büyük fark yaratır.\"],[\"İfade ve neşe\",\"Yaz, konuş, paylaş, sosyalleş. Yaratıcı bir şey ortaya koymak için ideal.\"],[\"Düzen ve emek\",\"Planla, sağlam temel at, detaylara bak. Bugünkü disiplin yarın kolaylık olur.\""
+  },
+  {
+   "id": 191,
+   "tur": "js",
+   "tr": "\"Planla, sağlam temel at, detaylara bak. Bugünkü disiplin yarın kolaylık olur.\"",
+   "baglam": "likler büyük fark yaratır.\"],[\"İfade ve neşe\",\"Yaz, konuş, paylaş, sosyalleş. Yaratıcı bir şey ortaya koymak için ideal.\"],[\"Düzen ve emek\",\"Planla, sağlam temel at, detaylara bak. Bugünkü disiplin yarın kolaylık olur.\"],[\"Değişim ve hareket\",\"Yeniliğe açıl, esnek ol. Küçük bir macera ya da rota de"
+  },
+  {
+   "id": 192,
+   "tur": "js",
+   "tr": "\"Değişim ve hareket\"",
+   "baglam": "tıcı bir şey ortaya koymak için ideal.\"],[\"Düzen ve emek\",\"Planla, sağlam temel at, detaylara bak. Bugünkü disiplin yarın kolaylık olur.\"],[\"Değişim ve hareket\",\"Yeniliğe açıl, esnek ol. Küçük bir macera ya da rota değişikliği iyi gelir.\"],"
+  },
+  {
+   "id": 193,
+   "tur": "js",
+   "tr": "\"Yeniliğe açıl, esnek ol. Küçük bir macera ya da rota değişikliği iyi gelir.\"",
+   "baglam": "oymak için ideal.\"],[\"Düzen ve emek\",\"Planla, sağlam temel at, detaylara bak. Bugünkü disiplin yarın kolaylık olur.\"],[\"Değişim ve hareket\",\"Yeniliğe açıl, esnek ol. Küçük bir macera ya da rota değişikliği iyi gelir.\"],[\"Sevgi ve sorumluluk\",\"Sevdiklerine zaman ayır, yuvanı güzelleştir. Şefkat bu"
+  },
+  {
+   "id": 194,
+   "tur": "js",
+   "tr": "\"Sevgi ve sorumluluk\"",
+   "baglam": "günkü disiplin yarın kolaylık olur.\"],[\"Değişim ve hareket\",\"Yeniliğe açıl, esnek ol. Küçük bir macera ya da rota değişikliği iyi gelir.\"],[\"Sevgi ve sorumluluk\",\"Sevdiklerine zaman ayır, yuvanı güzelleştir. Şefkat bugün karşılık bulur.\"],[\""
+  },
+  {
+   "id": 195,
+   "tur": "js",
+   "tr": "\"Sevdiklerine zaman ayır, yuvanı güzelleştir. Şefkat bugün karşılık bulur.\"",
+   "baglam": "olaylık olur.\"],[\"Değişim ve hareket\",\"Yeniliğe açıl, esnek ol. Küçük bir macera ya da rota değişikliği iyi gelir.\"],[\"Sevgi ve sorumluluk\",\"Sevdiklerine zaman ayır, yuvanı güzelleştir. Şefkat bugün karşılık bulur.\"],[\"İçe dönüş ve derinlik\",\"Araştır, dinlen, sezgine kulak ver. Cevaplar sessizl"
+  },
+  {
+   "id": 196,
+   "tur": "js",
+   "tr": "\"İçe dönüş ve derinlik\"",
+   "baglam": "ra ya da rota değişikliği iyi gelir.\"],[\"Sevgi ve sorumluluk\",\"Sevdiklerine zaman ayır, yuvanı güzelleştir. Şefkat bugün karşılık bulur.\"],[\"İçe dönüş ve derinlik\",\"Araştır, dinlen, sezgine kulak ver. Cevaplar sessizlikte gelir.\"],[\"Güç ve son"
+  },
+  {
+   "id": 197,
+   "tur": "js",
+   "tr": "\"Araştır, dinlen, sezgine kulak ver. Cevaplar sessizlikte gelir.\"",
+   "baglam": "i iyi gelir.\"],[\"Sevgi ve sorumluluk\",\"Sevdiklerine zaman ayır, yuvanı güzelleştir. Şefkat bugün karşılık bulur.\"],[\"İçe dönüş ve derinlik\",\"Araştır, dinlen, sezgine kulak ver. Cevaplar sessizlikte gelir.\"],[\"Güç ve sonuç\",\"Para ve hedef konularına odaklan, karar al. Emeğinin karşılığ"
+  },
+  {
+   "id": 198,
+   "tur": "js",
+   "tr": "\"Güç ve sonuç\"",
+   "baglam": "nı güzelleştir. Şefkat bugün karşılık bulur.\"],[\"İçe dönüş ve derinlik\",\"Araştır, dinlen, sezgine kulak ver. Cevaplar sessizlikte gelir.\"],[\"Güç ve sonuç\",\"Para ve hedef konularına odaklan, karar al. Emeğinin karşılığını istemekten çe"
+  },
+  {
+   "id": 199,
+   "tur": "js",
+   "tr": "\"Para ve hedef konularına odaklan, karar al. Emeğinin karşılığını istemekten çekinme.\"",
+   "baglam": " Şefkat bugün karşılık bulur.\"],[\"İçe dönüş ve derinlik\",\"Araştır, dinlen, sezgine kulak ver. Cevaplar sessizlikte gelir.\"],[\"Güç ve sonuç\",\"Para ve hedef konularına odaklan, karar al. Emeğinin karşılığını istemekten çekinme.\"],[\"Tamamlama ve bırakma\",\"Biteni kapat, affet, yer aç. Yeni döngü için alan açm"
+  },
+  {
+   "id": 200,
+   "tur": "js",
+   "tr": "\"Tamamlama ve bırakma\"",
+   "baglam": "ver. Cevaplar sessizlikte gelir.\"],[\"Güç ve sonuç\",\"Para ve hedef konularına odaklan, karar al. Emeğinin karşılığını istemekten çekinme.\"],[\"Tamamlama ve bırakma\",\"Biteni kapat, affet, yer aç. Yeni döngü için alan açmanın günü.\"]];"
+  },
+  {
+   "id": 201,
+   "tur": "js",
+   "tr": "\"Biteni kapat, affet, yer aç. Yeni döngü için alan açmanın günü.\"",
+   "baglam": "te gelir.\"],[\"Güç ve sonuç\",\"Para ve hedef konularına odaklan, karar al. Emeğinin karşılığını istemekten çekinme.\"],[\"Tamamlama ve bırakma\",\"Biteni kapat, affet, yer aç. Yeni döngü için alan açmanın günü.\"]];"
+  },
+  {
+   "id": 202,
+   "tur": "js",
+   "tr": "\"yeni başlangıçlar yılı\"",
+   "baglam": "  var YS = [null,\"yeni başlangıçlar yılı\",\"ilişkiler ve sabır yılı\",\"ifade ve sosyallik yılı\",\"emek ve temel yılı\",\"değiş"
+  },
+  {
+   "id": 203,
+   "tur": "js",
+   "tr": "\"ilişkiler ve sabır yılı\"",
+   "baglam": "  var YS = [null,\"yeni başlangıçlar yılı\",\"ilişkiler ve sabır yılı\",\"ifade ve sosyallik yılı\",\"emek ve temel yılı\",\"değişim ve özgürlük yılı\",\"aile"
+  },
+  {
+   "id": 204,
+   "tur": "js",
+   "tr": "\"ifade ve sosyallik yılı\"",
+   "baglam": "  var YS = [null,\"yeni başlangıçlar yılı\",\"ilişkiler ve sabır yılı\",\"ifade ve sosyallik yılı\",\"emek ve temel yılı\",\"değişim ve özgürlük yılı\",\"aile ve sorumluluk yılı\",\"içe "
+  },
+  {
+   "id": 205,
+   "tur": "js",
+   "tr": "\"emek ve temel yılı\"",
+   "baglam": "  var YS = [null,\"yeni başlangıçlar yılı\",\"ilişkiler ve sabır yılı\",\"ifade ve sosyallik yılı\",\"emek ve temel yılı\",\"değişim ve özgürlük yılı\",\"aile ve sorumluluk yılı\",\"içe dönüş ve bilgelik yıl"
+  },
+  {
+   "id": 206,
+   "tur": "js",
+   "tr": "\"değişim ve özgürlük yılı\"",
+   "baglam": "  var YS = [null,\"yeni başlangıçlar yılı\",\"ilişkiler ve sabır yılı\",\"ifade ve sosyallik yılı\",\"emek ve temel yılı\",\"değişim ve özgürlük yılı\",\"aile ve sorumluluk yılı\",\"içe dönüş ve bilgelik yılı\",\"güç ve kazanım yılı\",\"t"
+  },
+  {
+   "id": 207,
+   "tur": "js",
+   "tr": "\"aile ve sorumluluk yılı\"",
+   "baglam": "var YS = [null,\"yeni başlangıçlar yılı\",\"ilişkiler ve sabır yılı\",\"ifade ve sosyallik yılı\",\"emek ve temel yılı\",\"değişim ve özgürlük yılı\",\"aile ve sorumluluk yılı\",\"içe dönüş ve bilgelik yılı\",\"güç ve kazanım yılı\",\"tamamlanma yılı\"];"
+  },
+  {
+   "id": 208,
+   "tur": "js",
+   "tr": "\"içe dönüş ve bilgelik yılı\"",
+   "baglam": "ngıçlar yılı\",\"ilişkiler ve sabır yılı\",\"ifade ve sosyallik yılı\",\"emek ve temel yılı\",\"değişim ve özgürlük yılı\",\"aile ve sorumluluk yılı\",\"içe dönüş ve bilgelik yılı\",\"güç ve kazanım yılı\",\"tamamlanma yılı\"];"
+  },
+  {
+   "id": 209,
+   "tur": "js",
+   "tr": "\"güç ve kazanım yılı\"",
+   "baglam": "abır yılı\",\"ifade ve sosyallik yılı\",\"emek ve temel yılı\",\"değişim ve özgürlük yılı\",\"aile ve sorumluluk yılı\",\"içe dönüş ve bilgelik yılı\",\"güç ve kazanım yılı\",\"tamamlanma yılı\"];"
+  },
+  {
+   "id": 210,
+   "tur": "js",
+   "tr": "\"tamamlanma yılı\"",
+   "baglam": "osyallik yılı\",\"emek ve temel yılı\",\"değişim ve özgürlük yılı\",\"aile ve sorumluluk yılı\",\"içe dönüş ve bilgelik yılı\",\"güç ve kazanım yılı\",\"tamamlanma yılı\"];"
+  },
+  {
+   "id": 211,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "  var PL = [[\"Güneş\",\"Sun\",\"☉\"],[\"Ay\",\"Moon\",\"☽\"],[\"Merkür\",\"Mercury\",\"☿\"],[\"Venüs\",\"Venus\",\"♀\"],[\"M"
+  },
+  {
+   "id": 212,
+   "tur": "js",
+   "tr": "\"Sun\"",
+   "baglam": "  var PL = [[\"Güneş\",\"Sun\",\"☉\"],[\"Ay\",\"Moon\",\"☽\"],[\"Merkür\",\"Mercury\",\"☿\"],[\"Venüs\",\"Venus\",\"♀\"],[\"Mars\",\""
+  },
+  {
+   "id": 213,
+   "tur": "js",
+   "tr": "\"Ay\"",
+   "baglam": "  var PL = [[\"Güneş\",\"Sun\",\"☉\"],[\"Ay\",\"Moon\",\"☽\"],[\"Merkür\",\"Mercury\",\"☿\"],[\"Venüs\",\"Venus\",\"♀\"],[\"Mars\",\"Mars\",\"♂\"],"
+  },
+  {
+   "id": 214,
+   "tur": "js",
+   "tr": "\"Moon\"",
+   "baglam": "  var PL = [[\"Güneş\",\"Sun\",\"☉\"],[\"Ay\",\"Moon\",\"☽\"],[\"Merkür\",\"Mercury\",\"☿\"],[\"Venüs\",\"Venus\",\"♀\"],[\"Mars\",\"Mars\",\"♂\"],[\"Jüpit"
+  },
+  {
+   "id": 215,
+   "tur": "js",
+   "tr": "\"Merkür\"",
+   "baglam": "  var PL = [[\"Güneş\",\"Sun\",\"☉\"],[\"Ay\",\"Moon\",\"☽\"],[\"Merkür\",\"Mercury\",\"☿\"],[\"Venüs\",\"Venus\",\"♀\"],[\"Mars\",\"Mars\",\"♂\"],[\"Jüpiter\",\"Jupiter\",\""
+  },
+  {
+   "id": 216,
+   "tur": "js",
+   "tr": "\"Mercury\"",
+   "baglam": "  var PL = [[\"Güneş\",\"Sun\",\"☉\"],[\"Ay\",\"Moon\",\"☽\"],[\"Merkür\",\"Mercury\",\"☿\"],[\"Venüs\",\"Venus\",\"♀\"],[\"Mars\",\"Mars\",\"♂\"],[\"Jüpiter\",\"Jupiter\",\"♃\"],[\"Satü"
+  },
+  {
+   "id": 217,
+   "tur": "js",
+   "tr": "\"Venüs\"",
+   "baglam": "  var PL = [[\"Güneş\",\"Sun\",\"☉\"],[\"Ay\",\"Moon\",\"☽\"],[\"Merkür\",\"Mercury\",\"☿\"],[\"Venüs\",\"Venus\",\"♀\"],[\"Mars\",\"Mars\",\"♂\"],[\"Jüpiter\",\"Jupiter\",\"♃\"],[\"Satürn\",\"Saturn\",\""
+  },
+  {
+   "id": 218,
+   "tur": "js",
+   "tr": "\"Venus\"",
+   "baglam": "  var PL = [[\"Güneş\",\"Sun\",\"☉\"],[\"Ay\",\"Moon\",\"☽\"],[\"Merkür\",\"Mercury\",\"☿\"],[\"Venüs\",\"Venus\",\"♀\"],[\"Mars\",\"Mars\",\"♂\"],[\"Jüpiter\",\"Jupiter\",\"♃\"],[\"Satürn\",\"Saturn\",\"♄\"],[\"Ur"
+  },
+  {
+   "id": 219,
+   "tur": "js",
+   "tr": "\"Mars\"",
+   "baglam": "  var PL = [[\"Güneş\",\"Sun\",\"☉\"],[\"Ay\",\"Moon\",\"☽\"],[\"Merkür\",\"Mercury\",\"☿\"],[\"Venüs\",\"Venus\",\"♀\"],[\"Mars\",\"Mars\",\"♂\"],[\"Jüpiter\",\"Jupiter\",\"♃\"],[\"Satürn\",\"Saturn\",\"♄\"],[\"Uranüs\",\"Uranus"
+  },
+  {
+   "id": 220,
+   "tur": "js",
+   "tr": "\"Mars\"",
+   "baglam": "  var PL = [[\"Güneş\",\"Sun\",\"☉\"],[\"Ay\",\"Moon\",\"☽\"],[\"Merkür\",\"Mercury\",\"☿\"],[\"Venüs\",\"Venus\",\"♀\"],[\"Mars\",\"Mars\",\"♂\"],[\"Jüpiter\",\"Jupiter\",\"♃\"],[\"Satürn\",\"Saturn\",\"♄\"],[\"Uranüs\",\"Uranus\",\"♅\"],"
+  },
+  {
+   "id": 221,
+   "tur": "js",
+   "tr": "\"Jüpiter\"",
+   "baglam": "  var PL = [[\"Güneş\",\"Sun\",\"☉\"],[\"Ay\",\"Moon\",\"☽\"],[\"Merkür\",\"Mercury\",\"☿\"],[\"Venüs\",\"Venus\",\"♀\"],[\"Mars\",\"Mars\",\"♂\"],[\"Jüpiter\",\"Jupiter\",\"♃\"],[\"Satürn\",\"Saturn\",\"♄\"],[\"Uranüs\",\"Uranus\",\"♅\"],[\"Neptün\",\"Neptu"
+  },
+  {
+   "id": 222,
+   "tur": "js",
+   "tr": "\"Jupiter\"",
+   "baglam": "  var PL = [[\"Güneş\",\"Sun\",\"☉\"],[\"Ay\",\"Moon\",\"☽\"],[\"Merkür\",\"Mercury\",\"☿\"],[\"Venüs\",\"Venus\",\"♀\"],[\"Mars\",\"Mars\",\"♂\"],[\"Jüpiter\",\"Jupiter\",\"♃\"],[\"Satürn\",\"Saturn\",\"♄\"],[\"Uranüs\",\"Uranus\",\"♅\"],[\"Neptün\",\"Neptune\",\"♆\"],["
+  },
+  {
+   "id": 223,
+   "tur": "js",
+   "tr": "\"Satürn\"",
+   "baglam": "r PL = [[\"Güneş\",\"Sun\",\"☉\"],[\"Ay\",\"Moon\",\"☽\"],[\"Merkür\",\"Mercury\",\"☿\"],[\"Venüs\",\"Venus\",\"♀\"],[\"Mars\",\"Mars\",\"♂\"],[\"Jüpiter\",\"Jupiter\",\"♃\"],[\"Satürn\",\"Saturn\",\"♄\"],[\"Uranüs\",\"Uranus\",\"♅\"],[\"Neptün\",\"Neptune\",\"♆\"],[\"Plüton\",\"Pluto"
+  },
+  {
+   "id": 224,
+   "tur": "js",
+   "tr": "\"Saturn\"",
+   "baglam": "\"Güneş\",\"Sun\",\"☉\"],[\"Ay\",\"Moon\",\"☽\"],[\"Merkür\",\"Mercury\",\"☿\"],[\"Venüs\",\"Venus\",\"♀\"],[\"Mars\",\"Mars\",\"♂\"],[\"Jüpiter\",\"Jupiter\",\"♃\"],[\"Satürn\",\"Saturn\",\"♄\"],[\"Uranüs\",\"Uranus\",\"♅\"],[\"Neptün\",\"Neptune\",\"♆\"],[\"Plüton\",\"Pluto\",\"♇\"]];"
+  },
+  {
+   "id": 225,
+   "tur": "js",
+   "tr": "\"Uranüs\"",
+   "baglam": "☉\"],[\"Ay\",\"Moon\",\"☽\"],[\"Merkür\",\"Mercury\",\"☿\"],[\"Venüs\",\"Venus\",\"♀\"],[\"Mars\",\"Mars\",\"♂\"],[\"Jüpiter\",\"Jupiter\",\"♃\"],[\"Satürn\",\"Saturn\",\"♄\"],[\"Uranüs\",\"Uranus\",\"♅\"],[\"Neptün\",\"Neptune\",\"♆\"],[\"Plüton\",\"Pluto\",\"♇\"]];"
+  },
+  {
+   "id": 226,
+   "tur": "js",
+   "tr": "\"Uranus\"",
+   "baglam": ",\"Moon\",\"☽\"],[\"Merkür\",\"Mercury\",\"☿\"],[\"Venüs\",\"Venus\",\"♀\"],[\"Mars\",\"Mars\",\"♂\"],[\"Jüpiter\",\"Jupiter\",\"♃\"],[\"Satürn\",\"Saturn\",\"♄\"],[\"Uranüs\",\"Uranus\",\"♅\"],[\"Neptün\",\"Neptune\",\"♆\"],[\"Plüton\",\"Pluto\",\"♇\"]];"
+  },
+  {
+   "id": 227,
+   "tur": "js",
+   "tr": "\"Neptün\"",
+   "baglam": "Merkür\",\"Mercury\",\"☿\"],[\"Venüs\",\"Venus\",\"♀\"],[\"Mars\",\"Mars\",\"♂\"],[\"Jüpiter\",\"Jupiter\",\"♃\"],[\"Satürn\",\"Saturn\",\"♄\"],[\"Uranüs\",\"Uranus\",\"♅\"],[\"Neptün\",\"Neptune\",\"♆\"],[\"Plüton\",\"Pluto\",\"♇\"]];"
+  },
+  {
+   "id": 228,
+   "tur": "js",
+   "tr": "\"Neptune\"",
+   "baglam": "Mercury\",\"☿\"],[\"Venüs\",\"Venus\",\"♀\"],[\"Mars\",\"Mars\",\"♂\"],[\"Jüpiter\",\"Jupiter\",\"♃\"],[\"Satürn\",\"Saturn\",\"♄\"],[\"Uranüs\",\"Uranus\",\"♅\"],[\"Neptün\",\"Neptune\",\"♆\"],[\"Plüton\",\"Pluto\",\"♇\"]];"
+  },
+  {
+   "id": 229,
+   "tur": "js",
+   "tr": "\"Plüton\"",
+   "baglam": "Venüs\",\"Venus\",\"♀\"],[\"Mars\",\"Mars\",\"♂\"],[\"Jüpiter\",\"Jupiter\",\"♃\"],[\"Satürn\",\"Saturn\",\"♄\"],[\"Uranüs\",\"Uranus\",\"♅\"],[\"Neptün\",\"Neptune\",\"♆\"],[\"Plüton\",\"Pluto\",\"♇\"]];"
+  },
+  {
+   "id": 230,
+   "tur": "js",
+   "tr": "\"Pluto\"",
+   "baglam": "enus\",\"♀\"],[\"Mars\",\"Mars\",\"♂\"],[\"Jüpiter\",\"Jupiter\",\"♃\"],[\"Satürn\",\"Saturn\",\"♄\"],[\"Uranüs\",\"Uranus\",\"♅\"],[\"Neptün\",\"Neptune\",\"♆\"],[\"Plüton\",\"Pluto\",\"♇\"]];"
+  },
+  {
+   "id": 231,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "  var TP = {\"Güneş\":\"Bugün ilgi ve dikkat\",\"Merkür\":\"Mesajlar, telefonlar ve konuşmalar\",\"Venüs\":\"T"
+  },
+  {
+   "id": 232,
+   "tur": "js",
+   "tr": "\"Bugün ilgi ve dikkat\"",
+   "baglam": "  var TP = {\"Güneş\":\"Bugün ilgi ve dikkat\",\"Merkür\":\"Mesajlar, telefonlar ve konuşmalar\",\"Venüs\":\"Tatlı sözler, keyif ve a"
+  },
+  {
+   "id": 233,
+   "tur": "js",
+   "tr": "\"Merkür\"",
+   "baglam": "  var TP = {\"Güneş\":\"Bugün ilgi ve dikkat\",\"Merkür\":\"Mesajlar, telefonlar ve konuşmalar\",\"Venüs\":\"Tatlı sözler, keyif ve alışveriş "
+  },
+  {
+   "id": 234,
+   "tur": "js",
+   "tr": "\"Mesajlar, telefonlar ve konuşmalar\"",
+   "baglam": "  var TP = {\"Güneş\":\"Bugün ilgi ve dikkat\",\"Merkür\":\"Mesajlar, telefonlar ve konuşmalar\",\"Venüs\":\"Tatlı sözler, keyif ve alışveriş isteği\",\"Mars\":\"Hız, sabırsızlık ve y"
+  },
+  {
+   "id": 235,
+   "tur": "js",
+   "tr": "\"Venüs\"",
+   "baglam": "  var TP = {\"Güneş\":\"Bugün ilgi ve dikkat\",\"Merkür\":\"Mesajlar, telefonlar ve konuşmalar\",\"Venüs\":\"Tatlı sözler, keyif ve alışveriş isteği\",\"Mars\":\"Hız, sabırsızlık ve yüksek en"
+  },
+  {
+   "id": 236,
+   "tur": "js",
+   "tr": "\"Tatlı sözler, keyif ve alışveriş isteği\"",
+   "baglam": "  var TP = {\"Güneş\":\"Bugün ilgi ve dikkat\",\"Merkür\":\"Mesajlar, telefonlar ve konuşmalar\",\"Venüs\":\"Tatlı sözler, keyif ve alışveriş isteği\",\"Mars\":\"Hız, sabırsızlık ve yüksek enerji\",\"Jüpiter\":\"Fırsat ve iyi haber ihtim"
+  },
+  {
+   "id": 237,
+   "tur": "js",
+   "tr": "\"Mars\"",
+   "baglam": "  var TP = {\"Güneş\":\"Bugün ilgi ve dikkat\",\"Merkür\":\"Mesajlar, telefonlar ve konuşmalar\",\"Venüs\":\"Tatlı sözler, keyif ve alışveriş isteği\",\"Mars\":\"Hız, sabırsızlık ve yüksek enerji\",\"Jüpiter\":\"Fırsat ve iyi haber ihtimali\",\"S"
+  },
+  {
+   "id": 238,
+   "tur": "js",
+   "tr": "\"Hız, sabırsızlık ve yüksek enerji\"",
+   "baglam": "TP = {\"Güneş\":\"Bugün ilgi ve dikkat\",\"Merkür\":\"Mesajlar, telefonlar ve konuşmalar\",\"Venüs\":\"Tatlı sözler, keyif ve alışveriş isteği\",\"Mars\":\"Hız, sabırsızlık ve yüksek enerji\",\"Jüpiter\":\"Fırsat ve iyi haber ihtimali\",\"Satürn\":\"Sorumluluk, ciddiyet ve bira"
+  },
+  {
+   "id": 239,
+   "tur": "js",
+   "tr": "\"Jüpiter\"",
+   "baglam": ",\"Merkür\":\"Mesajlar, telefonlar ve konuşmalar\",\"Venüs\":\"Tatlı sözler, keyif ve alışveriş isteği\",\"Mars\":\"Hız, sabırsızlık ve yüksek enerji\",\"Jüpiter\":\"Fırsat ve iyi haber ihtimali\",\"Satürn\":\"Sorumluluk, ciddiyet ve biraz gecikme\""
+  },
+  {
+   "id": 240,
+   "tur": "js",
+   "tr": "\"Fırsat ve iyi haber ihtimali\"",
+   "baglam": "\"Mesajlar, telefonlar ve konuşmalar\",\"Venüs\":\"Tatlı sözler, keyif ve alışveriş isteği\",\"Mars\":\"Hız, sabırsızlık ve yüksek enerji\",\"Jüpiter\":\"Fırsat ve iyi haber ihtimali\",\"Satürn\":\"Sorumluluk, ciddiyet ve biraz gecikme\",\"Uranüs\":\"Ani değişiklikler ve"
+  },
+  {
+   "id": 241,
+   "tur": "js",
+   "tr": "\"Satürn\"",
+   "baglam": "alar\",\"Venüs\":\"Tatlı sözler, keyif ve alışveriş isteği\",\"Mars\":\"Hız, sabırsızlık ve yüksek enerji\",\"Jüpiter\":\"Fırsat ve iyi haber ihtimali\",\"Satürn\":\"Sorumluluk, ciddiyet ve biraz gecikme\",\"Uranüs\":\"Ani değişiklikler ve sürprizl"
+  },
+  {
+   "id": 242,
+   "tur": "js",
+   "tr": "\"Sorumluluk, ciddiyet ve biraz gecikme\"",
+   "baglam": "nüs\":\"Tatlı sözler, keyif ve alışveriş isteği\",\"Mars\":\"Hız, sabırsızlık ve yüksek enerji\",\"Jüpiter\":\"Fırsat ve iyi haber ihtimali\",\"Satürn\":\"Sorumluluk, ciddiyet ve biraz gecikme\",\"Uranüs\":\"Ani değişiklikler ve sürprizler\",\"Neptün\":\"Hayaller, duygusallık ve b"
+  },
+  {
+   "id": 243,
+   "tur": "js",
+   "tr": "\"Uranüs\"",
+   "baglam": "steği\",\"Mars\":\"Hız, sabırsızlık ve yüksek enerji\",\"Jüpiter\":\"Fırsat ve iyi haber ihtimali\",\"Satürn\":\"Sorumluluk, ciddiyet ve biraz gecikme\",\"Uranüs\":\"Ani değişiklikler ve sürprizler\",\"Neptün\":\"Hayaller, duygusallık ve biraz dağı"
+  },
+  {
+   "id": 244,
+   "tur": "js",
+   "tr": "\"Ani değişiklikler ve sürprizler\"",
+   "baglam": "ars\":\"Hız, sabırsızlık ve yüksek enerji\",\"Jüpiter\":\"Fırsat ve iyi haber ihtimali\",\"Satürn\":\"Sorumluluk, ciddiyet ve biraz gecikme\",\"Uranüs\":\"Ani değişiklikler ve sürprizler\",\"Neptün\":\"Hayaller, duygusallık ve biraz dağınıklık\",\"Plüton\":\"Yoğun ve derin d"
+  },
+  {
+   "id": 245,
+   "tur": "js",
+   "tr": "\"Neptün\"",
+   "baglam": "nerji\",\"Jüpiter\":\"Fırsat ve iyi haber ihtimali\",\"Satürn\":\"Sorumluluk, ciddiyet ve biraz gecikme\",\"Uranüs\":\"Ani değişiklikler ve sürprizler\",\"Neptün\":\"Hayaller, duygusallık ve biraz dağınıklık\",\"Plüton\":\"Yoğun ve derin duygular\"}"
+  },
+  {
+   "id": 246,
+   "tur": "js",
+   "tr": "\"Hayaller, duygusallık ve biraz dağınıklık\"",
+   "baglam": "üpiter\":\"Fırsat ve iyi haber ihtimali\",\"Satürn\":\"Sorumluluk, ciddiyet ve biraz gecikme\",\"Uranüs\":\"Ani değişiklikler ve sürprizler\",\"Neptün\":\"Hayaller, duygusallık ve biraz dağınıklık\",\"Plüton\":\"Yoğun ve derin duygular\"};"
+  },
+  {
+   "id": 247,
+   "tur": "js",
+   "tr": "\"Plüton\"",
+   "baglam": "rn\":\"Sorumluluk, ciddiyet ve biraz gecikme\",\"Uranüs\":\"Ani değişiklikler ve sürprizler\",\"Neptün\":\"Hayaller, duygusallık ve biraz dağınıklık\",\"Plüton\":\"Yoğun ve derin duygular\"};"
+  },
+  {
+   "id": 248,
+   "tur": "js",
+   "tr": "\"Yoğun ve derin duygular\"",
+   "baglam": "mluluk, ciddiyet ve biraz gecikme\",\"Uranüs\":\"Ani değişiklikler ve sürprizler\",\"Neptün\":\"Hayaller, duygusallık ve biraz dağınıklık\",\"Plüton\":\"Yoğun ve derin duygular\"};"
+  },
+  {
+   "id": 249,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "  var NP = {\"Güneş\":\"kendinle ve özgüveninle ilgili konulara\",\"Ay\":\"duygularına, evine ve ailene\",\""
+  },
+  {
+   "id": 250,
+   "tur": "js",
+   "tr": "\"kendinle ve özgüveninle ilgili konulara\"",
+   "baglam": "  var NP = {\"Güneş\":\"kendinle ve özgüveninle ilgili konulara\",\"Ay\":\"duygularına, evine ve ailene\",\"Merkür\":\"konuşmalarına, derslerine ve yazı"
+  },
+  {
+   "id": 251,
+   "tur": "js",
+   "tr": "\"Ay\"",
+   "baglam": "  var NP = {\"Güneş\":\"kendinle ve özgüveninle ilgili konulara\",\"Ay\":\"duygularına, evine ve ailene\",\"Merkür\":\"konuşmalarına, derslerine ve yazışmala"
+  },
+  {
+   "id": 252,
+   "tur": "js",
+   "tr": "\"duygularına, evine ve ailene\"",
+   "baglam": "  var NP = {\"Güneş\":\"kendinle ve özgüveninle ilgili konulara\",\"Ay\":\"duygularına, evine ve ailene\",\"Merkür\":\"konuşmalarına, derslerine ve yazışmalarına\",\"Venüs\":\"aşk hayatına, il"
+  },
+  {
+   "id": 253,
+   "tur": "js",
+   "tr": "\"Merkür\"",
+   "baglam": "  var NP = {\"Güneş\":\"kendinle ve özgüveninle ilgili konulara\",\"Ay\":\"duygularına, evine ve ailene\",\"Merkür\":\"konuşmalarına, derslerine ve yazışmalarına\",\"Venüs\":\"aşk hayatına, ilişkine ve"
+  },
+  {
+   "id": 254,
+   "tur": "js",
+   "tr": "\"konuşmalarına, derslerine ve yazışmalarına\"",
+   "baglam": "  var NP = {\"Güneş\":\"kendinle ve özgüveninle ilgili konulara\",\"Ay\":\"duygularına, evine ve ailene\",\"Merkür\":\"konuşmalarına, derslerine ve yazışmalarına\",\"Venüs\":\"aşk hayatına, ilişkine ve paraya\",\"Mars\":\"isteklerine ve enerjine\",\"Jü"
+  },
+  {
+   "id": 255,
+   "tur": "js",
+   "tr": "\"Venüs\"",
+   "baglam": "\"Güneş\":\"kendinle ve özgüveninle ilgili konulara\",\"Ay\":\"duygularına, evine ve ailene\",\"Merkür\":\"konuşmalarına, derslerine ve yazışmalarına\",\"Venüs\":\"aşk hayatına, ilişkine ve paraya\",\"Mars\":\"isteklerine ve enerjine\",\"Jüpiter\":\""
+  },
+  {
+   "id": 256,
+   "tur": "js",
+   "tr": "\"aşk hayatına, ilişkine ve paraya\"",
+   "baglam": "\"kendinle ve özgüveninle ilgili konulara\",\"Ay\":\"duygularına, evine ve ailene\",\"Merkür\":\"konuşmalarına, derslerine ve yazışmalarına\",\"Venüs\":\"aşk hayatına, ilişkine ve paraya\",\"Mars\":\"isteklerine ve enerjine\",\"Jüpiter\":\"şansına ve planlarına\",\"Satürn\":\"so"
+  },
+  {
+   "id": 257,
+   "tur": "js",
+   "tr": "\"Mars\"",
+   "baglam": "ulara\",\"Ay\":\"duygularına, evine ve ailene\",\"Merkür\":\"konuşmalarına, derslerine ve yazışmalarına\",\"Venüs\":\"aşk hayatına, ilişkine ve paraya\",\"Mars\":\"isteklerine ve enerjine\",\"Jüpiter\":\"şansına ve planlarına\",\"Satürn\":\"sorumlulu"
+  },
+  {
+   "id": 258,
+   "tur": "js",
+   "tr": "\"isteklerine ve enerjine\"",
+   "baglam": "\"Ay\":\"duygularına, evine ve ailene\",\"Merkür\":\"konuşmalarına, derslerine ve yazışmalarına\",\"Venüs\":\"aşk hayatına, ilişkine ve paraya\",\"Mars\":\"isteklerine ve enerjine\",\"Jüpiter\":\"şansına ve planlarına\",\"Satürn\":\"sorumluluklarına\",\"Yükselen\":\"görün"
+  },
+  {
+   "id": 259,
+   "tur": "js",
+   "tr": "\"Jüpiter\"",
+   "baglam": "e ailene\",\"Merkür\":\"konuşmalarına, derslerine ve yazışmalarına\",\"Venüs\":\"aşk hayatına, ilişkine ve paraya\",\"Mars\":\"isteklerine ve enerjine\",\"Jüpiter\":\"şansına ve planlarına\",\"Satürn\":\"sorumluluklarına\",\"Yükselen\":\"görünüşüne ve i"
+  },
+  {
+   "id": 260,
+   "tur": "js",
+   "tr": "\"şansına ve planlarına\"",
+   "baglam": "\"Merkür\":\"konuşmalarına, derslerine ve yazışmalarına\",\"Venüs\":\"aşk hayatına, ilişkine ve paraya\",\"Mars\":\"isteklerine ve enerjine\",\"Jüpiter\":\"şansına ve planlarına\",\"Satürn\":\"sorumluluklarına\",\"Yükselen\":\"görünüşüne ve insanların sana bakışına\""
+  },
+  {
+   "id": 261,
+   "tur": "js",
+   "tr": "\"Satürn\"",
+   "baglam": " derslerine ve yazışmalarına\",\"Venüs\":\"aşk hayatına, ilişkine ve paraya\",\"Mars\":\"isteklerine ve enerjine\",\"Jüpiter\":\"şansına ve planlarına\",\"Satürn\":\"sorumluluklarına\",\"Yükselen\":\"görünüşüne ve insanların sana bakışına\",\"MC\":\"he"
+  },
+  {
+   "id": 262,
+   "tur": "js",
+   "tr": "\"sorumluluklarına\"",
+   "baglam": "ne ve yazışmalarına\",\"Venüs\":\"aşk hayatına, ilişkine ve paraya\",\"Mars\":\"isteklerine ve enerjine\",\"Jüpiter\":\"şansına ve planlarına\",\"Satürn\":\"sorumluluklarına\",\"Yükselen\":\"görünüşüne ve insanların sana bakışına\",\"MC\":\"hedeflerine ve emeğin"
+  },
+  {
+   "id": 263,
+   "tur": "js",
+   "tr": "\"Yükselen\"",
+   "baglam": "\",\"Venüs\":\"aşk hayatına, ilişkine ve paraya\",\"Mars\":\"isteklerine ve enerjine\",\"Jüpiter\":\"şansına ve planlarına\",\"Satürn\":\"sorumluluklarına\",\"Yükselen\":\"görünüşüne ve insanların sana bakışına\",\"MC\":\"hedeflerine ve emeğine\"};"
+  },
+  {
+   "id": 264,
+   "tur": "js",
+   "tr": "\"görünüşüne ve insanların sana bakışına\"",
+   "baglam": "aşk hayatına, ilişkine ve paraya\",\"Mars\":\"isteklerine ve enerjine\",\"Jüpiter\":\"şansına ve planlarına\",\"Satürn\":\"sorumluluklarına\",\"Yükselen\":\"görünüşüne ve insanların sana bakışına\",\"MC\":\"hedeflerine ve emeğine\"};"
+  },
+  {
+   "id": 265,
+   "tur": "js",
+   "tr": "\"hedeflerine ve emeğine\"",
+   "baglam": "klerine ve enerjine\",\"Jüpiter\":\"şansına ve planlarına\",\"Satürn\":\"sorumluluklarına\",\"Yükselen\":\"görünüşüne ve insanların sana bakışına\",\"MC\":\"hedeflerine ve emeğine\"};"
+  },
+  {
+   "id": 266,
+   "tur": "js",
+   "tr": "\"Kavuşum\"",
+   "baglam": "  var ASP = [[0,\"Kavuşum\",\"☌\",\"kav\",\"doğrudan dokunuyor.\"],[60,\"Sekstil\",\"⚹\",\"uyum\",\"küçük bir kolaylık g"
+  },
+  {
+   "id": 267,
+   "tur": "js",
+   "tr": "\"doğrudan dokunuyor.\"",
+   "baglam": "  var ASP = [[0,\"Kavuşum\",\"☌\",\"kav\",\"doğrudan dokunuyor.\"],[60,\"Sekstil\",\"⚹\",\"uyum\",\"küçük bir kolaylık getiriyor.\"],[90,\"Kare\",\"□\",\"zor\""
+  },
+  {
+   "id": 268,
+   "tur": "js",
+   "tr": "\"Sekstil\"",
+   "baglam": "  var ASP = [[0,\"Kavuşum\",\"☌\",\"kav\",\"doğrudan dokunuyor.\"],[60,\"Sekstil\",\"⚹\",\"uyum\",\"küçük bir kolaylık getiriyor.\"],[90,\"Kare\",\"□\",\"zor\",\"biraz gerginl"
+  },
+  {
+   "id": 269,
+   "tur": "js",
+   "tr": "\"küçük bir kolaylık getiriyor.\"",
+   "baglam": "  var ASP = [[0,\"Kavuşum\",\"☌\",\"kav\",\"doğrudan dokunuyor.\"],[60,\"Sekstil\",\"⚹\",\"uyum\",\"küçük bir kolaylık getiriyor.\"],[90,\"Kare\",\"□\",\"zor\",\"biraz gerginlik katıyor.\"],[120,\"Üçgen\",\"△\",\"uyum\",\"raha"
+  },
+  {
+   "id": 270,
+   "tur": "js",
+   "tr": "\"Kare\"",
+   "baglam": "  var ASP = [[0,\"Kavuşum\",\"☌\",\"kav\",\"doğrudan dokunuyor.\"],[60,\"Sekstil\",\"⚹\",\"uyum\",\"küçük bir kolaylık getiriyor.\"],[90,\"Kare\",\"□\",\"zor\",\"biraz gerginlik katıyor.\"],[120,\"Üçgen\",\"△\",\"uyum\",\"rahatça akıyor.\""
+  },
+  {
+   "id": 271,
+   "tur": "js",
+   "tr": "\"biraz gerginlik katıyor.\"",
+   "baglam": "  var ASP = [[0,\"Kavuşum\",\"☌\",\"kav\",\"doğrudan dokunuyor.\"],[60,\"Sekstil\",\"⚹\",\"uyum\",\"küçük bir kolaylık getiriyor.\"],[90,\"Kare\",\"□\",\"zor\",\"biraz gerginlik katıyor.\"],[120,\"Üçgen\",\"△\",\"uyum\",\"rahatça akıyor.\"],[180,\"Karşıt\",\"☍\",\"zor\",\"başka biri"
+  },
+  {
+   "id": 272,
+   "tur": "js",
+   "tr": "\"Üçgen\"",
+   "baglam": "kav\",\"doğrudan dokunuyor.\"],[60,\"Sekstil\",\"⚹\",\"uyum\",\"küçük bir kolaylık getiriyor.\"],[90,\"Kare\",\"□\",\"zor\",\"biraz gerginlik katıyor.\"],[120,\"Üçgen\",\"△\",\"uyum\",\"rahatça akıyor.\"],[180,\"Karşıt\",\"☍\",\"zor\",\"başka biri üzerinden dok"
+  },
+  {
+   "id": 273,
+   "tur": "js",
+   "tr": "\"rahatça akıyor.\"",
+   "baglam": "nuyor.\"],[60,\"Sekstil\",\"⚹\",\"uyum\",\"küçük bir kolaylık getiriyor.\"],[90,\"Kare\",\"□\",\"zor\",\"biraz gerginlik katıyor.\"],[120,\"Üçgen\",\"△\",\"uyum\",\"rahatça akıyor.\"],[180,\"Karşıt\",\"☍\",\"zor\",\"başka biri üzerinden dokunuyor.\"]];"
+  },
+  {
+   "id": 274,
+   "tur": "js",
+   "tr": "\"Karşıt\"",
+   "baglam": "⚹\",\"uyum\",\"küçük bir kolaylık getiriyor.\"],[90,\"Kare\",\"□\",\"zor\",\"biraz gerginlik katıyor.\"],[120,\"Üçgen\",\"△\",\"uyum\",\"rahatça akıyor.\"],[180,\"Karşıt\",\"☍\",\"zor\",\"başka biri üzerinden dokunuyor.\"]];"
+  },
+  {
+   "id": 275,
+   "tur": "js",
+   "tr": "\"başka biri üzerinden dokunuyor.\"",
+   "baglam": "r kolaylık getiriyor.\"],[90,\"Kare\",\"□\",\"zor\",\"biraz gerginlik katıyor.\"],[120,\"Üçgen\",\"△\",\"uyum\",\"rahatça akıyor.\"],[180,\"Karşıt\",\"☍\",\"zor\",\"başka biri üzerinden dokunuyor.\"]];"
+  },
+  {
+   "id": 276,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "    uyum:{\"Güneş\":\"Fark edilmek için iyi bir gün; ertelediğin bir şeyi ortaya koyabilirsin.\",\"Mer"
+  },
+  {
+   "id": 277,
+   "tur": "js",
+   "tr": "\"Fark edilmek için iyi bir gün; ertelediğin bir şeyi ortaya koyabilirsin.\"",
+   "baglam": "    uyum:{\"Güneş\":\"Fark edilmek için iyi bir gün; ertelediğin bir şeyi ortaya koyabilirsin.\",\"Merkür\":\"Beklediğin bir mesaj ya da arama gelebilir; ertelediğin konuşmayı yap"
+  },
+  {
+   "id": 278,
+   "tur": "js",
+   "tr": "\"Merkür\"",
+   "baglam": "    uyum:{\"Güneş\":\"Fark edilmek için iyi bir gün; ertelediğin bir şeyi ortaya koyabilirsin.\",\"Merkür\":\"Beklediğin bir mesaj ya da arama gelebilir; ertelediğin konuşmayı yapmak kolay"
+  },
+  {
+   "id": 279,
+   "tur": "js",
+   "tr": "\"Beklediğin bir mesaj ya da arama gelebilir; ertelediğin konuşmayı yapmak kolaylaşır.\"",
+   "baglam": "    uyum:{\"Güneş\":\"Fark edilmek için iyi bir gün; ertelediğin bir şeyi ortaya koyabilirsin.\",\"Merkür\":\"Beklediğin bir mesaj ya da arama gelebilir; ertelediğin konuşmayı yapmak kolaylaşır.\",\"Venüs\":\"Sevdiğin biriyle buluşmak, kendine küçük bir şey almak ya da güzel bir"
+  },
+  {
+   "id": 280,
+   "tur": "js",
+   "tr": "\"Venüs\"",
+   "baglam": " ertelediğin bir şeyi ortaya koyabilirsin.\",\"Merkür\":\"Beklediğin bir mesaj ya da arama gelebilir; ertelediğin konuşmayı yapmak kolaylaşır.\",\"Venüs\":\"Sevdiğin biriyle buluşmak, kendine küçük bir şey almak ya da güzel bir yemek i"
+  },
+  {
+   "id": 281,
+   "tur": "js",
+   "tr": "\"Sevdiğin biriyle buluşmak, kendine küçük bir şey almak ya da güzel bir yemek iyi gelir.\"",
+   "baglam": "iğin bir şeyi ortaya koyabilirsin.\",\"Merkür\":\"Beklediğin bir mesaj ya da arama gelebilir; ertelediğin konuşmayı yapmak kolaylaşır.\",\"Venüs\":\"Sevdiğin biriyle buluşmak, kendine küçük bir şey almak ya da güzel bir yemek iyi gelir.\",\"Mars\":\"Enerjin yüksek; ertelediğin bir işi bitirmek ya da yürüyüşe çıkmak için"
+  },
+  {
+   "id": 282,
+   "tur": "js",
+   "tr": "\"Mars\"",
+   "baglam": "ertelediğin konuşmayı yapmak kolaylaşır.\",\"Venüs\":\"Sevdiğin biriyle buluşmak, kendine küçük bir şey almak ya da güzel bir yemek iyi gelir.\",\"Mars\":\"Enerjin yüksek; ertelediğin bir işi bitirmek ya da yürüyüşe çıkmak için iyi bi"
+  },
+  {
+   "id": 283,
+   "tur": "js",
+   "tr": "\"Enerjin yüksek; ertelediğin bir işi bitirmek ya da yürüyüşe çıkmak için iyi bir gün.\"",
+   "baglam": "iğin konuşmayı yapmak kolaylaşır.\",\"Venüs\":\"Sevdiğin biriyle buluşmak, kendine küçük bir şey almak ya da güzel bir yemek iyi gelir.\",\"Mars\":\"Enerjin yüksek; ertelediğin bir işi bitirmek ya da yürüyüşe çıkmak için iyi bir gün.\",\"Jüpiter\":\"Bir teklif ya da iyi bir haber gelebilir; evet demeye açık ol.\",\"Sat"
+  },
+  {
+   "id": 284,
+   "tur": "js",
+   "tr": "\"Jüpiter\"",
+   "baglam": "r şey almak ya da güzel bir yemek iyi gelir.\",\"Mars\":\"Enerjin yüksek; ertelediğin bir işi bitirmek ya da yürüyüşe çıkmak için iyi bir gün.\",\"Jüpiter\":\"Bir teklif ya da iyi bir haber gelebilir; evet demeye açık ol.\",\"Satürn\":\"Uzun"
+  },
+  {
+   "id": 285,
+   "tur": "js",
+   "tr": "\"Bir teklif ya da iyi bir haber gelebilir; evet demeye açık ol.\"",
+   "baglam": "k ya da güzel bir yemek iyi gelir.\",\"Mars\":\"Enerjin yüksek; ertelediğin bir işi bitirmek ya da yürüyüşe çıkmak için iyi bir gün.\",\"Jüpiter\":\"Bir teklif ya da iyi bir haber gelebilir; evet demeye açık ol.\",\"Satürn\":\"Uzun süredir uğraştığın bir işte somut bir adım atabilirsin.\",\"Uranüs"
+  },
+  {
+   "id": 286,
+   "tur": "js",
+   "tr": "\"Satürn\"",
+   "baglam": "ediğin bir işi bitirmek ya da yürüyüşe çıkmak için iyi bir gün.\",\"Jüpiter\":\"Bir teklif ya da iyi bir haber gelebilir; evet demeye açık ol.\",\"Satürn\":\"Uzun süredir uğraştığın bir işte somut bir adım atabilirsin.\",\"Uranüs\":\"Plan d"
+  },
+  {
+   "id": 287,
+   "tur": "js",
+   "tr": "\"Uzun süredir uğraştığın bir işte somut bir adım atabilirsin.\"",
+   "baglam": "r işi bitirmek ya da yürüyüşe çıkmak için iyi bir gün.\",\"Jüpiter\":\"Bir teklif ya da iyi bir haber gelebilir; evet demeye açık ol.\",\"Satürn\":\"Uzun süredir uğraştığın bir işte somut bir adım atabilirsin.\",\"Uranüs\":\"Plan dışı bir gelişme hoş bir sürprize dönüşebilir; rutini kırmayı de"
+  },
+  {
+   "id": 288,
+   "tur": "js",
+   "tr": "\"Uranüs\"",
+   "baglam": "r\":\"Bir teklif ya da iyi bir haber gelebilir; evet demeye açık ol.\",\"Satürn\":\"Uzun süredir uğraştığın bir işte somut bir adım atabilirsin.\",\"Uranüs\":\"Plan dışı bir gelişme hoş bir sürprize dönüşebilir; rutini kırmayı dene.\",\"Nep"
+  },
+  {
+   "id": 289,
+   "tur": "js",
+   "tr": "\"Plan dışı bir gelişme hoş bir sürprize dönüşebilir; rutini kırmayı dene.\"",
+   "baglam": "eklif ya da iyi bir haber gelebilir; evet demeye açık ol.\",\"Satürn\":\"Uzun süredir uğraştığın bir işte somut bir adım atabilirsin.\",\"Uranüs\":\"Plan dışı bir gelişme hoş bir sürprize dönüşebilir; rutini kırmayı dene.\",\"Neptün\":\"Müzik, film ya da hayal kurmak için güzel bir an; sezgilerin güçlü.\","
+  },
+  {
+   "id": 290,
+   "tur": "js",
+   "tr": "\"Neptün\"",
+   "baglam": "üredir uğraştığın bir işte somut bir adım atabilirsin.\",\"Uranüs\":\"Plan dışı bir gelişme hoş bir sürprize dönüşebilir; rutini kırmayı dene.\",\"Neptün\":\"Müzik, film ya da hayal kurmak için güzel bir an; sezgilerin güçlü.\",\"Plüton\":"
+  },
+  {
+   "id": 291,
+   "tur": "js",
+   "tr": "\"Müzik, film ya da hayal kurmak için güzel bir an; sezgilerin güçlü.\"",
+   "baglam": "raştığın bir işte somut bir adım atabilirsin.\",\"Uranüs\":\"Plan dışı bir gelişme hoş bir sürprize dönüşebilir; rutini kırmayı dene.\",\"Neptün\":\"Müzik, film ya da hayal kurmak için güzel bir an; sezgilerin güçlü.\",\"Plüton\":\"Seni yoran bir şeyi bırakmak bugün daha kolay olabilir.\"},"
+  },
+  {
+   "id": 292,
+   "tur": "js",
+   "tr": "\"Plüton\"",
+   "baglam": " gelişme hoş bir sürprize dönüşebilir; rutini kırmayı dene.\",\"Neptün\":\"Müzik, film ya da hayal kurmak için güzel bir an; sezgilerin güçlü.\",\"Plüton\":\"Seni yoran bir şeyi bırakmak bugün daha kolay olabilir.\"},"
+  },
+  {
+   "id": 293,
+   "tur": "js",
+   "tr": "\"Seni yoran bir şeyi bırakmak bugün daha kolay olabilir.\"",
+   "baglam": "hoş bir sürprize dönüşebilir; rutini kırmayı dene.\",\"Neptün\":\"Müzik, film ya da hayal kurmak için güzel bir an; sezgilerin güçlü.\",\"Plüton\":\"Seni yoran bir şeyi bırakmak bugün daha kolay olabilir.\"},"
+  },
+  {
+   "id": 294,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "    zor:{\"Güneş\":\"İnatlaşmaya müsait bir gün; haklı çıkmak yerine sonuca bak.\",\"Merkür\":\"Yanlış "
+  },
+  {
+   "id": 295,
+   "tur": "js",
+   "tr": "\"İnatlaşmaya müsait bir gün; haklı çıkmak yerine sonuca bak.\"",
+   "baglam": "    zor:{\"Güneş\":\"İnatlaşmaya müsait bir gün; haklı çıkmak yerine sonuca bak.\",\"Merkür\":\"Yanlış anlaşılmaya açık bir gün; önemli mesajı göndermeden bir kez da"
+  },
+  {
+   "id": 296,
+   "tur": "js",
+   "tr": "\"Merkür\"",
+   "baglam": "    zor:{\"Güneş\":\"İnatlaşmaya müsait bir gün; haklı çıkmak yerine sonuca bak.\",\"Merkür\":\"Yanlış anlaşılmaya açık bir gün; önemli mesajı göndermeden bir kez daha oku.\","
+  },
+  {
+   "id": 297,
+   "tur": "js",
+   "tr": "\"Yanlış anlaşılmaya açık bir gün; önemli mesajı göndermeden bir kez daha oku.\"",
+   "baglam": "    zor:{\"Güneş\":\"İnatlaşmaya müsait bir gün; haklı çıkmak yerine sonuca bak.\",\"Merkür\":\"Yanlış anlaşılmaya açık bir gün; önemli mesajı göndermeden bir kez daha oku.\",\"Venüs\":\"Kırgınlık birikebilir; beklentini açıkça söylemek iyi gelir. Gereksiz "
+  },
+  {
+   "id": 298,
+   "tur": "js",
+   "tr": "\"Venüs\"",
+   "baglam": "ya müsait bir gün; haklı çıkmak yerine sonuca bak.\",\"Merkür\":\"Yanlış anlaşılmaya açık bir gün; önemli mesajı göndermeden bir kez daha oku.\",\"Venüs\":\"Kırgınlık birikebilir; beklentini açıkça söylemek iyi gelir. Gereksiz harcamay"
+  },
+  {
+   "id": 299,
+   "tur": "js",
+   "tr": "\"Kırgınlık birikebilir; beklentini açıkça söylemek iyi gelir. Gereksiz harcamaya dikkat.\"",
+   "baglam": "t bir gün; haklı çıkmak yerine sonuca bak.\",\"Merkür\":\"Yanlış anlaşılmaya açık bir gün; önemli mesajı göndermeden bir kez daha oku.\",\"Venüs\":\"Kırgınlık birikebilir; beklentini açıkça söylemek iyi gelir. Gereksiz harcamaya dikkat.\",\"Mars\":\"Çabuk sinirlenebilirsin; trafikte ve tartışmalarda sakin kalmaya çalış."
+  },
+  {
+   "id": 300,
+   "tur": "js",
+   "tr": "\"Mars\"",
+   "baglam": "mli mesajı göndermeden bir kez daha oku.\",\"Venüs\":\"Kırgınlık birikebilir; beklentini açıkça söylemek iyi gelir. Gereksiz harcamaya dikkat.\",\"Mars\":\"Çabuk sinirlenebilirsin; trafikte ve tartışmalarda sakin kalmaya çalış.\",\"Jüpi"
+  },
+  {
+   "id": 301,
+   "tur": "js",
+   "tr": "\"Çabuk sinirlenebilirsin; trafikte ve tartışmalarda sakin kalmaya çalış.\"",
+   "baglam": "ajı göndermeden bir kez daha oku.\",\"Venüs\":\"Kırgınlık birikebilir; beklentini açıkça söylemek iyi gelir. Gereksiz harcamaya dikkat.\",\"Mars\":\"Çabuk sinirlenebilirsin; trafikte ve tartışmalarda sakin kalmaya çalış.\",\"Jüpiter\":\"Fazla söz vermeye ve fazla harcamaya müsait bir gün; abartıya kaçma."
+  },
+  {
+   "id": 302,
+   "tur": "js",
+   "tr": "\"Jüpiter\"",
+   "baglam": "ini açıkça söylemek iyi gelir. Gereksiz harcamaya dikkat.\",\"Mars\":\"Çabuk sinirlenebilirsin; trafikte ve tartışmalarda sakin kalmaya çalış.\",\"Jüpiter\":\"Fazla söz vermeye ve fazla harcamaya müsait bir gün; abartıya kaçma.\",\"Satürn\""
+  },
+  {
+   "id": 303,
+   "tur": "js",
+   "tr": "\"Fazla söz vermeye ve fazla harcamaya müsait bir gün; abartıya kaçma.\"",
+   "baglam": " söylemek iyi gelir. Gereksiz harcamaya dikkat.\",\"Mars\":\"Çabuk sinirlenebilirsin; trafikte ve tartışmalarda sakin kalmaya çalış.\",\"Jüpiter\":\"Fazla söz vermeye ve fazla harcamaya müsait bir gün; abartıya kaçma.\",\"Satürn\":\"İşler yavaş ilerleyebilir; her şeyi tek başına yüklenme.\",\"Uranüs\":\"A"
+  },
+  {
+   "id": 304,
+   "tur": "js",
+   "tr": "\"Satürn\"",
+   "baglam": "ebilirsin; trafikte ve tartışmalarda sakin kalmaya çalış.\",\"Jüpiter\":\"Fazla söz vermeye ve fazla harcamaya müsait bir gün; abartıya kaçma.\",\"Satürn\":\"İşler yavaş ilerleyebilir; her şeyi tek başına yüklenme.\",\"Uranüs\":\"Ani kararl"
+  },
+  {
+   "id": 305,
+   "tur": "js",
+   "tr": "\"İşler yavaş ilerleyebilir; her şeyi tek başına yüklenme.\"",
+   "baglam": "; trafikte ve tartışmalarda sakin kalmaya çalış.\",\"Jüpiter\":\"Fazla söz vermeye ve fazla harcamaya müsait bir gün; abartıya kaçma.\",\"Satürn\":\"İşler yavaş ilerleyebilir; her şeyi tek başına yüklenme.\",\"Uranüs\":\"Ani kararları bir gece beklet; planların son anda değişebilir.\",\"Nept"
+  },
+  {
+   "id": 306,
+   "tur": "js",
+   "tr": "\"Uranüs\"",
+   "baglam": ":\"Fazla söz vermeye ve fazla harcamaya müsait bir gün; abartıya kaçma.\",\"Satürn\":\"İşler yavaş ilerleyebilir; her şeyi tek başına yüklenme.\",\"Uranüs\":\"Ani kararları bir gece beklet; planların son anda değişebilir.\",\"Neptün\":\"Kafa"
+  },
+  {
+   "id": 307,
+   "tur": "js",
+   "tr": "\"Ani kararları bir gece beklet; planların son anda değişebilir.\"",
+   "baglam": "öz vermeye ve fazla harcamaya müsait bir gün; abartıya kaçma.\",\"Satürn\":\"İşler yavaş ilerleyebilir; her şeyi tek başına yüklenme.\",\"Uranüs\":\"Ani kararları bir gece beklet; planların son anda değişebilir.\",\"Neptün\":\"Kafan biraz dağınık olabilir; önemli kararı netleşince ver.\",\"Plüton\""
+  },
+  {
+   "id": 308,
+   "tur": "js",
+   "tr": "\"Neptün\"",
+   "baglam": "atürn\":\"İşler yavaş ilerleyebilir; her şeyi tek başına yüklenme.\",\"Uranüs\":\"Ani kararları bir gece beklet; planların son anda değişebilir.\",\"Neptün\":\"Kafan biraz dağınık olabilir; önemli kararı netleşince ver.\",\"Plüton\":\"Kontrol"
+  },
+  {
+   "id": 309,
+   "tur": "js",
+   "tr": "\"Kafan biraz dağınık olabilir; önemli kararı netleşince ver.\"",
+   "baglam": "şler yavaş ilerleyebilir; her şeyi tek başına yüklenme.\",\"Uranüs\":\"Ani kararları bir gece beklet; planların son anda değişebilir.\",\"Neptün\":\"Kafan biraz dağınık olabilir; önemli kararı netleşince ver.\",\"Plüton\":\"Kontrol etmeye çalıştığın bir konu seni yorabilir; biraz bırakmayı de"
+  },
+  {
+   "id": 310,
+   "tur": "js",
+   "tr": "\"Plüton\"",
+   "baglam": "üs\":\"Ani kararları bir gece beklet; planların son anda değişebilir.\",\"Neptün\":\"Kafan biraz dağınık olabilir; önemli kararı netleşince ver.\",\"Plüton\":\"Kontrol etmeye çalıştığın bir konu seni yorabilir; biraz bırakmayı dene.\"}};"
+  },
+  {
+   "id": 311,
+   "tur": "js",
+   "tr": "\"Kontrol etmeye çalıştığın bir konu seni yorabilir; biraz bırakmayı dene.\"",
+   "baglam": "kararları bir gece beklet; planların son anda değişebilir.\",\"Neptün\":\"Kafan biraz dağınık olabilir; önemli kararı netleşince ver.\",\"Plüton\":\"Kontrol etmeye çalıştığın bir konu seni yorabilir; biraz bırakmayı dene.\"}};"
+  },
+  {
+   "id": 312,
+   "tur": "js",
+   "tr": "\"]/g,function(c){return {\"",
+   "baglam": "  function esc(s){ return String(s == null ? \"\" : s).replace(/[&<>\"]/g,function(c){return {\"&\":\"&amp;\",\"<\":\"&lt;\",\">\":\"&gt;\",'\"':\"&quot;\"}[c];}); }"
+  },
+  {
+   "id": 313,
+   "tur": "js",
+   "tr": "\"Sun\"",
+   "baglam": "  function lon(body, d){ if(body === \"Sun\") return A.SunPosition(d).elon; if(body === \"Moon\") return A.EclipticGeoMoon(d)."
+  },
+  {
+   "id": 314,
+   "tur": "js",
+   "tr": "\"Moon\"",
+   "baglam": "  function lon(body, d){ if(body === \"Sun\") return A.SunPosition(d).elon; if(body === \"Moon\") return A.EclipticGeoMoon(d).lon; return A.Ecliptic(A.GeoVector(A.Body[body], d"
+  },
+  {
+   "id": 315,
+   "tur": "js",
+   "tr": "\"gündür üst üste<br>buradasın\"",
+   "baglam": "    $(\"seriN\").textContent = s.n; $(\"seriT\").innerHTML = s.n > 1 ? \"gündür üst üste<br>buradasın\" : \"ilk günün,<br>hoş geldin\";"
+  },
+  {
+   "id": 316,
+   "tur": "js",
+   "tr": "\"ilk günün,<br>hoş geldin\"",
+   "baglam": "    $(\"seriN\").textContent = s.n; $(\"seriT\").innerHTML = s.n > 1 ? \"gündür üst üste<br>buradasın\" : \"ilk günün,<br>hoş geldin\";"
+  },
+  {
+   "id": 317,
+   "tur": "js",
+   "tr": "'<svg viewBox=\"0 0 86 86\" aria-hidden=\"true\"><defs><radialGradient id=\"ayG\" cx=\"40%\" cy=\"35%\"><stop offset=\"0\" stop-color=\"#fffaf0\"/><stop offset=\"1\" stop-color=\"#e7dcc0\"/></radialGradient></defs><circle cx=\"43\" cy=\"43\" r=\"38\" fill=\"#131928\" stroke=\"rgba(217,185,106,.3)\"/><polygon points=\"'",
+   "baglam": "    return '<svg viewBox=\"0 0 86 86\" aria-hidden=\"true\"><defs><radialGradient id=\"ayG\" cx=\"40%\" cy=\"35%\"><stop offset=\"0\" stop-color=\"#fffaf0\"/><stop offset=\"1\" stop-color=\"#e7dcc0\"/></radialGradient></defs><circle cx=\"43\" cy=\"43\" r=\"38\" fill=\"#131928\" stroke=\"rgba(217,185,106,.3)\"/><polygon points=\"' + sag.concat(sol).join(\" \") + '\" fill=\"url(#ayG)\"/><circle cx=\"43\" cy=\"43\" r=\"4"
+  },
+  {
+   "id": 318,
+   "tur": "js",
+   "tr": "'\" fill=\"url(#ayG)\"/><circle cx=\"43\" cy=\"43\" r=\"41\" fill=\"none\" stroke=\"rgba(217,185,106,.18)\"/></svg>'",
+   "baglam": "adient></defs><circle cx=\"43\" cy=\"43\" r=\"38\" fill=\"#131928\" stroke=\"rgba(217,185,106,.3)\"/><polygon points=\"' + sag.concat(sol).join(\" \") + '\" fill=\"url(#ayG)\"/><circle cx=\"43\" cy=\"43\" r=\"41\" fill=\"none\" stroke=\"rgba(217,185,106,.18)\"/></svg>';"
+  },
+  {
+   "id": 319,
+   "tur": "js",
+   "tr": "\"Yükselen\"",
+   "baglam": "    if (j.yukselen) N.noktalar[\"Yükselen\"] = { lon: BN.indexOf(j.yukselen.burc) * 30 + (+j.yukselen.derece || 0) };"
+  },
+  {
+   "id": 320,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "    N.gunes = N.noktalar[\"Güneş\"] ? Math.floor(N.noktalar[\"Güneş\"].lon / 30) : 0;"
+  },
+  {
+   "id": 321,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "    N.gunes = N.noktalar[\"Güneş\"] ? Math.floor(N.noktalar[\"Güneş\"].lon / 30) : 0;"
+  },
+  {
+   "id": 322,
+   "tur": "js",
+   "tr": "\"İyi geceler\"",
+   "baglam": "    $(\"selam\").textContent = (saat < 5 ? \"İyi geceler\" : saat < 12 ? \"Günaydın\" : saat < 18 ? \"İyi günler\" : \"İyi akşamlar\") + (ad ? \""
+  },
+  {
+   "id": 323,
+   "tur": "js",
+   "tr": "\"Günaydın\"",
+   "baglam": "    $(\"selam\").textContent = (saat < 5 ? \"İyi geceler\" : saat < 12 ? \"Günaydın\" : saat < 18 ? \"İyi günler\" : \"İyi akşamlar\") + (ad ? \", \" + ad : \"\") + \" ✦\";"
+  },
+  {
+   "id": 324,
+   "tur": "js",
+   "tr": "\"İyi günler\"",
+   "baglam": "    $(\"selam\").textContent = (saat < 5 ? \"İyi geceler\" : saat < 12 ? \"Günaydın\" : saat < 18 ? \"İyi günler\" : \"İyi akşamlar\") + (ad ? \", \" + ad : \"\") + \" ✦\";"
+  },
+  {
+   "id": 325,
+   "tur": "js",
+   "tr": "\"İyi akşamlar\"",
+   "baglam": "    $(\"selam\").textContent = (saat < 5 ? \"İyi geceler\" : saat < 12 ? \"Günaydın\" : saat < 18 ? \"İyi günler\" : \"İyi akşamlar\") + (ad ? \", \" + ad : \"\") + \" ✦\";"
+  },
+  {
+   "id": 326,
+   "tur": "js",
+   "tr": "\"Moon\"",
+   "baglam": "    var ml = lon(\"Moon\", d), faz = A.MoonPhase(d), yuzde = Math.round((1 - Math.cos(faz * Math.PI / 180"
+  },
+  {
+   "id": 327,
+   "tur": "js",
+   "tr": "\"Yeni Ay\"",
+   "baglam": "    var evre = faz < 10 || faz > 350 ? \"Yeni Ay\" : faz < 80 ? \"Hilal, büyüyor\" : faz < 100 ? \"İlk dördün\" : faz < 170 ? \"Şişkin,"
+  },
+  {
+   "id": 328,
+   "tur": "js",
+   "tr": "\"Hilal, büyüyor\"",
+   "baglam": "    var evre = faz < 10 || faz > 350 ? \"Yeni Ay\" : faz < 80 ? \"Hilal, büyüyor\" : faz < 100 ? \"İlk dördün\" : faz < 170 ? \"Şişkin, büyüyor\" : faz <= 190 ? \"Dolu"
+  },
+  {
+   "id": 329,
+   "tur": "js",
+   "tr": "\"İlk dördün\"",
+   "baglam": "    var evre = faz < 10 || faz > 350 ? \"Yeni Ay\" : faz < 80 ? \"Hilal, büyüyor\" : faz < 100 ? \"İlk dördün\" : faz < 170 ? \"Şişkin, büyüyor\" : faz <= 190 ? \"Dolunay\" : faz < 260 ? \"Şişkin,"
+  },
+  {
+   "id": 330,
+   "tur": "js",
+   "tr": "\"Şişkin, büyüyor\"",
+   "baglam": "    var evre = faz < 10 || faz > 350 ? \"Yeni Ay\" : faz < 80 ? \"Hilal, büyüyor\" : faz < 100 ? \"İlk dördün\" : faz < 170 ? \"Şişkin, büyüyor\" : faz <= 190 ? \"Dolunay\" : faz < 260 ? \"Şişkin, küçülüyor\" : faz < 280 ? \"Son d"
+  },
+  {
+   "id": 331,
+   "tur": "js",
+   "tr": "\"Dolunay\"",
+   "baglam": "= faz < 10 || faz > 350 ? \"Yeni Ay\" : faz < 80 ? \"Hilal, büyüyor\" : faz < 100 ? \"İlk dördün\" : faz < 170 ? \"Şişkin, büyüyor\" : faz <= 190 ? \"Dolunay\" : faz < 260 ? \"Şişkin, küçülüyor\" : faz < 280 ? \"Son dördün\" : \"Hilal, küçülüyo"
+  },
+  {
+   "id": 332,
+   "tur": "js",
+   "tr": "\"Şişkin, küçülüyor\"",
+   "baglam": "? \"Yeni Ay\" : faz < 80 ? \"Hilal, büyüyor\" : faz < 100 ? \"İlk dördün\" : faz < 170 ? \"Şişkin, büyüyor\" : faz <= 190 ? \"Dolunay\" : faz < 260 ? \"Şişkin, küçülüyor\" : faz < 280 ? \"Son dördün\" : \"Hilal, küçülüyor\";"
+  },
+  {
+   "id": 333,
+   "tur": "js",
+   "tr": "\"Son dördün\"",
+   "baglam": "üyüyor\" : faz < 100 ? \"İlk dördün\" : faz < 170 ? \"Şişkin, büyüyor\" : faz <= 190 ? \"Dolunay\" : faz < 260 ? \"Şişkin, küçülüyor\" : faz < 280 ? \"Son dördün\" : \"Hilal, küçülüyor\";"
+  },
+  {
+   "id": 334,
+   "tur": "js",
+   "tr": "\"Hilal, küçülüyor\"",
+   "baglam": " 100 ? \"İlk dördün\" : faz < 170 ? \"Şişkin, büyüyor\" : faz <= 190 ? \"Dolunay\" : faz < 260 ? \"Şişkin, küçülüyor\" : faz < 280 ? \"Son dördün\" : \"Hilal, küçülüyor\";"
+  },
+  {
+   "id": 335,
+   "tur": "js",
+   "tr": "'<span class=\"sym\">'",
+   "baglam": "    $(\"ayBurc\").innerHTML = '<span class=\"sym\">' + GL[Math.floor(ml / 30)] + VS + \"</span> \" + BN[Math.floor(ml / 30)] + \" burcu"
+  },
+  {
+   "id": 336,
+   "tur": "js",
+   "tr": "\" aydınlık\"",
+   "baglam": "    $(\"ayFaz\").textContent = evre + \" · %\" + yuzde + \" aydınlık\";"
+  },
+  {
+   "id": 337,
+   "tur": "js",
+   "tr": "\"Senin \"",
+   "baglam": "    $(\"ayEv\").textContent = \"Senin \" + ev + \". evinde · \" + EV[ev];"
+  },
+  {
+   "id": 338,
+   "tur": "js",
+   "tr": "\". evinde · \"",
+   "baglam": "    $(\"ayEv\").textContent = \"Senin \" + ev + \". evinde · \" + EV[ev];"
+  },
+  {
+   "id": 339,
+   "tur": "js",
+   "tr": "\"Ay sayın \"",
+   "baglam": "    $(\"aySayi\").textContent = \"Ay sayın \" + pm; $(\"yilSayi\").textContent = y + \": \" + py + \" · \" + YS[py];"
+  },
+  {
+   "id": 340,
+   "tur": "js",
+   "tr": "\"Aşk ve buluşma için\"",
+   "baglam": "  var ENLER = [[\"💘\",\"Aşk ve buluşma için\",[5,7]],[\"💼\",\"Hedefler ve para için\",[10,2,6]],[\"👯\",\"Arkadaşlar ve sohbet için\","
+  },
+  {
+   "id": 341,
+   "tur": "js",
+   "tr": "\"Hedefler ve para için\"",
+   "baglam": "  var ENLER = [[\"💘\",\"Aşk ve buluşma için\",[5,7]],[\"💼\",\"Hedefler ve para için\",[10,2,6]],[\"👯\",\"Arkadaşlar ve sohbet için\",[11,3]],[\"🌙\",\"Dinlenmek için\",[12,4]"
+  },
+  {
+   "id": 342,
+   "tur": "js",
+   "tr": "\"Arkadaşlar ve sohbet için\"",
+   "baglam": "  var ENLER = [[\"💘\",\"Aşk ve buluşma için\",[5,7]],[\"💼\",\"Hedefler ve para için\",[10,2,6]],[\"👯\",\"Arkadaşlar ve sohbet için\",[11,3]],[\"🌙\",\"Dinlenmek için\",[12,4]]];"
+  },
+  {
+   "id": 343,
+   "tur": "js",
+   "tr": "\"Dinlenmek için\"",
+   "baglam": "  var ENLER = [[\"💘\",\"Aşk ve buluşma için\",[5,7]],[\"💼\",\"Hedefler ve para için\",[10,2,6]],[\"👯\",\"Arkadaşlar ve sohbet için\",[11,3]],[\"🌙\",\"Dinlenmek için\",[12,4]]];"
+  },
+  {
+   "id": 344,
+   "tur": "js",
+   "tr": "\"Moon\"",
+   "baglam": "    for (var i = 0; i < 7; i++) { var d = new Date(bugunD.getFullYear(), bugunD.getMonth(), bugunD.getDate() + i, 12), ml = lon(\"Moon\", d), ev = evBul(N, ml);"
+  },
+  {
+   "id": 345,
+   "tur": "js",
+   "tr": "\"bugün\"",
+   "baglam": "      return g ? '<span>' + e[0] + ' ' + e[1] + ': <b>' + (iso(g.d) === iso(bugunD) ? \"bugün\" : GUN[g.d.getDay()]) + '</b></span>' : \"\"; }).join(\"\");"
+  },
+  {
+   "id": 346,
+   "tur": "js",
+   "tr": "'<button type=\"button\" role=\"tab\" data-i=\"'",
+   "baglam": "      return '<button type=\"button\" role=\"tab\" data-i=\"' + i + '\"' + (i === 0 ? ' class=\"on\" aria-selected=\"true\"' : ' aria-selected=\"fa"
+  },
+  {
+   "id": 347,
+   "tur": "js",
+   "tr": "' class=\"on\" aria-selected=\"true\"'",
+   "baglam": "      return '<button type=\"button\" role=\"tab\" data-i=\"' + i + '\"' + (i === 0 ? ' class=\"on\" aria-selected=\"true\"' : ' aria-selected=\"false\"') + '><span class=\"hg\">' + (i === 0 ? \"Bugün\" : i ==="
+  },
+  {
+   "id": 348,
+   "tur": "js",
+   "tr": "'><span class=\"hg\">'",
+   "baglam": " return '<button type=\"button\" role=\"tab\" data-i=\"' + i + '\"' + (i === 0 ? ' class=\"on\" aria-selected=\"true\"' : ' aria-selected=\"false\"') + '><span class=\"hg\">' + (i === 0 ? \"Bugün\" : i === 1 ? \"Yarın\" : [\"Paz\",\"Pzt\",\"Sal\",\"Çar\",\"Per\",\"Cum\""
+  },
+  {
+   "id": 349,
+   "tur": "js",
+   "tr": "\"Bugün\"",
+   "baglam": "e=\"tab\" data-i=\"' + i + '\"' + (i === 0 ? ' class=\"on\" aria-selected=\"true\"' : ' aria-selected=\"false\"') + '><span class=\"hg\">' + (i === 0 ? \"Bugün\" : i === 1 ? \"Yarın\" : [\"Paz\",\"Pzt\",\"Sal\",\"Çar\",\"Per\",\"Cum\",\"Cmt\"][g.d.getDay()]"
+  },
+  {
+   "id": 350,
+   "tur": "js",
+   "tr": "\"Yarın\"",
+   "baglam": "i + '\"' + (i === 0 ? ' class=\"on\" aria-selected=\"true\"' : ' aria-selected=\"false\"') + '><span class=\"hg\">' + (i === 0 ? \"Bugün\" : i === 1 ? \"Yarın\" : [\"Paz\",\"Pzt\",\"Sal\",\"Çar\",\"Per\",\"Cum\",\"Cmt\"][g.d.getDay()]) + '</span><span cl"
+  },
+  {
+   "id": 351,
+   "tur": "js",
+   "tr": "\"Paz\"",
+   "baglam": "i === 0 ? ' class=\"on\" aria-selected=\"true\"' : ' aria-selected=\"false\"') + '><span class=\"hg\">' + (i === 0 ? \"Bugün\" : i === 1 ? \"Yarın\" : [\"Paz\",\"Pzt\",\"Sal\",\"Çar\",\"Per\",\"Cum\",\"Cmt\"][g.d.getDay()]) + '</span><span class=\"hn\">"
+  },
+  {
+   "id": 352,
+   "tur": "js",
+   "tr": "\"Pzt\"",
+   "baglam": "0 ? ' class=\"on\" aria-selected=\"true\"' : ' aria-selected=\"false\"') + '><span class=\"hg\">' + (i === 0 ? \"Bugün\" : i === 1 ? \"Yarın\" : [\"Paz\",\"Pzt\",\"Sal\",\"Çar\",\"Per\",\"Cum\",\"Cmt\"][g.d.getDay()]) + '</span><span class=\"hn\">' + g."
+  },
+  {
+   "id": 353,
+   "tur": "js",
+   "tr": "\"Sal\"",
+   "baglam": "class=\"on\" aria-selected=\"true\"' : ' aria-selected=\"false\"') + '><span class=\"hg\">' + (i === 0 ? \"Bugün\" : i === 1 ? \"Yarın\" : [\"Paz\",\"Pzt\",\"Sal\",\"Çar\",\"Per\",\"Cum\",\"Cmt\"][g.d.getDay()]) + '</span><span class=\"hn\">' + g.n + '<"
+  },
+  {
+   "id": 354,
+   "tur": "js",
+   "tr": "\"Çar\"",
+   "baglam": "\"on\" aria-selected=\"true\"' : ' aria-selected=\"false\"') + '><span class=\"hg\">' + (i === 0 ? \"Bugün\" : i === 1 ? \"Yarın\" : [\"Paz\",\"Pzt\",\"Sal\",\"Çar\",\"Per\",\"Cum\",\"Cmt\"][g.d.getDay()]) + '</span><span class=\"hn\">' + g.n + '</span>"
+  },
+  {
+   "id": 355,
+   "tur": "js",
+   "tr": "\"Per\"",
+   "baglam": "ria-selected=\"true\"' : ' aria-selected=\"false\"') + '><span class=\"hg\">' + (i === 0 ? \"Bugün\" : i === 1 ? \"Yarın\" : [\"Paz\",\"Pzt\",\"Sal\",\"Çar\",\"Per\",\"Cum\",\"Cmt\"][g.d.getDay()]) + '</span><span class=\"hn\">' + g.n + '</span><div c"
+  },
+  {
+   "id": 356,
+   "tur": "js",
+   "tr": "\"Cum\"",
+   "baglam": "lected=\"true\"' : ' aria-selected=\"false\"') + '><span class=\"hg\">' + (i === 0 ? \"Bugün\" : i === 1 ? \"Yarın\" : [\"Paz\",\"Pzt\",\"Sal\",\"Çar\",\"Per\",\"Cum\",\"Cmt\"][g.d.getDay()]) + '</span><span class=\"hn\">' + g.n + '</span><div class=\""
+  },
+  {
+   "id": 357,
+   "tur": "js",
+   "tr": "\"Cmt\"",
+   "baglam": "=\"true\"' : ' aria-selected=\"false\"') + '><span class=\"hg\">' + (i === 0 ? \"Bugün\" : i === 1 ? \"Yarın\" : [\"Paz\",\"Pzt\",\"Sal\",\"Çar\",\"Per\",\"Cum\",\"Cmt\"][g.d.getDay()]) + '</span><span class=\"hn\">' + g.n + '</span><div class=\"ht\">' "
+  },
+  {
+   "id": 358,
+   "tur": "js",
+   "tr": "'</span><span class=\"hn\">'",
+   "baglam": "ed=\"false\"') + '><span class=\"hg\">' + (i === 0 ? \"Bugün\" : i === 1 ? \"Yarın\" : [\"Paz\",\"Pzt\",\"Sal\",\"Çar\",\"Per\",\"Cum\",\"Cmt\"][g.d.getDay()]) + '</span><span class=\"hn\">' + g.n + '</span><div class=\"ht\">' + g.d.getDate() + \" \" + AYL[g.d.getMonth()].s"
+  },
+  {
+   "id": 359,
+   "tur": "js",
+   "tr": "'</span><div class=\"ht\">'",
+   "baglam": " + (i === 0 ? \"Bugün\" : i === 1 ? \"Yarın\" : [\"Paz\",\"Pzt\",\"Sal\",\"Çar\",\"Per\",\"Cum\",\"Cmt\"][g.d.getDay()]) + '</span><span class=\"hn\">' + g.n + '</span><div class=\"ht\">' + g.d.getDate() + \" \" + AYL[g.d.getMonth()].slice(0,3) + '</div><span class=\"hb"
+  },
+  {
+   "id": 360,
+   "tur": "js",
+   "tr": "'</div><span class=\"hb\"><span class=\"sym\">'",
+   "baglam": "mt\"][g.d.getDay()]) + '</span><span class=\"hn\">' + g.n + '</span><div class=\"ht\">' + g.d.getDate() + \" \" + AYL[g.d.getMonth()].slice(0,3) + '</div><span class=\"hb\"><span class=\"sym\">' + GL[Math.floor(g.ml / 30)] + VS + '</span> Ay ' + g.ev + '. evinde</span><span"
+  },
+  {
+   "id": 361,
+   "tur": "js",
+   "tr": "'</span> Ay '",
+   "baglam": "\">' + g.d.getDate() + \" \" + AYL[g.d.getMonth()].slice(0,3) + '</div><span class=\"hb\"><span class=\"sym\">' + GL[Math.floor(g.ml / 30)] + VS + '</span> Ay ' + g.ev + '. evinde</span><span class=\"he\">' + GUNET[g.ev] + '</span>' + (g.olay"
+  },
+  {
+   "id": 362,
+   "tur": "js",
+   "tr": "'. evinde</span><span class=\"he\">'",
+   "baglam": " \" + AYL[g.d.getMonth()].slice(0,3) + '</div><span class=\"hb\"><span class=\"sym\">' + GL[Math.floor(g.ml / 30)] + VS + '</span> Ay ' + g.ev + '. evinde</span><span class=\"he\">' + GUNET[g.ev] + '</span>' + (g.olay.length ? '<i class=\"hd\" title=\"' + esc(g.ol"
+  },
+  {
+   "id": 363,
+   "tur": "js",
+   "tr": "'<i class=\"hd\" title=\"'",
+   "baglam": "' + GL[Math.floor(g.ml / 30)] + VS + '</span> Ay ' + g.ev + '. evinde</span><span class=\"he\">' + GUNET[g.ev] + '</span>' + (g.olay.length ? '<i class=\"hd\" title=\"' + esc(g.olay.map(function(o){ return o.b; }).join(\" · \")) + '\"></i>' : \"\") + '<"
+  },
+  {
+   "id": 364,
+   "tur": "js",
+   "tr": "\"Bugün\"",
+   "baglam": "      $(\"gunDetay\").innerHTML = '<h3>' + (i === 0 ? \"Bugün\" : i === 1 ? \"Yarın\" : GUN[g.d.getDay()]) + ', ' + g.d.getDate() + \" \" + AYL[g.d"
+  },
+  {
+   "id": 365,
+   "tur": "js",
+   "tr": "\"Yarın\"",
+   "baglam": "      $(\"gunDetay\").innerHTML = '<h3>' + (i === 0 ? \"Bugün\" : i === 1 ? \"Yarın\" : GUN[g.d.getDay()]) + ', ' + g.d.getDate() + \" \" + AYL[g.d.getMonth()] + '</h3"
+  },
+  {
+   "id": 366,
+   "tur": "js",
+   "tr": "'</h3><div class=\"kucuk\">Ay '",
+   "baglam": "tay\").innerHTML = '<h3>' + (i === 0 ? \"Bugün\" : i === 1 ? \"Yarın\" : GUN[g.d.getDay()]) + ', ' + g.d.getDate() + \" \" + AYL[g.d.getMonth()] + '</h3><div class=\"kucuk\">Ay ' + BN[Math.floor(g.ml / 30)] + ' burcunda, senin ' + g.ev + '. evinde · kişisel "
+  },
+  {
+   "id": 367,
+   "tur": "js",
+   "tr": "' burcunda, senin '",
+   "baglam": "arın\" : GUN[g.d.getDay()]) + ', ' + g.d.getDate() + \" \" + AYL[g.d.getMonth()] + '</h3><div class=\"kucuk\">Ay ' + BN[Math.floor(g.ml / 30)] + ' burcunda, senin ' + g.ev + '. evinde · kişisel gün sayın ' + g.n + ' (' + GS[g.n][0].toLocaleLowe"
+  },
+  {
+   "id": 368,
+   "tur": "js",
+   "tr": "'. evinde · kişisel gün sayın '",
+   "baglam": "', ' + g.d.getDate() + \" \" + AYL[g.d.getMonth()] + '</h3><div class=\"kucuk\">Ay ' + BN[Math.floor(g.ml / 30)] + ' burcunda, senin ' + g.ev + '. evinde · kişisel gün sayın ' + g.n + ' (' + GS[g.n][0].toLocaleLowerCase(\"tr\") + ')</div><p>' + AY_EV[g.ev] "
+  },
+  {
+   "id": 369,
+   "tur": "js",
+   "tr": "'<div class=\"olay\">✦ '",
+   "baglam": "işisel gün sayın ' + g.n + ' (' + GS[g.n][0].toLocaleLowerCase(\"tr\") + ')</div><p>' + AY_EV[g.ev] + '</p>' + g.olay.map(function(o){ return '<div class=\"olay\">✦ ' + esc(o.b) + ': ' + esc(o.a) + '</div>'; }).join(\"\");"
+  },
+  {
+   "id": 370,
+   "tur": "js",
+   "tr": "'<div class=\"ask-k\"><small>'",
+   "baglam": "        return '<div class=\"ask-k\"><small>' + k.ikon + ' ' + esc(k.baslik) + '</small><b>' + esc(ana) + '</b><span>' + esc("
+  },
+  {
+   "id": 371,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "    var hedefler = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\",\"Yükselen\",\"MC\"].filter(functio"
+  },
+  {
+   "id": 372,
+   "tur": "js",
+   "tr": "\"Ay\"",
+   "baglam": "    var hedefler = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\",\"Yükselen\",\"MC\"].filter(function(k){"
+  },
+  {
+   "id": 373,
+   "tur": "js",
+   "tr": "\"Merkür\"",
+   "baglam": "    var hedefler = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\",\"Yükselen\",\"MC\"].filter(function(k){ return N"
+  },
+  {
+   "id": 374,
+   "tur": "js",
+   "tr": "\"Venüs\"",
+   "baglam": "    var hedefler = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\",\"Yükselen\",\"MC\"].filter(function(k){ return N.noktala"
+  },
+  {
+   "id": 375,
+   "tur": "js",
+   "tr": "\"Mars\"",
+   "baglam": "    var hedefler = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\",\"Yükselen\",\"MC\"].filter(function(k){ return N.noktalar[k]; }"
+  },
+  {
+   "id": 376,
+   "tur": "js",
+   "tr": "\"Jüpiter\"",
+   "baglam": "    var hedefler = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\",\"Yükselen\",\"MC\"].filter(function(k){ return N.noktalar[k]; });"
+  },
+  {
+   "id": 377,
+   "tur": "js",
+   "tr": "\"Satürn\"",
+   "baglam": "    var hedefler = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\",\"Yükselen\",\"MC\"].filter(function(k){ return N.noktalar[k]; });"
+  },
+  {
+   "id": 378,
+   "tur": "js",
+   "tr": "\"Yükselen\"",
+   "baglam": "    var hedefler = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\",\"Yükselen\",\"MC\"].filter(function(k){ return N.noktalar[k]; });"
+  },
+  {
+   "id": 379,
+   "tur": "js",
+   "tr": "\"Ay\"",
+   "baglam": "      if (p[0] === \"Ay\") return;"
+  },
+  {
+   "id": 380,
+   "tur": "js",
+   "tr": "\"Uranüs\"",
+   "baglam": "      var t0 = lon(p[1], d), t1 = lon(p[1], yarin), sinir = [\"Uranüs\",\"Neptün\",\"Plüton\"].indexOf(p[0]) >= 0 ? 1.5 : [\"Jüpiter\",\"Satürn\"].indexOf(p[0]"
+  },
+  {
+   "id": 381,
+   "tur": "js",
+   "tr": "\"Neptün\"",
+   "baglam": "      var t0 = lon(p[1], d), t1 = lon(p[1], yarin), sinir = [\"Uranüs\",\"Neptün\",\"Plüton\"].indexOf(p[0]) >= 0 ? 1.5 : [\"Jüpiter\",\"Satürn\"].indexOf(p[0]) >= 0 ? "
+  },
+  {
+   "id": 382,
+   "tur": "js",
+   "tr": "\"Plüton\"",
+   "baglam": "      var t0 = lon(p[1], d), t1 = lon(p[1], yarin), sinir = [\"Uranüs\",\"Neptün\",\"Plüton\"].indexOf(p[0]) >= 0 ? 1.5 : [\"Jüpiter\",\"Satürn\"].indexOf(p[0]) >= 0 ? 2.5 : 3;"
+  },
+  {
+   "id": 383,
+   "tur": "js",
+   "tr": "\"Jüpiter\"",
+   "baglam": "      var t0 = lon(p[1], d), t1 = lon(p[1], yarin), sinir = [\"Uranüs\",\"Neptün\",\"Plüton\"].indexOf(p[0]) >= 0 ? 1.5 : [\"Jüpiter\",\"Satürn\"].indexOf(p[0]) >= 0 ? 2.5 : 3;"
+  },
+  {
+   "id": 384,
+   "tur": "js",
+   "tr": "\"Satürn\"",
+   "baglam": "      var t0 = lon(p[1], d), t1 = lon(p[1], yarin), sinir = [\"Uranüs\",\"Neptün\",\"Plüton\"].indexOf(p[0]) >= 0 ? 1.5 : [\"Jüpiter\",\"Satürn\"].indexOf(p[0]) >= 0 ? 2.5 : 3;"
+  },
+  {
+   "id": 385,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "        l.push({ tp: p, np: h, a: x.a, orb: x.orb, yak: yaklasiyor, agirlik: x.orb - ([\"Güneş\",\"Ay\",\"Yükselen\"].indexOf(h) >= 0 ? .6 : 0) - ([\"Jüpiter\",\"Satürn\",\"Uranüs\",\"Nep"
+  },
+  {
+   "id": 386,
+   "tur": "js",
+   "tr": "\"Ay\"",
+   "baglam": "        l.push({ tp: p, np: h, a: x.a, orb: x.orb, yak: yaklasiyor, agirlik: x.orb - ([\"Güneş\",\"Ay\",\"Yükselen\"].indexOf(h) >= 0 ? .6 : 0) - ([\"Jüpiter\",\"Satürn\",\"Uranüs\",\"Neptün\","
+  },
+  {
+   "id": 387,
+   "tur": "js",
+   "tr": "\"Yükselen\"",
+   "baglam": "        l.push({ tp: p, np: h, a: x.a, orb: x.orb, yak: yaklasiyor, agirlik: x.orb - ([\"Güneş\",\"Ay\",\"Yükselen\"].indexOf(h) >= 0 ? .6 : 0) - ([\"Jüpiter\",\"Satürn\",\"Uranüs\",\"Neptün\",\"Plüton\"].i"
+  },
+  {
+   "id": 388,
+   "tur": "js",
+   "tr": "\"Jüpiter\"",
+   "baglam": "      l.push({ tp: p, np: h, a: x.a, orb: x.orb, yak: yaklasiyor, agirlik: x.orb - ([\"Güneş\",\"Ay\",\"Yükselen\"].indexOf(h) >= 0 ? .6 : 0) - ([\"Jüpiter\",\"Satürn\",\"Uranüs\",\"Neptün\",\"Plüton\"].indexOf(p[0]) >= 0 ? .4 : 0) });"
+  },
+  {
+   "id": 389,
+   "tur": "js",
+   "tr": "\"Satürn\"",
+   "baglam": "sh({ tp: p, np: h, a: x.a, orb: x.orb, yak: yaklasiyor, agirlik: x.orb - ([\"Güneş\",\"Ay\",\"Yükselen\"].indexOf(h) >= 0 ? .6 : 0) - ([\"Jüpiter\",\"Satürn\",\"Uranüs\",\"Neptün\",\"Plüton\"].indexOf(p[0]) >= 0 ? .4 : 0) });"
+  },
+  {
+   "id": 390,
+   "tur": "js",
+   "tr": "\"Uranüs\"",
+   "baglam": "p, np: h, a: x.a, orb: x.orb, yak: yaklasiyor, agirlik: x.orb - ([\"Güneş\",\"Ay\",\"Yükselen\"].indexOf(h) >= 0 ? .6 : 0) - ([\"Jüpiter\",\"Satürn\",\"Uranüs\",\"Neptün\",\"Plüton\"].indexOf(p[0]) >= 0 ? .4 : 0) });"
+  },
+  {
+   "id": 391,
+   "tur": "js",
+   "tr": "\"Neptün\"",
+   "baglam": " a: x.a, orb: x.orb, yak: yaklasiyor, agirlik: x.orb - ([\"Güneş\",\"Ay\",\"Yükselen\"].indexOf(h) >= 0 ? .6 : 0) - ([\"Jüpiter\",\"Satürn\",\"Uranüs\",\"Neptün\",\"Plüton\"].indexOf(p[0]) >= 0 ? .4 : 0) });"
+  },
+  {
+   "id": 392,
+   "tur": "js",
+   "tr": "\"Plüton\"",
+   "baglam": "orb: x.orb, yak: yaklasiyor, agirlik: x.orb - ([\"Güneş\",\"Ay\",\"Yükselen\"].indexOf(h) >= 0 ? .6 : 0) - ([\"Jüpiter\",\"Satürn\",\"Uranüs\",\"Neptün\",\"Plüton\"].indexOf(p[0]) >= 0 ? .4 : 0) });"
+  },
+  {
+   "id": 393,
+   "tur": "js",
+   "tr": "'<div class=\"bos\">Bugün haritanı sıkı açıyla etkileyen bir gezegen yok; sakin ve kendi ritminde bir gün. Ay\\'ın hangi evinde olduğuna bakmak yeterli.</div>'",
+   "baglam": "    if (!l.length) { k.innerHTML = '<div class=\"bos\">Bugün haritanı sıkı açıyla etkileyen bir gezegen yok; sakin ve kendi ritminde bir gün. Ay\\'ın hangi evinde olduğuna bakmak yeterli.</div>'; return; }"
+  },
+  {
+   "id": 394,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "      var tur = x.a[3], ipTur = tur === \"kav\" ? ([\"Güneş\",\"Merkür\",\"Venüs\",\"Jüpiter\"].indexOf(x.tp[0]) >= 0 ? \"uyum\" : \"zor\") : tur;"
+  },
+  {
+   "id": 395,
+   "tur": "js",
+   "tr": "\"Merkür\"",
+   "baglam": "      var tur = x.a[3], ipTur = tur === \"kav\" ? ([\"Güneş\",\"Merkür\",\"Venüs\",\"Jüpiter\"].indexOf(x.tp[0]) >= 0 ? \"uyum\" : \"zor\") : tur;"
+  },
+  {
+   "id": 396,
+   "tur": "js",
+   "tr": "\"Venüs\"",
+   "baglam": "      var tur = x.a[3], ipTur = tur === \"kav\" ? ([\"Güneş\",\"Merkür\",\"Venüs\",\"Jüpiter\"].indexOf(x.tp[0]) >= 0 ? \"uyum\" : \"zor\") : tur;"
+  },
+  {
+   "id": 397,
+   "tur": "js",
+   "tr": "\"Jüpiter\"",
+   "baglam": "      var tur = x.a[3], ipTur = tur === \"kav\" ? ([\"Güneş\",\"Merkür\",\"Venüs\",\"Jüpiter\"].indexOf(x.tp[0]) >= 0 ? \"uyum\" : \"zor\") : tur;"
+  },
+  {
+   "id": 398,
+   "tur": "js",
+   "tr": "\"Yükselen\"",
+   "baglam": "      var npAd = x.np === \"Yükselen\" || x.np === \"MC\" ? x.np : \"natal \" + x.np;"
+  },
+  {
+   "id": 399,
+   "tur": "js",
+   "tr": "'<div class=\"aci '",
+   "baglam": "      return '<div class=\"aci ' + tur + '\"><div class=\"ab\"><span class=\"sym\">' + x.tp[2] + VS + '</span>' + x.t"
+  },
+  {
+   "id": 400,
+   "tur": "js",
+   "tr": "'\"><div class=\"ab\"><span class=\"sym\">'",
+   "baglam": "      return '<div class=\"aci ' + tur + '\"><div class=\"ab\"><span class=\"sym\">' + x.tp[2] + VS + '</span>' + x.tp[0] + ' <span class=\"sym\">' + x.a[2] + VS + '<"
+  },
+  {
+   "id": 401,
+   "tur": "js",
+   "tr": "' <span class=\"sym\">'",
+   "baglam": "      return '<div class=\"aci ' + tur + '\"><div class=\"ab\"><span class=\"sym\">' + x.tp[2] + VS + '</span>' + x.tp[0] + ' <span class=\"sym\">' + x.a[2] + VS + '</span> ' + npAd + '<em>' + x.a[1] + ' · ' + x.orb.toFixed(1) "
+  },
+  {
+   "id": 402,
+   "tur": "js",
+   "tr": "\"güçleniyor\"",
+   "baglam": "span>' + x.tp[0] + ' <span class=\"sym\">' + x.a[2] + VS + '</span> ' + npAd + '<em>' + x.a[1] + ' · ' + x.orb.toFixed(1) + '° · ' + (x.yak ? \"güçleniyor\" : \"etkisi azalıyor\") + '</em></div>' +"
+  },
+  {
+   "id": 403,
+   "tur": "js",
+   "tr": "\"etkisi azalıyor\"",
+   "baglam": "] + ' <span class=\"sym\">' + x.a[2] + VS + '</span> ' + npAd + '<em>' + x.a[1] + ' · ' + x.orb.toFixed(1) + '° · ' + (x.yak ? \"güçleniyor\" : \"etkisi azalıyor\") + '</em></div>' +"
+  },
+  {
+   "id": 404,
+   "tur": "js",
+   "tr": "'</p><div class=\"ip\">✦ '",
+   "baglam": "        '<p>' + TP[x.tp[0]] + ' ' + NP[x.np] + ' ' + x.a[4] + '</p><div class=\"ip\">✦ ' + IPUCU[ipTur][x.tp[0]] + '</div></div>';"
+  },
+  {
+   "id": 405,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "    var GECIS = {\"Güneş\":\"Önümüzdeki bir ay en çok bununla meşgul olabilirsin: {k}.\",\"Merkür\":\"Birkaç ha"
+  },
+  {
+   "id": 406,
+   "tur": "js",
+   "tr": "\"Önümüzdeki bir ay en çok bununla meşgul olabilirsin: {k}.\"",
+   "baglam": "    var GECIS = {\"Güneş\":\"Önümüzdeki bir ay en çok bununla meşgul olabilirsin: {k}.\",\"Merkür\":\"Birkaç hafta boyunca en çok konuşacağın, yazışacağın konu: {k}.\",\"Ven"
+  },
+  {
+   "id": 407,
+   "tur": "js",
+   "tr": "\"Merkür\"",
+   "baglam": "    var GECIS = {\"Güneş\":\"Önümüzdeki bir ay en çok bununla meşgul olabilirsin: {k}.\",\"Merkür\":\"Birkaç hafta boyunca en çok konuşacağın, yazışacağın konu: {k}.\",\"Venüs\":\"Haya"
+  },
+  {
+   "id": 408,
+   "tur": "js",
+   "tr": "\"Birkaç hafta boyunca en çok konuşacağın, yazışacağın konu: {k}.\"",
+   "baglam": "    var GECIS = {\"Güneş\":\"Önümüzdeki bir ay en çok bununla meşgul olabilirsin: {k}.\",\"Merkür\":\"Birkaç hafta boyunca en çok konuşacağın, yazışacağın konu: {k}.\",\"Venüs\":\"Hayatının tatlılaştığı alan: {k}. Güzel bir buluşma ya da hoş bir sürp"
+  },
+  {
+   "id": 409,
+   "tur": "js",
+   "tr": "\"Venüs\"",
+   "baglam": "neş\":\"Önümüzdeki bir ay en çok bununla meşgul olabilirsin: {k}.\",\"Merkür\":\"Birkaç hafta boyunca en çok konuşacağın, yazışacağın konu: {k}.\",\"Venüs\":\"Hayatının tatlılaştığı alan: {k}. Güzel bir buluşma ya da hoş bir sürpriz bura"
+  },
+  {
+   "id": 410,
+   "tur": "js",
+   "tr": "\"Hayatının tatlılaştığı alan: {k}. Güzel bir buluşma ya da hoş bir sürpriz buradan gelebilir.\"",
+   "baglam": "ümüzdeki bir ay en çok bununla meşgul olabilirsin: {k}.\",\"Merkür\":\"Birkaç hafta boyunca en çok konuşacağın, yazışacağın konu: {k}.\",\"Venüs\":\"Hayatının tatlılaştığı alan: {k}. Güzel bir buluşma ya da hoş bir sürpriz buradan gelebilir.\",\"Mars\":\"Enerjinin ve sabırsızlığının aktığı alan: {k}. Harekete geçmek kolay, t"
+  },
+  {
+   "id": 411,
+   "tur": "js",
+   "tr": "\"Mars\"",
+   "baglam": "konuşacağın, yazışacağın konu: {k}.\",\"Venüs\":\"Hayatının tatlılaştığı alan: {k}. Güzel bir buluşma ya da hoş bir sürpriz buradan gelebilir.\",\"Mars\":\"Enerjinin ve sabırsızlığının aktığı alan: {k}. Harekete geçmek kolay, tartışma"
+  },
+  {
+   "id": 412,
+   "tur": "js",
+   "tr": "\"Enerjinin ve sabırsızlığının aktığı alan: {k}. Harekete geçmek kolay, tartışmaya da müsait.\"",
+   "baglam": "ağın, yazışacağın konu: {k}.\",\"Venüs\":\"Hayatının tatlılaştığı alan: {k}. Güzel bir buluşma ya da hoş bir sürpriz buradan gelebilir.\",\"Mars\":\"Enerjinin ve sabırsızlığının aktığı alan: {k}. Harekete geçmek kolay, tartışmaya da müsait.\",\"Jüpiter\":\"Önümüzdeki aylarda fırsatların büyüdüğü alan: {k}.\",\"Satürn\":\"Uzun s"
+  },
+  {
+   "id": 413,
+   "tur": "js",
+   "tr": "\"Jüpiter\"",
+   "baglam": "da hoş bir sürpriz buradan gelebilir.\",\"Mars\":\"Enerjinin ve sabırsızlığının aktığı alan: {k}. Harekete geçmek kolay, tartışmaya da müsait.\",\"Jüpiter\":\"Önümüzdeki aylarda fırsatların büyüdüğü alan: {k}.\",\"Satürn\":\"Uzun süre emek v"
+  },
+  {
+   "id": 414,
+   "tur": "js",
+   "tr": "\"Önümüzdeki aylarda fırsatların büyüdüğü alan: {k}.\"",
+   "baglam": " sürpriz buradan gelebilir.\",\"Mars\":\"Enerjinin ve sabırsızlığının aktığı alan: {k}. Harekete geçmek kolay, tartışmaya da müsait.\",\"Jüpiter\":\"Önümüzdeki aylarda fırsatların büyüdüğü alan: {k}.\",\"Satürn\":\"Uzun süre emek ve sabır isteyecek alan: {k}.\"};"
+  },
+  {
+   "id": 415,
+   "tur": "js",
+   "tr": "\"Satürn\"",
+   "baglam": "ırsızlığının aktığı alan: {k}. Harekete geçmek kolay, tartışmaya da müsait.\",\"Jüpiter\":\"Önümüzdeki aylarda fırsatların büyüdüğü alan: {k}.\",\"Satürn\":\"Uzun süre emek ve sabır isteyecek alan: {k}.\"};"
+  },
+  {
+   "id": 416,
+   "tur": "js",
+   "tr": "\"Uzun süre emek ve sabır isteyecek alan: {k}.\"",
+   "baglam": "nın aktığı alan: {k}. Harekete geçmek kolay, tartışmaya da müsait.\",\"Jüpiter\":\"Önümüzdeki aylarda fırsatların büyüdüğü alan: {k}.\",\"Satürn\":\"Uzun süre emek ve sabır isteyecek alan: {k}.\"};"
+  },
+  {
+   "id": 417,
+   "tur": "js",
+   "tr": "\"Merkür\"",
+   "baglam": "    var RETRO = {\"Merkür\":[\"Üç hafta kadar eskiler geri gelebilir, planlar aksayabilir: {k}. Eski mesajla"
+  },
+  {
+   "id": 418,
+   "tur": "js",
+   "tr": "\"Üç hafta kadar eskiler geri gelebilir, planlar aksayabilir: {k}. Eski mesajlar, eski tanıdıklar, yarım kalan işler gündeme gelebilir.\"",
+   "baglam": "    var RETRO = {\"Merkür\":[\"Üç hafta kadar eskiler geri gelebilir, planlar aksayabilir: {k}. Eski mesajlar, eski tanıdıklar, yarım kalan işler gündeme gelebilir.\",\"Aksayan yazışmalar ve planlar yoluna giriyor: {k}.\"],\"Venüs\":[\"Altı hafta kada"
+  },
+  {
+   "id": 419,
+   "tur": "js",
+   "tr": "\"Aksayan yazışmalar ve planlar yoluna giriyor: {k}.\"",
+   "baglam": "r\":[\"Üç hafta kadar eskiler geri gelebilir, planlar aksayabilir: {k}. Eski mesajlar, eski tanıdıklar, yarım kalan işler gündeme gelebilir.\",\"Aksayan yazışmalar ve planlar yoluna giriyor: {k}.\"],\"Venüs\":[\"Altı hafta kadar aşkta ve parada geçmiş gündeme gelebilir: {k}. Eski"
+  },
+  {
+   "id": 420,
+   "tur": "js",
+   "tr": "\"Venüs\"",
+   "baglam": "sayabilir: {k}. Eski mesajlar, eski tanıdıklar, yarım kalan işler gündeme gelebilir.\",\"Aksayan yazışmalar ve planlar yoluna giriyor: {k}.\"],\"Venüs\":[\"Altı hafta kadar aşkta ve parada geçmiş gündeme gelebilir: {k}. Eski bir sevg"
+  },
+  {
+   "id": 421,
+   "tur": "js",
+   "tr": "\"Altı hafta kadar aşkta ve parada geçmiş gündeme gelebilir: {k}. Eski bir sevgili, yarım kalan bir konu ya da yeniden düşünülen bir harcama olabilir.\"",
+   "baglam": ": {k}. Eski mesajlar, eski tanıdıklar, yarım kalan işler gündeme gelebilir.\",\"Aksayan yazışmalar ve planlar yoluna giriyor: {k}.\"],\"Venüs\":[\"Altı hafta kadar aşkta ve parada geçmiş gündeme gelebilir: {k}. Eski bir sevgili, yarım kalan bir konu ya da yeniden düşünülen bir harcama olabilir.\",\"Aşkta ve parada bekleyen konular netleşiyor: {k}.\"],\"Mars\":[\"Enerjin içe döner"
+  },
+  {
+   "id": 422,
+   "tur": "js",
+   "tr": "\"Aşkta ve parada bekleyen konular netleşiyor: {k}.\"",
+   "baglam": " kadar aşkta ve parada geçmiş gündeme gelebilir: {k}. Eski bir sevgili, yarım kalan bir konu ya da yeniden düşünülen bir harcama olabilir.\",\"Aşkta ve parada bekleyen konular netleşiyor: {k}.\"],\"Mars\":[\"Enerjin içe döner, işler yavaşlar: {k}. Yeni kavgalara değil, yarım k"
+  },
+  {
+   "id": 423,
+   "tur": "js",
+   "tr": "\"Mars\"",
+   "baglam": " Eski bir sevgili, yarım kalan bir konu ya da yeniden düşünülen bir harcama olabilir.\",\"Aşkta ve parada bekleyen konular netleşiyor: {k}.\"],\"Mars\":[\"Enerjin içe döner, işler yavaşlar: {k}. Yeni kavgalara değil, yarım kalanı bi"
+  },
+  {
+   "id": 424,
+   "tur": "js",
+   "tr": "\"Enerjin içe döner, işler yavaşlar: {k}. Yeni kavgalara değil, yarım kalanı bitirmeye odaklanma zamanı.\"",
+   "baglam": "r sevgili, yarım kalan bir konu ya da yeniden düşünülen bir harcama olabilir.\",\"Aşkta ve parada bekleyen konular netleşiyor: {k}.\"],\"Mars\":[\"Enerjin içe döner, işler yavaşlar: {k}. Yeni kavgalara değil, yarım kalanı bitirmeye odaklanma zamanı.\",\"Yavaşlayan işler yeniden hız kazanıyor: {k}.\"],\"Jüpiter\":[\"Uzun vadeli bir pla"
+  },
+  {
+   "id": 425,
+   "tur": "js",
+   "tr": "\"Yavaşlayan işler yeniden hız kazanıyor: {k}.\"",
+   "baglam": "konular netleşiyor: {k}.\"],\"Mars\":[\"Enerjin içe döner, işler yavaşlar: {k}. Yeni kavgalara değil, yarım kalanı bitirmeye odaklanma zamanı.\",\"Yavaşlayan işler yeniden hız kazanıyor: {k}.\"],\"Jüpiter\":[\"Uzun vadeli bir plan yeniden gözden geçiriliyor: {k}.\",\"Bekleyen b"
+  },
+  {
+   "id": 426,
+   "tur": "js",
+   "tr": "\"Jüpiter\"",
+   "baglam": "döner, işler yavaşlar: {k}. Yeni kavgalara değil, yarım kalanı bitirmeye odaklanma zamanı.\",\"Yavaşlayan işler yeniden hız kazanıyor: {k}.\"],\"Jüpiter\":[\"Uzun vadeli bir plan yeniden gözden geçiriliyor: {k}.\",\"Bekleyen bir fırsat y"
+  },
+  {
+   "id": 427,
+   "tur": "js",
+   "tr": "\"Uzun vadeli bir plan yeniden gözden geçiriliyor: {k}.\"",
+   "baglam": "r yavaşlar: {k}. Yeni kavgalara değil, yarım kalanı bitirmeye odaklanma zamanı.\",\"Yavaşlayan işler yeniden hız kazanıyor: {k}.\"],\"Jüpiter\":[\"Uzun vadeli bir plan yeniden gözden geçiriliyor: {k}.\",\"Bekleyen bir fırsat yeniden hareketleniyor: {k}.\"],\"Satürn\":[\"Bir sorumluluk y"
+  },
+  {
+   "id": 428,
+   "tur": "js",
+   "tr": "\"Bekleyen bir fırsat yeniden hareketleniyor: {k}.\"",
+   "baglam": "rmeye odaklanma zamanı.\",\"Yavaşlayan işler yeniden hız kazanıyor: {k}.\"],\"Jüpiter\":[\"Uzun vadeli bir plan yeniden gözden geçiriliyor: {k}.\",\"Bekleyen bir fırsat yeniden hareketleniyor: {k}.\"],\"Satürn\":[\"Bir sorumluluk yeniden önüne geliyor: {k}. Eksik kalan temeli sağla"
+  },
+  {
+   "id": 429,
+   "tur": "js",
+   "tr": "\"Satürn\"",
+   "baglam": "ız kazanıyor: {k}.\"],\"Jüpiter\":[\"Uzun vadeli bir plan yeniden gözden geçiriliyor: {k}.\",\"Bekleyen bir fırsat yeniden hareketleniyor: {k}.\"],\"Satürn\":[\"Bir sorumluluk yeniden önüne geliyor: {k}. Eksik kalan temeli sağlamlaştırma "
+  },
+  {
+   "id": 430,
+   "tur": "js",
+   "tr": "\"Bir sorumluluk yeniden önüne geliyor: {k}. Eksik kalan temeli sağlamlaştırma zamanı.\"",
+   "baglam": "or: {k}.\"],\"Jüpiter\":[\"Uzun vadeli bir plan yeniden gözden geçiriliyor: {k}.\",\"Bekleyen bir fırsat yeniden hareketleniyor: {k}.\"],\"Satürn\":[\"Bir sorumluluk yeniden önüne geliyor: {k}. Eksik kalan temeli sağlamlaştırma zamanı.\",\"Ağır gelen bir konu hafiflemeye başlıyor: {k}.\"]};"
+  },
+  {
+   "id": 431,
+   "tur": "js",
+   "tr": "\"Ağır gelen bir konu hafiflemeye başlıyor: {k}.\"",
+   "baglam": " bir fırsat yeniden hareketleniyor: {k}.\"],\"Satürn\":[\"Bir sorumluluk yeniden önüne geliyor: {k}. Eksik kalan temeli sağlamlaştırma zamanı.\",\"Ağır gelen bir konu hafiflemeye başlıyor: {k}.\"]};"
+  },
+  {
+   "id": 432,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "    var hedef = [\"Güneş\",\"Ay\",\"Venüs\",\"Yükselen\"].filter(function(k){ return N.noktalar[k]; });"
+  },
+  {
+   "id": 433,
+   "tur": "js",
+   "tr": "\"Ay\"",
+   "baglam": "    var hedef = [\"Güneş\",\"Ay\",\"Venüs\",\"Yükselen\"].filter(function(k){ return N.noktalar[k]; });"
+  },
+  {
+   "id": 434,
+   "tur": "js",
+   "tr": "\"Venüs\"",
+   "baglam": "    var hedef = [\"Güneş\",\"Ay\",\"Venüs\",\"Yükselen\"].filter(function(k){ return N.noktalar[k]; });"
+  },
+  {
+   "id": 435,
+   "tur": "js",
+   "tr": "\"Yükselen\"",
+   "baglam": "    var hedef = [\"Güneş\",\"Ay\",\"Venüs\",\"Yükselen\"].filter(function(k){ return N.noktalar[k]; });"
+  },
+  {
+   "id": 436,
+   "tur": "js",
+   "tr": "\"Ay\"",
+   "baglam": "      if (p[0] === \"Ay\") return;"
+  },
+  {
+   "id": 437,
+   "tur": "js",
+   "tr": "\" burcuna geçiyor\"",
+   "baglam": "          E.push({ d: tg, tip: \"gecis\", b: p[0] + \" \" + BN[sn] + \" burcuna geçiyor\", a: \"Senin \" + ev + \". evin. \" + GECIS[p[0]].replace(\"{k}\", EVS[ev]) });"
+  },
+  {
+   "id": 438,
+   "tur": "js",
+   "tr": "\"Senin \"",
+   "baglam": "          E.push({ d: tg, tip: \"gecis\", b: p[0] + \" \" + BN[sn] + \" burcuna geçiyor\", a: \"Senin \" + ev + \". evin. \" + GECIS[p[0]].replace(\"{k}\", EVS[ev]) });"
+  },
+  {
+   "id": 439,
+   "tur": "js",
+   "tr": "\". evin. \"",
+   "baglam": "          E.push({ d: tg, tip: \"gecis\", b: p[0] + \" \" + BN[sn] + \" burcuna geçiyor\", a: \"Senin \" + ev + \". evin. \" + GECIS[p[0]].replace(\"{k}\", EVS[ev]) });"
+  },
+  {
+   "id": 440,
+   "tur": "js",
+   "tr": "\"Merkür\"",
+   "baglam": "        if ([\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\"].indexOf(p[0]) >= 0) {"
+  },
+  {
+   "id": 441,
+   "tur": "js",
+   "tr": "\"Venüs\"",
+   "baglam": "        if ([\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\"].indexOf(p[0]) >= 0) {"
+  },
+  {
+   "id": 442,
+   "tur": "js",
+   "tr": "\"Mars\"",
+   "baglam": "        if ([\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\"].indexOf(p[0]) >= 0) {"
+  },
+  {
+   "id": 443,
+   "tur": "js",
+   "tr": "\"Jüpiter\"",
+   "baglam": "        if ([\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\"].indexOf(p[0]) >= 0) {"
+  },
+  {
+   "id": 444,
+   "tur": "js",
+   "tr": "\"Satürn\"",
+   "baglam": "        if ([\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\"].indexOf(p[0]) >= 0) {"
+  },
+  {
+   "id": 445,
+   "tur": "js",
+   "tr": "\" geri gitmeye başlıyor\"",
+   "baglam": "            E.push({ d: ts, tip: \"retro\", b: p[0] + (h1 < 0 ? \" geri gitmeye başlıyor\" : \" yeniden ileri gidiyor\"), a: BN[Math.floor(ls / 30)] + \" burcunda, senin \" +"
+  },
+  {
+   "id": 446,
+   "tur": "js",
+   "tr": "\" yeniden ileri gidiyor\"",
+   "baglam": "            E.push({ d: ts, tip: \"retro\", b: p[0] + (h1 < 0 ? \" geri gitmeye başlıyor\" : \" yeniden ileri gidiyor\"), a: BN[Math.floor(ls / 30)] + \" burcunda, senin \" + e2 + \". evinde. \" + RETRO["
+  },
+  {
+   "id": 447,
+   "tur": "js",
+   "tr": "\" burcunda, senin \"",
+   "baglam": "       E.push({ d: ts, tip: \"retro\", b: p[0] + (h1 < 0 ? \" geri gitmeye başlıyor\" : \" yeniden ileri gidiyor\"), a: BN[Math.floor(ls / 30)] + \" burcunda, senin \" + e2 + \". evinde. \" + RETRO[p[0]][h1 < 0 ? 0 : 1].replace(\"{k}\", EVS[e2]) });"
+  },
+  {
+   "id": 448,
+   "tur": "js",
+   "tr": "\". evinde. \"",
+   "baglam": " \"retro\", b: p[0] + (h1 < 0 ? \" geri gitmeye başlıyor\" : \" yeniden ileri gidiyor\"), a: BN[Math.floor(ls / 30)] + \" burcunda, senin \" + e2 + \". evinde. \" + RETRO[p[0]][h1 < 0 ? 0 : 1].replace(\"{k}\", EVS[e2]) });"
+  },
+  {
+   "id": 449,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "        if ([\"Güneş\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\"].indexOf(p[0]) >= 0) {"
+  },
+  {
+   "id": 450,
+   "tur": "js",
+   "tr": "\"Venüs\"",
+   "baglam": "        if ([\"Güneş\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\"].indexOf(p[0]) >= 0) {"
+  },
+  {
+   "id": 451,
+   "tur": "js",
+   "tr": "\"Mars\"",
+   "baglam": "        if ([\"Güneş\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\"].indexOf(p[0]) >= 0) {"
+  },
+  {
+   "id": 452,
+   "tur": "js",
+   "tr": "\"Jüpiter\"",
+   "baglam": "        if ([\"Güneş\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\"].indexOf(p[0]) >= 0) {"
+  },
+  {
+   "id": 453,
+   "tur": "js",
+   "tr": "\"Satürn\"",
+   "baglam": "        if ([\"Güneş\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\"].indexOf(p[0]) >= 0) {"
+  },
+  {
+   "id": 454,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "            if (p[0] === \"Güneş\" && hn === \"Güneş\") return;"
+  },
+  {
+   "id": 455,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "            if (p[0] === \"Güneş\" && hn === \"Güneş\") return;"
+  },
+  {
+   "id": 456,
+   "tur": "js",
+   "tr": "\"Yükselen\"",
+   "baglam": "                  E.push({ d: kes(f, t0, t1), tip: \"aci\", b: p[0] + \" \" + A_[2] + VS + \" \" + (hn === \"Yükselen\" ? \"Yükselen\" : \"natal \" + hn) + \" · \" + A_[1], a: TP[p[0]] + \" \" + NP[hn] + \" \""
+  },
+  {
+   "id": 457,
+   "tur": "js",
+   "tr": "\"Yükselen\"",
+   "baglam": "                  E.push({ d: kes(f, t0, t1), tip: \"aci\", b: p[0] + \" \" + A_[2] + VS + \" \" + (hn === \"Yükselen\" ? \"Yükselen\" : \"natal \" + hn) + \" · \" + A_[1], a: TP[p[0]] + \" \" + NP[hn] + \" \" + A_[4] });"
+  },
+  {
+   "id": 458,
+   "tur": "js",
+   "tr": "\"Yeni Ay\"",
+   "baglam": "    [[0,\"Yeni Ay\"],[180,\"Dolunay\"]].forEach(function(z){"
+  },
+  {
+   "id": 459,
+   "tur": "js",
+   "tr": "\"Dolunay\"",
+   "baglam": "    [[0,\"Yeni Ay\"],[180,\"Dolunay\"]].forEach(function(z){"
+  },
+  {
+   "id": 460,
+   "tur": "js",
+   "tr": "\"Moon\"",
+   "baglam": "        var ml = lon(\"Moon\", t.date), ev = evBul(N, ml);"
+  },
+  {
+   "id": 461,
+   "tur": "js",
+   "tr": "\"ay\"",
+   "baglam": "        E.push({ d: t.date, tip: \"ay\", b: z[1] + \" · \" + BN[Math.floor(ml / 30)] + \" burcunda\", a: \"Senin \" + ev + \"."
+  },
+  {
+   "id": 462,
+   "tur": "js",
+   "tr": "\"Senin \"",
+   "baglam": "        E.push({ d: t.date, tip: \"ay\", b: z[1] + \" · \" + BN[Math.floor(ml / 30)] + \" burcunda\", a: \"Senin \" + ev + \". evinde: \" + EVS[ev] + \". \" + (z[0] === 0 ? \"Bu konuda yeni bir şeye b"
+  },
+  {
+   "id": 463,
+   "tur": "js",
+   "tr": "\". evinde: \"",
+   "baglam": "        E.push({ d: t.date, tip: \"ay\", b: z[1] + \" · \" + BN[Math.floor(ml / 30)] + \" burcunda\", a: \"Senin \" + ev + \". evinde: \" + EVS[ev] + \". \" + (z[0] === 0 ? \"Bu konuda yeni bir şeye başlamak, bir niyet k"
+  },
+  {
+   "id": 464,
+   "tur": "js",
+   "tr": "\"Bu konuda yeni bir şeye başlamak, bir niyet koymak için güzel bir gün.\"",
+   "baglam": ".date, tip: \"ay\", b: z[1] + \" · \" + BN[Math.floor(ml / 30)] + \" burcunda\", a: \"Senin \" + ev + \". evinde: \" + EVS[ev] + \". \" + (z[0] === 0 ? \"Bu konuda yeni bir şeye başlamak, bir niyet koymak için güzel bir gün.\" : \"Bu konuda bir şey netleşebilir, duygular yükselebilir; bitmesi gereken bir ş"
+  },
+  {
+   "id": 465,
+   "tur": "js",
+   "tr": "\"Bu konuda bir şey netleşebilir, duygular yükselebilir; bitmesi gereken bir şeyi bırakma zamanı.\"",
+   "baglam": "a: \"Senin \" + ev + \". evinde: \" + EVS[ev] + \". \" + (z[0] === 0 ? \"Bu konuda yeni bir şeye başlamak, bir niyet koymak için güzel bir gün.\" : \"Bu konuda bir şey netleşebilir, duygular yükselebilir; bitmesi gereken bir şeyi bırakma zamanı.\") });"
+  },
+  {
+   "id": 466,
+   "tur": "js",
+   "tr": "\"Sun\"",
+   "baglam": "      var gs = A.SearchGlobalSolarEclipse(bas); if (gs.peak.date - bas < 31 * 864e5) { var sl = lon(\"Sun\", gs.peak.date), e1 = evBul(N, sl); E.push({ d: gs.peak.date, tip: \"tut\", b: \"Gü"
+  },
+  {
+   "id": 467,
+   "tur": "js",
+   "tr": "\"Güneş tutulması · \"",
+   "baglam": "bas); if (gs.peak.date - bas < 31 * 864e5) { var sl = lon(\"Sun\", gs.peak.date), e1 = evBul(N, sl); E.push({ d: gs.peak.date, tip: \"tut\", b: \"Güneş tutulması · \" + BN[Math.floor(sl / 30)] + \" burcunda\", a: \"Senin \" + e1 + \". evinde: \" + EVS["
+  },
+  {
+   "id": 468,
+   "tur": "js",
+   "tr": "\"Senin \"",
+   "baglam": "gs.peak.date), e1 = evBul(N, sl); E.push({ d: gs.peak.date, tip: \"tut\", b: \"Güneş tutulması · \" + BN[Math.floor(sl / 30)] + \" burcunda\", a: \"Senin \" + e1 + \". evinde: \" + EVS[e1] + \". Bu konuda yeni bir sayfa açılıyor; büyük kar"
+  },
+  {
+   "id": 469,
+   "tur": "js",
+   "tr": "\". evinde: \"",
+   "baglam": "1 = evBul(N, sl); E.push({ d: gs.peak.date, tip: \"tut\", b: \"Güneş tutulması · \" + BN[Math.floor(sl / 30)] + \" burcunda\", a: \"Senin \" + e1 + \". evinde: \" + EVS[e1] + \". Bu konuda yeni bir sayfa açılıyor; büyük kararları birkaç gün be"
+  },
+  {
+   "id": 470,
+   "tur": "js",
+   "tr": "\". Bu konuda yeni bir sayfa açılıyor; büyük kararları birkaç gün beklet.\"",
+   "baglam": "{ d: gs.peak.date, tip: \"tut\", b: \"Güneş tutulması · \" + BN[Math.floor(sl / 30)] + \" burcunda\", a: \"Senin \" + e1 + \". evinde: \" + EVS[e1] + \". Bu konuda yeni bir sayfa açılıyor; büyük kararları birkaç gün beklet.\" }); }"
+  },
+  {
+   "id": 471,
+   "tur": "js",
+   "tr": "\"Moon\"",
+   "baglam": "      var ls = A.SearchLunarEclipse(bas); if (ls.peak.date - bas < 31 * 864e5) { var l2 = lon(\"Moon\", ls.peak.date), e2 = evBul(N, l2); E.push({ d: ls.peak.date, tip: \"tut\", b: \"Ay"
+  },
+  {
+   "id": 472,
+   "tur": "js",
+   "tr": "\"Ay tutulması · \"",
+   "baglam": "as); if (ls.peak.date - bas < 31 * 864e5) { var l2 = lon(\"Moon\", ls.peak.date), e2 = evBul(N, l2); E.push({ d: ls.peak.date, tip: \"tut\", b: \"Ay tutulması · \" + BN[Math.floor(l2 / 30)] + \" burcunda\", a: \"Senin \" + e2 + \". evinde: \" + EVS["
+  },
+  {
+   "id": 473,
+   "tur": "js",
+   "tr": "\"Senin \"",
+   "baglam": "\", ls.peak.date), e2 = evBul(N, l2); E.push({ d: ls.peak.date, tip: \"tut\", b: \"Ay tutulması · \" + BN[Math.floor(l2 / 30)] + \" burcunda\", a: \"Senin \" + e2 + \". evinde: \" + EVS[e2] + \". Bu konuda bir dönem kapanıyor; duygular yüks"
+  },
+  {
+   "id": 474,
+   "tur": "js",
+   "tr": "\". evinde: \"",
+   "baglam": ", e2 = evBul(N, l2); E.push({ d: ls.peak.date, tip: \"tut\", b: \"Ay tutulması · \" + BN[Math.floor(l2 / 30)] + \" burcunda\", a: \"Senin \" + e2 + \". evinde: \" + EVS[e2] + \". Bu konuda bir dönem kapanıyor; duygular yüksek olabilir.\" }); }"
+  },
+  {
+   "id": 475,
+   "tur": "js",
+   "tr": "\". Bu konuda bir dönem kapanıyor; duygular yüksek olabilir.\"",
+   "baglam": "sh({ d: ls.peak.date, tip: \"tut\", b: \"Ay tutulması · \" + BN[Math.floor(l2 / 30)] + \" burcunda\", a: \"Senin \" + e2 + \". evinde: \" + EVS[e2] + \". Bu konuda bir dönem kapanıyor; duygular yüksek olabilir.\" }); }"
+  },
+  {
+   "id": 476,
+   "tur": "js",
+   "tr": "'<li><time datetime=\"'",
+   "baglam": "    $(\"takvim\").innerHTML = l.length ? l.map(function(e){ return '<li><time datetime=\"' + iso(e.d) + '\">' + e.d.getDate() + \" \" + AYL[e.d.getMonth()].slice(0,3) + \"<sm"
+  },
+  {
+   "id": 477,
+   "tur": "js",
+   "tr": "\"Paz\"",
+   "baglam": " ? l.map(function(e){ return '<li><time datetime=\"' + iso(e.d) + '\">' + e.d.getDate() + \" \" + AYL[e.d.getMonth()].slice(0,3) + \"<small>\" + [\"Paz\",\"Pzt\",\"Sal\",\"Çar\",\"Per\",\"Cum\",\"Cmt\"][e.d.getDay()] + '</small></time><i class=\""
+  },
+  {
+   "id": 478,
+   "tur": "js",
+   "tr": "\"Pzt\"",
+   "baglam": "ap(function(e){ return '<li><time datetime=\"' + iso(e.d) + '\">' + e.d.getDate() + \" \" + AYL[e.d.getMonth()].slice(0,3) + \"<small>\" + [\"Paz\",\"Pzt\",\"Sal\",\"Çar\",\"Per\",\"Cum\",\"Cmt\"][e.d.getDay()] + '</small></time><i class=\"nk ' +"
+  },
+  {
+   "id": 479,
+   "tur": "js",
+   "tr": "\"Sal\"",
+   "baglam": "ction(e){ return '<li><time datetime=\"' + iso(e.d) + '\">' + e.d.getDate() + \" \" + AYL[e.d.getMonth()].slice(0,3) + \"<small>\" + [\"Paz\",\"Pzt\",\"Sal\",\"Çar\",\"Per\",\"Cum\",\"Cmt\"][e.d.getDay()] + '</small></time><i class=\"nk ' + (e.ti"
+  },
+  {
+   "id": 480,
+   "tur": "js",
+   "tr": "\"Çar\"",
+   "baglam": "e){ return '<li><time datetime=\"' + iso(e.d) + '\">' + e.d.getDate() + \" \" + AYL[e.d.getMonth()].slice(0,3) + \"<small>\" + [\"Paz\",\"Pzt\",\"Sal\",\"Çar\",\"Per\",\"Cum\",\"Cmt\"][e.d.getDay()] + '</small></time><i class=\"nk ' + (e.tip === "
+  },
+  {
+   "id": 481,
+   "tur": "js",
+   "tr": "\"Per\"",
+   "baglam": "turn '<li><time datetime=\"' + iso(e.d) + '\">' + e.d.getDate() + \" \" + AYL[e.d.getMonth()].slice(0,3) + \"<small>\" + [\"Paz\",\"Pzt\",\"Sal\",\"Çar\",\"Per\",\"Cum\",\"Cmt\"][e.d.getDay()] + '</small></time><i class=\"nk ' + (e.tip === \"aci\" "
+  },
+  {
+   "id": 482,
+   "tur": "js",
+   "tr": "\"Cum\"",
+   "baglam": "<li><time datetime=\"' + iso(e.d) + '\">' + e.d.getDate() + \" \" + AYL[e.d.getMonth()].slice(0,3) + \"<small>\" + [\"Paz\",\"Pzt\",\"Sal\",\"Çar\",\"Per\",\"Cum\",\"Cmt\"][e.d.getDay()] + '</small></time><i class=\"nk ' + (e.tip === \"aci\" ? \"nk-"
+  },
+  {
+   "id": 483,
+   "tur": "js",
+   "tr": "\"Cmt\"",
+   "baglam": "ime datetime=\"' + iso(e.d) + '\">' + e.d.getDate() + \" \" + AYL[e.d.getMonth()].slice(0,3) + \"<small>\" + [\"Paz\",\"Pzt\",\"Sal\",\"Çar\",\"Per\",\"Cum\",\"Cmt\"][e.d.getDay()] + '</small></time><i class=\"nk ' + (e.tip === \"aci\" ? \"nk-aci\" :"
+  },
+  {
+   "id": 484,
+   "tur": "js",
+   "tr": "'</small></time><i class=\"nk '",
+   "baglam": ".d) + '\">' + e.d.getDate() + \" \" + AYL[e.d.getMonth()].slice(0,3) + \"<small>\" + [\"Paz\",\"Pzt\",\"Sal\",\"Çar\",\"Per\",\"Cum\",\"Cmt\"][e.d.getDay()] + '</small></time><i class=\"nk ' + (e.tip === \"aci\" ? \"nk-aci\" : e.tip) + '\"></i><div><b>' + esc(e.b) + \"</b><sp"
+  },
+  {
+   "id": 485,
+   "tur": "js",
+   "tr": "'<li><span></span><span></span><div class=\"bos\">Bu filtrede önümüzdeki 30 günde bir olay yok.</div></li>'",
+   "baglam": "=\"nk ' + (e.tip === \"aci\" ? \"nk-aci\" : e.tip) + '\"></i><div><b>' + esc(e.b) + \"</b><span>\" + esc(e.a) + \"</span></div></li>\"; }).join(\"\") : '<li><span></span><span></span><div class=\"bos\">Bu filtrede önümüzdeki 30 günde bir olay yok.</div></li>';"
+  },
+  {
+   "id": 486,
+   "tur": "js",
+   "tr": "\"Astro Yuvam · Kişisel gökyüzüm\"",
+   "baglam": "    takvimAc({ ad: \"Astro Yuvam · Kişisel gökyüzüm\", olaylar: OLAYLAR.map(function(e){ return [iso(e.d), e.b.replace(/\\uFE0E/g, \"\")"
+  },
+  {
+   "id": 487,
+   "tur": "js",
+   "tr": "\"Yükselen\"",
+   "baglam": "    var S = 460, C = S / 2, R0 = 222, R1 = 190, R2 = 158, R3 = 64, off = N.noktalar[\"Yükselen\"] ? N.noktalar[\"Yükselen\"].lon : N.gunes * 30;"
+  },
+  {
+   "id": 488,
+   "tur": "js",
+   "tr": "\"Yükselen\"",
+   "baglam": "    var S = 460, C = S / 2, R0 = 222, R1 = 190, R2 = 158, R3 = 64, off = N.noktalar[\"Yükselen\"] ? N.noktalar[\"Yükselen\"].lon : N.gunes * 30;"
+  },
+  {
+   "id": 489,
+   "tur": "js",
+   "tr": "'<svg viewBox=\"-18 -18 '",
+   "baglam": "    var h = '<svg viewBox=\"-18 -18 ' + (S + 36) + ' ' + (S + 36) + '\" role=\"img\" aria-label=\"Doğum haritan ve bugünk"
+  },
+  {
+   "id": 490,
+   "tur": "js",
+   "tr": "'\" role=\"img\" aria-label=\"Doğum haritan ve bugünkü gökyüzü\">'",
+   "baglam": "    var h = '<svg viewBox=\"-18 -18 ' + (S + 36) + ' ' + (S + 36) + '\" role=\"img\" aria-label=\"Doğum haritan ve bugünkü gökyüzü\">';"
+  },
+  {
+   "id": 491,
+   "tur": "js",
+   "tr": "'<circle cx=\"'",
+   "baglam": "    h += '<circle cx=\"' + C + '\" cy=\"' + C + '\" r=\"' + R0 + '\" fill=\"rgba(4,6,13,.7)\" stroke=\"rgba(217,"
+  },
+  {
+   "id": 492,
+   "tur": "js",
+   "tr": "'\" cy=\"'",
+   "baglam": "    h += '<circle cx=\"' + C + '\" cy=\"' + C + '\" r=\"' + R0 + '\" fill=\"rgba(4,6,13,.7)\" stroke=\"rgba(217,185,106,.55)\"/>"
+  },
+  {
+   "id": 493,
+   "tur": "js",
+   "tr": "'\" fill=\"rgba(4,6,13,.7)\" stroke=\"rgba(217,185,106,.55)\"/><circle cx=\"'",
+   "baglam": "    h += '<circle cx=\"' + C + '\" cy=\"' + C + '\" r=\"' + R0 + '\" fill=\"rgba(4,6,13,.7)\" stroke=\"rgba(217,185,106,.55)\"/><circle cx=\"' + C + '\" cy=\"' + C + '\" r=\"' + R1 + '\" fill=\"none\" stroke=\"rgba(217,185,106,.35"
+  },
+  {
+   "id": 494,
+   "tur": "js",
+   "tr": "'\" cy=\"'",
+   "baglam": "    h += '<circle cx=\"' + C + '\" cy=\"' + C + '\" r=\"' + R0 + '\" fill=\"rgba(4,6,13,.7)\" stroke=\"rgba(217,185,106,.55)\"/><circle cx=\"' + C + '\" cy=\"' + C + '\" r=\"' + R1 + '\" fill=\"none\" stroke=\"rgba(217,185,106,.35)\"/><circle cx="
+  },
+  {
+   "id": 495,
+   "tur": "js",
+   "tr": "'\" fill=\"none\" stroke=\"rgba(217,185,106,.35)\"/><circle cx=\"'",
+   "baglam": "+ '\" cy=\"' + C + '\" r=\"' + R0 + '\" fill=\"rgba(4,6,13,.7)\" stroke=\"rgba(217,185,106,.55)\"/><circle cx=\"' + C + '\" cy=\"' + C + '\" r=\"' + R1 + '\" fill=\"none\" stroke=\"rgba(217,185,106,.35)\"/><circle cx=\"' + C + '\" cy=\"' + C + '\" r=\"' + R2 + '\" fill=\"none\" stroke=\"rgba(217,185,106,.22"
+  },
+  {
+   "id": 496,
+   "tur": "js",
+   "tr": "'\" cy=\"'",
+   "baglam": "gba(217,185,106,.55)\"/><circle cx=\"' + C + '\" cy=\"' + C + '\" r=\"' + R1 + '\" fill=\"none\" stroke=\"rgba(217,185,106,.35)\"/><circle cx=\"' + C + '\" cy=\"' + C + '\" r=\"' + R2 + '\" fill=\"none\" stroke=\"rgba(217,185,106,.22)\"/><circle cx="
+  },
+  {
+   "id": 497,
+   "tur": "js",
+   "tr": "'\" fill=\"none\" stroke=\"rgba(217,185,106,.22)\"/><circle cx=\"'",
+   "baglam": " cx=\"' + C + '\" cy=\"' + C + '\" r=\"' + R1 + '\" fill=\"none\" stroke=\"rgba(217,185,106,.35)\"/><circle cx=\"' + C + '\" cy=\"' + C + '\" r=\"' + R2 + '\" fill=\"none\" stroke=\"rgba(217,185,106,.22)\"/><circle cx=\"' + C + '\" cy=\"' + C + '\" r=\"' + R3 + '\" fill=\"rgba(217,185,106,.05)\" stroke=\"rgb"
+  },
+  {
+   "id": 498,
+   "tur": "js",
+   "tr": "'\" cy=\"'",
+   "baglam": "gba(217,185,106,.35)\"/><circle cx=\"' + C + '\" cy=\"' + C + '\" r=\"' + R2 + '\" fill=\"none\" stroke=\"rgba(217,185,106,.22)\"/><circle cx=\"' + C + '\" cy=\"' + C + '\" r=\"' + R3 + '\" fill=\"rgba(217,185,106,.05)\" stroke=\"rgba(217,185,106,."
+  },
+  {
+   "id": 499,
+   "tur": "js",
+   "tr": "'\" fill=\"rgba(217,185,106,.05)\" stroke=\"rgba(217,185,106,.22)\"/>'",
+   "baglam": " cx=\"' + C + '\" cy=\"' + C + '\" r=\"' + R2 + '\" fill=\"none\" stroke=\"rgba(217,185,106,.22)\"/><circle cx=\"' + C + '\" cy=\"' + C + '\" r=\"' + R3 + '\" fill=\"rgba(217,185,106,.05)\" stroke=\"rgba(217,185,106,.22)\"/>';"
+  },
+  {
+   "id": 500,
+   "tur": "js",
+   "tr": "'<line x1=\"'",
+   "baglam": "    for (var s = 0; s < 12; s++) { var a = P(s * 30, R0), b = P(s * 30, R1), m = P(s * 30 + 15, (R0 + R1) / 2); h += '<line x1=\"' + a[0].toFixed(1) + '\" y1=\"' + a[1].toFixed(1) + '\" x2=\"' + b[0].toFixed(1) + '"
+  },
+  {
+   "id": 501,
+   "tur": "js",
+   "tr": "'\" stroke=\"rgba(217,185,106,.35)\"/><text x=\"'",
+   "baglam": "R0 + R1) / 2); h += '<line x1=\"' + a[0].toFixed(1) + '\" y1=\"' + a[1].toFixed(1) + '\" x2=\"' + b[0].toFixed(1) + '\" y2=\"' + b[1].toFixed(1) + '\" stroke=\"rgba(217,185,106,.35)\"/><text x=\"' + m[0].toFixed(1) + '\" y=\"' + m[1].toFixed(1) + '\" fill=\"rgba(231,207,149,.85)\""
+  },
+  {
+   "id": 502,
+   "tur": "js",
+   "tr": "'\" fill=\"rgba(231,207,149,.85)\" font-size=\"16\">'",
+   "baglam": "[0].toFixed(1) + '\" y2=\"' + b[1].toFixed(1) + '\" stroke=\"rgba(217,185,106,.35)\"/><text x=\"' + m[0].toFixed(1) + '\" y=\"' + m[1].toFixed(1) + '\" fill=\"rgba(231,207,149,.85)\" font-size=\"16\">' + GL[s] + VS + '</text>'; }"
+  },
+  {
+   "id": 503,
+   "tur": "js",
+   "tr": "'<line x1=\"'",
+   "baglam": "      h += '<line x1=\"' + a[0].toFixed(1) + '\" y1=\"' + a[1].toFixed(1) + '\" x2=\"' + b[0].toFixed(1) + '"
+  },
+  {
+   "id": 504,
+   "tur": "js",
+   "tr": "'\" stroke=\"'",
+   "baglam": "      h += '<line x1=\"' + a[0].toFixed(1) + '\" y1=\"' + a[1].toFixed(1) + '\" x2=\"' + b[0].toFixed(1) + '\" y2=\"' + b[1].toFixed(1) + '\" stroke=\"' + (ana ? \"rgba(231,207,149,.6)\" : \"rgba(143,155,184,.25)\") + '\" stroke-width=\"'"
+  },
+  {
+   "id": 505,
+   "tur": "js",
+   "tr": "'\" stroke-width=\"'",
+   "baglam": "ed(1) + '\" x2=\"' + b[0].toFixed(1) + '\" y2=\"' + b[1].toFixed(1) + '\" stroke=\"' + (ana ? \"rgba(231,207,149,.6)\" : \"rgba(143,155,184,.25)\") + '\" stroke-width=\"' + (ana ? 1.4 : 1) + '\"/><text x=\"' + n[0].toFixed(1) + '\" y=\"' + n[1].toFixed(1"
+  },
+  {
+   "id": 506,
+   "tur": "js",
+   "tr": "'\"/><text x=\"'",
+   "baglam": " y2=\"' + b[1].toFixed(1) + '\" stroke=\"' + (ana ? \"rgba(231,207,149,.6)\" : \"rgba(143,155,184,.25)\") + '\" stroke-width=\"' + (ana ? 1.4 : 1) + '\"/><text x=\"' + n[0].toFixed(1) + '\" y=\"' + n[1].toFixed(1) + '\" fill=\"#a39db6\" font-size=\"10"
+  },
+  {
+   "id": 507,
+   "tur": "js",
+   "tr": "'\" fill=\"#a39db6\" font-size=\"10\" font-family=\"Segoe UI,sans-serif\">'",
+   "baglam": "149,.6)\" : \"rgba(143,155,184,.25)\") + '\" stroke-width=\"' + (ana ? 1.4 : 1) + '\"/><text x=\"' + n[0].toFixed(1) + '\" y=\"' + n[1].toFixed(1) + '\" fill=\"#a39db6\" font-size=\"10\" font-family=\"Segoe UI,sans-serif\">' + (i + 1) + '</text>'; });"
+  },
+  {
+   "id": 508,
+   "tur": "js",
+   "tr": "'<line x1=\"'",
+   "baglam": "        h += '<line x1=\"' + t1[0].toFixed(1) + '\" y1=\"' + t1[1].toFixed(1) + '\" x2=\"' + t2[0].toFixed(1) "
+  },
+  {
+   "id": 509,
+   "tur": "js",
+   "tr": "'\" stroke=\"'",
+   "baglam": "        h += '<line x1=\"' + t1[0].toFixed(1) + '\" y1=\"' + t1[1].toFixed(1) + '\" x2=\"' + t2[0].toFixed(1) + '\" y2=\"' + t2[1].toFixed(1) + '\" stroke=\"' + renk + '\" stroke-opacity=\".7\"/><text x=\"' + q[0].toFixed(1) + '\" y=\"' + q[1]."
+  },
+  {
+   "id": 510,
+   "tur": "js",
+   "tr": "'\" stroke-opacity=\".7\"/><text x=\"'",
+   "baglam": " x1=\"' + t1[0].toFixed(1) + '\" y1=\"' + t1[1].toFixed(1) + '\" x2=\"' + t2[0].toFixed(1) + '\" y2=\"' + t2[1].toFixed(1) + '\" stroke=\"' + renk + '\" stroke-opacity=\".7\"/><text x=\"' + q[0].toFixed(1) + '\" y=\"' + q[1].toFixed(1) + '\" fill=\"' + renk + '\" font-siz"
+  },
+  {
+   "id": 511,
+   "tur": "js",
+   "tr": "'\" fill=\"'",
+   "baglam": "1) + '\" y2=\"' + t2[1].toFixed(1) + '\" stroke=\"' + renk + '\" stroke-opacity=\".7\"/><text x=\"' + q[0].toFixed(1) + '\" y=\"' + q[1].toFixed(1) + '\" fill=\"' + renk + '\" font-size=\"' + boyut + '\">' + p.g + VS + '</text>'; });"
+  },
+  {
+   "id": 512,
+   "tur": "js",
+   "tr": "'\" font-size=\"'",
+   "baglam": "].toFixed(1) + '\" stroke=\"' + renk + '\" stroke-opacity=\".7\"/><text x=\"' + q[0].toFixed(1) + '\" y=\"' + q[1].toFixed(1) + '\" fill=\"' + renk + '\" font-size=\"' + boyut + '\">' + p.g + VS + '</text>'; });"
+  },
+  {
+   "id": 513,
+   "tur": "js",
+   "tr": "\"Yükselen\"",
+   "baglam": "    if (N.noktalar[\"Yükselen\"]) { var ac = P(N.noktalar[\"Yükselen\"].lon, R0 + 12); h += '<text x=\"' + ac[0].t"
+  },
+  {
+   "id": 514,
+   "tur": "js",
+   "tr": "\"Yükselen\"",
+   "baglam": "    if (N.noktalar[\"Yükselen\"]) { var ac = P(N.noktalar[\"Yükselen\"].lon, R0 + 12); h += '<text x=\"' + ac[0].toFixed(1) + '\" y=\"' + ac[1].toFixed(1"
+  },
+  {
+   "id": 515,
+   "tur": "js",
+   "tr": "'<text x=\"'",
+   "baglam": "    if (N.noktalar[\"Yükselen\"]) { var ac = P(N.noktalar[\"Yükselen\"].lon, R0 + 12); h += '<text x=\"' + ac[0].toFixed(1) + '\" y=\"' + ac[1].toFixed(1) + '\" fill=\"#e7cf95\" font-size=\""
+  },
+  {
+   "id": 516,
+   "tur": "js",
+   "tr": "'\" fill=\"#e7cf95\" font-size=\"11\" font-family=\"Segoe UI,sans-serif\" font-weight=\"700\">AC</text>'",
+   "baglam": "noktalar[\"Yükselen\"]) { var ac = P(N.noktalar[\"Yükselen\"].lon, R0 + 12); h += '<text x=\"' + ac[0].toFixed(1) + '\" y=\"' + ac[1].toFixed(1) + '\" fill=\"#e7cf95\" font-size=\"11\" font-family=\"Segoe UI,sans-serif\" font-weight=\"700\">AC</text>'; }"
+  },
+  {
+   "id": 517,
+   "tur": "js",
+   "tr": "'<text x=\"'",
+   "baglam": "    h += '<text x=\"' + C + '\" y=\"' + (C - 6) + '\" fill=\"#e7cf95\" font-size=\"12\" font-family=\"Segoe U"
+  },
+  {
+   "id": 518,
+   "tur": "js",
+   "tr": "'\" fill=\"#e7cf95\" font-size=\"12\" font-family=\"Segoe UI,sans-serif\">bugün</text><text x=\"'",
+   "baglam": "    h += '<text x=\"' + C + '\" y=\"' + (C - 6) + '\" fill=\"#e7cf95\" font-size=\"12\" font-family=\"Segoe UI,sans-serif\">bugün</text><text x=\"' + C + '\" y=\"' + (C + 12) + '\" fill=\"#a39db6\" font-size=\"11\" font-family=\"Segoe "
+  },
+  {
+   "id": 519,
+   "tur": "js",
+   "tr": "'\" fill=\"#a39db6\" font-size=\"11\" font-family=\"Segoe UI,sans-serif\">'",
+   "baglam": " + '\" y=\"' + (C - 6) + '\" fill=\"#e7cf95\" font-size=\"12\" font-family=\"Segoe UI,sans-serif\">bugün</text><text x=\"' + C + '\" y=\"' + (C + 12) + '\" fill=\"#a39db6\" font-size=\"11\" font-family=\"Segoe UI,sans-serif\">' + d.getDate() + \" \" + AYL[d.getMonth()] + '</text></svg>';"
+  },
+  {
+   "id": 520,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "    var uc = [[\"Güneş\",\"Güneş\"],[\"Ay\",\"Ay\"],[\"Yükselen\",\"Yükselen\"]];"
+  },
+  {
+   "id": 521,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "    var uc = [[\"Güneş\",\"Güneş\"],[\"Ay\",\"Ay\"],[\"Yükselen\",\"Yükselen\"]];"
+  },
+  {
+   "id": 522,
+   "tur": "js",
+   "tr": "\"Ay\"",
+   "baglam": "    var uc = [[\"Güneş\",\"Güneş\"],[\"Ay\",\"Ay\"],[\"Yükselen\",\"Yükselen\"]];"
+  },
+  {
+   "id": 523,
+   "tur": "js",
+   "tr": "\"Ay\"",
+   "baglam": "    var uc = [[\"Güneş\",\"Güneş\"],[\"Ay\",\"Ay\"],[\"Yükselen\",\"Yükselen\"]];"
+  },
+  {
+   "id": 524,
+   "tur": "js",
+   "tr": "\"Yükselen\"",
+   "baglam": "    var uc = [[\"Güneş\",\"Güneş\"],[\"Ay\",\"Ay\"],[\"Yükselen\",\"Yükselen\"]];"
+  },
+  {
+   "id": 525,
+   "tur": "js",
+   "tr": "\"Yükselen\"",
+   "baglam": "    var uc = [[\"Güneş\",\"Güneş\"],[\"Ay\",\"Ay\"],[\"Yükselen\",\"Yükselen\"]];"
+  },
+  {
+   "id": 526,
+   "tur": "js",
+   "tr": "'<div><b><span class=\"sym\">'",
+   "baglam": "    $(\"ucbuyuk\").innerHTML = uc.map(function(u){ var p = N.noktalar[u[0]]; return '<div><b><span class=\"sym\">' + (p ? GL[Math.floor(p.lon / 30)] + VS : \"?\") + '</span> ' + (p ? BN[Math.floor"
+  },
+  {
+   "id": 527,
+   "tur": "js",
+   "tr": "\"Saat gerek\"",
+   "baglam": "r[u[0]]; return '<div><b><span class=\"sym\">' + (p ? GL[Math.floor(p.lon / 30)] + VS : \"?\") + '</span> ' + (p ? BN[Math.floor(p.lon / 30)] : \"Saat gerek\") + '</b><span>' + u[1] + '</span></div>'; }).join(\"\");"
+  },
+  {
+   "id": 528,
+   "tur": "js",
+   "tr": "\"<tr><th>Gezegen</th><th>Doğumda</th><th>Bugün</th></tr>\"",
+   "baglam": "    $(\"gTablo\").innerHTML = \"<tr><th>Gezegen</th><th>Doğumda</th><th>Bugün</th></tr>\" + PL.map(function(p){ var n = N.noktalar[p[0]], t = norm(lon(p[1], d));"
+  },
+  {
+   "id": 529,
+   "tur": "js",
+   "tr": "\"<tr><td><span class='sym'>\"",
+   "baglam": "      return \"<tr><td><span class='sym'>\" + p[2] + VS + \"</span> \" + p[0] + \"</td><td>\" + (n ? BN[Math.floor(n.lon / 30)]"
+  },
+  {
+   "id": 530,
+   "tur": "js",
+   "tr": "\". ev\"",
+   "baglam": "p[2] + VS + \"</span> \" + p[0] + \"</td><td>\" + (n ? BN[Math.floor(n.lon / 30)] + \" \" + Math.floor(n.lon % 30) + \"°\" + (n.ev ? \" · \" + n.ev + \". ev\" : \"\") : \"–\") + \"</td><td>\" + BN[Math.floor(t / 30)] + \" · \" + evBul(N, t) + \". "
+  },
+  {
+   "id": 531,
+   "tur": "js",
+   "tr": "\". ev</td></tr>\"",
+   "baglam": " + Math.floor(n.lon % 30) + \"°\" + (n.ev ? \" · \" + n.ev + \". ev\" : \"\") : \"–\") + \"</td><td>\" + BN[Math.floor(t / 30)] + \" · \" + evBul(N, t) + \". ev</td></tr>\"; }).join(\"\");"
+  },
+  {
+   "id": 532,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "    k.innerHTML = [\"Güneş\",\"Ay\",\"Yükselen\"].filter(function(a){ return N.noktalar[a] && (a !== \"Yükselen\" "
+  },
+  {
+   "id": 533,
+   "tur": "js",
+   "tr": "\"Ay\"",
+   "baglam": "    k.innerHTML = [\"Güneş\",\"Ay\",\"Yükselen\"].filter(function(a){ return N.noktalar[a] && (a !== \"Yükselen\" || N."
+  },
+  {
+   "id": 534,
+   "tur": "js",
+   "tr": "\"Yükselen\"",
+   "baglam": "    k.innerHTML = [\"Güneş\",\"Ay\",\"Yükselen\"].filter(function(a){ return N.noktalar[a] && (a !== \"Yükselen\" || N.saat); }).m"
+  },
+  {
+   "id": 535,
+   "tur": "js",
+   "tr": "\"Yükselen\"",
+   "baglam": "    k.innerHTML = [\"Güneş\",\"Ay\",\"Yükselen\"].filter(function(a){ return N.noktalar[a] && (a !== \"Yükselen\" || N.saat); }).map(function(a){"
+  },
+  {
+   "id": 536,
+   "tur": "js",
+   "tr": "'<span><i class=\"sym\">'",
+   "baglam": "      var b = Math.floor(N.noktalar[a].lon / 30); return '<span><i class=\"sym\">' + GL[b] + VS + '</i><b>' + BN[b] + '</b><small>' + a + '</small></span>'; }).jo"
+  },
+  {
+   "id": 537,
+   "tur": "js",
+   "tr": "\"Sakin bir gökyüzü\"",
+   "baglam": "    if (!(u + z + o)) { b = \"Sakin bir gökyüzü\"; a = \"Bugün haritana sıkı açı yapan gezegen yok. Günün tonunu Ay'ın bulunduğu e"
+  },
+  {
+   "id": 538,
+   "tur": "js",
+   "tr": "\"Bugün haritana sıkı açı yapan gezegen yok. Günün tonunu Ay'ın bulunduğu ev belirliyor.\"",
+   "baglam": "    if (!(u + z + o)) { b = \"Sakin bir gökyüzü\"; a = \"Bugün haritana sıkı açı yapan gezegen yok. Günün tonunu Ay'ın bulunduğu ev belirliyor.\"; }"
+  },
+  {
+   "id": 539,
+   "tur": "js",
+   "tr": "\"Akışı kolay bir gün\"",
+   "baglam": "    else if (u > z) { b = \"Akışı kolay bir gün\"; a = \"Haritana dokunan açıların çoğu destekleyici. Ertelediğin bir işi öne alma"
+  },
+  {
+   "id": 540,
+   "tur": "js",
+   "tr": "\"Haritana dokunan açıların çoğu destekleyici. Ertelediğin bir işi öne almak için uygun.\"",
+   "baglam": "    else if (u > z) { b = \"Akışı kolay bir gün\"; a = \"Haritana dokunan açıların çoğu destekleyici. Ertelediğin bir işi öne almak için uygun.\"; }"
+  },
+  {
+   "id": 541,
+   "tur": "js",
+   "tr": "\"Emek isteyen bir gün\"",
+   "baglam": "    else if (z > u) { b = \"Emek isteyen bir gün\"; a = \"Haritana dokunan açıların çoğu zorlayıcı. Aceleyle karar vermek yerine sı"
+  },
+  {
+   "id": 542,
+   "tur": "js",
+   "tr": "\"Haritana dokunan açıların çoğu zorlayıcı. Aceleyle karar vermek yerine sırayla gitmek işini kolaylaştırır.\"",
+   "baglam": "    else if (z > u) { b = \"Emek isteyen bir gün\"; a = \"Haritana dokunan açıların çoğu zorlayıcı. Aceleyle karar vermek yerine sırayla gitmek işini kolaylaştırır.\"; }"
+  },
+  {
+   "id": 543,
+   "tur": "js",
+   "tr": "\"İki yönlü bir gün\"",
+   "baglam": "    else { b = \"İki yönlü bir gün\"; a = \"Destekleyen ve zorlayan açılar dengede. Hangi konuda rahat, hangisinde te"
+  },
+  {
+   "id": 544,
+   "tur": "js",
+   "tr": "\"Destekleyen ve zorlayan açılar dengede. Hangi konuda rahat, hangisinde temkinli olacağın aşağıdaki açılarda yazıyor.\"",
+   "baglam": "    else { b = \"İki yönlü bir gün\"; a = \"Destekleyen ve zorlayan açılar dengede. Hangi konuda rahat, hangisinde temkinli olacağın aşağıdaki açılarda yazıyor.\"; }"
+  },
+  {
+   "id": 545,
+   "tur": "js",
+   "tr": "'<div class=\"k\">Bugünün akışı</div><b>'",
+   "baglam": "    k.innerHTML = '<div class=\"k\">Bugünün akışı</div><b>' + b + '</b><p>' + a + '</p>' + ((u + z + o) ? '<div class=\"cub\"><i class=\"u\" st"
+  },
+  {
+   "id": 546,
+   "tur": "js",
+   "tr": "'<div class=\"cub\"><i class=\"u\" style=\"flex:'",
+   "baglam": "    k.innerHTML = '<div class=\"k\">Bugünün akışı</div><b>' + b + '</b><p>' + a + '</p>' + ((u + z + o) ? '<div class=\"cub\"><i class=\"u\" style=\"flex:' + u + '\"></i><i class=\"o\" style=\"flex:' + o + '\"></i><i class=\"z\" style=\"flex:'"
+  },
+  {
+   "id": 547,
+   "tur": "js",
+   "tr": "'\"></i><i class=\"o\" style=\"flex:'",
+   "baglam": " = '<div class=\"k\">Bugünün akışı</div><b>' + b + '</b><p>' + a + '</p>' + ((u + z + o) ? '<div class=\"cub\"><i class=\"u\" style=\"flex:' + u + '\"></i><i class=\"o\" style=\"flex:' + o + '\"></i><i class=\"z\" style=\"flex:' + z + '\"></i></div><div class=\"lej\"><sp"
+  },
+  {
+   "id": 548,
+   "tur": "js",
+   "tr": "'\"></i><i class=\"z\" style=\"flex:'",
+   "baglam": ">' + b + '</b><p>' + a + '</p>' + ((u + z + o) ? '<div class=\"cub\"><i class=\"u\" style=\"flex:' + u + '\"></i><i class=\"o\" style=\"flex:' + o + '\"></i><i class=\"z\" style=\"flex:' + z + '\"></i></div><div class=\"lej\"><span>' + u + ' destekleyen</span><span>' +"
+  },
+  {
+   "id": 549,
+   "tur": "js",
+   "tr": "'\"></i></div><div class=\"lej\"><span>'",
+   "baglam": "z + o) ? '<div class=\"cub\"><i class=\"u\" style=\"flex:' + u + '\"></i><i class=\"o\" style=\"flex:' + o + '\"></i><i class=\"z\" style=\"flex:' + z + '\"></i></div><div class=\"lej\"><span>' + u + ' destekleyen</span><span>' + o + ' kavuşum</span><span>' + z + ' zorlaya"
+  },
+  {
+   "id": 550,
+   "tur": "js",
+   "tr": "' kavuşum</span><span>'",
+   "baglam": "\" style=\"flex:' + o + '\"></i><i class=\"z\" style=\"flex:' + z + '\"></i></div><div class=\"lej\"><span>' + u + ' destekleyen</span><span>' + o + ' kavuşum</span><span>' + z + ' zorlayan</span></div>' : '');"
+  },
+  {
+   "id": 551,
+   "tur": "js",
+   "tr": "\"Ateş\"",
+   "baglam": "    [\"Ateş\",\"Harekete geçmeden rahat edemezsin. Bir şeye inandığında hızla başlar, etrafınd"
+  },
+  {
+   "id": 552,
+   "tur": "js",
+   "tr": "\"Harekete geçmeden rahat edemezsin. Bir şeye inandığında hızla başlar, etrafındakileri de peşinden sürüklersin.\"",
+   "baglam": "    [\"Ateş\",\"Harekete geçmeden rahat edemezsin. Bir şeye inandığında hızla başlar, etrafındakileri de peşinden sürüklersin.\",\"Bir işe başlamak için içinden bir itki gelmesini beklemek yerine küçük bir ilk"
+  },
+  {
+   "id": 553,
+   "tur": "js",
+   "tr": "\"Bir işe başlamak için içinden bir itki gelmesini beklemek yerine küçük bir ilk adım belirlemek sana iyi gelir.\"",
+   "baglam": "    [\"Ateş\",\"Harekete geçmeden rahat edemezsin. Bir şeye inandığında hızla başlar, etrafındakileri de peşinden sürüklersin.\",\"Bir işe başlamak için içinden bir itki gelmesini beklemek yerine küçük bir ilk adım belirlemek sana iyi gelir.\"],"
+  },
+  {
+   "id": 554,
+   "tur": "js",
+   "tr": "\"Toprak\"",
+   "baglam": "    [\"Toprak\",\"Elle tutulur sonuç görmek istersin. Sabırlısın, verdiğin sözü tutarsın; güven "
+  },
+  {
+   "id": 555,
+   "tur": "js",
+   "tr": "\"Elle tutulur sonuç görmek istersin. Sabırlısın, verdiğin sözü tutarsın; güven sende somut şeylerle kurulur.\"",
+   "baglam": "    [\"Toprak\",\"Elle tutulur sonuç görmek istersin. Sabırlısın, verdiğin sözü tutarsın; güven sende somut şeylerle kurulur.\",\"Planı uygulamaya dökmek ve düzeni sürdürmek sana kendiliğinden gelmeyebilir; t"
+  },
+  {
+   "id": 556,
+   "tur": "js",
+   "tr": "\"Planı uygulamaya dökmek ve düzeni sürdürmek sana kendiliğinden gelmeyebilir; takvim ve liste işini kolaylaştırır.\"",
+   "baglam": "    [\"Toprak\",\"Elle tutulur sonuç görmek istersin. Sabırlısın, verdiğin sözü tutarsın; güven sende somut şeylerle kurulur.\",\"Planı uygulamaya dökmek ve düzeni sürdürmek sana kendiliğinden gelmeyebilir; takvim ve liste işini kolaylaştırır.\"],"
+  },
+  {
+   "id": 557,
+   "tur": "js",
+   "tr": "\"Hava\"",
+   "baglam": "    [\"Hava\",\"Konuşarak, sorarak, bağlantı kurarak düşünürsün. Fikir alışverişi olmayan yerd"
+  },
+  {
+   "id": 558,
+   "tur": "js",
+   "tr": "\"Konuşarak, sorarak, bağlantı kurarak düşünürsün. Fikir alışverişi olmayan yerde çabuk sıkılırsın.\"",
+   "baglam": "    [\"Hava\",\"Konuşarak, sorarak, bağlantı kurarak düşünürsün. Fikir alışverişi olmayan yerde çabuk sıkılırsın.\",\"Duygunu söze dökmek ve olaya dışarıdan bakmak sana zaman alabilir; yazmak ya d"
+  },
+  {
+   "id": 559,
+   "tur": "js",
+   "tr": "\"Duygunu söze dökmek ve olaya dışarıdan bakmak sana zaman alabilir; yazmak ya da biriyle konuşmak dengeler.\"",
+   "baglam": "    [\"Hava\",\"Konuşarak, sorarak, bağlantı kurarak düşünürsün. Fikir alışverişi olmayan yerde çabuk sıkılırsın.\",\"Duygunu söze dökmek ve olaya dışarıdan bakmak sana zaman alabilir; yazmak ya da biriyle konuşmak dengeler.\"],"
+  },
+  {
+   "id": 560,
+   "tur": "js",
+   "tr": "\"Ortamın havasını herkesten önce sezersin. Bağ kurduğun insanı ve yeri kolay bırakmazsın.\"",
+   "baglam": "    [\"Su\",\"Ortamın havasını herkesten önce sezersin. Bağ kurduğun insanı ve yeri kolay bırakmazsın.\",\"Hislerini fark etmek ve göstermek sana zaman alabilir; kendine sakin bir alan "
+  },
+  {
+   "id": 561,
+   "tur": "js",
+   "tr": "\"Hislerini fark etmek ve göstermek sana zaman alabilir; kendine sakin bir alan açmak dengeler.\"",
+   "baglam": "    [\"Su\",\"Ortamın havasını herkesten önce sezersin. Bağ kurduğun insanı ve yeri kolay bırakmazsın.\",\"Hislerini fark etmek ve göstermek sana zaman alabilir; kendine sakin bir alan açmak dengeler.\"]];"
+  },
+  {
+   "id": 562,
+   "tur": "js",
+   "tr": "\"Öncü\"",
+   "baglam": "  var NIT = [[\"Öncü\",\"bir işi başlatan taraf çoğu zaman sen olursun\"],[\"Sabit\",\"başladığın işi sonun"
+  },
+  {
+   "id": 563,
+   "tur": "js",
+   "tr": "\"bir işi başlatan taraf çoğu zaman sen olursun\"",
+   "baglam": "  var NIT = [[\"Öncü\",\"bir işi başlatan taraf çoğu zaman sen olursun\"],[\"Sabit\",\"başladığın işi sonuna kadar götüren taraf sen olursun\"],[\"Değişken\","
+  },
+  {
+   "id": 564,
+   "tur": "js",
+   "tr": "\"Sabit\"",
+   "baglam": "  var NIT = [[\"Öncü\",\"bir işi başlatan taraf çoğu zaman sen olursun\"],[\"Sabit\",\"başladığın işi sonuna kadar götüren taraf sen olursun\"],[\"Değişken\",\"duruma gö"
+  },
+  {
+   "id": 565,
+   "tur": "js",
+   "tr": "\"başladığın işi sonuna kadar götüren taraf sen olursun\"",
+   "baglam": "  var NIT = [[\"Öncü\",\"bir işi başlatan taraf çoğu zaman sen olursun\"],[\"Sabit\",\"başladığın işi sonuna kadar götüren taraf sen olursun\"],[\"Değişken\",\"duruma göre yön değiştirmek sana kolay gelir\"]];"
+  },
+  {
+   "id": 566,
+   "tur": "js",
+   "tr": "\"Değişken\"",
+   "baglam": "  var NIT = [[\"Öncü\",\"bir işi başlatan taraf çoğu zaman sen olursun\"],[\"Sabit\",\"başladığın işi sonuna kadar götüren taraf sen olursun\"],[\"Değişken\",\"duruma göre yön değiştirmek sana kolay gelir\"]];"
+  },
+  {
+   "id": 567,
+   "tur": "js",
+   "tr": "\"duruma göre yön değiştirmek sana kolay gelir\"",
+   "baglam": "T = [[\"Öncü\",\"bir işi başlatan taraf çoğu zaman sen olursun\"],[\"Sabit\",\"başladığın işi sonuna kadar götüren taraf sen olursun\"],[\"Değişken\",\"duruma göre yön değiştirmek sana kolay gelir\"]];"
+  },
+  {
+   "id": 568,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "    var k = $(\"pnElem\"); if (!k) return; var ad = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\"]; if (N.saat) ad.push(\"Yükselen"
+  },
+  {
+   "id": 569,
+   "tur": "js",
+   "tr": "\"Ay\"",
+   "baglam": "    var k = $(\"pnElem\"); if (!k) return; var ad = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\"]; if (N.saat) ad.push(\"Yükselen\");"
+  },
+  {
+   "id": 570,
+   "tur": "js",
+   "tr": "\"Merkür\"",
+   "baglam": "    var k = $(\"pnElem\"); if (!k) return; var ad = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\"]; if (N.saat) ad.push(\"Yükselen\");"
+  },
+  {
+   "id": 571,
+   "tur": "js",
+   "tr": "\"Venüs\"",
+   "baglam": "    var k = $(\"pnElem\"); if (!k) return; var ad = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\"]; if (N.saat) ad.push(\"Yükselen\");"
+  },
+  {
+   "id": 572,
+   "tur": "js",
+   "tr": "\"Mars\"",
+   "baglam": "    var k = $(\"pnElem\"); if (!k) return; var ad = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\"]; if (N.saat) ad.push(\"Yükselen\");"
+  },
+  {
+   "id": 573,
+   "tur": "js",
+   "tr": "\"Jüpiter\"",
+   "baglam": "    var k = $(\"pnElem\"); if (!k) return; var ad = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\"]; if (N.saat) ad.push(\"Yükselen\");"
+  },
+  {
+   "id": 574,
+   "tur": "js",
+   "tr": "\"Satürn\"",
+   "baglam": "    var k = $(\"pnElem\"); if (!k) return; var ad = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\"]; if (N.saat) ad.push(\"Yükselen\");"
+  },
+  {
+   "id": 575,
+   "tur": "js",
+   "tr": "\"Yükselen\"",
+   "baglam": "    var k = $(\"pnElem\"); if (!k) return; var ad = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\"]; if (N.saat) ad.push(\"Yükselen\");"
+  },
+  {
+   "id": 576,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "    ad.forEach(function(a){ var n = N.noktalar[a]; if (!n) return; var b = Math.floor(n.lon / 30), w = (a === \"Güneş\" || a === \"Ay\" || a === \"Yükselen\") ? 2 : 1; E[b % 4] += w; M[b % 3] += w; kim[b"
+  },
+  {
+   "id": 577,
+   "tur": "js",
+   "tr": "\"Ay\"",
+   "baglam": "    ad.forEach(function(a){ var n = N.noktalar[a]; if (!n) return; var b = Math.floor(n.lon / 30), w = (a === \"Güneş\" || a === \"Ay\" || a === \"Yükselen\") ? 2 : 1; E[b % 4] += w; M[b % 3] += w; kim[b % 4].push(a);"
+  },
+  {
+   "id": 578,
+   "tur": "js",
+   "tr": "\"Yükselen\"",
+   "baglam": "   ad.forEach(function(a){ var n = N.noktalar[a]; if (!n) return; var b = Math.floor(n.lon / 30), w = (a === \"Güneş\" || a === \"Ay\" || a === \"Yükselen\") ? 2 : 1; E[b % 4] += w; M[b % 3] += w; kim[b % 4].push(a); top += w; });"
+  },
+  {
+   "id": 579,
+   "tur": "js",
+   "tr": "'<div class=\"kart\"><div class=\"pn-el\">'",
+   "baglam": "    k.innerHTML = '<div class=\"kart\"><div class=\"pn-el\">' + ELM.map(function(e, j){"
+  },
+  {
+   "id": 580,
+   "tur": "js",
+   "tr": "'<div class=\"sat\"><b>'",
+   "baglam": "        return '<div class=\"sat\"><b>' + e[0] + '</b><i><u style=\"width:' + Math.round(E[j] / mx * 100) + '%\"></u></i>"
+  },
+  {
+   "id": 581,
+   "tur": "js",
+   "tr": "'</b><i><u style=\"width:'",
+   "baglam": "        return '<div class=\"sat\"><b>' + e[0] + '</b><i><u style=\"width:' + Math.round(E[j] / mx * 100) + '%\"></u></i><em>' + E[j] + '</em>' + (kim[j].le"
+  },
+  {
+   "id": 582,
+   "tur": "js",
+   "tr": "'<div class=\"kim\">'",
+   "baglam": "v class=\"sat\"><b>' + e[0] + '</b><i><u style=\"width:' + Math.round(E[j] / mx * 100) + '%\"></u></i><em>' + E[j] + '</em>' + (kim[j].length ? '<div class=\"kim\">' + kim[j].join(\" · \") + '</div>' : '') + '</div>'; }).join(\"\") + '</div></div>' "
+  },
+  {
+   "id": 583,
+   "tur": "js",
+   "tr": "'<div class=\"kart pn-ely\"><b>En güçlü elementin '",
+   "baglam": "      '<div class=\"kart pn-ely\"><b>En güçlü elementin ' + ELM[enb][0] + '</b><p>' + ELM[enb][1] + '</p>' + (tekEnk && enk !== enb ? '<b"
+  },
+  {
+   "id": 584,
+   "tur": "js",
+   "tr": "'<b>En az olan '",
+   "baglam": "      '<div class=\"kart pn-ely\"><b>En güçlü elementin ' + ELM[enb][0] + '</b><p>' + ELM[enb][1] + '</p>' + (tekEnk && enk !== enb ? '<b>En az olan ' + ELM[enk][0] + '</b><p>' + ELM[enk][2] + '</p>' : '') +"
+  },
+  {
+   "id": 585,
+   "tur": "js",
+   "tr": "'<div class=\"pn-mod\">'",
+   "baglam": "      '<div class=\"pn-mod\">' + NIT.map(function(m, j){ return '<span' + (j === mb ? ' class=\"on\"' : '') + '>"
+  },
+  {
+   "id": 586,
+   "tur": "js",
+   "tr": "'</div><small style=\"margin-top:12px\">Niteliklerde ağırlık '",
+   "baglam": "=\"pn-mod\">' + NIT.map(function(m, j){ return '<span' + (j === mb ? ' class=\"on\"' : '') + '>' + m[0] + ' ' + M[j] + '</span>'; }).join(\"\") + '</div><small style=\"margin-top:12px\">Niteliklerde ağırlık ' + NIT[mb][0].toLowerCase() + ' burçlarda: ' + NIT[mb][1] + '.</small></div>';"
+  },
+  {
+   "id": 587,
+   "tur": "js",
+   "tr": "' burçlarda: '",
+   "baglam": ">' + m[0] + ' ' + M[j] + '</span>'; }).join(\"\") + '</div><small style=\"margin-top:12px\">Niteliklerde ağırlık ' + NIT[mb][0].toLowerCase() + ' burçlarda: ' + NIT[mb][1] + '.</small></div>';"
+  },
+  {
+   "id": 588,
+   "tur": "js",
+   "tr": "\"Merkür\"",
+   "baglam": "  var RTM = {\"Merkür\":\"Yazışmaları, planları ve sözleşmeleri ikinci kez kontrol etmek işe yarar.\",\"Ve"
+  },
+  {
+   "id": 589,
+   "tur": "js",
+   "tr": "\"Yazışmaları, planları ve sözleşmeleri ikinci kez kontrol etmek işe yarar.\"",
+   "baglam": "  var RTM = {\"Merkür\":\"Yazışmaları, planları ve sözleşmeleri ikinci kez kontrol etmek işe yarar.\",\"Venüs\":\"İlişkilerde ve harcamalarda eski konular yeniden gündeme gelebilir.\",\""
+  },
+  {
+   "id": 590,
+   "tur": "js",
+   "tr": "\"Venüs\"",
+   "baglam": "  var RTM = {\"Merkür\":\"Yazışmaları, planları ve sözleşmeleri ikinci kez kontrol etmek işe yarar.\",\"Venüs\":\"İlişkilerde ve harcamalarda eski konular yeniden gündeme gelebilir.\",\"Mars\":\"Y"
+  },
+  {
+   "id": 591,
+   "tur": "js",
+   "tr": "\"İlişkilerde ve harcamalarda eski konular yeniden gündeme gelebilir.\"",
+   "baglam": "  var RTM = {\"Merkür\":\"Yazışmaları, planları ve sözleşmeleri ikinci kez kontrol etmek işe yarar.\",\"Venüs\":\"İlişkilerde ve harcamalarda eski konular yeniden gündeme gelebilir.\",\"Mars\":\"Yeni bir işe girişmek yerine yarım kalanı bitirmek daha kolay ilerler.\""
+  },
+  {
+   "id": 592,
+   "tur": "js",
+   "tr": "\"Mars\"",
+   "baglam": "planları ve sözleşmeleri ikinci kez kontrol etmek işe yarar.\",\"Venüs\":\"İlişkilerde ve harcamalarda eski konular yeniden gündeme gelebilir.\",\"Mars\":\"Yeni bir işe girişmek yerine yarım kalanı bitirmek daha kolay ilerler.\",\"Jüpit"
+  },
+  {
+   "id": 593,
+   "tur": "js",
+   "tr": "\"Yeni bir işe girişmek yerine yarım kalanı bitirmek daha kolay ilerler.\"",
+   "baglam": "ı ve sözleşmeleri ikinci kez kontrol etmek işe yarar.\",\"Venüs\":\"İlişkilerde ve harcamalarda eski konular yeniden gündeme gelebilir.\",\"Mars\":\"Yeni bir işe girişmek yerine yarım kalanı bitirmek daha kolay ilerler.\",\"Jüpiter\":\"Büyümek istediğin konuda planı gözden geçirme dönemi.\",\"Satürn\":\"Sor"
+  },
+  {
+   "id": 594,
+   "tur": "js",
+   "tr": "\"Jüpiter\"",
+   "baglam": "de ve harcamalarda eski konular yeniden gündeme gelebilir.\",\"Mars\":\"Yeni bir işe girişmek yerine yarım kalanı bitirmek daha kolay ilerler.\",\"Jüpiter\":\"Büyümek istediğin konuda planı gözden geçirme dönemi.\",\"Satürn\":\"Sorumluluk al"
+  },
+  {
+   "id": 595,
+   "tur": "js",
+   "tr": "\"Büyümek istediğin konuda planı gözden geçirme dönemi.\"",
+   "baglam": "amalarda eski konular yeniden gündeme gelebilir.\",\"Mars\":\"Yeni bir işe girişmek yerine yarım kalanı bitirmek daha kolay ilerler.\",\"Jüpiter\":\"Büyümek istediğin konuda planı gözden geçirme dönemi.\",\"Satürn\":\"Sorumluluk aldığın konuda temeli sağlamlaştırma dönemi.\",\"Uranüs\":\"De"
+  },
+  {
+   "id": 596,
+   "tur": "js",
+   "tr": "\"Satürn\"",
+   "baglam": ":\"Yeni bir işe girişmek yerine yarım kalanı bitirmek daha kolay ilerler.\",\"Jüpiter\":\"Büyümek istediğin konuda planı gözden geçirme dönemi.\",\"Satürn\":\"Sorumluluk aldığın konuda temeli sağlamlaştırma dönemi.\",\"Uranüs\":\"Değişim ist"
+  },
+  {
+   "id": 597,
+   "tur": "js",
+   "tr": "\"Sorumluluk aldığın konuda temeli sağlamlaştırma dönemi.\"",
+   "baglam": "r işe girişmek yerine yarım kalanı bitirmek daha kolay ilerler.\",\"Jüpiter\":\"Büyümek istediğin konuda planı gözden geçirme dönemi.\",\"Satürn\":\"Sorumluluk aldığın konuda temeli sağlamlaştırma dönemi.\",\"Uranüs\":\"Değişim isteğin içeride olgunlaşıyor; ani hamle yerine hazırlık dönem"
+  },
+  {
+   "id": 598,
+   "tur": "js",
+   "tr": "\"Uranüs\"",
+   "baglam": "rler.\",\"Jüpiter\":\"Büyümek istediğin konuda planı gözden geçirme dönemi.\",\"Satürn\":\"Sorumluluk aldığın konuda temeli sağlamlaştırma dönemi.\",\"Uranüs\":\"Değişim isteğin içeride olgunlaşıyor; ani hamle yerine hazırlık dönemi.\",\"Nept"
+  },
+  {
+   "id": 599,
+   "tur": "js",
+   "tr": "\"Değişim isteğin içeride olgunlaşıyor; ani hamle yerine hazırlık dönemi.\"",
+   "baglam": "üpiter\":\"Büyümek istediğin konuda planı gözden geçirme dönemi.\",\"Satürn\":\"Sorumluluk aldığın konuda temeli sağlamlaştırma dönemi.\",\"Uranüs\":\"Değişim isteğin içeride olgunlaşıyor; ani hamle yerine hazırlık dönemi.\",\"Neptün\":\"Hayal ile gerçeği ayırmak kolaylaşır; beklentini yeniden tartma dönem"
+  },
+  {
+   "id": 600,
+   "tur": "js",
+   "tr": "\"Neptün\"",
+   "baglam": "Sorumluluk aldığın konuda temeli sağlamlaştırma dönemi.\",\"Uranüs\":\"Değişim isteğin içeride olgunlaşıyor; ani hamle yerine hazırlık dönemi.\",\"Neptün\":\"Hayal ile gerçeği ayırmak kolaylaşır; beklentini yeniden tartma dönemi.\",\"Plüt"
+  },
+  {
+   "id": 601,
+   "tur": "js",
+   "tr": "\"Hayal ile gerçeği ayırmak kolaylaşır; beklentini yeniden tartma dönemi.\"",
+   "baglam": "k aldığın konuda temeli sağlamlaştırma dönemi.\",\"Uranüs\":\"Değişim isteğin içeride olgunlaşıyor; ani hamle yerine hazırlık dönemi.\",\"Neptün\":\"Hayal ile gerçeği ayırmak kolaylaşır; beklentini yeniden tartma dönemi.\",\"Plüton\":\"Derinde süren bir değişimi sindirme dönemi.\"};"
+  },
+  {
+   "id": 602,
+   "tur": "js",
+   "tr": "\"Plüton\"",
+   "baglam": "içeride olgunlaşıyor; ani hamle yerine hazırlık dönemi.\",\"Neptün\":\"Hayal ile gerçeği ayırmak kolaylaşır; beklentini yeniden tartma dönemi.\",\"Plüton\":\"Derinde süren bir değişimi sindirme dönemi.\"};"
+  },
+  {
+   "id": 603,
+   "tur": "js",
+   "tr": "\"Derinde süren bir değişimi sindirme dönemi.\"",
+   "baglam": "lgunlaşıyor; ani hamle yerine hazırlık dönemi.\",\"Neptün\":\"Hayal ile gerçeği ayırmak kolaylaşır; beklentini yeniden tartma dönemi.\",\"Plüton\":\"Derinde süren bir değişimi sindirme dönemi.\"};"
+  },
+  {
+   "id": 604,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "      if (p[0] === \"Güneş\" || p[0] === \"Ay\") return; var simdi = hz(p[1], d) < 0, t = null;"
+  },
+  {
+   "id": 605,
+   "tur": "js",
+   "tr": "\"Ay\"",
+   "baglam": "      if (p[0] === \"Güneş\" || p[0] === \"Ay\") return; var simdi = hz(p[1], d) < 0, t = null;"
+  },
+  {
+   "id": 606,
+   "tur": "js",
+   "tr": "\"Merkür\"",
+   "baglam": "      else if (t && [\"Merkür\",\"Venüs\",\"Mars\"].indexOf(p[0]) >= 0) sira.push({ p: p, t: t });"
+  },
+  {
+   "id": 607,
+   "tur": "js",
+   "tr": "\"Venüs\"",
+   "baglam": "      else if (t && [\"Merkür\",\"Venüs\",\"Mars\"].indexOf(p[0]) >= 0) sira.push({ p: p, t: t });"
+  },
+  {
+   "id": 608,
+   "tur": "js",
+   "tr": "\"Mars\"",
+   "baglam": "      else if (t && [\"Merkür\",\"Venüs\",\"Mars\"].indexOf(p[0]) >= 0) sira.push({ p: p, t: t });"
+  },
+  {
+   "id": 609,
+   "tur": "js",
+   "tr": "'<div class=\"pn-rt\">'",
+   "baglam": "    k.innerHTML = (geri.length ? '<div class=\"pn-rt\">' + geri.map(function(x){"
+  },
+  {
+   "id": 610,
+   "tur": "js",
+   "tr": "'<div class=\"r\"><div class=\"ad\"><i class=\"sym\">'",
+   "baglam": "        return '<div class=\"r\"><div class=\"ad\"><i class=\"sym\">' + x.p[2] + VS + '</i>' + x.p[0] + '</div><div class=\"ne\">Geri gidiyor' + (x.t ?"
+  },
+  {
+   "id": 611,
+   "tur": "js",
+   "tr": "'</div><div class=\"ne\">Geri gidiyor'",
+   "baglam": "        return '<div class=\"r\"><div class=\"ad\"><i class=\"sym\">' + x.p[2] + VS + '</i>' + x.p[0] + '</div><div class=\"ne\">Geri gidiyor' + (x.t ? ' · bitiş ' + trh(x.t) : '') + '</div><p>' + RTM[x.p[0]] + ' Senin har"
+  },
+  {
+   "id": 612,
+   "tur": "js",
+   "tr": "' · bitiş '",
+   "baglam": "    return '<div class=\"r\"><div class=\"ad\"><i class=\"sym\">' + x.p[2] + VS + '</i>' + x.p[0] + '</div><div class=\"ne\">Geri gidiyor' + (x.t ? ' · bitiş ' + trh(x.t) : '') + '</div><p>' + RTM[x.p[0]] + ' Senin haritanda <b>' + x.ev + "
+  },
+  {
+   "id": 613,
+   "tur": "js",
+   "tr": "' Senin haritanda <b>'",
+   "baglam": " + x.p[2] + VS + '</i>' + x.p[0] + '</div><div class=\"ne\">Geri gidiyor' + (x.t ? ' · bitiş ' + trh(x.t) : '') + '</div><p>' + RTM[x.p[0]] + ' Senin haritanda <b>' + x.ev + '. evde</b>: ' + EVK[x.ev] + '.</p></div>'; }).join(\"\") + '</div>'"
+  },
+  {
+   "id": 614,
+   "tur": "js",
+   "tr": "'. evde</b>: '",
+   "baglam": " + '</div><div class=\"ne\">Geri gidiyor' + (x.t ? ' · bitiş ' + trh(x.t) : '') + '</div><p>' + RTM[x.p[0]] + ' Senin haritanda <b>' + x.ev + '. evde</b>: ' + EVK[x.ev] + '.</p></div>'; }).join(\"\") + '</div>'"
+  },
+  {
+   "id": 615,
+   "tur": "js",
+   "tr": "'<div class=\"bos\">Şu an geri giden gezegen yok; hepsi ileri yönde ilerliyor.</div>'",
+   "baglam": "      : '<div class=\"bos\">Şu an geri giden gezegen yok; hepsi ileri yönde ilerliyor.</div>') +"
+  },
+  {
+   "id": 616,
+   "tur": "js",
+   "tr": "'<div class=\"pn-sira\">'",
+   "baglam": "      (sira.length ? '<div class=\"pn-sira\">' + sira.sort(function(a, b){ return a.t - b.t; }).map(function(x){ return '<span"
+  },
+  {
+   "id": 617,
+   "tur": "js",
+   "tr": "'<span>Sıradaki '",
+   "baglam": "      (sira.length ? '<div class=\"pn-sira\">' + sira.sort(function(a, b){ return a.t - b.t; }).map(function(x){ return '<span>Sıradaki ' + x.p[0] + ' retrosu: <b>' + trh(x.t) + '</b></span>'; }).join(\"\") + '</div>' :"
+  },
+  {
+   "id": 618,
+   "tur": "js",
+   "tr": "' retrosu: <b>'",
+   "baglam": "sira.length ? '<div class=\"pn-sira\">' + sira.sort(function(a, b){ return a.t - b.t; }).map(function(x){ return '<span>Sıradaki ' + x.p[0] + ' retrosu: <b>' + trh(x.t) + '</b></span>'; }).join(\"\") + '</div>' : '');"
+  },
+  {
+   "id": 619,
+   "tur": "js",
+   "tr": "\"harita\"",
+   "baglam": "      if (!j || !j.ok) throw new Error((j && j.mesaj) || \"harita\");"
+  },
+  {
+   "id": 620,
+   "tur": "js",
+   "tr": "\"ay-defteri.js?v=4\"",
+   "baglam": "      [[\"AYDefter\", \"ay-defteri.js?v=4\"], [\"AYKapsul\", \"zaman-kapsulu.js?v=2\"], [\"AYAlbum\", \"arkana-albumu.js?v=2\"]].fo"
+  },
+  {
+   "id": 621,
+   "tur": "js",
+   "tr": "\"harita\"",
+   "baglam": "      $(\"dMsg\").textContent = e.message === \"harita\" ? \"Haritan şu an hesaplanamadı. Bilgilerini kontrol edip birazdan tekrar dener "
+  },
+  {
+   "id": 622,
+   "tur": "js",
+   "tr": "\"Haritan şu an hesaplanamadı. Bilgilerini kontrol edip birazdan tekrar dener misin?\"",
+   "baglam": "      $(\"dMsg\").textContent = e.message === \"harita\" ? \"Haritan şu an hesaplanamadı. Bilgilerini kontrol edip birazdan tekrar dener misin?\" : \"Haritan şu an hesaplanamadı (\" + e.message + \"). Bilgilerini kontrol edip te"
+  },
+  {
+   "id": 623,
+   "tur": "js",
+   "tr": "\"Haritan şu an hesaplanamadı (\"",
+   "baglam": "    $(\"dMsg\").textContent = e.message === \"harita\" ? \"Haritan şu an hesaplanamadı. Bilgilerini kontrol edip birazdan tekrar dener misin?\" : \"Haritan şu an hesaplanamadı (\" + e.message + \"). Bilgilerini kontrol edip tekrar dener misin?\";"
+  },
+  {
+   "id": 624,
+   "tur": "js",
+   "tr": "\"). Bilgilerini kontrol edip tekrar dener misin?\"",
+   "baglam": "ita\" ? \"Haritan şu an hesaplanamadı. Bilgilerini kontrol edip birazdan tekrar dener misin?\" : \"Haritan şu an hesaplanamadı (\" + e.message + \"). Bilgilerini kontrol edip tekrar dener misin?\";"
+  },
+  {
+   "id": 625,
+   "tur": "js",
+   "tr": "\"Doğum tarihi ve yeri gerekli.\"",
+   "baglam": "    if (!t || !y) { $(\"dMsg\").textContent = \"Doğum tarihi ve yeri gerekli.\"; return; }"
+  },
+  {
+   "id": 626,
+   "tur": "js",
+   "tr": "\"Kaydedilemedi, tekrar dener misin?\"",
+   "baglam": "    if (r.error) { $(\"dMsg\").textContent = \"Kaydedilemedi, tekrar dener misin?\"; return; }"
+  },
+  {
+   "id": 627,
+   "tur": "js",
+   "tr": "\"Moon\"",
+   "baglam": "    try { var d = new Date(), ml = lon(\"Moon\", d), faz = A.MoonPhase(d), yuzde = Math.round((1 - Math.cos(faz * Math.PI / 180"
+  },
+  {
+   "id": 628,
+   "tur": "js",
+   "tr": "\"Şu an Ay <b>\"",
+   "baglam": "      $(\"genelGok\").innerHTML = \"Şu an Ay <b>\" + BN[Math.floor(ml / 30)] + \"</b> burcunda ve %\" + yuzde + \" aydınlık; bugünün "
+  },
+  {
+   "id": 629,
+   "tur": "js",
+   "tr": "\"</b> burcunda ve %\"",
+   "baglam": "      $(\"genelGok\").innerHTML = \"Şu an Ay <b>\" + BN[Math.floor(ml / 30)] + \"</b> burcunda ve %\" + yuzde + \" aydınlık; bugünün evrensel sayısı <b>\" + ug + \"</b>. Peki Ay senin "
+  },
+  {
+   "id": 630,
+   "tur": "js",
+   "tr": "\" aydınlık; bugünün evrensel sayısı <b>\"",
+   "baglam": "      $(\"genelGok\").innerHTML = \"Şu an Ay <b>\" + BN[Math.floor(ml / 30)] + \"</b> burcunda ve %\" + yuzde + \" aydınlık; bugünün evrensel sayısı <b>\" + ug + \"</b>. Peki Ay senin hangi evinde, senin kişisel gün sayın ne? Kozmik Pa"
+  },
+  {
+   "id": 631,
+   "tur": "js",
+   "tr": "\"</b>. Peki Ay senin hangi evinde, senin kişisel gün sayın ne? Kozmik Panel her sabah bunu senin haritana göre okur. Ücretsiz üye ol, 30 saniyede hazır.\"",
+   "baglam": "Gok\").innerHTML = \"Şu an Ay <b>\" + BN[Math.floor(ml / 30)] + \"</b> burcunda ve %\" + yuzde + \" aydınlık; bugünün evrensel sayısı <b>\" + ug + \"</b>. Peki Ay senin hangi evinde, senin kişisel gün sayın ne? Kozmik Panel her sabah bunu senin haritana göre okur. Ücretsiz üye ol, 30 saniyede hazır.\"; } catch(e){}"
+  },
+  {
+   "id": 632,
+   "tur": "attr",
+   "tr": "Çerez bilgilendirmesi",
+   "ad": "aria-label",
+   "hazir": "Cookie notice"
+  },
+  {
+   "id": 633,
+   "tur": "html",
+   "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
+   "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
+  },
+  {
+   "id": 634,
+   "tur": "html",
+   "tr": "Tamam",
+   "hazir": "Got it"
+  },
+  {
+   "id": 635,
+   "tur": "js",
+   "tr": "\"ay-cerez\"",
+   "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"
+  }
+ ]
+}

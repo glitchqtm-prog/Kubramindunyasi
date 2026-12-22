@@ -1,0 +1,1021 @@
+{
+ "kaynak": "kader-matrisi-analizi.html",
+ "parcalar": [
+  {
+   "id": 0,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "p[0]+\"__x\":(p[0]||\"index\")),u=[h+\"tema-acik.css\"].concat(/index$/.test(k)?[]:[h+\"tema/\"+k+\".css\"]);function y(){if(!document.getElementById(\"ay-tema-css\"))u.forEach(function(f,i){var l=document.createElement(\"link\");if(!i)l.id=\"ay-te"
+  },
+  {
+   "id": 1,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "+k+\".css\"]);function y(){if(!document.getElementById(\"ay-tema-css\"))u.forEach(function(f,i){var l=document.createElement(\"link\");if(!i)l.id=\"ay-tema-css\";l.rel=\"stylesheet\";l.href=f;document.head.appendChild(l)})}try{if(localStorage."
+  },
+  {
+   "id": 2,
+   "tur": "js",
+   "tr": "\"ay-tema\"",
+   "baglam": "ument.createElement(\"link\");if(!i)l.id=\"ay-tema-css\";l.rel=\"stylesheet\";l.href=f;document.head.appendChild(l)})}try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i"
+  },
+  {
+   "id": 3,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+  },
+  {
+   "id": 4,
+   "tur": "js",
+   "tr": "\"ay-tema\"",
+   "baglam": "etAttribute(\"data-tema\")!==\"acik\";if(a){y();d.setAttribute(\"data-tema\",\"acik\")}else d.removeAttribute(\"data-tema\");try{localStorage.setItem(\"ay-tema\",a?\"acik\":\"koyu\")}catch(x){}})})();"
+  },
+  {
+   "id": 5,
+   "tur": "title",
+   "tr": "Kader Matrisi Raporu – Doğum Tarihinden 24+ Sayfa Numeroloji Analizi | Astro Yuvam"
+  },
+  {
+   "id": 6,
+   "tur": "attr",
+   "tr": "Doğum tarihinden hesaplanan sekiz köşeli oktagramla, 22 Büyük Arkana'nın diliyle hazırlanan 24+ sayfalık kişiye özel Kader Matrisi raporu. Karakterin, aşk ve para hatların, karmik kuyruğun, çakraların ve 0–80 yaş dönemlerin. Gün içinde e-postanda PDF olarak.",
+   "ad": "meta:description"
+  },
+  {
+   "id": 7,
+   "tur": "attr",
+   "tr": "Kader Matrisi Raporu – Numeroloji Analizi | Astro Yuvam",
+   "ad": "meta:og:title"
+  },
+  {
+   "id": 8,
+   "tur": "attr",
+   "tr": "Doğum tarihinden hesaplanan oktagramla, 22 Büyük Arkana'nın diliyle hazırlanan 24+ sayfalık kişiye özel Kader Matrisi raporu. Karakter, aşk & para hatları, karmik kuyruk, çakralar ve yaş dönemleri.",
+   "ad": "meta:og:description"
+  },
+  {
+   "id": 9,
+   "tur": "jsonld",
+   "tr": [
+    "Kişiye Özel Kader Matrisi Raporu",
+    "Doğum tarihinden hesaplanan sekiz köşeli oktagramla, 22 Büyük Arkana (Ladini yöntemi) sistemiyle hazırlanan 24+ sayfalık kişiye özel numeroloji raporu. 17 bölüm; karakter portresi, aşk & para hatları, ruhsal-sosyal görev, gizli yetenekler, karmik kuyruk, çakra haritası ve 0–80 yaş dönemleri.",
+    "Astro Yuvam"
+   ]
+  },
+  {
+   "id": 10,
+   "tur": "attr",
+   "tr": "Astro Yuvam",
+   "ad": "meta:apple-mobile-web-app-title",
+   "hazir": "Astro Yuvam"
+  },
+  {
+   "id": 11,
+   "tur": "html",
+   "tr": "✦ ASTRO YUVAM",
+   "hazir": "✦ ASTRO YUVAM"
+  },
+  {
+   "id": 12,
+   "tur": "html",
+   "tr": "Keşfet <span class=\"am-caret\">▾</span>",
+   "hazir": "Explore <span class=\"am-caret\">▾</span>"
+  },
+  {
+   "id": 13,
+   "tur": "html",
+   "tr": "Burç Yorumları <span class=\"am-caret\">▾</span>",
+   "hazir": "Horoscopes <span class=\"am-caret\">▾</span>"
+  },
+  {
+   "id": 14,
+   "tur": "html",
+   "tr": "Yıldız Günlüğü",
+   "hazir": "Star Journal"
+  },
+  {
+   "id": 15,
+   "tur": "html",
+   "tr": "Giriş",
+   "hazir": "Log in"
+  },
+  {
+   "id": 16,
+   "tur": "html",
+   "tr": "Raporlar",
+   "hazir": "Reports"
+  },
+  {
+   "id": 17,
+   "tur": "attr",
+   "tr": "Aydınlık veya karanlık tema",
+   "ad": "aria-label",
+   "hazir": "Switch between light and dark theme"
+  },
+  {
+   "id": 18,
+   "tur": "attr",
+   "tr": "Aydınlık / karanlık tema",
+   "ad": "title",
+   "hazir": "Light / dark theme"
+  },
+  {
+   "id": 19,
+   "tur": "js",
+   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
+   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
+  },
+  {
+   "id": 20,
+   "tur": "js",
+   "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
+   "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
+  },
+  {
+   "id": 21,
+   "tur": "html",
+   "tr": "Kader Matrisi · Numeroloji Raporu"
+  },
+  {
+   "id": 22,
+   "tur": "html",
+   "tr": "Doğum tarihin, <em>seni nasıl kodluyor?</em>"
+  },
+  {
+   "id": 23,
+   "tur": "html",
+   "tr": "Doğum tarihinden hesaplanan <b style=\"color:var(--dh-ink)\">sekiz köşeli yıldızın — oktagramın —</b> 22 Büyük Arkana'nın diliyle çözülür. Karakterini, aşk ve para hatlarını, karmik kuyruğunu, çakralarını ve <b style=\"color:var(--dh-ink)\">0–80 yaş arası her dönemini</b> tek tek okur. Gökyüzü değil; ruhunun sayıları."
+  },
+  {
+   "id": 24,
+   "tur": "html",
+   "tr": "\n    <span><b>24+</b> sayfa</span>\n    <span><b>17</b> ana bölüm</span>\n    <span><b>22</b> Büyük Arkana</span>\n    <span><b>8</b> enerji köşesi</span>\n    <span>E-postana <b>PDF</b></span>\n    <span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  "
+  },
+  {
+   "id": 25,
+   "tur": "html",
+   "tr": "<b>₺300</b> · tek seferlik ödeme"
+  },
+  {
+   "id": 26,
+   "tur": "html",
+   "tr": "✦ Matrisimi Hazırlat"
+  },
+  {
+   "id": 27,
+   "tur": "html",
+   "tr": "Yalnızca doğum tarihi yeterli · Gün içinde e-postanda PDF"
+  },
+  {
+   "id": 28,
+   "tur": "html",
+   "tr": "Tamamen kişiye özel"
+  },
+  {
+   "id": 29,
+   "tur": "html",
+   "tr": "Doğum tarihinden çıkan matrise göre baştan yazılır"
+  },
+  {
+   "id": 30,
+   "tur": "html",
+   "tr": "Yalnızca tarih yeterli"
+  },
+  {
+   "id": 31,
+   "tur": "html",
+   "tr": "Doğum saati ya da yeri gerekmez"
+  },
+  {
+   "id": 32,
+   "tur": "html",
+   "tr": "Güvenli ödeme"
+  },
+  {
+   "id": 33,
+   "tur": "html",
+   "tr": "SSL şifreli · kart bilgisi saklanmaz"
+  },
+  {
+   "id": 34,
+   "tur": "html",
+   "tr": "Ömür boyu erişim"
+  },
+  {
+   "id": 35,
+   "tur": "html",
+   "tr": "PDF senin — istediğin zaman tekrar oku"
+  },
+  {
+   "id": 36,
+   "tur": "html",
+   "tr": "Tam olarak ne alıyorsun?"
+  },
+  {
+   "id": 37,
+   "tur": "html",
+   "tr": "Belirsizlik yok. Raporun içindeki her bölümü ve her başlığı satın almadan önce burada görüyorsun. Oktagramının her köşesinden çakralarına, karmik kuyruğundan 0–80 yaş çizelgene kadar; hayatının her katmanı kendi başlığı altında derinlemesine ele alınıyor."
+  },
+  {
+   "id": 38,
+   "tur": "html",
+   "tr": "sayfa"
+  },
+  {
+   "id": 39,
+   "tur": "html",
+   "tr": "ana bölüm"
+  },
+  {
+   "id": 40,
+   "tur": "html",
+   "tr": "Büyük Arkana"
+  },
+  {
+   "id": 41,
+   "tur": "html",
+   "tr": "çakra tek tek"
+  },
+  {
+   "id": 42,
+   "tur": "html",
+   "tr": "I"
+  },
+  {
+   "id": 43,
+   "tur": "html",
+   "tr": "Oktagramına Bütünsel Bakış"
+  },
+  {
+   "id": 44,
+   "tur": "html",
+   "tr": "Sekiz köşeli yıldızının tümüne birden bakış: matrisin genel dokusu, baskın ve eksik enerjilerin ilk okuması."
+  },
+  {
+   "id": 45,
+   "tur": "html",
+   "tr": "Matrisinin genel karakteri ve enerji dokusu"
+  },
+  {
+   "id": 46,
+   "tur": "html",
+   "tr": "Merkezin ve dört köşenin ilk okuması"
+  },
+  {
+   "id": 47,
+   "tur": "html",
+   "tr": "En çok tekrar eden enerjiler — baskın temaların"
+  },
+  {
+   "id": 48,
+   "tur": "html",
+   "tr": "Hiç belirmeyen eksik enerjiler — örtük derslerin"
+  },
+  {
+   "id": 49,
+   "tur": "html",
+   "tr": "Diyagonal hatların ilk bakışta ne söylediği"
+  },
+  {
+   "id": 50,
+   "tur": "html",
+   "tr": "II"
+  },
+  {
+   "id": 51,
+   "tur": "html",
+   "tr": "Merkez Enerjin ve Dört Köşen"
+  },
+  {
+   "id": 52,
+   "tur": "html",
+   "tr": "Özünü tanımlayan merkez ve seni dört yönden kuran köşeler — her biri ışık ve gölge yüzü, iç düğümleriyle tek tek."
+  },
+  {
+   "id": 53,
+   "tur": "html",
+   "tr": "Merkez enerjin: varoluşunun çekim merkezi (öz / konfor alanı)"
+  },
+  {
+   "id": 54,
+   "tur": "html",
+   "tr": "A Köşesi — Kişilik: dışa yansıttığın maske"
+  },
+  {
+   "id": 55,
+   "tur": "html",
+   "tr": "B Köşesi — Ruhsal Görev: bu hayattaki misyonun"
+  },
+  {
+   "id": 56,
+   "tur": "html",
+   "tr": "C Köşesi — Genetik / Soy: soy hattından gelen kalıplar"
+  },
+  {
+   "id": 57,
+   "tur": "html",
+   "tr": "D Köşesi — Maddi Görev: para ve pratik hayattaki rolün"
+  },
+  {
+   "id": 58,
+   "tur": "html",
+   "tr": "Her köşenin iç düğümleri (yakın köşe · orta · yakın merkez)"
+  },
+  {
+   "id": 59,
+   "tur": "html",
+   "tr": "III"
+  },
+  {
+   "id": 60,
+   "tur": "html",
+   "tr": "Geçiş Enerjilerin — Diyagonaller"
+  },
+  {
+   "id": 61,
+   "tur": "html",
+   "tr": "Köşeler arası köprüler: bir enerjiden diğerine nasıl geçtiğin, hangi dönüşüm kanallarından aktığın."
+  },
+  {
+   "id": 62,
+   "tur": "html",
+   "tr": "Kişilikten ruhsal göreve geçiş (AB hattı)"
+  },
+  {
+   "id": 63,
+   "tur": "html",
+   "tr": "Ruhsal görevden soy enerjisine geçiş (BC hattı)"
+  },
+  {
+   "id": 64,
+   "tur": "html",
+   "tr": "Soy enerjisinden maddi göreve geçiş (CD hattı)"
+  },
+  {
+   "id": 65,
+   "tur": "html",
+   "tr": "Maddi görevden kişiliğe geçiş (DA hattı)"
+  },
+  {
+   "id": 66,
+   "tur": "html",
+   "tr": "Her geçişin orta düğümü ve dönüşüm dersi"
+  },
+  {
+   "id": 67,
+   "tur": "html",
+   "tr": "IV"
+  },
+  {
+   "id": 68,
+   "tur": "html",
+   "tr": "Karmik Kuyruğun — Geçmiş Yaşam Kombinasyonu"
+  },
+  {
+   "id": 69,
+   "tur": "html",
+   "tr": "Ruhunun geçmişten taşıdığı üçlü arkana kodu — hediyesi, tuzağı ve bu hayatta yönelmen gereken yön."
+  },
+  {
+   "id": 70,
+   "tur": "html",
+   "tr": "Karmik üçlünün arkanaları ve ortak teması"
+  },
+  {
+   "id": 71,
+   "tur": "html",
+   "tr": "Geçmişten getirdiğin hediyeler"
+  },
+  {
+   "id": 72,
+   "tur": "html",
+   "tr": "En hassas karmik tuzağın"
+  },
+  {
+   "id": 73,
+   "tur": "html",
+   "tr": "Dikkat etmen gereken noktalar"
+  },
+  {
+   "id": 74,
+   "tur": "html",
+   "tr": "Bu hayatta yönelmen gereken yön"
+  },
+  {
+   "id": 75,
+   "tur": "html",
+   "tr": "V"
+  },
+  {
+   "id": 76,
+   "tur": "html",
+   "tr": "Hayat Hatların — Aşk, Para, Görev ve Gizli Yetenek"
+  },
+  {
+   "id": 77,
+   "tur": "html",
+   "tr": "Hayatının dört büyük alanı, her biri kendi üçlü arkana kombinasyonuyla derinlemesine ele alınır: her hattın hediyesi, tuzağı ve yönelmen gereken yön."
+  },
+  {
+   "id": 78,
+   "tur": "html",
+   "tr": "Aşk & İlişki Hattın — nasıl sevip sevilmek istediğin"
+  },
+  {
+   "id": 79,
+   "tur": "html",
+   "tr": "Para & Bolluk Hattın — bereketin önündeki kilit ve akış"
+  },
+  {
+   "id": 80,
+   "tur": "html",
+   "tr": "Ruhsal & Sosyal Görev Hattın — bu hayattaki amacın"
+  },
+  {
+   "id": 81,
+   "tur": "html",
+   "tr": "Gizli Yeteneklerin — henüz açmadığın potansiyelin"
+  },
+  {
+   "id": 82,
+   "tur": "html",
+   "tr": "VI"
+  },
+  {
+   "id": 83,
+   "tur": "html",
+   "tr": "Blokajların — Nerede Tıkanıyorsun?"
+  },
+  {
+   "id": 84,
+   "tur": "html",
+   "tr": "Hayatının her alanındaki görünmez tıkanıklıklar, kök sebepleriyle birlikte — ve her biri için somut bir \"açma reçetesi\"."
+  },
+  {
+   "id": 85,
+   "tur": "html",
+   "tr": "Aşk ve ilişki blokajların"
+  },
+  {
+   "id": 86,
+   "tur": "html",
+   "tr": "Para, bolluk ve öz-değer blokajların"
+  },
+  {
+   "id": 87,
+   "tur": "html",
+   "tr": "Yetenek, kariyer ve ifade blokajların"
+  },
+  {
+   "id": 88,
+   "tur": "html",
+   "tr": "Karmik ve soy blokajların (anne & baba soy hattı)"
+  },
+  {
+   "id": 89,
+   "tur": "html",
+   "tr": "VII"
+  },
+  {
+   "id": 90,
+   "tur": "html",
+   "tr": "Çakra Enerji Haritan — 7 Merkez Tek Tek"
+  },
+  {
+   "id": 91,
+   "tur": "html",
+   "tr": "Yedi enerji merkezinin her biri, üzerine düşen arkanalarla okunur: hangi çakran açık, hangisi tıkalı ve nasıl beslenir. (Enerjisel farkındalık amaçlıdır; tıbbi teşhis değildir.)"
+  },
+  {
+   "id": 92,
+   "tur": "html",
+   "tr": "Taç Çakra — maneviyat ve anlam"
+  },
+  {
+   "id": 93,
+   "tur": "html",
+   "tr": "Üçüncü Göz — sezgi ve vizyon"
+  },
+  {
+   "id": 94,
+   "tur": "html",
+   "tr": "Boğaz Çakra — ifade ve ses"
+  },
+  {
+   "id": 95,
+   "tur": "html",
+   "tr": "Kalp Çakra — sevgi ve bağ"
+  },
+  {
+   "id": 96,
+   "tur": "html",
+   "tr": "Solar Pleksus — irade ve öz saygı"
+  },
+  {
+   "id": 97,
+   "tur": "html",
+   "tr": "Sakral Çakra — yaratıcılık ve tutku"
+  },
+  {
+   "id": 98,
+   "tur": "html",
+   "tr": "Kök Çakra — güvenlik ve topraklama"
+  },
+  {
+   "id": 99,
+   "tur": "html",
+   "tr": "Her çakra için enerjisel farkındalık önerisi"
+  },
+  {
+   "id": 100,
+   "tur": "html",
+   "tr": "VIII"
+  },
+  {
+   "id": 101,
+   "tur": "html",
+   "tr": "Karakter Portren, Metrikler ve Yaş Çizelgen"
+  },
+  {
+   "id": 102,
+   "tur": "html",
+   "tr": "Raporu bütünleştiren kapanış — kim olduğunun özeti, görsel potansiyel göstergelerin ve 0–80 yaş arası her dönemin."
+  },
+  {
+   "id": 103,
+   "tur": "html",
+   "tr": "Bütüncül karakter portren"
+  },
+  {
+   "id": 104,
+   "tur": "html",
+   "tr": "Güçlü yönlerin ve bilinçli çaba isteyen yönlerin"
+  },
+  {
+   "id": 105,
+   "tur": "html",
+   "tr": "Kişisel potansiyel metrikleri (görsel göstergeler)"
+  },
+  {
+   "id": 106,
+   "tur": "html",
+   "tr": "0–80 yaş çizelgen: her dönem tek tek"
+  },
+  {
+   "id": 107,
+   "tur": "html",
+   "tr": "Yakın gelecekte aktifleşecek yaş kapıların"
+  },
+  {
+   "id": 108,
+   "tur": "html",
+   "tr": "Dört ana temanın ve sana özel rehber cümlen"
+  },
+  {
+   "id": 109,
+   "tur": "html",
+   "tr": "Her raporun başında, sana özel çizilmiş <b style=\"color:var(--dh-ink)\">sekiz köşeli oktagramın</b> — yaş halkası, köşe enerjileri ve iç düğümleriyle — görsel olarak da yer alır."
+  },
+  {
+   "id": 110,
+   "tur": "html",
+   "tr": "Satın almadan önce gör"
+  },
+  {
+   "id": 111,
+   "tur": "html",
+   "tr": "Ne aldığını merak etmene gerek yok. İşte raporun dilinden gerçek bir bölüm — her enerji, sana ne söylediği; ışığı, gölgesi ve ne yapabileceğinle birlikte anlatılıyor."
+  },
+  {
+   "id": 112,
+   "tur": "html",
+   "tr": "Rapordan bir bölüm"
+  },
+  {
+   "id": 113,
+   "tur": "html",
+   "tr": "Merkez Enerjin — Özün ve Konfor Alanın"
+  },
+  {
+   "id": 114,
+   "tur": "html",
+   "tr": "Oktagramın tam ortasında, tüm enerji hatlarının kesiştiği noktada seni en derinden tanımlayan sayı oturur: konfor alanının özü, varoluşunun merkez tonu. Bu enerji merkezinde olduğu için, hayatının neredeyse her alanında onun izini görmek mümkün. \"Neden hep aynı ikilemlerde kalıyorum?\" diye kendine kızdığın anlar bir karakter zayıflığı değil; merkezinin sana sürekli \"dur, gerçekten ne istiyorsun?\" diye sormasıdır."
+  },
+  {
+   "id": 115,
+   "tur": "html",
+   "tr": "\n      <span class=\"pill\">☀️ Işık yüzü…</span>\n      <span class=\"pill\">🌑 Gölge yüzü…</span>\n      <span class=\"pill\">⚠️ Dikkat etmen gereken…</span>\n      <span class=\"pill\">🧭 Yönelmen gereken yön…</span>\n    "
+  },
+  {
+   "id": 116,
+   "tur": "html",
+   "tr": "📄 3 sayfalık örnek raporu incele"
+  },
+  {
+   "id": 117,
+   "tur": "html",
+   "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle"
+  },
+  {
+   "id": 118,
+   "tur": "html",
+   "tr": "Peki bu rapor neye dayanıyor?"
+  },
+  {
+   "id": 119,
+   "tur": "html",
+   "tr": "Kader Matrisi bir tahmin ya da hazır kalıp değildir. Doğum tarihinin sayıları, sabit kurallarla 22 Büyük Arkana'ya indirgenir ve oktagramın her noktası buradan kurulur."
+  },
+  {
+   "id": 120,
+   "tur": "html",
+   "tr": "Doğum tarihinden hesaplanır"
+  },
+  {
+   "id": 121,
+   "tur": "html",
+   "tr": "Gün, ay ve yıl sayıların; oktagramın sekiz köşesini ve iç düğümlerini oluşturacak şekilde toplanıp indirgenir. Tahmin yok — matrisin doğrudan tarihinden çıkar."
+  },
+  {
+   "id": 122,
+   "tur": "html",
+   "tr": "22 Büyük Arkana dili"
+  },
+  {
+   "id": 123,
+   "tur": "html",
+   "tr": "Kader Matrisi gökyüzünü değil, sayıların ve arketiplerin dilini kullanır. Her köşe, hat ve düğüm <b style=\"color:var(--dh-ink)\">22 Büyük Arkana</b>'dan biriyle (Ladini yöntemi) eşleşir."
+  },
+  {
+   "id": 124,
+   "tur": "html",
+   "tr": "Sabit ve tutarlı matris"
+  },
+  {
+   "id": 125,
+   "tur": "html",
+   "tr": "Köşelerden merkeze inen hatlar ve geçiş düğümleri sabit toplama–indirgeme kurallarıyla bulunur. Aynı doğum tarihi <b style=\"color:var(--dh-ink)\">her zaman aynı matrisi</b> verir; uydurma değil, tekrar üretilebilir."
+  },
+  {
+   "id": 126,
+   "tur": "html",
+   "tr": "Dürüst çerçeve"
+  },
+  {
+   "id": 127,
+   "tur": "html",
+   "tr": "Kader Matrisi sembolik bir öz-tanıma sistemidir; kesin kehanet değildir. Sana bir eğilim ve iç harita gösterir — kararlar her zaman senindir."
+  },
+  {
+   "id": 128,
+   "tur": "html",
+   "tr": "\n    Yorumları, bu matematiksel matrise dayanarak senin için hazırlarız. Her rapor hazır bir kalıp değil, senin oktagramındaki gerçek arkanalara göre baştan yazılır — ve bunu ileri teknolojiyle, tutarlı bir kalitede yapabiliyoruz.\n  "
+  },
+  {
+   "id": 129,
+   "tur": "html",
+   "tr": "Sadece metin değil — görsel bir bütün"
+  },
+  {
+   "id": 130,
+   "tur": "html",
+   "tr": "Raporun sonunda, matrisindeki vurguları tek bakışta gösteren kişisel potansiyel göstergelerin yer alır. (Aşağıdaki değerler örnektir; seninkiler kendi matrisine göre belirlenir.)"
+  },
+  {
+   "id": 131,
+   "tur": "html",
+   "tr": "İçsel Bilgelik Derinliği<small>Ermiş & Adalet vurgusu</small>"
+  },
+  {
+   "id": 132,
+   "tur": "html",
+   "tr": "Yön ve İrade Kapasitesi<small>Savaş Arabası tekrarı</small>"
+  },
+  {
+   "id": 133,
+   "tur": "html",
+   "tr": "Dönüşüm ve Yenilenme Esnekliği<small>Karmik kuyruğun işlenişi</small>"
+  },
+  {
+   "id": 134,
+   "tur": "html",
+   "tr": "İlişkisel Bağ Derinliği<small>Merkez arkanenin katmanları</small>"
+  },
+  {
+   "id": 135,
+   "tur": "html",
+   "tr": "Bu oranlar bir ölçüm değil; matrisindeki vurguları görselleştiren sembolik göstergelerdir."
+  },
+  {
+   "id": 136,
+   "tur": "html",
+   "tr": "Yaşadığın döneme de dokunur"
+  },
+  {
+   "id": 137,
+   "tur": "html",
+   "tr": "Kader Matrisi yalnızca \"kimsin\" demez; hayatının hangi kapısında olduğunu ve önündeki dönemi de okur."
+  },
+  {
+   "id": 138,
+   "tur": "html",
+   "tr": "Rapor, matrisinin <b style=\"color:var(--dh-ink)\">0'dan 80 yaşa kadar</b> her dönemini hangi Arkana'nın enerjisiyle taşıdığını tek tek anlatır. Şu an içinde olduğun dönemi ve <b style=\"color:var(--dh-ink)\">yakın gelecekte aktifleşecek yaş kapılarını</b> gösterir; her birinde \"şu tema öne çıkabilir, bu fırsat denk gelebilir\" diliyle günlük hayatına dokunan senaryolar verir."
+  },
+  {
+   "id": 139,
+   "tur": "html",
+   "tr": "\"Bu dönemde dışarının gürültüsünden çekilip gerçek anlamda kim olduğunu anlama isteği güçlenebilir; yüzeysel bağlar eskisi kadar doyurmuyorsa bunun bir nedeni olabilir…\""
+  },
+  {
+   "id": 140,
+   "tur": "html",
+   "tr": "Öngörülerimizi her zaman gerekçesiyle ve <b style=\"color:var(--dh-ink)\">\"olabilir / yaşanabilir / denk gelebilir\"</b> diliyle veririz — çünkü matrisin bir eğilim gösterir, kesin bir kader dayatmaz. Kararlar her zaman senindir."
+  },
+  {
+   "id": 141,
+   "tur": "html",
+   "tr": "Kimler için?"
+  },
+  {
+   "id": 142,
+   "tur": "html",
+   "tr": "Kendini derinden tanımak isteyen"
+  },
+  {
+   "id": 143,
+   "tur": "html",
+   "tr": "Neden hep aynı ikilemlerde kaldığını, hangi kalıpları tekrarladığını merak edenler için bir iç harita."
+  },
+  {
+   "id": 144,
+   "tur": "html",
+   "tr": "Sayılara ve arketiplere ilgi duyan"
+  },
+  {
+   "id": 145,
+   "tur": "html",
+   "tr": "Burç-gezegen dünyasının ötesinde, sayıların ve 22 Büyük Arkana'nın diliyle kendini okumak isteyenlere."
+  },
+  {
+   "id": 146,
+   "tur": "html",
+   "tr": "Anlamlı bir hediye arayan"
+  },
+  {
+   "id": 147,
+   "tur": "html",
+   "tr": "Sevdiğin biri için: sadece doğum tarihi yeterli — saat ya da yer gerekmez, gerisini biz hazırlarız."
+  },
+  {
+   "id": 148,
+   "tur": "html",
+   "tr": "Nasıl çalışır?"
+  },
+  {
+   "id": 149,
+   "tur": "html",
+   "tr": "Üç adımda matrisin e-postanda."
+  },
+  {
+   "id": 150,
+   "tur": "html",
+   "tr": "Doğum tarihini gir"
+  },
+  {
+   "id": 151,
+   "tur": "html",
+   "tr": "Yalnızca gün, ay ve yıl — 30 saniye sürer. Doğum saati ya da yeri gerekmez."
+  },
+  {
+   "id": 152,
+   "tur": "html",
+   "tr": "Güvenle öde"
+  },
+  {
+   "id": 153,
+   "tur": "html",
+   "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz."
+  },
+  {
+   "id": 154,
+   "tur": "html",
+   "tr": "Hazır olunca e-postanda"
+  },
+  {
+   "id": 155,
+   "tur": "html",
+   "tr": "Matrisin sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin."
+  },
+  {
+   "id": 156,
+   "tur": "html",
+   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=matrix\">✦ Matrisimi Hazırlat — ₺300</a>\n  "
+  },
+  {
+   "id": 157,
+   "tur": "html",
+   "tr": "Sıkça sorulan sorular",
+   "hazir": "Frequently asked questions"
+  },
+  {
+   "id": 158,
+   "tur": "html",
+   "tr": "Aklına takılanların cevabı burada."
+  },
+  {
+   "id": 159,
+   "tur": "html",
+   "tr": "Satın almadan önce örnek rapor görebilir miyim?"
+  },
+  {
+   "id": 160,
+   "tur": "html",
+   "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır."
+  },
+  {
+   "id": 161,
+   "tur": "html",
+   "tr": "Kader Matrisi astroloji mi?"
+  },
+  {
+   "id": 162,
+   "tur": "html",
+   "tr": "Hayır. Kader Matrisi bir numeroloji sistemidir; gökyüzünü, gezegenleri ya da burçları kullanmaz. Yalnızca doğum tarihindeki sayıları, 22 Büyük Arkana'ya (Ladini yöntemi) indirgeyerek sekiz köşeli bir oktagram kurar ve bu oktagramı okur. Astroloji raporlarımızdan bağımsız, kendine has bir dildir."
+  },
+  {
+   "id": 163,
+   "tur": "html",
+   "tr": "Doğum saatimi veya yerimi bilmiyorum, yine de alabilir miyim?"
+  },
+  {
+   "id": 164,
+   "tur": "html",
+   "tr": "Evet — hem de rahatça. Kader Matrisi yalnızca doğum <b>tarihini</b> (gün, ay, yıl) kullanır. Doğum saati ya da doğum yeri gerekmez; bu yüzden bu bilgileri bilmesen de matrisin eksiksiz hesaplanır."
+  },
+  {
+   "id": 165,
+   "tur": "html",
+   "tr": "Rapor gerçekten kişiye özel mi?"
+  },
+  {
+   "id": 166,
+   "tur": "html",
+   "tr": "Evet. Doğum tarihinden hesaplanan oktagramına göre her rapor sıfırdan hazırlanır. Hazır bir metin değildir; senin köşelerine, hatlarına, düğümlerine ve tekrar eden–eksik enerjilerine göre baştan yazılır. Aynı doğum tarihi her zaman aynı matrisi verir; sonuç uydurma değil, sabit kurallarla tekrar üretilebilir."
+  },
+  {
+   "id": 167,
+   "tur": "html",
+   "tr": "Numerolojiye inanmıyorum ama merak ediyorum — bana uygun mu?"
+  },
+  {
+   "id": 168,
+   "tur": "html",
+   "tr": "Sorun değil, çoğu okuyucu öyle başlıyor. Raporu bir kader okuması gibi değil, kendini tanıman için düşündürücü bir kişilik aynası olarak da okuyabilirsin. Hesaplama kısmı sabit ve tutarlıdır; yorumları ise sana kalmış bir rehberlik çerçevesidir."
+  },
+  {
+   "id": 169,
+   "tur": "html",
+   "tr": "Rapor hangi formatta ve ne kadar uzunlukta geliyor?"
+  },
+  {
+   "id": 170,
+   "tur": "html",
+   "tr": "Rapor, e-postana PDF olarak gelir ve 24+ sayfadır (17 bölüm; matrisinin yoğunluğuna göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsin."
+  },
+  {
+   "id": 171,
+   "tur": "html",
+   "tr": "Ödeme güvenli mi?"
+  },
+  {
+   "id": 172,
+   "tur": "html",
+   "tr": "Evet. Ödemen güvenli ödeme altyapısı üzerinden, SSL şifrelemeyle alınır; kart bilgilerin tarafımızca saklanmaz. Doğum tarihin yalnızca raporunu hazırlamak için kullanılır, üçüncü kişilerle paylaşılmaz."
+  },
+  {
+   "id": 173,
+   "tur": "html",
+   "tr": "İade veya iptal mümkün mü?"
+  },
+  {
+   "id": 174,
+   "tur": "html",
+   "tr": "Raporlar sana özel, üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>."
+  },
+  {
+   "id": 175,
+   "tur": "attr",
+   "tr": "Konuyu yakından tanı",
+   "ad": "aria-label"
+  },
+  {
+   "id": 176,
+   "tur": "html",
+   "tr": "Konuyu yakından tanı"
+  },
+  {
+   "id": 177,
+   "tur": "html",
+   "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır."
+  },
+  {
+   "id": 178,
+   "tur": "html",
+   "tr": "<a href=\"/kader-matrisi-nedir.html\">Kader Matrisi nedir?</a><a href=\"/arkanalar.html\">22 Majör Arkana</a><a href=\"/major-minor-arkana-nedir.html\">Majör ve Minör Arkana</a><a href=\"/gunun-kartin.html\">Günün kartın</a>"
+  },
+  {
+   "id": 179,
+   "tur": "attr",
+   "tr": "Bu konuyla ilgili kişiye özel raporlar",
+   "ad": "aria-label",
+   "hazir": "Personal reports on this topic"
+  },
+  {
+   "id": 180,
+   "tur": "html",
+   "tr": "Tamamlayıcı raporlar"
+  },
+  {
+   "id": 181,
+   "tur": "html",
+   "tr": "Bu raporla birlikte iyi gider"
+  },
+  {
+   "id": 182,
+   "tur": "html",
+   "tr": "<b>Kişisel Numeroloji</b><span>Yaşam Yolu, İfade, Ruh Güdüsü, karmik borçlar, 4 zirve ve bu yılın kişisel sayıları (Pisagor).</span><em>13+ sayfa PDF · ₺250</em>"
+  },
+  {
+   "id": 183,
+   "tur": "html",
+   "tr": "<b>Kader Matrisi Uyum</b><span>İki oktagramın birleşimi: ortak enerjiler, ilişki-para-karmik bağ blokajları ve kriz-çözüm rehberi.</span><em>30+ sayfa PDF · ₺400</em>"
+  },
+  {
+   "id": 184,
+   "tur": "html",
+   "tr": "Tüm raporlar ve fiyatları →",
+   "hazir": "All reports and prices →"
+  },
+  {
+   "id": 185,
+   "tur": "html",
+   "tr": "Doğduğun günün saklı haritası"
+  },
+  {
+   "id": 186,
+   "tur": "html",
+   "tr": "Doğum tarihinin sayıları, senin hakkında düşündüğünden fazlasını söylüyor. Gel, oktagramını birlikte okuyalım."
+  },
+  {
+   "id": 187,
+   "tur": "html",
+   "tr": "<b>₺300</b> · tek seferlik ödeme"
+  },
+  {
+   "id": 188,
+   "tur": "html",
+   "tr": "✦ Matrisimi Hazırlat"
+  },
+  {
+   "id": 189,
+   "tur": "html",
+   "tr": "Yalnızca doğum tarihi yeterli · Hazır olunca e-postanda · PDF olarak ömür boyu senin"
+  },
+  {
+   "id": 190,
+   "tur": "html",
+   "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  "
+  },
+  {
+   "id": 191,
+   "tur": "html",
+   "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n"
+  },
+  {
+   "id": 192,
+   "tur": "attr",
+   "tr": "Çerez bilgilendirmesi",
+   "ad": "aria-label",
+   "hazir": "Cookie notice"
+  },
+  {
+   "id": 193,
+   "tur": "html",
+   "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
+   "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
+  },
+  {
+   "id": 194,
+   "tur": "html",
+   "tr": "Tamam",
+   "hazir": "Got it"
+  },
+  {
+   "id": 195,
+   "tur": "js",
+   "tr": "\"ay-cerez\"",
+   "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"
+  }
+ ]
+}

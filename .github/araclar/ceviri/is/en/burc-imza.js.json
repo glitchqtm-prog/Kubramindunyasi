@@ -1,0 +1,826 @@
+{
+ "kaynak": "burc-imza.js",
+ "parcalar": [
+  {
+   "id": 0,
+   "tur": "js",
+   "tr": "\"use strict\"",
+   "baglam": "  \"use strict\";"
+  },
+  {
+   "id": 1,
+   "tur": "js",
+   "tr": "\"Koç\"",
+   "baglam": "    { ad: \"Koç\",     glif: \"♈︎\", el: \"fire\",  nitelik: \"Öncü\",     yon: \"Mars\",             kut"
+  },
+  {
+   "id": 2,
+   "tur": "js",
+   "tr": "\"Öncü\"",
+   "baglam": "    { ad: \"Koç\",     glif: \"♈︎\", el: \"fire\",  nitelik: \"Öncü\",     yon: \"Mars\",             kutup: \"+\", tarih: \"21 Mart – 19 Nisan\",   slug: "
+  },
+  {
+   "id": 3,
+   "tur": "js",
+   "tr": "\"Mars\"",
+   "baglam": "    { ad: \"Koç\",     glif: \"♈︎\", el: \"fire\",  nitelik: \"Öncü\",     yon: \"Mars\",             kutup: \"+\", tarih: \"21 Mart – 19 Nisan\",   slug: \"koc\" },"
+  },
+  {
+   "id": 4,
+   "tur": "js",
+   "tr": "\"21 Mart – 19 Nisan\"",
+   "baglam": "    { ad: \"Koç\",     glif: \"♈︎\", el: \"fire\",  nitelik: \"Öncü\",     yon: \"Mars\",             kutup: \"+\", tarih: \"21 Mart – 19 Nisan\",   slug: \"koc\" },"
+  },
+  {
+   "id": 5,
+   "tur": "js",
+   "tr": "\"Boğa\"",
+   "baglam": "    { ad: \"Boğa\",    glif: \"♉︎\", el: \"earth\", nitelik: \"Sabit\",    yon: \"Venüs\",            kutu"
+  },
+  {
+   "id": 6,
+   "tur": "js",
+   "tr": "\"Sabit\"",
+   "baglam": "    { ad: \"Boğa\",    glif: \"♉︎\", el: \"earth\", nitelik: \"Sabit\",    yon: \"Venüs\",            kutup: \"−\", tarih: \"20 Nisan – 20 Mayıs\",  slug: \""
+  },
+  {
+   "id": 7,
+   "tur": "js",
+   "tr": "\"Venüs\"",
+   "baglam": "    { ad: \"Boğa\",    glif: \"♉︎\", el: \"earth\", nitelik: \"Sabit\",    yon: \"Venüs\",            kutup: \"−\", tarih: \"20 Nisan – 20 Mayıs\",  slug: \"boga\" },"
+  },
+  {
+   "id": 8,
+   "tur": "js",
+   "tr": "\"20 Nisan – 20 Mayıs\"",
+   "baglam": "    { ad: \"Boğa\",    glif: \"♉︎\", el: \"earth\", nitelik: \"Sabit\",    yon: \"Venüs\",            kutup: \"−\", tarih: \"20 Nisan – 20 Mayıs\",  slug: \"boga\" },"
+  },
+  {
+   "id": 9,
+   "tur": "js",
+   "tr": "\"İkizler\"",
+   "baglam": "    { ad: \"İkizler\", glif: \"♊︎\", el: \"air\",   nitelik: \"Değişken\", yon: \"Merkür\",           kutup: "
+  },
+  {
+   "id": 10,
+   "tur": "js",
+   "tr": "\"Değişken\"",
+   "baglam": "    { ad: \"İkizler\", glif: \"♊︎\", el: \"air\",   nitelik: \"Değişken\", yon: \"Merkür\",           kutup: \"+\", tarih: \"21 Mayıs – 20 Haziran\",slug: \"iki"
+  },
+  {
+   "id": 11,
+   "tur": "js",
+   "tr": "\"Merkür\"",
+   "baglam": "    { ad: \"İkizler\", glif: \"♊︎\", el: \"air\",   nitelik: \"Değişken\", yon: \"Merkür\",           kutup: \"+\", tarih: \"21 Mayıs – 20 Haziran\",slug: \"ikizler\" },"
+  },
+  {
+   "id": 12,
+   "tur": "js",
+   "tr": "\"21 Mayıs – 20 Haziran\"",
+   "baglam": "    { ad: \"İkizler\", glif: \"♊︎\", el: \"air\",   nitelik: \"Değişken\", yon: \"Merkür\",           kutup: \"+\", tarih: \"21 Mayıs – 20 Haziran\",slug: \"ikizler\" },"
+  },
+  {
+   "id": 13,
+   "tur": "js",
+   "tr": "\"Yengeç\"",
+   "baglam": "    { ad: \"Yengeç\",  glif: \"♋︎\", el: \"water\", nitelik: \"Öncü\",     yon: \"Ay\",               kutup:"
+  },
+  {
+   "id": 14,
+   "tur": "js",
+   "tr": "\"Öncü\"",
+   "baglam": "    { ad: \"Yengeç\",  glif: \"♋︎\", el: \"water\", nitelik: \"Öncü\",     yon: \"Ay\",               kutup: \"−\", tarih: \"21 Haziran – 22 Temmuz\",slug:"
+  },
+  {
+   "id": 15,
+   "tur": "js",
+   "tr": "\"Ay\"",
+   "baglam": "    { ad: \"Yengeç\",  glif: \"♋︎\", el: \"water\", nitelik: \"Öncü\",     yon: \"Ay\",               kutup: \"−\", tarih: \"21 Haziran – 22 Temmuz\",slug: \"yengec\" },"
+  },
+  {
+   "id": 16,
+   "tur": "js",
+   "tr": "\"21 Haziran – 22 Temmuz\"",
+   "baglam": "    { ad: \"Yengeç\",  glif: \"♋︎\", el: \"water\", nitelik: \"Öncü\",     yon: \"Ay\",               kutup: \"−\", tarih: \"21 Haziran – 22 Temmuz\",slug: \"yengec\" },"
+  },
+  {
+   "id": 17,
+   "tur": "js",
+   "tr": "\"Aslan\"",
+   "baglam": "    { ad: \"Aslan\",   glif: \"♌︎\", el: \"fire\",  nitelik: \"Sabit\",    yon: \"Güneş\",            kutup"
+  },
+  {
+   "id": 18,
+   "tur": "js",
+   "tr": "\"Sabit\"",
+   "baglam": "    { ad: \"Aslan\",   glif: \"♌︎\", el: \"fire\",  nitelik: \"Sabit\",    yon: \"Güneş\",            kutup: \"+\", tarih: \"23 Temmuz – 22 Ağustos\",slug: "
+  },
+  {
+   "id": 19,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "    { ad: \"Aslan\",   glif: \"♌︎\", el: \"fire\",  nitelik: \"Sabit\",    yon: \"Güneş\",            kutup: \"+\", tarih: \"23 Temmuz – 22 Ağustos\",slug: \"aslan\" },"
+  },
+  {
+   "id": 20,
+   "tur": "js",
+   "tr": "\"23 Temmuz – 22 Ağustos\"",
+   "baglam": "    { ad: \"Aslan\",   glif: \"♌︎\", el: \"fire\",  nitelik: \"Sabit\",    yon: \"Güneş\",            kutup: \"+\", tarih: \"23 Temmuz – 22 Ağustos\",slug: \"aslan\" },"
+  },
+  {
+   "id": 21,
+   "tur": "js",
+   "tr": "\"Başak\"",
+   "baglam": "    { ad: \"Başak\",   glif: \"♍︎\", el: \"earth\", nitelik: \"Değişken\", yon: \"Merkür\",           kutup"
+  },
+  {
+   "id": 22,
+   "tur": "js",
+   "tr": "\"Değişken\"",
+   "baglam": "    { ad: \"Başak\",   glif: \"♍︎\", el: \"earth\", nitelik: \"Değişken\", yon: \"Merkür\",           kutup: \"−\", tarih: \"23 Ağustos – 22 Eylül\",slug: \"bas"
+  },
+  {
+   "id": 23,
+   "tur": "js",
+   "tr": "\"Merkür\"",
+   "baglam": "    { ad: \"Başak\",   glif: \"♍︎\", el: \"earth\", nitelik: \"Değişken\", yon: \"Merkür\",           kutup: \"−\", tarih: \"23 Ağustos – 22 Eylül\",slug: \"basak\" },"
+  },
+  {
+   "id": 24,
+   "tur": "js",
+   "tr": "\"23 Ağustos – 22 Eylül\"",
+   "baglam": "    { ad: \"Başak\",   glif: \"♍︎\", el: \"earth\", nitelik: \"Değişken\", yon: \"Merkür\",           kutup: \"−\", tarih: \"23 Ağustos – 22 Eylül\",slug: \"basak\" },"
+  },
+  {
+   "id": 25,
+   "tur": "js",
+   "tr": "\"Terazi\"",
+   "baglam": "    { ad: \"Terazi\",  glif: \"♎︎\", el: \"air\",   nitelik: \"Öncü\",     yon: \"Venüs\",            kutup:"
+  },
+  {
+   "id": 26,
+   "tur": "js",
+   "tr": "\"Öncü\"",
+   "baglam": "    { ad: \"Terazi\",  glif: \"♎︎\", el: \"air\",   nitelik: \"Öncü\",     yon: \"Venüs\",            kutup: \"+\", tarih: \"23 Eylül – 22 Ekim\",   slug: "
+  },
+  {
+   "id": 27,
+   "tur": "js",
+   "tr": "\"Venüs\"",
+   "baglam": "    { ad: \"Terazi\",  glif: \"♎︎\", el: \"air\",   nitelik: \"Öncü\",     yon: \"Venüs\",            kutup: \"+\", tarih: \"23 Eylül – 22 Ekim\",   slug: \"terazi\" },"
+  },
+  {
+   "id": 28,
+   "tur": "js",
+   "tr": "\"23 Eylül – 22 Ekim\"",
+   "baglam": "    { ad: \"Terazi\",  glif: \"♎︎\", el: \"air\",   nitelik: \"Öncü\",     yon: \"Venüs\",            kutup: \"+\", tarih: \"23 Eylül – 22 Ekim\",   slug: \"terazi\" },"
+  },
+  {
+   "id": 29,
+   "tur": "js",
+   "tr": "\"Akrep\"",
+   "baglam": "    { ad: \"Akrep\",   glif: \"♏︎\", el: \"water\", nitelik: \"Sabit\",    yon: \"Mars / Plüton\",    kutup"
+  },
+  {
+   "id": 30,
+   "tur": "js",
+   "tr": "\"Sabit\"",
+   "baglam": "    { ad: \"Akrep\",   glif: \"♏︎\", el: \"water\", nitelik: \"Sabit\",    yon: \"Mars / Plüton\",    kutup: \"−\", tarih: \"23 Ekim – 21 Kasım\",   slug: \""
+  },
+  {
+   "id": 31,
+   "tur": "js",
+   "tr": "\"Mars / Plüton\"",
+   "baglam": "    { ad: \"Akrep\",   glif: \"♏︎\", el: \"water\", nitelik: \"Sabit\",    yon: \"Mars / Plüton\",    kutup: \"−\", tarih: \"23 Ekim – 21 Kasım\",   slug: \"akrep\" },"
+  },
+  {
+   "id": 32,
+   "tur": "js",
+   "tr": "\"23 Ekim – 21 Kasım\"",
+   "baglam": "    { ad: \"Akrep\",   glif: \"♏︎\", el: \"water\", nitelik: \"Sabit\",    yon: \"Mars / Plüton\",    kutup: \"−\", tarih: \"23 Ekim – 21 Kasım\",   slug: \"akrep\" },"
+  },
+  {
+   "id": 33,
+   "tur": "js",
+   "tr": "\"Yay\"",
+   "baglam": "    { ad: \"Yay\",     glif: \"♐︎\", el: \"fire\",  nitelik: \"Değişken\", yon: \"Jüpiter\",          kut"
+  },
+  {
+   "id": 34,
+   "tur": "js",
+   "tr": "\"Değişken\"",
+   "baglam": "    { ad: \"Yay\",     glif: \"♐︎\", el: \"fire\",  nitelik: \"Değişken\", yon: \"Jüpiter\",          kutup: \"+\", tarih: \"22 Kasım – 21 Aralık\", slug: \"yay"
+  },
+  {
+   "id": 35,
+   "tur": "js",
+   "tr": "\"Jüpiter\"",
+   "baglam": "    { ad: \"Yay\",     glif: \"♐︎\", el: \"fire\",  nitelik: \"Değişken\", yon: \"Jüpiter\",          kutup: \"+\", tarih: \"22 Kasım – 21 Aralık\", slug: \"yay\" },"
+  },
+  {
+   "id": 36,
+   "tur": "js",
+   "tr": "\"22 Kasım – 21 Aralık\"",
+   "baglam": "    { ad: \"Yay\",     glif: \"♐︎\", el: \"fire\",  nitelik: \"Değişken\", yon: \"Jüpiter\",          kutup: \"+\", tarih: \"22 Kasım – 21 Aralık\", slug: \"yay\" },"
+  },
+  {
+   "id": 37,
+   "tur": "js",
+   "tr": "\"Oğlak\"",
+   "baglam": "    { ad: \"Oğlak\",   glif: \"♑︎\", el: \"earth\", nitelik: \"Öncü\",     yon: \"Satürn\",           kutup"
+  },
+  {
+   "id": 38,
+   "tur": "js",
+   "tr": "\"Öncü\"",
+   "baglam": "    { ad: \"Oğlak\",   glif: \"♑︎\", el: \"earth\", nitelik: \"Öncü\",     yon: \"Satürn\",           kutup: \"−\", tarih: \"22 Aralık – 19 Ocak\",  slug: "
+  },
+  {
+   "id": 39,
+   "tur": "js",
+   "tr": "\"Satürn\"",
+   "baglam": "    { ad: \"Oğlak\",   glif: \"♑︎\", el: \"earth\", nitelik: \"Öncü\",     yon: \"Satürn\",           kutup: \"−\", tarih: \"22 Aralık – 19 Ocak\",  slug: \"oglak\" },"
+  },
+  {
+   "id": 40,
+   "tur": "js",
+   "tr": "\"22 Aralık – 19 Ocak\"",
+   "baglam": "    { ad: \"Oğlak\",   glif: \"♑︎\", el: \"earth\", nitelik: \"Öncü\",     yon: \"Satürn\",           kutup: \"−\", tarih: \"22 Aralık – 19 Ocak\",  slug: \"oglak\" },"
+  },
+  {
+   "id": 41,
+   "tur": "js",
+   "tr": "\"Kova\"",
+   "baglam": "    { ad: \"Kova\",    glif: \"♒︎\", el: \"air\",   nitelik: \"Sabit\",    yon: \"Satürn / Uranüs\",  kutu"
+  },
+  {
+   "id": 42,
+   "tur": "js",
+   "tr": "\"Sabit\"",
+   "baglam": "    { ad: \"Kova\",    glif: \"♒︎\", el: \"air\",   nitelik: \"Sabit\",    yon: \"Satürn / Uranüs\",  kutup: \"+\", tarih: \"20 Ocak – 18 Şubat\",   slug: \""
+  },
+  {
+   "id": 43,
+   "tur": "js",
+   "tr": "\"Satürn / Uranüs\"",
+   "baglam": "    { ad: \"Kova\",    glif: \"♒︎\", el: \"air\",   nitelik: \"Sabit\",    yon: \"Satürn / Uranüs\",  kutup: \"+\", tarih: \"20 Ocak – 18 Şubat\",   slug: \"kova\" },"
+  },
+  {
+   "id": 44,
+   "tur": "js",
+   "tr": "\"20 Ocak – 18 Şubat\"",
+   "baglam": "    { ad: \"Kova\",    glif: \"♒︎\", el: \"air\",   nitelik: \"Sabit\",    yon: \"Satürn / Uranüs\",  kutup: \"+\", tarih: \"20 Ocak – 18 Şubat\",   slug: \"kova\" },"
+  },
+  {
+   "id": 45,
+   "tur": "js",
+   "tr": "\"Balık\"",
+   "baglam": "    { ad: \"Balık\",   glif: \"♓︎\", el: \"water\", nitelik: \"Değişken\", yon: \"Jüpiter / Neptün\", kutup"
+  },
+  {
+   "id": 46,
+   "tur": "js",
+   "tr": "\"Değişken\"",
+   "baglam": "    { ad: \"Balık\",   glif: \"♓︎\", el: \"water\", nitelik: \"Değişken\", yon: \"Jüpiter / Neptün\", kutup: \"−\", tarih: \"19 Şubat – 20 Mart\",   slug: \"bal"
+  },
+  {
+   "id": 47,
+   "tur": "js",
+   "tr": "\"Jüpiter / Neptün\"",
+   "baglam": "    { ad: \"Balık\",   glif: \"♓︎\", el: \"water\", nitelik: \"Değişken\", yon: \"Jüpiter / Neptün\", kutup: \"−\", tarih: \"19 Şubat – 20 Mart\",   slug: \"balik\" }"
+  },
+  {
+   "id": 48,
+   "tur": "js",
+   "tr": "\"19 Şubat – 20 Mart\"",
+   "baglam": "    { ad: \"Balık\",   glif: \"♓︎\", el: \"water\", nitelik: \"Değişken\", yon: \"Jüpiter / Neptün\", kutup: \"−\", tarih: \"19 Şubat – 20 Mart\",   slug: \"balik\" }"
+  },
+  {
+   "id": 49,
+   "tur": "js",
+   "tr": "\"Ateş\"",
+   "baglam": "    fire:  { ad: \"Ateş\",   renk: \"#e0894e\", not: \"Kıvılcım, atılganlık, irade\" },"
+  },
+  {
+   "id": 50,
+   "tur": "js",
+   "tr": "\"Kıvılcım, atılganlık, irade\"",
+   "baglam": "    fire:  { ad: \"Ateş\",   renk: \"#e0894e\", not: \"Kıvılcım, atılganlık, irade\" },"
+  },
+  {
+   "id": 51,
+   "tur": "js",
+   "tr": "\"Toprak\"",
+   "baglam": "    earth: { ad: \"Toprak\", renk: \"#8fb98a\", not: \"Somutluk, sabır, üretkenlik\" },"
+  },
+  {
+   "id": 52,
+   "tur": "js",
+   "tr": "\"Somutluk, sabır, üretkenlik\"",
+   "baglam": "    earth: { ad: \"Toprak\", renk: \"#8fb98a\", not: \"Somutluk, sabır, üretkenlik\" },"
+  },
+  {
+   "id": 53,
+   "tur": "js",
+   "tr": "\"Hava\"",
+   "baglam": "    air:   { ad: \"Hava\",   renk: \"#b9aefc\", not: \"Fikir, iletişim, ilişki\" },"
+  },
+  {
+   "id": 54,
+   "tur": "js",
+   "tr": "\"Fikir, iletişim, ilişki\"",
+   "baglam": "    air:   { ad: \"Hava\",   renk: \"#b9aefc\", not: \"Fikir, iletişim, ilişki\" },"
+  },
+  {
+   "id": 55,
+   "tur": "js",
+   "tr": "\"Duygu, sezgi, derinlik\"",
+   "baglam": "    water: { ad: \"Su\",     renk: \"#6fb3d9\", not: \"Duygu, sezgi, derinlik\" }"
+  },
+  {
+   "id": 56,
+   "tur": "js",
+   "tr": "\"Pozitif / eril (aktif, dışa dönük)\"",
+   "baglam": "  var KUTUP = { \"+\": \"Pozitif / eril (aktif, dışa dönük)\", \"−\": \"Negatif / dişil (alıcı, içe dönük)\" };"
+  },
+  {
+   "id": 57,
+   "tur": "js",
+   "tr": "\"Negatif / dişil (alıcı, içe dönük)\"",
+   "baglam": "  var KUTUP = { \"+\": \"Pozitif / eril (aktif, dışa dönük)\", \"−\": \"Negatif / dişil (alıcı, içe dönük)\" };"
+  },
+  {
+   "id": 58,
+   "tur": "js",
+   "tr": "'--bi-line:#1f2942;--bi-cream:#f0e6d2;--bi-muted:#a39db6;margin:26px 0;}'",
+   "baglam": "    + '--bi-line:#1f2942;--bi-cream:#f0e6d2;--bi-muted:#a39db6;margin:26px 0;}'"
+  },
+  {
+   "id": 59,
+   "tur": "js",
+   "tr": "'#burc-imza *{box-sizing:border-box;}'",
+   "baglam": "    + '#burc-imza *{box-sizing:border-box;}'"
+  },
+  {
+   "id": 60,
+   "tur": "js",
+   "tr": "'#burc-imza .bi-kart{background:linear-gradient(160deg,#0b1020,#090b11);border:1px solid var(--bi-line);'",
+   "baglam": "    + '#burc-imza .bi-kart{background:linear-gradient(160deg,#0b1020,#090b11);border:1px solid var(--bi-line);'"
+  },
+  {
+   "id": 61,
+   "tur": "js",
+   "tr": "'border-radius:18px;padding:20px 20px 22px;box-shadow:0 10px 34px rgba(0,0,0,.34);}'",
+   "baglam": "    + 'border-radius:18px;padding:20px 20px 22px;box-shadow:0 10px 34px rgba(0,0,0,.34);}'"
+  },
+  {
+   "id": 62,
+   "tur": "js",
+   "tr": "'#burc-imza .bi-ust{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:4px;}'",
+   "baglam": "    + '#burc-imza .bi-ust{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:4px;}'"
+  },
+  {
+   "id": 63,
+   "tur": "js",
+   "tr": "'#burc-imza .bi-kicker{font:600 12px/1.4 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--bi-gold);}'",
+   "baglam": "    + '#burc-imza .bi-kicker{font:600 12px/1.4 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--bi-gold);}'"
+  },
+  {
+   "id": 64,
+   "tur": "js",
+   "tr": "'#burc-imza .bi-ipucu{font:500 12px/1.4 system-ui,sans-serif;color:var(--bi-muted);margin-left:auto;}'",
+   "baglam": "    + '#burc-imza .bi-ipucu{font:500 12px/1.4 system-ui,sans-serif;color:var(--bi-muted);margin-left:auto;}'"
+  },
+  {
+   "id": 65,
+   "tur": "js",
+   "tr": "'#burc-imza .bi-grid{display:flex;gap:22px;flex-wrap:wrap;align-items:center;margin-top:10px;}'",
+   "baglam": "    + '#burc-imza .bi-grid{display:flex;gap:22px;flex-wrap:wrap;align-items:center;margin-top:10px;}'"
+  },
+  {
+   "id": 66,
+   "tur": "js",
+   "tr": "'#burc-imza .bi-wheel{flex:0 0 300px;max-width:300px;width:100%;margin:0 auto;}'",
+   "baglam": "    + '#burc-imza .bi-wheel{flex:0 0 300px;max-width:300px;width:100%;margin:0 auto;}'"
+  },
+  {
+   "id": 67,
+   "tur": "js",
+   "tr": "'#burc-imza svg{width:100%;height:auto;display:block;overflow:visible;}'",
+   "baglam": "    + '#burc-imza svg{width:100%;height:auto;display:block;overflow:visible;}'"
+  },
+  {
+   "id": 68,
+   "tur": "js",
+   "tr": "'#burc-imza .bi-glif{cursor:pointer;transition:opacity .25s;}'",
+   "baglam": "    + '#burc-imza .bi-glif{cursor:pointer;transition:opacity .25s;}'"
+  },
+  {
+   "id": 69,
+   "tur": "js",
+   "tr": "'#burc-imza .bi-glif:hover{opacity:.75;}'",
+   "baglam": "    + '#burc-imza .bi-glif:hover{opacity:.75;}'"
+  },
+  {
+   "id": 70,
+   "tur": "js",
+   "tr": "'#burc-imza .bi-glif text{font-family:\"Segoe UI Symbol\",\"Noto Sans Symbols2\",system-ui,sans-serif;}'",
+   "baglam": "    + '#burc-imza .bi-glif text{font-family:\"Segoe UI Symbol\",\"Noto Sans Symbols2\",system-ui,sans-serif;}'"
+  },
+  {
+   "id": 71,
+   "tur": "js",
+   "tr": "'#burc-imza .bi-trig{stroke-linejoin:round;fill:none;}'",
+   "baglam": "    + '#burc-imza .bi-trig{stroke-linejoin:round;fill:none;}'"
+  },
+  {
+   "id": 72,
+   "tur": "js",
+   "tr": "'#burc-imza .bi-kunye{flex:1 1 260px;min-width:230px;}'",
+   "baglam": "    + '#burc-imza .bi-kunye{flex:1 1 260px;min-width:230px;}'"
+  },
+  {
+   "id": 73,
+   "tur": "js",
+   "tr": "'#burc-imza .bi-ad{font:700 26px/1.1 Georgia,serif;color:var(--bi-cream);margin:0 0 2px;}'",
+   "baglam": "    + '#burc-imza .bi-ad{font:700 26px/1.1 Georgia,serif;color:var(--bi-cream);margin:0 0 2px;}'"
+  },
+  {
+   "id": 74,
+   "tur": "js",
+   "tr": "'#burc-imza .bi-alt{font:500 13px/1.5 system-ui,sans-serif;color:var(--bi-muted);margin:0 0 14px;}'",
+   "baglam": "    + '#burc-imza .bi-alt{font:500 13px/1.5 system-ui,sans-serif;color:var(--bi-muted);margin:0 0 14px;}'"
+  },
+  {
+   "id": 75,
+   "tur": "js",
+   "tr": "'#burc-imza .bi-sat{display:flex;gap:10px;align-items:baseline;padding:7px 0;border-top:1px solid rgba(255,255,255,.05);}'",
+   "baglam": "    + '#burc-imza .bi-sat{display:flex;gap:10px;align-items:baseline;padding:7px 0;border-top:1px solid rgba(255,255,255,.05);}'"
+  },
+  {
+   "id": 76,
+   "tur": "js",
+   "tr": "'#burc-imza .bi-et{flex:0 0 92px;font:600 12.5px/1.4 system-ui,sans-serif;color:var(--bi-muted);text-transform:uppercase;letter-spacing:.04em;}'",
+   "baglam": "    + '#burc-imza .bi-et{flex:0 0 92px;font:600 12.5px/1.4 system-ui,sans-serif;color:var(--bi-muted);text-transform:uppercase;letter-spacing:.04em;}'"
+  },
+  {
+   "id": 77,
+   "tur": "js",
+   "tr": "'#burc-imza .bi-vl{font:600 14.5px/1.45 system-ui,sans-serif;color:var(--bi-cream);}'",
+   "baglam": "    + '#burc-imza .bi-vl{font:600 14.5px/1.45 system-ui,sans-serif;color:var(--bi-cream);}'"
+  },
+  {
+   "id": 78,
+   "tur": "js",
+   "tr": "'#burc-imza .bi-nokta{display:inline-block;width:10px;height:10px;border-radius:50%;vertical-align:middle;margin-right:7px;}'",
+   "baglam": "    + '#burc-imza .bi-nokta{display:inline-block;width:10px;height:10px;border-radius:50%;vertical-align:middle;margin-right:7px;}'"
+  },
+  {
+   "id": 79,
+   "tur": "js",
+   "tr": "'#burc-imza .bi-kardes{margin-top:15px;}'",
+   "baglam": "    + '#burc-imza .bi-kardes{margin-top:15px;}'"
+  },
+  {
+   "id": 80,
+   "tur": "js",
+   "tr": "'#burc-imza .bi-kardes .bi-lbl{font:600 12px/1.4 system-ui,sans-serif;color:var(--bi-muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:7px;}'",
+   "baglam": "    + '#burc-imza .bi-kardes .bi-lbl{font:600 12px/1.4 system-ui,sans-serif;color:var(--bi-muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:7px;}'"
+  },
+  {
+   "id": 81,
+   "tur": "js",
+   "tr": "'#burc-imza .bi-cip{display:inline-flex;align-items:center;gap:6px;text-decoration:none;background:#0e1630;'",
+   "baglam": "    + '#burc-imza .bi-cip{display:inline-flex;align-items:center;gap:6px;text-decoration:none;background:#0e1630;'"
+  },
+  {
+   "id": 82,
+   "tur": "js",
+   "tr": "'font:600 13.5px/1 system-ui,sans-serif;color:var(--bi-cream);transition:border-color .2s,transform .2s;}'",
+   "baglam": "    + 'font:600 13.5px/1 system-ui,sans-serif;color:var(--bi-cream);transition:border-color .2s,transform .2s;}'"
+  },
+  {
+   "id": 83,
+   "tur": "js",
+   "tr": "'#burc-imza .bi-cip:hover{border-color:var(--bi-gold);transform:translateY(-1px);}'",
+   "baglam": "    + '#burc-imza .bi-cip:hover{border-color:var(--bi-gold);transform:translateY(-1px);}'"
+  },
+  {
+   "id": 84,
+   "tur": "js",
+   "tr": "'#burc-imza .bi-cip b{font-size:16px;}'",
+   "baglam": "    + '#burc-imza .bi-cip b{font-size:16px;}'"
+  },
+  {
+   "id": 85,
+   "tur": "js",
+   "tr": "'#burc-imza .bi-git{display:inline-block;margin-top:16px;text-decoration:none;background:linear-gradient(135deg,#d9b96a,#e7cf95);'",
+   "baglam": "    + '#burc-imza .bi-git{display:inline-block;margin-top:16px;text-decoration:none;background:linear-gradient(135deg,#d9b96a,#e7cf95);'"
+  },
+  {
+   "id": 86,
+   "tur": "js",
+   "tr": "'color:#0e1630;font:700 14px/1 system-ui,sans-serif;padding:11px 18px;border-radius:11px;transition:transform .2s,box-shadow .2s;}'",
+   "baglam": "    + 'color:#0e1630;font:700 14px/1 system-ui,sans-serif;padding:11px 18px;border-radius:11px;transition:transform .2s,box-shadow .2s;}'"
+  },
+  {
+   "id": 87,
+   "tur": "js",
+   "tr": "'#burc-imza .bi-git:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(217,185,106,.32);}'",
+   "baglam": "    + '#burc-imza .bi-git:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(217,185,106,.32);}'"
+  },
+  {
+   "id": 88,
+   "tur": "js",
+   "tr": "'@media(max-width:560px){#burc-imza .bi-grid{gap:16px;}#burc-imza .bi-ipucu{margin-left:0;flex-basis:100%;}}'",
+   "baglam": "    + '@media(max-width:560px){#burc-imza .bi-grid{gap:16px;}#burc-imza .bi-ipucu{margin-left:0;flex-basis:100%;}}'"
+  },
+  {
+   "id": 89,
+   "tur": "js",
+   "tr": "'@media(prefers-reduced-motion:reduce){#burc-imza .bi-trig{transition:none!important;}#burc-imza .bi-glif{transition:none;}}'",
+   "baglam": "    + '@media(prefers-reduced-motion:reduce){#burc-imza .bi-trig{transition:none!important;}#burc-imza .bi-glif{transition:none;}}';"
+  },
+  {
+   "id": 90,
+   "tur": "js",
+   "tr": "'<svg viewBox=\"0 0 300 300\" role=\"img\" aria-label=\"'",
+   "baglam": "    var svg = '<svg viewBox=\"0 0 300 300\" role=\"img\" aria-label=\"' + esc(b.ad) + ' burcu ve ' + esc(e.ad) + ' element üçgeni\">';"
+  },
+  {
+   "id": 91,
+   "tur": "js",
+   "tr": "' burcu ve '",
+   "baglam": "    var svg = '<svg viewBox=\"0 0 300 300\" role=\"img\" aria-label=\"' + esc(b.ad) + ' burcu ve ' + esc(e.ad) + ' element üçgeni\">';"
+  },
+  {
+   "id": 92,
+   "tur": "js",
+   "tr": "' element üçgeni\">'",
+   "baglam": "    var svg = '<svg viewBox=\"0 0 300 300\" role=\"img\" aria-label=\"' + esc(b.ad) + ' burcu ve ' + esc(e.ad) + ' element üçgeni\">';"
+  },
+  {
+   "id": 93,
+   "tur": "js",
+   "tr": "'<circle cx=\"150\" cy=\"150\" r=\"128\" fill=\"none\" stroke=\"#1a202f\" stroke-width=\"1\"/>'",
+   "baglam": "    svg += '<circle cx=\"150\" cy=\"150\" r=\"128\" fill=\"none\" stroke=\"#1a202f\" stroke-width=\"1\"/>';"
+  },
+  {
+   "id": 94,
+   "tur": "js",
+   "tr": "'<circle cx=\"150\" cy=\"150\" r=\"86\" fill=\"none\" stroke=\"#141926\" stroke-width=\"1\"/>'",
+   "baglam": "    svg += '<circle cx=\"150\" cy=\"150\" r=\"86\" fill=\"none\" stroke=\"#141926\" stroke-width=\"1\"/>';"
+  },
+  {
+   "id": 95,
+   "tur": "js",
+   "tr": "'<path class=\"bi-trig\" id=\"bi-trig\" d=\"'",
+   "baglam": "    svg += '<path class=\"bi-trig\" id=\"bi-trig\" d=\"' + d + '\" stroke=\"' + e.renk + '\" stroke-width=\"2\" opacity=\".85\"/>';"
+  },
+  {
+   "id": 96,
+   "tur": "js",
+   "tr": "'\" stroke=\"'",
+   "baglam": "    svg += '<path class=\"bi-trig\" id=\"bi-trig\" d=\"' + d + '\" stroke=\"' + e.renk + '\" stroke-width=\"2\" opacity=\".85\"/>';"
+  },
+  {
+   "id": 97,
+   "tur": "js",
+   "tr": "'\" stroke-width=\"2\" opacity=\".85\"/>'",
+   "baglam": "    svg += '<path class=\"bi-trig\" id=\"bi-trig\" d=\"' + d + '\" stroke=\"' + e.renk + '\" stroke-width=\"2\" opacity=\".85\"/>';"
+  },
+  {
+   "id": 98,
+   "tur": "js",
+   "tr": "'<circle id=\"bi-odak\" cx=\"'",
+   "baglam": "    svg += '<circle id=\"bi-odak\" cx=\"' + pa.x.toFixed(1) + '\" cy=\"' + pa.y.toFixed(1) + '\" r=\"20\" fill=\"' + e.renk + '"
+  },
+  {
+   "id": 99,
+   "tur": "js",
+   "tr": "'\" cy=\"'",
+   "baglam": "    svg += '<circle id=\"bi-odak\" cx=\"' + pa.x.toFixed(1) + '\" cy=\"' + pa.y.toFixed(1) + '\" r=\"20\" fill=\"' + e.renk + '\" opacity=\".16\"/>';"
+  },
+  {
+   "id": 100,
+   "tur": "js",
+   "tr": "'\" r=\"20\" fill=\"'",
+   "baglam": "    svg += '<circle id=\"bi-odak\" cx=\"' + pa.x.toFixed(1) + '\" cy=\"' + pa.y.toFixed(1) + '\" r=\"20\" fill=\"' + e.renk + '\" opacity=\".16\"/>';"
+  },
+  {
+   "id": 101,
+   "tur": "js",
+   "tr": "'\" opacity=\".16\"/>'",
+   "baglam": "    svg += '<circle id=\"bi-odak\" cx=\"' + pa.x.toFixed(1) + '\" cy=\"' + pa.y.toFixed(1) + '\" r=\"20\" fill=\"' + e.renk + '\" opacity=\".16\"/>';"
+  },
+  {
+   "id": 102,
+   "tur": "js",
+   "tr": "'<circle id=\"bi-halka\" cx=\"'",
+   "baglam": "    svg += '<circle id=\"bi-halka\" cx=\"' + pa.x.toFixed(1) + '\" cy=\"' + pa.y.toFixed(1) + '\" r=\"20\" fill=\"none\" stroke=\""
+  },
+  {
+   "id": 103,
+   "tur": "js",
+   "tr": "'\" cy=\"'",
+   "baglam": "    svg += '<circle id=\"bi-halka\" cx=\"' + pa.x.toFixed(1) + '\" cy=\"' + pa.y.toFixed(1) + '\" r=\"20\" fill=\"none\" stroke=\"' + e.renk + '\" stroke-width="
+  },
+  {
+   "id": 104,
+   "tur": "js",
+   "tr": "'\" r=\"20\" fill=\"none\" stroke=\"'",
+   "baglam": "    svg += '<circle id=\"bi-halka\" cx=\"' + pa.x.toFixed(1) + '\" cy=\"' + pa.y.toFixed(1) + '\" r=\"20\" fill=\"none\" stroke=\"' + e.renk + '\" stroke-width=\"1.6\"/>';"
+  },
+  {
+   "id": 105,
+   "tur": "js",
+   "tr": "'\" stroke-width=\"1.6\"/>'",
+   "baglam": "    svg += '<circle id=\"bi-halka\" cx=\"' + pa.x.toFixed(1) + '\" cy=\"' + pa.y.toFixed(1) + '\" r=\"20\" fill=\"none\" stroke=\"' + e.renk + '\" stroke-width=\"1.6\"/>';"
+  },
+  {
+   "id": 106,
+   "tur": "js",
+   "tr": "'<g class=\"bi-glif\" data-i=\"'",
+   "baglam": "      svg += '<g class=\"bi-glif\" data-i=\"' + i + '\" role=\"button\" tabindex=\"0\" aria-label=\"' + esc(c.ad) + '\">';"
+  },
+  {
+   "id": 107,
+   "tur": "js",
+   "tr": "'\" role=\"button\" tabindex=\"0\" aria-label=\"'",
+   "baglam": "      svg += '<g class=\"bi-glif\" data-i=\"' + i + '\" role=\"button\" tabindex=\"0\" aria-label=\"' + esc(c.ad) + '\">';"
+  },
+  {
+   "id": 108,
+   "tur": "js",
+   "tr": "'<circle cx=\"'",
+   "baglam": "      svg += '<circle cx=\"' + p.x.toFixed(1) + '\" cy=\"' + p.y.toFixed(1) + '\" r=\"17\" fill=\"transparent\"/>';"
+  },
+  {
+   "id": 109,
+   "tur": "js",
+   "tr": "'\" cy=\"'",
+   "baglam": "      svg += '<circle cx=\"' + p.x.toFixed(1) + '\" cy=\"' + p.y.toFixed(1) + '\" r=\"17\" fill=\"transparent\"/>';"
+  },
+  {
+   "id": 110,
+   "tur": "js",
+   "tr": "'\" r=\"17\" fill=\"transparent\"/>'",
+   "baglam": "      svg += '<circle cx=\"' + p.x.toFixed(1) + '\" cy=\"' + p.y.toFixed(1) + '\" r=\"17\" fill=\"transparent\"/>';"
+  },
+  {
+   "id": 111,
+   "tur": "js",
+   "tr": "'<text x=\"'",
+   "baglam": "      svg += '<text x=\"' + p.x.toFixed(1) + '\" y=\"' + p.y.toFixed(1) + '\" text-anchor=\"middle\" dominant-"
+  },
+  {
+   "id": 112,
+   "tur": "js",
+   "tr": "'\" text-anchor=\"middle\" dominant-baseline=\"central\" '",
+   "baglam": "      svg += '<text x=\"' + p.x.toFixed(1) + '\" y=\"' + p.y.toFixed(1) + '\" text-anchor=\"middle\" dominant-baseline=\"central\" ' +"
+  },
+  {
+   "id": 113,
+   "tur": "js",
+   "tr": "'\" fill=\"'",
+   "baglam": "             'font-size=\"' + (on ? 26 : 20) + '\" fill=\"' + (on ? ec : \"#807b94\") + '\" ' +"
+  },
+  {
+   "id": 114,
+   "tur": "js",
+   "tr": "'<text id=\"bi-merkez-g\" x=\"150\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"46\" fill=\"'",
+   "baglam": "    svg += '<text id=\"bi-merkez-g\" x=\"150\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"46\" fill=\"' + e.renk + '\">' + b.glif + '</text>';"
+  },
+  {
+   "id": 115,
+   "tur": "js",
+   "tr": "'<text id=\"bi-merkez-a\" x=\"150\" y=\"176\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#f0e6d2\" font-family=\"Georgia,serif\">'",
+   "baglam": "    svg += '<text id=\"bi-merkez-a\" x=\"150\" y=\"176\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#f0e6d2\" font-family=\"Georgia,serif\">' + esc(b.ad) + '</text>';"
+  },
+  {
+   "id": 116,
+   "tur": "js",
+   "tr": "'<a class=\"bi-cip\" href=\"/'",
+   "baglam": "      return '<a class=\"bi-cip\" href=\"/' + c.slug + '-burcu.html\"><b style=\"color:' + EL[c.el].renk + '\">' + c.glif + '<"
+  },
+  {
+   "id": 117,
+   "tur": "js",
+   "tr": "'-burcu.html\"><b style=\"color:'",
+   "baglam": "      return '<a class=\"bi-cip\" href=\"/' + c.slug + '-burcu.html\"><b style=\"color:' + EL[c.el].renk + '\">' + c.glif + '</b> ' + esc(c.ad) + '</a>';"
+  },
+  {
+   "id": 118,
+   "tur": "js",
+   "tr": "'<h3 class=\"bi-ad\" id=\"bi-ad\">'",
+   "baglam": "      + '<h3 class=\"bi-ad\" id=\"bi-ad\">' + esc(b.ad) + ' Burcu</h3>'"
+  },
+  {
+   "id": 119,
+   "tur": "js",
+   "tr": "'<p class=\"bi-alt\" id=\"bi-alt\">'",
+   "baglam": "      + '<p class=\"bi-alt\" id=\"bi-alt\">' + esc(b.tarih) + '</p>'"
+  },
+  {
+   "id": 120,
+   "tur": "js",
+   "tr": "'<div class=\"bi-sat\"><span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:'",
+   "baglam": "      + '<div class=\"bi-sat\"><span class=\"bi-et\">Element</span><span class=\"bi-vl\" id=\"bi-el\"><span class=\"bi-nokta\" style=\"background:' + e.renk + '\"></span>' + e.ad + '</span></div>'"
+  },
+  {
+   "id": 121,
+   "tur": "js",
+   "tr": "'<div class=\"bi-sat\"><span class=\"bi-et\">Nitelik</span><span class=\"bi-vl\" id=\"bi-nit\">'",
+   "baglam": "      + '<div class=\"bi-sat\"><span class=\"bi-et\">Nitelik</span><span class=\"bi-vl\" id=\"bi-nit\">' + esc(b.nitelik) + '</span></div>'"
+  },
+  {
+   "id": 122,
+   "tur": "js",
+   "tr": "'<div class=\"bi-sat\"><span class=\"bi-et\">Yönetici</span><span class=\"bi-vl\" id=\"bi-yon\">'",
+   "baglam": "      + '<div class=\"bi-sat\"><span class=\"bi-et\">Yönetici</span><span class=\"bi-vl\" id=\"bi-yon\">' + esc(b.yon) + '</span></div>'"
+  },
+  {
+   "id": 123,
+   "tur": "js",
+   "tr": "'<div class=\"bi-sat\"><span class=\"bi-et\">Kutup</span><span class=\"bi-vl\" id=\"bi-kut\">'",
+   "baglam": "      + '<div class=\"bi-sat\"><span class=\"bi-et\">Kutup</span><span class=\"bi-vl\" id=\"bi-kut\">' + esc(b.kutup === \"+\" ? \"Pozitif · eril\" : \"Negatif · dişil\") + '</span></div>'"
+  },
+  {
+   "id": 124,
+   "tur": "js",
+   "tr": "\"Pozitif · eril\"",
+   "baglam": "      + '<div class=\"bi-sat\"><span class=\"bi-et\">Kutup</span><span class=\"bi-vl\" id=\"bi-kut\">' + esc(b.kutup === \"+\" ? \"Pozitif · eril\" : \"Negatif · dişil\") + '</span></div>'"
+  },
+  {
+   "id": 125,
+   "tur": "js",
+   "tr": "\"Negatif · dişil\"",
+   "baglam": "      + '<div class=\"bi-sat\"><span class=\"bi-et\">Kutup</span><span class=\"bi-vl\" id=\"bi-kut\">' + esc(b.kutup === \"+\" ? \"Pozitif · eril\" : \"Negatif · dişil\") + '</span></div>'"
+  },
+  {
+   "id": 126,
+   "tur": "js",
+   "tr": "'<div class=\"bi-kardes\"><div class=\"bi-lbl\">Element kardeşleri ('",
+   "baglam": "      + '<div class=\"bi-kardes\"><div class=\"bi-lbl\">Element kardeşleri (' + e.ad + ' üçgeni)</div><div id=\"bi-kardes-liste\">' + kardesHTML + '</div></div"
+  },
+  {
+   "id": 127,
+   "tur": "js",
+   "tr": "' üçgeni)</div><div id=\"bi-kardes-liste\">'",
+   "baglam": "      + '<div class=\"bi-kardes\"><div class=\"bi-lbl\">Element kardeşleri (' + e.ad + ' üçgeni)</div><div id=\"bi-kardes-liste\">' + kardesHTML + '</div></div>'"
+  },
+  {
+   "id": 128,
+   "tur": "js",
+   "tr": "'<a class=\"bi-git\" id=\"bi-git\" href=\"/'",
+   "baglam": "      + '<a class=\"bi-git\" id=\"bi-git\" href=\"/' + b.slug + '-burcu.html\">' + esc(b.ad) + ' burcu sayfası →</a>';"
+  },
+  {
+   "id": 129,
+   "tur": "js",
+   "tr": "' burcu sayfası →</a>'",
+   "baglam": "      + '<a class=\"bi-git\" id=\"bi-git\" href=\"/' + b.slug + '-burcu.html\">' + esc(b.ad) + ' burcu sayfası →</a>';"
+  },
+  {
+   "id": 130,
+   "tur": "js",
+   "tr": "'<div class=\"bi-kart\">'"
+  },
+  {
+   "id": 131,
+   "tur": "js",
+   "tr": "'<div class=\"bi-ust\"><span class=\"bi-kicker\">✦ Burç İmzası</span>'",
+   "baglam": "      + '<div class=\"bi-ust\"><span class=\"bi-kicker\">✦ Burç İmzası</span>'"
+  },
+  {
+   "id": 132,
+   "tur": "js",
+   "tr": "'<span class=\"bi-ipucu\">Çarktaki bir sembole dokun → o burcun künyesini ve element üçgenini gör</span></div>'",
+   "baglam": "      + '<span class=\"bi-ipucu\">Çarktaki bir sembole dokun → o burcun künyesini ve element üçgenini gör</span></div>'"
+  },
+  {
+   "id": 133,
+   "tur": "js",
+   "tr": "'<div class=\"bi-grid\"><div class=\"bi-wheel\">'",
+   "baglam": "      + '<div class=\"bi-grid\"><div class=\"bi-wheel\">' + svg + '</div><div class=\"bi-kunye\">' + kunye + '</div></div>'"
+  },
+  {
+   "id": 134,
+   "tur": "js",
+   "tr": "'</div><div class=\"bi-kunye\">'",
+   "baglam": "      + '<div class=\"bi-grid\"><div class=\"bi-wheel\">' + svg + '</div><div class=\"bi-kunye\">' + kunye + '</div></div>'"
+  },
+  {
+   "id": 135,
+   "tur": "js",
+   "tr": "\"stroke-dashoffset .9s ease\"",
+   "baglam": "        trig.style.transition = \"stroke-dashoffset .9s ease\";"
+  },
+  {
+   "id": 136,
+   "tur": "js",
+   "tr": "\"Enter\"",
+   "baglam": "          if (ev.key === \"Enter\" || ev.key === \" \") { ev.preventDefault(); sec(); }"
+  }
+ ]
+}

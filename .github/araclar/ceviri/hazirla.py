@@ -42,6 +42,22 @@ def main(yol, dil="en"):
         is_.append(k)
     cikis = os.path.join(CEV, "is", dil, yol.replace("/", "__") + ".json")
     os.makedirs(os.path.dirname(cikis), exist_ok=True)
+    # Kaynak ya da parçalayıcı değiştiyse eski çevirileri yeni numaralara taşı
+    cevdos = cikis[:-5] + ".%s.json" % dil
+    if os.path.exists(cikis) and os.path.exists(cevdos):
+        import difflib
+        eski = json.load(open(cikis, encoding="utf-8"))["parcalar"]
+        cev = json.load(open(cevdos, encoding="utf-8"))
+        a = [anahtar(p) for p in eski]; b = [anahtar(p) for p in is_]
+        if a != b:
+            yeni_cev = {}
+            for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+                if tag == "equal":
+                    for k in range(i2 - i1):
+                        v = cev.get(str(eski[i1 + k]["id"]))
+                        if v is not None: yeni_cev[str(is_[j1 + k]["id"])] = v
+            json.dump(yeni_cev, open(cevdos, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            print("  çeviriler yeni numaralara taşındı: %d / %d" % (len(yeni_cev), len(cev)))
     json.dump({"kaynak": yol, "parcalar": is_}, open(cikis, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     acik = [p for p in is_ if "hazir" not in p]
     print("%s: %d parça (%d bellekten), %d karakter çevrilecek; yapı uyarısı: %d" % (

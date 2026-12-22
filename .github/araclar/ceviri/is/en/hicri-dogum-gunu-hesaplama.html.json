@@ -1,0 +1,4899 @@
+{
+ "kaynak": "hicri-dogum-gunu-hesaplama.html",
+ "parcalar": [
+  {
+   "id": 0,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "p[0]+\"__x\":(p[0]||\"index\")),u=[h+\"tema-acik.css\"].concat(/index$/.test(k)?[]:[h+\"tema/\"+k+\".css\"]);function y(){if(!document.getElementById(\"ay-tema-css\"))u.forEach(function(f,i){var l=document.createElement(\"link\");if(!i)l.id=\"ay-te"
+  },
+  {
+   "id": 1,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "+k+\".css\"]);function y(){if(!document.getElementById(\"ay-tema-css\"))u.forEach(function(f,i){var l=document.createElement(\"link\");if(!i)l.id=\"ay-tema-css\";l.rel=\"stylesheet\";l.href=f;document.head.appendChild(l)})}try{if(localStorage."
+  },
+  {
+   "id": 2,
+   "tur": "js",
+   "tr": "\"ay-tema\"",
+   "baglam": "ument.createElement(\"link\");if(!i)l.id=\"ay-tema-css\";l.rel=\"stylesheet\";l.href=f;document.head.appendChild(l)})}try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i"
+  },
+  {
+   "id": 3,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+  },
+  {
+   "id": 4,
+   "tur": "js",
+   "tr": "\"ay-tema\"",
+   "baglam": "etAttribute(\"data-tema\")!==\"acik\";if(a){y();d.setAttribute(\"data-tema\",\"acik\")}else d.removeAttribute(\"data-tema\");try{localStorage.setItem(\"ay-tema\",a?\"acik\":\"koyu\")}catch(x){}})})();"
+  },
+  {
+   "id": 5,
+   "tur": "title",
+   "tr": "Doğduğun Gün Ay Takviminde Kaçıncı Gündü? Hicri Doğum Günü Hesaplama | Astro Yuvam"
+  },
+  {
+   "id": 6,
+   "tur": "attr",
+   "tr": "Doğum tarihini gir; hicri takvime göre Ay&#x27;ın kaçıncı gününde doğduğunu, o geceki Ay evresini, Ay&#x27;ın konağını ve eski bir Osmanlı rûznâmesinde o gün doğan için yazılan sözü öğren. 29 günün tamamı, kelime anlamlarıyla.",
+   "ad": "meta:description"
+  },
+  {
+   "id": 7,
+   "tur": "attr",
+   "tr": "Doğduğun Gün Ay Takviminde Kaçıncı Gündü? Hicri Doğum Günü Hesaplama",
+   "ad": "meta:og:title"
+  },
+  {
+   "id": 8,
+   "tur": "attr",
+   "tr": "Doğum tarihini gir; hicri takvime göre Ay&#x27;ın kaçıncı gününde doğduğunu, o geceki Ay evresini, Ay&#x27;ın konağını ve eski bir Osmanlı rûznâmesinde o gün doğan için yazılan sözü öğren. 29 günün tamamı, kelime anlamlarıyla.",
+   "ad": "meta:og:description"
+  },
+  {
+   "id": 9,
+   "tur": "jsonld",
+   "tr": [
+    "Doğduğun Gün Ay Takviminde Kaçıncı Gündü? Hicri Doğum Günü Hesaplama",
+    "Doğum tarihini gir; hicri takvime göre Ay'ın kaçıncı gününde doğduğunu, o geceki Ay evresini, Ay'ın konağını ve eski bir Osmanlı rûznâmesinde o gün doğan için yazılan sözü öğren. 29 günün tamamı, kelime anlamlarıyla.",
+    "Astro Yuvam",
+    "Astro Yuvam"
+   ]
+  },
+  {
+   "id": 10,
+   "tur": "jsonld",
+   "tr": [
+    "Hicri Doğum Günü Hesaplama",
+    "LifestyleApplication",
+    "Tüm tarayıcılar",
+    "Doğum tarihi, saati ve yeriyle hicri takvimde Ay'ın kaçıncı gününde doğduğunu, Ay evresini ve Ay'ın konağını hesaplayan ücretsiz araç."
+   ]
+  },
+  {
+   "id": 11,
+   "tur": "jsonld",
+   "tr": [
+    "Ay takviminde kaçıncı gün doğduğumu nasıl öğrenirim?",
+    "Bu sayfadaki araca doğum tarihini, biliyorsan doğum saatini ve doğum yerini yaz. Araç doğum tarihini hicri takvime çevirir, doğduğun yerde o akşam güneşin kaçta battığını hesaplar ve gün batımından sonra doğduysan seni bir sonraki hicri güne yerleştirir. Sonuçta Ay'ın kaçıncı gününde doğduğunu, o geceki Ay evresini ve rûznâmede o gün için yazılan sözü görürsün.",
+    "Hicri doğum tarihim nedir?",
+    "Hicri doğum tarihin, doğduğun günün Ay'a dayanan hicri takvimdeki karşılığıdır; örneğin 23 Nisan 1990 günü hicri takvimde 27 Ramazan 1410'a denk gelir. Gün, ay ve yıl bu takvimde Güneş takviminden farklı işlediği için hicri doğum günün her yıl yaklaşık 11 gün erken gelir.",
+    "Akşam doğduysam hangi gün sayılır?",
+    "Hicri takvimde gün gece yarısında değil, gün batımında başlar. Bu yüzden akşam güneş battıktan sonra doğduysan, doğumun hicri takvimde bir sonraki güne sayılır. Araç, doğduğun yerin o günkü gün batımı saatini hesaplayarak bunu kendiliğinden yapar.",
+    "Doğum saatimi bilmiyorsam ne olur?",
+    "“Saatimi bilmiyorum” kutusunu işaretle. Sana gündüz mü akşam mı doğduğunu sorarız; bunu da bilmiyorsan araç iki ihtimali birlikte gösterir: gün batımından önce doğduysan bir gün, sonra doğduysan ertesi gün. İki günün sözünü de okuyabilirsin.",
+    "Sonuç neden bazı takvimlerden bir gün farklı çıkabiliyor?",
+    "Hicri ayın ne zaman başladığı, hilalin gözle görülmesine ya da farklı hesap ölçütlerine bağlıdır. Bu araç Suudi Arabistan'ın resmî Ümmü'l-Kurâ takvimini kullanır; Türkiye'deki takvimler başka bir hesap ölçütü kullandığı için bazı aylar bir gün önce ya da sonra başlayabilir. Bu yüzden sonuçta bir önceki ve bir sonraki günü de gösteriyoruz.",
+    "Rûznâme nedir?",
+    "Rûznâme Farsça “gün” anlamına gelen rûz ile “yazı, kitap” anlamına gelen nâme kelimelerinden oluşur. Osmanlı ve İslam dünyasında hem takvim anlamında kullanılmış hem de ayın her gününün uğurlu ya da uğursuz olduğunu, o gün hangi işlerin yapılıp yapılmayacağını anlatan metinlere ad olmuştur. Bu sayfadaki sözler böyle bir rûznâmeden alınmıştır.",
+    "Rûznâmede “oğlan doğsa” yazıyor; kız çocukları için de geçerli mi?",
+    "Metin yazıldığı dönemin alışkanlığıyla çoğu günde “oğlan doğsa” diye başlar; ama 2. ve 15. günlerde açıkça “oğlan ve kız” ya da “oğul, kız” der. Bu metinlerde “oğlan” çoğu zaman genel olarak “doğan çocuk” yerine kullanılmıştır; bugün okurken sözü o gün doğan herkes için okumak metnin ruhuna uygundur.",
+    "“Ola” ne demek, beddua mı?",
+    "Hayır. “Ola”, eski Türkçede “olsun, olur” anlamına gelen istek kipidir; bir dileği, bir temenniyi anlatır. “Bahtlu ola” “bahtlı olsun, talihli olur” demektir. Aynı kip “yaşamaya” gibi olumsuz sözlerde de kullanılır; bu durumda “yaşamasın, yaşamaz” anlamına gelir.",
+    "Nahs bir günde doğdum; bu kötü bir şey mi?",
+    "Rûznâme her ayın 3, 5, 13, 16, 21, 24 ve 25. günlerini nahs, yani uğursuz sayar ve bu günlere sert sözler yazar. Bu sözler bir insanın karakterini belirlemek için değil, yüzyıllar önce günlere bir hâl yüklemek için yazılmış halk metinleridir. Metnin kendisi her günü “gaybı Allah bilür” diye bitirir; bu sayfada onları bir kehanet olarak değil, tarihî bir metin olarak sunuyoruz.",
+    "Ayın 30. gününde doğdum; hangi söz geçerli?",
+    "Hicri aylar 29 ya da 30 gün çeker. Rûznâme 29. günde biter ve 30. gün için ayrı bir hüküm yazmaz. Bu durumda 29. günün sözünü okuyabilirsin; ayrıca takvimler arasındaki olası bir günlük fark yüzünden ertesi ayın 1. gününe de bakmanı öneririz.",
+    "Hicri doğum günüm neden her yıl değişiyor?",
+    "Hicri yıl 12 kameri aydan oluşur ve yaklaşık 354 gün sürer; Güneş yılı ise yaklaşık 365 gündür. Bu 11 günlük fark yüzünden hicri doğum günün her yıl Güneş takviminde yaklaşık 11 gün geriye kayar ve yaklaşık 33 yılda bir yılın bütün mevsimlerini dolaşıp aynı tarihe yakın bir güne döner.",
+    "Hicri yaş nedir?",
+    "Hicri yaş, doğduğun günden bu yana kaç hicri yıl geçtiğidir. Hicri yıl daha kısa olduğu için hicri yaş Güneş takvimine göre yaşından biraz büyüktür: 33 yaşına giren biri yaklaşık 34 hicri yıl yaşamış olur.",
+    "Ay'ın konağı (menzil) nedir?",
+    "Ay, gökyüzündeki yolculuğunu yaklaşık 27,3 günde tamamlar. Eski gökbilimciler bu yolu 28 eşit parçaya bölmüş ve her birine bir ad vermiştir; Ay her gece bu “konaklardan” birinde durur gibi görünür. Araç, doğduğun anda Ay'ın hangi konakta olduğunu da hesaplar.",
+    "Doğum bilgilerim kaydediliyor mu?",
+    "Hayır. Bütün hesaplar senin tarayıcında yapılır; doğum tarihin, saatin ve yerin hiçbir sunucuya gönderilmez ve kaydedilmez. Yalnızca doğum yerinin koordinatını bulmak için yazdığın şehir adı bir konum servisine sorulur. Aile listesine eklediğin isimler ve günler de yalnızca kendi cihazında tutulur."
+   ]
+  },
+  {
+   "id": 12,
+   "tur": "jsonld",
+   "tr": [
+    "Ay takviminde kaçıncı gün doğduğun nasıl bulunur?",
+    "Doğum tarihini gir",
+    "Doğum tarihin hicri takvime çevrilir ve hicri ayın kaçıncı gününde doğduğun bulunur.",
+    "Doğum saatini ve yerini ekle",
+    "Hicri takvimde gün gün batımında başladığı için, doğduğun yerde o gün güneşin kaçta battığı hesaplanır. Gün batımından sonra doğduysan ertesi hicri güne geçilir.",
+    "Ay'ın evresine ve konağına bak",
+    "Doğduğun anda Ay'ın evresi, aydınlık oranı, burcu ve 28 konaktan hangisinde olduğu hesaplanır.",
+    "Rûznâmedeki sözü oku",
+    "Eski bir Osmanlı rûznâmesinde o gün doğan için yazılan sözü, Türkçesini ve o günün öğütlerini oku; bir önceki ve bir sonraki günü de karşılaştır."
+   ]
+  },
+  {
+   "id": 13,
+   "tur": "jsonld",
+   "tr": [
+    "Astro Yuvam",
+    "Yıldız Günlüğü",
+    "Hicri Doğum Günü Hesaplama"
+   ]
+  },
+  {
+   "id": 14,
+   "tur": "attr",
+   "tr": "Astro Yuvam",
+   "ad": "meta:apple-mobile-web-app-title",
+   "hazir": "Astro Yuvam"
+  },
+  {
+   "id": 15,
+   "tur": "html",
+   "tr": "✦ ASTRO YUVAM",
+   "hazir": "✦ ASTRO YUVAM"
+  },
+  {
+   "id": 16,
+   "tur": "html",
+   "tr": "Keşfet <span class=\"am-caret\">▾</span>",
+   "hazir": "Explore <span class=\"am-caret\">▾</span>"
+  },
+  {
+   "id": 17,
+   "tur": "html",
+   "tr": "Burç Yorumları <span class=\"am-caret\">▾</span>",
+   "hazir": "Horoscopes <span class=\"am-caret\">▾</span>"
+  },
+  {
+   "id": 18,
+   "tur": "html",
+   "tr": "Yıldız Günlüğü",
+   "hazir": "Star Journal"
+  },
+  {
+   "id": 19,
+   "tur": "html",
+   "tr": "Giriş",
+   "hazir": "Log in"
+  },
+  {
+   "id": 20,
+   "tur": "html",
+   "tr": "Raporlar",
+   "hazir": "Reports"
+  },
+  {
+   "id": 21,
+   "tur": "attr",
+   "tr": "Aydınlık veya karanlık tema",
+   "ad": "aria-label",
+   "hazir": "Switch between light and dark theme"
+  },
+  {
+   "id": 22,
+   "tur": "attr",
+   "tr": "Aydınlık / karanlık tema",
+   "ad": "title",
+   "hazir": "Light / dark theme"
+  },
+  {
+   "id": 23,
+   "tur": "js",
+   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
+   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
+  },
+  {
+   "id": 24,
+   "tur": "js",
+   "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
+   "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
+  },
+  {
+   "id": 25,
+   "tur": "attr",
+   "tr": "Sayfa yolu",
+   "ad": "aria-label"
+  },
+  {
+   "id": 26,
+   "tur": "html",
+   "tr": "<a href=\"/\">Ana Sayfa</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html\">Yıldız Günlüğü</a><span class=\"ay\">›</span><a href=\"/yildiz-gunlugu.html#hesaplamalar\">Hesaplamalar</a><span class=\"ay\">›</span><span aria-current=\"page\">Hicri Doğum Günü Hesaplama</span>"
+  },
+  {
+   "id": 27,
+   "tur": "html",
+   "tr": "Yıldız Günlüğü · Hesaplama"
+  },
+  {
+   "id": 28,
+   "tur": "html",
+   "tr": "Doğduğun Gün Ay Takviminde Kaçıncı Gündü? Hicri Doğum Günü Hesaplama"
+  },
+  {
+   "id": 29,
+   "tur": "html",
+   "tr": "30 Ekim 2026 · 35 dk okuma · Astro Yuvam"
+  },
+  {
+   "id": 30,
+   "tur": "html",
+   "tr": "<span>Hicri Takvim</span><span>Ay Takvimi</span><span>Rûznâme</span><span>Hesaplama</span>"
+  },
+  {
+   "id": 31,
+   "tur": "html",
+   "tr": "Doğum gününü hepimiz biliriz; ama o gün gökyüzündeki Ay'ın takviminde kaçıncı gündü? Hicri takvimde her ay yeni hilalle başlar ve gün akşam gün batımında değişir. Aşağıya doğum tarihini yaz; Ay'ın kaçıncı gününde doğduğunu, o geceki Ay'ı ve eski bir Osmanlı rûznâmesinde o gün doğan için yazılmış sözü kendi diliyle ve Türkçesiyle oku."
+  },
+  {
+   "id": 32,
+   "tur": "html",
+   "tr": "<span>Bugün Ay takviminin kaçıncı günü olduğu hesaplanıyor…</span>"
+  },
+  {
+   "id": 33,
+   "tur": "html",
+   "tr": "Ücretsiz hicri doğum günü hesaplama"
+  },
+  {
+   "id": 34,
+   "tur": "html",
+   "tr": "Doğum tarihi<input type=\"date\" data-dg class=\"at-tarih\" min=\"1900-01-01\" max=\"2100-12-31\" required>"
+  },
+  {
+   "id": 35,
+   "tur": "html",
+   "tr": "Doğum saati<input type=\"time\" data-dg class=\"at-saat\"><span class=\"li-cb\"><input type=\"checkbox\" class=\"at-saatyok\"> Saatimi bilmiyorum</span><span class=\"li-cb at-aksam-k\" hidden><input type=\"checkbox\" class=\"at-aksam\"> Akşam, gün battıktan sonra doğmuşum</span>"
+  },
+  {
+   "id": 36,
+   "tur": "html",
+   "tr": "Doğum yeri (gün batımı saati için)<input type=\"text\" data-yer class=\"at-yer\" placeholder=\"Örn. Konya\" autocomplete=\"off\">"
+  },
+  {
+   "id": 37,
+   "tur": "html",
+   "tr": "✦ Ay takvimindeki doğum günümü bul"
+  },
+  {
+   "id": 38,
+   "tur": "html",
+   "tr": "Yalnızca doğum tarihiyle de hesaplanır. Saat ve yer eklersen gün batımı kuralı tam olarak uygulanır, o anki Ay evresi ve Ay'ın konağı da hesaplanır. Bilgilerin hiçbir yere gönderilmez ve kaydedilmez."
+  },
+  {
+   "id": 39,
+   "tur": "html",
+   "tr": "Hesaplama için JavaScript gerekir. Ayın 29 gününün sözleri aşağıda yazılı."
+  },
+  {
+   "id": 40,
+   "tur": "html",
+   "tr": "İçindekiler",
+   "hazir": "Contents"
+  },
+  {
+   "id": 41,
+   "tur": "html",
+   "tr": "<a href=\"#hesapla\">Ay takvimindeki doğum gününü hesapla</a>"
+  },
+  {
+   "id": 42,
+   "tur": "html",
+   "tr": "<a href=\"#ne-demek\">Ay takviminde kaçıncı gün doğdun ne demek?</a>"
+  },
+  {
+   "id": 43,
+   "tur": "html",
+   "tr": "<a href=\"#hicri-takvim\">Hicri takvim nasıl işler?</a>"
+  },
+  {
+   "id": 44,
+   "tur": "html",
+   "tr": "<a href=\"#gun-batimi\">Gün akşam başlar: gün batımı kuralı</a>"
+  },
+  {
+   "id": 45,
+   "tur": "html",
+   "tr": "<a href=\"#farklar\">Neden bazen bir gün fark çıkar?</a>"
+  },
+  {
+   "id": 46,
+   "tur": "html",
+   "tr": "<a href=\"#ruzname\">Bu sözler nereden geliyor? Rûznâme</a>"
+  },
+  {
+   "id": 47,
+   "tur": "html",
+   "tr": "<a href=\"#ola\">“Ola”, “oğlan doğsa” ve eski kelimeler</a>"
+  },
+  {
+   "id": 48,
+   "tur": "html",
+   "tr": "<a href=\"#kasif\">29 günün haritası</a>"
+  },
+  {
+   "id": 49,
+   "tur": "html",
+   "tr": "<a href=\"#sad-nahs\">Uğurlu ve uğursuz günler tablosu</a>"
+  },
+  {
+   "id": 50,
+   "tur": "html",
+   "tr": "<a href=\"#gunler\">Ay&#x27;ın 29 günü: her gün ayrı ayrı</a>"
+  },
+  {
+   "id": 51,
+   "tur": "html",
+   "tr": "<a href=\"#evreler\">Hicri güne göre Ay evreleri</a>"
+  },
+  {
+   "id": 52,
+   "tur": "html",
+   "tr": "<a href=\"#konak\">Doğduğun gece Ay hangi konaktaydı?</a>"
+  },
+  {
+   "id": 53,
+   "tur": "html",
+   "tr": "<a href=\"#aylar\">Hicri ayların adları</a>"
+  },
+  {
+   "id": 54,
+   "tur": "html",
+   "tr": "<a href=\"#cevirici\">Miladi–hicri tarih çevirici</a>"
+  },
+  {
+   "id": 55,
+   "tur": "html",
+   "tr": "<a href=\"#aile\">Ailenle ve arkadaşlarınla karşılaştır</a>"
+  },
+  {
+   "id": 56,
+   "tur": "html",
+   "tr": "<a href=\"#hicri-yas\">Hicri yaş ve hicri doğum günü</a>"
+  },
+  {
+   "id": 57,
+   "tur": "html",
+   "tr": "<a href=\"#nasil\">Bu araç nasıl hesaplıyor?</a>"
+  },
+  {
+   "id": 58,
+   "tur": "html",
+   "tr": "<a href=\"#sss\">Sık sorulan sorular</a>"
+  },
+  {
+   "id": 59,
+   "tur": "html",
+   "tr": "Ay Takviminde Kaçıncı Gün Doğdun Ne Demek?"
+  },
+  {
+   "id": 60,
+   "tur": "html",
+   "tr": "Kısa cevap"
+  },
+  {
+   "id": 61,
+   "tur": "html",
+   "tr": "Doğum tarihin Güneş'e dayanan miladi takvimde bir gündür; aynı gün Ay'a dayanan hicri takvimde başka bir tarihe denk gelir. “Ay takviminde kaçıncı gün doğdun?” sorusu, doğduğun gün hicri ayın kaçıncı günü olduğunu sorar. Bu sayı 1 ile 30 arasındadır ve aynı zamanda doğduğun gece gökyüzündeki Ay'ın ne kadar büyüdüğünü ya da küçüldüğünü anlatır."
+  },
+  {
+   "id": 62,
+   "tur": "html",
+   "tr": "Kimliğimizde yazan doğum tarihi, Güneş'in çevresindeki yolculuğumuza göre düzenlenmiş bir takvimden gelir. Ama insanlık tarihinin büyük bölümünde günleri saymak için ilk bakılan saat Ay'dı. Ay her gece biraz değişir; ince bir hilalden dolunaya, oradan yeniden incecik bir yaya döner. Bu değişim o kadar düzenlidir ki pek çok eski takvim ayı doğrudan bu döngüye göre saymıştır. Bugün de dünyada milyonlarca insanın dinî günlerini belirleyen hicri takvim, Ay'ın bu döngüsüne dayanır."
+  },
+  {
+   "id": 63,
+   "tur": "html",
+   "tr": "Hicri takvimde her ay, yeni Ay'dan sonra batı ufkunda ilk hilalin göründüğü akşam başlar. O akşam ayın birinci günüdür. Ondan sonraki her akşam bir gün daha eklenir; on dört ya da on beşinci gece Ay dolunay olur, ayın sonuna doğru ise sabah göğünde incelerek kaybolur. Bu yüzden hicri ayın kaçıncı gününde doğduğunu bilmek, doğduğun gece Ay'ın gökyüzünde nasıl göründüğünü de büyük ölçüde söyler."
+  },
+  {
+   "id": 64,
+   "tur": "html",
+   "tr": "Çoğumuz bu sayıyı bilmeyiz; çünkü doğum belgelerimizde yalnızca miladi tarih yazar. Oysa Osmanlı döneminde bir çocuğun doğumu çoğu zaman hicri tarihle kayda geçer, ailenin eski defterlerine ya da evdeki Kur'an'ın boş sayfalarına “şu ayın şu gecesi doğdu” diye not edilirdi. Bu sayfadaki araç, bu kaybolmuş bilgiyi geri getirir: miladi doğum tarihini alır ve senin Ay takvimindeki doğum gününü bulur."
+  },
+  {
+   "id": 65,
+   "tur": "html",
+   "tr": "Birkaç örnek, aynı sayının miladi tarihle hiçbir ilgisi olmadığını gösterir. Aşağıdaki tarihlerin hicri karşılıkları gündüz doğanlara göredir; akşam gün batımından sonra doğanlar için bir gün eklenir:"
+  },
+  {
+   "id": 66,
+   "tur": "html",
+   "tr": "Miladi tarih"
+  },
+  {
+   "id": 67,
+   "tur": "html",
+   "tr": "Hicri karşılığı (gündüz)"
+  },
+  {
+   "id": 68,
+   "tur": "html",
+   "tr": "Ay'ın kaçıncı günü?"
+  },
+  {
+   "id": 69,
+   "tur": "html",
+   "tr": "21 Mart 1975"
+  },
+  {
+   "id": 70,
+   "tur": "html",
+   "tr": "8 Rebîülevvel 1395"
+  },
+  {
+   "id": 71,
+   "tur": "html",
+   "tr": "<a href=\"#gun-8\">8. gün</a>"
+  },
+  {
+   "id": 72,
+   "tur": "html",
+   "tr": "10 Kasım 1983"
+  },
+  {
+   "id": 73,
+   "tur": "html",
+   "tr": "5 Safer 1404"
+  },
+  {
+   "id": 74,
+   "tur": "html",
+   "tr": "<a href=\"#gun-5\">5. gün</a>"
+  },
+  {
+   "id": 75,
+   "tur": "html",
+   "tr": "23 Nisan 1990"
+  },
+  {
+   "id": 76,
+   "tur": "html",
+   "tr": "27 Ramazan 1410"
+  },
+  {
+   "id": 77,
+   "tur": "html",
+   "tr": "<a href=\"#gun-27\">27. gün</a>"
+  },
+  {
+   "id": 78,
+   "tur": "html",
+   "tr": "30 Ağustos 1994"
+  },
+  {
+   "id": 79,
+   "tur": "html",
+   "tr": "22 Rebîülevvel 1415"
+  },
+  {
+   "id": 80,
+   "tur": "html",
+   "tr": "<a href=\"#gun-22\">22. gün</a>"
+  },
+  {
+   "id": 81,
+   "tur": "html",
+   "tr": "31 Aralık 1999"
+  },
+  {
+   "id": 82,
+   "tur": "html",
+   "tr": "23 Ramazan 1420"
+  },
+  {
+   "id": 83,
+   "tur": "html",
+   "tr": "<a href=\"#gun-23\">23. gün</a>"
+  },
+  {
+   "id": 84,
+   "tur": "html",
+   "tr": "19 Mayıs 2003"
+  },
+  {
+   "id": 85,
+   "tur": "html",
+   "tr": "18 Rebîülevvel 1424"
+  },
+  {
+   "id": 86,
+   "tur": "html",
+   "tr": "<a href=\"#gun-18\">18. gün</a>"
+  },
+  {
+   "id": 87,
+   "tur": "html",
+   "tr": "1 Eylül 2008"
+  },
+  {
+   "id": 88,
+   "tur": "html",
+   "tr": "1 Ramazan 1429"
+  },
+  {
+   "id": 89,
+   "tur": "html",
+   "tr": "<a href=\"#gun-1\">1. gün</a>"
+  },
+  {
+   "id": 90,
+   "tur": "html",
+   "tr": "1 Ocak 2015"
+  },
+  {
+   "id": 91,
+   "tur": "html",
+   "tr": "10 Rebîülevvel 1436"
+  },
+  {
+   "id": 92,
+   "tur": "html",
+   "tr": "<a href=\"#gun-10\">10. gün</a>"
+  },
+  {
+   "id": 93,
+   "tur": "html",
+   "tr": "Hicri Takvim Nasıl İşler?"
+  },
+  {
+   "id": 94,
+   "tur": "html",
+   "tr": "Hicri takvim, adını Hz. Muhammed'in Mekke'den Medine'ye hicretinden alır. Takvimin başlangıcı, hicretin gerçekleştiği yılın ilk ayı olan Muharrem'in birinci günüdür; bu gün Jülyen takvimiyle 16 Temmuz 622'ye denk gelir. Takvimin bu başlangıçla kullanılmaya başlanması Hz. Ömer'in halifeliği dönemindedir."
+  },
+  {
+   "id": 95,
+   "tur": "html",
+   "tr": "Bu takvimin temel birimi Ay'ın evreleridir. Ay bir yeni Ay'dan ötekine ortalama 29 gün 12 saat 44 dakikada döner. Bu yüzden hicri aylar ya 29 ya da 30 gün çeker ve hiçbir ay sabit uzunlukta değildir. On iki ay bir araya geldiğinde hicri yıl 354 ya da 355 gün sürer. Güneş yılı ise yaklaşık 365,24 gündür; aradaki yaklaşık 11 günlük fark, hicri takvimi Güneş takviminin içinde sürekli geriye kaydırır."
+  },
+  {
+   "id": 96,
+   "tur": "html",
+   "tr": "Bu kaymanın sonucunu hepimiz biliriz: Ramazan her yıl bir önceki yıldan yaklaşık 11 gün erken başlar. Kimi yıllar kış günlerine, kimi yıllar uzun yaz günlerine denk gelir. Yaklaşık 33 yılda bir Ramazan yılın bütün mevsimlerini dolaşıp yeniden aynı döneme döner. Aynı kural senin hicri doğum günün için de geçerlidir: hicri doğum günün her yıl miladi takvimde yaklaşık 11 gün erken gelir."
+  },
+  {
+   "id": 97,
+   "tur": "html",
+   "tr": "Hicri takvimde ayın başlangıcı iki yolla belirlenir. Geleneksel yol, yeni hilalin akşam gözle görülmesidir: hilal görülürse ertesi gün yeni ayın birinci günüdür; görülmezse içinde bulunulan ay 30 güne tamamlanır. Diğer yol hesaptır: Ay'ın Güneş'le kavuşumu, gün batımında Ay'ın ufuktan yüksekliği ve Güneş'ten açısal uzaklığı gibi ölçütlerle ayın başı önceden hesaplanır. Bugün pek çok ülkenin resmî takvimi bu tür hesaplara dayanır."
+  },
+  {
+   "id": 98,
+   "tur": "html",
+   "tr": "Osmanlı Devleti'nde hicri takvim uzun yüzyıllar boyunca resmî ve dinî hayatın takvimiydi. 1840'tan itibaren mali işler için Güneş yılına dayanan Rumi takvim de kullanılmaya başlandı; resmî belgelerde çoğu zaman iki tarih birlikte yazıldı. 1 Ocak 1926'dan itibaren ise Türkiye'de resmî takvim olarak miladi takvim kabul edildi. Hicri takvim bugün Türkiye'de dinî günlerin, kandillerin ve bayramların belirlenmesinde kullanılmaya devam ediyor."
+  },
+  {
+   "id": 99,
+   "tur": "html",
+   "tr": "Gün Akşam Başlar: Gün Batımı Kuralı"
+  },
+  {
+   "id": 100,
+   "tur": "html",
+   "tr": "Kısa cevap"
+  },
+  {
+   "id": 101,
+   "tur": "html",
+   "tr": "Hicri takvimde yeni gün gece yarısında değil, akşam güneş battığında başlar. Akşam güneş battıktan sonra doğan biri, miladi takvimde hâlâ aynı gündeyken hicri takvimde bir sonraki gündedir."
+  },
+  {
+   "id": 102,
+   "tur": "html",
+   "tr": "Ay takvimine dayanan takvimlerde günün akşam başlaması çok doğaldır: yeni ay, akşam batı ufkunda görülen ilk hilalle başlar; dolayısıyla ayın her günü de akşamla açılır. Kandil gecelerinin bir akşam önce kutlanması da bundandır: Kadir Gecesi ya da Mevlid Kandili, ertesi günün gecesi olarak bir önceki akşam başlar."
+  },
+  {
+   "id": 103,
+   "tur": "attr",
+   "tr": "Miladi takvimde gün gece yarısı değişir; hicri takvimde gün akşam gün batımında değişir.",
+   "ad": "aria-label"
+  },
+  {
+   "id": 104,
+   "tur": "html",
+   "tr": "MİLADİ TAKVİM"
+  },
+  {
+   "id": 105,
+   "tur": "html",
+   "tr": "14 Mart"
+  },
+  {
+   "id": 106,
+   "tur": "html",
+   "tr": "15 Mart"
+  },
+  {
+   "id": 107,
+   "tur": "html",
+   "tr": "gece yarısı 00:00"
+  },
+  {
+   "id": 108,
+   "tur": "html",
+   "tr": "HİCRİ TAKVİM"
+  },
+  {
+   "id": 109,
+   "tur": "html",
+   "tr": "Ay'ın 14. günü"
+  },
+  {
+   "id": 110,
+   "tur": "html",
+   "tr": "Ay'ın 15. günü"
+  },
+  {
+   "id": 111,
+   "tur": "html",
+   "tr": "gün batımı (örneğin 18:20)"
+  },
+  {
+   "id": 112,
+   "tur": "html",
+   "tr": "Aynı akşam saat 19:00'da doğan biri miladi takvimde hâlâ 14 Mart'tadır; hicri takvimde ise Ay'ın bir sonraki gününe geçmiştir."
+  },
+  {
+   "id": 113,
+   "tur": "html",
+   "tr": "Bu yüzden doğum saatin ve doğduğun yer, Ay takvimindeki doğum gününü değiştirebilir. Örneğin Ankara'da kışın güneş 17:00 civarında, yazın ise 20:00'den sonra batar. Aynı saat 19:00'da doğan iki kişiden biri kışın doğduysa hicri takvimde ertesi güne, yazın doğduysa aynı güne düşebilir. Araç bu yüzden doğum yerinin koordinatlarını bulur ve doğduğun günün gün batımı saatini astronomik olarak hesaplar."
+  },
+  {
+   "id": 114,
+   "tur": "html",
+   "tr": "Osmanlı'nın akşamla başlayan saati: ezânî saat"
+  },
+  {
+   "id": 115,
+   "tur": "html",
+   "tr": "Günü akşamla başlatan anlayış Osmanlı'da saatlere de yansımıştı. Halk arasında “alaturka” ya da “ezânî” saat denilen sistemde, güneşin battığı an saat 12 kabul edilirdi. Saatler her akşam gün batımında yeniden 12'ye ayarlanır, gece ve gündüz saatleri bu andan itibaren sayılırdı. Camilerin yanında kurulan muvakkithanelerde görevli muvakkitler, güneşin hareketini izleyerek vakitleri ve saat ayarını belirlerdi."
+  },
+  {
+   "id": 116,
+   "tur": "html",
+   "tr": "Bu yüzden eski bir belgede “gecenin saat ikisinde doğdu” yazıyorsa bu, gün batımından iki saat sonra demektir. Doğum saatini girersen, araç doğum saatini bu ezânî saate de çevirir; büyükannenin büyükannesi seni hangi saatte doğmuş diye anardı, onu da görürsün. Türkiye'de ezânî saatten bugünkü saate geçiş de 1 Ocak 1926'da miladi takvimle birlikte gerçekleşti."
+  },
+  {
+   "id": 117,
+   "tur": "html",
+   "tr": "Neden Bazen Bir Gün Fark Çıkar?"
+  },
+  {
+   "id": 118,
+   "tur": "html",
+   "tr": "Hicri bir tarihin miladi karşılığı her zaman herkes için aynı değildir. Bunun nedeni, ayın başının hilalin görülmesine ya da farklı hesap ölçütlerine bağlı olmasıdır. Aynı akşam hilal bir ülkede görülür, başka bir ülkede görülmez; bir takvim hesap ölçütünü biraz daha sıkı, öteki biraz daha gevşek tutar. Sonuçta aynı hicri ay bir yerde bir gün önce başlar."
+  },
+  {
+   "id": 119,
+   "tur": "html",
+   "tr": "Bu araç, tarayıcıların içinde hazır bulunan Ümmü'l-Kurâ takvimini kullanır. Ümmü'l-Kurâ, Suudi Arabistan'ın resmî takvimidir ve ay başlarını Mekke için yapılan astronomik hesaplara göre belirler. Türkiye'de kullanılan takvimler ise 1978'de İstanbul'da düzenlenen uluslararası hilal konferansında benimsenen ölçütlere dayanır: gün batımında Ay'ın ufuktan belirli bir yükseklikte ve Güneş'ten belirli bir açıyla uzakta bulunması gerekir. Bu iki yaklaşım çoğu ay aynı sonucu verir; bazı aylarda ise bir gün fark oluşur."
+  },
+  {
+   "id": 120,
+   "tur": "html",
+   "tr": "Geçmişe gidildikçe bu fark biraz daha belirginleşebilir. 1900'lerin başındaki bir doğum tarihi için, o dönemde hilalin nerede ve ne zaman görüldüğü bugün kesin olarak bilinemez. Bu yüzden araç her sonucun yanında bir önceki ve bir sonraki günü de gösterir. Ailende eski bir hicri kayıt varsa, örneğin bir dedenin “Receb'in on yedisinde doğdu” notu, o kaydı esas almak en doğrusudur."
+  },
+  {
+   "id": 121,
+   "tur": "html",
+   "tr": "<b>Ümmü'l-Kurâ takvimi:</b> Mekke için astronomik hesap; bu aracın varsayılan takvimi."
+  },
+  {
+   "id": 122,
+   "tur": "html",
+   "tr": "<b>Türkiye takvimi:</b> hilalin görülebilirliğine dair hesap ölçütleri; bazı aylarda bir gün önce ya da sonra başlar."
+  },
+  {
+   "id": 123,
+   "tur": "html",
+   "tr": "<b>Aritmetik (tablolu) hicri takvim:</b> 30 yıllık sabit bir döngüye göre hesaplanır; tarayıcı Ümmü'l-Kurâ takvimini desteklemezse araç bunu kullanır."
+  },
+  {
+   "id": 124,
+   "tur": "html",
+   "tr": "<b>Hilalin gözle görülmesi:</b> geleneksel yöntem; ayın başı hava koşullarına ve gözlem yerine göre değişebilir."
+  },
+  {
+   "id": 125,
+   "tur": "html",
+   "tr": "Bu Sözler Nereden Geliyor? Rûznâme"
+  },
+  {
+   "id": 126,
+   "tur": "html",
+   "tr": "Kısa cevap"
+  },
+  {
+   "id": 127,
+   "tur": "html",
+   "tr": "Bu sayfadaki sözler, “Hazâ Kitâb-ı Sultân Mahmûd” başlığını taşıyan, düzyazıyla yazılmış yedi varaklık eski bir Türkçe rûznâme nüshasından alınmıştır. Metin, hicri ayın 1. gününden 29. gününe kadar her günün uğurlu ya da uğursuz olduğunu, o gün hangi işlerin yapılacağını ve o gün doğan çocuğun nasıl biri olacağını anlatır."
+  },
+  {
+   "id": 128,
+   "tur": "html",
+   "tr": "Rûznâme kelimesi Farsça <i>rûz</i> (gün) ve <i>nâme</i> (yazı, mektup, kitap) kelimelerinden oluşur ve kelime anlamıyla “günlerin kitabı” demektir. Osmanlı'da bu kelime hem yıllık takvimler için hem de ayın, haftanın ya da yılın günlerine uğur ve uğursuzluk yükleyen metinler için kullanılmıştır. Bu ikinci türdeki metinler halk arasında çok sevilmiş, defalarca kopyalanmış, mecmualara ve cönklere yazılmıştır."
+  },
+  {
+   "id": 129,
+   "tur": "html",
+   "tr": "Kaynağımız olan nüsha, başlığındaki ifadeyle bir Sultan Mahmud'a ithaf edilmiş ya da nispet edilmiştir. Bu Sultan Mahmud'un, Osmanlı padişahlarından biri değil, 11. yüzyılda yaşamış Gazneli Mahmud olduğu düşünülür; rûznâmelerin bu tür ünlü hükümdarlara bağlanması, metne itibar kazandırmak için sık başvurulan bir yoldu. Metnin dili sade bir Osmanlı Türkçesidir ve her gün aynı düzenle anlatılır: önce o güne bağlanan bir olay, sonra yapılacak ve kaçınılacak işler, sonra hastalık ve rüya hükümleri ve çoğu zaman o gün doğan çocuk için bir söz."
+  },
+  {
+   "id": 130,
+   "tur": "html",
+   "tr": "Metin, ayın yedi gününü açıkça <i>nahs</i>, yani uğursuz sayar: 3, 5, 13, 16, 21, 24 ve 25. günler. Bu günlerin adlandırılmasında Kur'an'daki “eyyâm-ı nahisât” (uğursuz günler) ifadesinin izi vardır; Fussilet sûresinin 16. âyetinde Âd kavmine gönderilen fırtınanın “uğursuz günlerde” estiği anlatılır. Rûznâmeler bu kavramı alıp ayın belirli günlerine yerleştirmiştir. Metnin geri kalan günleri ise <i>sa'd</i>, yani uğurlu günlerdir; 23. gün ise hem uğurlu hem uyarılı bir gün olarak anlatılır."
+  },
+  {
+   "id": 131,
+   "tur": "html",
+   "tr": "Rûznâmenin ayrıntılı tarihini, Babil'den Osmanlı sarayına uzanan uğurlu gün geleneğini, müneccimbaşının eşref saat hesaplarını ve Ay'ın 28 konağını <a href=\"/ruzname-nedir.html\">Rûznâme nedir?</a> yazımızda anlattık."
+  },
+  {
+   "id": 132,
+   "tur": "html",
+   "tr": "“Ola”, “Oğlan Doğsa” ve Eski Kelimeler"
+  },
+  {
+   "id": 133,
+   "tur": "html",
+   "tr": "Rûznâmenin sözlerini ilk okuyuşta en çok dikkat çeken şey, cümlelerin hemen hepsinin “ola” diye bitmesidir. <i>Ola</i>, eski Türkçede “olsun, olur” anlamına gelen istek kipidir. Bugün “hayırlı ola”, “geçmiş ola”, “kolay gele” gibi kalıplarda hâlâ yaşar. Yani “bahtlu ola” sözü bir emir ya da beddua değil, bir dilektir: “bahtlı olsun, talihli olur.” Aynı kip olumsuz biçimde de kullanılır: “yaşamaya” “yaşamasın, yaşamaz” demektir."
+  },
+  {
+   "id": 134,
+   "tur": "html",
+   "tr": "İkinci dikkat çeken şey, sözlerin çoğunun “oğlan doğsa” diye başlamasıdır. Bu, metnin yazıldığı dönemin dil alışkanlığıdır; doğan çocuktan söz ederken genel olarak “oğlan” denmesi yaygındı. Metin 2. günde “oğlan ve kız doğsa”, 15. günde de “oğul, kız doğsa” diyerek kız çocuklarını açıkça anar. Bugün bu sözleri okurken onları o gün doğan herkes için okumak, metnin ruhuna uygundur."
+  },
+  {
+   "id": 135,
+   "tur": "html",
+   "tr": "Sözlerde bugün az kullandığımız ya da anlamı değişmiş pek çok kelime geçer. Her günün bölümünde bu kelimelerin anlamlarını tek tek verdik. En sık tekrar edenler şunlardır:"
+  },
+  {
+   "id": 136,
+   "tur": "html",
+   "tr": "<b>Kademi mübârek:</b> “ayağı mübarek”, yani uğurlu ayaklı; geldiği yere bereket getiren. Rûznâmede altı ayrı günde geçer."
+  },
+  {
+   "id": 137,
+   "tur": "html",
+   "tr": "<b>Devletlü:</b> eski dilde devlet aynı zamanda baht ve saadet demektir; talihli, saygın, sözü geçen."
+  },
+  {
+   "id": 138,
+   "tur": "html",
+   "tr": "<b>Bahtlu:</b> bahtlı, talihli."
+  },
+  {
+   "id": 139,
+   "tur": "html",
+   "tr": "<b>Âlim, âkıl, kâmil:</b> bilgili, akıllı, olgun."
+  },
+  {
+   "id": 140,
+   "tur": "html",
+   "tr": "<b>Zâhid:</b> dünya hırsından uzak, sade yaşayan."
+  },
+  {
+   "id": 141,
+   "tur": "html",
+   "tr": "<b>Fâsık:</b> doğru yoldan çıkmış; rûznâmenin nahs günlerinde sık kullandığı sert bir kelime."
+  },
+  {
+   "id": 142,
+   "tur": "html",
+   "tr": "29 Günün Haritası"
+  },
+  {
+   "id": 143,
+   "tur": "html",
+   "tr": "Aşağıdaki her kutu hicri ayın bir gününü ve o gün Ay'ın tipik görünüşünü gösterir. Bir güne dokun ya da kaydırıcıyı sürükle; o günün rûznâmedeki sözünü ve Türkçesini gör. Altın çerçeveli günler uğurlu, kırmızımsı çerçeveli günler rûznâmenin nahs saydığı günlerdir."
+  },
+  {
+   "id": 144,
+   "tur": "html",
+   "tr": "Ay'ın 29 günü"
+  },
+  {
+   "id": 145,
+   "tur": "html",
+   "tr": "<span class=\"at-rz sad\">Sa'd · uğurlu gün</span><span class=\"at-rz nahs\">Nahs · dikkat günü</span><span class=\"at-rz karma\">Uğurlu ama uyarılı</span><span class=\"at-rz yok\">Hüküm yazılmamış</span>"
+  },
+  {
+   "id": 146,
+   "tur": "html",
+   "tr": "Günleri kaydırarak gez"
+  },
+  {
+   "id": 147,
+   "tur": "html",
+   "tr": "Uğurlu ve Uğursuz Günler Tablosu"
+  },
+  {
+   "id": 148,
+   "tur": "html",
+   "tr": "Rûznâmenin 29 günü için yazdığı doğum sözleri tek tabloda. Günün numarasına dokunarak o günün ayrıntılı bölümüne geçebilirsin. Sözler kaynaktaki yazılışıyla, Latin harflerine aktarılmış biçimiyle verilmiştir."
+  },
+  {
+   "id": 149,
+   "tur": "html",
+   "tr": "Gün"
+  },
+  {
+   "id": 150,
+   "tur": "html",
+   "tr": "Hâli"
+  },
+  {
+   "id": 151,
+   "tur": "html",
+   "tr": "Bu günde doğan için yazılan söz"
+  },
+  {
+   "id": 152,
+   "tur": "html",
+   "tr": "<span class=\"at-rz sad\">Sa'd · uğurlu gün</span>"
+  },
+  {
+   "id": 153,
+   "tur": "html",
+   "tr": "Oğlan doğsa zeyrek ve bahtlu ola."
+  },
+  {
+   "id": 154,
+   "tur": "html",
+   "tr": "<span class=\"at-rz sad\">Sa'd · uğurlu gün</span>"
+  },
+  {
+   "id": 155,
+   "tur": "html",
+   "tr": "Ammâ oğlan ve kız doğsa yaşı uzun ola."
+  },
+  {
+   "id": 156,
+   "tur": "html",
+   "tr": "<span class=\"at-rz nahs\">Nahs · dikkat günü</span>"
+  },
+  {
+   "id": 157,
+   "tur": "html",
+   "tr": "Oğlan doğsa fâsık, yalancı ve kezzâb ola."
+  },
+  {
+   "id": 158,
+   "tur": "html",
+   "tr": "<span class=\"at-rz sad\">Sa'd · uğurlu gün</span>"
+  },
+  {
+   "id": 159,
+   "tur": "html",
+   "tr": "Oğlan doğsa kademi mübârek ola ve sâhib-i hüner ola."
+  },
+  {
+   "id": 160,
+   "tur": "html",
+   "tr": "<span class=\"at-rz nahs\">Nahs · dikkat günü</span>"
+  },
+  {
+   "id": 161,
+   "tur": "html",
+   "tr": "Oğlan doğsa Kâbil&#x27;iñ ve Fir&#x27;avn&#x27;uñ huyun tuta ve ömri kısa ola."
+  },
+  {
+   "id": 162,
+   "tur": "html",
+   "tr": "<span class=\"at-rz sad\">Sa'd · uğurlu gün</span>"
+  },
+  {
+   "id": 163,
+   "tur": "html",
+   "tr": "Oğlan doğsa mün&#x27;im ve şâd-mân ola."
+  },
+  {
+   "id": 164,
+   "tur": "html",
+   "tr": "<span class=\"at-rz sad\">Sa'd · uğurlu gün</span>"
+  },
+  {
+   "id": 165,
+   "tur": "html",
+   "tr": "Oğlan doğsa âbid ve zâhid ola ve du&#x27;âsı kabul ola."
+  },
+  {
+   "id": 166,
+   "tur": "html",
+   "tr": "<span class=\"at-rz sad\">Sa'd · uğurlu gün</span>"
+  },
+  {
+   "id": 167,
+   "tur": "html",
+   "tr": "Oğlan doğsa devletlü ola. Anaya, ataya müşfik ola ve yaraşık ola."
+  },
+  {
+   "id": 168,
+   "tur": "html",
+   "tr": "<span class=\"at-rz yok\">Hüküm yazılmamış</span>"
+  },
+  {
+   "id": 169,
+   "tur": "html",
+   "tr": "<i>Hüküm yazılmamış</i>"
+  },
+  {
+   "id": 170,
+   "tur": "html",
+   "tr": "<span class=\"at-rz sad\">Sa'd · uğurlu gün</span>"
+  },
+  {
+   "id": 171,
+   "tur": "html",
+   "tr": "Oğlan doğsa âkıl ola, sayru olsa tiz şifâ bula."
+  },
+  {
+   "id": 172,
+   "tur": "html",
+   "tr": "<span class=\"at-rz sad\">Sa'd · uğurlu gün</span>"
+  },
+  {
+   "id": 173,
+   "tur": "html",
+   "tr": "Eger oğlan doğsa âlim ve âkıl ola ve kâmil ola ve sözi mevzûn ve kutlu ola."
+  },
+  {
+   "id": 174,
+   "tur": "html",
+   "tr": "<span class=\"at-rz sad\">Sa'd · uğurlu gün</span>"
+  },
+  {
+   "id": 175,
+   "tur": "html",
+   "tr": "Oğlan doğsa kademi mübârek ola."
+  },
+  {
+   "id": 176,
+   "tur": "html",
+   "tr": "<span class=\"at-rz nahs\">Nahs · dikkat günü</span>"
+  },
+  {
+   "id": 177,
+   "tur": "html",
+   "tr": "Oğlan doğsa münâfık ola."
+  },
+  {
+   "id": 178,
+   "tur": "html",
+   "tr": "<span class=\"at-rz sad\">Sa'd · uğurlu gün</span>"
+  },
+  {
+   "id": 179,
+   "tur": "html",
+   "tr": "Oğlan doğsa &#x27;âlim ve müneccim ve zâhid ola."
+  },
+  {
+   "id": 180,
+   "tur": "html",
+   "tr": "<span class=\"at-rz sad\">Sa'd · uğurlu gün</span>"
+  },
+  {
+   "id": 181,
+   "tur": "html",
+   "tr": "Oğul, kız doğsa devletlü ola."
+  },
+  {
+   "id": 182,
+   "tur": "html",
+   "tr": "<span class=\"at-rz nahs\">Nahs · dikkat günü</span>"
+  },
+  {
+   "id": 183,
+   "tur": "html",
+   "tr": "Oğlan doğsa yalancı ola ve fâsık ola ve hâ&#x27;in ola."
+  },
+  {
+   "id": 184,
+   "tur": "html",
+   "tr": "<span class=\"at-rz sad\">Sa'd · uğurlu gün</span>"
+  },
+  {
+   "id": 185,
+   "tur": "html",
+   "tr": "Oğlan doğsa râst ola ve ercümend ola."
+  },
+  {
+   "id": 186,
+   "tur": "html",
+   "tr": "<span class=\"at-rz sad\">Sa'd · uğurlu gün</span>"
+  },
+  {
+   "id": 187,
+   "tur": "html",
+   "tr": "Oğlan doğsa &#x27;âlim ve zâhid ola, hıredmend ola, şerri az ola, düşmeni dost ola."
+  },
+  {
+   "id": 188,
+   "tur": "html",
+   "tr": "<span class=\"at-rz sad\">Sa'd · uğurlu gün</span>"
+  },
+  {
+   "id": 189,
+   "tur": "html",
+   "tr": "Oğlan doğsa kademi mübârek ola, &#x27;ömri uzun ola."
+  },
+  {
+   "id": 190,
+   "tur": "html",
+   "tr": "<span class=\"at-rz sad\">Sa'd · uğurlu gün</span>"
+  },
+  {
+   "id": 191,
+   "tur": "html",
+   "tr": "Oğlan doğsa şâ&#x27;ir ola."
+  },
+  {
+   "id": 192,
+   "tur": "html",
+   "tr": "<span class=\"at-rz nahs\">Nahs · dikkat günü</span>"
+  },
+  {
+   "id": 193,
+   "tur": "html",
+   "tr": "Oğlan doğsa yaşamaya."
+  },
+  {
+   "id": 194,
+   "tur": "html",
+   "tr": "<span class=\"at-rz sad\">Sa'd · uğurlu gün</span>"
+  },
+  {
+   "id": 195,
+   "tur": "html",
+   "tr": "Oğlan doğsa bahtlu ola ve esbab çok olup kendü kavmine hâkim ola, hükmi yürüye."
+  },
+  {
+   "id": 196,
+   "tur": "html",
+   "tr": "<span class=\"at-rz karma\">Uğurlu ama uyarılı</span>"
+  },
+  {
+   "id": 197,
+   "tur": "html",
+   "tr": "Oğlan doğsa kademi mübârek ola."
+  },
+  {
+   "id": 198,
+   "tur": "html",
+   "tr": "<span class=\"at-rz nahs\">Nahs · dikkat günü</span>"
+  },
+  {
+   "id": 199,
+   "tur": "html",
+   "tr": "Oğlan doğsa dili uzun ola, gâyetle yavuz ola."
+  },
+  {
+   "id": 200,
+   "tur": "html",
+   "tr": "<span class=\"at-rz nahs\">Nahs · dikkat günü</span>"
+  },
+  {
+   "id": 201,
+   "tur": "html",
+   "tr": "Oğlan doğsa yaşamaya."
+  },
+  {
+   "id": 202,
+   "tur": "html",
+   "tr": "<span class=\"at-rz sad\">Sa'd · uğurlu gün</span>"
+  },
+  {
+   "id": 203,
+   "tur": "html",
+   "tr": "Oğlan doğsa kademi mübârek ola, &#x27;ömri uzun ola, sözi geçer ola."
+  },
+  {
+   "id": 204,
+   "tur": "html",
+   "tr": "<span class=\"at-rz sad\">Sa'd · uğurlu gün</span>"
+  },
+  {
+   "id": 205,
+   "tur": "html",
+   "tr": "Oğlan doğsa devletlüdür."
+  },
+  {
+   "id": 206,
+   "tur": "html",
+   "tr": "<span class=\"at-rz sad\">Sa'd · uğurlu gün</span>"
+  },
+  {
+   "id": 207,
+   "tur": "html",
+   "tr": "Bu günde oğlan doğsa hayırludur."
+  },
+  {
+   "id": 208,
+   "tur": "html",
+   "tr": "<span class=\"at-rz sad\">Sa'd · uğurlu gün</span>"
+  },
+  {
+   "id": 209,
+   "tur": "html",
+   "tr": "Oğlan doğsa kademi mübârek ola."
+  },
+  {
+   "id": 210,
+   "tur": "html",
+   "tr": "Tabloda dikkat çeken bir düzen vardır: uğurlu günlerin sözleri çoğunlukla “kademi mübârek”, “devletlü”, “âlim” ve “uzun ömür” temaları etrafında döner; nahs günlerin sözleri ise “fâsık”, “yalancı” ve “yaşamaya” gibi ağır kelimelerde toplanır. Bu, rûznâmelerin bir kalıp dağarcığıyla çalıştığını gösterir: metin her güne sıfırdan bir söz yazmaz, ortak bir kelime hazinesinden günün hâline uygun olanı seçer."
+  },
+  {
+   "id": 211,
+   "tur": "html",
+   "tr": "Ay'ın 29 Günü: Rûznâmede Her Gün"
+  },
+  {
+   "id": 212,
+   "tur": "html",
+   "tr": "Bu bölümde rûznâmenin 29 gününü sırayla okuyabilirsin. Her günün başında, o gün doğan için yazılan söz kaynaktaki biçimiyle ve Türkçesiyle yer alır. Ardından sözdeki eski kelimelerin anlamları, metnin o güne bağladığı anlatı, o gün için verilen öğütler ve o gün gökyüzünde Ay'ın nasıl göründüğü gelir."
+  },
+  {
+   "id": 213,
+   "tur": "attr",
+   "tr": "Ayın 1. gününde Ay: Hilal (yeni Ay&#x27;ın ilk günleri)",
+   "ad": "aria-label"
+  },
+  {
+   "id": 214,
+   "tur": "html",
+   "tr": "Ay'ın 1. Günü"
+  },
+  {
+   "id": 215,
+   "tur": "html",
+   "tr": "Sa'd · uğurlu gün"
+  },
+  {
+   "id": 216,
+   "tur": "html",
+   "tr": "“Oğlan doğsa zeyrek ve bahtlu ola.”"
+  },
+  {
+   "id": 217,
+   "tur": "html",
+   "tr": "Türkçesi: Bu günde doğan çocuk zeki, uyanık ve talihli olur."
+  },
+  {
+   "id": 218,
+   "tur": "html",
+   "tr": "zeyrek"
+  },
+  {
+   "id": 219,
+   "tur": "html",
+   "tr": "zeki, uyanık, çabuk kavrayan"
+  },
+  {
+   "id": 220,
+   "tur": "html",
+   "tr": "bahtlu"
+  },
+  {
+   "id": 221,
+   "tur": "html",
+   "tr": "bahtlı, talihli"
+  },
+  {
+   "id": 222,
+   "tur": "html",
+   "tr": "ola"
+  },
+  {
+   "id": 223,
+   "tur": "html",
+   "tr": "olsun, olur (eski dilde istek kipi)"
+  },
+  {
+   "id": 224,
+   "tur": "html",
+   "tr": "Rûznâmenin ilk cümlesi bir başlangıç cümlesidir. Ayın birinci günü, gökte hilalin ilk kez göründüğü akşamla açılır; metin de bu günü yaratılışla, yani her şeyin başıyla ilişkilendirir. Bu günde doğana yazılan iki kelime de bu başlangıç duygusunu taşır: <i>zeyrek</i> ve <i>bahtlu</i>."
+  },
+  {
+   "id": 225,
+   "tur": "html",
+   "tr": "<i>Zeyrek</i>, eski Türkçede zekâsı çabuk işleyen, gözü açık, uyanık insan için kullanılır. Bugün de Anadolu'nun bazı yerlerinde “zeyrek çocuk” denildiğinde akıllı ve hazırcevap bir çocuk kastedilir. <i>Bahtlu</i> ise bahtı açık, talihli demektir. Rûznâme bu iki niteliği yan yana koyar: Ay'ın ilk gününde doğan, hem kavrayışı hem de şansı açık biridir."
+  },
+  {
+   "id": 226,
+   "tur": "html",
+   "tr": "Gökyüzü açısından bu günün en dikkat çekici yanı Ay'ın neredeyse hiç görünmemesidir. Hicri ayın birinci akşamında Ay, güneş battıktan kısa bir süre sonra batı ufkunda ince bir yay gibi belirir ve çok geçmeden o da batar. Eski takvimlerde ayı başlatan da bu ince hilalin görülmesiydi. Ayın birinci gününde doğanlar, Ay'ın yeni bir döngüye girdiği, ışığının en az olduğu bir gecenin çocuklarıdır."
+  },
+  {
+   "id": 227,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin, ayın ilk gününü Hz. Âdem&#x27;in yaratıldığı gün olarak anar."
+  },
+  {
+   "id": 228,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 229,
+   "tur": "html",
+   "tr": "Bir dilekte bulunmak ve nikâh kıymak hayırlı sayılır."
+  },
+  {
+   "id": 230,
+   "tur": "html",
+   "tr": "Çalınan bir şeyin sahibi ortaya çıkar, kayıp bulunur."
+  },
+  {
+   "id": 231,
+   "tur": "html",
+   "tr": "Hasta çabuk iyileşir."
+  },
+  {
+   "id": 232,
+   "tur": "html",
+   "tr": "Kan aldırmaktan (hacamat) sakınılması, baş tıraşı olunmaması öğütlenir."
+  },
+  {
+   "id": 233,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Hilal (yeni Ay&#x27;ın ilk günleri)</b>. Akşam batı göğünde ince bir yay. Güneş battıktan kısa süre sonra batar."
+  },
+  {
+   "id": 234,
+   "tur": "attr",
+   "tr": "Ayın 2. gününde Ay: Hilal (yeni Ay&#x27;ın ilk günleri)",
+   "ad": "aria-label"
+  },
+  {
+   "id": 235,
+   "tur": "html",
+   "tr": "Ay'ın 2. Günü"
+  },
+  {
+   "id": 236,
+   "tur": "html",
+   "tr": "Sa'd · uğurlu gün"
+  },
+  {
+   "id": 237,
+   "tur": "html",
+   "tr": "“Ammâ oğlan ve kız doğsa yaşı uzun ola.”"
+  },
+  {
+   "id": 238,
+   "tur": "html",
+   "tr": "Türkçesi: Bu günde doğan oğlan da kız da uzun ömürlü olur."
+  },
+  {
+   "id": 239,
+   "tur": "html",
+   "tr": "ammâ"
+  },
+  {
+   "id": 240,
+   "tur": "html",
+   "tr": "ama, şimdi (söze geçiş)"
+  },
+  {
+   "id": 241,
+   "tur": "html",
+   "tr": "yaşı uzun ola"
+  },
+  {
+   "id": 242,
+   "tur": "html",
+   "tr": "ömrü uzun olsun, uzun yaşasın"
+  },
+  {
+   "id": 243,
+   "tur": "html",
+   "tr": "İkinci gün, rûznâmede kız çocuklarının da açıkça anıldığı az sayıdaki günden biridir. Metnin büyük kısmı “oğlan doğsa” diye başlar; ikinci günde ise “oğlan ve kız doğsa” denir ve ikisine aynı dilek yazılır: uzun bir ömür."
+  },
+  {
+   "id": 244,
+   "tur": "html",
+   "tr": "Eski Türkçede “yaşı uzun ola” kalıbı bugünkü “ömrün uzun olsun” dileğinin karşılığıdır. Rûznâmede bu söz bir kehanet gibi değil, bir hayır duası gibi durur. Bu gün aynı zamanda metnin en çok işe izin verdiği günlerden biridir: yolculuk, ticaret, yeni elbise, hamam, nikâh ve dostlarla bir araya gelmek bu gün için uygun sayılır."
+  },
+  {
+   "id": 245,
+   "tur": "html",
+   "tr": "Gökte Ay ikinci akşamda biraz daha kalınlaşmış bir hilaldir ve güneş battıktan sonra ufukta biraz daha uzun kalır. Ay'ın ışığı her akşam artmaya başlar; rûznâmenin bu güne yüklediği bereket ve süreklilik dileği, büyümeye başlayan bu ışıkla da uyumludur."
+  },
+  {
+   "id": 246,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin, ikinci günü Hz. Havva&#x27;nın yaratıldığı gün olarak anar."
+  },
+  {
+   "id": 247,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 248,
+   "tur": "html",
+   "tr": "Yolculuğa çıkmak, alışveriş ve ticaret, yeni elbise giymek hayırlı sayılır."
+  },
+  {
+   "id": 249,
+   "tur": "html",
+   "tr": "Büyüklerin huzuruna çıkmak, hamama gitmek, nikâh ve meclis kurmak uygun görülür."
+  },
+  {
+   "id": 250,
+   "tur": "html",
+   "tr": "Hastalık dört günde geçer; uzarsa kaygı verir."
+  },
+  {
+   "id": 251,
+   "tur": "html",
+   "tr": "Görülen rüya yedi gün içinde çıkar."
+  },
+  {
+   "id": 252,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Hilal (yeni Ay&#x27;ın ilk günleri)</b>. Akşam batı göğünde ince bir yay. Güneş battıktan kısa süre sonra batar."
+  },
+  {
+   "id": 253,
+   "tur": "attr",
+   "tr": "Ayın 3. gününde Ay: Hilal (yeni Ay&#x27;ın ilk günleri)",
+   "ad": "aria-label"
+  },
+  {
+   "id": 254,
+   "tur": "html",
+   "tr": "Ay'ın 3. Günü"
+  },
+  {
+   "id": 255,
+   "tur": "html",
+   "tr": "Nahs · dikkat günü"
+  },
+  {
+   "id": 256,
+   "tur": "html",
+   "tr": "“Oğlan doğsa fâsık, yalancı ve kezzâb ola.”"
+  },
+  {
+   "id": 257,
+   "tur": "html",
+   "tr": "Türkçesi: Metin bu günde doğan için yoldan çıkmış, yalan söyleyen biri olacağını yazar."
+  },
+  {
+   "id": 258,
+   "tur": "html",
+   "tr": "fâsık"
+  },
+  {
+   "id": 259,
+   "tur": "html",
+   "tr": "doğru yoldan çıkmış, günaha düşkün"
+  },
+  {
+   "id": 260,
+   "tur": "html",
+   "tr": "kezzâb"
+  },
+  {
+   "id": 261,
+   "tur": "html",
+   "tr": "çok yalan söyleyen"
+  },
+  {
+   "id": 262,
+   "tur": "html",
+   "tr": "nahs"
+  },
+  {
+   "id": 263,
+   "tur": "html",
+   "tr": "uğursuz, dikkat edilmesi gereken gün"
+  },
+  {
+   "id": 264,
+   "tur": "html",
+   "tr": "Üçüncü gün, rûznâmenin “nahs” dediği yedi günün ilkidir. Metin her ayın 3, 5, 13, 16, 21, 24 ve 25. günlerini uğursuz sayar ve bu günler için sert hükümler yazar. Üçüncü günde doğan için yazılan söz de bunlardandır."
+  },
+  {
+   "id": 265,
+   "tur": "html",
+   "tr": "Bu sözü bugün okurken bağlamını hatırlamak gerekir. Rûznâmeler bir insanın karakterini ölçen metinler değil, ayın her gününe bir “hâl” yükleyen halk metinleriydi. Bir günü nahs saymanın nedeni çoğu zaman o güne bağlanan bir felaket anlatısıydı; metin de üçüncü günü Lût kavminin helakiyle ve cennetten çıkarılışla ilişkilendirir. Doğan kişiye yazılan söz de bu karanlık anlatının gölgesinde kalır."
+  },
+  {
+   "id": 266,
+   "tur": "html",
+   "tr": "Gökyüzü ise bu güne başka bir resim çizer: Ay hâlâ ince bir hilaldir ama artık akşam göğünde rahatça seçilir ve her akşam biraz daha yükseğe çıkar. Rûznâmenin öğüdü de bir tür dikkat çağrısıdır: bu gün yeni işlere acele etmemek, beklemek ve gözlemek."
+  },
+  {
+   "id": 267,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin bu günü Lût kavminin helak olduğu ve Âdem ile Havva&#x27;nın cennetten çıkarıldığı gün olarak anar."
+  },
+  {
+   "id": 268,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 269,
+   "tur": "html",
+   "tr": "Hiçbir işe başlanmaması öğütlenir."
+  },
+  {
+   "id": 270,
+   "tur": "html",
+   "tr": "Tıraş olmaktan ve kan aldırmaktan kaçınılması istenir."
+  },
+  {
+   "id": 271,
+   "tur": "html",
+   "tr": "Hastalığa yakalananın durumu kaygı verir."
+  },
+  {
+   "id": 272,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Hilal (yeni Ay&#x27;ın ilk günleri)</b>. Akşam batı göğünde ince bir yay. Güneş battıktan kısa süre sonra batar."
+  },
+  {
+   "id": 273,
+   "tur": "attr",
+   "tr": "Ayın 4. gününde Ay: Büyüyen hilal",
+   "ad": "aria-label"
+  },
+  {
+   "id": 274,
+   "tur": "html",
+   "tr": "Ay'ın 4. Günü"
+  },
+  {
+   "id": 275,
+   "tur": "html",
+   "tr": "Sa'd · uğurlu gün"
+  },
+  {
+   "id": 276,
+   "tur": "html",
+   "tr": "“Oğlan doğsa kademi mübârek ola ve sâhib-i hüner ola.”"
+  },
+  {
+   "id": 277,
+   "tur": "html",
+   "tr": "Türkçesi: Bu günde doğanın ayağı uğurlu olur, eli hünerli olur."
+  },
+  {
+   "id": 278,
+   "tur": "html",
+   "tr": "kadem"
+  },
+  {
+   "id": 279,
+   "tur": "html",
+   "tr": "ayak, adım"
+  },
+  {
+   "id": 280,
+   "tur": "html",
+   "tr": "kademi mübârek"
+  },
+  {
+   "id": 281,
+   "tur": "html",
+   "tr": "uğurlu ayaklı, girdiği yere bereket getiren"
+  },
+  {
+   "id": 282,
+   "tur": "html",
+   "tr": "sâhib-i hüner"
+  },
+  {
+   "id": 283,
+   "tur": "html",
+   "tr": "hüner sahibi, eli işe yatkın, maharetli"
+  },
+  {
+   "id": 284,
+   "tur": "html",
+   "tr": "Dördüncü günün sözü, rûznâmenin en sevilen kalıplarından birini içerir: <i>kademi mübârek</i>. Kelime kelime “ayağı mübarek” demektir; Türkçede bugün de “ayağı uğurlu geldi” diye söylediğimiz şeyin eski karşılığıdır. Bir eve, bir işe ya da bir ailenin hayatına girdiğinde oraya bereket ve iyilik getiren kişi için kullanılır."
+  },
+  {
+   "id": 285,
+   "tur": "html",
+   "tr": "Sözün ikinci yarısı da aynı ölçüde değerlidir: <i>sâhib-i hüner</i>. Osmanlı dilinde hüner, sanat ve maharet demekti; elinden iş gelen, bir zanaatı ustalıkla yapan kişiye “hüner sahibi” denirdi. Rûznâme bu iki niteliği birlikte verir: hem geldiği yere uğur getiren hem de elinden iş gelen biri."
+  },
+  {
+   "id": 286,
+   "tur": "html",
+   "tr": "Ay dördüncü akşamında artık belirgin, kalın bir hilaldir. Güneş battığında batı göğünde epey yüksekte durur ve gecenin ilk saatlerini aydınlatır. Rûznâme bu günü alışveriş ve dilekler için hayırlı sayar ama yolculuk için uygun görmez; bu yüzden dördüncü gün, olduğun yerde iş kurmanın ve üretmenin günü gibi okunur."
+  },
+  {
+   "id": 287,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin bu gün için bir olay anmaz."
+  },
+  {
+   "id": 288,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 289,
+   "tur": "html",
+   "tr": "Bir dilekte bulunmak, ticaret ve alışveriş hayırlı sayılır."
+  },
+  {
+   "id": 290,
+   "tur": "html",
+   "tr": "Yolculuğa çıkmak uygun görülmez."
+  },
+  {
+   "id": 291,
+   "tur": "html",
+   "tr": "Hamama gitmenin talihi açtığı söylenir."
+  },
+  {
+   "id": 292,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Büyüyen hilal</b>. Akşamları batı ve güneybatı göğünde belirgin bir hilal; gecenin ilk saatlerinde görünür."
+  },
+  {
+   "id": 293,
+   "tur": "attr",
+   "tr": "Ayın 5. gününde Ay: Büyüyen hilal",
+   "ad": "aria-label"
+  },
+  {
+   "id": 294,
+   "tur": "html",
+   "tr": "Ay'ın 5. Günü"
+  },
+  {
+   "id": 295,
+   "tur": "html",
+   "tr": "Nahs · dikkat günü"
+  },
+  {
+   "id": 296,
+   "tur": "html",
+   "tr": "“Oğlan doğsa Kâbil&#x27;iñ ve Fir&#x27;avn&#x27;uñ huyun tuta ve ömri kısa ola.”"
+  },
+  {
+   "id": 297,
+   "tur": "html",
+   "tr": "Türkçesi: Metin bu günde doğanın Kâbil ve Firavun&#x27;un huyunu taşıyacağını ve kısa ömürlü olacağını yazar."
+  },
+  {
+   "id": 298,
+   "tur": "html",
+   "tr": "huyun tuta"
+  },
+  {
+   "id": 299,
+   "tur": "html",
+   "tr": "huyunu tutar, ona benzer"
+  },
+  {
+   "id": 300,
+   "tur": "html",
+   "tr": "ömri kısa ola"
+  },
+  {
+   "id": 301,
+   "tur": "html",
+   "tr": "ömrü kısa olur"
+  },
+  {
+   "id": 302,
+   "tur": "html",
+   "tr": "Beşinci gün rûznâmenin ikinci nahs günüdür ve metnin en sert sözlerinden biri bu güne yazılmıştır. Metin bu günü kardeş katliyle, yani Kâbil'in Hâbil'i öldürmesiyle ilişkilendirir ve bu günde doğana da aynı karanlık gölgeyi düşürür."
+  },
+  {
+   "id": 303,
+   "tur": "html",
+   "tr": "Rûznâmeler bu tür sözleri tek tek insanlar için değil, günün kendisi için yazardı. Bir gün bir kez büyük bir kötülükle anıldıysa, metin o günün her ay tekrar eden “ağırlığını” vurgulamak için en uç örnekleri sıralardı. Bu yüzden beşinci günün sözü bir insanın kaderinden çok, metnin o güne yüklediği anlamı anlatır. Kaynağın kendisi de her günün sonunu “gaybı Allah bilür” diyerek, yani bilinmeyeni yalnızca Allah'ın bildiğini hatırlatarak kapatır."
+  },
+  {
+   "id": 304,
+   "tur": "html",
+   "tr": "Gökte Ay beşinci akşamda ilk dördüne yaklaşan, yarısından biraz azı aydınlık bir hilaldir. Rûznâmenin bu gün için öğüdü sakin kalmak, yeni bir şey başlatmamak ve gördüğün rüya için sadaka vermektir: yani dikkati içe çevirmek."
+  },
+  {
+   "id": 305,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metne göre Kâbil bu günde doğmuş ve Hâbil&#x27;i öldürmüştür; Firavun, Nemrud ve Ebû Cehil&#x27;in de bu günde doğduğu yazılır."
+  },
+  {
+   "id": 306,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 307,
+   "tur": "html",
+   "tr": "Hiçbir işe başlanmaması öğütlenir."
+  },
+  {
+   "id": 308,
+   "tur": "html",
+   "tr": "Kan aldırmak ve bağ bahçe dikmek uygun görülmez."
+  },
+  {
+   "id": 309,
+   "tur": "html",
+   "tr": "Görülen rüya için sadaka verilmesi istenir."
+  },
+  {
+   "id": 310,
+   "tur": "html",
+   "tr": "Hastalık uzun bir yatağa düşmek demektir."
+  },
+  {
+   "id": 311,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Büyüyen hilal</b>. Akşamları batı ve güneybatı göğünde belirgin bir hilal; gecenin ilk saatlerinde görünür."
+  },
+  {
+   "id": 312,
+   "tur": "attr",
+   "tr": "Ayın 6. gününde Ay: Büyüyen hilal",
+   "ad": "aria-label"
+  },
+  {
+   "id": 313,
+   "tur": "html",
+   "tr": "Ay'ın 6. Günü"
+  },
+  {
+   "id": 314,
+   "tur": "html",
+   "tr": "Sa'd · uğurlu gün"
+  },
+  {
+   "id": 315,
+   "tur": "html",
+   "tr": "“Oğlan doğsa mün&#x27;im ve şâd-mân ola.”"
+  },
+  {
+   "id": 316,
+   "tur": "html",
+   "tr": "Türkçesi: Bu günde doğan cömert, iyilik eden ve sevinçli biri olur."
+  },
+  {
+   "id": 317,
+   "tur": "html",
+   "tr": "mün&#x27;im"
+  },
+  {
+   "id": 318,
+   "tur": "html",
+   "tr": "nimet veren, iyilik eden, cömert"
+  },
+  {
+   "id": 319,
+   "tur": "html",
+   "tr": "şâd-mân"
+  },
+  {
+   "id": 320,
+   "tur": "html",
+   "tr": "sevinçli, gönlü şen, mutlu"
+  },
+  {
+   "id": 321,
+   "tur": "html",
+   "tr": "Altıncı günün sözü, rûznâmenin en neşeli cümlelerinden biridir. <i>Mün'im</i>, “nimet veren” demektir; elindekini paylaşan, iyilik eden, sofrası açık insan için kullanılır. <i>Şâd-mân</i> ise Farsçadan gelen ve “gönlü şen, sevinçli” anlamına gelen bir kelimedir; bugün de “şad olmak” deyiminde yaşar."
+  },
+  {
+   "id": 322,
+   "tur": "html",
+   "tr": "Bu iki kelime yan yana geldiğinde ortaya çıkan insan, hem verdiği için sevinen hem de sevindiği için veren biridir. Rûznâme bu günü yolculuk, nikâh, ekin ve ticaret için de hayırlı sayar; yani altıncı gün metinde hem bereketin hem de neşenin günüdür."
+  },
+  {
+   "id": 323,
+   "tur": "html",
+   "tr": "Gökte Ay altıncı akşamında ilk dördüne çok yakındır; gün batımında güney göğünde yüksekte durur ve gece yarısına doğru batar. Işığı artık gecenin önemli bir kısmını aydınlatacak kadar güçlüdür. Büyüyen Ay'ın bu evresi, rûznâmedeki “nimet veren” sözcüğüyle de güzel bir uyum içindedir."
+  },
+  {
+   "id": 324,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin bu gün için bir olay anmaz."
+  },
+  {
+   "id": 325,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 326,
+   "tur": "html",
+   "tr": "Yolculuk ve nikâh uğurlu sayılır."
+  },
+  {
+   "id": 327,
+   "tur": "html",
+   "tr": "Ekin ekmek, bağ bahçe dikmek, büyükleri ziyaret etmek ve ticaret hayırlıdır."
+  },
+  {
+   "id": 328,
+   "tur": "html",
+   "tr": "Hasta çabuk iyileşir."
+  },
+  {
+   "id": 329,
+   "tur": "html",
+   "tr": "Baş yıkamak ve tıraş olmak uygun görülmez; görülen rüya on günde çıkar."
+  },
+  {
+   "id": 330,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Büyüyen hilal</b>. Akşamları batı ve güneybatı göğünde belirgin bir hilal; gecenin ilk saatlerinde görünür."
+  },
+  {
+   "id": 331,
+   "tur": "attr",
+   "tr": "Ayın 7. gününde Ay: İlk dördün",
+   "ad": "aria-label"
+  },
+  {
+   "id": 332,
+   "tur": "html",
+   "tr": "Ay'ın 7. Günü"
+  },
+  {
+   "id": 333,
+   "tur": "html",
+   "tr": "Sa'd · uğurlu gün"
+  },
+  {
+   "id": 334,
+   "tur": "html",
+   "tr": "“Oğlan doğsa âbid ve zâhid ola ve du&#x27;âsı kabul ola.”"
+  },
+  {
+   "id": 335,
+   "tur": "html",
+   "tr": "Türkçesi: Bu günde doğan kendini adayan, gönlünü dünyaya bağlamayan biri olur ve duası kabul olur."
+  },
+  {
+   "id": 336,
+   "tur": "html",
+   "tr": "âbid"
+  },
+  {
+   "id": 337,
+   "tur": "html",
+   "tr": "ibadet eden, kendini bir yola adayan"
+  },
+  {
+   "id": 338,
+   "tur": "html",
+   "tr": "zâhid"
+  },
+  {
+   "id": 339,
+   "tur": "html",
+   "tr": "dünya hırsından uzak, sade yaşayan"
+  },
+  {
+   "id": 340,
+   "tur": "html",
+   "tr": "du&#x27;âsı kabul ola"
+  },
+  {
+   "id": 341,
+   "tur": "html",
+   "tr": "duası kabul olur, dileği yerine gelir"
+  },
+  {
+   "id": 342,
+   "tur": "html",
+   "tr": "Yedinci gün, rûznâmenin “dua günü” diye andığı gündür. Bu günde doğana yazılan söz de bu havayı taşır: <i>âbid</i> ve <i>zâhid</i>. Âbid kendini bir şeye adayan, zâhid ise dünya hırsından uzak, sade yaşayan kişidir. Söz “duası kabul ola” diye biter."
+  },
+  {
+   "id": 343,
+   "tur": "html",
+   "tr": "Bu sözü bugünün diliyle okuyunca ortaya çıkan insan, çok şey istemeyen ama istediğine bütün kalbiyle bağlanan biridir. Gösterişten uzak, kendi yolunda sessizce ilerleyen ve dileklerinin bir şekilde yolunu bulduğu insanlar için söylenmiş bir söz gibidir."
+  },
+  {
+   "id": 344,
+   "tur": "html",
+   "tr": "Ay yedinci gecede ilk dördün evresine gelir: diskin tam yarısı aydınlıktır. Gök gözlemcilerinin en sevdiği evrelerden biridir; çünkü aydınlık ile karanlığın sınırında Ay'ın kraterleri ve dağları en net bu evrede görünür. Rûznâme bu günü her işe başlamak için hayırlı sayar ama yolculuğa izin vermez; yani yedinci gün, olduğun yerde niyet etmenin ve başlamanın günüdür."
+  },
+  {
+   "id": 345,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin bu günü duanın ve izzetin günü olarak niteler."
+  },
+  {
+   "id": 346,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 347,
+   "tur": "html",
+   "tr": "Her işe başlamak hayırlı sayılır; yolculuk ise uygun görülmez."
+  },
+  {
+   "id": 348,
+   "tur": "html",
+   "tr": "Saç yıkamak ya da kestirmek uygun görülmez."
+  },
+  {
+   "id": 349,
+   "tur": "html",
+   "tr": "Hastalık uzun sürer; görülen rüya yirmi gün içinde çıkar."
+  },
+  {
+   "id": 350,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>İlk dördün</b>. Diskin yarısı aydınlık. Gün batımında güney göğünde durur, gece yarısı batar."
+  },
+  {
+   "id": 351,
+   "tur": "attr",
+   "tr": "Ayın 8. gününde Ay: İlk dördün",
+   "ad": "aria-label"
+  },
+  {
+   "id": 352,
+   "tur": "html",
+   "tr": "Ay'ın 8. Günü"
+  },
+  {
+   "id": 353,
+   "tur": "html",
+   "tr": "Sa'd · uğurlu gün"
+  },
+  {
+   "id": 354,
+   "tur": "html",
+   "tr": "“Oğlan doğsa devletlü ola. Anaya, ataya müşfik ola ve yaraşık ola.”"
+  },
+  {
+   "id": 355,
+   "tur": "html",
+   "tr": "Türkçesi: Bu günde doğan talihli ve saygın olur, annesine babasına şefkatli olur, güzel ve yakışıklı olur."
+  },
+  {
+   "id": 356,
+   "tur": "html",
+   "tr": "devletlü"
+  },
+  {
+   "id": 357,
+   "tur": "html",
+   "tr": "talihli, saygın, nüfuzlu (eski dilde devlet: baht, saadet)"
+  },
+  {
+   "id": 358,
+   "tur": "html",
+   "tr": "müşfik"
+  },
+  {
+   "id": 359,
+   "tur": "html",
+   "tr": "şefkatli, sevecen"
+  },
+  {
+   "id": 360,
+   "tur": "html",
+   "tr": "ana, ata"
+  },
+  {
+   "id": 361,
+   "tur": "html",
+   "tr": "anne, baba"
+  },
+  {
+   "id": 362,
+   "tur": "html",
+   "tr": "yaraşık"
+  },
+  {
+   "id": 363,
+   "tur": "html",
+   "tr": "yakışıklı, güzel, uygun"
+  },
+  {
+   "id": 364,
+   "tur": "html",
+   "tr": "Sekizinci günün sözü rûznâmenin en uzun ve en sıcak cümlelerinden biridir. İlk kelime <i>devletlü</i>dür. Bugün “devlet” deyince aklımıza siyasi bir yapı gelir; eski dilde ise devlet aynı zamanda baht, talih ve itibar demekti. “Devletlü” de bahtı açık, saygın ve sözü geçen insan için kullanılırdı."
+  },
+  {
+   "id": 365,
+   "tur": "html",
+   "tr": "Söz bununla bitmez: <i>anaya, ataya müşfik ola</i>, yani annesine babasına karşı şefkatli olur. Sonra bir de <i>yaraşık ola</i> eklenir; yaraşık, eski Türkçede “yakışan, güzel, yakışıklı” anlamına gelir. Sekizinci günde doğana yazılan bu üç dilek, hem dışı hem içi güzel, ailesine bağlı ve talihi açık birini anlatır."
+  },
+  {
+   "id": 366,
+   "tur": "html",
+   "tr": "Gökte Ay ilk dördünü geçmiş, şişmeye başlamıştır. Gün batımında tam güneyde, yüksekte durur ve gecenin ilk yarısını aydınlatır. Rûznâme bu gün için kayıpların bulunacağını, hırsızın ortaya çıkacağını yazar; artan ışık, saklı olanın görünür hâle gelmesiyle de anlatılır."
+  },
+  {
+   "id": 367,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin bu gün için bir olay anmaz."
+  },
+  {
+   "id": 368,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 369,
+   "tur": "html",
+   "tr": "Yolculuk zararlı sayılır; düşmana karşı yapılan bir savaşın başarılı olmayacağı yazılır."
+  },
+  {
+   "id": 370,
+   "tur": "html",
+   "tr": "Alışveriş orta hâlli geçer."
+  },
+  {
+   "id": 371,
+   "tur": "html",
+   "tr": "Kayıp bulunur, hırsız rezil olur."
+  },
+  {
+   "id": 372,
+   "tur": "html",
+   "tr": "Hasta önce korkutur, sonra iyileşir; görülen rüya kırk gün içinde çıkar."
+  },
+  {
+   "id": 373,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>İlk dördün</b>. Diskin yarısı aydınlık. Gün batımında güney göğünde durur, gece yarısı batar."
+  },
+  {
+   "id": 374,
+   "tur": "attr",
+   "tr": "Ayın 9. gününde Ay: Şişkin Ay (büyüyen)",
+   "ad": "aria-label"
+  },
+  {
+   "id": 375,
+   "tur": "html",
+   "tr": "Ay'ın 9. Günü"
+  },
+  {
+   "id": 376,
+   "tur": "html",
+   "tr": "Hüküm yazılmamış"
+  },
+  {
+   "id": 377,
+   "tur": "html",
+   "tr": "Rûznâme bu gün için hüküm yazmamıştır."
+  },
+  {
+   "id": 378,
+   "tur": "html",
+   "tr": "Dokuzuncu gün, rûznâmenin boş bıraktığı tek gündür. Bu nüshada dokuzuncu günün satırı boştur; müellifin ya da müstensihin bu günü atladığı düşünülür. Ancak dokuzuncu gün, metnin açıkça “nahs” dediği yedi gün arasında yer almaz; bu yüzden gelenek içinde uğurlu günlerden biri sayılır."
+  },
+  {
+   "id": 379,
+   "tur": "html",
+   "tr": "Bir el yazmasında boş kalmış bir satır, bugün bize bu metinlerin nasıl üretildiğini de hatırlatır. Rûznâmeler çoğu zaman başka metinlerden çevrilerek, kopyalanarak ve yeniden yazılarak çoğalırdı. Bir müstensihin atladığı bir satır, yüzyıllar sonra bir boşluk olarak karşımıza çıkar. Başka rûznâmelerde dokuzuncu güne başka hükümler yazılmış olabilir; bu sayfadaki bilgiler yalnızca bu tek nüshaya dayanır."
+  },
+  {
+   "id": 380,
+   "tur": "html",
+   "tr": "Gökte Ay dokuzuncu akşamda şişkin, yarısından fazlası aydınlık bir disktir. Güneş batarken doğu-güneydoğu göğünde yükselmiş olur ve gece yarısından sonraya kadar gökte kalır. Rûznâmenin sustuğu bu gün, gökyüzünün en sakin ve en aydınlık akşamlarından birine denk gelir."
+  },
+  {
+   "id": 381,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin dokuzuncu gün için bir şey söylemez."
+  },
+  {
+   "id": 382,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 383,
+   "tur": "html",
+   "tr": "Nüshada bu günün satırı boş bırakılmıştır; müstensihin bu günü atladığı düşünülür."
+  },
+  {
+   "id": 384,
+   "tur": "html",
+   "tr": "Dokuzuncu gün metnin saydığı yedi uğursuz gün arasında yer almadığı için dolaylı olarak uğurlu kabul edilir."
+  },
+  {
+   "id": 385,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Şişkin Ay (büyüyen)</b>. Yarısından fazlası aydınlık. Akşam doğu-güneydoğuda yükselmiştir, gece yarısından sonra batar."
+  },
+  {
+   "id": 386,
+   "tur": "attr",
+   "tr": "Ayın 10. gününde Ay: Şişkin Ay (büyüyen)",
+   "ad": "aria-label"
+  },
+  {
+   "id": 387,
+   "tur": "html",
+   "tr": "Ay'ın 10. Günü"
+  },
+  {
+   "id": 388,
+   "tur": "html",
+   "tr": "Sa'd · uğurlu gün"
+  },
+  {
+   "id": 389,
+   "tur": "html",
+   "tr": "“Oğlan doğsa âkıl ola, sayru olsa tiz şifâ bula.”"
+  },
+  {
+   "id": 390,
+   "tur": "html",
+   "tr": "Türkçesi: Bu günde doğan akıllı olur; hastalanırsa çabuk şifa bulur."
+  },
+  {
+   "id": 391,
+   "tur": "html",
+   "tr": "âkıl"
+  },
+  {
+   "id": 392,
+   "tur": "html",
+   "tr": "akıllı, aklı başında"
+  },
+  {
+   "id": 393,
+   "tur": "html",
+   "tr": "sayru"
+  },
+  {
+   "id": 394,
+   "tur": "html",
+   "tr": "hasta (eski Türkçe)"
+  },
+  {
+   "id": 395,
+   "tur": "html",
+   "tr": "tiz"
+  },
+  {
+   "id": 396,
+   "tur": "html",
+   "tr": "çabuk, hızlı"
+  },
+  {
+   "id": 397,
+   "tur": "html",
+   "tr": "şifâ bula"
+  },
+  {
+   "id": 398,
+   "tur": "html",
+   "tr": "şifa bulur, iyileşir"
+  },
+  {
+   "id": 399,
+   "tur": "html",
+   "tr": "Onuncu günün sözü iki parçadan oluşur ve ikisi de hem akla hem bedene dair güzel bir dilektir. İlki <i>âkıl ola</i>: akıllı, aklı başında biri olur. İkincisi <i>sayru olsa tiz şifâ bula</i>: hastalansa bile çabuk iyileşir."
+  },
+  {
+   "id": 400,
+   "tur": "html",
+   "tr": "<i>Sayru</i>, eski Türkçede “hasta” demektir ve bugün artık kullanmadığımız güzel kelimelerden biridir. <i>Tiz</i> ise “çabuk” anlamına gelir; bugün daha çok “tiz ses” deyiminde yaşar. Rûznâme bu iki kelimeyle sağlam bir bünyeyi, zor zamanlardan çabuk toparlanan bir insanı anlatır."
+  },
+  {
+   "id": 401,
+   "tur": "html",
+   "tr": "Onuncu gün metnin en açık uğurlu günlerinden biridir: bu günde başlanan her işin hayırlı olacağı yazılır. Gökte Ay dolunaya dört beş gün kalmış, iyice şişmiştir ve gece yarısından sonraya kadar ışık verir. Ay'ın bu “güçlenen” hâli, sözün sağlamlık ve toparlanma temasıyla da örtüşür."
+  },
+  {
+   "id": 402,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin bu gün için bir olay anmaz."
+  },
+  {
+   "id": 403,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 404,
+   "tur": "html",
+   "tr": "Yolculuk, dilekte bulunmak ve alım satım hayırlıdır; bu günde başlanan her işin hayırlı olacağı yazılır."
+  },
+  {
+   "id": 405,
+   "tur": "html",
+   "tr": "Kayıp çabuk bulunur."
+  },
+  {
+   "id": 406,
+   "tur": "html",
+   "tr": "Görülen rüya on yedi gün içinde hayra çıkar."
+  },
+  {
+   "id": 407,
+   "tur": "html",
+   "tr": "Baş yıkamak ve saç kestirmek hoş karşılanır."
+  },
+  {
+   "id": 408,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Şişkin Ay (büyüyen)</b>. Yarısından fazlası aydınlık. Akşam doğu-güneydoğuda yükselmiştir, gece yarısından sonra batar."
+  },
+  {
+   "id": 409,
+   "tur": "attr",
+   "tr": "Ayın 11. gününde Ay: Şişkin Ay (büyüyen)",
+   "ad": "aria-label"
+  },
+  {
+   "id": 410,
+   "tur": "html",
+   "tr": "Ay'ın 11. Günü"
+  },
+  {
+   "id": 411,
+   "tur": "html",
+   "tr": "Sa'd · uğurlu gün"
+  },
+  {
+   "id": 412,
+   "tur": "html",
+   "tr": "“Eger oğlan doğsa âlim ve âkıl ola ve kâmil ola ve sözi mevzûn ve kutlu ola.”"
+  },
+  {
+   "id": 413,
+   "tur": "html",
+   "tr": "Türkçesi: Bu günde doğan bilgili, akıllı ve olgun olur; sözü ölçülü ve uğurlu olur."
+  },
+  {
+   "id": 414,
+   "tur": "html",
+   "tr": "âlim"
+  },
+  {
+   "id": 415,
+   "tur": "html",
+   "tr": "bilgili, ilim sahibi"
+  },
+  {
+   "id": 416,
+   "tur": "html",
+   "tr": "kâmil"
+  },
+  {
+   "id": 417,
+   "tur": "html",
+   "tr": "olgun, kemale ermiş"
+  },
+  {
+   "id": 418,
+   "tur": "html",
+   "tr": "mevzûn"
+  },
+  {
+   "id": 419,
+   "tur": "html",
+   "tr": "ölçülü, dengeli, yerinde"
+  },
+  {
+   "id": 420,
+   "tur": "html",
+   "tr": "kutlu"
+  },
+  {
+   "id": 421,
+   "tur": "html",
+   "tr": "uğurlu, kutsal, hayırlı"
+  },
+  {
+   "id": 422,
+   "tur": "html",
+   "tr": "On birinci gün, rûznâmenin en çok övdüğü günlerden biridir ve bu günde doğana yazılan söz de metnin en zengin cümlelerinden biridir. Dört nitelik art arda sıralanır: <i>âlim</i>, <i>âkıl</i>, <i>kâmil</i> ve sözü <i>mevzûn ve kutlu</i>."
+  },
+  {
+   "id": 423,
+   "tur": "html",
+   "tr": "Âlim bilgili, âkıl akıllı, kâmil olgun demektir. Son söz ise özellikle güzeldir: <i>sözi mevzûn ola</i>. Mevzûn kelimesi, şiirde “vezinli, ölçülü” anlamında kullanılır; bir insanın sözü mevzûn ise ne fazla ne eksik konuşur, ağzından çıkan her cümle yerini bulur. Rûznâme buna bir de <i>kutlu</i>yu ekler: bu kişinin sözü uğur getirir."
+  },
+  {
+   "id": 424,
+   "tur": "html",
+   "tr": "Gökte Ay dolunaya üç dört gün kala, gün batımında doğu göğünde yükselmiş, neredeyse yuvarlak bir disktir. Rûznâme bu günü nikâhtan mülk edinmeye kadar pek çok iş için hayırlı sayar ve bu günde yapılan her işin hayra çıkacağını yazar."
+  },
+  {
+   "id": 425,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin on birinci günü Hz. Muhammed&#x27;in doğduğu gün olarak anar."
+  },
+  {
+   "id": 426,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 427,
+   "tur": "html",
+   "tr": "Nikâh kıymak, hizmetçi almak, mal alıp satmak ve mülk edinmek hayırlıdır."
+  },
+  {
+   "id": 428,
+   "tur": "html",
+   "tr": "Hastaya bakmak ve tedavi uygun görülür; kan aldırmak ise uygun görülmez."
+  },
+  {
+   "id": 429,
+   "tur": "html",
+   "tr": "Bu günde yapılan her işin hayra çıkacağı söylenir."
+  },
+  {
+   "id": 430,
+   "tur": "html",
+   "tr": "Görülen rüya üç gün içinde hayra çıkar; hastalık ise uzar."
+  },
+  {
+   "id": 431,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Şişkin Ay (büyüyen)</b>. Yarısından fazlası aydınlık. Akşam doğu-güneydoğuda yükselmiştir, gece yarısından sonra batar."
+  },
+  {
+   "id": 432,
+   "tur": "attr",
+   "tr": "Ayın 12. gününde Ay: Şişkin Ay (büyüyen)",
+   "ad": "aria-label"
+  },
+  {
+   "id": 433,
+   "tur": "html",
+   "tr": "Ay'ın 12. Günü"
+  },
+  {
+   "id": 434,
+   "tur": "html",
+   "tr": "Sa'd · uğurlu gün"
+  },
+  {
+   "id": 435,
+   "tur": "html",
+   "tr": "“Oğlan doğsa kademi mübârek ola.”"
+  },
+  {
+   "id": 436,
+   "tur": "html",
+   "tr": "Türkçesi: Bu günde doğanın ayağı uğurlu olur; girdiği yere bereket getirir."
+  },
+  {
+   "id": 437,
+   "tur": "html",
+   "tr": "kademi mübârek"
+  },
+  {
+   "id": 438,
+   "tur": "html",
+   "tr": "uğurlu ayaklı, geldiği yere hayır getiren"
+  },
+  {
+   "id": 439,
+   "tur": "html",
+   "tr": "On ikinci günün sözü kısadır ama rûznâmenin en sık kullandığı ve en sevilen kalıbını taşır: <i>kademi mübârek ola</i>. Metinde bu söz 4, 12, 19, 23, 26 ve 29. günlerde de geçer; yani rûznâme “uğurlu ayak” dileğini ayın farklı zamanlarına serpiştirmiştir."
+  },
+  {
+   "id": 440,
+   "tur": "html",
+   "tr": "Türkçede “ayağın uğurlu gelsin”, “ayağı uğurlu geldi” gibi sözler bu eski kalıbın bugüne kadar gelen izleridir. Yeni doğan bir bebeğin ardından eve gelen bereket, yeni gelinin ardından açılan bir kapı, yeni bir çalışanla birlikte büyüyen bir iş… Hepsi aynı inancın günlük dildeki karşılıklarıdır."
+  },
+  {
+   "id": 441,
+   "tur": "html",
+   "tr": "On ikinci gün aynı zamanda rûznâmenin “müjde günü”dür: müjdeli haber almak, büyüklerden istekte bulunmak ve ekin dikmek bu gün için hayırlı sayılır. Gökte Ay dolunaya iki üç gün uzaklıktadır ve geceyi neredeyse baştan sona aydınlatır."
+  },
+  {
+   "id": 442,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin on ikinci günü Beytü&#x27;l-Makdis&#x27;in (Kudüs) ortaya çıktığı gün olarak anar."
+  },
+  {
+   "id": 443,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 444,
+   "tur": "html",
+   "tr": "Nikâh kıymak, büyüklerden bir şey istemek ve onlarla oturmak hayırlıdır."
+  },
+  {
+   "id": 445,
+   "tur": "html",
+   "tr": "Bağ bahçe ve ekin dikmek, müjdeli haber almak, baş yıkamak ve tıraş olmak uygun görülür."
+  },
+  {
+   "id": 446,
+   "tur": "html",
+   "tr": "Hasta çabuk iyileşir; görülen rüya hidayet, mal ve bolluk getirir."
+  },
+  {
+   "id": 447,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Şişkin Ay (büyüyen)</b>. Yarısından fazlası aydınlık. Akşam doğu-güneydoğuda yükselmiştir, gece yarısından sonra batar."
+  },
+  {
+   "id": 448,
+   "tur": "attr",
+   "tr": "Ayın 13. gününde Ay: Şişkin Ay (büyüyen)",
+   "ad": "aria-label"
+  },
+  {
+   "id": 449,
+   "tur": "html",
+   "tr": "Ay'ın 13. Günü"
+  },
+  {
+   "id": 450,
+   "tur": "html",
+   "tr": "Nahs · dikkat günü"
+  },
+  {
+   "id": 451,
+   "tur": "html",
+   "tr": "“Oğlan doğsa münâfık ola.”"
+  },
+  {
+   "id": 452,
+   "tur": "html",
+   "tr": "Türkçesi: Metin bu günde doğanın iki yüzlü olacağını yazar."
+  },
+  {
+   "id": 453,
+   "tur": "html",
+   "tr": "münâfık"
+  },
+  {
+   "id": 454,
+   "tur": "html",
+   "tr": "iki yüzlü, içi dışı bir olmayan"
+  },
+  {
+   "id": 455,
+   "tur": "html",
+   "tr": "On üçüncü gün, rûznâmenin üçüncü nahs günüdür. Bu güne yazılan söz tek kelimeden ibarettir ve serttir: <i>münâfık</i>, yani içi dışı bir olmayan, iki yüzlü."
+  },
+  {
+   "id": 456,
+   "tur": "html",
+   "tr": "Ancak bu günün hükümleri arasında rûznâmenin belki de en güzel öğüdü de yer alır: <i>bu günde daima iyilik yapmak</i>. Metin, uğursuz saydığı bir günde insana kötülükten uzak durmayı değil, bilinçli olarak iyilik yapmayı öğütler. Rûznâmelerin “nahs” günlere bakışı da çoğu zaman böyledir: korkudan çok, dikkat ve sadaka."
+  },
+  {
+   "id": 457,
+   "tur": "html",
+   "tr": "Gökyüzünde on üçüncü gün, dolunaya bir iki gün kala Ay'ın en parlak hâllerinden birine denk gelir. Ay gün batımında doğudan yükselir ve sabaha kadar gökte kalır. Rûznâmenin “karanlık” saydığı bu gün, gökyüzünün en aydınlık gecelerinden biridir."
+  },
+  {
+   "id": 458,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin on üçüncü günü Firavun&#x27;un doğduğu gün olarak anar."
+  },
+  {
+   "id": 459,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 460,
+   "tur": "html",
+   "tr": "Hiçbir işe başlanmaması öğütlenir; kan aldırmak özellikle sakıncalı sayılır."
+  },
+  {
+   "id": 461,
+   "tur": "html",
+   "tr": "Hastalık korku verir; sadaka verilmesi istenir."
+  },
+  {
+   "id": 462,
+   "tur": "html",
+   "tr": "Bu günde daima iyilik yapılması öğütlenir."
+  },
+  {
+   "id": 463,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Şişkin Ay (büyüyen)</b>. Yarısından fazlası aydınlık. Akşam doğu-güneydoğuda yükselmiştir, gece yarısından sonra batar."
+  },
+  {
+   "id": 464,
+   "tur": "attr",
+   "tr": "Ayın 14. gününde Ay: Dolunay",
+   "ad": "aria-label"
+  },
+  {
+   "id": 465,
+   "tur": "html",
+   "tr": "Ay'ın 14. Günü"
+  },
+  {
+   "id": 466,
+   "tur": "html",
+   "tr": "Sa'd · uğurlu gün"
+  },
+  {
+   "id": 467,
+   "tur": "html",
+   "tr": "“Oğlan doğsa &#x27;âlim ve müneccim ve zâhid ola.”"
+  },
+  {
+   "id": 468,
+   "tur": "html",
+   "tr": "Türkçesi: Bu günde doğan bilgili olur, yıldızlardan anlar ve gönlünü dünyaya bağlamaz."
+  },
+  {
+   "id": 469,
+   "tur": "html",
+   "tr": "âlim"
+  },
+  {
+   "id": 470,
+   "tur": "html",
+   "tr": "bilgili"
+  },
+  {
+   "id": 471,
+   "tur": "html",
+   "tr": "müneccim"
+  },
+  {
+   "id": 472,
+   "tur": "html",
+   "tr": "yıldız bilimiyle uğraşan, gökyüzünü okuyan kişi"
+  },
+  {
+   "id": 473,
+   "tur": "html",
+   "tr": "zâhid"
+  },
+  {
+   "id": 474,
+   "tur": "html",
+   "tr": "dünya hırsından uzak, sade yaşayan"
+  },
+  {
+   "id": 475,
+   "tur": "html",
+   "tr": "On dördüncü gün, rûznâmenin gökyüzüyle en doğrudan bağ kurduğu gündür. Bu günde doğana yazılan söz üç nitelik sayar ve ortadaki kelime özellikle dikkat çekicidir: <i>müneccim</i>."
+  },
+  {
+   "id": 476,
+   "tur": "html",
+   "tr": "Müneccim, Osmanlı'da yıldız bilimiyle uğraşan, gökyüzünü gözleyip hesaplayan kişiydi. Sarayda müneccimbaşı denilen bir görevli bulunur, önemli işlerin vakti onun hesaplarına göre belirlenirdi. Rûznâme on dördüncü günde doğan için “müneccim ola” der; yani gökyüzünü okuyan, yıldızlardan anlayan biri olur. Hemen yanında <i>âlim</i> (bilgili) ve <i>zâhid</i> (dünya hırsından uzak) gelir."
+  },
+  {
+   "id": 477,
+   "tur": "html",
+   "tr": "Bu sözün on dördüncü güne yazılmış olması da tesadüf gibi durmaz: hicri ayın on dördüncü gecesi çoğu zaman dolunay gecesidir. Ay güneş batarken doğudan yükselir, bütün gece gökte kalır ve sabaha karşı batar. Gökyüzünü izlemek için en dolu, en parlak gecede doğan birine “müneccim ola” demek, rûznâmenin en şiirsel tesadüflerinden biridir."
+  },
+  {
+   "id": 478,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin bu gün için bir olay anmaz."
+  },
+  {
+   "id": 479,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 480,
+   "tur": "html",
+   "tr": "Yolculuk, nikâh ve ticaret hayırlıdır."
+  },
+  {
+   "id": 481,
+   "tur": "html",
+   "tr": "Hastalık beş güne kadar hafif geçer."
+  },
+  {
+   "id": 482,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Dolunay</b>. Disk tamamen ya da neredeyse tamamen aydınlık. Gün batımında doğar, bütün gece gökte kalır."
+  },
+  {
+   "id": 483,
+   "tur": "attr",
+   "tr": "Ayın 15. gününde Ay: Dolunay",
+   "ad": "aria-label"
+  },
+  {
+   "id": 484,
+   "tur": "html",
+   "tr": "Ay'ın 15. Günü"
+  },
+  {
+   "id": 485,
+   "tur": "html",
+   "tr": "Sa'd · uğurlu gün"
+  },
+  {
+   "id": 486,
+   "tur": "html",
+   "tr": "“Oğul, kız doğsa devletlü ola.”"
+  },
+  {
+   "id": 487,
+   "tur": "html",
+   "tr": "Türkçesi: Bu günde doğan oğlan da kız da talihli ve saygın olur."
+  },
+  {
+   "id": 488,
+   "tur": "html",
+   "tr": "oğul, kız"
+  },
+  {
+   "id": 489,
+   "tur": "html",
+   "tr": "erkek ve kız çocuk"
+  },
+  {
+   "id": 490,
+   "tur": "html",
+   "tr": "devletlü"
+  },
+  {
+   "id": 491,
+   "tur": "html",
+   "tr": "talihli, saygın, nüfuzlu"
+  },
+  {
+   "id": 492,
+   "tur": "html",
+   "tr": "On beşinci gün, rûznâmede kız çocuklarının açıkça anıldığı ikinci gündür. Söz kısa ve güçlüdür: <i>oğul, kız doğsa devletlü ola</i>. Bu günde doğan herkese, oğlan da kız da, aynı dilek yazılır."
+  },
+  {
+   "id": 493,
+   "tur": "html",
+   "tr": "<i>Devletlü</i> sekizinci günde de geçen ve eski dilde talih, saadet ve itibar anlamlarını birlikte taşıyan bir kelimedir. Osmanlı yazışmalarında üst makamdaki kişilere “devletlü” diye hitap edilirdi; kelime saygınlığı ve bahtı aynı anda anlatır."
+  },
+  {
+   "id": 494,
+   "tur": "html",
+   "tr": "On beşinci gün, ayın tam ortasıdır ve gökte Ay çoğu zaman dolunaydır ya da dolunayı yeni geçmiştir. Rûznâmenin bu güne inşaatı ve mülk almayı hayırlı saydığı görülür; ayın en dolu anında temel atmak, ev almak, kalıcı bir şey kurmak uygun bulunur."
+  },
+  {
+   "id": 495,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin bu gün için bir olay anmaz."
+  },
+  {
+   "id": 496,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 497,
+   "tur": "html",
+   "tr": "Bina yapmak, inşaata başlamak ve mülk satın almak hayırlıdır."
+  },
+  {
+   "id": 498,
+   "tur": "html",
+   "tr": "Hasta çabuk iyileşir."
+  },
+  {
+   "id": 499,
+   "tur": "html",
+   "tr": "Bu günde görülen rüya hayırlı sayılmaz."
+  },
+  {
+   "id": 500,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Dolunay</b>. Disk tamamen ya da neredeyse tamamen aydınlık. Gün batımında doğar, bütün gece gökte kalır."
+  },
+  {
+   "id": 501,
+   "tur": "attr",
+   "tr": "Ayın 16. gününde Ay: Dolunay",
+   "ad": "aria-label"
+  },
+  {
+   "id": 502,
+   "tur": "html",
+   "tr": "Ay'ın 16. Günü"
+  },
+  {
+   "id": 503,
+   "tur": "html",
+   "tr": "Nahs · dikkat günü"
+  },
+  {
+   "id": 504,
+   "tur": "html",
+   "tr": "“Oğlan doğsa yalancı ola ve fâsık ola ve hâ&#x27;in ola.”"
+  },
+  {
+   "id": 505,
+   "tur": "html",
+   "tr": "Türkçesi: Metin bu günde doğanın yalan söyleyen, yoldan çıkmış ve hain biri olacağını yazar."
+  },
+  {
+   "id": 506,
+   "tur": "html",
+   "tr": "fâsık"
+  },
+  {
+   "id": 507,
+   "tur": "html",
+   "tr": "doğru yoldan çıkmış"
+  },
+  {
+   "id": 508,
+   "tur": "html",
+   "tr": "hâ&#x27;in"
+  },
+  {
+   "id": 509,
+   "tur": "html",
+   "tr": "hain, güvene ihanet eden"
+  },
+  {
+   "id": 510,
+   "tur": "html",
+   "tr": "On altıncı gün, rûznâmenin dördüncü nahs günüdür ve dolunayın hemen ardından gelir. Bu güne yazılan söz, üçüncü günün sözünü tekrarlar gibidir: yalancı, fâsık ve bu kez bir de <i>hâ'in</i>."
+  },
+  {
+   "id": 511,
+   "tur": "html",
+   "tr": "Bu günün hükümlerinde dikkat çeken bir çelişki de vardır: rûznâme diğer nahs günlerinde kan aldırmayı ve hamamı yasaklarken, on altıncı günde ikisini de uygun sayar. Bu, rûznâmelerin katı bir sistemden çok, farklı geleneklerden derlenmiş öğütlerin bir araya gelmesiyle oluştuğunu gösteren küçük ama değerli bir ipucudur."
+  },
+  {
+   "id": 512,
+   "tur": "html",
+   "tr": "Gökte Ay dolunayı geçmiş, küçülmeye başlamıştır. Artık güneş battıktan bir süre sonra doğudan yükselir ve sabahın ilk saatlerine kadar gökte kalır. Rûznâmenin bu gün için öğüdü, yeni bir işe girişmek yerine elde olanı korumaktır."
+  },
+  {
+   "id": 513,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin bu gün için bir olay anmaz."
+  },
+  {
+   "id": 514,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 515,
+   "tur": "html",
+   "tr": "Yeni bir işe başlanmaması öğütlenir."
+  },
+  {
+   "id": 516,
+   "tur": "html",
+   "tr": "Hastalık korku verir."
+  },
+  {
+   "id": 517,
+   "tur": "html",
+   "tr": "İlginç bir ayrıntı: bu günde kan aldırmak ve hamama gitmek uygun sayılır."
+  },
+  {
+   "id": 518,
+   "tur": "html",
+   "tr": "Rüya için bir hüküm yazılmamıştır."
+  },
+  {
+   "id": 519,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Dolunay</b>. Disk tamamen ya da neredeyse tamamen aydınlık. Gün batımında doğar, bütün gece gökte kalır."
+  },
+  {
+   "id": 520,
+   "tur": "attr",
+   "tr": "Ayın 17. gününde Ay: Şişkin Ay (küçülen)",
+   "ad": "aria-label"
+  },
+  {
+   "id": 521,
+   "tur": "html",
+   "tr": "Ay'ın 17. Günü"
+  },
+  {
+   "id": 522,
+   "tur": "html",
+   "tr": "Sa'd · uğurlu gün"
+  },
+  {
+   "id": 523,
+   "tur": "html",
+   "tr": "“Oğlan doğsa râst ola ve ercümend ola.”"
+  },
+  {
+   "id": 524,
+   "tur": "html",
+   "tr": "Türkçesi: Bu günde doğan dürüst ve doğru sözlü olur, saygın ve değerli biri olur."
+  },
+  {
+   "id": 525,
+   "tur": "html",
+   "tr": "râst"
+  },
+  {
+   "id": 526,
+   "tur": "html",
+   "tr": "doğru, dürüst (bugün de “rast gelmek”te yaşar)"
+  },
+  {
+   "id": 527,
+   "tur": "html",
+   "tr": "ercümend"
+  },
+  {
+   "id": 528,
+   "tur": "html",
+   "tr": "değerli, saygın, şerefli"
+  },
+  {
+   "id": 529,
+   "tur": "html",
+   "tr": "On yedinci günün sözü iki Farsça kelimeyle kurulmuştur ve ikisi de dürüstlüğe ve itibara dairdir. <i>Râst</i>, “doğru, düz, dürüst” demektir; Türk müziğindeki “rast makamı” ve günlük dildeki “rast gelmek” bu kelimeden gelir. <i>Ercümend</i> ise “değerli, saygın, şerefli” anlamına gelir."
+  },
+  {
+   "id": 530,
+   "tur": "html",
+   "tr": "Bu iki kelime birlikte, sözü doğru olduğu için saygı gören bir insanı anlatır. Rûznâme bu günde doğana yalnızca iyi bir talih değil, bir karakter yazar: yalan söylemeyen ve bu yüzden değerli bulunan biri."
+  },
+  {
+   "id": 531,
+   "tur": "html",
+   "tr": "Gökte Ay dolunayın ardından yavaşça küçülmeye başlamıştır. Rûznâmenin bu güne yazdığı bir hüküm de dikkat çekicidir: kaçan ya da kaybolan biri çabuk geri döner. Küçülen Ay'ın ilk günlerinde, gidenin dönmesi ve kaybolanın bulunması üzerine bir söz yazılmıştır."
+  },
+  {
+   "id": 532,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin bu gün için bir olay anmaz."
+  },
+  {
+   "id": 533,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 534,
+   "tur": "html",
+   "tr": "Yolculuk, yeni elbise giymek ve kan aldırmak hayırlıdır."
+  },
+  {
+   "id": 535,
+   "tur": "html",
+   "tr": "Hasta çabuk iyileşir."
+  },
+  {
+   "id": 536,
+   "tur": "html",
+   "tr": "Kaçan hizmetkâr ya da kaybolan kişi çabuk geri döner."
+  },
+  {
+   "id": 537,
+   "tur": "html",
+   "tr": "Görülen rüya iki gün içinde çıkar."
+  },
+  {
+   "id": 538,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Şişkin Ay (küçülen)</b>. Dolunayın ardından küçülmeye başlayan disk. Akşamdan sonra doğar, sabah gökte kalır."
+  },
+  {
+   "id": 539,
+   "tur": "attr",
+   "tr": "Ayın 18. gününde Ay: Şişkin Ay (küçülen)",
+   "ad": "aria-label"
+  },
+  {
+   "id": 540,
+   "tur": "html",
+   "tr": "Ay'ın 18. Günü"
+  },
+  {
+   "id": 541,
+   "tur": "html",
+   "tr": "Sa'd · uğurlu gün"
+  },
+  {
+   "id": 542,
+   "tur": "html",
+   "tr": "“Oğlan doğsa &#x27;âlim ve zâhid ola, hıredmend ola, şerri az ola, düşmeni dost ola.”"
+  },
+  {
+   "id": 543,
+   "tur": "html",
+   "tr": "Türkçesi: Bu günde doğan bilgili olur, gönlünü dünyaya bağlamaz, akıllı olur, kimseye kötülüğü dokunmaz ve düşmanı bile dostu olur."
+  },
+  {
+   "id": 544,
+   "tur": "html",
+   "tr": "hıredmend"
+  },
+  {
+   "id": 545,
+   "tur": "html",
+   "tr": "akıllı, bilge, sağduyulu"
+  },
+  {
+   "id": 546,
+   "tur": "html",
+   "tr": "şerri az ola"
+  },
+  {
+   "id": 547,
+   "tur": "html",
+   "tr": "kötülüğü az olur"
+  },
+  {
+   "id": 548,
+   "tur": "html",
+   "tr": "düşmeni dost ola"
+  },
+  {
+   "id": 549,
+   "tur": "html",
+   "tr": "düşmanı bile dostu olur"
+  },
+  {
+   "id": 550,
+   "tur": "html",
+   "tr": "On sekizinci günün sözü, rûznâmenin en dokunaklı cümlesidir. Önce <i>âlim</i>, <i>zâhid</i> ve <i>hıredmend</i> gelir: bilgili, dünya hırsından uzak ve akıllı. Sonra iki dilek eklenir: <i>şerri az ola</i>, yani kimseye kötülüğü dokunmaz; ve en sonda <i>düşmeni dost ola</i>, yani düşmanı bile dostu olur."
+  },
+  {
+   "id": 551,
+   "tur": "html",
+   "tr": "<i>Hıredmend</i>, Farsça “akıl” anlamına gelen <i>hıred</i> kelimesinden türemiştir ve sağduyulu, bilge insan için kullanılır. Ama sözü unutulmaz kılan son cümledir. Rûznâme bu günde doğana düşmansız bir hayat yazmaz; düşmanını dosta çevirebilen bir karakter yazar."
+  },
+  {
+   "id": 552,
+   "tur": "html",
+   "tr": "Gökte Ay, dolunayın ardından üçüncü dördüncü gününde, hâlâ parlak ama küçülen bir disktir. Gece geç saatte doğudan yükselir ve sabaha kadar gökte kalır. Işığını yavaş yavaş bırakan bu Ay, rûznâmenin bu güne yazdığı “şerri az” dileğiyle de güzel bir uyum içindedir."
+  },
+  {
+   "id": 553,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin on sekizinci günü Hz. İshak&#x27;ın annesinin doğduğu gün olarak anar."
+  },
+  {
+   "id": 554,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 555,
+   "tur": "html",
+   "tr": "Yolculuk, hamama gitmek, şifalı ot içmek ve kolay işlere başlamak hayırlıdır."
+  },
+  {
+   "id": 556,
+   "tur": "html",
+   "tr": "Alım satım uygun görülür; tıraş olmak iyi sayılır."
+  },
+  {
+   "id": 557,
+   "tur": "html",
+   "tr": "Görülen rüya yedi gün içinde çıkar."
+  },
+  {
+   "id": 558,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Şişkin Ay (küçülen)</b>. Dolunayın ardından küçülmeye başlayan disk. Akşamdan sonra doğar, sabah gökte kalır."
+  },
+  {
+   "id": 559,
+   "tur": "attr",
+   "tr": "Ayın 19. gününde Ay: Şişkin Ay (küçülen)",
+   "ad": "aria-label"
+  },
+  {
+   "id": 560,
+   "tur": "html",
+   "tr": "Ay'ın 19. Günü"
+  },
+  {
+   "id": 561,
+   "tur": "html",
+   "tr": "Sa'd · uğurlu gün"
+  },
+  {
+   "id": 562,
+   "tur": "html",
+   "tr": "“Oğlan doğsa kademi mübârek ola, &#x27;ömri uzun ola.”"
+  },
+  {
+   "id": 563,
+   "tur": "html",
+   "tr": "Türkçesi: Bu günde doğanın ayağı uğurlu olur ve ömrü uzun olur."
+  },
+  {
+   "id": 564,
+   "tur": "html",
+   "tr": "kademi mübârek"
+  },
+  {
+   "id": 565,
+   "tur": "html",
+   "tr": "uğurlu ayaklı"
+  },
+  {
+   "id": 566,
+   "tur": "html",
+   "tr": "&#x27;ömri uzun ola"
+  },
+  {
+   "id": 567,
+   "tur": "html",
+   "tr": "ömrü uzun olur"
+  },
+  {
+   "id": 568,
+   "tur": "html",
+   "tr": "On dokuzuncu günün sözü iki güzel dileği birleştirir: <i>kademi mübârek</i> ve <i>ömri uzun</i>. Biri geldiği yere uğur getiren bir ayağı, diğeri uzun bir hayatı anlatır. Rûznâmede bu iki dileğin yan yana geldiği başka bir gün de yirmi altıncı gündür."
+  },
+  {
+   "id": 569,
+   "tur": "html",
+   "tr": "Bu günü özel kılan bir ayrıntı daha vardır: metin on dokuzuncu günü Lokman'ın doğduğu gün olarak anar. Lokman, İslam geleneğinde hikmetiyle ve şifa bilgisiyle tanınan bir bilgedir; “Lokman Hekim” adıyla bugün de halk arasında yaşar. Bu günün hükümlerinin şifalı ot içmek ve hastanın çabuk iyileşmesi üzerine olması da bu anlatıyla uyumludur."
+  },
+  {
+   "id": 570,
+   "tur": "html",
+   "tr": "Gökte Ay son dördüne yaklaşmaktadır; gece yarısına doğru doğudan yükselir ve sabah gökte kalır. Gündüz batı göğünde soluk bir yarım Ay olarak görülebilir."
+  },
+  {
+   "id": 571,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin on dokuzuncu günü Lokman&#x27;ın doğduğu gün olarak anar."
+  },
+  {
+   "id": 572,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 573,
+   "tur": "html",
+   "tr": "Ticaret, şifalı ot içmek ve kan aldırmak hayırlıdır."
+  },
+  {
+   "id": 574,
+   "tur": "html",
+   "tr": "Hasta çabuk iyileşir."
+  },
+  {
+   "id": 575,
+   "tur": "html",
+   "tr": "Görülen rüya on gün içinde çıkar."
+  },
+  {
+   "id": 576,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Şişkin Ay (küçülen)</b>. Dolunayın ardından küçülmeye başlayan disk. Akşamdan sonra doğar, sabah gökte kalır."
+  },
+  {
+   "id": 577,
+   "tur": "attr",
+   "tr": "Ayın 20. gününde Ay: Şişkin Ay (küçülen)",
+   "ad": "aria-label"
+  },
+  {
+   "id": 578,
+   "tur": "html",
+   "tr": "Ay'ın 20. Günü"
+  },
+  {
+   "id": 579,
+   "tur": "html",
+   "tr": "Sa'd · uğurlu gün"
+  },
+  {
+   "id": 580,
+   "tur": "html",
+   "tr": "“Oğlan doğsa şâ&#x27;ir ola.”"
+  },
+  {
+   "id": 581,
+   "tur": "html",
+   "tr": "Türkçesi: Bu günde doğan şair olur."
+  },
+  {
+   "id": 582,
+   "tur": "html",
+   "tr": "şâ&#x27;ir"
+  },
+  {
+   "id": 583,
+   "tur": "html",
+   "tr": "şair, söz ustası"
+  },
+  {
+   "id": 584,
+   "tur": "html",
+   "tr": "Yirminci günün sözü rûznâmenin en kısa ve belki de en romantik cümlesidir: <i>şâ'ir ola</i>. Bu günde doğan biri şair olur."
+  },
+  {
+   "id": 585,
+   "tur": "html",
+   "tr": "Osmanlı dünyasında şairlik yalnızca şiir yazmak değil, sözün ustası olmak demekti. Divan şairleri sarayda, medresede ve tekkede itibar görür; iyi söylenmiş bir beyit dilden dile dolaşırdı. Rûznâmenin bu günde doğana “şair” demesi, ona kelimelerle ve duygularla kurulan bir yetenek yazması anlamına gelir."
+  },
+  {
+   "id": 586,
+   "tur": "html",
+   "tr": "Gökte Ay son dördüne çok yakındır: diskin yarısından biraz fazlası aydınlıktır ve gece yarısına doğru doğudan yükselir. Gecenin en sessiz saatlerinde yükselen bu Ay, yazmaya, düşünmeye ve hayal kurmaya en uygun saatlerin Ay'ıdır."
+  },
+  {
+   "id": 587,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin yirminci günü Hz. İshak&#x27;ın duasının kabul olduğu gün olarak anar."
+  },
+  {
+   "id": 588,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 589,
+   "tur": "html",
+   "tr": "Yolculuk, yeni elbise giymek ve ev yapmak hayırlıdır; bu günde başlanan iş iyi gider."
+  },
+  {
+   "id": 590,
+   "tur": "html",
+   "tr": "Şifalı ot içmek ve kan aldırmak uygun görülmez."
+  },
+  {
+   "id": 591,
+   "tur": "html",
+   "tr": "Hasta çabuk iyileşir; görülen rüya artış ve bereket haber verir."
+  },
+  {
+   "id": 592,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Şişkin Ay (küçülen)</b>. Dolunayın ardından küçülmeye başlayan disk. Akşamdan sonra doğar, sabah gökte kalır."
+  },
+  {
+   "id": 593,
+   "tur": "attr",
+   "tr": "Ayın 21. gününde Ay: Son dördün",
+   "ad": "aria-label"
+  },
+  {
+   "id": 594,
+   "tur": "html",
+   "tr": "Ay'ın 21. Günü"
+  },
+  {
+   "id": 595,
+   "tur": "html",
+   "tr": "Nahs · dikkat günü"
+  },
+  {
+   "id": 596,
+   "tur": "html",
+   "tr": "“Oğlan doğsa yaşamaya.”"
+  },
+  {
+   "id": 597,
+   "tur": "html",
+   "tr": "Türkçesi: Metin bu günde doğan çocuğun yaşamayacağını yazar."
+  },
+  {
+   "id": 598,
+   "tur": "html",
+   "tr": "yaşamaya"
+  },
+  {
+   "id": 599,
+   "tur": "html",
+   "tr": "yaşamasın, yaşamaz (eski dilde olumsuz istek kipi)"
+  },
+  {
+   "id": 600,
+   "tur": "html",
+   "tr": "Yirmi birinci gün rûznâmenin beşinci nahs günüdür ve metnin en ağır cümlelerinden biri bu güne yazılmıştır: <i>oğlan doğsa yaşamaya</i>. Bugün bu sözü okuyan herkes bu satırları yaşayarak okuyor; bu da sözün ne olduğunu en açık biçimde gösterir."
+  },
+  {
+   "id": 601,
+   "tur": "html",
+   "tr": "Bu tür cümleleri anlamak için yazıldıkları dünyayı hatırlamak gerekir. Yüzyıllar boyunca bebek ölümleri çok yaygındı ve her doğum aynı zamanda büyük bir korkuydu. Rûznâmeler bu korkuyu belirli günlere bağlayarak anlatırdı. Metin yirmi birinci günü Nuh tufanıyla ilişkilendirir; bu yüzden bu gün için yazılan hükümler de suyla ilgilidir: su kenarında ve hamamda oturmamak."
+  },
+  {
+   "id": 602,
+   "tur": "html",
+   "tr": "Gökte Ay yirmi birinci günde çoğu zaman son dördün evresindedir: diskin tam yarısı aydınlıktır ve Ay gece yarısı civarında doğudan yükselip sabah göğünde kalır. İlk dördünün aynası olan bu evre, eski gözlemciler için de ayın ikinci yarısının dönüm noktasıydı."
+  },
+  {
+   "id": 603,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin yirmi birinci günü Nuh kavminin helak olduğu gün olarak anar."
+  },
+  {
+   "id": 604,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 605,
+   "tur": "html",
+   "tr": "Dünya işlerinin aksayacağı, yeni bir işe başlanmaması gerektiği yazılır."
+  },
+  {
+   "id": 606,
+   "tur": "html",
+   "tr": "Hamamda ya da su kenarında oturulmaması öğütlenir."
+  },
+  {
+   "id": 607,
+   "tur": "html",
+   "tr": "Görülen rüyanın aslı yoktur."
+  },
+  {
+   "id": 608,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Son dördün</b>. Diskin öbür yarısı aydınlık. Gece yarısı civarında doğar, sabah güney göğündedir."
+  },
+  {
+   "id": 609,
+   "tur": "attr",
+   "tr": "Ayın 22. gününde Ay: Son dördün",
+   "ad": "aria-label"
+  },
+  {
+   "id": 610,
+   "tur": "html",
+   "tr": "Ay'ın 22. Günü"
+  },
+  {
+   "id": 611,
+   "tur": "html",
+   "tr": "Sa'd · uğurlu gün"
+  },
+  {
+   "id": 612,
+   "tur": "html",
+   "tr": "“Oğlan doğsa bahtlu ola ve esbab çok olup kendü kavmine hâkim ola, hükmi yürüye.”"
+  },
+  {
+   "id": 613,
+   "tur": "html",
+   "tr": "Türkçesi: Bu günde doğan talihli olur, imkânları çok olur, kendi çevresinin önderi olur ve sözü geçer."
+  },
+  {
+   "id": 614,
+   "tur": "html",
+   "tr": "bahtlu"
+  },
+  {
+   "id": 615,
+   "tur": "html",
+   "tr": "bahtlı, talihli"
+  },
+  {
+   "id": 616,
+   "tur": "html",
+   "tr": "esbâb"
+  },
+  {
+   "id": 617,
+   "tur": "html",
+   "tr": "vasıtalar, imkânlar, araç gereç"
+  },
+  {
+   "id": 618,
+   "tur": "html",
+   "tr": "kendü kavmi"
+  },
+  {
+   "id": 619,
+   "tur": "html",
+   "tr": "kendi çevresi, kendi insanları"
+  },
+  {
+   "id": 620,
+   "tur": "html",
+   "tr": "hükmi yürüye"
+  },
+  {
+   "id": 621,
+   "tur": "html",
+   "tr": "hükmü yürür, sözü geçer"
+  },
+  {
+   "id": 622,
+   "tur": "html",
+   "tr": "Yirmi ikinci günün sözü, rûznâmenin en “güçlü” cümlesidir. Önce <i>bahtlu ola</i> gelir: talihli olur. Sonra <i>esbab çok olup</i>: imkânları, araç gereci, elinin altındaki vasıtalar çok olur. Ve sonunda <i>kendü kavmine hâkim ola, hükmi yürüye</i>: kendi çevresinin önderi olur, sözü geçer."
+  },
+  {
+   "id": 623,
+   "tur": "html",
+   "tr": "<i>Kavm</i> kelimesi burada bir halkı değil, insanın kendi çevresini, akrabalarını ve yakınlarını anlatır. Rûznâme bu günde doğana ailesinde, mahallesinde ya da işinde sözü dinlenen, çevresini toparlayan birinin rolünü yazar. <i>Hükmi yürüye</i> deyimi de bugün kullandığımız “sözü geçer” ifadesinin eski bir karşılığıdır."
+  },
+  {
+   "id": 624,
+   "tur": "html",
+   "tr": "Gökte Ay son dördünü geçmiştir; gece yarısından sonra doğar ve sabah göğünde güneyde durur. Rûznâme bu günü dilekler ve ticaret için hayırlı sayar ve kaybın çabuk bulunacağını yazar."
+  },
+  {
+   "id": 625,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin yirmi ikinci günü Hz. İbrahim&#x27;in doğduğu gün olarak anar."
+  },
+  {
+   "id": 626,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 627,
+   "tur": "html",
+   "tr": "Dilekte bulunmak, ticaret, şifalı ot içmek ve işe başlamak hayırlıdır; kan aldırmak uygun görülmez."
+  },
+  {
+   "id": 628,
+   "tur": "html",
+   "tr": "Kayıp çabuk bulunur."
+  },
+  {
+   "id": 629,
+   "tur": "html",
+   "tr": "Görülen rüya çabuk çıkar; hasta çabuk iyileşir."
+  },
+  {
+   "id": 630,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Son dördün</b>. Diskin öbür yarısı aydınlık. Gece yarısı civarında doğar, sabah güney göğündedir."
+  },
+  {
+   "id": 631,
+   "tur": "attr",
+   "tr": "Ayın 23. gününde Ay: Küçülen hilal",
+   "ad": "aria-label"
+  },
+  {
+   "id": 632,
+   "tur": "html",
+   "tr": "Ay'ın 23. Günü"
+  },
+  {
+   "id": 633,
+   "tur": "html",
+   "tr": "Uğurlu ama uyarılı"
+  },
+  {
+   "id": 634,
+   "tur": "html",
+   "tr": "“Oğlan doğsa kademi mübârek ola.”"
+  },
+  {
+   "id": 635,
+   "tur": "html",
+   "tr": "Türkçesi: Bu günde doğanın ayağı uğurlu olur."
+  },
+  {
+   "id": 636,
+   "tur": "html",
+   "tr": "kademi mübârek"
+  },
+  {
+   "id": 637,
+   "tur": "html",
+   "tr": "uğurlu ayaklı"
+  },
+  {
+   "id": 638,
+   "tur": "html",
+   "tr": "Yirmi üçüncü gün, rûznâmenin en ilginç günlerinden biridir: metin bu günü hem uğurlu sayar hem de içinde bir uğursuzluk bulunduğunu söyler. Bu yüzden onu ne tam olarak sa'd ne de nahs günleri arasında sayabiliriz; bu sayfada bu günü “uğurlu ama uyarılı” bir gün olarak işaretliyoruz."
+  },
+  {
+   "id": 639,
+   "tur": "html",
+   "tr": "Bu günde doğana yazılan söz ise tamamen iyidir: <i>kademi mübârek ola</i>. Rûznâmenin en sevdiği bu kalıp, burada bir uyarının yanına yerleştirilmiştir. Gün ikili bir hâl taşısa da, o günde doğan kişiye yazılan dilek uğurlu ayaktır."
+  },
+  {
+   "id": 640,
+   "tur": "html",
+   "tr": "Gökte Ay son dördünü geçmiş, sabah göğünde kalınca bir hilale dönmeye başlamıştır. Ay artık gece yarısından sonra doğar; erken kalkanlar onu güneş doğmadan önce doğu göğünde parlarken görür."
+  },
+  {
+   "id": 641,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin yirmi üçüncü günü Bünyamin&#x27;in doğduğu gün olarak anar."
+  },
+  {
+   "id": 642,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 643,
+   "tur": "html",
+   "tr": "Bina yapmak, nikâh ve ticaret hayırlıdır; baş yıkamak faydalı sayılır."
+  },
+  {
+   "id": 644,
+   "tur": "html",
+   "tr": "Hastanın durumu kaygı verir."
+  },
+  {
+   "id": 645,
+   "tur": "html",
+   "tr": "Görülen rüya çıkmaz; sadaka verilmesi öğütlenir."
+  },
+  {
+   "id": 646,
+   "tur": "html",
+   "tr": "Metin bu güne uğurlu dese de içinde uğursuzluk da bulunduğunu söyler ve dikkatli olmayı öğütler."
+  },
+  {
+   "id": 647,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Küçülen hilal</b>. Sabahları doğu göğünde incelen bir hilal; gün doğmadan önce görülür."
+  },
+  {
+   "id": 648,
+   "tur": "attr",
+   "tr": "Ayın 24. gününde Ay: Küçülen hilal",
+   "ad": "aria-label"
+  },
+  {
+   "id": 649,
+   "tur": "html",
+   "tr": "Ay'ın 24. Günü"
+  },
+  {
+   "id": 650,
+   "tur": "html",
+   "tr": "Nahs · dikkat günü"
+  },
+  {
+   "id": 651,
+   "tur": "html",
+   "tr": "“Oğlan doğsa dili uzun ola, gâyetle yavuz ola.”"
+  },
+  {
+   "id": 652,
+   "tur": "html",
+   "tr": "Türkçesi: Metin bu günde doğanın dilinin uzun ve huyunun çok sert olacağını yazar."
+  },
+  {
+   "id": 653,
+   "tur": "html",
+   "tr": "dili uzun"
+  },
+  {
+   "id": 654,
+   "tur": "html",
+   "tr": "sözü keskin, ağzı kalabalık, lafını esirgemeyen"
+  },
+  {
+   "id": 655,
+   "tur": "html",
+   "tr": "gâyetle"
+  },
+  {
+   "id": 656,
+   "tur": "html",
+   "tr": "son derece, pek çok"
+  },
+  {
+   "id": 657,
+   "tur": "html",
+   "tr": "yavuz"
+  },
+  {
+   "id": 658,
+   "tur": "html",
+   "tr": "eski Türkçede kötü, sert, çetin"
+  },
+  {
+   "id": 659,
+   "tur": "html",
+   "tr": "Yirmi dördüncü gün rûznâmenin altıncı nahs günüdür. Bu güne yazılan sözde, bugün başka bir anlamla kullandığımız eski bir kelime vardır: <i>yavuz</i>."
+  },
+  {
+   "id": 660,
+   "tur": "html",
+   "tr": "Bugün “yavuz” deyince aklımıza cesur, yiğit, güçlü biri gelir. Eski Türkçede ise yavuz önce “kötü, fena” anlamına geliyordu, zamanla “sert, çetin, yaman” anlamına kaydı. Rûznâme bu kelimeyi <i>dili uzun</i> deyimiyle birlikte kullanır; sözünü esirgemeyen, keskin dilli ve sert mizaçlı birini anlatır."
+  },
+  {
+   "id": 661,
+   "tur": "html",
+   "tr": "Gökte Ay yirmi dördüncü günde sabah göğünde ince bir hilaldir. Gece geç saatte doğar ve güneş doğarken doğu göğünde soluklaşarak kaybolur. Ayın bu son haftası, eski takvimlerde ayın “tükenmeye” yüz tuttuğu günler olarak görülürdü."
+  },
+  {
+   "id": 662,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin bu gün için bir olay anmaz."
+  },
+  {
+   "id": 663,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 664,
+   "tur": "html",
+   "tr": "İşe başlanmaması öğütlenir."
+  },
+  {
+   "id": 665,
+   "tur": "html",
+   "tr": "Hastalık korku verir; görülen rüya kaygı getirir."
+  },
+  {
+   "id": 666,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Küçülen hilal</b>. Sabahları doğu göğünde incelen bir hilal; gün doğmadan önce görülür."
+  },
+  {
+   "id": 667,
+   "tur": "attr",
+   "tr": "Ayın 25. gününde Ay: Küçülen hilal",
+   "ad": "aria-label"
+  },
+  {
+   "id": 668,
+   "tur": "html",
+   "tr": "Ay'ın 25. Günü"
+  },
+  {
+   "id": 669,
+   "tur": "html",
+   "tr": "Nahs · dikkat günü"
+  },
+  {
+   "id": 670,
+   "tur": "html",
+   "tr": "“Oğlan doğsa yaşamaya.”"
+  },
+  {
+   "id": 671,
+   "tur": "html",
+   "tr": "Türkçesi: Metin bu günde doğan çocuğun yaşamayacağını yazar."
+  },
+  {
+   "id": 672,
+   "tur": "html",
+   "tr": "yaşamaya"
+  },
+  {
+   "id": 673,
+   "tur": "html",
+   "tr": "yaşamasın, yaşamaz (eski dilde olumsuz istek kipi)"
+  },
+  {
+   "id": 674,
+   "tur": "html",
+   "tr": "Yirmi beşinci gün, rûznâmenin yedinci ve son nahs günüdür ve yirmi birinci günle aynı cümleyi taşır: <i>oğlan doğsa yaşamaya</i>. Aynı cümlenin iki farklı güne yazılmış olması, rûznâmelerin bir kalıplar sistemiyle çalıştığını da gösterir: nahs günlere tekrar tekrar aynı ağır sözler dağıtılırdı."
+  },
+  {
+   "id": 675,
+   "tur": "html",
+   "tr": "Bu sözü bugün yaşayan biri okuyor ve bu, sözün bir hüküm değil, bir korkunun dile gelmiş hâli olduğunu en açık biçimde gösteriyor. Rûznâmeyi değerli kılan da tam olarak budur: yüzyıllar önce insanların neden korktuğunu, neyi umduğunu ve günlerine nasıl anlam yüklediğini bugüne taşır."
+  },
+  {
+   "id": 676,
+   "tur": "html",
+   "tr": "Gökte Ay ayın sonuna yaklaşırken iyice incelmiş bir hilaldir ve yalnızca sabah erken saatlerde, güneş doğmadan önce doğu ufkunda görülür. Birkaç gün içinde tamamen kaybolacak, sonra yeni bir hilal olarak batı göğünde yeniden doğacaktır."
+  },
+  {
+   "id": 677,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 678,
+   "tur": "html",
+   "tr": "İşe başlanmaması öğütlenir."
+  },
+  {
+   "id": 679,
+   "tur": "html",
+   "tr": "Hastalık korku verir."
+  },
+  {
+   "id": 680,
+   "tur": "html",
+   "tr": "Görülen rüyanın uğursuzluk haber verdiği yazılır."
+  },
+  {
+   "id": 681,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Küçülen hilal</b>. Sabahları doğu göğünde incelen bir hilal; gün doğmadan önce görülür."
+  },
+  {
+   "id": 682,
+   "tur": "attr",
+   "tr": "Ayın 26. gününde Ay: Küçülen hilal",
+   "ad": "aria-label"
+  },
+  {
+   "id": 683,
+   "tur": "html",
+   "tr": "Ay'ın 26. Günü"
+  },
+  {
+   "id": 684,
+   "tur": "html",
+   "tr": "Sa'd · uğurlu gün"
+  },
+  {
+   "id": 685,
+   "tur": "html",
+   "tr": "“Oğlan doğsa kademi mübârek ola, &#x27;ömri uzun ola, sözi geçer ola.”"
+  },
+  {
+   "id": 686,
+   "tur": "html",
+   "tr": "Türkçesi: Bu günde doğanın ayağı uğurlu olur, ömrü uzun olur ve sözü geçer."
+  },
+  {
+   "id": 687,
+   "tur": "html",
+   "tr": "kademi mübârek"
+  },
+  {
+   "id": 688,
+   "tur": "html",
+   "tr": "uğurlu ayaklı"
+  },
+  {
+   "id": 689,
+   "tur": "html",
+   "tr": "sözi geçer ola"
+  },
+  {
+   "id": 690,
+   "tur": "html",
+   "tr": "sözü geçer, dinlenir"
+  },
+  {
+   "id": 691,
+   "tur": "html",
+   "tr": "Yirmi altıncı gün, nahs günlerin hemen ardından gelen ve rûznâmenin en cömert davrandığı günlerden biridir. Bu günde doğana tek bir değil, üç dilek yazılır: <i>kademi mübârek</i>, <i>ömri uzun</i> ve <i>sözi geçer</i>."
+  },
+  {
+   "id": 692,
+   "tur": "html",
+   "tr": "Bu günün hükümleri arasında bugün bile tanıdık gelecek bir öğüt vardır: <i>çocuğu mektebe vermek</i>. Rûznâme yirmi altıncı günü çocuğun okula başlaması için hayırlı sayar. Metnin bu güne yazdığı en geniş hüküm ise şudur: bu günde dilenen her dilek kabul olur."
+  },
+  {
+   "id": 693,
+   "tur": "html",
+   "tr": "Metin bu günü, karanlığın ardından gelen bir kurtuluş anlatısıyla ilişkilendirir. Gökte de benzer bir an yaşanır: Ay sabah göğünde son incelik hâlindedir ve birkaç gün içinde yeni bir döngüye başlayacaktır."
+  },
+  {
+   "id": 694,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin yirmi altıncı günü Hz. Musa&#x27;nın yardım gördüğü ve Firavun&#x27;un Nil&#x27;de boğulduğu gün olarak anar."
+  },
+  {
+   "id": 695,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 696,
+   "tur": "html",
+   "tr": "Bu günde dilenen her dileğin kabul olacağı yazılır."
+  },
+  {
+   "id": 697,
+   "tur": "html",
+   "tr": "Yolculuk, nikâh, çocuğu mektebe vermek ve şifalı ot içmek hayırlıdır."
+  },
+  {
+   "id": 698,
+   "tur": "html",
+   "tr": "Hasta çabuk iyileşir; görülen rüya izzet ve şeref haber verir."
+  },
+  {
+   "id": 699,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Küçülen hilal</b>. Sabahları doğu göğünde incelen bir hilal; gün doğmadan önce görülür."
+  },
+  {
+   "id": 700,
+   "tur": "attr",
+   "tr": "Ayın 27. gününde Ay: Küçülen hilal",
+   "ad": "aria-label"
+  },
+  {
+   "id": 701,
+   "tur": "html",
+   "tr": "Ay'ın 27. Günü"
+  },
+  {
+   "id": 702,
+   "tur": "html",
+   "tr": "Sa'd · uğurlu gün"
+  },
+  {
+   "id": 703,
+   "tur": "html",
+   "tr": "“Oğlan doğsa devletlüdür.”"
+  },
+  {
+   "id": 704,
+   "tur": "html",
+   "tr": "Türkçesi: Bu günde doğan talihlidir, saygındır."
+  },
+  {
+   "id": 705,
+   "tur": "html",
+   "tr": "devletlüdür"
+  },
+  {
+   "id": 706,
+   "tur": "html",
+   "tr": "talihlidir, saygındır, bahtı açıktır"
+  },
+  {
+   "id": 707,
+   "tur": "html",
+   "tr": "Yirmi yedinci günün sözü rûznâmede dikkat çeken bir dil değişikliği taşır. Diğer günlerin çoğunda “ola” diye biten dilek kipi kullanılırken, burada söz kesin bir hükümle biter: <i>devletlüdür</i>. Yani bu günde doğan talihli olsun değil, talihlidir."
+  },
+  {
+   "id": 708,
+   "tur": "html",
+   "tr": "Bu günün hükümleri arasında bugün de değerini koruyan bir öğüt vardır: <i>meşveret</i>, yani danışmak. Rûznâme yirmi yedinci günü bir konuyu başkalarıyla konuşup birlikte karar vermek için hayırlı sayar. Elbise biçtirmek ve yeni bir yardımcı edinmek de bu günün işleri arasındadır."
+  },
+  {
+   "id": 709,
+   "tur": "html",
+   "tr": "Gökte Ay ayın sonuna doğru sabahları ince bir hilal olarak görünür; bazen gündüz göğünde güneşe yakın, soluk bir yay hâlinde seçilebilir. Ay'ın neredeyse hiç ışık vermediği bu günler, yeni döngüden önceki son sessiz günlerdir."
+  },
+  {
+   "id": 710,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin yirmi yedinci günü Hz. Yakub&#x27;un doğduğu gün olarak anar."
+  },
+  {
+   "id": 711,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 712,
+   "tur": "html",
+   "tr": "Elbise biçtirmek, hizmetkâr tutmak ve danışmak (meşveret) hayırlıdır."
+  },
+  {
+   "id": 713,
+   "tur": "html",
+   "tr": "Baş yıkamak ve kan aldırmak uygun görülür; hamam ve şifalı ot ise uygun görülmez."
+  },
+  {
+   "id": 714,
+   "tur": "html",
+   "tr": "Hasta çabuk iyileşir; görülen rüya üç gün içinde çıkar."
+  },
+  {
+   "id": 715,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Küçülen hilal</b>. Sabahları doğu göğünde incelen bir hilal; gün doğmadan önce görülür."
+  },
+  {
+   "id": 716,
+   "tur": "attr",
+   "tr": "Ayın 28. gününde Ay: Ay&#x27;ın görünmediği günler",
+   "ad": "aria-label"
+  },
+  {
+   "id": 717,
+   "tur": "html",
+   "tr": "Ay'ın 28. Günü"
+  },
+  {
+   "id": 718,
+   "tur": "html",
+   "tr": "Sa'd · uğurlu gün"
+  },
+  {
+   "id": 719,
+   "tur": "html",
+   "tr": "“Bu günde oğlan doğsa hayırludur.”"
+  },
+  {
+   "id": 720,
+   "tur": "html",
+   "tr": "Türkçesi: Bu günde doğan hayırlı biridir."
+  },
+  {
+   "id": 721,
+   "tur": "html",
+   "tr": "hayırludur"
+  },
+  {
+   "id": 722,
+   "tur": "html",
+   "tr": "hayırlıdır, iyilik getirir"
+  },
+  {
+   "id": 723,
+   "tur": "html",
+   "tr": "Yirmi sekizinci günün sözü tek bir kelimeyle özetlenir: <i>hayırludur</i>. Bu günde doğan kişi, kendisi bir hayırdır; iyilik getirir."
+  },
+  {
+   "id": 724,
+   "tur": "html",
+   "tr": "Bu günün hükümleri arasında rûznâmenin en ilginç ayrıntılarından biri yer alır: bir şeyi toprağa gömmek uygun görülmez. Metin bu günü, servetiyle böbürlenen ve hazineleriyle birlikte yere geçirilen Kârûn'un hikâyesiyle ilişkilendirir; bu yüzden toprağa bir şey saklamak bu güne yakıştırılmaz. Buna karşılık ilim öğrenmek, yolculuk ve ticaret hayırlı sayılır."
+  },
+  {
+   "id": 725,
+   "tur": "html",
+   "tr": "Gökte yirmi sekizinci gün çoğu zaman Ay'ın neredeyse hiç görünmediği günlerden biridir. Ay güneşe çok yakındır ve ancak gün doğmadan hemen önce, ufkun hemen üstünde incecik bir çizgi olarak seçilebilir. Ay'ın görünmediği bu gecelerde gökyüzü en karanlık hâlindedir; yıldızları izlemek için yılın en güzel geceleri bunlardır."
+  },
+  {
+   "id": 726,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin yirmi sekizinci günü Kârûn&#x27;un yere geçirildiği gün olarak anar."
+  },
+  {
+   "id": 727,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 728,
+   "tur": "html",
+   "tr": "Yolculuk, ticaret ve ilim öğrenmek hayırlıdır."
+  },
+  {
+   "id": 729,
+   "tur": "html",
+   "tr": "Bir şeyi toprağa gömmek uygun görülmez."
+  },
+  {
+   "id": 730,
+   "tur": "html",
+   "tr": "Tıraş olmak ve baş yıkamak bedene güç verir."
+  },
+  {
+   "id": 731,
+   "tur": "html",
+   "tr": "Hastalık sekiz gün içinde karara bağlanır, geceleri rahat geçer; görülen rüya hayra çıkar."
+  },
+  {
+   "id": 732,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Ay&#x27;ın görünmediği günler</b>. Ay güneşe çok yakındır; çoğu zaman görünmez. Yeni ay (kavuşum) bu günlerde olur."
+  },
+  {
+   "id": 733,
+   "tur": "attr",
+   "tr": "Ayın 29. gününde Ay: Ay&#x27;ın görünmediği günler",
+   "ad": "aria-label"
+  },
+  {
+   "id": 734,
+   "tur": "html",
+   "tr": "Ay'ın 29. Günü"
+  },
+  {
+   "id": 735,
+   "tur": "html",
+   "tr": "Sa'd · uğurlu gün"
+  },
+  {
+   "id": 736,
+   "tur": "html",
+   "tr": "“Oğlan doğsa kademi mübârek ola.”"
+  },
+  {
+   "id": 737,
+   "tur": "html",
+   "tr": "Türkçesi: Bu günde doğanın ayağı uğurlu olur."
+  },
+  {
+   "id": 738,
+   "tur": "html",
+   "tr": "kademi mübârek"
+  },
+  {
+   "id": 739,
+   "tur": "html",
+   "tr": "uğurlu ayaklı, geldiği yere bereket getiren"
+  },
+  {
+   "id": 740,
+   "tur": "html",
+   "tr": "Yirmi dokuzuncu gün, rûznâmenin son günüdür ve metin ayı güzel bir dilekle kapatır: <i>kademi mübârek ola</i>. Rûznâmenin en sevdiği uğurlu ayak kalıbı, ayın son gününde bir kez daha tekrarlanır."
+  },
+  {
+   "id": 741,
+   "tur": "html",
+   "tr": "Bu günün hükümleri de ayın kapanışına yakışır: her işin hayırlı olacağı, evlenmenin iyi olacağı ve rızkın artacağı yazılır. Hicri aylar 29 ya da 30 gün sürdüğü için yirmi dokuzuncu gün bazen ayın son günü, bazen de sondan bir önceki gündür. Rûznâmede otuzuncu gün için ayrı bir hüküm bulunmaz."
+  },
+  {
+   "id": 742,
+   "tur": "html",
+   "tr": "Gökte Ay bu günde çoğu zaman tamamen görünmezdir: güneşle aynı yönde bulunur ve kavuşum anına, yani yeni aya çok yakındır. Eski takvimlerde ertesi akşam gözler batı ufkunda yeni hilali arardı. Hilal görülürse yeni ay başlar, görülmezse ay otuz güne tamamlanırdı."
+  },
+  {
+   "id": 743,
+   "tur": "html",
+   "tr": "<b>Metnin bu güne bağladığı anlatı:</b> Metin bu gün için bir olay anmaz."
+  },
+  {
+   "id": 744,
+   "tur": "html",
+   "tr": "<b>Rûznâmenin bu gün için öğütleri:</b>"
+  },
+  {
+   "id": 745,
+   "tur": "html",
+   "tr": "Her iş hayırlıdır; evlenmek iyi sayılır."
+  },
+  {
+   "id": 746,
+   "tur": "html",
+   "tr": "Görülen rüya on gün içinde çıkar."
+  },
+  {
+   "id": 747,
+   "tur": "html",
+   "tr": "Rızkın artacağı yazılır."
+  },
+  {
+   "id": 748,
+   "tur": "html",
+   "tr": "Gökyüzünde: <b>Ay&#x27;ın görünmediği günler</b>. Ay güneşe çok yakındır; çoğu zaman görünmez. Yeni ay (kavuşum) bu günlerde olur."
+  },
+  {
+   "id": 749,
+   "tur": "html",
+   "tr": "Hicri Güne Göre Ay Evreleri"
+  },
+  {
+   "id": 750,
+   "tur": "html",
+   "tr": "Hicri ay yeni hilalle başladığı için ayın günü ile Ay'ın evresi arasında sıkı bir bağ vardır. Aşağıdaki tablo her gün aralığında Ay'ın tipik görünüşünü özetler. Gerçek evre, ayın hangi gün başladığına ve doğum saatine göre bir iki gün kayabilir; araç senin doğum anındaki gerçek evreyi ayrıca hesaplar."
+  },
+  {
+   "id": 751,
+   "tur": "html",
+   "tr": "Hicri gün"
+  },
+  {
+   "id": 752,
+   "tur": "html",
+   "tr": "Ay evresi"
+  },
+  {
+   "id": 753,
+   "tur": "html",
+   "tr": "Gökyüzünde nasıl görünür?"
+  },
+  {
+   "id": 754,
+   "tur": "html",
+   "tr": "Hilal (yeni Ay&#x27;ın ilk günleri)"
+  },
+  {
+   "id": 755,
+   "tur": "html",
+   "tr": "Akşam batı göğünde ince bir yay. Güneş battıktan kısa süre sonra batar."
+  },
+  {
+   "id": 756,
+   "tur": "html",
+   "tr": "Büyüyen hilal"
+  },
+  {
+   "id": 757,
+   "tur": "html",
+   "tr": "Akşamları batı ve güneybatı göğünde belirgin bir hilal; gecenin ilk saatlerinde görünür."
+  },
+  {
+   "id": 758,
+   "tur": "html",
+   "tr": "İlk dördün"
+  },
+  {
+   "id": 759,
+   "tur": "html",
+   "tr": "Diskin yarısı aydınlık. Gün batımında güney göğünde durur, gece yarısı batar."
+  },
+  {
+   "id": 760,
+   "tur": "html",
+   "tr": "Şişkin Ay (büyüyen)"
+  },
+  {
+   "id": 761,
+   "tur": "html",
+   "tr": "Yarısından fazlası aydınlık. Akşam doğu-güneydoğuda yükselmiştir, gece yarısından sonra batar."
+  },
+  {
+   "id": 762,
+   "tur": "html",
+   "tr": "Dolunay"
+  },
+  {
+   "id": 763,
+   "tur": "html",
+   "tr": "Disk tamamen ya da neredeyse tamamen aydınlık. Gün batımında doğar, bütün gece gökte kalır."
+  },
+  {
+   "id": 764,
+   "tur": "html",
+   "tr": "Şişkin Ay (küçülen)"
+  },
+  {
+   "id": 765,
+   "tur": "html",
+   "tr": "Dolunayın ardından küçülmeye başlayan disk. Akşamdan sonra doğar, sabah gökte kalır."
+  },
+  {
+   "id": 766,
+   "tur": "html",
+   "tr": "Son dördün"
+  },
+  {
+   "id": 767,
+   "tur": "html",
+   "tr": "Diskin öbür yarısı aydınlık. Gece yarısı civarında doğar, sabah güney göğündedir."
+  },
+  {
+   "id": 768,
+   "tur": "html",
+   "tr": "Küçülen hilal"
+  },
+  {
+   "id": 769,
+   "tur": "html",
+   "tr": "Sabahları doğu göğünde incelen bir hilal; gün doğmadan önce görülür."
+  },
+  {
+   "id": 770,
+   "tur": "html",
+   "tr": "Ay&#x27;ın görünmediği günler"
+  },
+  {
+   "id": 771,
+   "tur": "html",
+   "tr": "Ay güneşe çok yakındır; çoğu zaman görünmez. Yeni ay (kavuşum) bu günlerde olur."
+  },
+  {
+   "id": 772,
+   "tur": "html",
+   "tr": "Ay'ın yaşı da ayrı bir bilgidir: son yeni Ay'dan, yani Ay'ın Güneş'le kavuşumundan bu yana geçen süredir. Hicri ayın birinci günü çoğu zaman Ay'ın bir buçuk iki günlük olduğu akşama denk gelir; çünkü kavuşumdan hemen sonra hilal gözle görülemeyecek kadar incedir. Bu yüzden araçta gördüğün “Ay'ın yaşı” ile “hicri gün” arasında genellikle bir iki günlük fark olur."
+  },
+  {
+   "id": 773,
+   "tur": "html",
+   "tr": "Doğduğun Gece Ay Hangi Konaktaydı?"
+  },
+  {
+   "id": 774,
+   "tur": "html",
+   "tr": "Ay, burç kuşağındaki yolculuğunu yaklaşık 27 gün 8 saatte tamamlar; yani her gece bir öncekinden yaklaşık 13 derece ileride durur. Eski Arap ve İslam gökbilimcileri bu yolu 28 eşit parçaya bölmüş ve her parçaya, içinde ya da yakınında bulunan parlak yıldızlardan gelen bir ad vermiştir. Bu parçalara <i>menâzil-i kamer</i>, yani “Ay'ın konakları” denir. Ay her gece bu konaklardan birinde konaklayan bir yolcu gibi düşünülmüştür."
+  },
+  {
+   "id": 775,
+   "tur": "html",
+   "tr": "Doğum saatini ve yerini girdiğinde araç, doğduğun anda Ay'ın burç kuşağındaki konumunu hesaplar ve hangi konakta bulunduğunu söyler. Konakların ayrıntılı anlamlarını, işaret yıldızlarını ve Ay'ın şu anda hangi konakta olduğunu gösteren çarkı <a href=\"/ruzname-nedir.html#menzil\">Rûznâme nedir?</a> yazımızda bulabilirsin."
+  },
+  {
+   "id": 776,
+   "tur": "html",
+   "tr": "Konak"
+  },
+  {
+   "id": 777,
+   "tur": "html",
+   "tr": "Anlamı"
+  },
+  {
+   "id": 778,
+   "tur": "html",
+   "tr": "Başladığı yer"
+  },
+  {
+   "id": 779,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-1\">Şeratân</a>"
+  },
+  {
+   "id": 780,
+   "tur": "html",
+   "tr": "İki işaret"
+  },
+  {
+   "id": 781,
+   "tur": "html",
+   "tr": "Koç 0°"
+  },
+  {
+   "id": 782,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-2\">Butayn</a>"
+  },
+  {
+   "id": 783,
+   "tur": "html",
+   "tr": "Küçük karın"
+  },
+  {
+   "id": 784,
+   "tur": "html",
+   "tr": "Koç 12°51′"
+  },
+  {
+   "id": 785,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-3\">Süreyyâ</a>"
+  },
+  {
+   "id": 786,
+   "tur": "html",
+   "tr": "Ülker; “küçük çokluk”"
+  },
+  {
+   "id": 787,
+   "tur": "html",
+   "tr": "Koç 25°43′"
+  },
+  {
+   "id": 788,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-4\">Debarân</a>"
+  },
+  {
+   "id": 789,
+   "tur": "html",
+   "tr": "Takip eden"
+  },
+  {
+   "id": 790,
+   "tur": "html",
+   "tr": "Boğa 8°34′"
+  },
+  {
+   "id": 791,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-5\">Hak&#x27;a</a>"
+  },
+  {
+   "id": 792,
+   "tur": "html",
+   "tr": "Beyaz leke"
+  },
+  {
+   "id": 793,
+   "tur": "html",
+   "tr": "Boğa 21°26′"
+  },
+  {
+   "id": 794,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-6\">Hen&#x27;a</a>"
+  },
+  {
+   "id": 795,
+   "tur": "html",
+   "tr": "Damga, iz"
+  },
+  {
+   "id": 796,
+   "tur": "html",
+   "tr": "İkizler 4°17′"
+  },
+  {
+   "id": 797,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-7\">Zirâ&#x27;</a>"
+  },
+  {
+   "id": 798,
+   "tur": "html",
+   "tr": "Dirsek, kol"
+  },
+  {
+   "id": 799,
+   "tur": "html",
+   "tr": "İkizler 17°09′"
+  },
+  {
+   "id": 800,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-8\">Nesre</a>"
+  },
+  {
+   "id": 801,
+   "tur": "html",
+   "tr": "Aralık, burun"
+  },
+  {
+   "id": 802,
+   "tur": "html",
+   "tr": "Yengeç 0°"
+  },
+  {
+   "id": 803,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-9\">Tarf</a>"
+  },
+  {
+   "id": 804,
+   "tur": "html",
+   "tr": "Bakış, göz"
+  },
+  {
+   "id": 805,
+   "tur": "html",
+   "tr": "Yengeç 12°51′"
+  },
+  {
+   "id": 806,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-10\">Cebhe</a>"
+  },
+  {
+   "id": 807,
+   "tur": "html",
+   "tr": "Alın"
+  },
+  {
+   "id": 808,
+   "tur": "html",
+   "tr": "Yengeç 25°43′"
+  },
+  {
+   "id": 809,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-11\">Zübre</a>"
+  },
+  {
+   "id": 810,
+   "tur": "html",
+   "tr": "Yele"
+  },
+  {
+   "id": 811,
+   "tur": "html",
+   "tr": "Aslan 8°34′"
+  },
+  {
+   "id": 812,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-12\">Sarfe</a>"
+  },
+  {
+   "id": 813,
+   "tur": "html",
+   "tr": "Değiştiren, döndüren"
+  },
+  {
+   "id": 814,
+   "tur": "html",
+   "tr": "Aslan 21°26′"
+  },
+  {
+   "id": 815,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-13\">Avvâ</a>"
+  },
+  {
+   "id": 816,
+   "tur": "html",
+   "tr": "Havlayan"
+  },
+  {
+   "id": 817,
+   "tur": "html",
+   "tr": "Başak 4°17′"
+  },
+  {
+   "id": 818,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-14\">Simâk</a>"
+  },
+  {
+   "id": 819,
+   "tur": "html",
+   "tr": "Silahsız (es-Simâkü&#x27;l-a&#x27;zel)"
+  },
+  {
+   "id": 820,
+   "tur": "html",
+   "tr": "Başak 17°09′"
+  },
+  {
+   "id": 821,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-15\">Gafr</a>"
+  },
+  {
+   "id": 822,
+   "tur": "html",
+   "tr": "Örtü"
+  },
+  {
+   "id": 823,
+   "tur": "html",
+   "tr": "Terazi 0°"
+  },
+  {
+   "id": 824,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-16\">Zübânâ</a>"
+  },
+  {
+   "id": 825,
+   "tur": "html",
+   "tr": "Kıskaçlar"
+  },
+  {
+   "id": 826,
+   "tur": "html",
+   "tr": "Terazi 12°51′"
+  },
+  {
+   "id": 827,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-17\">İklîl</a>"
+  },
+  {
+   "id": 828,
+   "tur": "html",
+   "tr": "Taç"
+  },
+  {
+   "id": 829,
+   "tur": "html",
+   "tr": "Terazi 25°43′"
+  },
+  {
+   "id": 830,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-18\">Kalb</a>"
+  },
+  {
+   "id": 831,
+   "tur": "html",
+   "tr": "Kalp"
+  },
+  {
+   "id": 832,
+   "tur": "html",
+   "tr": "Akrep 8°34′"
+  },
+  {
+   "id": 833,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-19\">Şevle</a>"
+  },
+  {
+   "id": 834,
+   "tur": "html",
+   "tr": "İğne, kuyruk ucu"
+  },
+  {
+   "id": 835,
+   "tur": "html",
+   "tr": "Akrep 21°26′"
+  },
+  {
+   "id": 836,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-20\">Neâim</a>"
+  },
+  {
+   "id": 837,
+   "tur": "html",
+   "tr": "Devekuşları"
+  },
+  {
+   "id": 838,
+   "tur": "html",
+   "tr": "Yay 4°17′"
+  },
+  {
+   "id": 839,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-21\">Belde</a>"
+  },
+  {
+   "id": 840,
+   "tur": "html",
+   "tr": "Şehir, yurt"
+  },
+  {
+   "id": 841,
+   "tur": "html",
+   "tr": "Yay 17°09′"
+  },
+  {
+   "id": 842,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-22\">Sa&#x27;dü&#x27;z-Zâbih</a>"
+  },
+  {
+   "id": 843,
+   "tur": "html",
+   "tr": "Kurban edenin talihi"
+  },
+  {
+   "id": 844,
+   "tur": "html",
+   "tr": "Oğlak 0°"
+  },
+  {
+   "id": 845,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-23\">Sa&#x27;dü Bula&#x27;</a>"
+  },
+  {
+   "id": 846,
+   "tur": "html",
+   "tr": "Yutanın talihi"
+  },
+  {
+   "id": 847,
+   "tur": "html",
+   "tr": "Oğlak 12°51′"
+  },
+  {
+   "id": 848,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-24\">Sa&#x27;dü&#x27;s-Suûd</a>"
+  },
+  {
+   "id": 849,
+   "tur": "html",
+   "tr": "Talihlerin talihi"
+  },
+  {
+   "id": 850,
+   "tur": "html",
+   "tr": "Oğlak 25°43′"
+  },
+  {
+   "id": 851,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-25\">Sa&#x27;dü&#x27;l-Ahbiye</a>"
+  },
+  {
+   "id": 852,
+   "tur": "html",
+   "tr": "Gizlilerin talihi"
+  },
+  {
+   "id": 853,
+   "tur": "html",
+   "tr": "Kova 8°34′"
+  },
+  {
+   "id": 854,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-26\">Fergu&#x27;l-Mukaddem</a>"
+  },
+  {
+   "id": 855,
+   "tur": "html",
+   "tr": "Ön kova ağzı"
+  },
+  {
+   "id": 856,
+   "tur": "html",
+   "tr": "Kova 21°26′"
+  },
+  {
+   "id": 857,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-27\">Fergu&#x27;l-Muahhar</a>"
+  },
+  {
+   "id": 858,
+   "tur": "html",
+   "tr": "Arka kova ağzı"
+  },
+  {
+   "id": 859,
+   "tur": "html",
+   "tr": "Balık 4°17′"
+  },
+  {
+   "id": 860,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html#menzil-28\">Batnü&#x27;l-Hût</a>"
+  },
+  {
+   "id": 861,
+   "tur": "html",
+   "tr": "Balığın karnı"
+  },
+  {
+   "id": 862,
+   "tur": "html",
+   "tr": "Balık 17°09′"
+  },
+  {
+   "id": 863,
+   "tur": "html",
+   "tr": "Hicri Ayların Adları"
+  },
+  {
+   "id": 864,
+   "tur": "html",
+   "tr": "Araç sonucunda doğduğun günün hicri ay adını da gösterir. On iki hicri ayın her birinin kendine özgü bir adı ve anlamı vardır; Osmanlı belgelerinde ve eski aile kayıtlarında bu adlar sık sık kısaltılarak yazılırdı."
+  },
+  {
+   "id": 865,
+   "tur": "html",
+   "tr": "Ay"
+  },
+  {
+   "id": 866,
+   "tur": "html",
+   "tr": "Kısaca"
+  },
+  {
+   "id": 867,
+   "tur": "html",
+   "tr": "Muharrem"
+  },
+  {
+   "id": 868,
+   "tur": "html",
+   "tr": "Hicri yılın ilk ayı. Adı “dokunulmaz, haram kılınmış” anlamına gelir; eski Arap geleneğinde savaşın yasak olduğu aylardandır. Aşure bu ayın onuncu günüdür."
+  },
+  {
+   "id": 869,
+   "tur": "html",
+   "tr": "Safer"
+  },
+  {
+   "id": 870,
+   "tur": "html",
+   "tr": "İkinci ay. Halk arasında uzun süre uğursuz sayılmış, “Safer&#x27;in sonu” ve “Safer&#x27;in kötülüğünden korunmak” için dualar edilmiştir."
+  },
+  {
+   "id": 871,
+   "tur": "html",
+   "tr": "Rebîülevvel"
+  },
+  {
+   "id": 872,
+   "tur": "html",
+   "tr": "Üçüncü ay. Adı “ilk bahar” demektir. Mevlid Kandili bu ayın on ikinci gecesidir."
+  },
+  {
+   "id": 873,
+   "tur": "html",
+   "tr": "Rebîülâhir"
+  },
+  {
+   "id": 874,
+   "tur": "html",
+   "tr": "Dördüncü ay. “Son bahar” anlamına gelir; Rebîülevvel&#x27;in ardından gelen ikinci bahar ayıdır."
+  },
+  {
+   "id": 875,
+   "tur": "html",
+   "tr": "Cemâziyelevvel"
+  },
+  {
+   "id": 876,
+   "tur": "html",
+   "tr": "Beşinci ay. Adının “kuraklığın, donmanın ilk ayı” anlamına geldiği düşünülür."
+  },
+  {
+   "id": 877,
+   "tur": "html",
+   "tr": "Cemâziyelâhir"
+  },
+  {
+   "id": 878,
+   "tur": "html",
+   "tr": "Altıncı ay. Cemâziyelevvel&#x27;in ardından gelen “ikinci” ay."
+  },
+  {
+   "id": 879,
+   "tur": "html",
+   "tr": "Receb"
+  },
+  {
+   "id": 880,
+   "tur": "html",
+   "tr": "Yedinci ay. Haram aylardan biridir; Regaib ve Miraç kandilleri bu aydadır. Üç Aylar Receb ile başlar."
+  },
+  {
+   "id": 881,
+   "tur": "html",
+   "tr": "Şâban"
+  },
+  {
+   "id": 882,
+   "tur": "html",
+   "tr": "Sekizinci ay. Berat Kandili bu ayın on beşinci gecesidir."
+  },
+  {
+   "id": 883,
+   "tur": "html",
+   "tr": "Ramazan"
+  },
+  {
+   "id": 884,
+   "tur": "html",
+   "tr": "Dokuzuncu ay. Oruç ayıdır; Kadir Gecesi bu aydadır. Ramazan&#x27;ın başlangıcı hilalin görülmesiyle belirlenirdi."
+  },
+  {
+   "id": 885,
+   "tur": "html",
+   "tr": "Şevvâl"
+  },
+  {
+   "id": 886,
+   "tur": "html",
+   "tr": "Onuncu ay. Ramazan Bayramı bu ayın ilk günüdür."
+  },
+  {
+   "id": 887,
+   "tur": "html",
+   "tr": "Zilkâde"
+  },
+  {
+   "id": 888,
+   "tur": "html",
+   "tr": "On birinci ay. Haram aylardandır; adı “oturma, yerleşme ayı” anlamına gelir."
+  },
+  {
+   "id": 889,
+   "tur": "html",
+   "tr": "Zilhicce"
+  },
+  {
+   "id": 890,
+   "tur": "html",
+   "tr": "On ikinci ve son ay. Hac bu ayda yapılır; Kurban Bayramı bu ayın onuncu günüdür."
+  },
+  {
+   "id": 891,
+   "tur": "html",
+   "tr": "Miladi–Hicri Tarih Çevirici"
+  },
+  {
+   "id": 892,
+   "tur": "html",
+   "tr": "Herhangi bir miladi tarihin hicri karşılığını ya da eski bir belgede gördüğün hicri tarihin miladi karşılığını buradan bulabilirsin. Hicri günün bir önceki akşam gün batımında başladığını unutma."
+  },
+  {
+   "id": 893,
+   "tur": "html",
+   "tr": "Tarih çevirici"
+  },
+  {
+   "id": 894,
+   "tur": "html",
+   "tr": "Miladi → Hicri"
+  },
+  {
+   "id": 895,
+   "tur": "html",
+   "tr": "Miladi tarih"
+  },
+  {
+   "id": 896,
+   "tur": "html",
+   "tr": "Hicri → Miladi"
+  },
+  {
+   "id": 897,
+   "tur": "html",
+   "tr": "Gün"
+  },
+  {
+   "id": 898,
+   "tur": "html",
+   "tr": "Ay"
+  },
+  {
+   "id": 899,
+   "tur": "html",
+   "tr": "Yıl"
+  },
+  {
+   "id": 900,
+   "tur": "html",
+   "tr": "Ailenle ve Arkadaşlarınla Karşılaştır"
+  },
+  {
+   "id": 901,
+   "tur": "html",
+   "tr": "Ailende kimlerin Ay takviminin aynı gününde doğduğunu merak ediyor musun? Yukarıdaki araçla birinin doğum gününü hesapla, sonra burada bir isim vererek listeye ekle. Liste yalnızca kendi cihazında tutulur ve doğum tarihi değil, yalnızca Ay takvimindeki gün kaydedilir."
+  },
+  {
+   "id": 902,
+   "tur": "html",
+   "tr": "Ay takvimi aile listesi"
+  },
+  {
+   "id": 903,
+   "tur": "html",
+   "tr": "Önce yukarıdaki araçla bir doğum gününü hesapla; sonra bu sonucu bir isimle listeye ekleyebilirsin."
+  },
+  {
+   "id": 904,
+   "tur": "attr",
+   "tr": "İsim, örn. Annem",
+   "ad": "placeholder"
+  },
+  {
+   "id": 905,
+   "tur": "attr",
+   "tr": "Listeye eklenecek isim",
+   "ad": "aria-label"
+  },
+  {
+   "id": 906,
+   "tur": "html",
+   "tr": "Listeye ekle"
+  },
+  {
+   "id": 907,
+   "tur": "html",
+   "tr": "Hicri Yaş ve Hicri Doğum Günü"
+  },
+  {
+   "id": 908,
+   "tur": "html",
+   "tr": "Hicri yıl Güneş yılından yaklaşık 11 gün kısa olduğu için, aynı süre boyunca yaşanan hicri yılların sayısı biraz daha fazladır. 32 Güneş yılı yaklaşık 33 hicri yıla denk gelir. Bu yüzden 33 yaşındaki biri hicri takvime göre 34 yaşına girmiş olabilir; 65 yaşındaki biri ise yaklaşık 67 hicri yıl yaşamıştır."
+  },
+  {
+   "id": 909,
+   "tur": "html",
+   "tr": "Hicri doğum günü de her yıl başka bir miladi tarihe düşer. Araç, sonuç bölümünde önümüzdeki yıllardaki hicri doğum günlerini miladi tarihleriyle birlikte listeler. Bu tarihleri kendi küçük kutlamaların, bir dua ya da bir iyilik için hatırlatıcı olarak kullanabilirsin."
+  },
+  {
+   "id": 910,
+   "tur": "html",
+   "tr": "Hicri doğum gününün miladi takvimdeki yolculuğu yaklaşık 33 yılda bir tamamlanır. Yani yaklaşık 33 yaşına geldiğinde hicri doğum günün, doğduğun miladi tarihe yeniden çok yakın bir güne denk gelir. Bu yıl, iki takvimin sende yeniden buluştuğu yıldır."
+  },
+  {
+   "id": 911,
+   "tur": "html",
+   "tr": "Bu Araç Nasıl Hesaplıyor?"
+  },
+  {
+   "id": 912,
+   "tur": "html",
+   "tr": "<b>Hicri tarih:</b> Doğum tarihin, tarayıcının içindeki Ümmü'l-Kurâ takvimiyle hicri tarihe çevrilir. Tarayıcın bu takvimi desteklemiyorsa 30 yıllık aritmetik hicri takvim kullanılır."
+  },
+  {
+   "id": 913,
+   "tur": "html",
+   "tr": "<b>Doğum yeri:</b> Yazdığın şehrin enlem ve boylamı ile saat dilimi bulunur. Yer yazılmazsa İstanbul esas alınır."
+  },
+  {
+   "id": 914,
+   "tur": "html",
+   "tr": "<b>Saat dilimi:</b> Doğum saatin, o tarihte doğum yerinde geçerli olan resmî saatle (yaz saati uygulamaları dahil) evrensel saate çevrilir."
+  },
+  {
+   "id": 915,
+   "tur": "html",
+   "tr": "<b>Gün batımı:</b> Doğduğun gün, doğum yerinde güneşin battığı an astronomik olarak hesaplanır. Doğumun gün batımından sonraysa hicri gün bir ileri alınır."
+  },
+  {
+   "id": 916,
+   "tur": "html",
+   "tr": "<b>Ay:</b> Doğum anında Ay'ın evresi, aydınlık oranı, yaşı, burcu ve 28 konaktan hangisinde olduğu hesaplanır."
+  },
+  {
+   "id": 917,
+   "tur": "html",
+   "tr": "<b>Rûznâme:</b> Bulunan hicri gün için rûznâmedeki söz, Türkçesi ve o günün bütün hükümleri gösterilir; bir önceki ve bir sonraki gün de yan yana verilir."
+  },
+  {
+   "id": 918,
+   "tur": "html",
+   "tr": "Bütün bu hesaplar senin cihazında, tarayıcının içinde yapılır. Doğum tarihin, saatin ve yerin hiçbir sunucuya gönderilmez. Paylaşım kartında da doğum tarihin yazmaz; yalnızca Ay takvimindeki günün görünür."
+  },
+  {
+   "id": 919,
+   "tur": "html",
+   "tr": "Sık Sorulan Sorular"
+  },
+  {
+   "id": 920,
+   "tur": "html",
+   "tr": "Ay takviminde kaçıncı gün doğduğumu nasıl öğrenirim?"
+  },
+  {
+   "id": 921,
+   "tur": "html",
+   "tr": "Bu sayfadaki araca doğum tarihini, biliyorsan doğum saatini ve doğum yerini yaz. Araç doğum tarihini hicri takvime çevirir, doğduğun yerde o akşam güneşin kaçta battığını hesaplar ve gün batımından sonra doğduysan seni bir sonraki hicri güne yerleştirir. Sonuçta Ay'ın kaçıncı gününde doğduğunu, o geceki Ay evresini ve rûznâmede o gün için yazılan sözü görürsün."
+  },
+  {
+   "id": 922,
+   "tur": "html",
+   "tr": "Hicri doğum tarihim nedir?"
+  },
+  {
+   "id": 923,
+   "tur": "html",
+   "tr": "Hicri doğum tarihin, doğduğun günün Ay'a dayanan hicri takvimdeki karşılığıdır; örneğin 23 Nisan 1990 günü hicri takvimde 27 Ramazan 1410'a denk gelir. Gün, ay ve yıl bu takvimde Güneş takviminden farklı işlediği için hicri doğum günün her yıl yaklaşık 11 gün erken gelir."
+  },
+  {
+   "id": 924,
+   "tur": "html",
+   "tr": "Akşam doğduysam hangi gün sayılır?"
+  },
+  {
+   "id": 925,
+   "tur": "html",
+   "tr": "Hicri takvimde gün gece yarısında değil, gün batımında başlar. Bu yüzden akşam güneş battıktan sonra doğduysan, doğumun hicri takvimde bir sonraki güne sayılır. Araç, doğduğun yerin o günkü gün batımı saatini hesaplayarak bunu kendiliğinden yapar."
+  },
+  {
+   "id": 926,
+   "tur": "html",
+   "tr": "Doğum saatimi bilmiyorsam ne olur?"
+  },
+  {
+   "id": 927,
+   "tur": "html",
+   "tr": "“Saatimi bilmiyorum” kutusunu işaretle. Sana gündüz mü akşam mı doğduğunu sorarız; bunu da bilmiyorsan araç iki ihtimali birlikte gösterir: gün batımından önce doğduysan bir gün, sonra doğduysan ertesi gün. İki günün sözünü de okuyabilirsin."
+  },
+  {
+   "id": 928,
+   "tur": "html",
+   "tr": "Sonuç neden bazı takvimlerden bir gün farklı çıkabiliyor?"
+  },
+  {
+   "id": 929,
+   "tur": "html",
+   "tr": "Hicri ayın ne zaman başladığı, hilalin gözle görülmesine ya da farklı hesap ölçütlerine bağlıdır. Bu araç Suudi Arabistan'ın resmî Ümmü'l-Kurâ takvimini kullanır; Türkiye'deki takvimler başka bir hesap ölçütü kullandığı için bazı aylar bir gün önce ya da sonra başlayabilir. Bu yüzden sonuçta bir önceki ve bir sonraki günü de gösteriyoruz."
+  },
+  {
+   "id": 930,
+   "tur": "html",
+   "tr": "Rûznâme nedir?"
+  },
+  {
+   "id": 931,
+   "tur": "html",
+   "tr": "Rûznâme Farsça “gün” anlamına gelen rûz ile “yazı, kitap” anlamına gelen nâme kelimelerinden oluşur. Osmanlı ve İslam dünyasında hem takvim anlamında kullanılmış hem de ayın her gününün uğurlu ya da uğursuz olduğunu, o gün hangi işlerin yapılıp yapılmayacağını anlatan metinlere ad olmuştur. Bu sayfadaki sözler böyle bir rûznâmeden alınmıştır."
+  },
+  {
+   "id": 932,
+   "tur": "html",
+   "tr": "Rûznâmede “oğlan doğsa” yazıyor; kız çocukları için de geçerli mi?"
+  },
+  {
+   "id": 933,
+   "tur": "html",
+   "tr": "Metin yazıldığı dönemin alışkanlığıyla çoğu günde “oğlan doğsa” diye başlar; ama 2. ve 15. günlerde açıkça “oğlan ve kız” ya da “oğul, kız” der. Bu metinlerde “oğlan” çoğu zaman genel olarak “doğan çocuk” yerine kullanılmıştır; bugün okurken sözü o gün doğan herkes için okumak metnin ruhuna uygundur."
+  },
+  {
+   "id": 934,
+   "tur": "html",
+   "tr": "“Ola” ne demek, beddua mı?"
+  },
+  {
+   "id": 935,
+   "tur": "html",
+   "tr": "Hayır. “Ola”, eski Türkçede “olsun, olur” anlamına gelen istek kipidir; bir dileği, bir temenniyi anlatır. “Bahtlu ola” “bahtlı olsun, talihli olur” demektir. Aynı kip “yaşamaya” gibi olumsuz sözlerde de kullanılır; bu durumda “yaşamasın, yaşamaz” anlamına gelir."
+  },
+  {
+   "id": 936,
+   "tur": "html",
+   "tr": "Nahs bir günde doğdum; bu kötü bir şey mi?"
+  },
+  {
+   "id": 937,
+   "tur": "html",
+   "tr": "Rûznâme her ayın 3, 5, 13, 16, 21, 24 ve 25. günlerini nahs, yani uğursuz sayar ve bu günlere sert sözler yazar. Bu sözler bir insanın karakterini belirlemek için değil, yüzyıllar önce günlere bir hâl yüklemek için yazılmış halk metinleridir. Metnin kendisi her günü “gaybı Allah bilür” diye bitirir; bu sayfada onları bir kehanet olarak değil, tarihî bir metin olarak sunuyoruz."
+  },
+  {
+   "id": 938,
+   "tur": "html",
+   "tr": "Ayın 30. gününde doğdum; hangi söz geçerli?"
+  },
+  {
+   "id": 939,
+   "tur": "html",
+   "tr": "Hicri aylar 29 ya da 30 gün çeker. Rûznâme 29. günde biter ve 30. gün için ayrı bir hüküm yazmaz. Bu durumda 29. günün sözünü okuyabilirsin; ayrıca takvimler arasındaki olası bir günlük fark yüzünden ertesi ayın 1. gününe de bakmanı öneririz."
+  },
+  {
+   "id": 940,
+   "tur": "html",
+   "tr": "Hicri doğum günüm neden her yıl değişiyor?"
+  },
+  {
+   "id": 941,
+   "tur": "html",
+   "tr": "Hicri yıl 12 kameri aydan oluşur ve yaklaşık 354 gün sürer; Güneş yılı ise yaklaşık 365 gündür. Bu 11 günlük fark yüzünden hicri doğum günün her yıl Güneş takviminde yaklaşık 11 gün geriye kayar ve yaklaşık 33 yılda bir yılın bütün mevsimlerini dolaşıp aynı tarihe yakın bir güne döner."
+  },
+  {
+   "id": 942,
+   "tur": "html",
+   "tr": "Hicri yaş nedir?"
+  },
+  {
+   "id": 943,
+   "tur": "html",
+   "tr": "Hicri yaş, doğduğun günden bu yana kaç hicri yıl geçtiğidir. Hicri yıl daha kısa olduğu için hicri yaş Güneş takvimine göre yaşından biraz büyüktür: 33 yaşına giren biri yaklaşık 34 hicri yıl yaşamış olur."
+  },
+  {
+   "id": 944,
+   "tur": "html",
+   "tr": "Ay&#x27;ın konağı (menzil) nedir?"
+  },
+  {
+   "id": 945,
+   "tur": "html",
+   "tr": "Ay, gökyüzündeki yolculuğunu yaklaşık 27,3 günde tamamlar. Eski gökbilimciler bu yolu 28 eşit parçaya bölmüş ve her birine bir ad vermiştir; Ay her gece bu “konaklardan” birinde durur gibi görünür. Araç, doğduğun anda Ay'ın hangi konakta olduğunu da hesaplar."
+  },
+  {
+   "id": 946,
+   "tur": "html",
+   "tr": "Doğum bilgilerim kaydediliyor mu?"
+  },
+  {
+   "id": 947,
+   "tur": "html",
+   "tr": "Hayır. Bütün hesaplar senin tarayıcında yapılır; doğum tarihin, saatin ve yerin hiçbir sunucuya gönderilmez ve kaydedilmez. Yalnızca doğum yerinin koordinatını bulmak için yazdığın şehir adı bir konum servisine sorulur. Aile listesine eklediğin isimler ve günler de yalnızca kendi cihazında tutulur."
+  },
+  {
+   "id": 948,
+   "tur": "html",
+   "tr": "Doğum tarihin kimliğinde yazar; Ay takvimindeki doğum günün ise gökyüzünde. O gece Ay'ın nasıl göründüğünü, eski bir rûznâmenin o gün doğan için ne yazdığını öğrenmek, kendi hikâyene yüzyıllık bir pencereden bakmak gibidir. Bu sözleri bir kehanet olarak değil, atalarımızın günlere yüklediği anlamların bir hatırası olarak oku."
+  },
+  {
+   "id": 949,
+   "tur": "html",
+   "tr": "Doğduğun anın gökyüzünün tamamını gör"
+  },
+  {
+   "id": 950,
+   "tur": "html",
+   "tr": "Ay takvimi doğum gününün yalnızca bir parçası. Doğum haritanda Güneş'in, Ay'ın ve bütün gezegenlerin yerini ücretsiz hesapla."
+  },
+  {
+   "id": 951,
+   "tur": "html",
+   "tr": "Doğum haritamı hesapla"
+  },
+  {
+   "id": 952,
+   "tur": "html",
+   "tr": "İlgili İçerikler"
+  },
+  {
+   "id": 953,
+   "tur": "html",
+   "tr": "<a href=\"/ruzname-nedir.html\">Rûznâme nedir?</a><a href=\"/ay-burcu-nedir.html\">Ay burcu nedir?</a><a href=\"/dogum-haritasi-hesaplama.html\">Doğum haritası hesaplama</a><a href=\"/lilith-burcu-hesaplama.html\">Lilith burcu hesaplama</a>"
+  },
+  {
+   "id": 954,
+   "tur": "html",
+   "tr": "Astro Yuvam içerikleri öz-farkındalık ve rehberlik amaçlıdır. Rûznâme sözleri tarihî bir metnin aktarımıdır; bir kehanet ya da karakter değerlendirmesi değildir."
+  },
+  {
+   "id": 955,
+   "tur": "html",
+   "tr": "Hicri tarih tarayıcıdaki Ümmü'l-Kurâ takvimiyle (desteklenmezse aritmetik hicri takvimle), gün batımı ve Ay'ın konumu astronomik hesaplarla tarayıcında hesaplanır. Rûznâme sözleri, “Hazâ Kitâb-ı Sultân Mahmûd” başlıklı mensur rûznâme nüshasının Latin harfli aktarımından alınmıştır."
+  },
+  {
+   "id": 956,
+   "tur": "html",
+   "tr": "← Tüm yazılar: Yıldız Günlüğü"
+  }
+ ]
+}

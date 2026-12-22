@@ -1,0 +1,871 @@
+{
+ "kaynak": "progresyon-analizi.html",
+ "parcalar": [
+  {
+   "id": 0,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "p[0]+\"__x\":(p[0]||\"index\")),u=[h+\"tema-acik.css\"].concat(/index$/.test(k)?[]:[h+\"tema/\"+k+\".css\"]);function y(){if(!document.getElementById(\"ay-tema-css\"))u.forEach(function(f,i){var l=document.createElement(\"link\");if(!i)l.id=\"ay-te"
+  },
+  {
+   "id": 1,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "+k+\".css\"]);function y(){if(!document.getElementById(\"ay-tema-css\"))u.forEach(function(f,i){var l=document.createElement(\"link\");if(!i)l.id=\"ay-tema-css\";l.rel=\"stylesheet\";l.href=f;document.head.appendChild(l)})}try{if(localStorage."
+  },
+  {
+   "id": 2,
+   "tur": "js",
+   "tr": "\"ay-tema\"",
+   "baglam": "ument.createElement(\"link\");if(!i)l.id=\"ay-tema-css\";l.rel=\"stylesheet\";l.href=f;document.head.appendChild(l)})}try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i"
+  },
+  {
+   "id": 3,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+  },
+  {
+   "id": 4,
+   "tur": "js",
+   "tr": "\"ay-tema\"",
+   "baglam": "etAttribute(\"data-tema\")!==\"acik\";if(a){y();d.setAttribute(\"data-tema\",\"acik\")}else d.removeAttribute(\"data-tema\");try{localStorage.setItem(\"ay-tema\",a?\"acik\":\"koyu\")}catch(x){}})})();"
+  },
+  {
+   "id": 5,
+   "tur": "title",
+   "tr": "Progresyon Raporu – Ruhsal Olgunlaşma Haritası ve Hayat Döngün, 12+ Sayfa PDF | Astro Yuvam"
+  },
+  {
+   "id": 6,
+   "tur": "attr",
+   "tr": "Sekonder progresyonla bugünkü seni okuyan rapor: hayat döngündeki yerin (8 lunasyon evresi), progres Ay&#x27;ın 3 yıllık duygusal takvimi, progres Güneş&#x27;in büyük eşikleri ve önümüzdeki 3 yılın dönüm noktaları tarihleriyle.",
+   "ad": "meta:description"
+  },
+  {
+   "id": 7,
+   "tur": "attr",
+   "tr": "Progresyon Raporu – Ruhsal Olgunlaşma Haritası ve Hayat Döngün, 12+ Sayfa PDF | Astro Yuvam",
+   "ad": "meta:og:title"
+  },
+  {
+   "id": 8,
+   "tur": "attr",
+   "tr": "Sekonder progresyonla bugünkü seni okuyan rapor: hayat döngündeki yerin (8 lunasyon evresi), progres Ay&#x27;ın 3 yıllık duygusal takvimi, progres Güneş&#x27;in büyük eşikleri ve önümüzdeki 3 yılın dönüm noktaları tarihleriyle.",
+   "ad": "meta:og:description"
+  },
+  {
+   "id": 9,
+   "tur": "jsonld",
+   "tr": [
+    "Kişiye Özel Progresyon Raporu",
+    "Sekonder progresyonla bugünkü seni okuyan rapor: hayat döngündeki yerin (8 lunasyon evresi), progres Ay'ın 3 yıllık duygusal takvimi, progres Güneş'in büyük eşikleri ve önümüzdeki 3 yılın dönüm noktaları tarihleriyle.",
+    "Astro Yuvam"
+   ]
+  },
+  {
+   "id": 10,
+   "tur": "attr",
+   "tr": "Astro Yuvam",
+   "ad": "meta:apple-mobile-web-app-title",
+   "hazir": "Astro Yuvam"
+  },
+  {
+   "id": 11,
+   "tur": "html",
+   "tr": "✦ ASTRO YUVAM",
+   "hazir": "✦ ASTRO YUVAM"
+  },
+  {
+   "id": 12,
+   "tur": "html",
+   "tr": "Keşfet <span class=\"am-caret\">▾</span>",
+   "hazir": "Explore <span class=\"am-caret\">▾</span>"
+  },
+  {
+   "id": 13,
+   "tur": "html",
+   "tr": "Burç Yorumları <span class=\"am-caret\">▾</span>",
+   "hazir": "Horoscopes <span class=\"am-caret\">▾</span>"
+  },
+  {
+   "id": 14,
+   "tur": "html",
+   "tr": "Yıldız Günlüğü",
+   "hazir": "Star Journal"
+  },
+  {
+   "id": 15,
+   "tur": "html",
+   "tr": "Giriş",
+   "hazir": "Log in"
+  },
+  {
+   "id": 16,
+   "tur": "html",
+   "tr": "Raporlar",
+   "hazir": "Reports"
+  },
+  {
+   "id": 17,
+   "tur": "attr",
+   "tr": "Aydınlık veya karanlık tema",
+   "ad": "aria-label",
+   "hazir": "Switch between light and dark theme"
+  },
+  {
+   "id": 18,
+   "tur": "attr",
+   "tr": "Aydınlık / karanlık tema",
+   "ad": "title",
+   "hazir": "Light / dark theme"
+  },
+  {
+   "id": 19,
+   "tur": "js",
+   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
+   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
+  },
+  {
+   "id": 20,
+   "tur": "js",
+   "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
+   "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
+  },
+  {
+   "id": 21,
+   "tur": "html",
+   "tr": "Progresyon · PDF Rapor"
+  },
+  {
+   "id": 22,
+   "tur": "html",
+   "tr": "Doğumdaki sen ve <em>bugünkü sen</em>"
+  },
+  {
+   "id": 23,
+   "tur": "html",
+   "tr": "Doğum haritan tohumsa, progresyon onun bugün hangi evrede olduğunu gösterir. Bu rapor <b style=\"color:var(--dh-ink)\">bugünkü seni</b> ve önündeki dönüm noktalarını tarihleriyle okur."
+  },
+  {
+   "id": 24,
+   "tur": "html",
+   "tr": "\n    <span><b>12+</b> sayfa</span><span>Natal + progres çift çark</span><span><b>8</b> evreden hangisindesin</span><span><b>3</b> yıllık duygusal takvim</span><span>E-postana <b>PDF</b></span><span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  "
+  },
+  {
+   "id": 25,
+   "tur": "html",
+   "tr": "<b>₺300</b> · tek seferlik ödeme"
+  },
+  {
+   "id": 26,
+   "tur": "html",
+   "tr": "✦ Raporumu Hazırlat"
+  },
+  {
+   "id": 27,
+   "tur": "html",
+   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin"
+  },
+  {
+   "id": 28,
+   "tur": "html",
+   "tr": "Tamamen kişiye özel"
+  },
+  {
+   "id": 29,
+   "tur": "html",
+   "tr": "Senin gerçek verinle baştan hesaplanır"
+  },
+  {
+   "id": 30,
+   "tur": "html",
+   "tr": "E-postana PDF"
+  },
+  {
+   "id": 31,
+   "tur": "html",
+   "tr": "Hazır olduğunda e-postana gönderilir"
+  },
+  {
+   "id": 32,
+   "tur": "html",
+   "tr": "Güvenli ödeme"
+  },
+  {
+   "id": 33,
+   "tur": "html",
+   "tr": "SSL şifreli · kart bilgisi saklanmaz"
+  },
+  {
+   "id": 34,
+   "tur": "html",
+   "tr": "Ömür boyu erişim"
+  },
+  {
+   "id": 35,
+   "tur": "html",
+   "tr": "PDF senin — istediğin zaman tekrar oku"
+  },
+  {
+   "id": 36,
+   "tur": "html",
+   "tr": "İlk sayfada net cevabın"
+  },
+  {
+   "id": 37,
+   "tur": "html",
+   "tr": "Raporun ilk sayfasında cevabın hazır: hayat döngündeki yerin, duygusal gündemin, olgunlaşan kimliğin ve önümüzdeki 3 yılın ana teması."
+  },
+  {
+   "id": 38,
+   "tur": "html",
+   "tr": "Kısa ve net cevap"
+  },
+  {
+   "id": 39,
+   "tur": "html",
+   "tr": "Şu an hayatının neresindesin"
+  },
+  {
+   "id": 40,
+   "tur": "html",
+   "tr": "Şu an hayat döngündeki yerin"
+  },
+  {
+   "id": 41,
+   "tur": "html",
+   "tr": "Yeni Ay evresi"
+  },
+  {
+   "id": 42,
+   "tur": "html",
+   "tr": "Tohum ekme, yeni bir hayat döngüsünün sezgisel başlangıcı"
+  },
+  {
+   "id": 43,
+   "tur": "html",
+   "tr": "Progres Ay'ın (duygusal gündemin)"
+  },
+  {
+   "id": 44,
+   "tur": "html",
+   "tr": "Başak · 8. ev"
+  },
+  {
+   "id": 45,
+   "tur": "html",
+   "tr": "Bu eve Eylül 2026'da girdi"
+  },
+  {
+   "id": 46,
+   "tur": "html",
+   "tr": "Progres Güneş'in"
+  },
+  {
+   "id": 47,
+   "tur": "html",
+   "tr": "Aslan"
+  },
+  {
+   "id": 48,
+   "tur": "html",
+   "tr": "Sıradaki burç: Başak — Ağustos 2047"
+  },
+  {
+   "id": 49,
+   "tur": "html",
+   "tr": "Önümüzdeki 3 yılın ana teması"
+  },
+  {
+   "id": 50,
+   "tur": "html",
+   "tr": "Progres Güneş → natal Plüton üçgen"
+  },
+  {
+   "id": 51,
+   "tur": "html",
+   "tr": "Tam: 19 Haziran 2027"
+  },
+  {
+   "id": 52,
+   "tur": "html",
+   "tr": "Örnek görünüm — seninki kendi doğum bilgilerinden hesaplanır."
+  },
+  {
+   "id": 53,
+   "tur": "html",
+   "tr": "Tam olarak ne alıyorsun?"
+  },
+  {
+   "id": 54,
+   "tur": "html",
+   "tr": "Raporun içindeki her bölümü satın almadan önce burada görüyorsun. Progresyon hızlı olayları değil, iç dünyanın yavaş ve derin dönüşümünü anlatır."
+  },
+  {
+   "id": 55,
+   "tur": "html",
+   "tr": "sayfa"
+  },
+  {
+   "id": 56,
+   "tur": "html",
+   "tr": "lunasyon evresi"
+  },
+  {
+   "id": 57,
+   "tur": "html",
+   "tr": "aylık takvim"
+  },
+  {
+   "id": 58,
+   "tur": "html",
+   "tr": "ana bölüm"
+  },
+  {
+   "id": 59,
+   "tur": "html",
+   "tr": "I"
+  },
+  {
+   "id": 60,
+   "tur": "html",
+   "tr": "Bugünkü Sen"
+  },
+  {
+   "id": 61,
+   "tur": "html",
+   "tr": "Doğum haritanla bugünkü progres haritanın karşılaştırması: burç değiştiren gezegenler ve yeni temalar."
+  },
+  {
+   "id": 62,
+   "tur": "html",
+   "tr": "Natal (iç) ve progres (dış) çift çark"
+  },
+  {
+   "id": 63,
+   "tur": "html",
+   "tr": "Burç değiştiren progres gezegenler"
+  },
+  {
+   "id": 64,
+   "tur": "html",
+   "tr": "Progres Yükselen ve MC"
+  },
+  {
+   "id": 65,
+   "tur": "html",
+   "tr": "II"
+  },
+  {
+   "id": 66,
+   "tur": "html",
+   "tr": "Hayat Döngündeki Yerin"
+  },
+  {
+   "id": 67,
+   "tur": "html",
+   "tr": "Progres Güneş–Ay döngüsünün 8 evresinden hangisindesin; son Yeni Ay'dan beri ne değişti."
+  },
+  {
+   "id": 68,
+   "tur": "html",
+   "tr": "İçinde bulunduğun evre ve başlangıç tarihi"
+  },
+  {
+   "id": 69,
+   "tur": "html",
+   "tr": "Son progres Yeni Ay"
+  },
+  {
+   "id": 70,
+   "tur": "html",
+   "tr": "Sıradaki Dolunay ve Yeni Ay"
+  },
+  {
+   "id": 71,
+   "tur": "html",
+   "tr": "8 evre görseli"
+  },
+  {
+   "id": 72,
+   "tur": "html",
+   "tr": "III"
+  },
+  {
+   "id": 73,
+   "tur": "html",
+   "tr": "Duygusal Gündemin: Progres Ay"
+  },
+  {
+   "id": 74,
+   "tur": "html",
+   "tr": "Progres Ay yaklaşık 2,5 yılda bir burç değiştirir; şu an nerede olduğu ve önümüzdeki 36 ayın takvimi."
+  },
+  {
+   "id": 75,
+   "tur": "html",
+   "tr": "Şu anki burç ve ev (giriş tarihiyle)"
+  },
+  {
+   "id": 76,
+   "tur": "html",
+   "tr": "Önümüzdeki 36 ayın burç ve ev geçişleri"
+  },
+  {
+   "id": 77,
+   "tur": "html",
+   "tr": "Her geçişin duygusal teması"
+  },
+  {
+   "id": 78,
+   "tur": "html",
+   "tr": "IV"
+  },
+  {
+   "id": 79,
+   "tur": "html",
+   "tr": "Kimliğin, Aşkın, İraden ve Zihnin"
+  },
+  {
+   "id": 80,
+   "tur": "html",
+   "tr": "Progres Güneş'in büyük eşikleri; progres Venüs, Mars ve Merkür'ün burç değişimleri ve istasyonları."
+  },
+  {
+   "id": 81,
+   "tur": "html",
+   "tr": "Progres Güneş'in burç değişimleri (yaşlarıyla)"
+  },
+  {
+   "id": 82,
+   "tur": "html",
+   "tr": "Progres Venüs, Mars, Merkür"
+  },
+  {
+   "id": 83,
+   "tur": "html",
+   "tr": "Progres istasyonlar: yön değiştiren temalar"
+  },
+  {
+   "id": 84,
+   "tur": "html",
+   "tr": "V"
+  },
+  {
+   "id": 85,
+   "tur": "html",
+   "tr": "Önümüzdeki 3 Yılın Dönüm Noktaları"
+  },
+  {
+   "id": 86,
+   "tur": "html",
+   "tr": "Progres gezegenlerin natal haritana yapacağı tam açılar — kesin tarihleriyle."
+  },
+  {
+   "id": 87,
+   "tur": "html",
+   "tr": "Önümüzdeki 36 ayın progres açıları"
+  },
+  {
+   "id": 88,
+   "tur": "html",
+   "tr": "Her birinin getirdiği tema"
+  },
+  {
+   "id": 89,
+   "tur": "html",
+   "tr": "Nasıl değerlendirilir"
+  },
+  {
+   "id": 90,
+   "tur": "html",
+   "tr": "Bu evreden en iyi geçmek için öneriler"
+  },
+  {
+   "id": 91,
+   "tur": "html",
+   "tr": "Teknik ek: progres konumlar ve takvim"
+  },
+  {
+   "id": 92,
+   "tur": "html",
+   "tr": "Satın almadan önce gör"
+  },
+  {
+   "id": 93,
+   "tur": "html",
+   "tr": "Raporun dilinden bir bölüm — hesaplanan her bulgu, sana ne söylediği ve ne yapabileceğinle birlikte anlatılıyor."
+  },
+  {
+   "id": 94,
+   "tur": "html",
+   "tr": "Rapordan bir bölüm"
+  },
+  {
+   "id": 95,
+   "tur": "html",
+   "tr": "Hayat Döngündeki Yerin: Yeni Ay Evresi"
+  },
+  {
+   "id": 96,
+   "tur": "html",
+   "tr": "Progres Güneş ile progres Ay, Kasım 2024'te yeniden buluştu: hayatının otuz yıllık büyük döngüsünde yeni bir sayfa açıldı. Bu evre dışarıdan çok sessiz görünür; ama içeride yeni bir hayat fikri, yeni bir “ben kimim” cevabı filizlenir."
+  },
+  {
+   "id": 97,
+   "tur": "html",
+   "tr": "Önümüzdeki üç buçuk yıl, acele sonuç almak için değil, tohumu doğru toprağa ekmek için. Eskisi kadar heyecan vermeyen alışkanlıklar kendiliğinden geride kalabilir; bunları zorla tutmak yerine, içinden gelen yeni yöne alan açmak bu evrenin anahtarıdır."
+  },
+  {
+   "id": 98,
+   "tur": "html",
+   "tr": "<span class=\"pill\">🌑 Lunasyon evresi</span><span class=\"pill\">🌙 Progres Ay</span><span class=\"pill\">📅 Dönüm noktaları</span>"
+  },
+  {
+   "id": 99,
+   "tur": "html",
+   "tr": "📄 3 sayfalık örnek raporu incele"
+  },
+  {
+   "id": 100,
+   "tur": "html",
+   "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle"
+  },
+  {
+   "id": 101,
+   "tur": "html",
+   "tr": "Peki bu rapor neye dayanıyor?"
+  },
+  {
+   "id": 102,
+   "tur": "html",
+   "tr": "Sekonder progresyon, doğumdan sonraki her günü hayatının bir yılına karşılık getirir. Tüm konumlar o güne göre gerçek efemerisle hesaplanır."
+  },
+  {
+   "id": 103,
+   "tur": "html",
+   "tr": "Sekonder progresyon"
+  },
+  {
+   "id": 104,
+   "tur": "html",
+   "tr": "“Bir gün = bir yıl” kuralıyla: bugünkü yaşın kadar gün sonrasının gerçek gökyüzü, senin bugünkü iç haritandır."
+  },
+  {
+   "id": 105,
+   "tur": "html",
+   "tr": "Progres köşeler"
+  },
+  {
+   "id": 106,
+   "tur": "html",
+   "tr": "Progres Yükselen ve MC, sağ açıklıkta Güneş yayı yöntemiyle hesaplanır."
+  },
+  {
+   "id": 107,
+   "tur": "html",
+   "tr": "Kesin tarihler"
+  },
+  {
+   "id": 108,
+   "tur": "html",
+   "tr": "Burç ve ev geçişleri, istasyonlar ve lunasyonlar ikiye bölme yöntemiyle gün hassasiyetinde bulunur."
+  },
+  {
+   "id": 109,
+   "tur": "html",
+   "tr": "Gerçek astronomik veri"
+  },
+  {
+   "id": 110,
+   "tur": "html",
+   "tr": "Gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile yüksek hassasiyetle hesaplanır. Tahmin yok — gerçek gökyüzü."
+  },
+  {
+   "id": 111,
+   "tur": "html",
+   "tr": "Kimler için?"
+  },
+  {
+   "id": 112,
+   "tur": "html",
+   "tr": "Bir geçiş dönemindeki"
+  },
+  {
+   "id": 113,
+   "tur": "html",
+   "tr": "“Artık eskisi gibi değilim” hissini anlamlandırmak isteyenlere."
+  },
+  {
+   "id": 114,
+   "tur": "html",
+   "tr": "İç yolculuğa önem veren"
+  },
+  {
+   "id": 115,
+   "tur": "html",
+   "tr": "Olaylardan çok iç dünyasının nasıl olgunlaştığını merak edenlere."
+  },
+  {
+   "id": 116,
+   "tur": "html",
+   "tr": "Doğum haritasını bilen"
+  },
+  {
+   "id": 117,
+   "tur": "html",
+   "tr": "Natal haritasının bugün hangi evrede çalıştığını görmek isteyenlere."
+  },
+  {
+   "id": 118,
+   "tur": "html",
+   "tr": "Nasıl çalışır?"
+  },
+  {
+   "id": 119,
+   "tur": "html",
+   "tr": "Üç adımda raporun e-postanda."
+  },
+  {
+   "id": 120,
+   "tur": "html",
+   "tr": "Bilgilerini gir"
+  },
+  {
+   "id": 121,
+   "tur": "html",
+   "tr": "Doğum tarihi, saati ve yerin. Progres Ay'ın ev geçişleri ve progres köşeler doğum saatine bağlı olduğu için doğum saati zorunludur."
+  },
+  {
+   "id": 122,
+   "tur": "html",
+   "tr": "Güvenle öde"
+  },
+  {
+   "id": 123,
+   "tur": "html",
+   "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz."
+  },
+  {
+   "id": 124,
+   "tur": "html",
+   "tr": "Hazır olunca e-postanda"
+  },
+  {
+   "id": 125,
+   "tur": "html",
+   "tr": "Raporun sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin."
+  },
+  {
+   "id": 126,
+   "tur": "html",
+   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=progresyon\">✦ Raporumu Hazırlat — ₺300</a>\n  "
+  },
+  {
+   "id": 127,
+   "tur": "html",
+   "tr": "Sıkça sorulan sorular",
+   "hazir": "Frequently asked questions"
+  },
+  {
+   "id": 128,
+   "tur": "html",
+   "tr": "Aklına takılanların cevabı burada."
+  },
+  {
+   "id": 129,
+   "tur": "html",
+   "tr": "Satın almadan önce örnek rapor görebilir miyim?"
+  },
+  {
+   "id": 130,
+   "tur": "html",
+   "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır."
+  },
+  {
+   "id": 131,
+   "tur": "html",
+   "tr": "Transit raporundan farkı ne?"
+  },
+  {
+   "id": 132,
+   "tur": "html",
+   "tr": "Transit raporu gökyüzündeki gezegenlerin bugün haritana dokunuşunu, yani dışarıdan gelen olayları anlatır. Progresyon ise haritanın kendi içinden olgunlaşmasını, iç dünyanın yavaş ve derin dönüşümünü okur. İkisi birbirini tamamlar."
+  },
+  {
+   "id": 133,
+   "tur": "html",
+   "tr": "Doğum saatim olmadan alabilir miyim?"
+  },
+  {
+   "id": 134,
+   "tur": "html",
+   "tr": "Bu rapor için doğum saati zorunludur. Progres Ay'ın ev geçişleri, progres Yükselen ve MC doğum saatine bağlıdır."
+  },
+  {
+   "id": 135,
+   "tur": "html",
+   "tr": "Hangi yaş için uygun?"
+  },
+  {
+   "id": 136,
+   "tur": "html",
+   "tr": "Her yaş için. Rapor bugünkü yaşına göre hesaplanır; genç biri için ilk büyük eşikleri, olgun biri için yaşadığı dönüşümün anlamını öne çıkarır."
+  },
+  {
+   "id": 137,
+   "tur": "html",
+   "tr": "Raporum ne kadar sürede gelir?"
+  },
+  {
+   "id": 138,
+   "tur": "html",
+   "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir. Gelen kutunda göremezsen spam / gereksiz ya da \"Tanıtımlar\" klasörünü kontrol etmeyi unutma."
+  },
+  {
+   "id": 139,
+   "tur": "html",
+   "tr": "Rapor hangi formatta ve ne kadar uzunlukta geliyor?"
+  },
+  {
+   "id": 140,
+   "tur": "html",
+   "tr": "Rapor e-postana PDF olarak gelir ve 12+ sayfadır (verinin yoğunluğuna göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsin."
+  },
+  {
+   "id": 141,
+   "tur": "html",
+   "tr": "Ödeme güvenli mi?"
+  },
+  {
+   "id": 142,
+   "tur": "html",
+   "tr": "Evet. Ödemen güvenli ödeme altyapısı üzerinden, SSL şifrelemeyle alınır; kart bilgilerin tarafımızca saklanmaz. Bilgilerin yalnızca raporunu hazırlamak için kullanılır, üçüncü kişilerle paylaşılmaz."
+  },
+  {
+   "id": 143,
+   "tur": "html",
+   "tr": "İade veya iptal mümkün mü?"
+  },
+  {
+   "id": 144,
+   "tur": "html",
+   "tr": "Raporlar sana özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>."
+  },
+  {
+   "id": 145,
+   "tur": "attr",
+   "tr": "Konuyu yakından tanı",
+   "ad": "aria-label"
+  },
+  {
+   "id": 146,
+   "tur": "html",
+   "tr": "Konuyu yakından tanı"
+  },
+  {
+   "id": 147,
+   "tur": "html",
+   "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır."
+  },
+  {
+   "id": 148,
+   "tur": "html",
+   "tr": "<a href=\"/dolunay-yeni-ay-ay-dongusu.html\">Ay döngüsü rehberi</a><a href=\"/ay-burcu-nedir.html\">Ay burcu nedir?</a><a href=\"/saturn-astrolojide.html\">Satürn astrolojide</a>"
+  },
+  {
+   "id": 149,
+   "tur": "attr",
+   "tr": "Bu konuyla ilgili kişiye özel raporlar",
+   "ad": "aria-label",
+   "hazir": "Personal reports on this topic"
+  },
+  {
+   "id": 150,
+   "tur": "html",
+   "tr": "Tamamlayıcı raporlar"
+  },
+  {
+   "id": 151,
+   "tur": "html",
+   "tr": "Bu raporla birlikte iyi gider"
+  },
+  {
+   "id": 152,
+   "tur": "html",
+   "tr": "<b>Solar Return (Kişisel Yıl Haritası)</b><span>Doğum gününden doğum gününe kişisel yeni yılının haritası ve temaları.</span><em>14+ sayfa PDF · ₺200</em>"
+  },
+  {
+   "id": 153,
+   "tur": "html",
+   "tr": "<b>Karmik Harita</b><span>Ay Düğümleri, Satürn, Chiron ve 12. ev ile ruh görevin; karmik eşiklerin yaşlarıyla birlikte.</span><em>13+ sayfa PDF · ₺300</em>"
+  },
+  {
+   "id": 154,
+   "tur": "html",
+   "tr": "Tüm raporlar ve fiyatları →",
+   "hazir": "All reports and prices →"
+  },
+  {
+   "id": 155,
+   "tur": "html",
+   "tr": "Tohum hangi evrede?"
+  },
+  {
+   "id": 156,
+   "tur": "html",
+   "tr": "Doğduğun anın gökyüzü seninle birlikte büyüyor. Bugün hangi evrede olduğunu birlikte okuyalım."
+  },
+  {
+   "id": 157,
+   "tur": "html",
+   "tr": "<b>₺300</b> · tek seferlik ödeme"
+  },
+  {
+   "id": 158,
+   "tur": "html",
+   "tr": "✦ Raporumu Hazırlat"
+  },
+  {
+   "id": 159,
+   "tur": "html",
+   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin"
+  },
+  {
+   "id": 160,
+   "tur": "html",
+   "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  "
+  },
+  {
+   "id": 161,
+   "tur": "html",
+   "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n"
+  },
+  {
+   "id": 162,
+   "tur": "attr",
+   "tr": "Çerez bilgilendirmesi",
+   "ad": "aria-label",
+   "hazir": "Cookie notice"
+  },
+  {
+   "id": 163,
+   "tur": "html",
+   "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
+   "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
+  },
+  {
+   "id": 164,
+   "tur": "html",
+   "tr": "Tamam",
+   "hazir": "Got it"
+  },
+  {
+   "id": 165,
+   "tur": "js",
+   "tr": "\"ay-cerez\"",
+   "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"
+  }
+ ]
+}

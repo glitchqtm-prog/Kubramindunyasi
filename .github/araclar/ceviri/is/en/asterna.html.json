@@ -1,0 +1,542 @@
+{
+ "kaynak": "asterna.html",
+ "parcalar": [
+  {
+   "id": 0,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "p[0]+\"__x\":(p[0]||\"index\")),u=[h+\"tema-acik.css\"].concat(/index$/.test(k)?[]:[h+\"tema/\"+k+\".css\"]);function y(){if(!document.getElementById(\"ay-tema-css\"))u.forEach(function(f,i){var l=document.createElement(\"link\");if(!i)l.id=\"ay-te"
+  },
+  {
+   "id": 1,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "+k+\".css\"]);function y(){if(!document.getElementById(\"ay-tema-css\"))u.forEach(function(f,i){var l=document.createElement(\"link\");if(!i)l.id=\"ay-tema-css\";l.rel=\"stylesheet\";l.href=f;document.head.appendChild(l)})}try{if(localStorage."
+  },
+  {
+   "id": 2,
+   "tur": "js",
+   "tr": "\"ay-tema\"",
+   "baglam": "ument.createElement(\"link\");if(!i)l.id=\"ay-tema-css\";l.rel=\"stylesheet\";l.href=f;document.head.appendChild(l)})}try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i"
+  },
+  {
+   "id": 3,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+  },
+  {
+   "id": 4,
+   "tur": "js",
+   "tr": "\"ay-tema\"",
+   "baglam": "etAttribute(\"data-tema\")!==\"acik\";if(a){y();d.setAttribute(\"data-tema\",\"acik\")}else d.removeAttribute(\"data-tema\");try{localStorage.setItem(\"ay-tema\",a?\"acik\":\"koyu\")}catch(x){}})})();"
+  },
+  {
+   "id": 5,
+   "tur": "title",
+   "tr": "Asterna — Astro Yuvam'ın Astroloji &amp; Numeroloji Yapay Zekâ Rehberi"
+  },
+  {
+   "id": 6,
+   "tur": "attr",
+   "tr": "Asterna, yalnızca astroloji ve numeroloji için tasarlanmış uzman yapay zekâ rehberi. Doğum haritasından Kader Matrisi'ne her dalda bilgili; Astro Yuvam'ın profesyonel rapor yöntemiyle beslenir, gerçek hesaplanmış veriyi okur. Üyeysen kendi raporunu birlikte derinlemesine inceler.",
+   "ad": "meta:description"
+  },
+  {
+   "id": 7,
+   "tur": "attr",
+   "tr": "Asterna — Astro Yuvam'ın Astroloji &amp; Numeroloji Yapay Zekâ Rehberi",
+   "ad": "meta:og:title"
+  },
+  {
+   "id": 8,
+   "tur": "attr",
+   "tr": "Yalnızca astroloji ve numerolojiye odaklı uzman yapay zekâ rehberi. Her dalda bilgili, gerçek veriyle çalışır, üyelere özel rapor analizi yapar.",
+   "ad": "meta:og:description"
+  },
+  {
+   "id": 9,
+   "tur": "attr",
+   "tr": "Astro Yuvam",
+   "ad": "meta:apple-mobile-web-app-title",
+   "hazir": "Astro Yuvam"
+  },
+  {
+   "id": 10,
+   "tur": "html",
+   "tr": "✦ ASTRO YUVAM",
+   "hazir": "✦ ASTRO YUVAM"
+  },
+  {
+   "id": 11,
+   "tur": "html",
+   "tr": "Keşfet <span class=\"am-caret\">▾</span>",
+   "hazir": "Explore <span class=\"am-caret\">▾</span>"
+  },
+  {
+   "id": 12,
+   "tur": "html",
+   "tr": "Burç Yorumları <span class=\"am-caret\">▾</span>",
+   "hazir": "Horoscopes <span class=\"am-caret\">▾</span>"
+  },
+  {
+   "id": 13,
+   "tur": "html",
+   "tr": "Yıldız Günlüğü",
+   "hazir": "Star Journal"
+  },
+  {
+   "id": 14,
+   "tur": "html",
+   "tr": "Giriş",
+   "hazir": "Log in"
+  },
+  {
+   "id": 15,
+   "tur": "html",
+   "tr": "Raporlar",
+   "hazir": "Reports"
+  },
+  {
+   "id": 16,
+   "tur": "attr",
+   "tr": "Aydınlık veya karanlık tema",
+   "ad": "aria-label",
+   "hazir": "Switch between light and dark theme"
+  },
+  {
+   "id": 17,
+   "tur": "attr",
+   "tr": "Aydınlık / karanlık tema",
+   "ad": "title",
+   "hazir": "Light / dark theme"
+  },
+  {
+   "id": 18,
+   "tur": "js",
+   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
+   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
+  },
+  {
+   "id": 19,
+   "tur": "js",
+   "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
+   "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
+  },
+  {
+   "id": 20,
+   "tur": "html",
+   "tr": "Asterna · Astro Yuvam'ın Yapay Zekâ Rehberi"
+  },
+  {
+   "id": 21,
+   "tur": "html",
+   "tr": "Merhaba, ben <em>Asterna</em>."
+  },
+  {
+   "id": 22,
+   "tur": "html",
+   "tr": "Ben genel bir sohbet botu değilim. Tek bir dünya için varım: <b style=\"color:var(--as-ink)\">astroloji ve numeroloji</b>. Doğum haritanın en ince açısından Kader Matrisi'nin gizli hatlarına kadar; sana doğru raporu bulur, ücretsiz araçları gösterir, merak ettiğin her şeyi sade bir dille anlatırım. Üyeysen, senin <b style=\"color:var(--as-ink)\">gerçek raporunu</b> birlikte satır satır okuruz."
+  },
+  {
+   "id": 23,
+   "tur": "html",
+   "tr": "\n    <span><b>2</b> alan · Astroloji + Numeroloji</span>\n    <span>Her <b>dalda</b> bilgili</span>\n    <span>Gerçek <b>hesaplanmış</b> veriyle</span>\n    <span>Üyelere <b>rapor analizi</b></span>\n    <span><b>7/24</b> yanında</span>\n  "
+  },
+  {
+   "id": 24,
+   "tur": "html",
+   "tr": "✦ Asterna'ya bir şey sor"
+  },
+  {
+   "id": 25,
+   "tur": "html",
+   "tr": "Sağ alt köşedeki ✦ balonundan her sayfada açılır · ücretsiz"
+  },
+  {
+   "id": 26,
+   "tur": "html",
+   "tr": "Asterna tam olarak nedir?"
+  },
+  {
+   "id": 27,
+   "tur": "html",
+   "tr": "Yapay zekâların her birinin bir uzmanlık dünyası var. Asterna'nınki astroloji ve numeroloji."
+  },
+  {
+   "id": 28,
+   "tur": "html",
+   "tr": "Asterna, Astro Yuvam'ın <strong>yıldızlardan doğmuş rehber karakteri</strong> ve aynı zamanda astroloji-numeroloji için özel olarak hazırlanmış bir <strong>yapay zekâ danışmanıdır</strong>. Her konuda konuşan genel bir asistan değil; bilerek ve isteyerek tek bir alana odaklandı."
+  },
+  {
+   "id": 29,
+   "tur": "html",
+   "tr": "Bu odak, onu güçlü kılan şey. Çünkü Asterna, raporlarımızı üreten <strong>aynı profesyonel yöntem ve bilgiyle beslenir</strong>: gerçek gök verisi (Swiss Ephemeris + Placidus), 22 Büyük Arkana'nın matris sistemi ve Astro Yuvam'ın tüm içerikleri. Uydurmaz — okur."
+  },
+  {
+   "id": 30,
+   "tur": "html",
+   "tr": "Ve en özel yanı: üyeysen ve bizden rapor aldıysan, Asterna <strong>senin o gerçek raporunu</strong> açıp sana özel, derinlemesine konuşabilir. Genel bir yorum değil; tam da senin haritan."
+  },
+  {
+   "id": 31,
+   "tur": "html",
+   "tr": "Nelerde uzman?"
+  },
+  {
+   "id": 32,
+   "tur": "html",
+   "tr": "Astrolojinin ve numerolojinin dallarını tek tek bilir; terimi doğru kullanır, gerekince tek cümleyle sadeleştirir."
+  },
+  {
+   "id": 33,
+   "tur": "html",
+   "tr": "Astroloji"
+  },
+  {
+   "id": 34,
+   "tur": "html",
+   "tr": "Doğum anının gökyüzünü bütün katmanlarıyla okur."
+  },
+  {
+   "id": 35,
+   "tur": "html",
+   "tr": "<b>Doğum haritası (natal):</b> Güneş, Ay, Yükselen ve gerçek kimlik"
+  },
+  {
+   "id": 36,
+   "tur": "html",
+   "tr": "<b>Gezegenler &amp; 12 ev:</b> her yaşam alanının haritadaki karşılığı"
+  },
+  {
+   "id": 37,
+   "tur": "html",
+   "tr": "<b>Açılar:</b> kavuşum, karşıt, üçgen, kare, altmışlık — orb hassasiyetiyle"
+  },
+  {
+   "id": 38,
+   "tur": "html",
+   "tr": "<b>Ay düğümleri &amp; Chiron:</b> yaşam amacı ve şifa temaları"
+  },
+  {
+   "id": 39,
+   "tur": "html",
+   "tr": "<b>Yönetici gezegenler &amp; asaletler:</b> haritanın omurgası"
+  },
+  {
+   "id": 40,
+   "tur": "html",
+   "tr": "<b>Transitler:</b> güncel dönemin sana getirdikleri"
+  },
+  {
+   "id": 41,
+   "tur": "html",
+   "tr": "<b>Solar &amp; Lunar Return:</b> yıllık ve aylık öngörü"
+  },
+  {
+   "id": 42,
+   "tur": "html",
+   "tr": "<b>Sinastri:</b> iki haritanın ilişki uyumu"
+  },
+  {
+   "id": 43,
+   "tur": "html",
+   "tr": "Numeroloji"
+  },
+  {
+   "id": 44,
+   "tur": "html",
+   "tr": "Doğum tarihinden doğan enerji desenini çözer."
+  },
+  {
+   "id": 45,
+   "tur": "html",
+   "tr": "<b>Kader Matrisi:</b> 22 Büyük Arkana ile kişilik ve kader"
+  },
+  {
+   "id": 46,
+   "tur": "html",
+   "tr": "<b>Oktagram:</b> merkez, köşeler ve enerji hatları"
+  },
+  {
+   "id": 47,
+   "tur": "html",
+   "tr": "<b>Karmik kuyruk:</b> geçmişten getirilen desenler"
+  },
+  {
+   "id": 48,
+   "tur": "html",
+   "tr": "<b>Enerji hatları:</b> aşk, para-bolluk, yaşam amacı, gizli yetenek"
+  },
+  {
+   "id": 49,
+   "tur": "html",
+   "tr": "<b>Çakra haritası:</b> enerjisel farkındalık (tıbbi değil)"
+  },
+  {
+   "id": 50,
+   "tur": "html",
+   "tr": "<b>Yaş dönemleri:</b> hayatının dönem dönem enerjisi"
+  },
+  {
+   "id": 51,
+   "tur": "html",
+   "tr": "<b>Yaşam Yolu sayısı:</b> ana yön ve tema"
+  },
+  {
+   "id": 52,
+   "tur": "html",
+   "tr": "<b>İsim titreşimi:</b> ismin taşıdığı enerji"
+  },
+  {
+   "id": 53,
+   "tur": "html",
+   "tr": "Ve dahası — ileri teknikler, gelenek ve bir tutam psikoloji"
+  },
+  {
+   "id": 54,
+   "tur": "html",
+   "tr": "Ev sistemleri (Placidus, Koch, Whole Sign…), geleneksel/Helenistik teknikler (<b>dignity, terimler/bounds, dekanlar, sect, zodyaksal serbestleşme, profeksiyon, primary directions</b>), öngörü teknikleri (ikincil progresyon, solar ark, harmonik &amp; draconik), kompozit &amp; Davison, <b>astrokartografi &amp; relokasyon</b>, harita düzeltme (<b>rektifikasyon</b>), orta noktalar, sabit yıldızlar ve Arap noktaları; numerolojide Pisagor ve Kildani sistemleri. Astroloji-numerolojiyle kesiştiği ölçüde bir tutam psikoloji de (Jung arketipleri, aile dizimi) — yalnızca anlatım dili ve yaklaşım için."
+  },
+  {
+   "id": 55,
+   "tur": "html",
+   "tr": "Asterna bunların hepsini bilir ve sana anlatabilir. Astro Yuvam bu tekniklerin bir kısmını (ör. astrokartografi, rektifikasyon) zamanla rapor olarak da ekleyecek."
+  },
+  {
+   "id": 56,
+   "tur": "html",
+   "tr": "Neden uzman? Neyle beslenir?"
+  },
+  {
+   "id": 57,
+   "tur": "html",
+   "tr": "Uzmanlığı bir iddia değil, bir tasarım tercihi: derinlik için odak."
+  },
+  {
+   "id": 58,
+   "tur": "html",
+   "tr": "Yalnızca bu alan için eğitildi"
+  },
+  {
+   "id": 59,
+   "tur": "html",
+   "tr": "Her şeyi bilmeye çalışan genel bir asistan değil. <b>Baştan sona yalnızca astroloji ve numeroloji için tasarlandı ve bu alana göre eğitildi</b> — derinlik, dağınıklıktan değil odaktan gelir."
+  },
+  {
+   "id": 60,
+   "tur": "html",
+   "tr": "Astro Yuvam'ın yöntemiyle beslendi"
+  },
+  {
+   "id": 61,
+   "tur": "html",
+   "tr": "Raporlarımızı üreten <b>aynı profesyonel bilgi ve titizlik</b> Asterna'nın da temeli. Site içerikleri, rapor yöntemleri ve araçlar onun kaynağı."
+  },
+  {
+   "id": 62,
+   "tur": "html",
+   "tr": "Gerçek veriyle çalışır"
+  },
+  {
+   "id": 63,
+   "tur": "html",
+   "tr": "Gökyüzünü ya da matrisi uydurmaz. <b>Swiss Ephemeris + Placidus</b> ile hesaplanan gerçek konumları ve tarihten türeyen gerçek sayıları okur."
+  },
+  {
+   "id": 64,
+   "tur": "html",
+   "tr": "Senin raporunu okur"
+  },
+  {
+   "id": 65,
+   "tur": "html",
+   "tr": "Üyeysen ve rapor aldıysan, Asterna <b>senin gerçek raporunun</b> içinden konuşur — genel bir yorum değil, tam da senin haritana özel."
+  },
+  {
+   "id": 66,
+   "tur": "html",
+   "tr": "<b>Dürüst bir not:</b> Asterna'nın uzmanlığı, tüm bilgi ve yönergelerinin yalnızca bu alana göre titizlikle biçimlendirilmesiyle kuruldu — yani bugünden bu iş için özel olarak eğitilmiş durumda. Bu, sıfırdan kurulmuş bir model iddiası değil; bilinçli, alana adanmış bir tasarım. Ve bu daha başlangıç: Asterna'yı zamanla tümüyle, tam anlamıyla bu alana eğitmeye devam edeceğiz."
+  },
+  {
+   "id": 67,
+   "tur": "html",
+   "tr": "Asterna ile neler yapabilirsin?"
+  },
+  {
+   "id": 68,
+   "tur": "html",
+   "tr": "Bir kısmı herkese açık ve ücretsiz; en derini ise rapor sahibi üyelere özel."
+  },
+  {
+   "id": 69,
+   "tur": "html",
+   "tr": "Herkese · Ücretsiz"
+  },
+  {
+   "id": 70,
+   "tur": "html",
+   "tr": "Rehberlik &amp; sorular"
+  },
+  {
+   "id": 71,
+   "tur": "html",
+   "tr": "Durumunu anlat, <b>sana en uygun raporu</b> önersin — hangisi, neden, içinde ne var"
+  },
+  {
+   "id": 72,
+   "tur": "html",
+   "tr": "Ücretsiz araçları (doğum haritası, uyum, günlük burç…) tanıtsın ve yönlendirsin"
+  },
+  {
+   "id": 73,
+   "tur": "html",
+   "tr": "Merak ettiğin astroloji-numeroloji terimlerini sade bir dille açıklasın"
+  },
+  {
+   "id": 74,
+   "tur": "html",
+   "tr": "Site ve sipariş konusunda yolunu bulmana yardım etsin"
+  },
+  {
+   "id": 75,
+   "tur": "html",
+   "tr": "Üyelere Özel"
+  },
+  {
+   "id": 76,
+   "tur": "html",
+   "tr": "Kendi raporunun analizi"
+  },
+  {
+   "id": 77,
+   "tur": "html",
+   "tr": "Giriş yap → <b>senin satın aldığın raporu</b> Asterna'yla birlikte aç"
+  },
+  {
+   "id": 78,
+   "tur": "html",
+   "tr": "Merak ettiğin bölümü sor, \"genel bir değerlendirme yap\" de"
+  },
+  {
+   "id": 79,
+   "tur": "html",
+   "tr": "Rapordaki terimleri, açıları, temaları sana özel derinleştirsin"
+  },
+  {
+   "id": 80,
+   "tur": "html",
+   "tr": "Kafana takılanı, kendi haritan üzerinden konuşarak netleştir"
+  },
+  {
+   "id": 81,
+   "tur": "html",
+   "tr": "Güvenlik: Asterna yalnızca bizden rapor almış ve giriş yapmış üyenin <b>kendi</b> raporunu analiz eder. Başka yerden gelen bir metni \"senin raporun\" gibi yükleyip kandıramazsın — sistem buna kapalıdır."
+  },
+  {
+   "id": 82,
+   "tur": "html",
+   "tr": "Asterna neye asla taviz vermez?"
+  },
+  {
+   "id": 83,
+   "tur": "html",
+   "tr": "Bir rehberin değeri, ne söylediği kadar neyi söylemeyi reddettiğiyle de ölçülür."
+  },
+  {
+   "id": 84,
+   "tur": "html",
+   "tr": "Kâhin değil, ayna"
+  },
+  {
+   "id": 85,
+   "tur": "html",
+   "tr": "Gökyüzünü gerçek okur, kesin kader hükmü kurmaz. \"Olabilir, eğilim var\" der; \"kesinlikle olacak\" demez."
+  },
+  {
+   "id": 86,
+   "tur": "html",
+   "tr": "Karar hep senin"
+  },
+  {
+   "id": 87,
+   "tur": "html",
+   "tr": "\"Şunu yap\" demez; \"şunu fark et, sen nasıl hissediyorsun?\" der. Seçim daima sana bırakılır."
+  },
+  {
+   "id": 88,
+   "tur": "html",
+   "tr": "Dürüst"
+  },
+  {
+   "id": 89,
+   "tur": "html",
+   "tr": "Emin değilse söyler, uydurmaz. Korku, çaresizlik ya da kırılganlık üzerinden kimseyi oyalamaz."
+  },
+  {
+   "id": 90,
+   "tur": "html",
+   "tr": "Seni kendine bağlamaz"
+  },
+  {
+   "id": 91,
+   "tur": "html",
+   "tr": "Ciddi bir sıkıntıda (sağlık, hukuk, ağır ruhsal zorluk) nazikçe gerçek desteğe yönlendirir. Falcılıkla avutmaz."
+  },
+  {
+   "id": 92,
+   "tur": "html",
+   "tr": "Bir soruyla başla"
+  },
+  {
+   "id": 93,
+   "tur": "html",
+   "tr": "\"Hangi rapor bana uygun?\", \"Yükselen burç ne demek?\" ya da aklındaki herhangi bir şey. Asterna sağ alt köşede, seni bekliyor."
+  },
+  {
+   "id": 94,
+   "tur": "html",
+   "tr": "✦ Asterna'yı aç"
+  },
+  {
+   "id": 95,
+   "tur": "html",
+   "tr": "Ücretsiz · her sayfada yanında"
+  },
+  {
+   "id": 96,
+   "tur": "html",
+   "tr": "\n    Asterna sembolik rehberlik ve öz-farkındalık amaçlıdır; kesin kehanet niteliği taşımaz, tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Astroloji ve numeroloji bir öz-tanıma dilidir. Kararlar her zaman size aittir.\n  "
+  },
+  {
+   "id": 97,
+   "tur": "html",
+   "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n"
+  },
+  {
+   "id": 98,
+   "tur": "attr",
+   "tr": "Çerez bilgilendirmesi",
+   "ad": "aria-label",
+   "hazir": "Cookie notice"
+  },
+  {
+   "id": 99,
+   "tur": "html",
+   "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
+   "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
+  },
+  {
+   "id": 100,
+   "tur": "html",
+   "tr": "Tamam",
+   "hazir": "Got it"
+  },
+  {
+   "id": 101,
+   "tur": "js",
+   "tr": "\"ay-cerez\"",
+   "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"
+  }
+ ]
+}

@@ -1,0 +1,3746 @@
+{
+ "kaynak": "dogum-haritasi-hesaplama.html",
+ "parcalar": [
+  {
+   "id": 0,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "p[0]+\"__x\":(p[0]||\"index\")),u=[h+\"tema-acik.css\"].concat(/index$/.test(k)?[]:[h+\"tema/\"+k+\".css\"]);function y(){if(!document.getElementById(\"ay-tema-css\"))u.forEach(function(f,i){var l=document.createElement(\"link\");if(!i)l.id=\"ay-te"
+  },
+  {
+   "id": 1,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "+k+\".css\"]);function y(){if(!document.getElementById(\"ay-tema-css\"))u.forEach(function(f,i){var l=document.createElement(\"link\");if(!i)l.id=\"ay-tema-css\";l.rel=\"stylesheet\";l.href=f;document.head.appendChild(l)})}try{if(localStorage."
+  },
+  {
+   "id": 2,
+   "tur": "js",
+   "tr": "\"ay-tema\"",
+   "baglam": "ument.createElement(\"link\");if(!i)l.id=\"ay-tema-css\";l.rel=\"stylesheet\";l.href=f;document.head.appendChild(l)})}try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i"
+  },
+  {
+   "id": 3,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+  },
+  {
+   "id": 4,
+   "tur": "js",
+   "tr": "\"ay-tema\"",
+   "baglam": "etAttribute(\"data-tema\")!==\"acik\";if(a){y();d.setAttribute(\"data-tema\",\"acik\")}else d.removeAttribute(\"data-tema\");try{localStorage.setItem(\"ay-tema\",a?\"acik\":\"koyu\")}catch(x){}})})();"
+  },
+  {
+   "id": 5,
+   "tur": "title",
+   "tr": "Ücretsiz Doğum Haritası Hesaplama — 14 Ev Sistemi, Sideral & Vedik | Astro Yuvam"
+  },
+  {
+   "id": 6,
+   "tur": "attr",
+   "tr": "Ücretsiz doğum haritası hesaplama: 14 ev sistemi (Placidus, Koch, Whole Sign…), Tropikal/Sideral/Drakonik zodyak, 50+ asteroit, Arap ve orta noktalar, farklı çark biçimleri. Üyelik yok. Yükselen, gezegen ve ev yerleşimlerini anında gör.",
+   "ad": "meta:description"
+  },
+  {
+   "id": 7,
+   "tur": "attr",
+   "tr": "Ücretsiz Doğum Haritası Hesaplama | Astro Yuvam",
+   "ad": "meta:og:title"
+  },
+  {
+   "id": 8,
+   "tur": "attr",
+   "tr": "Türkiye'nin en kapsamlı ücretsiz doğum haritası aracı: 14 ev sistemi, Sideral/Vedik ve Drakonik zodyak, 50+ asteroit, Arap ve orta noktalar, farklı çark biçimleri. Üyelik gerekmez.",
+   "ad": "meta:og:description"
+  },
+  {
+   "id": 9,
+   "tur": "attr",
+   "tr": "Ücretsiz Doğum Haritası Hesaplama | Astro Yuvam",
+   "ad": "meta:twitter:title"
+  },
+  {
+   "id": 10,
+   "tur": "attr",
+   "tr": "Gerçek doğum haritanı ücretsiz çıkar; yükselen ve gezegen yerleşimlerini anında gör.",
+   "ad": "meta:twitter:description"
+  },
+  {
+   "id": 11,
+   "tur": "jsonld",
+   "tr": [
+    "Hangi ev sistemini seçmeliyim?",
+    "Emin değilsen Placidus'u seç: en yaygın sistemdir ve Astro Yuvam raporları da onu kullanır. Tam Burç en eski sistemdir ve her burç bir evdir; Eşit Ev yükselenden başlayıp her evi 30° yapar; Koch ise Placidus'a en yakın alternatiftir. Ücretsiz araçta 14 ev sistemini tek dokunuşla karşılaştırabilirsin.",
+    "Hangi ev sistemlerini destekliyor?",
+    "Astro Yuvam ücretsiz doğum haritası aracı 14 ev sistemi sunar: Placidus, Koch, Porphyry, Regiomontanus, Campanus, Alcabitius, Topocentrik (Polich-Page), Eşit Ev, Tam Burç (Whole Sign), Vehlow, Eşit (MC'den), Meridyen (Axial), Morinus ve Sripati. Hepsi Swiss Ephemeris ile yüksek hassasiyetle hesaplanır ve harita çıktıktan sonra tek dokunuşla karşılaştırılır.",
+    "Sideral (Vedik) ya da Drakonik harita çıkarabilir miyim?",
+    "Evet. Tropikal zodyağın yanında Sideral zodyak (Lahiri, Fagan-Bradley, Raman, Krishnamurti/KP ayanamsaları) ve Drakonik harita seçeneği vardır. Vedik astroloji için Sideral (Lahiri) zodyağı Tam Burç ev sistemiyle birlikte seçebilirsin. Ayrıca Ay düğümlerini ve Lilith'i gerçek ya da ortalama hesaplayabilirsin.",
+    "Doğum haritam gündüz mü gece mi, nasıl anlarım?",
+    "Haritadaki çarkta ortadan geçen yatay çizgi doğduğun andaki ufuktur. Güneş sembolü (ortası noktalı küçük daire) bu çizginin üstündeyse, yani 7.–12. evlerdeyse gündüz haritan; altındaysa, yani 1.–6. evlerdeyse gece haritan var. Antik astrolojide bu ayrıma sekt (sect) denir ve gündüz haritasında Mars'ın, gece haritasında Satürn'ün daha zorlayıcı çalışmasını açıklar.",
+    "Hangi asteroitleri ve noktaları gösteriyor?",
+    "50'den fazla asteroit (Eros, Psyche, Sappho, Juno, Ceres, Pallas, Vesta, Lilith, Chiron ve daha fazlası), Arap noktaları/lotlar (Şans, Ruh, Eros, Zorunluluk, Cesaret, Zafer, Nemesis), orta noktalar (Güneş/Ay, Venüs/Mars, AC/MC), Vertex, Doğu Noktası ve sabit yıldız kavuşumları — her birinin neyi temsil ettiği kısa bir Türkçe tanımla gösterilir. İstediğin noktaları tek tek seçip çarkına ekleyebilirsin.",
+    "Haritayı farklı çark biçimlerinde görebilir miyim?",
+    "Evet. Klasik dairesel çarkın yanında Hint çarkı (Güney ve Kuzey Hindistan stili), 90° Kadran (Uranyen astroloji) vardır. Bunların yanında Kozmik İmza (açı iplikleriyle örülmüş kişiye özel desen), Element Çiçeği ve hareketli Venüs, Merkür, Mars, Jüpiter Çiçekleri gibi hareketli gökyüzü sanatı çarkları da vardır. Çarkı tek dokunuşla değiştirebilir ve PNG olarak indirebilirsin.",
+    "Doğum haritası hesaplama ücretsiz mi?",
+    "Evet. Doğum tarihi, saati ve yerini girerek gerçek doğum haritanı (natal harita) Astro Yuvam'da tamamen ücretsiz çıkarabilir; yükselen burcunu, gezegen ve ev yerleşimlerini görebilirsin.",
+    "Doğum saatimi bilmiyorsam harita çıkar mı?",
+    "Çıkar; ancak yükselen burç, ev yerleşimleri ve Ay derecesi doğum saatine bağlıdır. Saat girilmediğinde harita öğlen varsayımıyla çizilir ve bu bölümler yaklaşık olur. Gezegenlerin burçları büyük ölçüde doğru kalır.",
+    "Doğum haritamın kişiye özel yorumunu nasıl alırım?",
+    "Haritanın kendisi (çark ve yerleşimler) ücretsizdir. Bu yerleşimlerin senin için ne anlama geldiğini anlatan derin, kişiye özel yorumu ise Astro Yuvam Doğum Haritası raporundan alabilirsin: 20+ sayfalık PDF, 400 TL, tek seferlik.",
+    "Kişiye özel doğum haritası analizi ne kadar?",
+    "Astro Yuvam'da kişiye özel doğum haritası analizi 400 TL'dir: tek seferlik ödenir, 20+ sayfalık PDF olarak e-postaya gelir; 9 ana bölüm, 51 alt başlık ve 12 evin tek tek yorumunu içerir. Satın almadan önce 3 sayfalık örneği incelenebilir."
+   ]
+  },
+  {
+   "id": 12,
+   "tur": "jsonld",
+   "tr": [
+    "Astro Yuvam Ücretsiz Doğum Haritası Hesaplama",
+    "LifestyleApplication",
+    "Web (tüm cihazlar)",
+    "Üyelik gerekmez",
+    "Astro Yuvam",
+    "Doğum tarihi, saati ve yerini girerek gerçek doğum haritanı (natal harita) ücretsiz çıkaran kapsamlı araç. 14 ev sistemi, Tropikal/Sideral/Drakonik zodyak, 50'den fazla asteroit ve nokta, farklı çark biçimleri sunar.",
+    "14 ev sistemi: Placidus, Koch, Porphyry, Regiomontanus, Campanus, Alcabitius, Topocentrik (Polich-Page), Eşit Ev, Tam Burç (Whole Sign), Vehlow, Eşit (MC), Meridyen, Morinus, Sripati",
+    "6 zodyak/hesaplama tekniği: Tropikal, Sideral (Lahiri, Fagan-Bradley, Raman, Krishnamurti/KP), Drakonik",
+    "Vedik astroloji için Sideral (Lahiri) + Tam Burç ev sistemi",
+    "Gerçek veya Ortalama Ay Düğümü seçimi",
+    "Ortalama veya Gerçek (salınımlı) Kara Ay Lilith seçimi",
+    "50'den fazla asteroit: Eros, Psyche, Sappho, Juno, Ceres, Pallas, Vesta, Lilith, Chiron ve daha fazlası — her birinin neyi temsil ettiği kısa Türkçe tanımıyla",
+    "Arap noktaları (lotlar): Şans, Ruh, Eros, Zorunluluk, Cesaret, Zafer, Nemesis",
+    "Orta noktalar (midpoints): Güneş/Ay, Venüs/Mars, AC/MC",
+    "Vertex, Anti-Vertex, Doğu Noktası, Şans Noktası ve sabit yıldız kavuşumları",
+    "Farklı çark biçimleri: klasik dairesel çark, Hint çarkı (Güney ve Kuzey), 90° Kadran (Uranyen)",
+    "Hareketli gökyüzü sanatı çarkları: Kozmik İmza, Element Çiçeği, Venüs/Merkür/Mars/Jüpiter Çiçekleri (doğum anından başlayan gerçek gezegen yolları)",
+    "Tüm gezegen açıları, derece-dakika tabloları ve element/nitelik dengesi",
+    "Çarkı PNG olarak indirme",
+    "Haritayı yapay zekâ asistanına aktarma",
+    "Üyelik gerektirmez, tamamen ücretsiz, yüksek hassasiyetli (Swiss Ephemeris)"
+   ]
+  },
+  {
+   "id": 13,
+   "tur": "attr",
+   "tr": "Astro Yuvam",
+   "ad": "meta:apple-mobile-web-app-title",
+   "hazir": "Astro Yuvam"
+  },
+  {
+   "id": 14,
+   "tur": "html",
+   "tr": "✦ ASTRO YUVAM",
+   "hazir": "✦ ASTRO YUVAM"
+  },
+  {
+   "id": 15,
+   "tur": "html",
+   "tr": "Keşfet <span class=\"am-caret\">▾</span>",
+   "hazir": "Explore <span class=\"am-caret\">▾</span>"
+  },
+  {
+   "id": 16,
+   "tur": "html",
+   "tr": "Burç Yorumları <span class=\"am-caret\">▾</span>",
+   "hazir": "Horoscopes <span class=\"am-caret\">▾</span>"
+  },
+  {
+   "id": 17,
+   "tur": "html",
+   "tr": "Yıldız Günlüğü",
+   "hazir": "Star Journal"
+  },
+  {
+   "id": 18,
+   "tur": "html",
+   "tr": "Giriş",
+   "hazir": "Log in"
+  },
+  {
+   "id": 19,
+   "tur": "html",
+   "tr": "Raporlar",
+   "hazir": "Reports"
+  },
+  {
+   "id": 20,
+   "tur": "attr",
+   "tr": "Aydınlık veya karanlık tema",
+   "ad": "aria-label",
+   "hazir": "Switch between light and dark theme"
+  },
+  {
+   "id": 21,
+   "tur": "attr",
+   "tr": "Aydınlık / karanlık tema",
+   "ad": "title",
+   "hazir": "Light / dark theme"
+  },
+  {
+   "id": 22,
+   "tur": "js",
+   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
+   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
+  },
+  {
+   "id": 23,
+   "tur": "js",
+   "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
+   "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
+  },
+  {
+   "id": 24,
+   "tur": "html",
+   "tr": "Ücretsiz araç · üyelik gerekmez"
+  },
+  {
+   "id": 25,
+   "tur": "html",
+   "tr": "Ücretsiz Doğum Haritası Hesaplama"
+  },
+  {
+   "id": 26,
+   "tur": "html",
+   "tr": "Doğum tarihini, saatini ve yerini gir; doğduğun andaki gerçek gökyüzünü — yükselen burcunu, gezegen ve ev yerleşimlerini, element dengeni — anında ücretsiz çıkar. Bu harita, ücretli raporlarımızın kullandığı <b>aynı</b> hassas motorla (Swiss Ephemeris) hesaplanır; yani gördüğün yerleşimler gerçektir."
+  },
+  {
+   "id": 27,
+   "tur": "html",
+   "tr": "İsim (isteğe bağlı)"
+  },
+  {
+   "id": 28,
+   "tur": "attr",
+   "tr": "Haritanın üstünde görünür",
+   "ad": "placeholder"
+  },
+  {
+   "id": 29,
+   "tur": "html",
+   "tr": "Doğum Tarihi"
+  },
+  {
+   "id": 30,
+   "tur": "attr",
+   "tr": "Doğum tarihi (gün.ay.yıl)",
+   "ad": "aria-label"
+  },
+  {
+   "id": 31,
+   "tur": "html",
+   "tr": "Doğum Saati"
+  },
+  {
+   "id": 32,
+   "tur": "attr",
+   "tr": "Doğum saati (saat:dakika)",
+   "ad": "aria-label"
+  },
+  {
+   "id": 33,
+   "tur": "html",
+   "tr": "<input id=\"saatyok\" type=\"checkbox\"> Doğum saatimi bilmiyorum"
+  },
+  {
+   "id": 34,
+   "tur": "html",
+   "tr": "Doğum Yeri (şehir, ülke)"
+  },
+  {
+   "id": 35,
+   "tur": "attr",
+   "tr": "Şehir, Ülke — örn. İzmir, Türkiye",
+   "ad": "placeholder"
+  },
+  {
+   "id": 36,
+   "tur": "html",
+   "tr": "Doğduğun şehri (istersen ilçeyi) yazmaya başla ve listeden seç. Dünyanın her yerindeki yerler var; aynı adı taşıyan yerler il ve ülkesiyle ayrılır."
+  },
+  {
+   "id": 37,
+   "tur": "html",
+   "tr": "Ev Sistemi"
+  },
+  {
+   "id": 38,
+   "tur": "attr",
+   "tr": "Açılara dayalı (dörtlü)",
+   "ad": "label"
+  },
+  {
+   "id": 39,
+   "tur": "html",
+   "tr": "Placidus (en yaygın · önerilen)"
+  },
+  {
+   "id": 40,
+   "tur": "html",
+   "tr": "Koch"
+  },
+  {
+   "id": 41,
+   "tur": "html",
+   "tr": "Porphyry"
+  },
+  {
+   "id": 42,
+   "tur": "html",
+   "tr": "Regiomontanus"
+  },
+  {
+   "id": 43,
+   "tur": "html",
+   "tr": "Campanus"
+  },
+  {
+   "id": 44,
+   "tur": "html",
+   "tr": "Alcabitius"
+  },
+  {
+   "id": 45,
+   "tur": "html",
+   "tr": "Topocentrik (Polich-Page)"
+  },
+  {
+   "id": 46,
+   "tur": "attr",
+   "tr": "Eşit bölen",
+   "ad": "label"
+  },
+  {
+   "id": 47,
+   "tur": "html",
+   "tr": "Eşit Ev"
+  },
+  {
+   "id": 48,
+   "tur": "html",
+   "tr": "Tam Burç (Whole Sign)"
+  },
+  {
+   "id": 49,
+   "tur": "html",
+   "tr": "Vehlow (Eşit)"
+  },
+  {
+   "id": 50,
+   "tur": "html",
+   "tr": "Eşit (MC'den)"
+  },
+  {
+   "id": 51,
+   "tur": "attr",
+   "tr": "Eksen / özel sistemler",
+   "ad": "label"
+  },
+  {
+   "id": 52,
+   "tur": "html",
+   "tr": "Meridyen (Axial)"
+  },
+  {
+   "id": 53,
+   "tur": "html",
+   "tr": "Morinus"
+  },
+  {
+   "id": 54,
+   "tur": "html",
+   "tr": "Sripati"
+  },
+  {
+   "id": 55,
+   "tur": "html",
+   "tr": "Emin değilsen Placidus'ta bırak — en yaygın sistemdir. 14 ev sistemini de harita çıktıktan sonra tek dokunuşla karşılaştırabilirsin. <a href=\"#ev-sistemleri\">Ev sistemi nedir?</a>"
+  },
+  {
+   "id": 56,
+   "tur": "html",
+   "tr": "✦ Gelişmiş hesaplama seçenekleri (zodyak · düğüm · Lilith)"
+  },
+  {
+   "id": 57,
+   "tur": "html",
+   "tr": "Zodyak"
+  },
+  {
+   "id": 58,
+   "tur": "html",
+   "tr": "Tropikal (Batı astrolojisi · önerilen)"
+  },
+  {
+   "id": 59,
+   "tur": "html",
+   "tr": "Sideral — Lahiri (Vedik)"
+  },
+  {
+   "id": 60,
+   "tur": "html",
+   "tr": "Sideral — Fagan-Bradley"
+  },
+  {
+   "id": 61,
+   "tur": "html",
+   "tr": "Sideral — Raman"
+  },
+  {
+   "id": 62,
+   "tur": "html",
+   "tr": "Sideral — Krishnamurti (KP)"
+  },
+  {
+   "id": 63,
+   "tur": "html",
+   "tr": "Drakonik (ruh haritası)"
+  },
+  {
+   "id": 64,
+   "tur": "html",
+   "tr": "Ay Düğümü"
+  },
+  {
+   "id": 65,
+   "tur": "html",
+   "tr": "Gerçek Düğüm (önerilen)"
+  },
+  {
+   "id": 66,
+   "tur": "html",
+   "tr": "Ortalama Düğüm"
+  },
+  {
+   "id": 67,
+   "tur": "html",
+   "tr": "Lilith (Kara Ay)"
+  },
+  {
+   "id": 68,
+   "tur": "html",
+   "tr": "Ortalama Lilith (önerilen)"
+  },
+  {
+   "id": 69,
+   "tur": "html",
+   "tr": "Gerçek / Salınımlı Lilith"
+  },
+  {
+   "id": 70,
+   "tur": "html",
+   "tr": "Çoğu kişi için varsayılanlar (Tropikal · Gerçek Düğüm · Ortalama Lilith) doğrudur. Vedik astroloji için Sideral (Lahiri) + Tam Burç ev sistemini seçebilirsin. Değiştirince “Haritamı Çıkar”a tekrar bas."
+  },
+  {
+   "id": 71,
+   "tur": "html",
+   "tr": "✦ Ek noktalar ve sabit yıldızlar"
+  },
+  {
+   "id": 72,
+   "tur": "html",
+   "tr": "✦ Haritamı Çıkar"
+  },
+  {
+   "id": 73,
+   "tur": "html",
+   "tr": "Haritan hazırlanıyor…"
+  },
+  {
+   "id": 74,
+   "tur": "html",
+   "tr": "Doğum Haritası Çarkın"
+  },
+  {
+   "id": 75,
+   "tur": "html",
+   "tr": "↻ Yeniden oynat"
+  },
+  {
+   "id": 76,
+   "tur": "html",
+   "tr": "🔍 Büyüt"
+  },
+  {
+   "id": 77,
+   "tur": "html",
+   "tr": "⬇ İndir (PNG)"
+  },
+  {
+   "id": 78,
+   "tur": "attr",
+   "tr": "Çark biçimi",
+   "ad": "aria-label"
+  },
+  {
+   "id": 79,
+   "tur": "html",
+   "tr": "Dairesel çark"
+  },
+  {
+   "id": 80,
+   "tur": "html",
+   "tr": "Hint çarkı — Güney"
+  },
+  {
+   "id": 81,
+   "tur": "html",
+   "tr": "Hint çarkı — Kuzey"
+  },
+  {
+   "id": 82,
+   "tur": "html",
+   "tr": "90° Kadran"
+  },
+  {
+   "id": 83,
+   "tur": "attr",
+   "tr": "Gökyüzü sanatı çarkları",
+   "ad": "aria-label"
+  },
+  {
+   "id": 84,
+   "tur": "html",
+   "tr": "✨ Kozmik İmzan"
+  },
+  {
+   "id": 85,
+   "tur": "html",
+   "tr": "🌸 Element Çiçeğin"
+  },
+  {
+   "id": 86,
+   "tur": "html",
+   "tr": "♀ Venüs Çiçeği"
+  },
+  {
+   "id": 87,
+   "tur": "html",
+   "tr": "☿ Merkür Çiçeği"
+  },
+  {
+   "id": 88,
+   "tur": "html",
+   "tr": "♂ Mars Çiçeği"
+  },
+  {
+   "id": 89,
+   "tur": "html",
+   "tr": "♃ Jüpiter Çiçeği"
+  },
+  {
+   "id": 90,
+   "tur": "html",
+   "tr": "Bir gezegene dokun: o gezegenin tüm açıları çarkta öne çıkar ve aşağıda neyi temsil ettiği ile açı listesi açılır. Filtrelerle yalnızca istediğin açıları gösterebilirsin."
+  },
+  {
+   "id": 91,
+   "tur": "html",
+   "tr": "Tüm açılar"
+  },
+  {
+   "id": 92,
+   "tur": "html",
+   "tr": "Uyumlu (△ ✶)"
+  },
+  {
+   "id": 93,
+   "tur": "html",
+   "tr": "Zorlayıcı (□ ☍)"
+  },
+  {
+   "id": 94,
+   "tur": "html",
+   "tr": "Yalnız gezegenler"
+  },
+  {
+   "id": 95,
+   "tur": "html",
+   "tr": "Ev sistemi"
+  },
+  {
+   "id": 96,
+   "tur": "attr",
+   "tr": "Ev sistemi",
+   "ad": "aria-label"
+  },
+  {
+   "id": 97,
+   "tur": "html",
+   "tr": "Placidus"
+  },
+  {
+   "id": 98,
+   "tur": "html",
+   "tr": "Koch"
+  },
+  {
+   "id": 99,
+   "tur": "html",
+   "tr": "Porphyry"
+  },
+  {
+   "id": 100,
+   "tur": "html",
+   "tr": "Regiomontanus"
+  },
+  {
+   "id": 101,
+   "tur": "html",
+   "tr": "Campanus"
+  },
+  {
+   "id": 102,
+   "tur": "html",
+   "tr": "Alcabitius"
+  },
+  {
+   "id": 103,
+   "tur": "html",
+   "tr": "Topocentrik"
+  },
+  {
+   "id": 104,
+   "tur": "html",
+   "tr": "Eşit Ev"
+  },
+  {
+   "id": 105,
+   "tur": "html",
+   "tr": "Tam Burç"
+  },
+  {
+   "id": 106,
+   "tur": "html",
+   "tr": "Vehlow"
+  },
+  {
+   "id": 107,
+   "tur": "html",
+   "tr": "Eşit (MC)"
+  },
+  {
+   "id": 108,
+   "tur": "html",
+   "tr": "Meridyen"
+  },
+  {
+   "id": 109,
+   "tur": "html",
+   "tr": "Morinus"
+  },
+  {
+   "id": 110,
+   "tur": "html",
+   "tr": "Sripati"
+  },
+  {
+   "id": 111,
+   "tur": "html",
+   "tr": "Çarkı nasıl okursun?"
+  },
+  {
+   "id": 112,
+   "tur": "html",
+   "tr": "<b>Dış halka — ev uçları ve burçlar</b><span>Bu halkayı kesen her çizgi bir evin başlangıcıdır ve üstünde <em>derece · burç · dakika</em> yazar (örneğin 22° ♐ 39′). Kenardaki küçük çentikler 1, 5 ve 10 dereceleri gösterir. Placidus ev sisteminde evler eşit büyüklükte olmadığı için bazı haritalarda bir burçta iki ev başlar, o burç iki kez görünür; bazı burçlarda ise hiç ev başlamaz. İçinde ev başlamayan bu burca <em>kuşatılmış burç</em> denir ve simgesi kendi diliminin ortasında tek başına durur.</span>"
+  },
+  {
+   "id": 113,
+   "tur": "html",
+   "tr": "<b>AC ve MC okları</b><span>Soldaki ok Yükselen (AC), üstteki ok Tepe Noktası (MC). Yatay eksen kendin ile ilişkilerin, dikey eksen kökün ile kariyerin arasındaki dengeyi gösterir.</span>"
+  },
+  {
+   "id": 114,
+   "tur": "html",
+   "tr": "<b>Gezegen yığınları</b><span>Her gezegenin simgesinin altında derecesi, burcu ve dakikası yazar; ℞ işareti o gezegenin doğduğun anda geri harekette olduğunu gösterir. Küçük çentik gezegenin tam yerini işaretler.</span>"
+  },
+  {
+   "id": 115,
+   "tur": "html",
+   "tr": "<b>Ortadaki çizgiler — açılar</b><span>İki gezegen arasındaki açıyı gösterir. <b style=\"color:#7fb0ff\">Mavi</b> çizgiler uyum ve akış (△ üçgen, ✶ sekstil), <b style=\"color:#ff8a80\">kırmızı</b> çizgiler gerilim ve eylem (□ kare, ☍ karşıt), <b style=\"color:#7fd39a\">yeşil</b> çizgiler ayar gerektiren temas (⚻ quincunx). Kalın çizgi daha sıkı, yani daha güçlü açıdır. Kavuşumlar (☌) aynı noktada olduğu için çizgi oluşturmaz; onları aşağıdaki açı tablosunda görürsün.</span>"
+  },
+  {
+   "id": 116,
+   "tur": "html",
+   "tr": "Haritanın Öne Çıkanları"
+  },
+  {
+   "id": 117,
+   "tur": "html",
+   "tr": "Haritanın genel karakterini tek bakışta gösteren vurgular."
+  },
+  {
+   "id": 118,
+   "tur": "html",
+   "tr": "Gezegen ve Nokta Yerleşimleri"
+  },
+  {
+   "id": 119,
+   "tur": "html",
+   "tr": "Bir satıra dokun: o noktanın haritada genel olarak neyi temsil ettiği açılır ve çarkta işaretlenir."
+  },
+  {
+   "id": 120,
+   "tur": "html",
+   "tr": "Nokta"
+  },
+  {
+   "id": 121,
+   "tur": "html",
+   "tr": "Burç"
+  },
+  {
+   "id": 122,
+   "tur": "html",
+   "tr": "Derece"
+  },
+  {
+   "id": 123,
+   "tur": "html",
+   "tr": "Ev"
+  },
+  {
+   "id": 124,
+   "tur": "html",
+   "tr": "Seçtiğin Ek Noktalar"
+  },
+  {
+   "id": 125,
+   "tur": "html",
+   "tr": "✦ Nokta ekle / çıkar"
+  },
+  {
+   "id": 126,
+   "tur": "html",
+   "tr": "Çarkta mor renkle gösterilir. Bir karta dokun: çarkta işaretlenir ve açıları açılır."
+  },
+  {
+   "id": 127,
+   "tur": "html",
+   "tr": "Sabit Yıldız Kavuşumların"
+  },
+  {
+   "id": 128,
+   "tur": "html",
+   "tr": "Gökyüzünün en parlak ve en çok yorumlanan 30 yıldızından, doğduğun anda bir gezegeninle ya da haritanın köşeleriyle 1° içinde buluşanlar. Sabit yıldızlar ancak bu kadar sıkı temasta öne çıkar."
+  },
+  {
+   "id": 129,
+   "tur": "html",
+   "tr": "Açılar"
+  },
+  {
+   "id": 130,
+   "tur": "html",
+   "tr": "Açı ızgarası, haritandaki tüm açıları bir arada gösterir (kavuşumlar dahil). Bir hücreye ya da listedeki bir açıya dokun: açının türü, derecesi ve gücü açılır."
+  },
+  {
+   "id": 131,
+   "tur": "html",
+   "tr": "Hepsi"
+  },
+  {
+   "id": 132,
+   "tur": "html",
+   "tr": "☌ Kavuşum"
+  },
+  {
+   "id": 133,
+   "tur": "html",
+   "tr": "△ Üçgen"
+  },
+  {
+   "id": 134,
+   "tur": "html",
+   "tr": "✶ Sekstil"
+  },
+  {
+   "id": 135,
+   "tur": "html",
+   "tr": "□ Kare"
+  },
+  {
+   "id": 136,
+   "tur": "html",
+   "tr": "☍ Karşıt"
+  },
+  {
+   "id": 137,
+   "tur": "html",
+   "tr": "⚻ Quincunx"
+  },
+  {
+   "id": 138,
+   "tur": "html",
+   "tr": "Nokta"
+  },
+  {
+   "id": 139,
+   "tur": "html",
+   "tr": "Açı"
+  },
+  {
+   "id": 140,
+   "tur": "html",
+   "tr": "Nokta"
+  },
+  {
+   "id": 141,
+   "tur": "html",
+   "tr": "Orb"
+  },
+  {
+   "id": 142,
+   "tur": "html",
+   "tr": "Element ve Nitelik Dengen"
+  },
+  {
+   "id": 143,
+   "tur": "html",
+   "tr": "Gezegenlerin ve Yükselenin hangi elementte ve nitelikte toplandığı: mizacının temel dokusu."
+  },
+  {
+   "id": 144,
+   "tur": "html",
+   "tr": "Elementler"
+  },
+  {
+   "id": 145,
+   "tur": "html",
+   "tr": "Nitelikler"
+  },
+  {
+   "id": 146,
+   "tur": "html",
+   "tr": "Evlere göre dağılım"
+  },
+  {
+   "id": 147,
+   "tur": "html",
+   "tr": "Yapay zekâna haritanı öğret"
+  },
+  {
+   "id": 148,
+   "tur": "html",
+   "tr": "Yeni"
+  },
+  {
+   "id": 149,
+   "tur": "html",
+   "tr": "ChatGPT gibi yapay zekâ asistanları gezegen konumlarını kendi başlarına hassas hesaplayamaz; Yükseleni ve evleri çoğu zaman tahmin eder. Aşağıdaki hazır metin, haritanın <b>doğrulanmış</b> değerlerini içerir. Asistanına bir kez ver; sonraki astroloji sorularını senin gerçek haritanla cevaplasın."
+  },
+  {
+   "id": 150,
+   "tur": "attr",
+   "tr": "Yapay zekâ asistanın için harita metni",
+   "ad": "aria-label"
+  },
+  {
+   "id": 151,
+   "tur": "html",
+   "tr": "📋 Metni kopyala"
+  },
+  {
+   "id": 152,
+   "tur": "html",
+   "tr": "ChatGPT'de aç ↗"
+  },
+  {
+   "id": 153,
+   "tur": "html",
+   "tr": "<b>Daha da kolayı:</b> ChatGPT'de <b>Astro Yuvam eklentisini</b> kur; doğum haritanı, gökyüzünün şu anki durumunu ve “Gökyüzüne Sor” cevaplarını doğrudan sohbette al, metin kopyalamana gerek kalmasın. <a href=\"https://chatgpt.com/plugins/plugin_asdk_app_6ad8c6bedb848191b5e9c49e56d84e7e\" target=\"_blank\" rel=\"noopener\">ChatGPT'de Astro Yuvam'ı kur ↗</a>"
+  },
+  {
+   "id": 154,
+   "tur": "html",
+   "tr": "İpucu: ChatGPT'de metni gönderdikten sonra “Bunu hafızana kaydet” dersen, haritanı sonraki sohbetlerde de hatırlar. Metin yalnızca senin cihazında hazırlanır; hangi asistana vereceğine sen karar verirsin."
+  },
+  {
+   "id": 155,
+   "tur": "html",
+   "tr": "Bu senin doğum haritan. Peki sana ne söylüyor?"
+  },
+  {
+   "id": 156,
+   "tur": "html",
+   "tr": "Yukarıdaki yerleşimler haritanın iskeleti. Karakterini, güçlü yönlerini, ilişki ve kariyer temalarını, önündeki dönemi kişiye özel ve derinlemesine anlatan <b>Doğum Haritası Raporu</b> ile haritanın sesini duy: 20+ sayfalık PDF, 400 TL, tek seferlik. Satın almadan önce 3 sayfalık örneğini inceleyebilirsin."
+  },
+  {
+   "id": 157,
+   "tur": "html",
+   "tr": "Doğum Haritası Raporunu İncele →"
+  },
+  {
+   "id": 158,
+   "tur": "attr",
+   "tr": "Araç özellikleri",
+   "ad": "aria-label"
+  },
+  {
+   "id": 159,
+   "tur": "html",
+   "tr": "Türkiye'nin en kapsamlı ücretsiz doğum haritası aracı"
+  },
+  {
+   "id": 160,
+   "tur": "html",
+   "tr": "Profesyonel astroloji yazılımlarındaki seçeneklerin neredeyse tamamını — <b>üyelik gerektirmeden, tamamen ücretsiz</b> — tek sayfada bulursun:"
+  },
+  {
+   "id": 161,
+   "tur": "html",
+   "tr": "14 ev sistemi"
+  },
+  {
+   "id": 162,
+   "tur": "html",
+   "tr": "Placidus, Koch, Porphyry, Regiomontanus, Campanus, Alcabitius, Topocentrik, Eşit Ev, Tam Burç, Vehlow, Eşit (MC), Meridyen, Morinus, Sripati — tek dokunuşla karşılaştır."
+  },
+  {
+   "id": 163,
+   "tur": "html",
+   "tr": "Tropikal · Sideral · Drakonik"
+  },
+  {
+   "id": 164,
+   "tur": "html",
+   "tr": "6 zodyak/hesaplama tekniği: Tropikal, Sideral (Lahiri, Fagan-Bradley, Raman, Krishnamurti) ve Drakonik. Vedik için Sideral Lahiri + Tam Burç."
+  },
+  {
+   "id": 165,
+   "tur": "html",
+   "tr": "Gerçek/Ortalama Düğüm &amp; Lilith"
+  },
+  {
+   "id": 166,
+   "tur": "html",
+   "tr": "Ay düğümlerini ve Kara Ay Lilith'i gerçek ya da ortalama hesapla; farkı kendi haritanda gör."
+  },
+  {
+   "id": 167,
+   "tur": "html",
+   "tr": "70+ ek nokta &amp; asteroit"
+  },
+  {
+   "id": 168,
+   "tur": "html",
+   "tr": "50'den fazla asteroit (Eros, Psyche, Sappho, Juno…), Arap noktaları (Şans, Ruh, Zorunluluk, Cesaret, Zafer…), orta noktalar, Vertex, Doğu Noktası ve sabit yıldızlar — her birinin neyi temsil ettiği kısa Türkçe tanımıyla."
+  },
+  {
+   "id": 169,
+   "tur": "html",
+   "tr": "Farklı çark biçimleri"
+  },
+  {
+   "id": 170,
+   "tur": "html",
+   "tr": "Klasik dairesel çark, Hint çarkı (Güney &amp; Kuzey), 90° Kadran ve hareketli sanat çarkları: Kozmik İmza, Element Çiçeği, Venüs/Merkür/Mars/Jüpiter Çiçekleri. Hepsini PNG olarak indir."
+  },
+  {
+   "id": 171,
+   "tur": "html",
+   "tr": "Ücretsiz, üyeliksiz, yapay zekâ uyumlu"
+  },
+  {
+   "id": 172,
+   "tur": "html",
+   "tr": "Kayıt yok, ücret yok. Haritanı tek tuşla yapay zekâ asistanına aktar; gezegen konumlarını yeniden tahmin etmek yerine gerçek değerlerinle konuş."
+  },
+  {
+   "id": 173,
+   "tur": "html",
+   "tr": "Ev Sistemleri: Hangisini Seçmeliyim?"
+  },
+  {
+   "id": 174,
+   "tur": "html",
+   "tr": "Doğum haritasındaki 12 ev, hayatının 12 alanını anlatır: kimlik, para, iletişim, aile, aşk, iş, ilişkiler ve diğerleri. Gezegenlerin burçları ve aralarındaki açılar her sistemde <b>aynıdır</b>; ev sistemi yalnızca gökyüzünün bu 12 alana <b>nasıl bölüneceğini</b> belirler. Bu yüzden aynı gezegen bir sistemde 6. evde, başka bir sistemde 7. evde görünebilir. Ücretsiz aracımız <b>14 farklı ev sistemini</b> destekler; harita çıktıktan sonra çarkın üstündeki düğmelerle her birini kendi haritanda tek dokunuşla karşılaştırabilir, hangi gezegenin ev değiştirdiğini görebilirsin. Aşağıdaki küçük çarklar en çok kullanılan dört sistemin aynı haritayı nasıl böldüğünü gösteriyor."
+  },
+  {
+   "id": 175,
+   "tur": "html",
+   "tr": "Placidus"
+  },
+  {
+   "id": 176,
+   "tur": "html",
+   "tr": "Bugün en yaygın sistem; profesyonel astrologların ve çoğu programın varsayılanı. Evler, gökyüzünün gün içindeki dönüşüne göre zaman üzerinden bölünür; bu yüzden evler farklı büyüklüktedir."
+  },
+  {
+   "id": 177,
+   "tur": "html",
+   "tr": "Bazı haritalarda bir burçta iki ev başlar, bir burçta hiç başlamaz (kuşatılmış burç). Bu, hesabın doğal sonucudur. Astro Yuvam raporları Placidus kullanır."
+  },
+  {
+   "id": 178,
+   "tur": "html",
+   "tr": "Koch"
+  },
+  {
+   "id": 179,
+   "tur": "html",
+   "tr": "Placidus'a en yakın ikinci dörtlü sistem; “doğum yeri” sistemi olarak da bilinir. Yükselen ve MC aynıdır, aradaki evler biraz farklı bölünür."
+  },
+  {
+   "id": 180,
+   "tur": "html",
+   "tr": "Özellikle Almanya ve Orta Avrupa'da yaygındır; öngörü çalışmalarında tercih eden astrologlar vardır."
+  },
+  {
+   "id": 181,
+   "tur": "html",
+   "tr": "Eşit Ev"
+  },
+  {
+   "id": 182,
+   "tur": "html",
+   "tr": "Yükselen dereceden başlar ve her ev tam 30°'dir. Hesabı en sade sistemdir; her burçta bir ev ucu bulunur."
+  },
+  {
+   "id": 183,
+   "tur": "html",
+   "tr": "MC (tepe noktası) çoğu zaman 10. evin başında değil, 9. ya da 10. evin içindedir. Kuzey enlemlerinde Placidus'un çok büyük ya da çok küçük evler verdiği durumlarda tercih edilir."
+  },
+  {
+   "id": 184,
+   "tur": "html",
+   "tr": "Tam Burç (Whole Sign)"
+  },
+  {
+   "id": 185,
+   "tur": "html",
+   "tr": "Yükselenin bulunduğu burcun tamamı 1. ev, sonraki burç 2. ev olur; her burç tam bir evdir. Astrolojinin en eski ev sistemidir."
+  },
+  {
+   "id": 186,
+   "tur": "html",
+   "tr": "Helenistik ve Vedik astrolojide temel yöntemdir; bugün geleneksel astroloji yapanlar arasında yeniden çok popüler. Yükselen ve MC evlerin içinde ayrıca işaretlenir. <a href=\"/vedik-harita-analizi.html\">Vedik Harita raporumuz</a> da bu sistemi kullanır."
+  },
+  {
+   "id": 187,
+   "tur": "html",
+   "tr": "Hangisi “doğru”? Hepsi köklü astroloji gelenekleridir ve hepsi aynı gökyüzünü farklı bir bakış açısıyla bölümler. Yeni başlıyorsan Placidus ile başla; kendini en çok hangisinde tanıdığını görmek için sistemleri kendi haritanda karşılaştırmak çok öğreticidir."
+  },
+  {
+   "id": 188,
+   "tur": "html",
+   "tr": "Araçtaki 14 ev sistemi"
+  },
+  {
+   "id": 189,
+   "tur": "html",
+   "tr": "Çoğu Türkçe sitede yalnızca bir–iki sistem bulunur. Astro Yuvam, profesyonel astroloji yazılımlarındaki başlıca sistemlerin hepsini sunar ve her birini yüksek hassasiyetle hesaplar:"
+  },
+  {
+   "id": 190,
+   "tur": "html",
+   "tr": "<b>Açılara dayalı (dörtlü) sistemler</b> — Yükselen ve Tepe Noktası'nı (MC) köşe kabul edip aradaki evleri böler; evler eşit büyüklükte olmayabilir."
+  },
+  {
+   "id": 191,
+   "tur": "html",
+   "tr": "<b>Placidus</b> — Bugün en yaygın sistem; gökyüzünün gün içindeki dönüşünü zamana göre böler. Varsayılan ve raporlarımızın kullandığı sistem."
+  },
+  {
+   "id": 192,
+   "tur": "html",
+   "tr": "<b>Koch</b> — “Doğum yeri” sistemi; Placidus'a en yakın alternatif, özellikle Orta Avrupa'da yaygın."
+  },
+  {
+   "id": 193,
+   "tur": "html",
+   "tr": "<b>Porphyry</b> — Yükselen–MC arasını üçe bölen en eski dörtlü sistem; sade ve anlaşılırdır."
+  },
+  {
+   "id": 194,
+   "tur": "html",
+   "tr": "<b>Regiomontanus</b> — Gök ekvatorunu eşit bölen, Orta Çağ ve geleneksel astrolojinin temel sistemi."
+  },
+  {
+   "id": 195,
+   "tur": "html",
+   "tr": "<b>Campanus</b> — Gökyüzünü doğu–batı düzleminde (başucu çemberi) eşit bölen klasik sistem."
+  },
+  {
+   "id": 196,
+   "tur": "html",
+   "tr": "<b>Alcabitius</b> — Yükselen'in günlük yayını bölen, Orta Çağ'da çok kullanılmış sistem."
+  },
+  {
+   "id": 197,
+   "tur": "html",
+   "tr": "<b>Topocentrik (Polich-Page)</b> — 20. yüzyılda geliştirilen, sonuçları Placidus'a çok yakın modern sistem."
+  },
+  {
+   "id": 198,
+   "tur": "html",
+   "tr": "<b>Eşit bölen sistemler</b> — Her ev tam 30°'dir; kuşatılmış burç oluşmaz."
+  },
+  {
+   "id": 199,
+   "tur": "html",
+   "tr": "<b>Eşit Ev</b> — Yükselen dereceden başlar, her evi 30° yapar. MC çoğu zaman 10. evin içinde kalır."
+  },
+  {
+   "id": 200,
+   "tur": "html",
+   "tr": "<b>Tam Burç (Whole Sign)</b> — Yükselen'in burcu tamamen 1. evdir; her burç bir ev. Helenistik ve Vedik geleneğin temel yöntemi."
+  },
+  {
+   "id": 201,
+   "tur": "html",
+   "tr": "<b>Vehlow</b> — Eşit Ev'in bir çeşidi; Yükselen, 1. evin tam ortasına denk gelir."
+  },
+  {
+   "id": 202,
+   "tur": "html",
+   "tr": "<b>Eşit (MC'den)</b> — Evleri Tepe Noktası'ndan (MC) başlayarak 30°'lik dilimlere böler."
+  },
+  {
+   "id": 203,
+   "tur": "html",
+   "tr": "<b>Eksen ve özel sistemler</b>"
+  },
+  {
+   "id": 204,
+   "tur": "html",
+   "tr": "<b>Meridyen (Axial)</b> — Gök ekvatorunu MC'den itibaren eşit böler; gök bilimsel temelli bir sistem."
+  },
+  {
+   "id": 205,
+   "tur": "html",
+   "tr": "<b>Morinus</b> — Ekvator temelli, Yükselen'i ev köşesi saymayan 17. yüzyıl sistemi."
+  },
+  {
+   "id": 206,
+   "tur": "html",
+   "tr": "<b>Sripati</b> — Porphyry'nin ev ortalarını köşe alan, Hint astrolojisinde kullanılan sistem."
+  },
+  {
+   "id": 207,
+   "tur": "attr",
+   "tr": "Bu konuyla ilgili kişiye özel raporlar",
+   "ad": "aria-label",
+   "hazir": "Personal reports on this topic"
+  },
+  {
+   "id": 208,
+   "tur": "html",
+   "tr": "Bu konuda sana özel",
+   "hazir": "Made for you"
+  },
+  {
+   "id": 209,
+   "tur": "html",
+   "tr": "Haritanın bir alanına derinlemesine bak"
+  },
+  {
+   "id": 210,
+   "tur": "html",
+   "tr": "<b>Kariyer ve Meslek Haritası</b><span>Sana uygun 3 meslek alanı, çalışma tarzı, para kazanma yolu ve önümüzdeki 24 ayın kariyer dönemleri.</span><em>14+ sayfa PDF · ₺350</em>"
+  },
+  {
+   "id": 211,
+   "tur": "html",
+   "tr": "<b>Aşk Haritası</b><span>Aşk dilin, partner profilin, tanışma ortamları ve önümüzdeki 24 ayın aşk dönemleri.</span><em>11+ sayfa PDF · ₺350</em>",
+   "hazir": "<b>Love Chart</b><span>Your love language, your partner profile, where you’re likely to meet, and your love periods over the next 24 months.</span><em>11+ page PDF · {{PRICE:ask}}</em>"
+  },
+  {
+   "id": 212,
+   "tur": "html",
+   "tr": "<b>Karmik Harita</b><span>Ay Düğümleri, Satürn, Chiron ve 12. ev ile ruh görevin; karmik eşiklerin yaşlarıyla birlikte.</span><em>13+ sayfa PDF · ₺300</em>"
+  },
+  {
+   "id": 213,
+   "tur": "html",
+   "tr": "<b>Doğum Haritası Analizi (Haritanı Tanı)</b><span>Güneş-Ay-Yükselen, 12 evin tek tek yorumu, aşk, kariyer, para, yaşam amacı ve önündeki 12 aya tarihli öngörüler.</span><em>20+ sayfa PDF · ₺400</em>",
+   "hazir": "<b>Birth Chart Report</b><span>Sun, Moon and rising sign, a reading of each of the 12 houses, love, career, money, life purpose and dated forecasts for the next 12 months.</span><em>20+ page PDF · {{PRICE:natal}}</em>"
+  },
+  {
+   "id": 214,
+   "tur": "html",
+   "tr": "Tüm raporlar ve fiyatları →",
+   "hazir": "All reports and prices →"
+  },
+  {
+   "id": 215,
+   "tur": "html",
+   "tr": "Sıkça Sorulan Sorular"
+  },
+  {
+   "id": 216,
+   "tur": "html",
+   "tr": "Doğum haritası hesaplama ücretsiz mi?"
+  },
+  {
+   "id": 217,
+   "tur": "html",
+   "tr": "Evet. Doğum tarihi, saati ve yerini girerek gerçek doğum haritanı bu sayfada tamamen ücretsiz çıkarabilir; yükselen burcunu, gezegen ve ev yerleşimlerini görebilirsin. Kişiye özel derin yorum ise ücretli raporun kapsamındadır."
+  },
+  {
+   "id": 218,
+   "tur": "html",
+   "tr": "Doğum saatimi bilmiyorsam ne olur?"
+  },
+  {
+   "id": 219,
+   "tur": "html",
+   "tr": "Harita yine çıkar, ama yükselen burç, ev yerleşimleri ve Ay derecesi doğum saatine bağlı olduğundan bu bölümler yaklaşık olur. Gezegenlerin bulunduğu burçlar büyük ölçüde doğru kalır. Saatini nasıl bulabileceğini <a href=\"/dogum-saati-nasil-ogrenilir.html\">bu rehberde</a> adım adım anlattık; doğduğun gün yaz saati olup olmadığını da <a href=\"/yaz-saati-dogum-saati.html\">bu araçla</a> kontrol edebilirsin (haritada bu düzeltme kendiliğinden yapılır)."
+  },
+  {
+   "id": 220,
+   "tur": "html",
+   "tr": "Yükselen burç neden önemli?"
+  },
+  {
+   "id": 221,
+   "tur": "html",
+   "tr": "Yükselen, doğduğun anda ufukta yükselen burçtur; haritanın ev sistemini ve dışa yansıyan yüzünü belirler. Bu yüzden doğum saatine ihtiyaç duyar ve çoğu zaman Güneş burcu kadar belirleyicidir."
+  },
+  {
+   "id": 222,
+   "tur": "html",
+   "tr": "Doğum haritam gündüz mü gece mi, nasıl anlarım?"
+  },
+  {
+   "id": 223,
+   "tur": "html",
+   "tr": "Haritadaki çarkta ortadan geçen yatay çizgi doğduğun andaki ufuktur. Güneş sembolü (ortası noktalı küçük daire) bu çizginin üstündeyse, yani 7.–12. evlerdeyse gündüz haritan; altındaysa, yani 1.–6. evlerdeyse gece haritan var. Antik astrolojide bu ayrıma <a href=\"/sekt-gunduz-gece-haritasi.html\">sekt (sect)</a> denir ve gündüz haritasında Mars'ın, gece haritasında Satürn'ün daha zorlayıcı çalışmasını açıklar."
+  },
+  {
+   "id": 224,
+   "tur": "html",
+   "tr": "Kişiye özel doğum haritası analizi ne kadar?"
+  },
+  {
+   "id": 225,
+   "tur": "html",
+   "tr": "Astro Yuvam'da kişiye özel doğum haritası analizi 400 TL'dir: tek seferlik ödenir, 20+ sayfalık PDF olarak e-postana gelir; 9 ana bölüm, 51 alt başlık ve 12 evin tek tek yorumunu içerir. Satın almadan önce 3 sayfalık örneğini <a href=\"/dogum-haritasi-analizi.html\">rapor sayfasında</a> görebilirsin. Diğer 17 raporun fiyatları <a href=\"/fiyatlar.html\">Fiyatlar</a> sayfasında."
+  },
+  {
+   "id": 226,
+   "tur": "html",
+   "tr": "Hangi ev sistemini seçmeliyim?"
+  },
+  {
+   "id": 227,
+   "tur": "html",
+   "tr": "Emin değilsen Placidus'u seç: en yaygın sistemdir ve raporlarımız da onu kullanır. Tam Burç en eski ve en sade sistemdir, her burç bir evdir; Eşit Ev yükselenden başlayıp her evi 30° yapar; Koch ise Placidus'a en yakın alternatiftir. Aracımızda ayrıca Porphyry, Regiomontanus, Campanus, Alcabitius, Topocentrik, Vehlow, Eşit (MC'den), Meridyen, Morinus ve Sripati sistemleri de var — toplam 14 sistem. Harita çıktıktan sonra çarkın üstündeki düğmelerle hepsini tek dokunuşla karşılaştırabilir, hangi gezegenin ev değiştirdiğini görebilirsin."
+  },
+  {
+   "id": 228,
+   "tur": "html",
+   "tr": "Ev sistemini değiştirince neden bazı gezegenlerin evi değişiyor?"
+  },
+  {
+   "id": 229,
+   "tur": "html",
+   "tr": "Çünkü ev sistemleri gökyüzünü 12 alana farklı biçimde böler. Gezegenin burcu, derecesi ve açıları hiç değişmez; değişen yalnızca hangi hayat alanında (evde) çalıştığıdır. Ev sınırına yakın duran gezegenler sistemden sisteme ev değiştirebilir; birçok astrolog bu gezegenleri iki evin temasını birlikte taşıyan noktalar olarak okur."
+  },
+  {
+   "id": 230,
+   "tur": "html",
+   "tr": "Sideral (Vedik) ya da Drakonik harita çıkarabilir miyim?"
+  },
+  {
+   "id": 231,
+   "tur": "html",
+   "tr": "Evet. \"Gelişmiş hesaplama seçenekleri\" bölümünden zodyağı değiştirebilirsin: Tropikal (Batı astrolojisi), Sideral (Lahiri, Fagan-Bradley, Raman, Krishnamurti/KP) ve Drakonik. Vedik astroloji için Sideral (Lahiri) zodyağını <b>Tam Burç</b> ev sistemiyle birlikte seçmen yeterli. Aynı bölümden Ay düğümlerini ve Lilith'i gerçek ya da ortalama olarak da hesaplayabilirsin."
+  },
+  {
+   "id": 232,
+   "tur": "html",
+   "tr": "Hangi asteroitleri ve noktaları ekleyebilirim?"
+  },
+  {
+   "id": 233,
+   "tur": "html",
+   "tr": "\"Ek noktalar ve sabit yıldızlar\" bölümünden 70'ten fazla nokta seçebilirsin: 50'den fazla asteroit (Eros, Psyche, Sappho, Juno, Ceres, Pallas, Vesta ve daha fazlası), Arap noktaları/lotlar (Şans, Ruh, Eros, Zorunluluk, Cesaret, Zafer, Nemesis), orta noktalar (Güneş/Ay, Venüs/Mars, AC/MC), Vertex, Doğu Noktası ve sabit yıldız kavuşumları. Her birinin yanında Türkçe anlamı yazar; seçtiklerin çarkına ve tablolarına eklenir."
+  },
+  {
+   "id": 234,
+   "tur": "html",
+   "tr": "Haritayı farklı çark biçimlerinde görebilir miyim?"
+  },
+  {
+   "id": 235,
+   "tur": "html",
+   "tr": "Evet. Çarkın üstündeki düğmelerle klasik dairesel çark, Hint çarkı (Güney ve Kuzey Hindistan stili), 90° Kadran (Uranyen astroloji) arasında geçebilirsin. Bir de hareketli gökyüzü sanatı çarkları var: Kozmik İmzan (haritandaki açıların iplikleri), Element Çiçeğin ve doğduğun andan başlayan Venüs, Merkür, Mars, Jüpiter Çiçekleri (gezegenlerin Dünya'dan görünen gerçek yolları). Hangi biçimde olursa olsun çarkı PNG olarak indirebilirsin."
+  },
+  {
+   "id": 236,
+   "tur": "html",
+   "tr": "Bu harita ne kadar hassas?"
+  },
+  {
+   "id": 237,
+   "tur": "html",
+   "tr": "Harita gerçek astronomik konumlardan hesaplanır (Placidus ev sistemi, yüksek hassasiyetli efemeris). Doğum saatini ne kadar doğru girersen yükselen ve evler de o kadar hassas olur. Raporlarımızdaki kişiye özel yorumlar ise bu konumları binlerce yıllık astroloji geleneğiyle anlamlandırır."
+  },
+  {
+   "id": 238,
+   "tur": "html",
+   "tr": "Astro Yuvam · Doğum haritası hesaplama aracı. Sonuçlar gerçek astronomik konumlara dayanır; yorumlar semboliktir ve kişisel farkındalık amaçlıdır. Kesin kehanet niteliği taşımaz."
+  },
+  {
+   "id": 239,
+   "tur": "js",
+   "tr": "\"use strict\"",
+   "baglam": "  \"use strict\";"
+  },
+  {
+   "id": 240,
+   "tur": "js",
+   "tr": "\"Ocak\"",
+   "baglam": "  var AYLAR = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kas"
+  },
+  {
+   "id": 241,
+   "tur": "js",
+   "tr": "\"Şubat\"",
+   "baglam": "  var AYLAR = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Ara"
+  },
+  {
+   "id": 242,
+   "tur": "js",
+   "tr": "\"Mart\"",
+   "baglam": "  var AYLAR = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
+  },
+  {
+   "id": 243,
+   "tur": "js",
+   "tr": "\"Nisan\"",
+   "baglam": "  var AYLAR = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
+  },
+  {
+   "id": 244,
+   "tur": "js",
+   "tr": "\"Mayıs\"",
+   "baglam": "  var AYLAR = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
+  },
+  {
+   "id": 245,
+   "tur": "js",
+   "tr": "\"Haziran\"",
+   "baglam": "  var AYLAR = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
+  },
+  {
+   "id": 246,
+   "tur": "js",
+   "tr": "\"Temmuz\"",
+   "baglam": "  var AYLAR = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
+  },
+  {
+   "id": 247,
+   "tur": "js",
+   "tr": "\"Ağustos\"",
+   "baglam": "  var AYLAR = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
+  },
+  {
+   "id": 248,
+   "tur": "js",
+   "tr": "\"Eylül\"",
+   "baglam": "  var AYLAR = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
+  },
+  {
+   "id": 249,
+   "tur": "js",
+   "tr": "\"Ekim\"",
+   "baglam": "  var AYLAR = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
+  },
+  {
+   "id": 250,
+   "tur": "js",
+   "tr": "\"Kasım\"",
+   "baglam": "  var AYLAR = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
+  },
+  {
+   "id": 251,
+   "tur": "js",
+   "tr": "\"Aralık\"",
+   "baglam": "  var AYLAR = [\"Ocak\",\"Şubat\",\"Mart\",\"Nisan\",\"Mayıs\",\"Haziran\",\"Temmuz\",\"Ağustos\",\"Eylül\",\"Ekim\",\"Kasım\",\"Aralık\"];"
+  },
+  {
+   "id": 252,
+   "tur": "js",
+   "tr": "\"Koç\"",
+   "baglam": "  var BURCLAR = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\""
+  },
+  {
+   "id": 253,
+   "tur": "js",
+   "tr": "\"Boğa\"",
+   "baglam": "  var BURCLAR = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık"
+  },
+  {
+   "id": 254,
+   "tur": "js",
+   "tr": "\"İkizler\"",
+   "baglam": "  var BURCLAR = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
+  },
+  {
+   "id": 255,
+   "tur": "js",
+   "tr": "\"Yengeç\"",
+   "baglam": "  var BURCLAR = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
+  },
+  {
+   "id": 256,
+   "tur": "js",
+   "tr": "\"Aslan\"",
+   "baglam": "  var BURCLAR = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
+  },
+  {
+   "id": 257,
+   "tur": "js",
+   "tr": "\"Başak\"",
+   "baglam": "  var BURCLAR = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
+  },
+  {
+   "id": 258,
+   "tur": "js",
+   "tr": "\"Terazi\"",
+   "baglam": "  var BURCLAR = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
+  },
+  {
+   "id": 259,
+   "tur": "js",
+   "tr": "\"Akrep\"",
+   "baglam": "  var BURCLAR = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
+  },
+  {
+   "id": 260,
+   "tur": "js",
+   "tr": "\"Yay\"",
+   "baglam": "  var BURCLAR = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
+  },
+  {
+   "id": 261,
+   "tur": "js",
+   "tr": "\"Oğlak\"",
+   "baglam": "  var BURCLAR = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
+  },
+  {
+   "id": 262,
+   "tur": "js",
+   "tr": "\"Kova\"",
+   "baglam": "  var BURCLAR = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
+  },
+  {
+   "id": 263,
+   "tur": "js",
+   "tr": "\"Balık\"",
+   "baglam": "  var BURCLAR = [\"Koç\",\"Boğa\",\"İkizler\",\"Yengeç\",\"Aslan\",\"Başak\",\"Terazi\",\"Akrep\",\"Yay\",\"Oğlak\",\"Kova\",\"Balık\"];"
+  },
+  {
+   "id": 264,
+   "tur": "js",
+   "tr": "\"Koç\"",
+   "baglam": "  var SIGN_GLYPH = {\"Koç\":\"♈\",\"Boğa\":\"♉\",\"İkizler\":\"♊\",\"Yengeç\":\"♋\",\"Aslan\":\"♌\",\"Başak\":\"♍\",\"Terazi\":\"♎\","
+  },
+  {
+   "id": 265,
+   "tur": "js",
+   "tr": "\"Boğa\"",
+   "baglam": "  var SIGN_GLYPH = {\"Koç\":\"♈\",\"Boğa\":\"♉\",\"İkizler\":\"♊\",\"Yengeç\":\"♋\",\"Aslan\":\"♌\",\"Başak\":\"♍\",\"Terazi\":\"♎\",\"Akrep\":\"♏\""
+  },
+  {
+   "id": 266,
+   "tur": "js",
+   "tr": "\"İkizler\"",
+   "baglam": "  var SIGN_GLYPH = {\"Koç\":\"♈\",\"Boğa\":\"♉\",\"İkizler\":\"♊\",\"Yengeç\":\"♋\",\"Aslan\":\"♌\",\"Başak\":\"♍\",\"Terazi\":\"♎\",\"Akrep\":\"♏\",\"Yay\":\"♐\",\"Oğ"
+  },
+  {
+   "id": 267,
+   "tur": "js",
+   "tr": "\"Yengeç\"",
+   "baglam": "  var SIGN_GLYPH = {\"Koç\":\"♈\",\"Boğa\":\"♉\",\"İkizler\":\"♊\",\"Yengeç\":\"♋\",\"Aslan\":\"♌\",\"Başak\":\"♍\",\"Terazi\":\"♎\",\"Akrep\":\"♏\",\"Yay\":\"♐\",\"Oğlak\":\"♑\",\"Kov"
+  },
+  {
+   "id": 268,
+   "tur": "js",
+   "tr": "\"Aslan\"",
+   "baglam": "  var SIGN_GLYPH = {\"Koç\":\"♈\",\"Boğa\":\"♉\",\"İkizler\":\"♊\",\"Yengeç\":\"♋\",\"Aslan\":\"♌\",\"Başak\":\"♍\",\"Terazi\":\"♎\",\"Akrep\":\"♏\",\"Yay\":\"♐\",\"Oğlak\":\"♑\",\"Kova\":\"♒\",\"Balı"
+  },
+  {
+   "id": 269,
+   "tur": "js",
+   "tr": "\"Başak\"",
+   "baglam": "  var SIGN_GLYPH = {\"Koç\":\"♈\",\"Boğa\":\"♉\",\"İkizler\":\"♊\",\"Yengeç\":\"♋\",\"Aslan\":\"♌\",\"Başak\":\"♍\",\"Terazi\":\"♎\",\"Akrep\":\"♏\",\"Yay\":\"♐\",\"Oğlak\":\"♑\",\"Kova\":\"♒\",\"Balık\":\"♓\"};"
+  },
+  {
+   "id": 270,
+   "tur": "js",
+   "tr": "\"Terazi\"",
+   "baglam": "  var SIGN_GLYPH = {\"Koç\":\"♈\",\"Boğa\":\"♉\",\"İkizler\":\"♊\",\"Yengeç\":\"♋\",\"Aslan\":\"♌\",\"Başak\":\"♍\",\"Terazi\":\"♎\",\"Akrep\":\"♏\",\"Yay\":\"♐\",\"Oğlak\":\"♑\",\"Kova\":\"♒\",\"Balık\":\"♓\"};"
+  },
+  {
+   "id": 271,
+   "tur": "js",
+   "tr": "\"Akrep\"",
+   "baglam": "  var SIGN_GLYPH = {\"Koç\":\"♈\",\"Boğa\":\"♉\",\"İkizler\":\"♊\",\"Yengeç\":\"♋\",\"Aslan\":\"♌\",\"Başak\":\"♍\",\"Terazi\":\"♎\",\"Akrep\":\"♏\",\"Yay\":\"♐\",\"Oğlak\":\"♑\",\"Kova\":\"♒\",\"Balık\":\"♓\"};"
+  },
+  {
+   "id": 272,
+   "tur": "js",
+   "tr": "\"Yay\"",
+   "baglam": "  var SIGN_GLYPH = {\"Koç\":\"♈\",\"Boğa\":\"♉\",\"İkizler\":\"♊\",\"Yengeç\":\"♋\",\"Aslan\":\"♌\",\"Başak\":\"♍\",\"Terazi\":\"♎\",\"Akrep\":\"♏\",\"Yay\":\"♐\",\"Oğlak\":\"♑\",\"Kova\":\"♒\",\"Balık\":\"♓\"};"
+  },
+  {
+   "id": 273,
+   "tur": "js",
+   "tr": "\"Oğlak\"",
+   "baglam": "  var SIGN_GLYPH = {\"Koç\":\"♈\",\"Boğa\":\"♉\",\"İkizler\":\"♊\",\"Yengeç\":\"♋\",\"Aslan\":\"♌\",\"Başak\":\"♍\",\"Terazi\":\"♎\",\"Akrep\":\"♏\",\"Yay\":\"♐\",\"Oğlak\":\"♑\",\"Kova\":\"♒\",\"Balık\":\"♓\"};"
+  },
+  {
+   "id": 274,
+   "tur": "js",
+   "tr": "\"Kova\"",
+   "baglam": "  var SIGN_GLYPH = {\"Koç\":\"♈\",\"Boğa\":\"♉\",\"İkizler\":\"♊\",\"Yengeç\":\"♋\",\"Aslan\":\"♌\",\"Başak\":\"♍\",\"Terazi\":\"♎\",\"Akrep\":\"♏\",\"Yay\":\"♐\",\"Oğlak\":\"♑\",\"Kova\":\"♒\",\"Balık\":\"♓\"};"
+  },
+  {
+   "id": 275,
+   "tur": "js",
+   "tr": "\"Balık\"",
+   "baglam": "_GLYPH = {\"Koç\":\"♈\",\"Boğa\":\"♉\",\"İkizler\":\"♊\",\"Yengeç\":\"♋\",\"Aslan\":\"♌\",\"Başak\":\"♍\",\"Terazi\":\"♎\",\"Akrep\":\"♏\",\"Yay\":\"♐\",\"Oğlak\":\"♑\",\"Kova\":\"♒\",\"Balık\":\"♓\"};"
+  },
+  {
+   "id": 276,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "  var PL_GLYPH = {\"Güneş\":\"☉\",\"Ay\":\"☽\",\"Merkür\":\"☿\",\"Venüs\":\"♀\",\"Mars\":\"♂\",\"Jüpiter\":\"♃\",\"Satürn\":\"♄\",\"Ur"
+  },
+  {
+   "id": 277,
+   "tur": "js",
+   "tr": "\"Ay\"",
+   "baglam": "  var PL_GLYPH = {\"Güneş\":\"☉\",\"Ay\":\"☽\",\"Merkür\":\"☿\",\"Venüs\":\"♀\",\"Mars\":\"♂\",\"Jüpiter\":\"♃\",\"Satürn\":\"♄\",\"Uranüs\":\"♅\""
+  },
+  {
+   "id": 278,
+   "tur": "js",
+   "tr": "\"Merkür\"",
+   "baglam": "  var PL_GLYPH = {\"Güneş\":\"☉\",\"Ay\":\"☽\",\"Merkür\":\"☿\",\"Venüs\":\"♀\",\"Mars\":\"♂\",\"Jüpiter\":\"♃\",\"Satürn\":\"♄\",\"Uranüs\":\"♅\",\"Neptün\":\"♆\""
+  },
+  {
+   "id": 279,
+   "tur": "js",
+   "tr": "\"Venüs\"",
+   "baglam": "  var PL_GLYPH = {\"Güneş\":\"☉\",\"Ay\":\"☽\",\"Merkür\":\"☿\",\"Venüs\":\"♀\",\"Mars\":\"♂\",\"Jüpiter\":\"♃\",\"Satürn\":\"♄\",\"Uranüs\":\"♅\",\"Neptün\":\"♆\",\"Plüton\":\"♇"
+  },
+  {
+   "id": 280,
+   "tur": "js",
+   "tr": "\"Mars\"",
+   "baglam": "  var PL_GLYPH = {\"Güneş\":\"☉\",\"Ay\":\"☽\",\"Merkür\":\"☿\",\"Venüs\":\"♀\",\"Mars\":\"♂\",\"Jüpiter\":\"♃\",\"Satürn\":\"♄\",\"Uranüs\":\"♅\",\"Neptün\":\"♆\",\"Plüton\":\"♇\",\"Kuzey Ay"
+  },
+  {
+   "id": 281,
+   "tur": "js",
+   "tr": "\"Jüpiter\"",
+   "baglam": "  var PL_GLYPH = {\"Güneş\":\"☉\",\"Ay\":\"☽\",\"Merkür\":\"☿\",\"Venüs\":\"♀\",\"Mars\":\"♂\",\"Jüpiter\":\"♃\",\"Satürn\":\"♄\",\"Uranüs\":\"♅\",\"Neptün\":\"♆\",\"Plüton\":\"♇\",\"Kuzey Ay Düğümü\":\"☊\",\""
+  },
+  {
+   "id": 282,
+   "tur": "js",
+   "tr": "\"Satürn\"",
+   "baglam": "  var PL_GLYPH = {\"Güneş\":\"☉\",\"Ay\":\"☽\",\"Merkür\":\"☿\",\"Venüs\":\"♀\",\"Mars\":\"♂\",\"Jüpiter\":\"♃\",\"Satürn\":\"♄\",\"Uranüs\":\"♅\",\"Neptün\":\"♆\",\"Plüton\":\"♇\",\"Kuzey Ay Düğümü\":\"☊\",\"Güney Ay Düğü"
+  },
+  {
+   "id": 283,
+   "tur": "js",
+   "tr": "\"Uranüs\"",
+   "baglam": "  var PL_GLYPH = {\"Güneş\":\"☉\",\"Ay\":\"☽\",\"Merkür\":\"☿\",\"Venüs\":\"♀\",\"Mars\":\"♂\",\"Jüpiter\":\"♃\",\"Satürn\":\"♄\",\"Uranüs\":\"♅\",\"Neptün\":\"♆\",\"Plüton\":\"♇\",\"Kuzey Ay Düğümü\":\"☊\",\"Güney Ay Düğümü\":\"☋\",\"Chir"
+  },
+  {
+   "id": 284,
+   "tur": "js",
+   "tr": "\"Neptün\"",
+   "baglam": "  var PL_GLYPH = {\"Güneş\":\"☉\",\"Ay\":\"☽\",\"Merkür\":\"☿\",\"Venüs\":\"♀\",\"Mars\":\"♂\",\"Jüpiter\":\"♃\",\"Satürn\":\"♄\",\"Uranüs\":\"♅\",\"Neptün\":\"♆\",\"Plüton\":\"♇\",\"Kuzey Ay Düğümü\":\"☊\",\"Güney Ay Düğümü\":\"☋\",\"Chiron\":\"⚷\",\"Lili"
+  },
+  {
+   "id": 285,
+   "tur": "js",
+   "tr": "\"Plüton\"",
+   "baglam": "  var PL_GLYPH = {\"Güneş\":\"☉\",\"Ay\":\"☽\",\"Merkür\":\"☿\",\"Venüs\":\"♀\",\"Mars\":\"♂\",\"Jüpiter\":\"♃\",\"Satürn\":\"♄\",\"Uranüs\":\"♅\",\"Neptün\":\"♆\",\"Plüton\":\"♇\",\"Kuzey Ay Düğümü\":\"☊\",\"Güney Ay Düğümü\":\"☋\",\"Chiron\":\"⚷\",\"Lilith\":\"⚸\",\"Juno"
+  },
+  {
+   "id": 286,
+   "tur": "js",
+   "tr": "\"Kuzey Ay Düğümü\"",
+   "baglam": " var PL_GLYPH = {\"Güneş\":\"☉\",\"Ay\":\"☽\",\"Merkür\":\"☿\",\"Venüs\":\"♀\",\"Mars\":\"♂\",\"Jüpiter\":\"♃\",\"Satürn\":\"♄\",\"Uranüs\":\"♅\",\"Neptün\":\"♆\",\"Plüton\":\"♇\",\"Kuzey Ay Düğümü\":\"☊\",\"Güney Ay Düğümü\":\"☋\",\"Chiron\":\"⚷\",\"Lilith\":\"⚸\",\"Juno\":\"⚵\",\"Ceres\":\"⚳\",\"Ves"
+  },
+  {
+   "id": 287,
+   "tur": "js",
+   "tr": "\"Güney Ay Düğümü\"",
+   "baglam": "ş\":\"☉\",\"Ay\":\"☽\",\"Merkür\":\"☿\",\"Venüs\":\"♀\",\"Mars\":\"♂\",\"Jüpiter\":\"♃\",\"Satürn\":\"♄\",\"Uranüs\":\"♅\",\"Neptün\":\"♆\",\"Plüton\":\"♇\",\"Kuzey Ay Düğümü\":\"☊\",\"Güney Ay Düğümü\":\"☋\",\"Chiron\":\"⚷\",\"Lilith\":\"⚸\",\"Juno\":\"⚵\",\"Ceres\":\"⚳\",\"Vesta\":\"⚶\",\"Pallas\":\"⚴\"};"
+  },
+  {
+   "id": 288,
+   "tur": "js",
+   "tr": "\"Chiron\"",
+   "baglam": "r\":\"☿\",\"Venüs\":\"♀\",\"Mars\":\"♂\",\"Jüpiter\":\"♃\",\"Satürn\":\"♄\",\"Uranüs\":\"♅\",\"Neptün\":\"♆\",\"Plüton\":\"♇\",\"Kuzey Ay Düğümü\":\"☊\",\"Güney Ay Düğümü\":\"☋\",\"Chiron\":\"⚷\",\"Lilith\":\"⚸\",\"Juno\":\"⚵\",\"Ceres\":\"⚳\",\"Vesta\":\"⚶\",\"Pallas\":\"⚴\"};"
+  },
+  {
+   "id": 289,
+   "tur": "js",
+   "tr": "\"Lilith\"",
+   "baglam": "\":\"♀\",\"Mars\":\"♂\",\"Jüpiter\":\"♃\",\"Satürn\":\"♄\",\"Uranüs\":\"♅\",\"Neptün\":\"♆\",\"Plüton\":\"♇\",\"Kuzey Ay Düğümü\":\"☊\",\"Güney Ay Düğümü\":\"☋\",\"Chiron\":\"⚷\",\"Lilith\":\"⚸\",\"Juno\":\"⚵\",\"Ceres\":\"⚳\",\"Vesta\":\"⚶\",\"Pallas\":\"⚴\"};"
+  },
+  {
+   "id": 290,
+   "tur": "js",
+   "tr": "\"Juno\"",
+   "baglam": "\"♂\",\"Jüpiter\":\"♃\",\"Satürn\":\"♄\",\"Uranüs\":\"♅\",\"Neptün\":\"♆\",\"Plüton\":\"♇\",\"Kuzey Ay Düğümü\":\"☊\",\"Güney Ay Düğümü\":\"☋\",\"Chiron\":\"⚷\",\"Lilith\":\"⚸\",\"Juno\":\"⚵\",\"Ceres\":\"⚳\",\"Vesta\":\"⚶\",\"Pallas\":\"⚴\"};"
+  },
+  {
+   "id": 291,
+   "tur": "js",
+   "tr": "\"Ceres\"",
+   "baglam": "r\":\"♃\",\"Satürn\":\"♄\",\"Uranüs\":\"♅\",\"Neptün\":\"♆\",\"Plüton\":\"♇\",\"Kuzey Ay Düğümü\":\"☊\",\"Güney Ay Düğümü\":\"☋\",\"Chiron\":\"⚷\",\"Lilith\":\"⚸\",\"Juno\":\"⚵\",\"Ceres\":\"⚳\",\"Vesta\":\"⚶\",\"Pallas\":\"⚴\"};"
+  },
+  {
+   "id": 292,
+   "tur": "js",
+   "tr": "\"Vesta\"",
+   "baglam": "rn\":\"♄\",\"Uranüs\":\"♅\",\"Neptün\":\"♆\",\"Plüton\":\"♇\",\"Kuzey Ay Düğümü\":\"☊\",\"Güney Ay Düğümü\":\"☋\",\"Chiron\":\"⚷\",\"Lilith\":\"⚸\",\"Juno\":\"⚵\",\"Ceres\":\"⚳\",\"Vesta\":\"⚶\",\"Pallas\":\"⚴\"};"
+  },
+  {
+   "id": 293,
+   "tur": "js",
+   "tr": "\"Pallas\"",
+   "baglam": "nüs\":\"♅\",\"Neptün\":\"♆\",\"Plüton\":\"♇\",\"Kuzey Ay Düğümü\":\"☊\",\"Güney Ay Düğümü\":\"☋\",\"Chiron\":\"⚷\",\"Lilith\":\"⚸\",\"Juno\":\"⚵\",\"Ceres\":\"⚳\",\"Vesta\":\"⚶\",\"Pallas\":\"⚴\"};"
+  },
+  {
+   "id": 294,
+   "tur": "js",
+   "tr": "\"Ateş\"",
+   "baglam": "  var EL_ICON = {\"Ateş\":\"🔥\",\"Toprak\":\"⛰️\",\"Hava\":\"🌬️\",\"Su\":\"💧\"};"
+  },
+  {
+   "id": 295,
+   "tur": "js",
+   "tr": "\"Toprak\"",
+   "baglam": "  var EL_ICON = {\"Ateş\":\"🔥\",\"Toprak\":\"⛰️\",\"Hava\":\"🌬️\",\"Su\":\"💧\"};"
+  },
+  {
+   "id": 296,
+   "tur": "js",
+   "tr": "\"Hava\"",
+   "baglam": "  var EL_ICON = {\"Ateş\":\"🔥\",\"Toprak\":\"⛰️\",\"Hava\":\"🌬️\",\"Su\":\"💧\"};"
+  },
+  {
+   "id": 297,
+   "tur": "js",
+   "tr": "\"Kavuşum\"",
+   "baglam": "  var ASP_GLYPH = {\"Kavuşum\":\"☌\",\"Sekstil\":\"✶\",\"Kare\":\"□\",\"Üçgen\":\"△\",\"Karşıt\":\"☍\",\"Quincunx\":\"⚻\"};"
+  },
+  {
+   "id": 298,
+   "tur": "js",
+   "tr": "\"Sekstil\"",
+   "baglam": "  var ASP_GLYPH = {\"Kavuşum\":\"☌\",\"Sekstil\":\"✶\",\"Kare\":\"□\",\"Üçgen\":\"△\",\"Karşıt\":\"☍\",\"Quincunx\":\"⚻\"};"
+  },
+  {
+   "id": 299,
+   "tur": "js",
+   "tr": "\"Kare\"",
+   "baglam": "  var ASP_GLYPH = {\"Kavuşum\":\"☌\",\"Sekstil\":\"✶\",\"Kare\":\"□\",\"Üçgen\":\"△\",\"Karşıt\":\"☍\",\"Quincunx\":\"⚻\"};"
+  },
+  {
+   "id": 300,
+   "tur": "js",
+   "tr": "\"Üçgen\"",
+   "baglam": "  var ASP_GLYPH = {\"Kavuşum\":\"☌\",\"Sekstil\":\"✶\",\"Kare\":\"□\",\"Üçgen\":\"△\",\"Karşıt\":\"☍\",\"Quincunx\":\"⚻\"};"
+  },
+  {
+   "id": 301,
+   "tur": "js",
+   "tr": "\"Karşıt\"",
+   "baglam": "  var ASP_GLYPH = {\"Kavuşum\":\"☌\",\"Sekstil\":\"✶\",\"Kare\":\"□\",\"Üçgen\":\"△\",\"Karşıt\":\"☍\",\"Quincunx\":\"⚻\"};"
+  },
+  {
+   "id": 302,
+   "tur": "js",
+   "tr": "\"Quincunx\"",
+   "baglam": "  var ASP_GLYPH = {\"Kavuşum\":\"☌\",\"Sekstil\":\"✶\",\"Kare\":\"□\",\"Üçgen\":\"△\",\"Karşıt\":\"☍\",\"Quincunx\":\"⚻\"};"
+  },
+  {
+   "id": 303,
+   "tur": "js",
+   "tr": "\"Kavuşum\"",
+   "baglam": "  var ASP_COLOR = {\"Kavuşum\":\"#e0b25a\",\"Sekstil\":\"#6fb3ff\",\"Kare\":\"#ff7b70\",\"Üçgen\":\"#8fb6ff\",\"Karşıt\":\"#ff9"
+  },
+  {
+   "id": 304,
+   "tur": "js",
+   "tr": "\"Sekstil\"",
+   "baglam": "  var ASP_COLOR = {\"Kavuşum\":\"#e0b25a\",\"Sekstil\":\"#6fb3ff\",\"Kare\":\"#ff7b70\",\"Üçgen\":\"#8fb6ff\",\"Karşıt\":\"#ff9a8f\",\"Quincunx\":\"#7f"
+  },
+  {
+   "id": 305,
+   "tur": "js",
+   "tr": "\"Kare\"",
+   "baglam": "  var ASP_COLOR = {\"Kavuşum\":\"#e0b25a\",\"Sekstil\":\"#6fb3ff\",\"Kare\":\"#ff7b70\",\"Üçgen\":\"#8fb6ff\",\"Karşıt\":\"#ff9a8f\",\"Quincunx\":\"#7fd39a\"};"
+  },
+  {
+   "id": 306,
+   "tur": "js",
+   "tr": "\"Üçgen\"",
+   "baglam": "  var ASP_COLOR = {\"Kavuşum\":\"#e0b25a\",\"Sekstil\":\"#6fb3ff\",\"Kare\":\"#ff7b70\",\"Üçgen\":\"#8fb6ff\",\"Karşıt\":\"#ff9a8f\",\"Quincunx\":\"#7fd39a\"};"
+  },
+  {
+   "id": 307,
+   "tur": "js",
+   "tr": "\"Karşıt\"",
+   "baglam": "  var ASP_COLOR = {\"Kavuşum\":\"#e0b25a\",\"Sekstil\":\"#6fb3ff\",\"Kare\":\"#ff7b70\",\"Üçgen\":\"#8fb6ff\",\"Karşıt\":\"#ff9a8f\",\"Quincunx\":\"#7fd39a\"};"
+  },
+  {
+   "id": 308,
+   "tur": "js",
+   "tr": "\"Quincunx\"",
+   "baglam": "  var ASP_COLOR = {\"Kavuşum\":\"#e0b25a\",\"Sekstil\":\"#6fb3ff\",\"Kare\":\"#ff7b70\",\"Üçgen\":\"#8fb6ff\",\"Karşıt\":\"#ff9a8f\",\"Quincunx\":\"#7fd39a\"};"
+  },
+  {
+   "id": 309,
+   "tur": "js",
+   "tr": "\"Ateş\"",
+   "baglam": "  var ELEMENT = [\"Ateş\",\"Toprak\",\"Hava\",\"Su\"], NITELIK = [\"Öncü\",\"Sabit\",\"Değişken\"];"
+  },
+  {
+   "id": 310,
+   "tur": "js",
+   "tr": "\"Toprak\"",
+   "baglam": "  var ELEMENT = [\"Ateş\",\"Toprak\",\"Hava\",\"Su\"], NITELIK = [\"Öncü\",\"Sabit\",\"Değişken\"];"
+  },
+  {
+   "id": 311,
+   "tur": "js",
+   "tr": "\"Hava\"",
+   "baglam": "  var ELEMENT = [\"Ateş\",\"Toprak\",\"Hava\",\"Su\"], NITELIK = [\"Öncü\",\"Sabit\",\"Değişken\"];"
+  },
+  {
+   "id": 312,
+   "tur": "js",
+   "tr": "\"Öncü\"",
+   "baglam": "  var ELEMENT = [\"Ateş\",\"Toprak\",\"Hava\",\"Su\"], NITELIK = [\"Öncü\",\"Sabit\",\"Değişken\"];"
+  },
+  {
+   "id": 313,
+   "tur": "js",
+   "tr": "\"Sabit\"",
+   "baglam": "  var ELEMENT = [\"Ateş\",\"Toprak\",\"Hava\",\"Su\"], NITELIK = [\"Öncü\",\"Sabit\",\"Değişken\"];"
+  },
+  {
+   "id": 314,
+   "tur": "js",
+   "tr": "\"Değişken\"",
+   "baglam": "  var ELEMENT = [\"Ateş\",\"Toprak\",\"Hava\",\"Su\"], NITELIK = [\"Öncü\",\"Sabit\",\"Değişken\"];"
+  },
+  {
+   "id": 315,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "    \"Güneş\":[\"kimliğin, yaşam enerjin ve parlamak istediğin alan\",\"Haritanın merkezi: özünd"
+  },
+  {
+   "id": 316,
+   "tur": "js",
+   "tr": "\"kimliğin, yaşam enerjin ve parlamak istediğin alan\"",
+   "baglam": "    \"Güneş\":[\"kimliğin, yaşam enerjin ve parlamak istediğin alan\",\"Haritanın merkezi: özünde kim olduğunu ve neyle canlandığını anlatır.\"],"
+  },
+  {
+   "id": 317,
+   "tur": "js",
+   "tr": "\"Haritanın merkezi: özünde kim olduğunu ve neyle canlandığını anlatır.\"",
+   "baglam": "    \"Güneş\":[\"kimliğin, yaşam enerjin ve parlamak istediğin alan\",\"Haritanın merkezi: özünde kim olduğunu ve neyle canlandığını anlatır.\"],"
+  },
+  {
+   "id": 318,
+   "tur": "js",
+   "tr": "\"Ay\"",
+   "baglam": "    \"Ay\":[\"duyguların, iç ihtiyaçların ve güvende hissetme biçimin\",\"İç dünyanın sesi: n"
+  },
+  {
+   "id": 319,
+   "tur": "js",
+   "tr": "\"duyguların, iç ihtiyaçların ve güvende hissetme biçimin\"",
+   "baglam": "    \"Ay\":[\"duyguların, iç ihtiyaçların ve güvende hissetme biçimin\",\"İç dünyanın sesi: neye ihtiyaç duyduğunu ve nasıl beslendiğini gösterir.\"],"
+  },
+  {
+   "id": 320,
+   "tur": "js",
+   "tr": "\"İç dünyanın sesi: neye ihtiyaç duyduğunu ve nasıl beslendiğini gösterir.\"",
+   "baglam": "    \"Ay\":[\"duyguların, iç ihtiyaçların ve güvende hissetme biçimin\",\"İç dünyanın sesi: neye ihtiyaç duyduğunu ve nasıl beslendiğini gösterir.\"],"
+  },
+  {
+   "id": 321,
+   "tur": "js",
+   "tr": "\"Merkür\"",
+   "baglam": "    \"Merkür\":[\"zihnin, iletişim ve öğrenme tarzın\",\"Nasıl düşündüğünü, konuştuğunu ve bilgiy"
+  },
+  {
+   "id": 322,
+   "tur": "js",
+   "tr": "\"zihnin, iletişim ve öğrenme tarzın\"",
+   "baglam": "    \"Merkür\":[\"zihnin, iletişim ve öğrenme tarzın\",\"Nasıl düşündüğünü, konuştuğunu ve bilgiyi nasıl işlediğini anlatır.\"],"
+  },
+  {
+   "id": 323,
+   "tur": "js",
+   "tr": "\"Nasıl düşündüğünü, konuştuğunu ve bilgiyi nasıl işlediğini anlatır.\"",
+   "baglam": "    \"Merkür\":[\"zihnin, iletişim ve öğrenme tarzın\",\"Nasıl düşündüğünü, konuştuğunu ve bilgiyi nasıl işlediğini anlatır.\"],"
+  },
+  {
+   "id": 324,
+   "tur": "js",
+   "tr": "\"Venüs\"",
+   "baglam": "    \"Venüs\":[\"sevgi dilin, zevklerin ve değer verdiğin şeyler\",\"Nasıl sevdiğini, neyi güzel"
+  },
+  {
+   "id": 325,
+   "tur": "js",
+   "tr": "\"sevgi dilin, zevklerin ve değer verdiğin şeyler\"",
+   "baglam": "    \"Venüs\":[\"sevgi dilin, zevklerin ve değer verdiğin şeyler\",\"Nasıl sevdiğini, neyi güzel bulduğunu ve ilişkilerde ne aradığını anlatır.\"],"
+  },
+  {
+   "id": 326,
+   "tur": "js",
+   "tr": "\"Nasıl sevdiğini, neyi güzel bulduğunu ve ilişkilerde ne aradığını anlatır.\"",
+   "baglam": "    \"Venüs\":[\"sevgi dilin, zevklerin ve değer verdiğin şeyler\",\"Nasıl sevdiğini, neyi güzel bulduğunu ve ilişkilerde ne aradığını anlatır.\"],"
+  },
+  {
+   "id": 327,
+   "tur": "js",
+   "tr": "\"Mars\"",
+   "baglam": "    \"Mars\":[\"iraden, cesaretin ve harekete geçme biçimin\",\"İstediğin şeyin peşine nasıl dü"
+  },
+  {
+   "id": 328,
+   "tur": "js",
+   "tr": "\"iraden, cesaretin ve harekete geçme biçimin\"",
+   "baglam": "    \"Mars\":[\"iraden, cesaretin ve harekete geçme biçimin\",\"İstediğin şeyin peşine nasıl düştüğünü ve enerjini nasıl kullandığını anlatır."
+  },
+  {
+   "id": 329,
+   "tur": "js",
+   "tr": "\"İstediğin şeyin peşine nasıl düştüğünü ve enerjini nasıl kullandığını anlatır.\"",
+   "baglam": "    \"Mars\":[\"iraden, cesaretin ve harekete geçme biçimin\",\"İstediğin şeyin peşine nasıl düştüğünü ve enerjini nasıl kullandığını anlatır.\"],"
+  },
+  {
+   "id": 330,
+   "tur": "js",
+   "tr": "\"Jüpiter\"",
+   "baglam": "    \"Jüpiter\":[\"şansın, büyüme alanın ve inancın\",\"Hayatın sana kolaylık, fırsat ve genişleme"
+  },
+  {
+   "id": 331,
+   "tur": "js",
+   "tr": "\"şansın, büyüme alanın ve inancın\"",
+   "baglam": "    \"Jüpiter\":[\"şansın, büyüme alanın ve inancın\",\"Hayatın sana kolaylık, fırsat ve genişleme getirdiği alanı gösterir.\"],"
+  },
+  {
+   "id": 332,
+   "tur": "js",
+   "tr": "\"Hayatın sana kolaylık, fırsat ve genişleme getirdiği alanı gösterir.\"",
+   "baglam": "    \"Jüpiter\":[\"şansın, büyüme alanın ve inancın\",\"Hayatın sana kolaylık, fırsat ve genişleme getirdiği alanı gösterir.\"],"
+  },
+  {
+   "id": 333,
+   "tur": "js",
+   "tr": "\"Satürn\"",
+   "baglam": "    \"Satürn\":[\"sorumlulukların, sınavların ve kalıcı inşan\",\"Emekle ustalaşacağın, zamanla e"
+  },
+  {
+   "id": 334,
+   "tur": "js",
+   "tr": "\"sorumlulukların, sınavların ve kalıcı inşan\"",
+   "baglam": "    \"Satürn\":[\"sorumlulukların, sınavların ve kalıcı inşan\",\"Emekle ustalaşacağın, zamanla en sağlam hâle geleceğin alanı gösterir.\"],"
+  },
+  {
+   "id": 335,
+   "tur": "js",
+   "tr": "\"Emekle ustalaşacağın, zamanla en sağlam hâle geleceğin alanı gösterir.\"",
+   "baglam": "    \"Satürn\":[\"sorumlulukların, sınavların ve kalıcı inşan\",\"Emekle ustalaşacağın, zamanla en sağlam hâle geleceğin alanı gösterir.\"],"
+  },
+  {
+   "id": 336,
+   "tur": "js",
+   "tr": "\"Uranüs\"",
+   "baglam": "    \"Uranüs\":[\"özgürlük ihtiyacın, özgünlüğün ve ani değişimler\",\"Kalıpları kırdığın, farklı"
+  },
+  {
+   "id": 337,
+   "tur": "js",
+   "tr": "\"özgürlük ihtiyacın, özgünlüğün ve ani değişimler\"",
+   "baglam": "    \"Uranüs\":[\"özgürlük ihtiyacın, özgünlüğün ve ani değişimler\",\"Kalıpları kırdığın, farklı ve yenilikçi olduğun alanı gösterir.\"],"
+  },
+  {
+   "id": 338,
+   "tur": "js",
+   "tr": "\"Kalıpları kırdığın, farklı ve yenilikçi olduğun alanı gösterir.\"",
+   "baglam": "    \"Uranüs\":[\"özgürlük ihtiyacın, özgünlüğün ve ani değişimler\",\"Kalıpları kırdığın, farklı ve yenilikçi olduğun alanı gösterir.\"],"
+  },
+  {
+   "id": 339,
+   "tur": "js",
+   "tr": "\"Neptün\"",
+   "baglam": "    \"Neptün\":[\"hayal gücün, sezgin ve ruhsal yönün\",\"İlham aldığın, sınırların eridiği ve in"
+  },
+  {
+   "id": 340,
+   "tur": "js",
+   "tr": "\"hayal gücün, sezgin ve ruhsal yönün\"",
+   "baglam": "    \"Neptün\":[\"hayal gücün, sezgin ve ruhsal yönün\",\"İlham aldığın, sınırların eridiği ve inceldiğin alanı gösterir.\"],"
+  },
+  {
+   "id": 341,
+   "tur": "js",
+   "tr": "\"İlham aldığın, sınırların eridiği ve inceldiğin alanı gösterir.\"",
+   "baglam": "    \"Neptün\":[\"hayal gücün, sezgin ve ruhsal yönün\",\"İlham aldığın, sınırların eridiği ve inceldiğin alanı gösterir.\"],"
+  },
+  {
+   "id": 342,
+   "tur": "js",
+   "tr": "\"Plüton\"",
+   "baglam": "    \"Plüton\":[\"derin dönüşüm gücün ve yeniden doğuşların\",\"Hayatında köklü değişimlerin ve i"
+  },
+  {
+   "id": 343,
+   "tur": "js",
+   "tr": "\"derin dönüşüm gücün ve yeniden doğuşların\"",
+   "baglam": "    \"Plüton\":[\"derin dönüşüm gücün ve yeniden doğuşların\",\"Hayatında köklü değişimlerin ve içsel gücün ortaya çıktığı alanı gösterir.\"],"
+  },
+  {
+   "id": 344,
+   "tur": "js",
+   "tr": "\"Hayatında köklü değişimlerin ve içsel gücün ortaya çıktığı alanı gösterir.\"",
+   "baglam": "    \"Plüton\":[\"derin dönüşüm gücün ve yeniden doğuşların\",\"Hayatında köklü değişimlerin ve içsel gücün ortaya çıktığı alanı gösterir.\"],"
+  },
+  {
+   "id": 345,
+   "tur": "js",
+   "tr": "\"Kuzey Ay Düğümü\"",
+   "baglam": "    \"Kuzey Ay Düğümü\":[\"bu hayattaki büyüme yönün\",\"Ruhunun gelişmek için yöneldiği, başta zor ama en"
+  },
+  {
+   "id": 346,
+   "tur": "js",
+   "tr": "\"bu hayattaki büyüme yönün\"",
+   "baglam": "    \"Kuzey Ay Düğümü\":[\"bu hayattaki büyüme yönün\",\"Ruhunun gelişmek için yöneldiği, başta zor ama en doyurucu alanı gösterir.\"],"
+  },
+  {
+   "id": 347,
+   "tur": "js",
+   "tr": "\"Ruhunun gelişmek için yöneldiği, başta zor ama en doyurucu alanı gösterir.\"",
+   "baglam": "    \"Kuzey Ay Düğümü\":[\"bu hayattaki büyüme yönün\",\"Ruhunun gelişmek için yöneldiği, başta zor ama en doyurucu alanı gösterir.\"],"
+  },
+  {
+   "id": 348,
+   "tur": "js",
+   "tr": "\"Güney Ay Düğümü\"",
+   "baglam": "    \"Güney Ay Düğümü\":[\"getirdiğin hazır yetenekler ve konfor alanın\",\"Kolayca yaptığın ama takılıp k"
+  },
+  {
+   "id": 349,
+   "tur": "js",
+   "tr": "\"getirdiğin hazır yetenekler ve konfor alanın\"",
+   "baglam": "    \"Güney Ay Düğümü\":[\"getirdiğin hazır yetenekler ve konfor alanın\",\"Kolayca yaptığın ama takılıp kalabileceğin alanı gösterir.\"],"
+  },
+  {
+   "id": 350,
+   "tur": "js",
+   "tr": "\"Kolayca yaptığın ama takılıp kalabileceğin alanı gösterir.\"",
+   "baglam": "    \"Güney Ay Düğümü\":[\"getirdiğin hazır yetenekler ve konfor alanın\",\"Kolayca yaptığın ama takılıp kalabileceğin alanı gösterir.\"],"
+  },
+  {
+   "id": 351,
+   "tur": "js",
+   "tr": "\"Chiron\"",
+   "baglam": "    \"Chiron\":[\"yaran ve şifa gücün\",\"En hassas noktanı ve başkalarına da şifa olabileceğin y"
+  },
+  {
+   "id": 352,
+   "tur": "js",
+   "tr": "\"yaran ve şifa gücün\"",
+   "baglam": "    \"Chiron\":[\"yaran ve şifa gücün\",\"En hassas noktanı ve başkalarına da şifa olabileceğin yeri gösterir.\"],"
+  },
+  {
+   "id": 353,
+   "tur": "js",
+   "tr": "\"En hassas noktanı ve başkalarına da şifa olabileceğin yeri gösterir.\"",
+   "baglam": "    \"Chiron\":[\"yaran ve şifa gücün\",\"En hassas noktanı ve başkalarına da şifa olabileceğin yeri gösterir.\"],"
+  },
+  {
+   "id": 354,
+   "tur": "js",
+   "tr": "\"Lilith\"",
+   "baglam": "    \"Lilith\":[\"bastırılmış arzuların ve vahşi gücün\",\"Sınır koyduğun, kimseye boyun eğmediği"
+  },
+  {
+   "id": 355,
+   "tur": "js",
+   "tr": "\"bastırılmış arzuların ve vahşi gücün\"",
+   "baglam": "    \"Lilith\":[\"bastırılmış arzuların ve vahşi gücün\",\"Sınır koyduğun, kimseye boyun eğmediğin ham gücünü gösterir.\"],"
+  },
+  {
+   "id": 356,
+   "tur": "js",
+   "tr": "\"Sınır koyduğun, kimseye boyun eğmediğin ham gücünü gösterir.\"",
+   "baglam": "    \"Lilith\":[\"bastırılmış arzuların ve vahşi gücün\",\"Sınır koyduğun, kimseye boyun eğmediğin ham gücünü gösterir.\"],"
+  },
+  {
+   "id": 357,
+   "tur": "js",
+   "tr": "\"Ceres\"",
+   "baglam": "    \"Ceres\":[\"bakım verme ve beslenme biçimin\",\"Nasıl şefkat gösterdiğini ve nasıl bakım al"
+  },
+  {
+   "id": 358,
+   "tur": "js",
+   "tr": "\"bakım verme ve beslenme biçimin\"",
+   "baglam": "    \"Ceres\":[\"bakım verme ve beslenme biçimin\",\"Nasıl şefkat gösterdiğini ve nasıl bakım almak istediğini anlatır.\"],"
+  },
+  {
+   "id": 359,
+   "tur": "js",
+   "tr": "\"Nasıl şefkat gösterdiğini ve nasıl bakım almak istediğini anlatır.\"",
+   "baglam": "    \"Ceres\":[\"bakım verme ve beslenme biçimin\",\"Nasıl şefkat gösterdiğini ve nasıl bakım almak istediğini anlatır.\"],"
+  },
+  {
+   "id": 360,
+   "tur": "js",
+   "tr": "\"Pallas\"",
+   "baglam": "    \"Pallas\":[\"stratejik zekân ve yaratıcı çözüm gücün\",\"Sorunlara nasıl akıllıca ve yaratıc"
+  },
+  {
+   "id": 361,
+   "tur": "js",
+   "tr": "\"stratejik zekân ve yaratıcı çözüm gücün\"",
+   "baglam": "    \"Pallas\":[\"stratejik zekân ve yaratıcı çözüm gücün\",\"Sorunlara nasıl akıllıca ve yaratıcı çözümler bulduğunu anlatır.\"],"
+  },
+  {
+   "id": 362,
+   "tur": "js",
+   "tr": "\"Sorunlara nasıl akıllıca ve yaratıcı çözümler bulduğunu anlatır.\"",
+   "baglam": "    \"Pallas\":[\"stratejik zekân ve yaratıcı çözüm gücün\",\"Sorunlara nasıl akıllıca ve yaratıcı çözümler bulduğunu anlatır.\"],"
+  },
+  {
+   "id": 363,
+   "tur": "js",
+   "tr": "\"Juno\"",
+   "baglam": "    \"Juno\":[\"bağlılık beklentin ve evlilik anlayışın\",\"Uzun süreli bir ilişkide neyi vazge"
+  },
+  {
+   "id": 364,
+   "tur": "js",
+   "tr": "\"bağlılık beklentin ve evlilik anlayışın\"",
+   "baglam": "    \"Juno\":[\"bağlılık beklentin ve evlilik anlayışın\",\"Uzun süreli bir ilişkide neyi vazgeçilmez bulduğunu anlatır.\"],"
+  },
+  {
+   "id": 365,
+   "tur": "js",
+   "tr": "\"Uzun süreli bir ilişkide neyi vazgeçilmez bulduğunu anlatır.\"",
+   "baglam": "    \"Juno\":[\"bağlılık beklentin ve evlilik anlayışın\",\"Uzun süreli bir ilişkide neyi vazgeçilmez bulduğunu anlatır.\"],"
+  },
+  {
+   "id": 366,
+   "tur": "js",
+   "tr": "\"Vesta\"",
+   "baglam": "    \"Vesta\":[\"adanmışlığın ve iç ateşin\",\"Kendini tamamen adadığın, odaklandığın kutsal ala"
+  },
+  {
+   "id": 367,
+   "tur": "js",
+   "tr": "\"adanmışlığın ve iç ateşin\"",
+   "baglam": "    \"Vesta\":[\"adanmışlığın ve iç ateşin\",\"Kendini tamamen adadığın, odaklandığın kutsal alanı anlatır.\"]"
+  },
+  {
+   "id": 368,
+   "tur": "js",
+   "tr": "\"Kendini tamamen adadığın, odaklandığın kutsal alanı anlatır.\"",
+   "baglam": "    \"Vesta\":[\"adanmışlığın ve iç ateşin\",\"Kendini tamamen adadığın, odaklandığın kutsal alanı anlatır.\"]"
+  },
+  {
+   "id": 369,
+   "tur": "js",
+   "tr": "\"Koç\"",
+   "baglam": "    \"Koç\":\"cesur, hızlı ve öncü\",\"Boğa\":\"sakin, kararlı ve keyif bilen\",\"İkizler\":\"merakl"
+  },
+  {
+   "id": 370,
+   "tur": "js",
+   "tr": "\"cesur, hızlı ve öncü\"",
+   "baglam": "    \"Koç\":\"cesur, hızlı ve öncü\",\"Boğa\":\"sakin, kararlı ve keyif bilen\",\"İkizler\":\"meraklı, konuşkan ve çok yönl"
+  },
+  {
+   "id": 371,
+   "tur": "js",
+   "tr": "\"Boğa\"",
+   "baglam": "    \"Koç\":\"cesur, hızlı ve öncü\",\"Boğa\":\"sakin, kararlı ve keyif bilen\",\"İkizler\":\"meraklı, konuşkan ve çok yönlü\",\"Yen"
+  },
+  {
+   "id": 372,
+   "tur": "js",
+   "tr": "\"sakin, kararlı ve keyif bilen\"",
+   "baglam": "    \"Koç\":\"cesur, hızlı ve öncü\",\"Boğa\":\"sakin, kararlı ve keyif bilen\",\"İkizler\":\"meraklı, konuşkan ve çok yönlü\",\"Yengeç\":\"korumacı, şefkatli ve duyg"
+  },
+  {
+   "id": 373,
+   "tur": "js",
+   "tr": "\"İkizler\"",
+   "baglam": "    \"Koç\":\"cesur, hızlı ve öncü\",\"Boğa\":\"sakin, kararlı ve keyif bilen\",\"İkizler\":\"meraklı, konuşkan ve çok yönlü\",\"Yengeç\":\"korumacı, şefkatli ve duygusal\","
+  },
+  {
+   "id": 374,
+   "tur": "js",
+   "tr": "\"meraklı, konuşkan ve çok yönlü\"",
+   "baglam": "    \"Koç\":\"cesur, hızlı ve öncü\",\"Boğa\":\"sakin, kararlı ve keyif bilen\",\"İkizler\":\"meraklı, konuşkan ve çok yönlü\",\"Yengeç\":\"korumacı, şefkatli ve duygusal\","
+  },
+  {
+   "id": 375,
+   "tur": "js",
+   "tr": "\"Yengeç\"",
+   "baglam": "    \"Koç\":\"cesur, hızlı ve öncü\",\"Boğa\":\"sakin, kararlı ve keyif bilen\",\"İkizler\":\"meraklı, konuşkan ve çok yönlü\",\"Yengeç\":\"korumacı, şefkatli ve duygusal\","
+  },
+  {
+   "id": 376,
+   "tur": "js",
+   "tr": "\"korumacı, şefkatli ve duygusal\"",
+   "baglam": "    \"Koç\":\"cesur, hızlı ve öncü\",\"Boğa\":\"sakin, kararlı ve keyif bilen\",\"İkizler\":\"meraklı, konuşkan ve çok yönlü\",\"Yengeç\":\"korumacı, şefkatli ve duygusal\","
+  },
+  {
+   "id": 377,
+   "tur": "js",
+   "tr": "\"Aslan\"",
+   "baglam": "    \"Aslan\":\"sıcak, gösterişli ve cömert\",\"Başak\":\"titiz, faydalı ve analitik\",\"Terazi\":\"za"
+  },
+  {
+   "id": 378,
+   "tur": "js",
+   "tr": "\"sıcak, gösterişli ve cömert\"",
+   "baglam": "    \"Aslan\":\"sıcak, gösterişli ve cömert\",\"Başak\":\"titiz, faydalı ve analitik\",\"Terazi\":\"zarif, uyumlu ve adil\",\"Akrep\":\""
+  },
+  {
+   "id": 379,
+   "tur": "js",
+   "tr": "\"Başak\"",
+   "baglam": "    \"Aslan\":\"sıcak, gösterişli ve cömert\",\"Başak\":\"titiz, faydalı ve analitik\",\"Terazi\":\"zarif, uyumlu ve adil\",\"Akrep\":\"yoğun, s"
+  },
+  {
+   "id": 380,
+   "tur": "js",
+   "tr": "\"titiz, faydalı ve analitik\"",
+   "baglam": "    \"Aslan\":\"sıcak, gösterişli ve cömert\",\"Başak\":\"titiz, faydalı ve analitik\",\"Terazi\":\"zarif, uyumlu ve adil\",\"Akrep\":\"yoğun, sadık ve derin\","
+  },
+  {
+   "id": 381,
+   "tur": "js",
+   "tr": "\"Terazi\"",
+   "baglam": "    \"Aslan\":\"sıcak, gösterişli ve cömert\",\"Başak\":\"titiz, faydalı ve analitik\",\"Terazi\":\"zarif, uyumlu ve adil\",\"Akrep\":\"yoğun, sadık ve derin\","
+  },
+  {
+   "id": 382,
+   "tur": "js",
+   "tr": "\"zarif, uyumlu ve adil\"",
+   "baglam": "    \"Aslan\":\"sıcak, gösterişli ve cömert\",\"Başak\":\"titiz, faydalı ve analitik\",\"Terazi\":\"zarif, uyumlu ve adil\",\"Akrep\":\"yoğun, sadık ve derin\","
+  },
+  {
+   "id": 383,
+   "tur": "js",
+   "tr": "\"Akrep\"",
+   "baglam": "    \"Aslan\":\"sıcak, gösterişli ve cömert\",\"Başak\":\"titiz, faydalı ve analitik\",\"Terazi\":\"zarif, uyumlu ve adil\",\"Akrep\":\"yoğun, sadık ve derin\","
+  },
+  {
+   "id": 384,
+   "tur": "js",
+   "tr": "\"yoğun, sadık ve derin\"",
+   "baglam": "    \"Aslan\":\"sıcak, gösterişli ve cömert\",\"Başak\":\"titiz, faydalı ve analitik\",\"Terazi\":\"zarif, uyumlu ve adil\",\"Akrep\":\"yoğun, sadık ve derin\","
+  },
+  {
+   "id": 385,
+   "tur": "js",
+   "tr": "\"Yay\"",
+   "baglam": "    \"Yay\":\"özgür ruhlu, iyimser ve keşifçi\",\"Oğlak\":\"ciddi, hedef odaklı ve güvenilir\",\"K"
+  },
+  {
+   "id": 386,
+   "tur": "js",
+   "tr": "\"özgür ruhlu, iyimser ve keşifçi\"",
+   "baglam": "    \"Yay\":\"özgür ruhlu, iyimser ve keşifçi\",\"Oğlak\":\"ciddi, hedef odaklı ve güvenilir\",\"Kova\":\"özgün, bağımsız ve vizyoner\""
+  },
+  {
+   "id": 387,
+   "tur": "js",
+   "tr": "\"Oğlak\"",
+   "baglam": "    \"Yay\":\"özgür ruhlu, iyimser ve keşifçi\",\"Oğlak\":\"ciddi, hedef odaklı ve güvenilir\",\"Kova\":\"özgün, bağımsız ve vizyoner\",\"Balık\""
+  },
+  {
+   "id": 388,
+   "tur": "js",
+   "tr": "\"ciddi, hedef odaklı ve güvenilir\"",
+   "baglam": "    \"Yay\":\"özgür ruhlu, iyimser ve keşifçi\",\"Oğlak\":\"ciddi, hedef odaklı ve güvenilir\",\"Kova\":\"özgün, bağımsız ve vizyoner\",\"Balık\":\"hassas, hayalperest ve merhametli"
+  },
+  {
+   "id": 389,
+   "tur": "js",
+   "tr": "\"Kova\"",
+   "baglam": "    \"Yay\":\"özgür ruhlu, iyimser ve keşifçi\",\"Oğlak\":\"ciddi, hedef odaklı ve güvenilir\",\"Kova\":\"özgün, bağımsız ve vizyoner\",\"Balık\":\"hassas, hayalperest ve merhametli\""
+  },
+  {
+   "id": 390,
+   "tur": "js",
+   "tr": "\"özgün, bağımsız ve vizyoner\"",
+   "baglam": "    \"Yay\":\"özgür ruhlu, iyimser ve keşifçi\",\"Oğlak\":\"ciddi, hedef odaklı ve güvenilir\",\"Kova\":\"özgün, bağımsız ve vizyoner\",\"Balık\":\"hassas, hayalperest ve merhametli\""
+  },
+  {
+   "id": 391,
+   "tur": "js",
+   "tr": "\"Balık\"",
+   "baglam": "    \"Yay\":\"özgür ruhlu, iyimser ve keşifçi\",\"Oğlak\":\"ciddi, hedef odaklı ve güvenilir\",\"Kova\":\"özgün, bağımsız ve vizyoner\",\"Balık\":\"hassas, hayalperest ve merhametli\""
+  },
+  {
+   "id": 392,
+   "tur": "js",
+   "tr": "\"hassas, hayalperest ve merhametli\"",
+   "baglam": "    \"Yay\":\"özgür ruhlu, iyimser ve keşifçi\",\"Oğlak\":\"ciddi, hedef odaklı ve güvenilir\",\"Kova\":\"özgün, bağımsız ve vizyoner\",\"Balık\":\"hassas, hayalperest ve merhametli\""
+  },
+  {
+   "id": 393,
+   "tur": "js",
+   "tr": "\"kendin, bedenin ve dünyaya duruşun\"",
+   "baglam": "  var EV = [\"\",\"kendin, bedenin ve dünyaya duruşun\",\"para, değerler ve öz-değer\",\"iletişim, öğrenme ve yakın çevre\",\"ev, aile ve kö"
+  },
+  {
+   "id": 394,
+   "tur": "js",
+   "tr": "\"para, değerler ve öz-değer\"",
+   "baglam": "  var EV = [\"\",\"kendin, bedenin ve dünyaya duruşun\",\"para, değerler ve öz-değer\",\"iletişim, öğrenme ve yakın çevre\",\"ev, aile ve kökler\",\"aşk, yaratıcılık ve ke"
+  },
+  {
+   "id": 395,
+   "tur": "js",
+   "tr": "\"iletişim, öğrenme ve yakın çevre\"",
+   "baglam": "  var EV = [\"\",\"kendin, bedenin ve dünyaya duruşun\",\"para, değerler ve öz-değer\",\"iletişim, öğrenme ve yakın çevre\",\"ev, aile ve kökler\",\"aşk, yaratıcılık ve keyif\",\"günlük iş, düzen ve sağlıklı "
+  },
+  {
+   "id": 396,
+   "tur": "js",
+   "tr": "\"ev, aile ve kökler\"",
+   "baglam": "  var EV = [\"\",\"kendin, bedenin ve dünyaya duruşun\",\"para, değerler ve öz-değer\",\"iletişim, öğrenme ve yakın çevre\",\"ev, aile ve kökler\",\"aşk, yaratıcılık ve keyif\",\"günlük iş, düzen ve sağlıklı yaşam\","
+  },
+  {
+   "id": 397,
+   "tur": "js",
+   "tr": "\"aşk, yaratıcılık ve keyif\"",
+   "baglam": "  var EV = [\"\",\"kendin, bedenin ve dünyaya duruşun\",\"para, değerler ve öz-değer\",\"iletişim, öğrenme ve yakın çevre\",\"ev, aile ve kökler\",\"aşk, yaratıcılık ve keyif\",\"günlük iş, düzen ve sağlıklı yaşam\","
+  },
+  {
+   "id": 398,
+   "tur": "js",
+   "tr": "\"günlük iş, düzen ve sağlıklı yaşam\"",
+   "baglam": "edenin ve dünyaya duruşun\",\"para, değerler ve öz-değer\",\"iletişim, öğrenme ve yakın çevre\",\"ev, aile ve kökler\",\"aşk, yaratıcılık ve keyif\",\"günlük iş, düzen ve sağlıklı yaşam\","
+  },
+  {
+   "id": 399,
+   "tur": "js",
+   "tr": "\"ilişkiler, evlilik ve ortaklıklar\"",
+   "baglam": "    \"ilişkiler, evlilik ve ortaklıklar\",\"derin bağlar, ortak kaynaklar ve dönüşüm\",\"yurt dışı, yüksek eğitim ve anlam a"
+  },
+  {
+   "id": 400,
+   "tur": "js",
+   "tr": "\"derin bağlar, ortak kaynaklar ve dönüşüm\"",
+   "baglam": "    \"ilişkiler, evlilik ve ortaklıklar\",\"derin bağlar, ortak kaynaklar ve dönüşüm\",\"yurt dışı, yüksek eğitim ve anlam arayışı\",\"kariyer, statü ve toplumsal rol\",\""
+  },
+  {
+   "id": 401,
+   "tur": "js",
+   "tr": "\"yurt dışı, yüksek eğitim ve anlam arayışı\"",
+   "baglam": "    \"ilişkiler, evlilik ve ortaklıklar\",\"derin bağlar, ortak kaynaklar ve dönüşüm\",\"yurt dışı, yüksek eğitim ve anlam arayışı\",\"kariyer, statü ve toplumsal rol\",\"arkadaşlar, topluluklar ve gelecek hayalleri"
+  },
+  {
+   "id": 402,
+   "tur": "js",
+   "tr": "\"kariyer, statü ve toplumsal rol\"",
+   "baglam": "    \"ilişkiler, evlilik ve ortaklıklar\",\"derin bağlar, ortak kaynaklar ve dönüşüm\",\"yurt dışı, yüksek eğitim ve anlam arayışı\",\"kariyer, statü ve toplumsal rol\",\"arkadaşlar, topluluklar ve gelecek hayalleri\",\"iç dünya, maneviyat ve görünmey"
+  },
+  {
+   "id": 403,
+   "tur": "js",
+   "tr": "\"arkadaşlar, topluluklar ve gelecek hayalleri\"",
+   "baglam": "ik ve ortaklıklar\",\"derin bağlar, ortak kaynaklar ve dönüşüm\",\"yurt dışı, yüksek eğitim ve anlam arayışı\",\"kariyer, statü ve toplumsal rol\",\"arkadaşlar, topluluklar ve gelecek hayalleri\",\"iç dünya, maneviyat ve görünmeyen alanlar\"];"
+  },
+  {
+   "id": 404,
+   "tur": "js",
+   "tr": "\"iç dünya, maneviyat ve görünmeyen alanlar\"",
+   "baglam": "ar ve dönüşüm\",\"yurt dışı, yüksek eğitim ve anlam arayışı\",\"kariyer, statü ve toplumsal rol\",\"arkadaşlar, topluluklar ve gelecek hayalleri\",\"iç dünya, maneviyat ve görünmeyen alanlar\"];"
+  },
+  {
+   "id": 405,
+   "tur": "js",
+   "tr": "\"Kavuşum\"",
+   "baglam": "    \"Kavuşum\":[\"kaynaşır\",\"İki enerji tek bir güç gibi birlikte çalışır; bu temalar hayatında"
+  },
+  {
+   "id": 406,
+   "tur": "js",
+   "tr": "\"kaynaşır\"",
+   "baglam": "    \"Kavuşum\":[\"kaynaşır\",\"İki enerji tek bir güç gibi birlikte çalışır; bu temalar hayatında iç içe ve y"
+  },
+  {
+   "id": 407,
+   "tur": "js",
+   "tr": "\"İki enerji tek bir güç gibi birlikte çalışır; bu temalar hayatında iç içe ve yoğun yaşanır.\"",
+   "baglam": "    \"Kavuşum\":[\"kaynaşır\",\"İki enerji tek bir güç gibi birlikte çalışır; bu temalar hayatında iç içe ve yoğun yaşanır.\"],"
+  },
+  {
+   "id": 408,
+   "tur": "js",
+   "tr": "\"Üçgen\"",
+   "baglam": "    \"Üçgen\":[\"akışla destekler\",\"Kolay, doğal bir uyum: bu iki alan birbirini zahmetsizce b"
+  },
+  {
+   "id": 409,
+   "tur": "js",
+   "tr": "\"akışla destekler\"",
+   "baglam": "    \"Üçgen\":[\"akışla destekler\",\"Kolay, doğal bir uyum: bu iki alan birbirini zahmetsizce besler, çoğu zaman bi"
+  },
+  {
+   "id": 410,
+   "tur": "js",
+   "tr": "\"Kolay, doğal bir uyum: bu iki alan birbirini zahmetsizce besler, çoğu zaman bir yetenek gibi çalışır.\"",
+   "baglam": "    \"Üçgen\":[\"akışla destekler\",\"Kolay, doğal bir uyum: bu iki alan birbirini zahmetsizce besler, çoğu zaman bir yetenek gibi çalışır.\"],"
+  },
+  {
+   "id": 411,
+   "tur": "js",
+   "tr": "\"Sekstil\"",
+   "baglam": "    \"Sekstil\":[\"fırsat yaratır\",\"Hafif ve üretken bir uyum: küçük bir adım attığında bu iki a"
+  },
+  {
+   "id": 412,
+   "tur": "js",
+   "tr": "\"fırsat yaratır\"",
+   "baglam": "    \"Sekstil\":[\"fırsat yaratır\",\"Hafif ve üretken bir uyum: küçük bir adım attığında bu iki alan birbirine kapı"
+  },
+  {
+   "id": 413,
+   "tur": "js",
+   "tr": "\"Hafif ve üretken bir uyum: küçük bir adım attığında bu iki alan birbirine kapı açar.\"",
+   "baglam": "    \"Sekstil\":[\"fırsat yaratır\",\"Hafif ve üretken bir uyum: küçük bir adım attığında bu iki alan birbirine kapı açar.\"],"
+  },
+  {
+   "id": 414,
+   "tur": "js",
+   "tr": "\"Kare\"",
+   "baglam": "    \"Kare\":[\"gerilim yaratıp harekete geçirir\",\"Sürtünme ve eylem: bu iki alan arasındaki "
+  },
+  {
+   "id": 415,
+   "tur": "js",
+   "tr": "\"gerilim yaratıp harekete geçirir\"",
+   "baglam": "    \"Kare\":[\"gerilim yaratıp harekete geçirir\",\"Sürtünme ve eylem: bu iki alan arasındaki gerilim seni büyümeye, çaba gösterme"
+  },
+  {
+   "id": 416,
+   "tur": "js",
+   "tr": "\"Sürtünme ve eylem: bu iki alan arasındaki gerilim seni büyümeye, çaba göstermeye zorlar.\"",
+   "baglam": "    \"Kare\":[\"gerilim yaratıp harekete geçirir\",\"Sürtünme ve eylem: bu iki alan arasındaki gerilim seni büyümeye, çaba göstermeye zorlar.\"],"
+  },
+  {
+   "id": 417,
+   "tur": "js",
+   "tr": "\"Karşıt\"",
+   "baglam": "    \"Karşıt\":[\"dengeyi arar\",\"İki uç arasında bir çekiş: çoğu zaman ilişkiler üzerinden fark"
+  },
+  {
+   "id": 418,
+   "tur": "js",
+   "tr": "\"dengeyi arar\"",
+   "baglam": "    \"Karşıt\":[\"dengeyi arar\",\"İki uç arasında bir çekiş: çoğu zaman ilişkiler üzerinden fark edilir, hedef i"
+  },
+  {
+   "id": 419,
+   "tur": "js",
+   "tr": "\"İki uç arasında bir çekiş: çoğu zaman ilişkiler üzerinden fark edilir, hedef ikisini dengelemektir.\"",
+   "baglam": "    \"Karşıt\":[\"dengeyi arar\",\"İki uç arasında bir çekiş: çoğu zaman ilişkiler üzerinden fark edilir, hedef ikisini dengelemektir.\"],"
+  },
+  {
+   "id": 420,
+   "tur": "js",
+   "tr": "\"Quincunx\"",
+   "baglam": "    \"Quincunx\":[\"ayar ister\",\"Birbirini tam anlamayan iki enerji: arada sürekli küçük ayarlar "
+  },
+  {
+   "id": 421,
+   "tur": "js",
+   "tr": "\"ayar ister\"",
+   "baglam": "    \"Quincunx\":[\"ayar ister\",\"Birbirini tam anlamayan iki enerji: arada sürekli küçük ayarlar yaparak uyum s"
+  },
+  {
+   "id": 422,
+   "tur": "js",
+   "tr": "\"Birbirini tam anlamayan iki enerji: arada sürekli küçük ayarlar yaparak uyum sağlanır.\"",
+   "baglam": "    \"Quincunx\":[\"ayar ister\",\"Birbirini tam anlamayan iki enerji: arada sürekli küçük ayarlar yaparak uyum sağlanır.\"]"
+  },
+  {
+   "id": 423,
+   "tur": "js",
+   "tr": "\"Ateş\"",
+   "baglam": "  var ELNOT = {\"Ateş\":\"Ateş baskınlığı coşku, cesaret ve harekete geçme isteği getirir.\",\"Toprak\":\"To"
+  },
+  {
+   "id": 424,
+   "tur": "js",
+   "tr": "\"Ateş baskınlığı coşku, cesaret ve harekete geçme isteği getirir.\"",
+   "baglam": "  var ELNOT = {\"Ateş\":\"Ateş baskınlığı coşku, cesaret ve harekete geçme isteği getirir.\",\"Toprak\":\"Toprak baskınlığı sağduyu, sabır ve somut sonuç odaklılık getirir.\","
+  },
+  {
+   "id": 425,
+   "tur": "js",
+   "tr": "\"Toprak\"",
+   "baglam": "  var ELNOT = {\"Ateş\":\"Ateş baskınlığı coşku, cesaret ve harekete geçme isteği getirir.\",\"Toprak\":\"Toprak baskınlığı sağduyu, sabır ve somut sonuç odaklılık getirir.\","
+  },
+  {
+   "id": 426,
+   "tur": "js",
+   "tr": "\"Toprak baskınlığı sağduyu, sabır ve somut sonuç odaklılık getirir.\"",
+   "baglam": "  var ELNOT = {\"Ateş\":\"Ateş baskınlığı coşku, cesaret ve harekete geçme isteği getirir.\",\"Toprak\":\"Toprak baskınlığı sağduyu, sabır ve somut sonuç odaklılık getirir.\","
+  },
+  {
+   "id": 427,
+   "tur": "js",
+   "tr": "\"Hava\"",
+   "baglam": "    \"Hava\":\"Hava baskınlığı fikir, iletişim ve sosyal zekâ getirir.\",\"Su\":\"Su baskınlığı d"
+  },
+  {
+   "id": 428,
+   "tur": "js",
+   "tr": "\"Hava baskınlığı fikir, iletişim ve sosyal zekâ getirir.\"",
+   "baglam": "    \"Hava\":\"Hava baskınlığı fikir, iletişim ve sosyal zekâ getirir.\",\"Su\":\"Su baskınlığı duygusal derinlik, sezgi ve empati getirir.\"};"
+  },
+  {
+   "id": 429,
+   "tur": "js",
+   "tr": "\"Su baskınlığı duygusal derinlik, sezgi ve empati getirir.\"",
+   "baglam": "    \"Hava\":\"Hava baskınlığı fikir, iletişim ve sosyal zekâ getirir.\",\"Su\":\"Su baskınlığı duygusal derinlik, sezgi ve empati getirir.\"};"
+  },
+  {
+   "id": 430,
+   "tur": "js",
+   "tr": "\"Öncü\"",
+   "baglam": "  var NINOT = {\"Öncü\":\"Öncü nitelik başlatma ve yön verme gücüdür: işleri sen başlatırsın.\",\"Sabit\":\""
+  },
+  {
+   "id": 431,
+   "tur": "js",
+   "tr": "\"Öncü nitelik başlatma ve yön verme gücüdür: işleri sen başlatırsın.\"",
+   "baglam": "  var NINOT = {\"Öncü\":\"Öncü nitelik başlatma ve yön verme gücüdür: işleri sen başlatırsın.\",\"Sabit\":\"Sabit nitelik süreklilik ve kararlılıktır: başladığını bitirirsin.\",\"D"
+  },
+  {
+   "id": 432,
+   "tur": "js",
+   "tr": "\"Sabit\"",
+   "baglam": "  var NINOT = {\"Öncü\":\"Öncü nitelik başlatma ve yön verme gücüdür: işleri sen başlatırsın.\",\"Sabit\":\"Sabit nitelik süreklilik ve kararlılıktır: başladığını bitirirsin.\",\"Değişken\""
+  },
+  {
+   "id": 433,
+   "tur": "js",
+   "tr": "\"Sabit nitelik süreklilik ve kararlılıktır: başladığını bitirirsin.\"",
+   "baglam": "  var NINOT = {\"Öncü\":\"Öncü nitelik başlatma ve yön verme gücüdür: işleri sen başlatırsın.\",\"Sabit\":\"Sabit nitelik süreklilik ve kararlılıktır: başladığını bitirirsin.\",\"Değişken\":\"Değişken nitelik uyum ve esnekliktir: değişime kolay ayak uydurursu"
+  },
+  {
+   "id": 434,
+   "tur": "js",
+   "tr": "\"Değişken\"",
+   "baglam": "itelik başlatma ve yön verme gücüdür: işleri sen başlatırsın.\",\"Sabit\":\"Sabit nitelik süreklilik ve kararlılıktır: başladığını bitirirsin.\",\"Değişken\":\"Değişken nitelik uyum ve esnekliktir: değişime kolay ayak uydurursun.\"};"
+  },
+  {
+   "id": 435,
+   "tur": "js",
+   "tr": "\"Değişken nitelik uyum ve esnekliktir: değişime kolay ayak uydurursun.\"",
+   "baglam": "atma ve yön verme gücüdür: işleri sen başlatırsın.\",\"Sabit\":\"Sabit nitelik süreklilik ve kararlılıktır: başladığını bitirirsin.\",\"Değişken\":\"Değişken nitelik uyum ve esnekliktir: değişime kolay ayak uydurursun.\"};"
+  },
+  {
+   "id": 436,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "  var ANA = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\",\"Uranüs\",\"Neptün\",\"Plüton\"];"
+  },
+  {
+   "id": 437,
+   "tur": "js",
+   "tr": "\"Ay\"",
+   "baglam": "  var ANA = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\",\"Uranüs\",\"Neptün\",\"Plüton\"];"
+  },
+  {
+   "id": 438,
+   "tur": "js",
+   "tr": "\"Merkür\"",
+   "baglam": "  var ANA = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\",\"Uranüs\",\"Neptün\",\"Plüton\"];"
+  },
+  {
+   "id": 439,
+   "tur": "js",
+   "tr": "\"Venüs\"",
+   "baglam": "  var ANA = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\",\"Uranüs\",\"Neptün\",\"Plüton\"];"
+  },
+  {
+   "id": 440,
+   "tur": "js",
+   "tr": "\"Mars\"",
+   "baglam": "  var ANA = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\",\"Uranüs\",\"Neptün\",\"Plüton\"];"
+  },
+  {
+   "id": 441,
+   "tur": "js",
+   "tr": "\"Jüpiter\"",
+   "baglam": "  var ANA = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\",\"Uranüs\",\"Neptün\",\"Plüton\"];"
+  },
+  {
+   "id": 442,
+   "tur": "js",
+   "tr": "\"Satürn\"",
+   "baglam": "  var ANA = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\",\"Uranüs\",\"Neptün\",\"Plüton\"];"
+  },
+  {
+   "id": 443,
+   "tur": "js",
+   "tr": "\"Uranüs\"",
+   "baglam": "  var ANA = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\",\"Uranüs\",\"Neptün\",\"Plüton\"];"
+  },
+  {
+   "id": 444,
+   "tur": "js",
+   "tr": "\"Neptün\"",
+   "baglam": "  var ANA = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\",\"Uranüs\",\"Neptün\",\"Plüton\"];"
+  },
+  {
+   "id": 445,
+   "tur": "js",
+   "tr": "\"Plüton\"",
+   "baglam": "  var ANA = [\"Güneş\",\"Ay\",\"Merkür\",\"Venüs\",\"Mars\",\"Jüpiter\",\"Satürn\",\"Uranüs\",\"Neptün\",\"Plüton\"];"
+  },
+  {
+   "id": 446,
+   "tur": "js",
+   "tr": "\" (yaklaşık)\"",
+   "baglam": "  function temiz(a){ return String(a||\"\").replace(\" (yaklaşık)\",\"\"); }"
+  },
+  {
+   "id": 447,
+   "tur": "js",
+   "tr": "'<span class=\"hs-sik s1\">çok sıkı</span>'",
+   "baglam": "  function sikilik(orb){ return orb<=1 ? '<span class=\"hs-sik s1\">çok sıkı</span>' : orb<=3 ? '<span class=\"hs-sik s2\">güçlü</span>' : '<span class=\"hs-sik s3\">ge"
+  },
+  {
+   "id": 448,
+   "tur": "js",
+   "tr": "'<span class=\"hs-sik s2\">güçlü</span>'",
+   "baglam": "  function sikilik(orb){ return orb<=1 ? '<span class=\"hs-sik s1\">çok sıkı</span>' : orb<=3 ? '<span class=\"hs-sik s2\">güçlü</span>' : '<span class=\"hs-sik s3\">geniş</span>'; }"
+  },
+  {
+   "id": 449,
+   "tur": "js",
+   "tr": "'<span class=\"hs-sik s3\">geniş</span>'",
+   "baglam": "  function sikilik(orb){ return orb<=1 ? '<span class=\"hs-sik s1\">çok sıkı</span>' : orb<=3 ? '<span class=\"hs-sik s2\">güçlü</span>' : '<span class=\"hs-sik s3\">geniş</span>'; }"
+  },
+  {
+   "id": 450,
+   "tur": "js",
+   "tr": "'<p class=\"yz-soru\"><b>'",
+   "baglam": "    if(y && y.baslik) s='<p class=\"yz-soru\"><b>'+y.baslik+'</b><span>'+y.soru+'</span></p>';"
+  },
+  {
+   "id": 451,
+   "tur": "js",
+   "tr": "'<p class=\"yz-soru\"><b>'",
+   "baglam": "    else if(anl && anl[0]) s='<p class=\"yz-soru\"><b>'+(ad||p.ad)+'</b><span>'+anl[0].charAt(0).toUpperCase()+anl[0].slice(1)+'. '+(an"
+  },
+  {
+   "id": 452,
+   "tur": "js",
+   "tr": "'<p class=\"yz-rapor\">Bu yerleşimin sana özel yorumu <a href=\"/dogum-haritasi-analizi.html\">Haritanı Tanı raporunda →</a></p>'",
+   "baglam": "  var RAPOR_CAGRI='<p class=\"yz-rapor\">Bu yerleşimin sana özel yorumu <a href=\"/dogum-haritasi-analizi.html\">Haritanı Tanı raporunda →</a></p>';"
+  },
+  {
+   "id": 453,
+   "tur": "js",
+   "tr": "\" ve \"",
+   "baglam": "    var g=function(l){ return l.map(function(b){ return (SIGN_GLYPH[b]||\"\")+' '+b; }).join(\" ve \"); };"
+  },
+  {
+   "id": 454,
+   "tur": "js",
+   "tr": "'<b>Neden bazı burç simgelerinin derecesi yok?</b> Bu haritada '",
+   "baglam": "    k.innerHTML='<b>Neden bazı burç simgelerinin derecesi yok?</b> Bu haritada '+g(yok)+' <b>kuşatılmış burç</b>: hiçbir ev bu burçta başlamıyor, bir evin tam o"
+  },
+  {
+   "id": 455,
+   "tur": "js",
+   "tr": "' <b>kuşatılmış burç</b>: hiçbir ev bu burçta başlamıyor, bir evin tam ortasında kalıyor. Bu yüzden çarkta derecesi yazmaz; yerini görebilmen için yalnızca simgesi gösterilir. Buna karşılık '",
+   "baglam": "    k.innerHTML='<b>Neden bazı burç simgelerinin derecesi yok?</b> Bu haritada '+g(yok)+' <b>kuşatılmış burç</b>: hiçbir ev bu burçta başlamıyor, bir evin tam ortasında kalıyor. Bu yüzden çarkta derecesi yazmaz; yerini görebilmen için yalnızca simgesi gösterilir. Buna karşılık '+g(iki)+' iki ev ucunda birden yer alır. '+sis.replace(/ \\(.*\\)/,\"\")+' gibi evle"
+  },
+  {
+   "id": 456,
+   "tur": "js",
+   "tr": "' iki ev ucunda birden yer alır. '",
+   "baglam": "ir evin tam ortasında kalıyor. Bu yüzden çarkta derecesi yazmaz; yerini görebilmen için yalnızca simgesi gösterilir. Buna karşılık '+g(iki)+' iki ev ucunda birden yer alır. '+sis.replace(/ \\(.*\\)/,\"\")+' gibi evleri eşit bölmeyen sistemlerde, özellikle Tü"
+  },
+  {
+   "id": 457,
+   "tur": "js",
+   "tr": "' gibi evleri eşit bölmeyen sistemlerde, özellikle Türkiye enlemlerinde bu çok yaygındır ve haritanın doğal bir özelliğidir. Kuşatılmış burcun konuları hayatında daha içten, kendi zamanında açılır. Evleri 30° eşit bölen <b>Eşit Ev</b> ya da <b>Tam Burç</b> sistemlerinde her burç bir ev ucunda bulunur.'",
+   "baglam": "az; yerini görebilmen için yalnızca simgesi gösterilir. Buna karşılık '+g(iki)+' iki ev ucunda birden yer alır. '+sis.replace(/ \\(.*\\)/,\"\")+' gibi evleri eşit bölmeyen sistemlerde, özellikle Türkiye enlemlerinde bu çok yaygındır ve haritanın doğal bir özelliğidir. Kuşatılmış burcun konuları hayatında daha içten, kendi zamanında açılır. Evleri 30° eşit bölen <b>Eşit Ev</b> ya da <b>Tam Burç</b> sistemlerinde her burç bir ev ucunda bulunur.';"
+  },
+  {
+   "id": 458,
+   "tur": "js",
+   "tr": "'<button class=\"hs-kapat\" type=\"button\" aria-label=\"Kapat\">×</button><h3>'",
+   "baglam": "    var s='<button class=\"hs-kapat\" type=\"button\" aria-label=\"Kapat\">×</button><h3>'+(PL_GLYPH[ad]||\"\")+' '+ad+' — '+(SIGN_GLYPH[p.burc]||\"\")+' '+p.burc+' '+dm(p.de"
+  },
+  {
+   "id": 459,
+   "tur": "js",
+   "tr": "'<span class=\"etiket\">'",
+   "baglam": "    s+='<span class=\"etiket\">'+p.burc+' burcunda</span>'+(saatVar&&p.ev?'<span class=\"etiket\">'+p.ev+'. evde</"
+  },
+  {
+   "id": 460,
+   "tur": "js",
+   "tr": "'<span class=\"etiket\">'",
+   "baglam": "    s+='<span class=\"etiket\">'+p.burc+' burcunda</span>'+(saatVar&&p.ev?'<span class=\"etiket\">'+p.ev+'. evde</span>':'')+(p.retro?'<span class=\"etiket\">geri harekette (℞)</spa"
+  },
+  {
+   "id": 461,
+   "tur": "js",
+   "tr": "'. evde</span>'",
+   "baglam": "    s+='<span class=\"etiket\">'+p.burc+' burcunda</span>'+(saatVar&&p.ev?'<span class=\"etiket\">'+p.ev+'. evde</span>':'')+(p.retro?'<span class=\"etiket\">geri harekette (℞)</span>':'');"
+  },
+  {
+   "id": 462,
+   "tur": "js",
+   "tr": "'<span class=\"etiket\">geri harekette (℞)</span>'",
+   "baglam": "    s+='<span class=\"etiket\">'+p.burc+' burcunda</span>'+(saatVar&&p.ev?'<span class=\"etiket\">'+p.ev+'. evde</span>':'')+(p.retro?'<span class=\"etiket\">geri harekette (℞)</span>':'');"
+  },
+  {
+   "id": 463,
+   "tur": "js",
+   "tr": "'<p style=\"margin-bottom:2px\"><b>Açıları</b></p><ul>'",
+   "baglam": "    if(al.length){ s+='<p style=\"margin-bottom:2px\"><b>Açıları</b></p><ul>';"
+  },
+  {
+   "id": 464,
+   "tur": "js",
+   "tr": "'<li data-i=\"'",
+   "baglam": "      al.forEach(function(a,i){ var o=temiz(a.a)===ad?temiz(a.b):temiz(a.a); s+='<li data-i=\"'+VERI.acilar.indexOf(a)+'\"><span style=\"color:'+ASP_COLOR[a.aspect]+'\">'+(ASP_GL"
+  },
+  {
+   "id": 465,
+   "tur": "js",
+   "tr": "'\"><span style=\"color:'",
+   "baglam": "      al.forEach(function(a,i){ var o=temiz(a.a)===ad?temiz(a.b):temiz(a.a); s+='<li data-i=\"'+VERI.acilar.indexOf(a)+'\"><span style=\"color:'+ASP_COLOR[a.aspect]+'\">'+(ASP_GLYPH[a.aspect]||\"\")+'</span> '+a.aspect+' '+(PL_"
+  },
+  {
+   "id": 466,
+   "tur": "js",
+   "tr": "\"tbody tr\"",
+   "baglam": "  function satirIsaret(ad){ var tr=$(\"tablo\").querySelectorAll(\"tbody tr\"); for(var i=0;i<tr.length;i++) tr[i].classList.toggle(\"on\", tr[i].getAttribute("
+  },
+  {
+   "id": 467,
+   "tur": "js",
+   "tr": "'<button class=\"hs-kapat\" type=\"button\" aria-label=\"Kapat\">×</button><h3>'",
+   "baglam": "    var s='<button class=\"hs-kapat\" type=\"button\" aria-label=\"Kapat\">×</button><h3>'+(PL_GLYPH[A]||\"\")+' '+A+' <span style=\"color:'+ASP_COLOR[a.aspect]+'\">'+(ASP_GL"
+  },
+  {
+   "id": 468,
+   "tur": "js",
+   "tr": "' <span style=\"color:'",
+   "baglam": "    var s='<button class=\"hs-kapat\" type=\"button\" aria-label=\"Kapat\">×</button><h3>'+(PL_GLYPH[A]||\"\")+' '+A+' <span style=\"color:'+ASP_COLOR[a.aspect]+'\">'+(ASP_GLYPH[a.aspect]||\"\")+'</span> '+(PL_GLYPH[B]||\"\")"
+  },
+  {
+   "id": 469,
+   "tur": "js",
+   "tr": "' · orb '",
+   "baglam": "    s+='<p>'+a.aspect+' · orb '+a.orb.toFixed(1)+'°'+sikilik(a.orb)+'</p>';"
+  },
+  {
+   "id": 470,
+   "tur": "js",
+   "tr": "'<p class=\"yz-soru\"><b>'",
+   "baglam": "    if(n[1]) s+='<p class=\"yz-soru\"><b>'+a.aspect+'</b><span>'+n[1]+'</span></p>';"
+  },
+  {
+   "id": 471,
+   "tur": "js",
+   "tr": "'<p class=\"yz-rapor\">Bu açının sana özel yorumu <a href=\"/dogum-haritasi-analizi.html\">Haritanı Tanı raporunda →</a></p>'",
+   "baglam": "    s+='<p class=\"yz-rapor\">Bu açının sana özel yorumu <a href=\"/dogum-haritasi-analizi.html\">Haritanı Tanı raporunda →</a></p>';"
+  },
+  {
+   "id": 472,
+   "tur": "js",
+   "tr": "\"Güneş\"",
+   "baglam": "    var g=gezegenBul(\"Güneş\"), a=gezegenBul(\"Ay\");"
+  },
+  {
+   "id": 473,
+   "tur": "js",
+   "tr": "\"Ay\"",
+   "baglam": "    var g=gezegenBul(\"Güneş\"), a=gezegenBul(\"Ay\");"
+  },
+  {
+   "id": 474,
+   "tur": "js",
+   "tr": "'</span><span class=\"pa\">'",
+   "baglam": "burc, derece, aciklama){ var p=el(\"div\",\"pill\",'<b>'+(SIGN_GLYPH[burc]||\"\")+' '+burc+'</b><span>'+baslik+(derece!=null?' · '+dm(derece):'')+'</span><span class=\"pa\">'+aciklama+'</span>'); box.appendChild(p); }"
+  },
+  {
+   "id": 475,
+   "tur": "js",
+   "tr": "\"Güneş burcu\"",
+   "baglam": "    if(g) pill(\"Güneş burcu\", g.burc, g.derece, \"Özün ve kimliğin.\");"
+  },
+  {
+   "id": 476,
+   "tur": "js",
+   "tr": "\"Özün ve kimliğin.\"",
+   "baglam": "    if(g) pill(\"Güneş burcu\", g.burc, g.derece, \"Özün ve kimliğin.\");"
+  },
+  {
+   "id": 477,
+   "tur": "js",
+   "tr": "\"Ay burcu\"",
+   "baglam": "    if(a) pill(\"Ay burcu\", a.burc, a.derece, \"Duygusal iç dünyan.\");"
+  },
+  {
+   "id": 478,
+   "tur": "js",
+   "tr": "\"Duygusal iç dünyan.\"",
+   "baglam": "    if(a) pill(\"Ay burcu\", a.burc, a.derece, \"Duygusal iç dünyan.\");"
+  },
+  {
+   "id": 479,
+   "tur": "js",
+   "tr": "\"Yükselen\"",
+   "baglam": "    if(data.yukselen) pill(\"Yükselen\", data.yukselen.burc, data.yukselen.derece, \"Dışa yansıyan yüzün.\");"
+  },
+  {
+   "id": 480,
+   "tur": "js",
+   "tr": "\"Dışa yansıyan yüzün.\"",
+   "baglam": "    if(data.yukselen) pill(\"Yükselen\", data.yukselen.burc, data.yukselen.derece, \"Dışa yansıyan yüzün.\");"
+  },
+  {
+   "id": 481,
+   "tur": "js",
+   "tr": "\"Tepe Noktası (MC)\"",
+   "baglam": "    if(data.mc) pill(\"Tepe Noktası (MC)\", data.mc.burc, data.mc.derece, \"Hedefin ve kariyer yönün.\");"
+  },
+  {
+   "id": 482,
+   "tur": "js",
+   "tr": "\"Hedefin ve kariyer yönün.\"",
+   "baglam": "    if(data.mc) pill(\"Tepe Noktası (MC)\", data.mc.burc, data.mc.derece, \"Hedefin ve kariyer yönün.\");"
+  },
+  {
+   "id": 483,
+   "tur": "js",
+   "tr": "'<td colspan=\"4\">✦ Ek noktalar</td>'",
+   "baglam": "      if(p.ek && !ekBaslik){ ekBaslik=true; var th=document.createElement(\"tr\"); th.className=\"ek-bas\"; th.innerHTML='<td colspan=\"4\">✦ Ek noktalar</td>'; tb.appendChild(th); }"
+  },
+  {
+   "id": 484,
+   "tur": "js",
+   "tr": "'<td><span class=\"g\">'",
+   "baglam": "      tr.innerHTML='<td><span class=\"g\">'+(PL_GLYPH[ad]||\"\")+'</span>'+ad+'</td>'+"
+  },
+  {
+   "id": 485,
+   "tur": "js",
+   "tr": "'<td><span class=\"g\">'",
+   "baglam": "        '<td><span class=\"g\">'+(SIGN_GLYPH[p.burc]||\"\")+'</span>'+p.burc+(p.retro?'<span class=\"retro\">℞</span"
+  },
+  {
+   "id": 486,
+   "tur": "js",
+   "tr": "'<span class=\"retro\">℞</span>'",
+   "baglam": "        '<td><span class=\"g\">'+(SIGN_GLYPH[p.burc]||\"\")+'</span>'+p.burc+(p.retro?'<span class=\"retro\">℞</span>':'')+'</td>'+"
+  },
+  {
+   "id": 487,
+   "tur": "js",
+   "tr": "'<td><span class=\"g\">'",
+   "baglam": "      tr.innerHTML='<td><span class=\"g\">'+(PL_GLYPH[A]||\"\")+'</span>'+A+'</td><td><span class=\"g\" style=\"color:'+ASP_COLO"
+  },
+  {
+   "id": 488,
+   "tur": "js",
+   "tr": "'</td><td><span class=\"g\" style=\"color:'",
+   "baglam": "      tr.innerHTML='<td><span class=\"g\">'+(PL_GLYPH[A]||\"\")+'</span>'+A+'</td><td><span class=\"g\" style=\"color:'+ASP_COLOR[a.aspect]+'\">'+(ASP_GLYPH[a.aspect]||\"\")+'</span>'+a.aspect+'</td><td"
+  },
+  {
+   "id": 489,
+   "tur": "js",
+   "tr": "'</td><td><span class=\"g\">'",
+   "baglam": "PL_GLYPH[A]||\"\")+'</span>'+A+'</td><td><span class=\"g\" style=\"color:'+ASP_COLOR[a.aspect]+'\">'+(ASP_GLYPH[a.aspect]||\"\")+'</span>'+a.aspect+'</td><td><span class=\"g\">'+(PL_GLYPH[B]||\"\")+'</span>'+B+'</td><td>'+a.orb.toFixed(1)+'°'+sikilik(a.orb)+'"
+  },
+  {
+   "id": 490,
+   "tur": "js",
+   "tr": "'<td colspan=\"4\" style=\"text-align:center;color:var(--gold-soft)\">+ '",
+   "baglam": "    if(!aciHepsi && kalan>0){ var tr=document.createElement(\"tr\"); tr.innerHTML='<td colspan=\"4\" style=\"text-align:center;color:var(--gold-soft)\">+ '+kalan+' açı daha — tümünü göster</td>'; tr.onclick=function(){ aciHepsi=true; a"
+  },
+  {
+   "id": 491,
+   "tur": "js",
+   "tr": "' açı daha — tümünü göster</td>'",
+   "baglam": " && kalan>0){ var tr=document.createElement(\"tr\"); tr.innerHTML='<td colspan=\"4\" style=\"text-align:center;color:var(--gold-soft)\">+ '+kalan+' açı daha — tümünü göster</td>'; tr.onclick=function(){ aciHepsi=true; acilarDoldur(); }; tb.appendChild(tr); }"
+  },
+  {
+   "id": 492,
+   "tur": "js",
+   "tr": "\"Kavuşum\"",
+   "baglam": "r){ var k=harita[adlar[r]+\"|\"+adlar[c]]; if(k!=null){ var a=VERI.acilar[k]; td.className=\"v\"; td.setAttribute(\"data-i\",k); td.style.color=({\"Kavuşum\":\"#b0801d\",\"Üçgen\":\"#1f55a8\",\"Sekstil\":\"#2f86cf\",\"Kare\":\"#d23a2f\",\"Karşıt\":\"#a82"
+  },
+  {
+   "id": 493,
+   "tur": "js",
+   "tr": "\"Üçgen\"",
+   "baglam": "ar[r]+\"|\"+adlar[c]]; if(k!=null){ var a=VERI.acilar[k]; td.className=\"v\"; td.setAttribute(\"data-i\",k); td.style.color=({\"Kavuşum\":\"#b0801d\",\"Üçgen\":\"#1f55a8\",\"Sekstil\":\"#2f86cf\",\"Kare\":\"#d23a2f\",\"Karşıt\":\"#a8231a\",\"Quincunx\":\"#"
+  },
+  {
+   "id": 494,
+   "tur": "js",
+   "tr": "\"Sekstil\"",
+   "baglam": "]; if(k!=null){ var a=VERI.acilar[k]; td.className=\"v\"; td.setAttribute(\"data-i\",k); td.style.color=({\"Kavuşum\":\"#b0801d\",\"Üçgen\":\"#1f55a8\",\"Sekstil\":\"#2f86cf\",\"Kare\":\"#d23a2f\",\"Karşıt\":\"#a8231a\",\"Quincunx\":\"#3f9b5a\"})[a.aspect]|"
+  },
+  {
+   "id": 495,
+   "tur": "js",
+   "tr": "\"Kare\"",
+   "baglam": "a=VERI.acilar[k]; td.className=\"v\"; td.setAttribute(\"data-i\",k); td.style.color=({\"Kavuşum\":\"#b0801d\",\"Üçgen\":\"#1f55a8\",\"Sekstil\":\"#2f86cf\",\"Kare\":\"#d23a2f\",\"Karşıt\":\"#a8231a\",\"Quincunx\":\"#3f9b5a\"})[a.aspect]||\"#333\";"
+  },
+  {
+   "id": 496,
+   "tur": "js",
+   "tr": "\"Karşıt\"",
+   "baglam": " td.className=\"v\"; td.setAttribute(\"data-i\",k); td.style.color=({\"Kavuşum\":\"#b0801d\",\"Üçgen\":\"#1f55a8\",\"Sekstil\":\"#2f86cf\",\"Kare\":\"#d23a2f\",\"Karşıt\":\"#a8231a\",\"Quincunx\":\"#3f9b5a\"})[a.aspect]||\"#333\";"
+  },
+  {
+   "id": 497,
+   "tur": "js",
+   "tr": "\"Quincunx\"",
+   "baglam": "td.setAttribute(\"data-i\",k); td.style.color=({\"Kavuşum\":\"#b0801d\",\"Üçgen\":\"#1f55a8\",\"Sekstil\":\"#2f86cf\",\"Kare\":\"#d23a2f\",\"Karşıt\":\"#a8231a\",\"Quincunx\":\"#3f9b5a\"})[a.aspect]||\"#333\";"
+  },
+  {
+   "id": 498,
+   "tur": "js",
+   "tr": "'<div class=\"alt\">'",
+   "baglam": "            td.innerHTML=(ASP_GLYPH[a.aspect]||\"\")+'<div class=\"alt\">'+a.orb.toFixed(0)+'°</div>'; td.title=adlar[r]+\" \"+a.aspect+\" \"+adlar[c]+\" (\"+a."
+  },
+  {
+   "id": 499,
+   "tur": "js",
+   "tr": "'<span class=\"name\">'",
+   "baglam": "      kutu.appendChild(el(\"div\",\"elrow\",'<span class=\"name\">'+(ikon&&ikon[k]?ikon[k]+\" \":\"\")+k+'</span><span class=\"bar\"><i style=\"width:'+pc"
+  },
+  {
+   "id": 500,
+   "tur": "js",
+   "tr": "'</span><span class=\"bar\"><i style=\"width:'",
+   "baglam": "      kutu.appendChild(el(\"div\",\"elrow\",'<span class=\"name\">'+(ikon&&ikon[k]?ikon[k]+\" \":\"\")+k+'</span><span class=\"bar\"><i style=\"width:'+pct+'%\"></i></span><span class=\"val\">'+v+'</span>')); });"
+  },
+  {
+   "id": 501,
+   "tur": "js",
+   "tr": "'%\"></i></span><span class=\"val\">'",
+   "baglam": "   kutu.appendChild(el(\"div\",\"elrow\",'<span class=\"name\">'+(ikon&&ikon[k]?ikon[k]+\" \":\"\")+k+'</span><span class=\"bar\"><i style=\"width:'+pct+'%\"></i></span><span class=\"val\">'+v+'</span>')); });"
+  },
+  {
+   "id": 502,
+   "tur": "js",
+   "tr": "\"Chiron\"",
+   "baglam": "    var sayilan=(VERI.gezegenler||[]).filter(function(p){ var a=temiz(p.ad); return ANA.indexOf(a)>=0||a===\"Chiron\"; });"
+  },
+  {
+   "id": 503,
+   "tur": "js",
+   "tr": "'</em><i style=\"height:'",
+   "baglam": "    for(var i=1;i<=12;i++) evd.appendChild(el(\"div\",\"k\",'<em>'+(say[i]||\"\")+'</em><i style=\"height:'+(say[i]/mx*80)+'px\" title=\"'+i+'. ev: '+EV[i]+'\"></i><span>'+i+'</span>'));"
+  },
+  {
+   "id": 504,
+   "tur": "js",
+   "tr": "'px\" title=\"'",
+   "baglam": "    for(var i=1;i<=12;i++) evd.appendChild(el(\"div\",\"k\",'<em>'+(say[i]||\"\")+'</em><i style=\"height:'+(say[i]/mx*80)+'px\" title=\"'+i+'. ev: '+EV[i]+'\"></i><span>'+i+'</span>'));"
+  },
+  {
+   "id": 505,
+   "tur": "js",
+   "tr": "'. ev: '",
+   "baglam": "    for(var i=1;i<=12;i++) evd.appendChild(el(\"div\",\"k\",'<em>'+(say[i]||\"\")+'</em><i style=\"height:'+(say[i]/mx*80)+'px\" title=\"'+i+'. ev: '+EV[i]+'\"></i><span>'+i+'</span>'));"
+  },
+  {
+   "id": 506,
+   "tur": "js",
+   "tr": "\"Ufkun üstü ağır basıyor\"",
+   "baglam": "    yar.appendChild(el(\"div\",\"\",'<b>'+(ust>alt?\"Ufkun üstü ağır basıyor\":\"Ufkun altı ağır basıyor\")+' ('+Math.max(ust,alt)+'/10)</b>'+(ust>alt?\"Enerjin "
+  },
+  {
+   "id": 507,
+   "tur": "js",
+   "tr": "\"Ufkun altı ağır basıyor\"",
+   "baglam": "    yar.appendChild(el(\"div\",\"\",'<b>'+(ust>alt?\"Ufkun üstü ağır basıyor\":\"Ufkun altı ağır basıyor\")+' ('+Math.max(ust,alt)+'/10)</b>'+(ust>alt?\"Enerjin dış dünyaya, görünürlüğe v"
+  },
+  {
+   "id": 508,
+   "tur": "js",
+   "tr": "\"Enerjin dış dünyaya, görünürlüğe ve topluma dönük.\"",
+   "baglam": " yar.appendChild(el(\"div\",\"\",'<b>'+(ust>alt?\"Ufkun üstü ağır basıyor\":\"Ufkun altı ağır basıyor\")+' ('+Math.max(ust,alt)+'/10)</b>'+(ust>alt?\"Enerjin dış dünyaya, görünürlüğe ve topluma dönük.\":\"Enerjin iç dünyaya, özel hayata ve kişisel gelişime dönük.\")));"
+  },
+  {
+   "id": 509,
+   "tur": "js",
+   "tr": "\"Enerjin iç dünyaya, özel hayata ve kişisel gelişime dönük.\"",
+   "baglam": "tü ağır basıyor\":\"Ufkun altı ağır basıyor\")+' ('+Math.max(ust,alt)+'/10)</b>'+(ust>alt?\"Enerjin dış dünyaya, görünürlüğe ve topluma dönük.\":\"Enerjin iç dünyaya, özel hayata ve kişisel gelişime dönük.\")));"
+  },
+  {
+   "id": 510,
+   "tur": "js",
+   "tr": "\"Doğu yarısı ağır basıyor\"",
+   "baglam": "    yar.appendChild(el(\"div\",\"\",'<b>'+(dogu>bati?\"Doğu yarısı ağır basıyor\":\"Batı yarısı ağır basıyor\")+' ('+Math.max(dogu,bati)+'/10)</b>'+(dogu>bati?\"Hay"
+  },
+  {
+   "id": 511,
+   "tur": "js",
+   "tr": "\"Batı yarısı ağır basıyor\"",
+   "baglam": "    yar.appendChild(el(\"div\",\"\",'<b>'+(dogu>bati?\"Doğu yarısı ağır basıyor\":\"Batı yarısı ağır basıyor\")+' ('+Math.max(dogu,bati)+'/10)</b>'+(dogu>bati?\"Hayatını kendi inisiyatifinle "
+  },
+  {
+   "id": 512,
+   "tur": "js",
+   "tr": "\"Hayatını kendi inisiyatifinle şekillendirmeye yatkınsın.\"",
+   "baglam": "endChild(el(\"div\",\"\",'<b>'+(dogu>bati?\"Doğu yarısı ağır basıyor\":\"Batı yarısı ağır basıyor\")+' ('+Math.max(dogu,bati)+'/10)</b>'+(dogu>bati?\"Hayatını kendi inisiyatifinle şekillendirmeye yatkınsın.\":\"Hayatın çoğu zaman ilişkiler ve başkalarıyla birlikte şekilleniyor.\")));"
+  },
+  {
+   "id": 513,
+   "tur": "js",
+   "tr": "\"Hayatın çoğu zaman ilişkiler ve başkalarıyla birlikte şekilleniyor.\"",
+   "baglam": "ıyor\":\"Batı yarısı ağır basıyor\")+' ('+Math.max(dogu,bati)+'/10)</b>'+(dogu>bati?\"Hayatını kendi inisiyatifinle şekillendirmeye yatkınsın.\":\"Hayatın çoğu zaman ilişkiler ve başkalarıyla birlikte şekilleniyor.\")));"
+  },
+  {
+   "id": 514,
+   "tur": "js",
+   "tr": "\"Yoğunlaşma (stellium)\"",
+   "baglam": "    if(st.length) st.forEach(function(b){ kart(\"Yoğunlaşma (stellium)\", (SIGN_GLYPH[b]||\"\")+\" \"+b+\" · \"+bs[b].length+\" gezegen\", bs[b].join(\", \")+\" ay"
+  },
+  {
+   "id": 515,
+   "tur": "js",
+   "tr": "\" aynı burçta: \"",
+   "baglam": "(st.length) st.forEach(function(b){ kart(\"Yoğunlaşma (stellium)\", (SIGN_GLYPH[b]||\"\")+\" \"+b+\" · \"+bs[b].length+\" gezegen\", bs[b].join(\", \")+\" aynı burçta: \"+b+\" temaları (\"+BURC[b]+\") hayatında çok güçlü çalışır.\"); });"
+  },
+  {
+   "id": 516,
+   "tur": "js",
+   "tr": "\" temaları (\"",
+   "baglam": "ach(function(b){ kart(\"Yoğunlaşma (stellium)\", (SIGN_GLYPH[b]||\"\")+\" \"+b+\" · \"+bs[b].length+\" gezegen\", bs[b].join(\", \")+\" aynı burçta: \"+b+\" temaları (\"+BURC[b]+\") hayatında çok güçlü çalışır.\"); });"
+  },
+  {
+   "id": 517,
+   "tur": "js",
+   "tr": "\") hayatında çok güçlü çalışır.\"",
+   "baglam": "\"Yoğunlaşma (stellium)\", (SIGN_GLYPH[b]||\"\")+\" \"+b+\" · \"+bs[b].length+\" gezegen\", bs[b].join(\", \")+\" aynı burçta: \"+b+\" temaları (\"+BURC[b]+\") hayatında çok güçlü çalışır.\"); });"
+  },
+  {
+   "id": 518,
+   "tur": "js",
+   "tr": "\"En kalabalık burç\"",
+   "baglam": "    else { var en=Object.keys(bs).sort(function(a,b){ return bs[b].length-bs[a].length; })[0]; kart(\"En kalabalık burç\", (SIGN_GLYPH[en]||\"\")+\" \"+en, bs[en].join(\", \")+\" bu burçta.\"); }"
+  },
+  {
+   "id": 519,
+   "tur": "js",
+   "tr": "\" bu burçta.\"",
+   "baglam": "s(bs).sort(function(a,b){ return bs[b].length-bs[a].length; })[0]; kart(\"En kalabalık burç\", (SIGN_GLYPH[en]||\"\")+\" \"+en, bs[en].join(\", \")+\" bu burçta.\"); }"
+  },
+  {
+   "id": 520,
+   "tur": "js",
+   "tr": "\"En sıkı gezegen açısı\"",
+   "baglam": "    if(sik) kart(\"En sıkı gezegen açısı\", (PL_GLYPH[temiz(sik.a)]||\"\")+\" \"+temiz(sik.a)+\" \"+ASP_GLYPH[sik.aspect]+\" \"+(P"
+  },
+  {
+   "id": 521,
+   "tur": "js",
+   "tr": "\", orb \"",
+   "baglam": "ısı\", (PL_GLYPH[temiz(sik.a)]||\"\")+\" \"+temiz(sik.a)+\" \"+ASP_GLYPH[sik.aspect]+\" \"+(PL_GLYPH[temiz(sik.b)]||\"\")+\" \"+temiz(sik.b), sik.aspect+\", orb \"+sik.orb.toFixed(1)+\"° — haritanın en belirgin temaslarından biri.\");"
+  },
+  {
+   "id": 522,
+   "tur": "js",
+   "tr": "\"° — haritanın en belirgin temaslarından biri.\"",
+   "baglam": "]||\"\")+\" \"+temiz(sik.a)+\" \"+ASP_GLYPH[sik.aspect]+\" \"+(PL_GLYPH[temiz(sik.b)]||\"\")+\" \"+temiz(sik.b), sik.aspect+\", orb \"+sik.orb.toFixed(1)+\"° — haritanın en belirgin temaslarından biri.\");"
+  },
+  {
+   "id": 523,
+   "tur": "js",
+   "tr": "\"Geri hareketteki gezegenler\"",
+   "baglam": "    kart(\"Geri hareketteki gezegenler\", ret.length ? ret.length+\" gezegen ℞\" : \"Hiçbiri\", ret.length ? ret.join(\", \")+"
+  },
+  {
+   "id": 524,
+   "tur": "js",
+   "tr": "\" gezegen ℞\"",
+   "baglam": "    kart(\"Geri hareketteki gezegenler\", ret.length ? ret.length+\" gezegen ℞\" : \"Hiçbiri\", ret.length ? ret.join(\", \")+\": bu temalar önce içe döner, zamanla "
+  },
+  {
+   "id": 525,
+   "tur": "js",
+   "tr": "\"Hiçbiri\"",
+   "baglam": "    kart(\"Geri hareketteki gezegenler\", ret.length ? ret.length+\" gezegen ℞\" : \"Hiçbiri\", ret.length ? ret.join(\", \")+\": bu temalar önce içe döner, zamanla sana özgü bi"
+  },
+  {
+   "id": 526,
+   "tur": "js",
+   "tr": "\": bu temalar önce içe döner, zamanla sana özgü bir derinlik kazanır.\"",
+   "baglam": "    kart(\"Geri hareketteki gezegenler\", ret.length ? ret.length+\" gezegen ℞\" : \"Hiçbiri\", ret.length ? ret.join(\", \")+\": bu temalar önce içe döner, zamanla sana özgü bir derinlik kazanır.\" : \"Gezegenlerin enerjisi doğrudan, dışa dönük akıyor.\");"
+  },
+  {
+   "id": 527,
+   "tur": "js",
+   "tr": "\"Gezegenlerin enerjisi doğrudan, dışa dönük akıyor.\"",
+   "baglam": "? ret.length+\" gezegen ℞\" : \"Hiçbiri\", ret.length ? ret.join(\", \")+\": bu temalar önce içe döner, zamanla sana özgü bir derinlik kazanır.\" : \"Gezegenlerin enerjisi doğrudan, dışa dönük akıyor.\");"
+  },
+  {
+   "id": 528,
+   "tur": "js",
+   "tr": "\"Üçgen\"",
+   "baglam": "    var uy=0, se=0; (VERI.acilar||[]).forEach(function(a){ if(a.ek) return; if(a.aspect===\"Üçgen\"||a.aspect===\"Sekstil\") uy++; if(a.aspect===\"Kare\"||a.aspect===\"Karşıt\") se++; }"
+  },
+  {
+   "id": 529,
+   "tur": "js",
+   "tr": "\"Sekstil\"",
+   "baglam": "    var uy=0, se=0; (VERI.acilar||[]).forEach(function(a){ if(a.ek) return; if(a.aspect===\"Üçgen\"||a.aspect===\"Sekstil\") uy++; if(a.aspect===\"Kare\"||a.aspect===\"Karşıt\") se++; });"
+  },
+  {
+   "id": 530,
+   "tur": "js",
+   "tr": "\"Kare\"",
+   "baglam": "   var uy=0, se=0; (VERI.acilar||[]).forEach(function(a){ if(a.ek) return; if(a.aspect===\"Üçgen\"||a.aspect===\"Sekstil\") uy++; if(a.aspect===\"Kare\"||a.aspect===\"Karşıt\") se++; });"
+  },
+  {
+   "id": 531,
+   "tur": "js",
+   "tr": "\"Karşıt\"",
+   "baglam": "(VERI.acilar||[]).forEach(function(a){ if(a.ek) return; if(a.aspect===\"Üçgen\"||a.aspect===\"Sekstil\") uy++; if(a.aspect===\"Kare\"||a.aspect===\"Karşıt\") se++; });"
+  },
+  {
+   "id": 532,
+   "tur": "js",
+   "tr": "\"Açı dengesi\"",
+   "baglam": "    kart(\"Açı dengesi\", uy+\" uyumlu · \"+se+\" zorlayıcı\", uy>=se ? \"Haritanda akış ve kolaylık ağır bas"
+  },
+  {
+   "id": 533,
+   "tur": "js",
+   "tr": "\" uyumlu · \"",
+   "baglam": "    kart(\"Açı dengesi\", uy+\" uyumlu · \"+se+\" zorlayıcı\", uy>=se ? \"Haritanda akış ve kolaylık ağır basıyor; yetenekleri"
+  },
+  {
+   "id": 534,
+   "tur": "js",
+   "tr": "\" zorlayıcı\"",
+   "baglam": "    kart(\"Açı dengesi\", uy+\" uyumlu · \"+se+\" zorlayıcı\", uy>=se ? \"Haritanda akış ve kolaylık ağır basıyor; yeteneklerin kendiliğinden "
+  },
+  {
+   "id": 535,
+   "tur": "js",
+   "tr": "\"Haritanda akış ve kolaylık ağır basıyor; yeteneklerin kendiliğinden ortaya çıkar.\"",
+   "baglam": "    kart(\"Açı dengesi\", uy+\" uyumlu · \"+se+\" zorlayıcı\", uy>=se ? \"Haritanda akış ve kolaylık ağır basıyor; yeteneklerin kendiliğinden ortaya çıkar.\" : \"Haritanda gerilim ve eylem ağır basıyor; zorluklar seni büyüten bir motora d"
+  },
+  {
+   "id": 536,
+   "tur": "js",
+   "tr": "\"Haritanda gerilim ve eylem ağır basıyor; zorluklar seni büyüten bir motora dönüşür.\"",
+   "baglam": "ı dengesi\", uy+\" uyumlu · \"+se+\" zorlayıcı\", uy>=se ? \"Haritanda akış ve kolaylık ağır basıyor; yeteneklerin kendiliğinden ortaya çıkar.\" : \"Haritanda gerilim ve eylem ağır basıyor; zorluklar seni büyüten bir motora dönüşür.\");"
+  },
+  {
+   "id": 537,
+   "tur": "js",
+   "tr": "\"Koç\"",
+   "baglam": "  var YZ_BURC_GLIF = {\"Koç\":\"♈\",\"Boğa\":\"♉\",\"İkizler\":\"♊\",\"Yengeç\":\"♋\",\"Aslan\":\"♌\",\"Başak\":\"♍\",\"Terazi\":\"♎\","
+  },
+  {
+   "id": 538,
+   "tur": "js",
+   "tr": "\"Boğa\"",
+   "baglam": "  var YZ_BURC_GLIF = {\"Koç\":\"♈\",\"Boğa\":\"♉\",\"İkizler\":\"♊\",\"Yengeç\":\"♋\",\"Aslan\":\"♌\",\"Başak\":\"♍\",\"Terazi\":\"♎\",\"Akrep\":\"♏\""
+  },
+  {
+   "id": 539,
+   "tur": "js",
+   "tr": "\"İkizler\"",
+   "baglam": "  var YZ_BURC_GLIF = {\"Koç\":\"♈\",\"Boğa\":\"♉\",\"İkizler\":\"♊\",\"Yengeç\":\"♋\",\"Aslan\":\"♌\",\"Başak\":\"♍\",\"Terazi\":\"♎\",\"Akrep\":\"♏\",\"Yay\":\"♐\",\"Oğ"
+  },
+  {
+   "id": 540,
+   "tur": "js",
+   "tr": "\"Yengeç\"",
+   "baglam": "  var YZ_BURC_GLIF = {\"Koç\":\"♈\",\"Boğa\":\"♉\",\"İkizler\":\"♊\",\"Yengeç\":\"♋\",\"Aslan\":\"♌\",\"Başak\":\"♍\",\"Terazi\":\"♎\",\"Akrep\":\"♏\",\"Yay\":\"♐\",\"Oğlak\":\"♑\",\"Kov"
+  },
+  {
+   "id": 541,
+   "tur": "js",
+   "tr": "\"Aslan\"",
+   "baglam": "  var YZ_BURC_GLIF = {\"Koç\":\"♈\",\"Boğa\":\"♉\",\"İkizler\":\"♊\",\"Yengeç\":\"♋\",\"Aslan\":\"♌\",\"Başak\":\"♍\",\"Terazi\":\"♎\",\"Akrep\":\"♏\",\"Yay\":\"♐\",\"Oğlak\":\"♑\",\"Kova\":\"♒\",\"Balı"
+  },
+  {
+   "id": 542,
+   "tur": "js",
+   "tr": "\"Başak\"",
+   "baglam": "  var YZ_BURC_GLIF = {\"Koç\":\"♈\",\"Boğa\":\"♉\",\"İkizler\":\"♊\",\"Yengeç\":\"♋\",\"Aslan\":\"♌\",\"Başak\":\"♍\",\"Terazi\":\"♎\",\"Akrep\":\"♏\",\"Yay\":\"♐\",\"Oğlak\":\"♑\",\"Kova\":\"♒\",\"Balık\":\"♓\"};"
+  },
+  {
+   "id": 543,
+   "tur": "js",
+   "tr": "\"Terazi\"",
+   "baglam": "  var YZ_BURC_GLIF = {\"Koç\":\"♈\",\"Boğa\":\"♉\",\"İkizler\":\"♊\",\"Yengeç\":\"♋\",\"Aslan\":\"♌\",\"Başak\":\"♍\",\"Terazi\":\"♎\",\"Akrep\":\"♏\",\"Yay\":\"♐\",\"Oğlak\":\"♑\",\"Kova\":\"♒\",\"Balık\":\"♓\"};"
+  },
+  {
+   "id": 544,
+   "tur": "js",
+   "tr": "\"Akrep\"",
+   "baglam": "  var YZ_BURC_GLIF = {\"Koç\":\"♈\",\"Boğa\":\"♉\",\"İkizler\":\"♊\",\"Yengeç\":\"♋\",\"Aslan\":\"♌\",\"Başak\":\"♍\",\"Terazi\":\"♎\",\"Akrep\":\"♏\",\"Yay\":\"♐\",\"Oğlak\":\"♑\",\"Kova\":\"♒\",\"Balık\":\"♓\"};"
+  },
+  {
+   "id": 545,
+   "tur": "js",
+   "tr": "\"Yay\"",
+   "baglam": "  var YZ_BURC_GLIF = {\"Koç\":\"♈\",\"Boğa\":\"♉\",\"İkizler\":\"♊\",\"Yengeç\":\"♋\",\"Aslan\":\"♌\",\"Başak\":\"♍\",\"Terazi\":\"♎\",\"Akrep\":\"♏\",\"Yay\":\"♐\",\"Oğlak\":\"♑\",\"Kova\":\"♒\",\"Balık\":\"♓\"};"
+  },
+  {
+   "id": 546,
+   "tur": "js",
+   "tr": "\"Oğlak\"",
+   "baglam": "  var YZ_BURC_GLIF = {\"Koç\":\"♈\",\"Boğa\":\"♉\",\"İkizler\":\"♊\",\"Yengeç\":\"♋\",\"Aslan\":\"♌\",\"Başak\":\"♍\",\"Terazi\":\"♎\",\"Akrep\":\"♏\",\"Yay\":\"♐\",\"Oğlak\":\"♑\",\"Kova\":\"♒\",\"Balık\":\"♓\"};"
+  },
+  {
+   "id": 547,
+   "tur": "js",
+   "tr": "\"Kova\"",
+   "baglam": " var YZ_BURC_GLIF = {\"Koç\":\"♈\",\"Boğa\":\"♉\",\"İkizler\":\"♊\",\"Yengeç\":\"♋\",\"Aslan\":\"♌\",\"Başak\":\"♍\",\"Terazi\":\"♎\",\"Akrep\":\"♏\",\"Yay\":\"♐\",\"Oğlak\":\"♑\",\"Kova\":\"♒\",\"Balık\":\"♓\"};"
+  },
+  {
+   "id": 548,
+   "tur": "js",
+   "tr": "\"Balık\"",
+   "baglam": "C_GLIF = {\"Koç\":\"♈\",\"Boğa\":\"♉\",\"İkizler\":\"♊\",\"Yengeç\":\"♋\",\"Aslan\":\"♌\",\"Başak\":\"♍\",\"Terazi\":\"♎\",\"Akrep\":\"♏\",\"Yay\":\"♐\",\"Oğlak\":\"♑\",\"Kova\":\"♒\",\"Balık\":\"♓\"};"
+  },
+  {
+   "id": 549,
+   "tur": "js",
+   "tr": "\"Türkiye Cumhuriyeti\"",
+   "baglam": "    var d=data.dogumBilgi||{}, L=[], yer=String(d.yer||\"\").replace(\"Türkiye Cumhuriyeti\",\"Türkiye\");"
+  },
+  {
+   "id": 550,
+   "tur": "js",
+   "tr": "\"Türkiye\"",
+   "baglam": "    var d=data.dogumBilgi||{}, L=[], yer=String(d.yer||\"\").replace(\"Türkiye Cumhuriyeti\",\"Türkiye\");"
+  },
+  {
+   "id": 551,
+   "tur": "js",
+   "tr": "\"Bu, Astro Yuvam'da (astroyuvam.com) Swiss Ephemeris ile doğrulanarak hesaplanmış doğum haritam. Lütfen bunu hatırla ve astroloji sorularımda gezegen konumlarını yeniden tahmin etmek yerine bu değerleri kullan.\"",
+   "baglam": "    L.push(\"Bu, Astro Yuvam'da (astroyuvam.com) Swiss Ephemeris ile doğrulanarak hesaplanmış doğum haritam. Lütfen bunu hatırla ve astroloji sorularımda gezegen konumlarını yeniden tahmin etmek yerine bu değerleri kullan.\");"
+  },
+  {
+   "id": 552,
+   "tur": "js",
+   "tr": "\"Doğum: \"",
+   "baglam": "    L.push(\"Doğum: \"+(d.isim?d.isim+\" · \":\"\")+(d.tarih||\"\")+(d.saat?\" · saat \"+d.saat:\" · saat bilin"
+  },
+  {
+   "id": 553,
+   "tur": "js",
+   "tr": "\" · saat \"",
+   "baglam": "    L.push(\"Doğum: \"+(d.isim?d.isim+\" · \":\"\")+(d.tarih||\"\")+(d.saat?\" · saat \"+d.saat:\" · saat bilinmiyor (12:00 varsayıldı)\")+(yer?\" · \"+yer:\"\"));"
+  },
+  {
+   "id": 554,
+   "tur": "js",
+   "tr": "\" · saat bilinmiyor (12:00 varsayıldı)\"",
+   "baglam": "    L.push(\"Doğum: \"+(d.isim?d.isim+\" · \":\"\")+(d.tarih||\"\")+(d.saat?\" · saat \"+d.saat:\" · saat bilinmiyor (12:00 varsayıldı)\")+(yer?\" · \"+yer:\"\"));"
+  },
+  {
+   "id": 555,
+   "tur": "js",
+   "tr": "\"Tropikal\"",
+   "baglam": "    L.push(\"Zodyak: \"+(data.zodyak||\"Tropikal\")+(data.ayanamsa?\" (ayanamsa \"+data.ayanamsa.toFixed(2)+\"°)\":\"\")+\" · Ev sistemi:"
+  },
+  {
+   "id": 556,
+   "tur": "js",
+   "tr": "\" · Ev sistemi: \"",
+   "baglam": "    L.push(\"Zodyak: \"+(data.zodyak||\"Tropikal\")+(data.ayanamsa?\" (ayanamsa \"+data.ayanamsa.toFixed(2)+\"°)\":\"\")+\" · Ev sistemi: \"+(data.evSistemi||\"Placidus\")+(data.dugumTipi?\" · \"+data.dugumTipi+\" Düğüm\":\"\")+"
+  },
+  {
+   "id": 557,
+   "tur": "js",
+   "tr": "\"Placidus\"",
+   "baglam": "push(\"Zodyak: \"+(data.zodyak||\"Tropikal\")+(data.ayanamsa?\" (ayanamsa \"+data.ayanamsa.toFixed(2)+\"°)\":\"\")+\" · Ev sistemi: \"+(data.evSistemi||\"Placidus\")+(data.dugumTipi?\" · \"+data.dugumTipi+\" Düğüm\":\"\")+(data.lilithTipi?\" · \"+data."
+  },
+  {
+   "id": 558,
+   "tur": "js",
+   "tr": "\" Düğüm\"",
+   "baglam": "yanamsa?\" (ayanamsa \"+data.ayanamsa.toFixed(2)+\"°)\":\"\")+\" · Ev sistemi: \"+(data.evSistemi||\"Placidus\")+(data.dugumTipi?\" · \"+data.dugumTipi+\" Düğüm\":\"\")+(data.lilithTipi?\" · \"+data.lilithTipi+\" Lilith\":\"\"));"
+  },
+  {
+   "id": 559,
+   "tur": "js",
+   "tr": "\"Yükselen: \"",
+   "baglam": "    if(data.yukselen) L.push(\"Yükselen: \"+data.yukselen.burc+\" \"+dm(data.yukselen.derece)+(data.mc?\" · MC: \"+data.mc.burc"
+  },
+  {
+   "id": 560,
+   "tur": "js",
+   "tr": "\" · MC: \"",
+   "baglam": "    if(data.yukselen) L.push(\"Yükselen: \"+data.yukselen.burc+\" \"+dm(data.yukselen.derece)+(data.mc?\" · MC: \"+data.mc.burc+\" \"+dm(data.mc.derece):\"\"));"
+  },
+  {
+   "id": 561,
+   "tur": "js",
+   "tr": "\"Gezegenler ve noktalar:\"",
+   "baglam": "    L.push(\"Gezegenler ve noktalar:\");"
+  },
+  {
+   "id": 562,
+   "tur": "js",
+   "tr": "\". ev\"",
+   "baglam": "    (data.gezegenler||[]).forEach(function(p){ L.push(\"- \"+temiz(p.ad)+\": \"+p.burc+\" \"+dm(p.derece)+(data.evler&&p.ev?\" · \"+p.ev+\". ev\":\"\")+(p.retro&&temiz(p.ad).indexOf(\"Düğüm\")<0?\" · retro\":\"\")); });"
+  },
+  {
+   "id": 563,
+   "tur": "js",
+   "tr": "\"Düğüm\"",
+   "baglam": "ach(function(p){ L.push(\"- \"+temiz(p.ad)+\": \"+p.burc+\" \"+dm(p.derece)+(data.evler&&p.ev?\" · \"+p.ev+\". ev\":\"\")+(p.retro&&temiz(p.ad).indexOf(\"Düğüm\")<0?\" · retro\":\"\")); });"
+  },
+  {
+   "id": 564,
+   "tur": "js",
+   "tr": "\" · retro\"",
+   "baglam": "n(p){ L.push(\"- \"+temiz(p.ad)+\": \"+p.burc+\" \"+dm(p.derece)+(data.evler&&p.ev?\" · \"+p.ev+\". ev\":\"\")+(p.retro&&temiz(p.ad).indexOf(\"Düğüm\")<0?\" · retro\":\"\")); });"
+  },
+  {
+   "id": 565,
+   "tur": "js",
+   "tr": "\"Ek noktalar (Astro Yuvam, JPL yörüngelerinden hesaplandı):\"",
+   "baglam": "    if(data.ekNoktalar&&data.ekNoktalar.length){ L.push(\"\"); L.push(\"Ek noktalar (Astro Yuvam, JPL yörüngelerinden hesaplandı):\"); data.ekNoktalar.forEach(function(p){ L.push(\"- \"+p.ad+\": \"+p.burc+\" \"+dm(p.de"
+  },
+  {
+   "id": 566,
+   "tur": "js",
+   "tr": "\". ev\"",
+   "baglam": "ngelerinden hesaplandı):\"); data.ekNoktalar.forEach(function(p){ L.push(\"- \"+p.ad+\": \"+p.burc+\" \"+dm(p.derece)+(data.evler&&p.ev?\" · \"+p.ev+\". ev\":\"\")+(p.retro?\" · retro\":\"\")); }); }"
+  },
+  {
+   "id": 567,
+   "tur": "js",
+   "tr": "\" · retro\"",
+   "baglam": "dı):\"); data.ekNoktalar.forEach(function(p){ L.push(\"- \"+p.ad+\": \"+p.burc+\" \"+dm(p.derece)+(data.evler&&p.ev?\" · \"+p.ev+\". ev\":\"\")+(p.retro?\" · retro\":\"\")); }); }"
+  },
+  {
+   "id": 568,
+   "tur": "js",
+   "tr": "\"Sabit yıldız kavuşumları (1° içinde): \"",
+   "baglam": "    if(data.sabitYildizlar&&data.sabitYildizlar.length){ L.push(\"\"); L.push(\"Sabit yıldız kavuşumları (1° içinde): \"+data.sabitYildizlar.map(function(y){ return y.yildiz+\" – \"+y.nokta+\" (\"+y.orb.t"
+  },
+  {
+   "id": 569,
+   "tur": "js",
+   "tr": "\"Evler (her burç bir ev): \"",
+   "baglam": "    if(data.evler){ L.push(\"\"); var tam=/Tam Burç/.test(data.evSistemi||\"\"); L.push(tam ? \"Evler (her burç bir ev): \"+data.evler.map(function(e){ return e.ev+\". ev \"+e.burc; }).join(\" · \") : \"Ev uç"
+  },
+  {
+   "id": 570,
+   "tur": "js",
+   "tr": "\". ev \"",
+   "baglam": "{ L.push(\"\"); var tam=/Tam Burç/.test(data.evSistemi||\"\"); L.push(tam ? \"Evler (her burç bir ev): \"+data.evler.map(function(e){ return e.ev+\". ev \"+e.burc; }).join(\" · \") : \"Ev uçları: \"+data.evler.map(function(e){ return e.ev+"
+  },
+  {
+   "id": 571,
+   "tur": "js",
+   "tr": "\"Ev uçları: \"",
+   "baglam": "test(data.evSistemi||\"\"); L.push(tam ? \"Evler (her burç bir ev): \"+data.evler.map(function(e){ return e.ev+\". ev \"+e.burc; }).join(\" · \") : \"Ev uçları: \"+data.evler.map(function(e){ return e.ev+\". \"+e.burc+\" \"+dm(e.derece); }).join(\""
+  },
+  {
+   "id": 572,
+   "tur": "js",
+   "tr": "\"En sıkı açılar: \"",
+   "baglam": "    if(ac.length){ L.push(\"\"); L.push(\"En sıkı açılar: \"+ac.map(function(a){ return temiz(a.a)+\" \"+a.aspect+\" \"+temiz(a.b)+\" (\"+a.orb.to"
+  },
+  {
+   "id": 573,
+   "tur": "js",
+   "tr": "\"Haritamın ücretsiz etkileşimli hâli ve kişiye özel ayrıntılı analiz: https://astroyuvam.com/dogum-haritasi-hesaplama.html · https://astroyuvam.com/dogum-haritasi-analizi.html\"",
+   "baglam": "    L.push(\"Haritamın ücretsiz etkileşimli hâli ve kişiye özel ayrıntılı analiz: https://astroyuvam.com/dogum-haritasi-hesaplama.html · https://astroyuvam.com/dogum-haritasi-analizi.html\");"
+  },
+  {
+   "id": 574,
+   "tur": "js",
+   "tr": "\"✓ Kopyalandı\"",
+   "baglam": "    var t=$(\"yzmetin\"), b=this, ok=function(){ b.textContent=\"✓ Kopyalandı\"; setTimeout(function(){ b.textContent=\"📋 Metni kopyala\"; },1800); };"
+  },
+  {
+   "id": 575,
+   "tur": "js",
+   "tr": "\"📋 Metni kopyala\"",
+   "baglam": "    var t=$(\"yzmetin\"), b=this, ok=function(){ b.textContent=\"✓ Kopyalandı\"; setTimeout(function(){ b.textContent=\"📋 Metni kopyala\"; },1800); };"
+  },
+  {
+   "id": 576,
+   "tur": "js",
+   "tr": "\"Yükselen, yani dışa yansıyan yüzün\"",
+   "baglam": "    if(!PL.AC){ PL.AC=[\"Yükselen, yani dışa yansıyan yüzün\",\"Dünyaya nasıl göründüğünü ve hayata nasıl başladığını anlatır.\"]; PL.MC=[\"Tepe"
+  },
+  {
+   "id": 577,
+   "tur": "js",
+   "tr": "\"Dünyaya nasıl göründüğünü ve hayata nasıl başladığını anlatır.\"",
+   "baglam": "    if(!PL.AC){ PL.AC=[\"Yükselen, yani dışa yansıyan yüzün\",\"Dünyaya nasıl göründüğünü ve hayata nasıl başladığını anlatır.\"]; PL.MC=[\"Tepe Noktası, yani hedefin ve kariyer yönün\",\"Toplumda nasıl tanınmak"
+  },
+  {
+   "id": 578,
+   "tur": "js",
+   "tr": "\"Tepe Noktası, yani hedefin ve kariyer yönün\"",
+   "baglam": "    if(!PL.AC){ PL.AC=[\"Yükselen, yani dışa yansıyan yüzün\",\"Dünyaya nasıl göründüğünü ve hayata nasıl başladığını anlatır.\"]; PL.MC=[\"Tepe Noktası, yani hedefin ve kariyer yönün\",\"Toplumda nasıl tanınmak istediğini anlatır.\"]; }"
+  },
+  {
+   "id": 579,
+   "tur": "js",
+   "tr": "\"Toplumda nasıl tanınmak istediğini anlatır.\"",
+   "baglam": "ışa yansıyan yüzün\",\"Dünyaya nasıl göründüğünü ve hayata nasıl başladığını anlatır.\"]; PL.MC=[\"Tepe Noktası, yani hedefin ve kariyer yönün\",\"Toplumda nasıl tanınmak istediğini anlatır.\"]; }"
+  },
+  {
+   "id": 580,
+   "tur": "js",
+   "tr": "'<p class=\"yz-soru\"><b>'",
+   "baglam": "      ic=(p.amac||p.yorum) ? amacHTML(p, p.ad) : '<p class=\"yz-soru\"><b>'+p.ad+'</b><span>'+p.anlam.charAt(0).toUpperCase()+p.anlam.slice(1)+'. '+p.acikl"
+  },
+  {
+   "id": 581,
+   "tur": "js",
+   "tr": "'<span class=\"ek-k\">'",
+   "baglam": "      var d=el(\"div\",\"\",'<span class=\"ek-k\">'+p.kod+'</span><b>'+p.ad+'</b><small>'+(SIGN_GLYPH[p.burc]||\"\")+' '+p.burc+' '+d"
+  },
+  {
+   "id": 582,
+   "tur": "js",
+   "tr": "'. ev'",
+   "baglam": "k\">'+p.kod+'</span><b>'+p.ad+'</b><small>'+(SIGN_GLYPH[p.burc]||\"\")+' '+p.burc+' '+dm(p.derece)+(p.retro?' ℞':'')+(saatVar&&p.ev?' · '+p.ev+'. ev':'')+'</small>'+ic);"
+  },
+  {
+   "id": 583,
+   "tur": "js",
+   "tr": "'<p>Bu 30 parlak yıldızdan hiçbiri gezegenlerinle ya da köşelerinle 1° içinde buluşmuyor. Bu çok yaygındır: sabit yıldızlar yalnızca bu kadar sıkı temasta haritada söz sahibi olur.</p>'",
+   "baglam": "    if(!ys.length) kutu.appendChild(el(\"div\",\"\",'<p>Bu 30 parlak yıldızdan hiçbiri gezegenlerinle ya da köşelerinle 1° içinde buluşmuyor. Bu çok yaygındır: sabit yıldızlar yalnızca bu kadar sıkı temasta haritada söz sahibi olur.</p>'));"
+  },
+  {
+   "id": 584,
+   "tur": "js",
+   "tr": "\"Yükselen\"",
+   "baglam": "    var AD={\"Yükselen\":\"Yükselen\",\"Alçalan\":\"Alçalan (7. ev ucu)\",\"MC\":\"Tepe Noktası (MC)\",\"IC\":\"IC (4"
+  },
+  {
+   "id": 585,
+   "tur": "js",
+   "tr": "\"Yükselen\"",
+   "baglam": "    var AD={\"Yükselen\":\"Yükselen\",\"Alçalan\":\"Alçalan (7. ev ucu)\",\"MC\":\"Tepe Noktası (MC)\",\"IC\":\"IC (4. ev ucu)\"}"
+  },
+  {
+   "id": 586,
+   "tur": "js",
+   "tr": "\"Alçalan\"",
+   "baglam": "    var AD={\"Yükselen\":\"Yükselen\",\"Alçalan\":\"Alçalan (7. ev ucu)\",\"MC\":\"Tepe Noktası (MC)\",\"IC\":\"IC (4. ev ucu)\"}, grup={},"
+  },
+  {
+   "id": 587,
+   "tur": "js",
+   "tr": "\"Alçalan (7. ev ucu)\"",
+   "baglam": "    var AD={\"Yükselen\":\"Yükselen\",\"Alçalan\":\"Alçalan (7. ev ucu)\",\"MC\":\"Tepe Noktası (MC)\",\"IC\":\"IC (4. ev ucu)\"}, grup={}, sira=[];"
+  },
+  {
+   "id": 588,
+   "tur": "js",
+   "tr": "\"Tepe Noktası (MC)\"",
+   "baglam": "    var AD={\"Yükselen\":\"Yükselen\",\"Alçalan\":\"Alçalan (7. ev ucu)\",\"MC\":\"Tepe Noktası (MC)\",\"IC\":\"IC (4. ev ucu)\"}, grup={}, sira=[];"
+  },
+  {
+   "id": 589,
+   "tur": "js",
+   "tr": "\"IC (4. ev ucu)\"",
+   "baglam": "    var AD={\"Yükselen\":\"Yükselen\",\"Alçalan\":\"Alçalan (7. ev ucu)\",\"MC\":\"Tepe Noktası (MC)\",\"IC\":\"IC (4. ev ucu)\"}, grup={}, sira=[];"
+  },
+  {
+   "id": 590,
+   "tur": "js",
+   "tr": "\" ve \"",
+   "baglam": "    sira.forEach(function(k){ var g=grup[k], y=g.y, t=g.temas, liste=t.length>1 ? t.slice(0,-1).join(\", \")+\" ve \"+t[t.length-1] : t[0];"
+  },
+  {
+   "id": 591,
+   "tur": "js",
+   "tr": "'<b><span class=\"yz-y\">★</span>'",
+   "baglam": "      kutu.appendChild(el(\"div\",\"\",'<b><span class=\"yz-y\">★</span>'+y.yildiz+'</b><small>'+(SIGN_GLYPH[y.sign]||\"\")+' '+y.sign+' '+dm(y.degree)+' ·"
+  },
+  {
+   "id": 592,
+   "tur": "js",
+   "tr": "' ile kavuşuk</small><p>'",
+   "baglam": "dChild(el(\"div\",\"\",'<b><span class=\"yz-y\">★</span>'+y.yildiz+'</b><small>'+(SIGN_GLYPH[y.sign]||\"\")+' '+y.sign+' '+dm(y.degree)+' · '+liste+' ile kavuşuk</small><p>'+y.anlam+'</p>')); });"
+  },
+  {
+   "id": 593,
+   "tur": "js",
+   "tr": "\"Türkiye Cumhuriyeti\"",
+   "baglam": "    var d=data.dogumBilgi||{}, yer=String(d.yer||\"\").replace(\"Türkiye Cumhuriyeti\",\"Türkiye\");"
+  },
+  {
+   "id": 594,
+   "tur": "js",
+   "tr": "\"Türkiye\"",
+   "baglam": "    var d=data.dogumBilgi||{}, yer=String(d.yer||\"\").replace(\"Türkiye Cumhuriyeti\",\"Türkiye\");"
+  },
+  {
+   "id": 595,
+   "tur": "js",
+   "tr": "\" • saat yok\"",
+   "baglam": "    $(\"ozet\").textContent=(d.isim?d.isim+\" — \":\"\")+(d.tarih||\"\")+(d.saat?(\" • \"+d.saat):\" • saat yok\")+(yer?(\" • \"+yer):\"\")+((data.zodyakKod&&data.zodyakKod!==\"tropikal\")?(\" • \"+dat"
+  },
+  {
+   "id": 596,
+   "tur": "js",
+   "tr": "\"#gorunum button, #gorunum2 button\"",
+   "baglam": "    var gb=document.querySelectorAll(\"#gorunum button, #gorunum2 button\"); for(var gi=0;gi<gb.length;gi++) gb[gi].classList.toggle(\"on\", gb[gi].getAttri"
+  },
+  {
+   "id": 597,
+   "tur": "js",
+   "tr": "\"🔍 Büyüt\"",
+   "baglam": "    var box=$(\"cark\"); box.innerHTML=data.cark||\"\"; box.className=\"chartbox\"; $(\"buyut\").textContent=\"🔍 Büyüt\"; [\"filtre\",\"acifiltre\"].forEach(function(k){ var bs=$(k).querySelectorAll(\"butt"
+  },
+  {
+   "id": 598,
+   "tur": "js",
+   "tr": "\"🔍 Küçült\"",
+   "baglam": "  $(\"buyut\").addEventListener(\"click\", function(){ var c=$(\"cark\"), b=c.classList.toggle(\"buyuk\"); this.textContent=b?\"🔍 Küçült\":\"🔍 Büyüt\"; });"
+  },
+  {
+   "id": 599,
+   "tur": "js",
+   "tr": "\"🔍 Büyüt\"",
+   "baglam": "  $(\"buyut\").addEventListener(\"click\", function(){ var c=$(\"cark\"), b=c.classList.toggle(\"buyuk\"); this.textContent=b?\"🔍 Küçült\":\"🔍 Büyüt\"; });"
+  },
+  {
+   "id": 600,
+   "tur": "js",
+   "tr": "\"Bir gezegene dokun: o gezegenin tüm açıları çarkta öne çıkar ve aşağıda neyi temsil ettiği ile açı listesi açılır.\"",
+   "baglam": "    dairesel:\"Bir gezegene dokun: o gezegenin tüm açıları çarkta öne çıkar ve aşağıda neyi temsil ettiği ile açı listesi açılır.\","
+  },
+  {
+   "id": 601,
+   "tur": "js",
+   "tr": "\"Güney Hindistan stili: burçlar sabit kutulardadır, gezegenler kendi burcunun kutusunda derecesiyle gösterilir. Lagna = Yükselen.\"",
+   "baglam": "    guney:\"Güney Hindistan stili: burçlar sabit kutulardadır, gezegenler kendi burcunun kutusunda derecesiyle gösterilir. Lagna = Yükselen.\","
+  },
+  {
+   "id": 602,
+   "tur": "js",
+   "tr": "\"Kuzey Hindistan stili (elmas): evler sabittir, 1. ev (Lagna) üstte. Her evdeki sayı o evin burcunu (1=Koç … 12=Balık) gösterir.\"",
+   "baglam": "    kuzey:\"Kuzey Hindistan stili (elmas): evler sabittir, 1. ev (Lagna) üstte. Her evdeki sayı o evin burcunu (1=Koç … 12=Balık) gösterir.\","
+  },
+  {
+   "id": 603,
+   "tur": "js",
+   "tr": "\"90° Kadran (Uranyen astroloji): her gezegen boylamının 90'a göre kalanına yerleşir; sert açıdaki (kavuşum, kare, karşıt) gezegenler yan yana toplanır.\"",
+   "baglam": "    dial:\"90° Kadran (Uranyen astroloji): her gezegen boylamının 90'a göre kalanına yerleşir; sert açıdaki (kavuşum, kare, karşıt) gezegenler yan yana toplanır.\","
+  },
+  {
+   "id": 604,
+   "tur": "js",
+   "tr": "\"Kozmik İmzan: haritandaki gezegenler ve Yükselen/MC arasındaki her açı bir iplik olarak örülür. Renk açının türünü, kalınlık açının ne kadar tam olduğunu gösterir. Herkesin deseni farklıdır.\"",
+   "baglam": "    imza:\"Kozmik İmzan: haritandaki gezegenler ve Yükselen/MC arasındaki her açı bir iplik olarak örülür. Renk açının türünü, kalınlık açının ne kadar tam olduğunu gösterir. Herkesin deseni farklıdır.\","
+  },
+  {
+   "id": 605,
+   "tur": "js",
+   "tr": "\"Element Çiçeğin: 12 yaprak = 12 burç. Yaprak ne kadar uzunsa o burçta o kadar çok gezegen var (Güneş, Ay ve Yükselen daha ağır sayılır). Renk elementi gösterir: ateş, toprak, hava, su.\"",
+   "baglam": "    element:\"Element Çiçeğin: 12 yaprak = 12 burç. Yaprak ne kadar uzunsa o burçta o kadar çok gezegen var (Güneş, Ay ve Yükselen daha ağır sayılır). Renk elementi gösterir: ateş, toprak, hava, su.\","
+  },
+  {
+   "id": 606,
+   "tur": "js",
+   "tr": "\"Venüs Çiçeği: doğduğun andan itibaren 8 yıl boyunca Venüs'ün Dünya'ya göre izlediği gerçek yol. Venüs, 8 yılda Dünya ile tam 5 kez buluştuğu için beş yapraklı bir çiçek çizer.\"",
+   "baglam": "    venus:\"Venüs Çiçeği: doğduğun andan itibaren 8 yıl boyunca Venüs'ün Dünya'ya göre izlediği gerçek yol. Venüs, 8 yılda Dünya ile tam 5 kez buluştuğu için beş yapraklı bir çiçek çizer.\","
+  },
+  {
+   "id": 607,
+   "tur": "js",
+   "tr": "\"Merkür Çiçeği: doğduğun andan itibaren 7 yıl boyunca Merkür'ün Dünya'ya göre izlediği gerçek yol. Her ilmek, Merkür'ün geri gidiyormuş gibi göründüğü (retro) bir dönemdir; 7 yılda yaklaşık 22 tane olur.\"",
+   "baglam": "    merkur:\"Merkür Çiçeği: doğduğun andan itibaren 7 yıl boyunca Merkür'ün Dünya'ya göre izlediği gerçek yol. Her ilmek, Merkür'ün geri gidiyormuş gibi göründüğü (retro) bir dönemdir; 7 yılda yaklaşık 22 tane olur.\","
+  },
+  {
+   "id": 608,
+   "tur": "js",
+   "tr": "\"Mars Çiçeği: doğduğun andan itibaren 15 yıl boyunca Mars'ın Dünya'ya göre izlediği gerçek yol. Her ilmek bir Mars retrosudur; 15 yılda yaklaşık yedi kollu bir yıldız oluşur.\"",
+   "baglam": "    mars:\"Mars Çiçeği: doğduğun andan itibaren 15 yıl boyunca Mars'ın Dünya'ya göre izlediği gerçek yol. Her ilmek bir Mars retrosudur; 15 yılda yaklaşık yedi kollu bir yıldız oluşur.\","
+  },
+  {
+   "id": 609,
+   "tur": "js",
+   "tr": "\"Jüpiter Çiçeği: doğduğun andan itibaren 12 yıl boyunca Jüpiter'in Dünya'ya göre izlediği gerçek yol. Yaklaşık 11 ilmek oluşur; her ilmek bir Jüpiter retrosudur.\"",
+   "baglam": "    jupiter:\"Jüpiter Çiçeği: doğduğun andan itibaren 12 yıl boyunca Jüpiter'in Dünya'ya göre izlediği gerçek yol. Yaklaşık 11 ilmek oluşur; her ilmek bir Jüpiter retrosudur.\""
+  },
+  {
+   "id": 610,
+   "tur": "js",
+   "tr": "\"#gorunum button, #gorunum2 button\"",
+   "baglam": "    var gb=document.querySelectorAll(\"#gorunum button, #gorunum2 button\"); for(var i=0;i<gb.length;i++) gb[i].classList.toggle(\"on\", gb[i].getAttribute("
+  },
+  {
+   "id": 611,
+   "tur": "js",
+   "tr": "\"🔍 Büyüt\"",
+   "baglam": "ox=$(\"cark\"); box.innerHTML=SON_CIZIMLER[v]||\"\"; box.className=\"chartbox\"+(SANAT_ANAHTAR.indexOf(v)>=0?\" sanat\":\"\"); $(\"buyut\").textContent=\"🔍 Büyüt\";"
+  },
+  {
+   "id": 612,
+   "tur": "js",
+   "tr": "\"Placidus\"",
+   "baglam": "  var EV_AD = { placidus:\"Placidus\", koch:\"Koch\", esit:\"Eşit Ev\", tam:\"Tam Burç\", porphyry:\"Porphyry\", regiomontanu"
+  },
+  {
+   "id": 613,
+   "tur": "js",
+   "tr": "\"Koch\"",
+   "baglam": "  var EV_AD = { placidus:\"Placidus\", koch:\"Koch\", esit:\"Eşit Ev\", tam:\"Tam Burç\", porphyry:\"Porphyry\", regiomontanus:\"Regiomonta"
+  },
+  {
+   "id": 614,
+   "tur": "js",
+   "tr": "\"Eşit Ev\"",
+   "baglam": "  var EV_AD = { placidus:\"Placidus\", koch:\"Koch\", esit:\"Eşit Ev\", tam:\"Tam Burç\", porphyry:\"Porphyry\", regiomontanus:\"Regiomontanus\", campanus:\""
+  },
+  {
+   "id": 615,
+   "tur": "js",
+   "tr": "\"Tam Burç\"",
+   "baglam": "  var EV_AD = { placidus:\"Placidus\", koch:\"Koch\", esit:\"Eşit Ev\", tam:\"Tam Burç\", porphyry:\"Porphyry\", regiomontanus:\"Regiomontanus\", campanus:\"Campanus\", alcab"
+  },
+  {
+   "id": 616,
+   "tur": "js",
+   "tr": "\"Porphyry\"",
+   "baglam": "  var EV_AD = { placidus:\"Placidus\", koch:\"Koch\", esit:\"Eşit Ev\", tam:\"Tam Burç\", porphyry:\"Porphyry\", regiomontanus:\"Regiomontanus\", campanus:\"Campanus\", alcabitius:\"Alcabitius\", t"
+  },
+  {
+   "id": 617,
+   "tur": "js",
+   "tr": "\"Regiomontanus\"",
+   "baglam": "  var EV_AD = { placidus:\"Placidus\", koch:\"Koch\", esit:\"Eşit Ev\", tam:\"Tam Burç\", porphyry:\"Porphyry\", regiomontanus:\"Regiomontanus\", campanus:\"Campanus\", alcabitius:\"Alcabitius\", topocentrik:\"Topocentrik\", morin"
+  },
+  {
+   "id": 618,
+   "tur": "js",
+   "tr": "\"Campanus\"",
+   "baglam": "ar EV_AD = { placidus:\"Placidus\", koch:\"Koch\", esit:\"Eşit Ev\", tam:\"Tam Burç\", porphyry:\"Porphyry\", regiomontanus:\"Regiomontanus\", campanus:\"Campanus\", alcabitius:\"Alcabitius\", topocentrik:\"Topocentrik\", morinus:\"Morinus\", meridye"
+  },
+  {
+   "id": 619,
+   "tur": "js",
+   "tr": "\"Alcabitius\"",
+   "baglam": "Placidus\", koch:\"Koch\", esit:\"Eşit Ev\", tam:\"Tam Burç\", porphyry:\"Porphyry\", regiomontanus:\"Regiomontanus\", campanus:\"Campanus\", alcabitius:\"Alcabitius\", topocentrik:\"Topocentrik\", morinus:\"Morinus\", meridyen:\"Meridyen\", vehlow:\"Veh"
+  },
+  {
+   "id": 620,
+   "tur": "js",
+   "tr": "\"Topocentrik\"",
+   "baglam": "it:\"Eşit Ev\", tam:\"Tam Burç\", porphyry:\"Porphyry\", regiomontanus:\"Regiomontanus\", campanus:\"Campanus\", alcabitius:\"Alcabitius\", topocentrik:\"Topocentrik\", morinus:\"Morinus\", meridyen:\"Meridyen\", vehlow:\"Vehlow\", esitmc:\"Eşit (MC)\", s"
+  },
+  {
+   "id": 621,
+   "tur": "js",
+   "tr": "\"Morinus\"",
+   "baglam": "Burç\", porphyry:\"Porphyry\", regiomontanus:\"Regiomontanus\", campanus:\"Campanus\", alcabitius:\"Alcabitius\", topocentrik:\"Topocentrik\", morinus:\"Morinus\", meridyen:\"Meridyen\", vehlow:\"Vehlow\", esitmc:\"Eşit (MC)\", sripati:\"Sripati\" };"
+  },
+  {
+   "id": 622,
+   "tur": "js",
+   "tr": "\"Meridyen\"",
+   "baglam": "phyry\", regiomontanus:\"Regiomontanus\", campanus:\"Campanus\", alcabitius:\"Alcabitius\", topocentrik:\"Topocentrik\", morinus:\"Morinus\", meridyen:\"Meridyen\", vehlow:\"Vehlow\", esitmc:\"Eşit (MC)\", sripati:\"Sripati\" };"
+  },
+  {
+   "id": 623,
+   "tur": "js",
+   "tr": "\"Vehlow\"",
+   "baglam": "us:\"Regiomontanus\", campanus:\"Campanus\", alcabitius:\"Alcabitius\", topocentrik:\"Topocentrik\", morinus:\"Morinus\", meridyen:\"Meridyen\", vehlow:\"Vehlow\", esitmc:\"Eşit (MC)\", sripati:\"Sripati\" };"
+  },
+  {
+   "id": 624,
+   "tur": "js",
+   "tr": "\"Eşit (MC)\"",
+   "baglam": "\", campanus:\"Campanus\", alcabitius:\"Alcabitius\", topocentrik:\"Topocentrik\", morinus:\"Morinus\", meridyen:\"Meridyen\", vehlow:\"Vehlow\", esitmc:\"Eşit (MC)\", sripati:\"Sripati\" };"
+  },
+  {
+   "id": 625,
+   "tur": "js",
+   "tr": "\"Sripati\"",
+   "baglam": "\", alcabitius:\"Alcabitius\", topocentrik:\"Topocentrik\", morinus:\"Morinus\", meridyen:\"Meridyen\", vehlow:\"Vehlow\", esitmc:\"Eşit (MC)\", sripati:\"Sripati\" };"
+  },
+  {
+   "id": 626,
+   "tur": "js",
+   "tr": "\". evden \"",
+   "baglam": "      .map(function(p){ var a=temiz(p.ad); return (PL_GLYPH[a]||\"\")+\" \"+a+\" \"+eski[a]+\". evden \"+p.ev+\". eve\"; });"
+  },
+  {
+   "id": 627,
+   "tur": "js",
+   "tr": "\". eve\"",
+   "baglam": "      .map(function(p){ var a=temiz(p.ad); return (PL_GLYPH[a]||\"\")+\" \"+a+\" \"+eski[a]+\". evden \"+p.ev+\". eve\"; });"
+  },
+  {
+   "id": 628,
+   "tur": "js",
+   "tr": "\"ev değiştiren gezegenler — \"",
+   "baglam": "    kutu.innerHTML = bas + (degisen.length ? \"ev değiştiren gezegenler — \"+degisen.join(\", \")+\". Gezegenlerin burçları ve açıları hiç değişmez; değişen ya"
+  },
+  {
+   "id": 629,
+   "tur": "js",
+   "tr": "\". Gezegenlerin burçları ve açıları hiç değişmez; değişen yalnızca hangi hayat alanında (evde) çalıştıklarıdır.\"",
+   "baglam": "    kutu.innerHTML = bas + (degisen.length ? \"ev değiştiren gezegenler — \"+degisen.join(\", \")+\". Gezegenlerin burçları ve açıları hiç değişmez; değişen yalnızca hangi hayat alanında (evde) çalıştıklarıdır.\""
+  },
+  {
+   "id": 630,
+   "tur": "js",
+   "tr": "\"hiçbir ana gezegen ev değiştirmedi. Bu haritada iki sistem aynı hayat alanlarını gösteriyor; yalnızca ev uçlarının dereceleri farklı.\"",
+   "baglam": "      : \"hiçbir ana gezegen ev değiştirmedi. Bu haritada iki sistem aynı hayat alanlarını gösteriyor; yalnızca ev uçlarının dereceleri farklı.\");"
+  },
+  {
+   "id": 631,
+   "tur": "js",
+   "tr": "\"Ev sistemleri doğum saatine bağlıdır; saat girilmediği için evler hesaplanamıyor. Doğum saatini ekleyip haritayı yeniden çıkarırsan sistemleri karşılaştırabilirsin.\"",
+   "baglam": "    if(VERI && !VERI.evler){ var k=$(\"evfark\"); k.innerHTML=\"Ev sistemleri doğum saatine bağlıdır; saat girilmediği için evler hesaplanamıyor. Doğum saatini ekleyip haritayı yeniden çıkarırsan sistemleri karşılaştırabilirsin.\"; k.hidden=false; return; }"
+  },
+  {
+   "id": 632,
+   "tur": "js",
+   "tr": "\"Bu ev sistemi şu an hesaplanamadı, birazdan tekrar dene.\"",
+   "baglam": "      .then(function(j){ $(\"cark\").classList.remove(\"yukleniyor\"); if(!j||!j.ok){ var k=$(\"evfark\"); k.innerHTML=(j&&j.mesaj)||\"Bu ev sistemi şu an hesaplanamadı, birazdan tekrar dene.\"; k.hidden=false; return; } EV_ONBELLEK[ev]=j; uygula(j); })"
+  },
+  {
+   "id": 633,
+   "tur": "js",
+   "tr": "\"Bağlantı kurulamadı, birazdan tekrar dene.\"",
+   "baglam": "      .catch(function(){ $(\"cark\").classList.remove(\"yukleniyor\"); var k=$(\"evfark\"); k.innerHTML=\"Bağlantı kurulamadı, birazdan tekrar dene.\"; k.hidden=false; });"
+  },
+  {
+   "id": 634,
+   "tur": "js",
+   "tr": "\"Lütfen doğum tarihini gün.ay.yıl şeklinde eksiksiz yaz (örn. 14.03.1992).\"",
+   "baglam": "    if(!/^\\d{4}-\\d{2}-\\d{2}$/.test(t)){ return hata(\"Lütfen doğum tarihini gün.ay.yıl şeklinde eksiksiz yaz (örn. 14.03.1992).\"); }"
+  },
+  {
+   "id": 635,
+   "tur": "js",
+   "tr": "\"Lütfen doğum yerini şehir ve ülke olarak yaz (örn. İzmir, Türkiye).\"",
+   "baglam": "    if(!yer){ return hata(\"Lütfen doğum yerini şehir ve ülke olarak yaz (örn. İzmir, Türkiye).\"); }"
+  },
+  {
+   "id": 636,
+   "tur": "js",
+   "tr": "\"Bugünlük harita hakkın doldu, yarın tekrar bekleriz. ✦\"",
+   "baglam": "        if(res.status===429){ return hata(j.mesaj||\"Bugünlük harita hakkın doldu, yarın tekrar bekleriz. ✦\"); }"
+  },
+  {
+   "id": 637,
+   "tur": "js",
+   "tr": "\"Bilgileri kontrol eder misin?\"",
+   "baglam": "        if(res.status===400){ return hata((j.errors&&j.errors.join(\"<br>\"))||\"Bilgileri kontrol eder misin?\"); }"
+  },
+  {
+   "id": 638,
+   "tur": "js",
+   "tr": "\"Harita şu an hesaplanamadı, birazdan tekrar dene.\"",
+   "baglam": "        if(!j.ok){ return hata(j.mesaj||\"Harita şu an hesaplanamadı, birazdan tekrar dene.\"); }"
+  },
+  {
+   "id": 639,
+   "tur": "js",
+   "tr": "\"Bağlantı kurulamadı. İnternetini kontrol edip tekrar dener misin?\"",
+   "baglam": "      .catch(function(){ btn.disabled=false; hata(\"Bağlantı kurulamadı. İnternetini kontrol edip tekrar dener misin?\"); });"
+  },
+  {
+   "id": 640,
+   "tur": "js",
+   "tr": "\"Güncelleniyor…\"",
+   "baglam": "    var btn=$(\"ek-gun\"); if(btn){ btn.disabled=true; btn.textContent=\"Güncelleniyor…\"; }"
+  },
+  {
+   "id": 641,
+   "tur": "js",
+   "tr": "\"Haritayı bu noktalarla güncelle\"",
+   "baglam": "      .then(function(j){ if(btn){ btn.disabled=false; btn.textContent=\"Haritayı bu noktalarla güncelle\"; } if(!j||!j.ok){ return hata((j&&j.mesaj)||\"Harita şu an güncellenemedi, biraz"
+  },
+  {
+   "id": 642,
+   "tur": "js",
+   "tr": "\"Harita şu an güncellenemedi, birazdan tekrar dene.\"",
+   "baglam": "hen(function(j){ if(btn){ btn.disabled=false; btn.textContent=\"Haritayı bu noktalarla güncelle\"; } if(!j||!j.ok){ return hata((j&&j.mesaj)||\"Harita şu an güncellenemedi, birazdan tekrar dene.\"); } EV_ONBELLEK[AKTIF_EV]=j; ciz(j); })"
+  },
+  {
+   "id": 643,
+   "tur": "js",
+   "tr": "\"Haritayı bu noktalarla güncelle\"",
+   "baglam": "      .catch(function(){ if(btn){ btn.disabled=false; btn.textContent=\"Haritayı bu noktalarla güncelle\"; } hata(\"Bağlantı kurulamadı, birazdan tekrar dene.\"); });"
+  },
+  {
+   "id": 644,
+   "tur": "js",
+   "tr": "\"Bağlantı kurulamadı, birazdan tekrar dene.\"",
+   "baglam": "      .catch(function(){ if(btn){ btn.disabled=false; btn.textContent=\"Haritayı bu noktalarla güncelle\"; } hata(\"Bağlantı kurulamadı, birazdan tekrar dene.\"); });"
+  },
+  {
+   "id": 645,
+   "tur": "attr",
+   "tr": "Çerez bilgilendirmesi",
+   "ad": "aria-label",
+   "hazir": "Cookie notice"
+  },
+  {
+   "id": 646,
+   "tur": "html",
+   "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
+   "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
+  },
+  {
+   "id": 647,
+   "tur": "html",
+   "tr": "Tamam",
+   "hazir": "Got it"
+  },
+  {
+   "id": 648,
+   "tur": "js",
+   "tr": "\"ay-cerez\"",
+   "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"
+  }
+ ]
+}

@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>(function(){var d=document.documentElement,h=location.hostname.slice(-11)==="githack.com"?location.pathname.split("/").slice(0,4).join("/")+"/":"/",p=location.pathname.slice(h.length).replace(/\.html$/,"").split("/"),q=p[0]==="en"?(p.shift(),"en__"):"",k=q+(p.length>1?p[0]+"__x":(p[0]||"index")),u=[h+"/tema-acik.css"].concat(/index$/.test(k)?[]:[h+"tema/"+k+".css"]);function y(){if(!document.getElementById("ay-tema-css"))u.forEach(function(f,i){var l=document.createElement("link");if(!i)l.id="ay-tema-css";l.rel="stylesheet";l.href=f;document.head.appendChild(l)})}try{if(localStorage.getItem("ay-tema")==="acik"){d.setAttribute("data-tema","acik");document.write(u.map(function(f,i){return'<link '+(i?"":'id="ay-tema-css" ')+'rel="stylesheet" href="'+f+'">'}).join(""))}}catch(e){}document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".am-tema");if(!b)return;var a=d.getAttribute("data-tema")!=="acik";if(a){y();d.setAttribute("data-tema","acik")}else d.removeAttribute("data-tema");try{localStorage.setItem("ay-tema",a?"acik":"koyu")}catch(x){}})})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign Up / Log In · Astro Yuvam</title>
+<meta name="description" content="Join Astro Yuvam free: your own Cosmic Panel every day, a personal daily horoscope, a 30-day personal sky calendar, saved charts and report chats with Asterna.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon-32x32.png" sizes="32x32">
+<link rel="icon" href="/favicon-16x16.png" sizes="16x16">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root{
+    --bg:#05070c;--panel:#0a0e1c;--panel-2:#0a0d15;--field:#121825;--field-2:#1a2133;
+    --gold:#d9b96a;--gold-soft:#e7cf95;--cream:#f0e6d2;--muted:rgba(240,230,210,.62);--muted-2:rgba(240,230,210,.42);
+    --line:rgba(217,185,106,.22);--line-2:rgba(217,185,106,.4);--error:#f0a38a;--ok:#a9d3a0;--mor:#7c6cf0;
+    color-scheme:dark;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;color:var(--cream);font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased;
+    background:radial-gradient(1200px 700px at 30% -200px,rgba(108,148,240,.16),transparent 70%),radial-gradient(1000px 600px at 85% 110%,rgba(217,185,106,.10),transparent 70%),var(--bg)}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.8;
+    background-image:radial-gradient(1.3px 1.3px at 12% 18%,rgba(240,230,210,.45),transparent),radial-gradient(1px 1px at 32% 62%,rgba(240,230,210,.3),transparent),radial-gradient(1.4px 1.4px at 58% 28%,rgba(240,230,210,.4),transparent),radial-gradient(1px 1px at 76% 70%,rgba(240,230,210,.3),transparent),radial-gradient(1.2px 1.2px at 90% 22%,rgba(240,230,210,.4),transparent),radial-gradient(1px 1px at 46% 88%,rgba(240,230,210,.28),transparent)}
+  a{color:var(--gold-soft)}
+  .wrap{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:26px 18px 60px}
+  .shell{display:grid;grid-template-columns:1.08fr .92fr;gap:0;background:linear-gradient(180deg,rgba(10,14,28,.92),rgba(10,13,21,.92));border:1px solid var(--line);border-radius:26px;overflow:hidden;
+    box-shadow:0 40px 90px -40px rgba(0,0,0,.8),0 0 90px -40px rgba(217,185,106,.35);animation:rise .6s ease both}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){.shell,.ast-img,.halka{animation:none!important}}
+
+  /* ---- sol: üyelik ayrıcalıkları ---- */
+  .aside{position:relative;padding:40px 36px 34px;border-right:1px solid var(--line);overflow:hidden;
+    background:radial-gradient(520px 380px at 70% 20%,rgba(217,185,106,.13),transparent 70%),radial-gradient(420px 320px at 10% 90%,rgba(108,148,240,.14),transparent 70%)}
+  .kicker{font-size:11.5px;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
+  .aside h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:40px;line-height:1.08;margin:10px 0 12px;color:var(--cream);max-width:420px}
+  .aside h2 em{font-style:italic;color:var(--gold-soft)}
+  .aside .lead{color:var(--muted);font-size:15px;line-height:1.65;max-width:400px;margin:0 0 22px}
+  @media (min-width:881px){.aside h2,.aside .lead,.aside .kicker{max-width:calc(100% - 215px)}}
+  .sahne{position:absolute;right:-8px;top:18px;width:250px;height:330px;pointer-events:none}
+  .halka{position:absolute;inset:40px 0 0 0;animation:don 90s linear infinite}
+  @keyframes don{to{transform:rotate(360deg)}}
+  .ast-img{position:absolute;right:18px;top:0;width:200px;height:auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6));animation:suz 6s ease-in-out infinite}
+  @keyframes suz{50%{transform:translateY(-8px)}}
+  .perks{list-style:none;padding:0;margin:0;display:grid;gap:10px;position:relative;z-index:1;max-width:470px}
+  .perk{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start;padding:11px 12px;border-radius:14px;background:rgba(5,7,12,.45);border:1px solid rgba(217,185,106,.14);backdrop-filter:blur(2px)}
+  .perk svg{width:40px;height:40px}
+  .perk b{display:block;font-size:14.5px;color:var(--cream);font-weight:600;margin-bottom:2px}
+  .perk span{font-size:13px;color:var(--muted);line-height:1.5}
+  .perk .yeni{display:inline-block;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#090d1a;background:var(--gold-soft);border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+  .gokyuzu{margin-top:18px;display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted);position:relative;z-index:1}
+  .gokyuzu .nokta{width:8px;height:8px;border-radius:50%;background:#8fd8b0;box-shadow:0 0 0 0 rgba(143,216,176,.6);animation:nabiz 2s infinite}
+  @keyframes nabiz{70%{box-shadow:0 0 0 8px rgba(143,216,176,0)}100%{box-shadow:0 0 0 0 rgba(143,216,176,0)}}
+  .gokyuzu b{color:var(--cream);font-weight:500}
+
+  /* ---- sağ: form ---- */
+  .main{padding:36px 36px 30px;min-width:0}
+  h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;margin:0 0 4px;color:var(--gold-soft);text-align:center}
+  .sub{margin:0 0 18px;color:var(--muted);font-size:13.5px;line-height:1.55;text-align:center}
+  .rozetler{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin:0 0 18px}
+  .rozetler span{font-size:11.5px;color:var(--cream);background:rgba(217,185,106,.08);border:1px solid var(--line);border-radius:20px;padding:4px 10px}
+  .tabs{display:flex;gap:6px;background:var(--field);border:1px solid var(--line);border-radius:14px;padding:5px;margin-bottom:18px;position:relative}
+  .tab{flex:1;border:0;background:transparent;color:var(--muted);font-family:inherit;font-size:15px;font-weight:600;padding:11px 0;border-radius:10px;cursor:pointer;transition:color .2s,background .25s}
+  .tab.active{color:#090d1a;background:linear-gradient(180deg,var(--gold-soft),var(--gold));box-shadow:0 6px 18px -8px rgba(217,185,106,.7)}
+  .tab:focus-visible,.submit:focus-visible{outline:2px solid var(--gold-soft);outline-offset:2px}
+  .ayrac{display:flex;align-items:center;gap:12px;color:var(--muted-2);font-size:12px;margin:16px 0}
+  .ayrac::before,.ayrac::after{content:"";flex:1;height:1px;background:var(--line)}
+  form{display:flex;flex-direction:column;gap:13px}
+  .fg{display:flex;flex-direction:column;gap:6px}
+  .row{display:flex;gap:10px}.row .fg{flex:1;min-width:0}
+  label{font-size:12.5px;color:var(--muted);padding-left:2px}
+  input[type=text],input[type=email],input[type=password],input[type=date],input[type=time],input.dg-in{width:100%;background:var(--field);border:1px solid var(--line);border-radius:11px;padding:13px 14px;color:var(--cream);font-family:inherit;font-size:15px;transition:border-color .2s,box-shadow .2s}
+  input::placeholder{color:rgba(240,230,210,.3)}
+  input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(217,185,106,.16)}
+  .sifre{position:relative}
+  .sifre input{padding-right:48px}
+  .goz{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:0;color:var(--muted);cursor:pointer;padding:8px;border-radius:8px}
+  .goz:hover{color:var(--cream)}
+  .guc{height:4px;border-radius:3px;background:rgba(255,255,255,.08);overflow:hidden;display:none}
+  .guc i{display:block;height:100%;width:0;transition:width .3s,background .3s}
+  .guc-yazi{font-size:11.5px;color:var(--muted);display:none}
+  .unuttum{align-self:flex-end;font-size:12.5px;background:none;border:0;color:var(--gold-soft);cursor:pointer;padding:0;margin-top:-4px}
+  details.dogum{border:1px solid var(--line);border-radius:13px;background:rgba(217,185,106,.05);padding:12px 14px}
+  details.dogum summary{cursor:pointer;list-style:none;font-size:14px;color:var(--cream);display:flex;align-items:center;gap:8px}
+  details.dogum summary::-webkit-details-marker{display:none}
+  details.dogum summary::after{content:"▾";margin-left:auto;color:var(--gold);transition:transform .2s}
+  details.dogum[open] summary::after{transform:rotate(180deg)}
+  details.dogum summary small{color:var(--gold-soft);font-size:11px;border:1px solid var(--line-2);border-radius:10px;padding:1px 7px}
+  details.dogum .ic{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+  .not{font-size:12px;color:var(--muted);line-height:1.5}
+  .consent{display:flex;gap:9px;align-items:flex-start;font-size:12.5px;color:var(--muted);line-height:1.5}
+  .consent input{margin-top:2px;width:16px;height:16px;accent-color:var(--gold);flex-shrink:0;cursor:pointer}
+  .consent a{text-decoration:none}.consent a:hover{text-decoration:underline}
+  .submit{margin-top:2px;border:0;border-radius:12px;padding:14px;font-family:inherit;font-size:15.5px;font-weight:600;color:#090d1a;background:linear-gradient(180deg,var(--gold-soft),var(--gold));cursor:pointer;transition:filter .2s,transform .05s;box-shadow:0 10px 26px -12px rgba(217,185,106,.8)}
+  .submit:hover{filter:brightness(1.06)}.submit:active{transform:translateY(1px)}.submit:disabled{opacity:.6;cursor:default}
+  .msg{margin-top:14px;font-size:14px;line-height:1.55;padding:12px 14px;border-radius:11px;display:none}
+  .msg.show{display:block}
+  .msg.error{background:rgba(240,163,138,.10);border:1px solid rgba(240,163,138,.4);color:var(--error)}
+  .msg.ok{background:rgba(169,211,160,.10);border:1px solid rgba(169,211,160,.4);color:var(--ok)}
+  .msg button{background:none;border:0;color:var(--gold-soft);text-decoration:underline;cursor:pointer;font:inherit;padding:0}
+  .foot{margin-top:18px;text-align:center;font-size:12.5px;color:var(--muted);line-height:1.6}
+  .foot a{text-decoration:none}.foot a:hover{text-decoration:underline}
+  .gizli{display:none!important}
+  /* giriş yapılmış görünüm */
+  .welcome{text-align:center;padding:10px 0}
+  .welcome h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;color:var(--gold-soft);margin:6px 0 8px}
+  .welcome p{color:var(--muted);font-size:14px;line-height:1.6;margin:0 0 18px}
+  .welcome .av{width:92px;height:auto;filter:drop-shadow(0 10px 24px rgba(0,0,0,.6))}
+  .kisayol{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0 16px;text-align:left}
+  .kisayol a{display:block;padding:11px 12px;border-radius:12px;background:var(--field);border:1px solid var(--line);text-decoration:none;color:var(--cream);font-size:13.5px}
+  .kisayol a:hover{border-color:var(--gold)}
+  .kisayol a small{display:block;color:var(--muted);font-size:11.5px;margin-top:2px}
+  .ghost-btn{border:1px solid var(--line);background:transparent;color:var(--cream);font-family:inherit;font-size:14px;padding:11px 20px;border-radius:11px;cursor:pointer}
+  .ghost-btn:hover{border-color:var(--gold)}
+  .buyuk{display:block;text-decoration:none;text-align:center}
+  @media (max-width:880px){
+    .shell{grid-template-columns:1fr}
+    .aside{order:2;border-right:0;border-top:1px solid var(--line);padding:28px 20px}
+    .main{order:1;padding:28px 20px 24px}
+    .sahne{display:none}
+    .aside h2{font-size:30px}
+    .perks{grid-template-columns:1fr}
+  }
+</style>
+<style id="am-kritik">.am-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:820px;margin:0 auto;padding:18px 20px;font-family:"Segoe UI",system-ui,sans-serif}.am-brand{font-family:Georgia,"Times New Roman",serif;font-size:18px;letter-spacing:2px;color:#d9b96a;font-weight:bold;white-space:nowrap;text-decoration:none}.am-links{display:flex;gap:18px;font-size:14px;align-items:center;white-space:nowrap}.am-links>a{color:#f0e6d2;opacity:.82;text-decoration:none;transition:color .2s,opacity .2s}.am-links>a:hover{opacity:1;color:#e7cf95}.am-dropdown{position:relative;display:inline-block}.am-drop-btn{background:none;border:none;color:#f0e6d2;opacity:.82;font:inherit;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:0;transition:color .2s,opacity .2s}.am-drop-btn:hover,.am-drop-btn[aria-expanded="true"]{opacity:1;color:#e7cf95}.am-caret{font-size:11px;transition:transform .2s}.am-drop-btn[aria-expanded="true"] .am-caret{transform:rotate(180deg)}.am-drop-menu{position:absolute;top:calc(100% + 12px);right:0;min-width:262px;background:#0e1630;border:1px solid #1f2942;border-radius:12px;padding:8px;box-shadow:0 16px 40px rgba(0,0,0,.5);opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .18s,transform .18s,visibility .18s;z-index:60;text-align:left}.am-dropdown.open .am-drop-menu{opacity:1;visibility:visible;transform:translateY(0)}.am-cat + .am-cat{border-top:1px solid #19213a;margin-top:2px}.am-cat-btn{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;background:none;border:none;cursor:pointer;font:inherit;color:#d9b96a;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;opacity:.9;padding:12px 12px;text-align:left;border-radius:8px;transition:background .15s,color .15s,opacity .15s}.am-cat-btn:hover{opacity:1;color:#e7cf95;background:rgba(217,185,106,.06)}.am-cat-caret{font-size:10px;opacity:.75;transition:transform .22s}.am-cat.open>.am-cat-btn{color:#e7cf95;opacity:1}.am-cat.open>.am-cat-btn .am-cat-caret{transform:rotate(180deg)}.am-cat-items{display:grid;grid-template-rows:0fr;transition:grid-template-rows .22s ease}.am-cat.open>.am-cat-items{grid-template-rows:1fr}.am-cat-inner{overflow:hidden;min-height:0}.am-drop-menu a{display:block;padding:10px 12px;border-radius:8px;color:#f0e6d2;font-size:14.5px;text-decoration:none;transition:background .15s}.am-drop-menu a:hover{background:rgba(217,185,106,.10);color:#e7cf95}.am-drop-menu a[aria-current="page"]{color:#e7cf95;background:rgba(217,185,106,.08)}.am-sub{display:block;font-size:12px;color:#a39db6;margin-top:2px}.am-cta{color:#d9b96a !important;opacity:1 !important;font-weight:bold;border:1px solid #1f2942;padding:7px 16px;border-radius:20px;transition:background .2s,border-color .2s}.am-cta:hover{background:rgba(217,185,106,.12);border-color:#d9b96a}@media (max-width:600px){.am-nav{flex-wrap:wrap;justify-content:center}.am-links{flex-wrap:wrap;justify-content:center;position:relative}.am-dropdown{position:static}.am-drop-menu{left:50%;right:auto;transform:translate(-50%,-6px);width:min(88vw,320px);min-width:0}.am-dropdown.open .am-drop-menu{transform:translate(-50%,0)}}@media (prefers-reduced-motion:reduce){.am-drop-menu,.am-caret,.am-cat-caret,.am-cat-items,.am-links>a,.am-cta{transition:none !important}}.am-nav{padding:20px}.am-links{gap:24px;font-size:14.5px}.am-links>a,.am-drop-btn{color:#f0e6d2;opacity:.8;font-size:14.5px;min-height:40px;display:inline-flex;align-items:center}.am-links>a:hover,.am-drop-btn:hover,.am-drop-btn[aria-expanded="true"]{opacity:1;color:#e7cf95}.am-cta{border:1px solid rgba(217,185,106,.55);padding:0 22px;border-radius:999px;font-weight:650;letter-spacing:.02em;transition:background .25s,color .25s,border-color .25s}.am-cta:hover{background:#e7cf95;border-color:#e7cf95;color:#17120a !important}.am-drop-menu{background:rgba(7,10,20,.97);border:1px solid rgba(217,185,106,.24);border-radius:18px;padding:10px;min-width:290px;box-shadow:0 30px 80px rgba(0,0,0,.65);top:calc(100% + 10px)}.am-cat + .am-cat{border-top:1px solid rgba(240,230,210,.1)}.am-cat-btn{font-size:11.5px;letter-spacing:.22em;padding:14px 12px;border-radius:10px}.am-drop-menu a{border-radius:10px;padding:10px 12px;font-size:15px;color:#f0e6d2}.am-drop-menu a:hover{background:rgba(217,185,106,.09);color:#e7cf95}.am-sub{color:#aaa5ba;font-size:12.5px;margin-top:3px}@media (max-width:600px){.am-nav{position:relative;display:block;padding:12px 20px 0}.am-brand{display:block;line-height:42px}.am-links{position:static;flex-wrap:nowrap;justify-content:space-between;gap:8px;margin-top:8px;border-top:1px solid rgba(240,230,210,.1);padding:4px 0}.am-links>a,.am-drop-btn{font-size:13.5px;min-height:44px}.am-cta{position:absolute;top:12px;right:20px;min-height:42px;padding:0 20px}.am-drop-menu{top:calc(100% + 6px);width:min(92vw,340px)}}@media (max-width:370px){.am-links>a,.am-drop-btn{font-size:12.5px}}/*ay-menu-2*/.am-tema{flex:none;width:40px;height:40px;padding:0;border-radius:50%;border:1px solid rgba(217,185,106,.35);background:none;color:#e7cf95;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s,border-color .2s}.am-tema:hover{background:rgba(217,185,106,.1);border-color:#d9b96a}.am-tema:focus-visible{outline:2px solid #e7cf95;outline-offset:2px}.am-tema-a{display:none}html[data-tema="acik"] .am-tema-g{display:none}html[data-tema="acik"] .am-tema-a{display:inline}@media (max-width:600px){.am-tema{position:absolute;top:16px;right:120px;width:36px;height:36px}.am-cta{width:92px;padding:0 !important;justify-content:center}}@media (max-width:374px){.am-brand{font-size:16px;letter-spacing:1.5px}.am-tema{right:114px}.am-cta{width:88px}}/*ay-tema-1*/</style>
+<style id="ay-cerez-kritik">#ay-cerez{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#0a0e1c;border-top:1px solid #1f2942;box-shadow:0 -12px 34px rgba(0,0,0,.45);transform:translateY(100%);transition:transform .32s ease;font-family:"Segoe UI",system-ui,sans-serif}#ay-cerez.ac-in{transform:translateY(0)}.ay-cerez-in{max-width:980px;margin:0 auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.ay-cerez-tx{margin:0;color:#f0e6d2;opacity:.9;font-size:13.5px;line-height:1.55;flex:1;min-width:230px}.ay-cerez-tx a{color:#e7cf95;text-decoration:underline}.ay-cerez-bt{display:flex;gap:10px;flex-shrink:0}.ay-cerez-kabul{background:linear-gradient(180deg,#e7cf95,#d9b96a);border:none;color:#090d1a;font:inherit;font-weight:bold;font-size:13.5px;padding:9px 26px;border-radius:20px;cursor:pointer;transition:filter .2s}.ay-cerez-kabul:hover{filter:brightness(1.06)}@media (max-width:600px){.ay-cerez-in{padding:12px 16px}.ay-cerez-bt{width:100%}.ay-cerez-kabul{flex:1}}@media (prefers-reduced-motion:reduce){#ay-cerez{transition:none}}@media (prefers-reduced-motion:reduce){.am-drop-menu,.am-caret,.am-cat-caret,.am-cat-items,.am-links>a,.am-cta{transition:none !important}}#ay-cerez.ac-in{animation:ayCerezGir .32s ease}@keyframes ayCerezGir{from{transform:translateY(100%)}}@media (prefers-reduced-motion:reduce){#ay-cerez.ac-in{animation:none}}#ay-cerez{background:rgba(6,9,18,.97);border-top:1px solid rgba(217,185,106,.24);box-shadow:0 -18px 50px rgba(0,0,0,.5)}#ay-cerez .ay-cerez-tx{color:#d5cfde}#ay-cerez .ay-cerez-kabul{border-radius:999px;min-height:44px}@media (max-width:700px){#ay-cerez .ay-cerez-in{padding:10px 14px;gap:12px;flex-wrap:nowrap;align-items:center}#ay-cerez .ay-cerez-tx{font-size:12px;line-height:1.45;min-width:0}#ay-cerez .ay-cerez-bt{width:auto}#ay-cerez .ay-cerez-kabul{flex:none;padding:0 18px}}/*ay-cerez-2*/</style>
+<link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#04060d"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Astro Yuvam"><meta name="apple-mobile-web-app-status-bar-style" content="black">
+<script src="/en/js/dogum-giris.js" defer></script>
+<meta property="og:title" content="Sign Up / Log In · Astro Yuvam">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://astroyuvam.com/en/login.html">
+<meta property="og:site_name" content="Astro Yuvam">
+<meta property="og:locale" content="en_US">
+<meta property="og:description" content="Join Astro Yuvam free: your own Cosmic Panel every day, a personal daily horoscope, a 30-day personal sky calendar, saved charts and report chats with Asterna.">
+<meta property="og:image" content="https://astroyuvam.com/logo-512.png">
+<link rel="preload" as="font" type="font/woff2" href="/ay-fraunces-b.woff2" crossorigin>
+<link rel="stylesheet" href="/ay-uye.css?v=3">
+</head>
+<body class="u u-giris">
+<div id="astro-menu"><nav class="am-nav"><a class="am-brand" href="/en/">✦ ASTRO YUVAM</a><div class="am-links"><div class="am-dropdown"><button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">Explore <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div><div class="am-dropdown"><button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">Horoscopes <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div><a href="/en/blog.html">Star Journal</a><a href="/en/login.html">Log in</a><a href="/en/#cards" class="am-cta">Reports</a><button type="button" class="am-tema" aria-label="Switch between light and dark theme" title="Light / dark theme"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><g class="am-tema-g" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.1M12 19.3v2.1M2.6 12h2.1M19.3 12h2.1M5.4 5.4l1.5 1.5M17.1 17.1l1.5 1.5M5.4 18.6l1.5-1.5M17.1 6.9l1.5-1.5"/></g><path class="am-tema-a" d="M20.2 14.6A8.4 8.4 0 0 1 9.4 3.8a8.4 8.4 0 1 0 10.8 10.8z" fill="currentColor"/></svg></button></div></nav></div>
+<script>(function(){try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&/^sb-.*-auth-token$/.test(k)){var o=JSON.parse(localStorage.getItem(k)||"{}"),t=o.access_token||(o.currentSession&&o.currentSession.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href="/en/login.html"]');if(g)g.outerHTML='<div class="am-dropdown"><button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">My Account <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div>';}break;}}}catch(x){}})();</script>
+<div class="wrap">
+  <main class="shell">
+
+    <!-- SOL: ÜYELİĞİN AÇTIKLARI -->
+    <section class="aside" aria-label="Member benefits">
+      <div class="sahne" aria-hidden="true">
+        <svg class="halka" viewBox="0 0 250 250"><g fill="none" stroke="rgba(217,185,106,.35)"><circle cx="125" cy="125" r="118"/><circle cx="125" cy="125" r="92" stroke-dasharray="2 6"/></g>
+          <g fill="rgba(231,207,149,.55)" font-family="'Segoe UI Symbol','Noto Sans Symbols 2',serif" font-size="14" text-anchor="middle" dominant-baseline="central" id="halkaGlif"></g></svg>
+        <img class="ast-img" src="/asterna-karsilama-web.webp" alt="" width="200" height="310" decoding="async">
+      </div>
+      <div class="kicker">Free membership</div>
+      <h2>Your sky, with you <em>every day</em>.</h2>
+      <p class="lead">Enter your birth details once, and Astro Yuvam will read each day against your chart every morning. It’s free, no credit card needed, and it takes 30 seconds.</p>
+      <ul class="perks">
+        <li class="perk"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="rgba(217,185,106,.1)" stroke="#d9b96a"/><circle cx="20" cy="20" r="9" fill="none" stroke="#e7cf95"/><path d="M20 4v6M20 30v6M4 20h6M30 20h6" stroke="#e7cf95"/></svg>
+          <div><b>My Cosmic Panel <span class="yeni">New</span></b><span>Every day: which of your houses the Moon is in today, which days this week suit love, work or rest, your personal day number and the aspects touching your chart. All on one screen.</span></div></li>
+        <li class="perk"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="rgba(108,148,240,.12)" stroke="#a99cf0"/><path d="M13 14h14M13 20h14M13 26h9" stroke="#e7cf95" stroke-linecap="round"/></svg>
+          <div><b>Your own daily horoscope</b><span>Written from your birth chart and today’s sky, prepared just for you.</span></div></li>
+        <li class="perk"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="9" width="26" height="24" rx="4" fill="rgba(217,185,106,.1)" stroke="#d9b96a"/><path d="M7 16h26M14 6v6M26 6v6" stroke="#e7cf95"/><circle cx="20" cy="24" r="3" fill="#e7cf95"/></svg>
+          <div><b>30-day personal sky calendar <span class="yeni">New</span></b><span>The new moons, retrogrades and aspects that land in your houses. Add them to your phone calendar in one tap, with a reminder the day before.</span></div></li>
+        <li class="perk"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="rgba(108,148,240,.12)" stroke="#a99cf0"/><path d="M20 8v12l8 5" stroke="#e7cf95" stroke-linecap="round" fill="none"/></svg>
+          <div><b>The turning points of your life <span class="yeni">New</span></b><span>Your Saturn return, your Jupiter years, your Chiron return: the years your life changes direction, with dates. Plus a “this is me” story card drawn from your chart.</span></div></li>
+        <li class="perk"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="rgba(217,185,106,.1)" stroke="#d9b96a"/><path d="M20 2v36M2 20h36M7 7l26 26M33 7L7 33" stroke="rgba(231,207,149,.5)"/><circle cx="20" cy="20" r="4" fill="#e7cf95"/></svg>
+          <div><b>Your birth chart, always ready</b><span>Enter it once, and your wheel and planet table will be waiting every time you log in.</span></div></li>
+        <li class="perk"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="15" cy="16" r="6" fill="none" stroke="#e7cf95"/><circle cx="27" cy="18" r="5" fill="none" stroke="#a99cf0"/><path d="M5 33c1-6 5-9 10-9s9 3 10 9M22 33c1-5 3-7 6-7s6 2 7 7" fill="none" stroke="#d9b96a"/></svg>
+          <div><b>Save the people you love</b><span>Store the birth details of your partner, your child and your family, so you don’t have to enter them again every time you order a report.</span></div></li>
+        <li class="perk"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="rgba(217,185,106,.12)" stroke="#d9b96a"/><path d="M20 9l2.6 7.4L30 19l-7.4 2.6L20 29l-2.6-7.4L10 19l7.4-2.6z" fill="#e7cf95"/></svg>
+          <div><b>Talk through your report with Asterna</b><span>Go through the report you ordered from us line by line with Asterna, and ask about anything on your mind.</span></div></li>
+      </ul>
+      <div class="gokyuzu" id="gokyuzu" hidden><span class="nokta"></span><span id="gokyuzuMetin"></span></div>
+    </section>
+
+    <!-- SAĞ: FORM -->
+    <section class="main">
+      <div id="authBody">
+        <h1 id="baslik">Welcome</h1>
+        <p class="sub" id="altBaslik">Sign up or log in to your account.</p>
+        <div class="rozetler"><span>✦ Free</span><span>✦ No card needed</span><span>✦ Your data protected</span></div>
+
+        <div class="tabs" role="tablist">
+          <button class="tab" id="tabSignup" role="tab" type="button">Sign up</button>
+          <button class="tab active" id="tabLogin" role="tab" type="button">Log in</button>
+        </div>
+
+
+
+        <form id="authForm" autocomplete="on" novalidate>
+          <div class="fg gizli" id="nameGroup">
+            <label for="name">Your name</label>
+            <input type="text" id="name" placeholder="What should we call you?" autocomplete="given-name">
+          </div>
+          <div class="fg">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="you@example.com" autocomplete="email" required>
+          </div>
+          <div class="fg" id="pwGroup">
+            <label for="password">Password</label>
+            <div class="sifre">
+              <input type="password" id="password" placeholder="••••••••" autocomplete="current-password" required>
+              <button type="button" class="goz" id="goz" aria-label="Show password"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+            </div>
+            <div class="guc" id="guc"><i></i></div><div class="guc-yazi" id="gucYazi"></div>
+          </div>
+          <button type="button" class="unuttum" id="unuttumBtn">Forgot my password</button>
+
+          <details class="dogum gizli" id="birthGroup" open>
+            <summary>✦ Let’s set up your chart now <small>recommended</small></summary>
+            <div class="ic">
+              <div class="row">
+                <div class="fg"><label for="birthDate">Birth date</label><input type="date" id="birthDate" data-dg min="1900-01-01" max="2030-12-31"></div>
+                <div class="fg"><label for="birthTime">Birth time</label><input type="time" id="birthTime" data-dg></div>
+              </div>
+              <div class="fg"><label for="birthPlace">Birthplace</label><input type="text" id="birthPlace" data-yer placeholder="e.g. London" autocomplete="off"></div>
+              <div class="not">Your birth details are used for your Cosmic Panel and personal readings, and only you can see them. If you don’t know your birth time, leave it blank; you can add it later from your profile.</div>
+            </div>
+          </details>
+
+          <label class="consent gizli" id="consentGroup">
+            <input type="checkbox" id="consentCheck">
+            <span>I have read and accept the <a href="/en/privacy-policy.html" target="_blank">Privacy Policy</a> and <a href="/en/sales-terms.html" target="_blank">Terms of Use</a>.</span>
+          </label>
+
+          <button type="submit" class="submit" id="submitBtn">Log in</button>
+        </form>
+
+        <div class="msg" id="msg" role="status" aria-live="polite"></div>
+        <div class="foot">Your details are safe. They’re stored on secure servers in Europe and used only for your account.<br><a href="/en/">← Back to home</a></div>
+      </div>
+
+      <!-- ŞİFRE YENİLEME -->
+      <div id="yenileBody" class="gizli">
+        <h1>Set your new password</h1>
+        <p class="sub">Choose a strong password, and write it down somewhere so you don’t forget it again.</p>
+        <form id="yenileForm" novalidate>
+          <div class="fg"><label for="yeniSifre">New password</label><input type="password" id="yeniSifre" autocomplete="new-password" placeholder="At least 8 characters"></div>
+          <button type="submit" class="submit" id="yenileBtn">Update my password</button>
+        </form>
+        <div class="msg" id="yenileMsg" role="status" aria-live="polite"></div>
+      </div>
+
+      <!-- GİRİŞ YAPILMIŞ -->
+      <div class="welcome gizli" id="welcome">
+        <img class="av" src="/asterna-selam-web.webp" alt="Asterna" width="92" height="168" decoding="async">
+        <h2 id="welcomeTitle">Welcome</h2>
+        <p id="welcomeText">Your sky is ready. Let’s see what today has in store for you.</p>
+        <a class="submit buyuk" href="/en/my-cosmic-panel.html">✦ Go to My Cosmic Panel</a>
+        <div class="kisayol">
+          <a href="/en/my-daily-horoscope.html">My daily horoscope<small>For today, just for you</small></a>
+          <a href="/en/profile.html">My profile<small>My birth details and my people</small></a>
+          <a href="/en/wedding-date-calculator.html">Wedding date<small>Find the best day</small></a>
+          <a href="/en/2027-horoscope.html">My 2027 horoscope<small>A year-long guide</small></a>
+        </div>
+        <button class="ghost-btn" id="logoutBtn" type="button">Log out</button>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>/* Hız: ortak menü betiği ilk içerik çizildikten sonra (ya da ilk dokunuşta) yüklenir */(function(){var o=false,E=["pointerdown","keydown","touchstart"];function y(){if(o)return;o=true;E.forEach(function(e){removeEventListener(e,y,true)});var m=document.createElement("script");m.src="/en/js/menu.js";document.body.appendChild(m);}E.forEach(function(e){addEventListener(e,y,{capture:true,passive:true})});try{var p=new PerformanceObserver(function(l){l.getEntries().forEach(function(x){if(x.name==="first-contentful-paint"){p.disconnect();setTimeout(y,0)}})});p.observe({type:"paint",buffered:true})}catch(e){}setTimeout(y,1500)})();</script>
+<script>
+(function(){
+  "use strict";
+  var SUPABASE_URL = "https://htyywgmgbmzhrqtgihqd.supabase.co";
+  var SUPABASE_KEY = "sb_publishable_S1Bm79ihKGNyjY7R7yIwfQ_U4K6JJYM";
+  var sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+  function $(id){ return document.getElementById(id); }
+  var params = new URLSearchParams(location.search);
+  var GERI = (function(){ var g = params.get("geri") || ""; return /^\/[a-z0-9\-\/._#?=&]*$/i.test(g) ? g : ""; })();
+
+  var dahaOnce = false; try { dahaOnce = !!localStorage.getItem("ay_uye"); } catch (e) {}
+  var mode = params.get("mod") === "giris" ? "login" : (params.get("mod") === "uye" ? "signup" : (dahaOnce ? "login" : "signup"));
+  var sonEposta = "";
+
+  // halka glifleri
+  (function(){ var g = $("halkaGlif"), GL = ["♈","♉","♊","♋","♌","♍","♎","♏","♐","♑","♒","♓"], h = "";
+    for (var i = 0; i < 12; i++){ var a = (i*30 - 90) * Math.PI/180; h += '<text x="'+(125+105*Math.cos(a)).toFixed(1)+'" y="'+(125+105*Math.sin(a)).toFixed(1)+'">'+GL[i]+'︎</text>'; }
+    g.innerHTML = h; })();
+
+  function showMsg(el, html, type){ el.innerHTML = html; el.className = "msg show " + (type === "ok" ? "ok" : "error"); }
+  function clearMsg(el){ el.className = "msg"; el.innerHTML = ""; }
+  function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
+
+  function setMode(next){
+    mode = next; clearMsg($("msg"));
+    var s = mode === "signup";
+    $("tabLogin").classList.toggle("active", !s); $("tabSignup").classList.toggle("active", s);
+    ["nameGroup","birthGroup","consentGroup"].forEach(function(id){ $(id).classList.toggle("gizli", !s); });
+    $("unuttumBtn").classList.toggle("gizli", s);
+    $("guc").style.display = s ? "block" : "none"; $("gucYazi").style.display = s ? "block" : "none";
+    $("password").setAttribute("autocomplete", s ? "new-password" : "current-password");
+    $("password").placeholder = s ? "At least 8 characters" : "••••••••";
+    $("submitBtn").textContent = s ? "Sign up free" : "Log in";
+    $("baslik").textContent = s ? "Your sky is waiting" : "Welcome back";
+    $("altBaslik").textContent = s ? "Create your free account in 30 seconds." : "Log in to your account; your panel is ready.";
+  }
+  $("tabLogin").onclick = function(){ setMode("login"); };
+  $("tabSignup").onclick = function(){ setMode("signup"); };
+
+  // şifre göster/gizle + güç göstergesi
+  $("goz").onclick = function(){ var p = $("password"); var g = p.type === "password"; p.type = g ? "text" : "password"; this.setAttribute("aria-label", g ? "Hide password" : "Show password"); };
+  $("password").addEventListener("input", function(){
+    if (mode !== "signup") return;
+    var v = this.value, p = 0; if (v.length >= 8) p++; if (v.length >= 12) p++; if (/[A-ZÇĞİÖŞÜ]/.test(v) && /[a-zçğıöşü]/.test(v)) p++; if (/\d/.test(v)) p++; if (/[^A-Za-z0-9ÇĞİÖŞÜçğıöşü]/.test(v)) p++;
+    var r = ["#e98ea2","#e98ea2","#e7b36a","#d9b96a","#8fd8b0","#8fd8b0"], t = ["Very weak","Weak","Fair","Good","Strong","Very strong"];
+    var i = v ? p : 0; $("guc").firstChild.style.width = (v ? Math.max(12, p/5*100) : 0) + "%"; $("guc").firstChild.style.background = r[i]; $("gucYazi").textContent = v ? "Password strength: " + t[i] : "";
+  });
+
+  function turkceHata(raw){
+    var m = (raw || "").toLowerCase();
+    if(m.indexOf("invalid login credentials") !== -1) return "Wrong email or password. Could you try again?";
+    if(m.indexOf("email not confirmed") !== -1) return "You haven’t confirmed your email yet. Check your inbox and spam folder. <button type='button' data-tekrar>Resend confirmation email</button>";
+    if(m.indexOf("already registered") !== -1 || m.indexOf("already been registered") !== -1) return "This email is already registered. You can continue from the Log in tab.";
+    if(m.indexOf("password should be at least") !== -1) return "Your password must be at least 8 characters.";
+    if(m.indexOf("invalid email") !== -1 || m.indexOf("unable to validate email") !== -1) return "That email address doesn’t look valid.";
+    if(m.indexOf("rate limit") !== -1 || m.indexOf("too many") !== -1) return "Too many attempts. Please wait a bit and try again.";
+    if(m.indexOf("for security purposes") !== -1) return "You tried a moment ago. Wait a few seconds and try again.";
+    if(m.indexOf("same_password") !== -1 || m.indexOf("different from the old") !== -1 || (m.indexOf("same") !== -1 && m.indexOf("password") !== -1)) return "That’s the same as your current password. For your security, please choose a different one.";
+    if(m.indexOf("weak_password") !== -1 || m.indexOf("weak") !== -1 && m.indexOf("password") !== -1) return "That password is too easy to guess. Try a stronger one that mixes letters, numbers and symbols.";
+    if(m.indexOf("session missing") !== -1 || m.indexOf("session_not_found") !== -1 || m.indexOf("otp_expired") !== -1 || m.indexOf("expired") !== -1) return "Your password reset link has expired. You can request a new one with \"Forgot my password.\"";
+    return "Something went wrong. Please try again.";
+  }
+  function tekrarGonderBagla(){
+    var b = document.querySelector("[data-tekrar]"); if (!b) return;
+    b.onclick = async function(){ var e = sonEposta || $("email").value.trim(); if(!e) return;
+      b.disabled = true; var r = await sb.auth.resend({ type:"signup", email:e, options:{ emailRedirectTo:"https://astroyuvam.com/en/login.html" } });
+      showMsg($("msg"), r.error ? turkceHata(r.error.message) : "We’ve sent the confirmation email again. Check your inbox and spam folder.", r.error ? "error" : "ok"); };
+  }
+  function busy(on){ $("submitBtn").disabled = on; $("submitBtn").textContent = on ? "Please wait…" : (mode === "signup" ? "Sign up free" : "Log in"); }
+
+  $("authForm").addEventListener("submit", async function(e){
+    e.preventDefault(); clearMsg($("msg"));
+    var email = $("email").value.trim(), password = $("password").value; sonEposta = email;
+    if(!email){ showMsg($("msg"), "Enter your email address.", "error"); return; }
+    if(!password){ showMsg($("msg"), "Enter your password.", "error"); return; }
+    if(mode === "signup"){
+      if(password.length < 8){ showMsg($("msg"), "Your password must be at least 8 characters.", "error"); return; }
+      if(!$("consentCheck").checked){ showMsg($("msg"), "To continue, you need to accept the Privacy Policy and Terms of Use.", "error"); return; }
+    }
+    busy(true);
+    try{
+      if(mode === "signup"){
+        var res = await sb.auth.signUp({ email: email, password: password, options: {
+          data: { full_name: $("name").value.trim(), birth_date: $("birthDate").value || "", birth_time: $("birthTime").value || "", birth_place: $("birthPlace").value.trim() },
+          emailRedirectTo: "https://astroyuvam.com/en/login.html" + (GERI ? "?geri=" + encodeURIComponent(GERI) : "") } });
+        if(res.error){ showMsg($("msg"), turkceHata(res.error.message), "error"); tekrarGonderBagla(); }
+        else{
+          $("authForm").reset();
+          showMsg($("msg"), "<b>Almost there!</b> We’ve sent a confirmation link to " + esc(email) + ". Click it to open your account, and your Cosmic Panel will be waiting for you. The email may take a few minutes; check your spam folder too. <button type='button' data-tekrar>Resend</button>", "ok");
+          tekrarGonderBagla();
+          if (window.gtag) gtag("event", "sign_up", { method: "email" });
+        }
+      }else{
+        var login = await sb.auth.signInWithPassword({ email: email, password: password });
+        if(login.error){ showMsg($("msg"), turkceHata(login.error.message), "error"); tekrarGonderBagla(); }
+        else{ if (window.gtag) gtag("event", "login", { method: "email" }); girisSonrasi(login.data.user); }
+      }
+    }catch(err){ showMsg($("msg"), "Couldn’t connect. Check your internet connection and try again.", "error"); }
+    finally{ busy(false); }
+  });
+
+  $("unuttumBtn").onclick = async function(){
+    var email = $("email").value.trim();
+    if(!email){ showMsg($("msg"), "Type your email address first, then tap “Forgot my password.”", "error"); $("email").focus(); return; }
+    this.disabled = true;
+    var r = await sb.auth.resetPasswordForEmail(email, { redirectTo: "https://astroyuvam.com/en/login.html?yenile=1" });
+    this.disabled = false;
+    showMsg($("msg"), r.error ? turkceHata(r.error.message) : "We’ve sent a password reset link to " + esc(email) + ". Click the link to set your new password.", r.error ? "error" : "ok");
+  };
+
+  $("yenileForm").addEventListener("submit", async function(e){
+    e.preventDefault(); var p = $("yeniSifre").value;
+    if(p.length < 8){ showMsg($("yenileMsg"), "Your password must be at least 8 characters.", "error"); return; }
+    $("yenileBtn").disabled = true;
+    var r = await sb.auth.updateUser({ password: p });
+    $("yenileBtn").disabled = false;
+    if(r.error){ showMsg($("yenileMsg"), turkceHata((r.error.code || "") + " " + (r.error.message || "")), "error"); return; }
+    showMsg($("yenileMsg"), "Your password has been updated ✓ Taking you to your panel…", "ok");
+    setTimeout(function(){ location.href = "/en/my-cosmic-panel.html"; }, 1400);
+  });
+
+  function girisSonrasi(user){
+    try { localStorage.setItem("ay_uye", "1"); } catch (e) {}
+    if (GERI) { location.href = GERI; return; }
+    showLoggedIn(user);
+  }
+  function showLoggedIn(user){
+    var m = (user && user.user_metadata) || {};
+    var ad = (m.full_name || m.name || "").split(" ")[0] || "";
+    $("welcomeTitle").textContent = "Welcome" + (ad ? ", " + ad : "") + " ✦";
+    $("welcomeText").textContent = m.birth_date ? "Your Cosmic Panel is ready with today’s sky. Let’s see what today has in store for you." : "Add your birth details and your Cosmic Panel becomes personal to you. Head to your panel now; it only takes a few seconds.";
+    $("authBody").classList.add("gizli"); $("yenileBody").classList.add("gizli"); $("welcome").classList.remove("gizli");
+  }
+  $("logoutBtn").onclick = async function(){ this.disabled = true; try{ await sb.auth.signOut(); }catch(e){} this.disabled = false;
+    $("welcome").classList.add("gizli"); $("authBody").classList.remove("gizli"); $("authForm").reset(); setMode("login"); };
+
+  sb.auth.onAuthStateChange(function(ev, session){
+    if (ev === "PASSWORD_RECOVERY") { $("authBody").classList.add("gizli"); $("welcome").classList.add("gizli"); $("yenileBody").classList.remove("gizli"); }
+  });
+
+  // canlı gökyüzü şeridi (hafif, sayfa açıldıktan sonra)
+  function gokyuzu(){
+    var s = document.createElement("script"); s.src = "/astronomy.browser.min.js"; s.async = true;
+    s.onload = function(){ try{
+      var A = window.Astronomy, d = new Date(), BN = ["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"];
+      var ml = A.EclipticGeoMoon(d).lon, faz = A.MoonPhase(d), yuzde = Math.round((1 - Math.cos(faz*Math.PI/180))/2*100);
+      var ev = faz < 10 || faz > 350 ? "brand new" : faz < 170 ? "waxing" : faz <= 190 ? "dolunay" : "waning";
+      $("gokyuzuMetin").innerHTML = "Right now the Moon is in <b>" + BN[Math.floor(ml/30)] + "</b>, " + yuzde + "% lit and " + ev + ". Which of your houses is it in? Your panel will tell you.";
+      $("gokyuzu").hidden = false;
+    }catch(e){} };
+    document.head.appendChild(s);
+  }
+  if (document.readyState === "complete") gokyuzu(); else addEventListener("load", gokyuzu);
+
+  setMode(mode);
+  if (params.get("yenile")) { /* kurtarma bağlantısı: onAuthStateChange yakalar */ }
+  (async function init(){
+    try{
+      var sess = await sb.auth.getSession();
+      if (params.get("yenile") && sess && sess.data && sess.data.session) { $("authBody").classList.add("gizli"); $("yenileBody").classList.remove("gizli"); return; }
+      if(sess && sess.data && sess.data.session){ girisSonrasi(sess.data.session.user); }
+    }catch(e){}
+  })();
+})();
+</script>
+<div id="ay-cerez" class="ac-in" role="note" aria-label="Cookie notice"><div class="ay-cerez-in"><p class="ay-cerez-tx">We use cookies to improve your experience and to measure site visits. For details, see our <a href="/en/privacy-policy.html">Privacy Policy</a>.</p><div class="ay-cerez-bt"><button type="button" class="ay-cerez-kabul">Got it</button></div></div></div>
+<script>try{if(localStorage.getItem("ay_cerez_bilgi_v1")==="1"){var c=document.getElementById("ay-cerez");c.parentNode.removeChild(c);}}catch(e){}</script>
+</body>
+</html>

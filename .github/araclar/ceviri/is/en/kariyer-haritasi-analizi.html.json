@@ -1,0 +1,881 @@
+{
+ "kaynak": "kariyer-haritasi-analizi.html",
+ "parcalar": [
+  {
+   "id": 0,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "p[0]+\"__x\":(p[0]||\"index\")),u=[h+\"tema-acik.css\"].concat(/index$/.test(k)?[]:[h+\"tema/\"+k+\".css\"]);function y(){if(!document.getElementById(\"ay-tema-css\"))u.forEach(function(f,i){var l=document.createElement(\"link\");if(!i)l.id=\"ay-te"
+  },
+  {
+   "id": 1,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "+k+\".css\"]);function y(){if(!document.getElementById(\"ay-tema-css\"))u.forEach(function(f,i){var l=document.createElement(\"link\");if(!i)l.id=\"ay-tema-css\";l.rel=\"stylesheet\";l.href=f;document.head.appendChild(l)})}try{if(localStorage."
+  },
+  {
+   "id": 2,
+   "tur": "js",
+   "tr": "\"ay-tema\"",
+   "baglam": "ument.createElement(\"link\");if(!i)l.id=\"ay-tema-css\";l.rel=\"stylesheet\";l.href=f;document.head.appendChild(l)})}try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i"
+  },
+  {
+   "id": 3,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+  },
+  {
+   "id": 4,
+   "tur": "js",
+   "tr": "\"ay-tema\"",
+   "baglam": "etAttribute(\"data-tema\")!==\"acik\";if(a){y();d.setAttribute(\"data-tema\",\"acik\")}else d.removeAttribute(\"data-tema\");try{localStorage.setItem(\"ay-tema\",a?\"acik\":\"koyu\")}catch(x){}})})();"
+  },
+  {
+   "id": 5,
+   "tur": "title",
+   "tr": "Kariyer ve Meslek Haritası Raporu – Sana Uygun Meslekler, 14+ Sayfa PDF | Astro Yuvam"
+  },
+  {
+   "id": 6,
+   "tur": "attr",
+   "tr": "Doğum haritandaki kariyer göstergelerinden sana en uygun 3 meslek alanını, çalışma tarzını, para kazanma yolunu ve önümüzdeki 24 ayın fırsat dönemlerini tarihleriyle veren kişiye özel kariyer raporu.",
+   "ad": "meta:description"
+  },
+  {
+   "id": 7,
+   "tur": "attr",
+   "tr": "Kariyer ve Meslek Haritası Raporu – Sana Uygun Meslekler, 14+ Sayfa PDF | Astro Yuvam",
+   "ad": "meta:og:title"
+  },
+  {
+   "id": 8,
+   "tur": "attr",
+   "tr": "Doğum haritandaki kariyer göstergelerinden sana en uygun 3 meslek alanını, çalışma tarzını, para kazanma yolunu ve önümüzdeki 24 ayın fırsat dönemlerini tarihleriyle veren kişiye özel kariyer raporu.",
+   "ad": "meta:og:description"
+  },
+  {
+   "id": 9,
+   "tur": "jsonld",
+   "tr": [
+    "Kişiye Özel Kariyer ve Meslek Haritası Raporu",
+    "Doğum haritandaki kariyer göstergelerinden sana en uygun 3 meslek alanını, çalışma tarzını, para kazanma yolunu ve önümüzdeki 24 ayın fırsat dönemlerini tarihleriyle veren kişiye özel kariyer raporu.",
+    "Astro Yuvam"
+   ]
+  },
+  {
+   "id": 10,
+   "tur": "attr",
+   "tr": "Astro Yuvam",
+   "ad": "meta:apple-mobile-web-app-title",
+   "hazir": "Astro Yuvam"
+  },
+  {
+   "id": 11,
+   "tur": "html",
+   "tr": "✦ ASTRO YUVAM",
+   "hazir": "✦ ASTRO YUVAM"
+  },
+  {
+   "id": 12,
+   "tur": "html",
+   "tr": "Keşfet <span class=\"am-caret\">▾</span>",
+   "hazir": "Explore <span class=\"am-caret\">▾</span>"
+  },
+  {
+   "id": 13,
+   "tur": "html",
+   "tr": "Burç Yorumları <span class=\"am-caret\">▾</span>",
+   "hazir": "Horoscopes <span class=\"am-caret\">▾</span>"
+  },
+  {
+   "id": 14,
+   "tur": "html",
+   "tr": "Yıldız Günlüğü",
+   "hazir": "Star Journal"
+  },
+  {
+   "id": 15,
+   "tur": "html",
+   "tr": "Giriş",
+   "hazir": "Log in"
+  },
+  {
+   "id": 16,
+   "tur": "html",
+   "tr": "Raporlar",
+   "hazir": "Reports"
+  },
+  {
+   "id": 17,
+   "tur": "attr",
+   "tr": "Aydınlık veya karanlık tema",
+   "ad": "aria-label",
+   "hazir": "Switch between light and dark theme"
+  },
+  {
+   "id": 18,
+   "tur": "attr",
+   "tr": "Aydınlık / karanlık tema",
+   "ad": "title",
+   "hazir": "Light / dark theme"
+  },
+  {
+   "id": 19,
+   "tur": "js",
+   "tr": "'#astro-menu a[href=\"/giris.html\"]'",
+   "baglam": "n.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-dro"
+  },
+  {
+   "id": 20,
+   "tur": "js",
+   "tr": "'<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>'",
+   "baglam": "urrentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href=\"/giris.html\"]');if(g)g.outerHTML='<div class=\"am-dropdown\"><button type=\"button\" class=\"am-drop-btn\" aria-haspopup=\"true\" aria-expanded=\"false\">Hesabım <span class=\"am-caret\">▾</span></button><div class=\"am-drop-menu\" role=\"menu\"></div></div>';}break;}}}catch(x){}})();"
+  },
+  {
+   "id": 21,
+   "tur": "html",
+   "tr": "Kariyer Haritası · PDF Rapor"
+  },
+  {
+   "id": 22,
+   "tur": "html",
+   "tr": "Hangi işte <em>parlarsın?</em>"
+  },
+  {
+   "id": 23,
+   "tur": "html",
+   "tr": "Hangi işte parlarsın, paran nereden akar, ne zaman yükselirsin? Bu rapor doğum haritandaki <b style=\"color:var(--dh-ink)\">kariyer göstergelerini tek tek okuyarak</b> net cevaplar verir."
+  },
+  {
+   "id": 24,
+   "tur": "html",
+   "tr": "\n    <span><b>14+</b> sayfa</span><span><b>3</b> meslek alanı + somut meslekler</span><span><b>24</b> aylık kariyer takvimi</span><span>Para kazanma yolun</span><span>E-postana <b>PDF</b></span><span>📄 <b>3</b> sayfalık örnek versiyon</span>\n  "
+  },
+  {
+   "id": 25,
+   "tur": "html",
+   "tr": "<b>₺350</b> · tek seferlik ödeme"
+  },
+  {
+   "id": 26,
+   "tur": "html",
+   "tr": "✦ Raporumu Hazırlat"
+  },
+  {
+   "id": 27,
+   "tur": "html",
+   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin"
+  },
+  {
+   "id": 28,
+   "tur": "html",
+   "tr": "Tamamen kişiye özel"
+  },
+  {
+   "id": 29,
+   "tur": "html",
+   "tr": "Senin gerçek verinle baştan hesaplanır"
+  },
+  {
+   "id": 30,
+   "tur": "html",
+   "tr": "E-postana PDF"
+  },
+  {
+   "id": 31,
+   "tur": "html",
+   "tr": "Hazır olduğunda e-postana gönderilir"
+  },
+  {
+   "id": 32,
+   "tur": "html",
+   "tr": "Güvenli ödeme"
+  },
+  {
+   "id": 33,
+   "tur": "html",
+   "tr": "SSL şifreli · kart bilgisi saklanmaz"
+  },
+  {
+   "id": 34,
+   "tur": "html",
+   "tr": "Ömür boyu erişim"
+  },
+  {
+   "id": 35,
+   "tur": "html",
+   "tr": "PDF senin — istediğin zaman tekrar oku"
+  },
+  {
+   "id": 36,
+   "tur": "html",
+   "tr": "İlk sayfada net cevabın"
+  },
+  {
+   "id": 37,
+   "tur": "html",
+   "tr": "Raporun ilk sayfasında cevabın hazır: sana en uygun 3 alan, kariyerinin kaptanı, paranın en rahat aktığı kanal ve önümüzdeki en güçlü kariyer dönemin."
+  },
+  {
+   "id": 38,
+   "tur": "html",
+   "tr": "Kısa ve net cevap"
+  },
+  {
+   "id": 39,
+   "tur": "html",
+   "tr": "Kariyerinin kısa cevabı"
+  },
+  {
+   "id": 40,
+   "tur": "html",
+   "tr": "Sana en uygun alanlar"
+  },
+  {
+   "id": 41,
+   "tur": "html",
+   "tr": "İletişim ve medya · Eğitim ve danışmanlık · Finans"
+  },
+  {
+   "id": 42,
+   "tur": "html",
+   "tr": "Kariyerinin kaptanı"
+  },
+  {
+   "id": 43,
+   "tur": "html",
+   "tr": "Jüpiter — Yay burcunda, 10. evde"
+  },
+  {
+   "id": 44,
+   "tur": "html",
+   "tr": "En güçlü kariyer dönemin"
+  },
+  {
+   "id": 45,
+   "tur": "html",
+   "tr": "Eylül 2027 – Ekim 2027"
+  },
+  {
+   "id": 46,
+   "tur": "html",
+   "tr": "Transit Jüpiter → MC üçgen"
+  },
+  {
+   "id": 47,
+   "tur": "html",
+   "tr": "Para kazanma yolun"
+  },
+  {
+   "id": 48,
+   "tur": "html",
+   "tr": "Kendi emeğin, yeteneğin ve birikimlerinle"
+  },
+  {
+   "id": 49,
+   "tur": "html",
+   "tr": "2. ev yöneticisi Venüs, Boğa burcunda ve 2. evde"
+  },
+  {
+   "id": 50,
+   "tur": "html",
+   "tr": "Örnek görünüm — seninki kendi doğum bilgilerinden hesaplanır."
+  },
+  {
+   "id": 51,
+   "tur": "html",
+   "tr": "Tam olarak ne alıyorsun?"
+  },
+  {
+   "id": 52,
+   "tur": "html",
+   "tr": "Raporun içindeki her bölümü satın almadan önce burada görüyorsun. Meslek alanlarından para yoluna, yeteneklerinden 24 aylık takvimine kadar."
+  },
+  {
+   "id": 53,
+   "tur": "html",
+   "tr": "sayfa"
+  },
+  {
+   "id": 54,
+   "tur": "html",
+   "tr": "meslek alanı taraması"
+  },
+  {
+   "id": 55,
+   "tur": "html",
+   "tr": "aylık takvim"
+  },
+  {
+   "id": 56,
+   "tur": "html",
+   "tr": "ana bölüm"
+  },
+  {
+   "id": 57,
+   "tur": "html",
+   "tr": "I"
+  },
+  {
+   "id": 58,
+   "tur": "html",
+   "tr": "Sana En Uygun Meslek Alanları"
+  },
+  {
+   "id": 59,
+   "tur": "html",
+   "tr": "Haritandaki kariyer göstergelerinin 12 meslek alanıyla eşleştirilmesinden çıkan en güçlü 3 alan; her biri için somut meslek ve rol örnekleri."
+  },
+  {
+   "id": 60,
+   "tur": "html",
+   "tr": "En uygun 3 alan ve haritadaki gerekçesi"
+  },
+  {
+   "id": 61,
+   "tur": "html",
+   "tr": "Her alan için 4–6 somut meslek/rol"
+  },
+  {
+   "id": 62,
+   "tur": "html",
+   "tr": "Bu alanlarda nasıl öne çıkarsın"
+  },
+  {
+   "id": 63,
+   "tur": "html",
+   "tr": "Meslek alanı grafiği"
+  },
+  {
+   "id": 64,
+   "tur": "html",
+   "tr": "II"
+  },
+  {
+   "id": 65,
+   "tur": "html",
+   "tr": "Kariyerinin Kaptanı ve Tepe Noktan"
+  },
+  {
+   "id": 66,
+   "tur": "html",
+   "tr": "MC (tepe noktası), MC'nin modern ve klasik yöneticisi, 10. evdeki gezegenler ve en yüksek gezegen."
+  },
+  {
+   "id": 67,
+   "tur": "html",
+   "tr": "MC: toplumdaki rolün"
+  },
+  {
+   "id": 68,
+   "tur": "html",
+   "tr": "MC yöneticisi: kariyerin hangi alan üzerinden yürüyor"
+  },
+  {
+   "id": 69,
+   "tur": "html",
+   "tr": "Köşelerdeki gezegenler: en görünür enerjin"
+  },
+  {
+   "id": 70,
+   "tur": "html",
+   "tr": "Dışarıdan en çok görülen yanın"
+  },
+  {
+   "id": 71,
+   "tur": "html",
+   "tr": "III"
+  },
+  {
+   "id": 72,
+   "tur": "html",
+   "tr": "Çalışma Tarzın ve Para Yolun"
+  },
+  {
+   "id": 73,
+   "tur": "html",
+   "tr": "6. ev, Mars ve Satürn ile ideal iş ortamın; 2. ev ve yöneticisiyle paranın en rahat aktığı kanal."
+  },
+  {
+   "id": 74,
+   "tur": "html",
+   "tr": "Tek başına mı ekip içinde mi, esnek mi düzenli mi"
+  },
+  {
+   "id": 75,
+   "tur": "html",
+   "tr": "Kaçınman gereken iş ortamı"
+  },
+  {
+   "id": 76,
+   "tur": "html",
+   "tr": "Para kazanma kanalın"
+  },
+  {
+   "id": 77,
+   "tur": "html",
+   "tr": "Bolluk için pratik öneriler"
+  },
+  {
+   "id": 78,
+   "tur": "html",
+   "tr": "IV"
+  },
+  {
+   "id": 79,
+   "tur": "html",
+   "tr": "Yeteneklerin ve Kariyer Sınavların"
+  },
+  {
+   "id": 80,
+   "tur": "html",
+   "tr": "Kariyer süper gücün ve seni zorlayan tekrar eden iş kalıpları; nasıl aşılacağıyla."
+  },
+  {
+   "id": 81,
+   "tur": "html",
+   "tr": "Güçlü asaletli gezegenin ve MC açıları"
+  },
+  {
+   "id": 82,
+   "tur": "html",
+   "tr": "Kariyer süper gücün"
+  },
+  {
+   "id": 83,
+   "tur": "html",
+   "tr": "Tekrar eden iş kalıpları"
+  },
+  {
+   "id": 84,
+   "tur": "html",
+   "tr": "Sınavları fırsata çevirme yolları"
+  },
+  {
+   "id": 85,
+   "tur": "html",
+   "tr": "V"
+  },
+  {
+   "id": 86,
+   "tur": "html",
+   "tr": "Önümüzdeki 24 Ay: Kariyer Takvimin"
+  },
+  {
+   "id": 87,
+   "tur": "html",
+   "tr": "Gerçek gezegen hareketlerinden hesaplanan fırsat ve dikkat dönemleri — tarih tarih, somut senaryolarla."
+  },
+  {
+   "id": 88,
+   "tur": "html",
+   "tr": "Fırsat dönemleri (terfi, teklif, görünürlük)"
+  },
+  {
+   "id": 89,
+   "tur": "html",
+   "tr": "Dikkat dönemleri (sorumluluk, yeniden yapılanma)"
+  },
+  {
+   "id": 90,
+   "tur": "html",
+   "tr": "Jüpiter ve Satürn'ün 10., 6. ve 2. ev geçişleri"
+  },
+  {
+   "id": 91,
+   "tur": "html",
+   "tr": "Zaman çizelgesi (görsel)"
+  },
+  {
+   "id": 92,
+   "tur": "html",
+   "tr": "Sana özel kariyer stratejisi"
+  },
+  {
+   "id": 93,
+   "tur": "html",
+   "tr": "Teknik ek: hesaplanan tüm temaslar"
+  },
+  {
+   "id": 94,
+   "tur": "html",
+   "tr": "Satın almadan önce gör"
+  },
+  {
+   "id": 95,
+   "tur": "html",
+   "tr": "Raporun dilinden bir bölüm — hesaplanan her bulgu, sana ne söylediği ve ne yapabileceğinle birlikte anlatılıyor."
+  },
+  {
+   "id": 96,
+   "tur": "html",
+   "tr": "Rapordan bir bölüm"
+  },
+  {
+   "id": 97,
+   "tur": "html",
+   "tr": "Kariyerinin Kaptanı: 10. Evde Jüpiter"
+  },
+  {
+   "id": 98,
+   "tur": "html",
+   "tr": "MC'nin yöneticisi Jüpiter, kendi burcu Yay'da ve doğrudan 10. evde: kariyerin kaptanı hem güçlü hem de sahnenin tam ortasında. Bu, bir işte uzun süre “arka planda kalmayı” zorlaştıran bir yerleşimdir; bilgin, bakış açın ve öğretme becerin er ya da geç seni görünür bir konuma taşır."
+  },
+  {
+   "id": 99,
+   "tur": "html",
+   "tr": "Somut hayatta bu; eğitim veren, yol gösteren, bir alanın “bilen kişisi” olarak tanınan rollerde parlamak demek. Bir şirkette çalışıyorsan, ekip içi eğitimleri üstlenmek ya da bir projenin dışa dönük sunumunu yapmak, seni en hızlı yukarı taşıyacak adımlardır."
+  },
+  {
+   "id": 100,
+   "tur": "html",
+   "tr": "<span class=\"pill\">🧭 Haritadaki gerekçe</span><span class=\"pill\">💼 Somut meslekler</span><span class=\"pill\">📈 Nasıl öne çıkarsın</span>"
+  },
+  {
+   "id": 101,
+   "tur": "html",
+   "tr": "📄 3 sayfalık örnek raporu incele"
+  },
+  {
+   "id": 102,
+   "tur": "html",
+   "tr": "Raporun 3 sayfasından oluşan örnek versiyon · gerçek bir rapordan, “Örnek Kişi” bilgileriyle"
+  },
+  {
+   "id": 103,
+   "tur": "html",
+   "tr": "Peki bu rapor neye dayanıyor?"
+  },
+  {
+   "id": 104,
+   "tur": "html",
+   "tr": "Meslek astrolojisi haritadaki belirli göstergeleri bir arada okur. Bu rapor her göstergeyi ayrı hesaplar, sonra birlikte değerlendirir."
+  },
+  {
+   "id": 105,
+   "tur": "html",
+   "tr": "Gerçek astronomik veri"
+  },
+  {
+   "id": 106,
+   "tur": "html",
+   "tr": "Gezegen konumları, profesyonel astroloji yazılımlarının standardı olan <b style=\"color:var(--dh-ink)\">Swiss Ephemeris</b> ile yüksek hassasiyetle hesaplanır. Tahmin yok — gerçek gökyüzü."
+  },
+  {
+   "id": 107,
+   "tur": "html",
+   "tr": "Placidus ev sistemi"
+  },
+  {
+   "id": 108,
+   "tur": "html",
+   "tr": "Kariyer ekseni (MC) ve evler, dünyada en yaygın kullanılan Placidus ev sistemi ve tropikal zodyakla kurulur."
+  },
+  {
+   "id": 109,
+   "tur": "html",
+   "tr": "12 meslek alanı eşleştirmesi"
+  },
+  {
+   "id": 110,
+   "tur": "html",
+   "tr": "MC burcu ve yöneticisi, 10. ve 6. evdeki gezegenler, en yüksek gezegen, Güneş ve güçlü asaletler 12 meslek alanıyla tek tek eşleştirilir."
+  },
+  {
+   "id": 111,
+   "tur": "html",
+   "tr": "Üç teknikle zamanlama"
+  },
+  {
+   "id": 112,
+   "tur": "html",
+   "tr": "Önümüzdeki 24 ay; transitler, Güneş yayı ve sekonder progresyonla hesaplanır. Retro nedeniyle tekrar eden temasların her tam tarihi ayrı verilir."
+  },
+  {
+   "id": 113,
+   "tur": "html",
+   "tr": "Kimler için?"
+  },
+  {
+   "id": 114,
+   "tur": "html",
+   "tr": "Meslek seçimi yapan"
+  },
+  {
+   "id": 115,
+   "tur": "html",
+   "tr": "Üniversite, bölüm ya da ilk iş kararında kendi eğilimini net görmek isteyenlere."
+  },
+  {
+   "id": 116,
+   "tur": "html",
+   "tr": "Kariyer değiştirmek isteyen"
+  },
+  {
+   "id": 117,
+   "tur": "html",
+   "tr": "“Doğru yerde miyim?” sorusunu soran ve yön arayanlara."
+  },
+  {
+   "id": 118,
+   "tur": "html",
+   "tr": "Yükselmek isteyen"
+  },
+  {
+   "id": 119,
+   "tur": "html",
+   "tr": "Terfi, teklif ya da girişim için en uygun dönemi bilmek isteyenlere."
+  },
+  {
+   "id": 120,
+   "tur": "html",
+   "tr": "Nasıl çalışır?"
+  },
+  {
+   "id": 121,
+   "tur": "html",
+   "tr": "Üç adımda raporun e-postanda."
+  },
+  {
+   "id": 122,
+   "tur": "html",
+   "tr": "Bilgilerini gir"
+  },
+  {
+   "id": 123,
+   "tur": "html",
+   "tr": "Doğum tarihi, saati ve yerin. Kariyer ekseni (MC) doğum saatine bağlı olduğu için doğum saati zorunludur."
+  },
+  {
+   "id": 124,
+   "tur": "html",
+   "tr": "Güvenle öde"
+  },
+  {
+   "id": 125,
+   "tur": "html",
+   "tr": "Güvenli ödeme altyapısıyla kartından ödemeni tamamla. Kart bilgin saklanmaz."
+  },
+  {
+   "id": 126,
+   "tur": "html",
+   "tr": "Hazır olunca e-postanda"
+  },
+  {
+   "id": 127,
+   "tur": "html",
+   "tr": "Raporun sana özel hazırlanır; hazır olduğunda PDF olarak e-postana gönderilir. Ömür boyu senin."
+  },
+  {
+   "id": 128,
+   "tur": "html",
+   "tr": "\n    <a class=\"dh-btn\" href=\"order.html?type=kariyer\">✦ Raporumu Hazırlat — ₺350</a>\n  "
+  },
+  {
+   "id": 129,
+   "tur": "html",
+   "tr": "Sıkça sorulan sorular",
+   "hazir": "Frequently asked questions"
+  },
+  {
+   "id": 130,
+   "tur": "html",
+   "tr": "Aklına takılanların cevabı burada."
+  },
+  {
+   "id": 131,
+   "tur": "html",
+   "tr": "Satın almadan önce örnek rapor görebilir miyim?"
+  },
+  {
+   "id": 132,
+   "tur": "html",
+   "tr": "Evet. Bu sayfadaki “3 sayfalık örnek raporu incele” düğmesiyle, gerçek bir rapordan “Örnek Kişi” bilgileriyle hazırlanmış 3 sayfalık örnek versiyonu açabilirsin. Örnekte raporun 3 sayfasını görürsün; senin raporun ise tamamen sana özel ve tam uzunlukta hazırlanır."
+  },
+  {
+   "id": 133,
+   "tur": "html",
+   "tr": "Doğum saatim olmadan alabilir miyim?"
+  },
+  {
+   "id": 134,
+   "tur": "html",
+   "tr": "Bu rapor için doğum saati zorunludur. MC (kariyer ekseni) ve evler doğum saatine bağlıdır; saat olmadan kariyer göstergelerinin çoğu doğru hesaplanamaz."
+  },
+  {
+   "id": 135,
+   "tur": "html",
+   "tr": "Meslek alanları nasıl belirleniyor?"
+  },
+  {
+   "id": 136,
+   "tur": "html",
+   "tr": "Haritandaki kariyer göstergeleri (MC ve yöneticisi, 10. ve 6. ev, en yüksek gezegen, Güneş, güçlü asaletler) 12 meslek alanıyla tek tek eşleştirilir; en güçlü çıkan 3 alan somut meslek örnekleriyle anlatılır."
+  },
+  {
+   "id": 137,
+   "tur": "html",
+   "tr": "Şu an çalışmıyorum ya da öğrenciyim, işime yarar mı?"
+  },
+  {
+   "id": 138,
+   "tur": "html",
+   "tr": "Evet. Rapor yalnızca bugünkü işini değil, doğal yeteneklerini ve sana en uygun yönü anlatır; 24 aylık takvim de yeni bir başlangıç için en uygun dönemleri gösterir."
+  },
+  {
+   "id": 139,
+   "tur": "html",
+   "tr": "Raporum ne kadar sürede gelir?"
+  },
+  {
+   "id": 140,
+   "tur": "html",
+   "tr": "Ödemen onaylandıktan sonra raporun sana özel olarak hazırlanır ve hazır olduğunda PDF olarak e-postana gönderilir. Gelen kutunda göremezsen spam / gereksiz ya da \"Tanıtımlar\" klasörünü kontrol etmeyi unutma."
+  },
+  {
+   "id": 141,
+   "tur": "html",
+   "tr": "Rapor hangi formatta ve ne kadar uzunlukta geliyor?"
+  },
+  {
+   "id": 142,
+   "tur": "html",
+   "tr": "Rapor e-postana PDF olarak gelir ve 14+ sayfadır (verinin yoğunluğuna göre biraz daha uzun olabilir). Bilgisayarda, telefonda ya da baskıda rahatça okuyabilir; ömür boyu saklayabilirsin."
+  },
+  {
+   "id": 143,
+   "tur": "html",
+   "tr": "Ödeme güvenli mi?"
+  },
+  {
+   "id": 144,
+   "tur": "html",
+   "tr": "Evet. Ödemen güvenli ödeme altyapısı üzerinden, SSL şifrelemeyle alınır; kart bilgilerin tarafımızca saklanmaz. Bilgilerin yalnızca raporunu hazırlamak için kullanılır, üçüncü kişilerle paylaşılmaz."
+  },
+  {
+   "id": 145,
+   "tur": "html",
+   "tr": "İade veya iptal mümkün mü?"
+  },
+  {
+   "id": 146,
+   "tur": "html",
+   "tr": "Raporlar sana özel, anında üretilen dijital ürünlerdir; bu nedenle üretim sonrası iade edilemez. Ancak teknik bir hata nedeniyle raporun üretilmez veya ulaşmazsa, yeniden üretir ya da ücretini iade ederiz. Detaylar <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmemizde</a>."
+  },
+  {
+   "id": 147,
+   "tur": "attr",
+   "tr": "Konuyu yakından tanı",
+   "ad": "aria-label"
+  },
+  {
+   "id": 148,
+   "tur": "html",
+   "tr": "Konuyu yakından tanı"
+  },
+  {
+   "id": 149,
+   "tur": "html",
+   "tr": "Raporunu almadan önce ya da okurken, bu rehberler ve ücretsiz araçlar konunun temelini sade bir dille anlatır."
+  },
+  {
+   "id": 150,
+   "tur": "html",
+   "tr": "<a href=\"/hangi-meslegi-secmeliyim.html\">Hangi mesleği seçmeliyim?</a><a href=\"/astrolojide-evler.html\">Astrolojide 12 ev</a><a href=\"/saturn-astrolojide.html\">Satürn astrolojide</a><a href=\"/jupiter-astrolojide.html\">Jüpiter astrolojide</a><a href=\"/yukselen-burc-nedir.html\">Yükselen burç nedir?</a>"
+  },
+  {
+   "id": 151,
+   "tur": "attr",
+   "tr": "Bu konuyla ilgili kişiye özel raporlar",
+   "ad": "aria-label",
+   "hazir": "Personal reports on this topic"
+  },
+  {
+   "id": 152,
+   "tur": "html",
+   "tr": "Tamamlayıcı raporlar"
+  },
+  {
+   "id": 153,
+   "tur": "html",
+   "tr": "Bu raporla birlikte iyi gider"
+  },
+  {
+   "id": 154,
+   "tur": "html",
+   "tr": "<b>Transit Raporu (12 Aylık Öngörü)</b><span>Önümüzdeki 12 ayı ev geçişleri ve açılarla tarih tarih anlatan öngörü raporu.</span><em>11+ sayfa PDF · ₺250</em>"
+  },
+  {
+   "id": 155,
+   "tur": "html",
+   "tr": "<b>Astrokartografi — Dünyada Senin Yerin</b><span>40 gezegen hattı; 81 il ve 170 dünya şehri tarama; aşk, kariyer, para ve huzur için en iyi şehirler.</span><em>13+ sayfa PDF · ₺450</em>"
+  },
+  {
+   "id": 156,
+   "tur": "html",
+   "tr": "Tüm raporlar ve fiyatları →",
+   "hazir": "All reports and prices →"
+  },
+  {
+   "id": 157,
+   "tur": "html",
+   "tr": "Yeteneğin bir adrese sahip"
+  },
+  {
+   "id": 158,
+   "tur": "html",
+   "tr": "Haritan, en çok nerede parladığını ve ne zaman yükseleceğini gösteriyor. Birlikte okuyalım."
+  },
+  {
+   "id": 159,
+   "tur": "html",
+   "tr": "<b>₺350</b> · tek seferlik ödeme"
+  },
+  {
+   "id": 160,
+   "tur": "html",
+   "tr": "✦ Raporumu Hazırlat"
+  },
+  {
+   "id": 161,
+   "tur": "html",
+   "tr": "Hazır olunca e-postanda · PDF olarak ömür boyu senin"
+  },
+  {
+   "id": 162,
+   "tur": "html",
+   "tr": "\n    Astro Yuvam raporları öz-farkındalık ve rehberlik amaçlıdır. Kesin kehanet niteliği taşımaz; tıbbi, psikolojik, hukuki veya finansal tavsiye yerine geçmez. Kararlarınız her zaman size aittir.\n  "
+  },
+  {
+   "id": 163,
+   "tur": "html",
+   "tr": "\n  © 2026 Astro Yuvam — Tüm hakları saklıdır.<br>\n  <a href=\"/hakkimizda.html\">Hakkımızda</a> · <a href=\"/fiyatlar.html\">Fiyatlar</a> · <a href=\"/ucretsiz-astroloji-araclari.html\">Ücretsiz Araçlar</a><br>\n  <a href=\"gizlilik-kvkk.html\">Gizlilik &amp; KVKK Aydınlatma Metni</a> ·\n  <a href=\"mesafeli-satis.html\">Mesafeli Satış Sözleşmesi</a>\n"
+  },
+  {
+   "id": 164,
+   "tur": "attr",
+   "tr": "Çerez bilgilendirmesi",
+   "ad": "aria-label",
+   "hazir": "Cookie notice"
+  },
+  {
+   "id": 165,
+   "tur": "html",
+   "tr": "Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href=\"/gizlilik-kvkk.html\">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.",
+   "hazir": "We use cookies to improve your experience and to measure site visits. For details, see our <a href=\"/gizlilik-kvkk.html\">Privacy Policy</a>."
+  },
+  {
+   "id": 166,
+   "tur": "html",
+   "tr": "Tamam",
+   "hazir": "Got it"
+  },
+  {
+   "id": 167,
+   "tur": "js",
+   "tr": "\"ay-cerez\"",
+   "baglam": "try{if(localStorage.getItem(\"ay_cerez_bilgi_v1\")===\"1\"){var c=document.getElementById(\"ay-cerez\");c.parentNode.removeChild(c);}}catch(e){}"
+  }
+ ]
+}

@@ -1,0 +1,1752 @@
+{
+ "kaynak": "order.html",
+ "parcalar": [
+  {
+   "id": 0,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "p[0]+\"__x\":(p[0]||\"index\")),u=[h+\"tema-acik.css\"].concat(/index$/.test(k)?[]:[h+\"tema/\"+k+\".css\"]);function y(){if(!document.getElementById(\"ay-tema-css\"))u.forEach(function(f,i){var l=document.createElement(\"link\");if(!i)l.id=\"ay-te"
+  },
+  {
+   "id": 1,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "+k+\".css\"]);function y(){if(!document.getElementById(\"ay-tema-css\"))u.forEach(function(f,i){var l=document.createElement(\"link\");if(!i)l.id=\"ay-tema-css\";l.rel=\"stylesheet\";l.href=f;document.head.appendChild(l)})}try{if(localStorage."
+  },
+  {
+   "id": 2,
+   "tur": "js",
+   "tr": "\"ay-tema\"",
+   "baglam": "ument.createElement(\"link\");if(!i)l.id=\"ay-tema-css\";l.rel=\"stylesheet\";l.href=f;document.head.appendChild(l)})}try{if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i"
+  },
+  {
+   "id": 3,
+   "tur": "js",
+   "tr": "\"ay-tema-css\"",
+   "baglam": "if(localStorage.getItem(\"ay-tema\")===\"acik\"){d.setAttribute(\"data-tema\",\"acik\");document.write(u.map(function(f,i){return'<link '+(i?\"\":'id=\"ay-tema-css\" ')+'rel=\"stylesheet\" href=\"'+f+'\">'}).join(\"\"))}}catch(e){}document.addEventLis"
+  },
+  {
+   "id": 4,
+   "tur": "js",
+   "tr": "\"ay-tema\"",
+   "baglam": "etAttribute(\"data-tema\")!==\"acik\";if(a){y();d.setAttribute(\"data-tema\",\"acik\")}else d.removeAttribute(\"data-tema\");try{localStorage.setItem(\"ay-tema\",a?\"acik\":\"koyu\")}catch(x){}})})();"
+  },
+  {
+   "id": 5,
+   "tur": "title",
+   "tr": "Sipariş — Astro Yuvam"
+  },
+  {
+   "id": 6,
+   "tur": "attr",
+   "tr": "Astro Yuvam",
+   "ad": "meta:apple-mobile-web-app-title",
+   "hazir": "Astro Yuvam"
+  },
+  {
+   "id": 7,
+   "tur": "attr",
+   "tr": "Astro Yuvam rapor siparişi: doğum bilgilerini gir, güvenli ödemeni yap, kişiye özel raporun PDF olarak e-postana gelsin.",
+   "ad": "meta:description"
+  },
+  {
+   "id": 8,
+   "tur": "attr",
+   "tr": "Sipariş — Astro Yuvam",
+   "ad": "meta:og:title"
+  },
+  {
+   "id": 9,
+   "tur": "attr",
+   "tr": "Astro Yuvam rapor siparişi: doğum bilgilerini gir, güvenli ödemeni yap, kişiye özel raporun PDF olarak e-postana gelsin.",
+   "ad": "meta:og:description"
+  },
+  {
+   "id": 10,
+   "tur": "html",
+   "tr": "<a href=\"/\" class=\"logo\">✦ Astro Yuvam</a>"
+  },
+  {
+   "id": 11,
+   "tur": "html",
+   "tr": "✦ EN ÇOK TERCİH EDİLEN ✦"
+  },
+  {
+   "id": 12,
+   "tur": "html",
+   "tr": "Rapor"
+  },
+  {
+   "id": 13,
+   "tur": "html",
+   "tr": "Ad Soyad *"
+  },
+  {
+   "id": 14,
+   "tur": "attr",
+   "tr": "Rapor için ad soyadı",
+   "ad": "placeholder"
+  },
+  {
+   "id": 15,
+   "tur": "html",
+   "tr": "E-posta *"
+  },
+  {
+   "id": 16,
+   "tur": "attr",
+   "tr": "Rapor bu adrese gönderilecek",
+   "ad": "placeholder"
+  },
+  {
+   "id": 17,
+   "tur": "html",
+   "tr": "Konu"
+  },
+  {
+   "id": 18,
+   "tur": "html",
+   "tr": "Genel"
+  },
+  {
+   "id": 19,
+   "tur": "html",
+   "tr": "İş/Kariyer"
+  },
+  {
+   "id": 20,
+   "tur": "html",
+   "tr": "Aşk/İlişki"
+  },
+  {
+   "id": 21,
+   "tur": "html",
+   "tr": "Para"
+  },
+  {
+   "id": 22,
+   "tur": "html",
+   "tr": "Sağlık"
+  },
+  {
+   "id": 23,
+   "tur": "html",
+   "tr": "Kayıp Eşya"
+  },
+  {
+   "id": 24,
+   "tur": "html",
+   "tr": "Eğitim/Yurtdışı"
+  },
+  {
+   "id": 25,
+   "tur": "html",
+   "tr": "Hukuk/Dava"
+  },
+  {
+   "id": 26,
+   "tur": "html",
+   "tr": "Sorunuz *"
+  },
+  {
+   "id": 27,
+   "tur": "attr",
+   "tr": "Aklındaki tek, net soruyu yaz. En iyi sonuç için soru odaklı ve somut olmalı.",
+   "ad": "placeholder"
+  },
+  {
+   "id": 28,
+   "tur": "html",
+   "tr": "Örnek sorulardan birine dokunarak başlayabilirsin:"
+  },
+  {
+   "id": 29,
+   "tur": "html",
+   "tr": "\n      🌙 Horary, tam da sorduğun anın gökyüzünden <strong>tek sorunu</strong> yanıtlar; doğum bilgisi gerekmez. Cevabın en başta net verilir: evet ya da hayır, ardından ne zaman ve nasıl olacağı.\n    "
+  },
+  {
+   "id": 30,
+   "tur": "html",
+   "tr": "Ne için en uygun anı arıyorsun? *"
+  },
+  {
+   "id": 31,
+   "tur": "html",
+   "tr": "Nikâh / evlilik"
+  },
+  {
+   "id": 32,
+   "tur": "html",
+   "tr": "Nişan / söz"
+  },
+  {
+   "id": 33,
+   "tur": "html",
+   "tr": "Şirket kurma / iş yeri açılışı"
+  },
+  {
+   "id": 34,
+   "tur": "html",
+   "tr": "Sözleşme / önemli imza"
+  },
+  {
+   "id": 35,
+   "tur": "html",
+   "tr": "Taşınma / yeni eve giriş"
+  },
+  {
+   "id": 36,
+   "tur": "html",
+   "tr": "Ev / mülk satın alma"
+  },
+  {
+   "id": 37,
+   "tur": "html",
+   "tr": "Lansman / ürün ya da proje başlangıcı"
+  },
+  {
+   "id": 38,
+   "tur": "html",
+   "tr": "İş görüşmesi / önemli toplantı"
+  },
+  {
+   "id": 39,
+   "tur": "html",
+   "tr": "Önemli bir yolculuğa çıkış"
+  },
+  {
+   "id": 40,
+   "tur": "html",
+   "tr": "Büyük alım / yatırım kararı"
+  },
+  {
+   "id": 41,
+   "tur": "html",
+   "tr": "En erken tarih *"
+  },
+  {
+   "id": 42,
+   "tur": "html",
+   "tr": "En geç tarih *"
+  },
+  {
+   "id": 43,
+   "tur": "html",
+   "tr": "Aralık en az 3 gün, en fazla 6 ay olabilir. Aralık genişledikçe daha güçlü bir an bulma şansı artar."
+  },
+  {
+   "id": 44,
+   "tur": "html",
+   "tr": "İşin yapılacağı şehir *"
+  },
+  {
+   "id": 45,
+   "tur": "attr",
+   "tr": "Şehir, Ülke (örn: İzmir, Türkiye)",
+   "ad": "placeholder"
+  },
+  {
+   "id": 46,
+   "tur": "html",
+   "tr": "Günlük en erken saat"
+  },
+  {
+   "id": 47,
+   "tur": "html",
+   "tr": "Günlük en geç saat"
+  },
+  {
+   "id": 48,
+   "tur": "html",
+   "tr": "Boş bırakırsan işin türüne uygun saatler taranır (ör. nikâh için 10:00–20:00)."
+  },
+  {
+   "id": 49,
+   "tur": "html",
+   "tr": "\n      <input type=\"checkbox\" id=\"sKisisel\" style=\"width:auto;margin-top:3px;flex:none\" checked>\n      <span style=\"font-size:13px\">Seçimi <strong>kendi doğum haritama göre kişiselleştir</strong> (önerilir — doğum tarihi, saati ve yeri gerekir)</span>\n    "
+  },
+  {
+   "id": 50,
+   "tur": "html",
+   "tr": "Doğumdaki tam adın *"
+  },
+  {
+   "id": 51,
+   "tur": "attr",
+   "tr": "Nüfusta kayıtlı ad ve soyad (örn: Ayşe Nur Yılmaz)",
+   "ad": "placeholder"
+  },
+  {
+   "id": 52,
+   "tur": "html",
+   "tr": "Numeroloji hesapları nüfusta kayıtlı ilk adına göre yapılır. Soyadın değiştiyse doğumdaki soyadını yaz."
+  },
+  {
+   "id": 53,
+   "tur": "html",
+   "tr": "Doğum Tarihi *"
+  },
+  {
+   "id": 54,
+   "tur": "html",
+   "tr": "Saat * (bilmiyorsan 12:00)"
+  },
+  {
+   "id": 55,
+   "tur": "html",
+   "tr": "Cinsiyet"
+  },
+  {
+   "id": 56,
+   "tur": "html",
+   "tr": "Kadın"
+  },
+  {
+   "id": 57,
+   "tur": "html",
+   "tr": "Erkek"
+  },
+  {
+   "id": 58,
+   "tur": "html",
+   "tr": "Doğum Yeri *"
+  },
+  {
+   "id": 59,
+   "tur": "attr",
+   "tr": "Şehir, Ülke (örn: İstanbul, Türkiye)",
+   "ad": "placeholder"
+  },
+  {
+   "id": 60,
+   "tur": "html",
+   "tr": "Şu an yaşadığın şehir (isteğe bağlı)"
+  },
+  {
+   "id": 61,
+   "tur": "attr",
+   "tr": "Şehir, Ülke",
+   "ad": "placeholder"
+  },
+  {
+   "id": 62,
+   "tur": "html",
+   "tr": "Aklındaki şehirler (isteğe bağlı, en fazla 3)"
+  },
+  {
+   "id": 63,
+   "tur": "attr",
+   "tr": "Virgülle ayır: Berlin, Lizbon, İzmir",
+   "ad": "placeholder"
+  },
+  {
+   "id": 64,
+   "tur": "html",
+   "tr": "Taşınmayı, okumayı ya da tatil yapmayı düşündüğün şehirleri yazarsan, raporda her birinin sana ne getireceğini ayrıca net olarak söyleriz."
+  },
+  {
+   "id": 65,
+   "tur": "html",
+   "tr": "İlişki Durumun *"
+  },
+  {
+   "id": 66,
+   "tur": "html",
+   "tr": "Partner Bilgileri"
+  },
+  {
+   "id": 67,
+   "tur": "html",
+   "tr": "Partner Ad Soyad *"
+  },
+  {
+   "id": 68,
+   "tur": "attr",
+   "tr": "Partnerin adı soyadı",
+   "ad": "placeholder"
+  },
+  {
+   "id": 69,
+   "tur": "html",
+   "tr": "Doğum Tarihi *"
+  },
+  {
+   "id": 70,
+   "tur": "html",
+   "tr": "Saat"
+  },
+  {
+   "id": 71,
+   "tur": "html",
+   "tr": "Doğum Yeri *"
+  },
+  {
+   "id": 72,
+   "tur": "attr",
+   "tr": "Şehir, Ülke",
+   "ad": "placeholder"
+  },
+  {
+   "id": 73,
+   "tur": "html",
+   "tr": "Cevabını nasıl almak istersin?"
+  },
+  {
+   "id": 74,
+   "tur": "html",
+   "tr": "📄 PDF rapor"
+  },
+  {
+   "id": 75,
+   "tur": "html",
+   "tr": "🎙️ Sesli anlatım"
+  },
+  {
+   "id": 76,
+   "tur": "html",
+   "tr": "🎙️ Haritana bakıp cevabını yaklaşık 5 dakikalık bir <strong>ses kaydıyla</strong> anlatırız. Kayıt hazır olduğunda seçtiğin yoldan sana ulaşır."
+  },
+  {
+   "id": 77,
+   "tur": "html",
+   "tr": "Ses kaydını nereden almak istersin? *"
+  },
+  {
+   "id": 78,
+   "tur": "html",
+   "tr": "E-posta (yukarıdaki adrese)"
+  },
+  {
+   "id": 79,
+   "tur": "html",
+   "tr": "WhatsApp"
+  },
+  {
+   "id": 80,
+   "tur": "html",
+   "tr": "Instagram"
+  },
+  {
+   "id": 81,
+   "tur": "html",
+   "tr": "RAPORUNU SİPARİŞ ET →"
+  },
+  {
+   "id": 82,
+   "tur": "html",
+   "tr": "\n    <input type=\"checkbox\" id=\"consent\" style=\"width:auto;margin-top:3px;flex:none\">\n    <span style=\"font-size:12.5px;color:var(--muted)\">\n      <a href=\"gizlilik-kvkk.html\" target=\"_blank\" style=\"color:var(--gold)\">KVKK Aydınlatma Metni & Gizlilik Politikası</a>'nı ve\n      <a href=\"mesafeli-satis.html\" target=\"_blank\" style=\"color:var(--gold)\">Mesafeli Satış Sözleşmesi</a>'ni okudum; kişisel verilerimin (ve ilişki raporlarında partner bilgilerinin) rapor amacıyla işlenmesini kabul ediyorum.\n    </span>\n  "
+  },
+  {
+   "id": 83,
+   "tur": "html",
+   "tr": "🔒 Sonraki adımda güvenli <strong>Shopier</strong> ödeme sayfasına yönlendirileceksin. Ödeme ekranında da <strong>aynı e-posta adresini</strong> kullan ki raporun sana ulaşsın."
+  },
+  {
+   "id": 84,
+   "tur": "js",
+   "tr": "\"Haritanı Tanı Raporu\"",
+   "baglam": "  natal:        { name: \"Haritanı Tanı Raporu\",       price: 400 },"
+  },
+  {
+   "id": 85,
+   "tur": "js",
+   "tr": "\"Çocuğunu Tanı Raporu\"",
+   "baglam": "  cocuk:        { name: \"Çocuğunu Tanı Raporu\",        price: 400 },"
+  },
+  {
+   "id": 86,
+   "tur": "js",
+   "tr": "\"Solar Return Raporu\"",
+   "baglam": "  solar_return: { name: \"Solar Return Raporu\",        price: 200 },"
+  },
+  {
+   "id": 87,
+   "tur": "js",
+   "tr": "\"Lunar Return Raporu\"",
+   "baglam": "  lunar_return: { name: \"Lunar Return Raporu\",        price: 120 },"
+  },
+  {
+   "id": 88,
+   "tur": "js",
+   "tr": "\"Sinastri Raporu\"",
+   "baglam": "  sinastri:     { name: \"Sinastri Raporu\",            price: 400 },"
+  },
+  {
+   "id": 89,
+   "tur": "js",
+   "tr": "\"Kader Matrisi Raporu\"",
+   "baglam": "  matrix:       { name: \"Kader Matrisi Raporu\",       price: 300 },"
+  },
+  {
+   "id": 90,
+   "tur": "js",
+   "tr": "\"Kader Matrisi Uyum Raporu\"",
+   "baglam": "  matrix_uyum:  { name: \"Kader Matrisi Uyum Raporu\",  price: 400 },"
+  },
+  {
+   "id": 91,
+   "tur": "js",
+   "tr": "\"Transit Raporu\"",
+   "baglam": "  transit:      { name: \"Transit Raporu\",             price: 250 },"
+  },
+  {
+   "id": 92,
+   "tur": "js",
+   "tr": "\"Soru Astrolojisi (Horary) Raporu\"",
+   "baglam": "  horary:       { name: \"Soru Astrolojisi (Horary) Raporu\", price: 350 },"
+  },
+  {
+   "id": 93,
+   "tur": "js",
+   "tr": "\"Astrokartografi — Dünyada Senin Yerin\"",
+   "baglam": "  astrokartografi: { name: \"Astrokartografi — Dünyada Senin Yerin\", price: 450 },"
+  },
+  {
+   "id": 94,
+   "tur": "js",
+   "tr": "\"Seçim Astrolojisi — En Uygun Tarih\"",
+   "baglam": "  secim:        { name: \"Seçim Astrolojisi — En Uygun Tarih\", price: 450 },"
+  },
+  {
+   "id": 95,
+   "tur": "js",
+   "tr": "\"İlişki Haritası (Kompozit + Davison)\"",
+   "baglam": "  iliski_haritasi: { name: \"İlişki Haritası (Kompozit + Davison)\", price: 400 },"
+  },
+  {
+   "id": 96,
+   "tur": "js",
+   "tr": "\"Kariyer ve Meslek Haritası\"",
+   "baglam": "  kariyer:      { name: \"Kariyer ve Meslek Haritası\", price: 350 },"
+  },
+  {
+   "id": 97,
+   "tur": "js",
+   "tr": "\"Aşk Haritası\"",
+   "baglam": "  ask:          { name: \"Aşk Haritası\", price: 350 },"
+  },
+  {
+   "id": 98,
+   "tur": "js",
+   "tr": "\"Vedik Doğum Haritası\"",
+   "baglam": "  vedik:        { name: \"Vedik Doğum Haritası\", price: 350 },"
+  },
+  {
+   "id": 99,
+   "tur": "js",
+   "tr": "\"Progresyon — Ruhsal Olgunlaşma Haritası\"",
+   "baglam": "  progresyon:   { name: \"Progresyon — Ruhsal Olgunlaşma Haritası\", price: 300 },"
+  },
+  {
+   "id": 100,
+   "tur": "js",
+   "tr": "\"Karmik Harita\"",
+   "baglam": "  karmik:       { name: \"Karmik Harita\", price: 300 },"
+  },
+  {
+   "id": 101,
+   "tur": "js",
+   "tr": "\"Kişisel Numeroloji Raporu\"",
+   "baglam": "  numeroloji:   { name: \"Kişisel Numeroloji Raporu\", price: 250 },"
+  },
+  {
+   "id": 102,
+   "tur": "js",
+   "tr": "\"İş Pusulası — Yapılacak İş ve Adım Adım Planı\"",
+   "baglam": "  pusula_is:     { name: \"İş Pusulası — Yapılacak İş ve Adım Adım Planı\", price: 590 },"
+  },
+  {
+   "id": 103,
+   "tur": "js",
+   "tr": "\"Aşk Pusulası — İlişki Yol Planı\"",
+   "baglam": "  pusula_ask:    { name: \"Aşk Pusulası — İlişki Yol Planı\", price: 590 },"
+  },
+  {
+   "id": 104,
+   "tur": "js",
+   "tr": "\"Para Pusulası — Kazanç ve Birikim Planı\"",
+   "baglam": "  pusula_para:   { name: \"Para Pusulası — Kazanç ve Birikim Planı\", price: 590 },"
+  },
+  {
+   "id": 105,
+   "tur": "js",
+   "tr": "\"Yetenek Pusulası — Beceri ve Öğrenme Planı\"",
+   "baglam": "  pusula_beceri: { name: \"Yetenek Pusulası — Beceri ve Öğrenme Planı\", price: 590 },"
+  },
+  {
+   "id": 106,
+   "tur": "js",
+   "tr": "\"Yaşam Pusulası — Günlük Düzen ve Yaşam Alanı Planı\"",
+   "baglam": "  pusula_yasam:  { name: \"Yaşam Pusulası — Günlük Düzen ve Yaşam Alanı Planı\", price: 590 },"
+  },
+  {
+   "id": 107,
+   "tur": "js",
+   "tr": "\"Altın Pusula — Hayatının Bütün Yol Planı\"",
+   "baglam": "  pusula_butun:  { name: \"Altın Pusula — Hayatının Bütün Yol Planı\", price: 1490 }"
+  },
+  {
+   "id": 108,
+   "tur": "js",
+   "tr": "\"Şu an yaşadığın şehir\"",
+   "baglam": "  sehir:      { soru:\"Şu an yaşadığın şehir\", tip:\"kisa\", yer:\"örn: İzmir\" },"
+  },
+  {
+   "id": 109,
+   "tur": "js",
+   "tr": "\"örn: İzmir\"",
+   "baglam": "  sehir:      { soru:\"Şu an yaşadığın şehir\", tip:\"kisa\", yer:\"örn: İzmir\" },"
+  },
+  {
+   "id": 110,
+   "tur": "js",
+   "tr": "\"Şu anki durumun\"",
+   "baglam": "  durum:      { soru:\"Şu anki durumun\", sec:[\"Çalışıyorum (maaşlı)\",\"Kendi işimi yapıyorum\",\"Öğrenciyim\",\"İş arıyorum\""
+  },
+  {
+   "id": 111,
+   "tur": "js",
+   "tr": "\"Çalışıyorum (maaşlı)\"",
+   "baglam": "  durum:      { soru:\"Şu anki durumun\", sec:[\"Çalışıyorum (maaşlı)\",\"Kendi işimi yapıyorum\",\"Öğrenciyim\",\"İş arıyorum\",\"Çalışmıyorum / ev hayatı\",\""
+  },
+  {
+   "id": 112,
+   "tur": "js",
+   "tr": "\"Kendi işimi yapıyorum\"",
+   "baglam": "  durum:      { soru:\"Şu anki durumun\", sec:[\"Çalışıyorum (maaşlı)\",\"Kendi işimi yapıyorum\",\"Öğrenciyim\",\"İş arıyorum\",\"Çalışmıyorum / ev hayatı\",\"Emekliyim\"] },"
+  },
+  {
+   "id": 113,
+   "tur": "js",
+   "tr": "\"Öğrenciyim\"",
+   "baglam": "  durum:      { soru:\"Şu anki durumun\", sec:[\"Çalışıyorum (maaşlı)\",\"Kendi işimi yapıyorum\",\"Öğrenciyim\",\"İş arıyorum\",\"Çalışmıyorum / ev hayatı\",\"Emekliyim\"] },"
+  },
+  {
+   "id": 114,
+   "tur": "js",
+   "tr": "\"İş arıyorum\"",
+   "baglam": "  durum:      { soru:\"Şu anki durumun\", sec:[\"Çalışıyorum (maaşlı)\",\"Kendi işimi yapıyorum\",\"Öğrenciyim\",\"İş arıyorum\",\"Çalışmıyorum / ev hayatı\",\"Emekliyim\"] },"
+  },
+  {
+   "id": 115,
+   "tur": "js",
+   "tr": "\"Çalışmıyorum / ev hayatı\"",
+   "baglam": "  durum:      { soru:\"Şu anki durumun\", sec:[\"Çalışıyorum (maaşlı)\",\"Kendi işimi yapıyorum\",\"Öğrenciyim\",\"İş arıyorum\",\"Çalışmıyorum / ev hayatı\",\"Emekliyim\"] },"
+  },
+  {
+   "id": 116,
+   "tur": "js",
+   "tr": "\"Emekliyim\"",
+   "baglam": "m:      { soru:\"Şu anki durumun\", sec:[\"Çalışıyorum (maaşlı)\",\"Kendi işimi yapıyorum\",\"Öğrenciyim\",\"İş arıyorum\",\"Çalışmıyorum / ev hayatı\",\"Emekliyim\"] },"
+  },
+  {
+   "id": 117,
+   "tur": "js",
+   "tr": "\"Şu an ne iş yapıyorsun, ne okudun?\"",
+   "baglam": "  isEgitim:   { soru:\"Şu an ne iş yapıyorsun, ne okudun?\", tip:\"uzun\", yer:\"Kısaca anlat: mesleğin, kaç yıldır yaptığın, okuduğun bölüm…\""
+  },
+  {
+   "id": 118,
+   "tur": "js",
+   "tr": "\"Kısaca anlat: mesleğin, kaç yıldır yaptığın, okuduğun bölüm…\"",
+   "baglam": "  isEgitim:   { soru:\"Şu an ne iş yapıyorsun, ne okudun?\", tip:\"uzun\", yer:\"Kısaca anlat: mesleğin, kaç yıldır yaptığın, okuduğun bölüm…\" },"
+  },
+  {
+   "id": 119,
+   "tur": "js",
+   "tr": "\"Buna haftada ne kadar vakit ayırabilirsin?\"",
+   "baglam": "  saat:       { soru:\"Buna haftada ne kadar vakit ayırabilirsin?\", sec:[\"5 saatten az\",\"5–10 saat\",\"10–20 saat\",\"20 saatten fazla\"] },"
+  },
+  {
+   "id": 120,
+   "tur": "js",
+   "tr": "\"5 saatten az\"",
+   "baglam": "  saat:       { soru:\"Buna haftada ne kadar vakit ayırabilirsin?\", sec:[\"5 saatten az\",\"5–10 saat\",\"10–20 saat\",\"20 saatten fazla\"] },"
+  },
+  {
+   "id": 121,
+   "tur": "js",
+   "tr": "\"5–10 saat\"",
+   "baglam": "  saat:       { soru:\"Buna haftada ne kadar vakit ayırabilirsin?\", sec:[\"5 saatten az\",\"5–10 saat\",\"10–20 saat\",\"20 saatten fazla\"] },"
+  },
+  {
+   "id": 122,
+   "tur": "js",
+   "tr": "\"10–20 saat\"",
+   "baglam": "  saat:       { soru:\"Buna haftada ne kadar vakit ayırabilirsin?\", sec:[\"5 saatten az\",\"5–10 saat\",\"10–20 saat\",\"20 saatten fazla\"] },"
+  },
+  {
+   "id": 123,
+   "tur": "js",
+   "tr": "\"20 saatten fazla\"",
+   "baglam": "  saat:       { soru:\"Buna haftada ne kadar vakit ayırabilirsin?\", sec:[\"5 saatten az\",\"5–10 saat\",\"10–20 saat\",\"20 saatten fazla\"] },"
+  },
+  {
+   "id": 124,
+   "tur": "js",
+   "tr": "\"Başlangıç için ayırabileceğin para\"",
+   "baglam": "  butce:      { soru:\"Başlangıç için ayırabileceğin para\", sec:[\"Hiç ayıramam\",\"5.000 TL'ye kadar\",\"5.000–25.000 TL\",\"25.000–100.000 TL\","
+  },
+  {
+   "id": 125,
+   "tur": "js",
+   "tr": "\"Hiç ayıramam\"",
+   "baglam": "  butce:      { soru:\"Başlangıç için ayırabileceğin para\", sec:[\"Hiç ayıramam\",\"5.000 TL'ye kadar\",\"5.000–25.000 TL\",\"25.000–100.000 TL\",\"100.000 TL üstü\"] },"
+  },
+  {
+   "id": 126,
+   "tur": "js",
+   "tr": "\"5.000 TL'ye kadar\"",
+   "baglam": "  butce:      { soru:\"Başlangıç için ayırabileceğin para\", sec:[\"Hiç ayıramam\",\"5.000 TL'ye kadar\",\"5.000–25.000 TL\",\"25.000–100.000 TL\",\"100.000 TL üstü\"] },"
+  },
+  {
+   "id": 127,
+   "tur": "js",
+   "tr": "\"5.000–25.000 TL\"",
+   "baglam": "  butce:      { soru:\"Başlangıç için ayırabileceğin para\", sec:[\"Hiç ayıramam\",\"5.000 TL'ye kadar\",\"5.000–25.000 TL\",\"25.000–100.000 TL\",\"100.000 TL üstü\"] },"
+  },
+  {
+   "id": 128,
+   "tur": "js",
+   "tr": "\"25.000–100.000 TL\"",
+   "baglam": "  butce:      { soru:\"Başlangıç için ayırabileceğin para\", sec:[\"Hiç ayıramam\",\"5.000 TL'ye kadar\",\"5.000–25.000 TL\",\"25.000–100.000 TL\",\"100.000 TL üstü\"] },"
+  },
+  {
+   "id": 129,
+   "tur": "js",
+   "tr": "\"100.000 TL üstü\"",
+   "baglam": "  butce:      { soru:\"Başlangıç için ayırabileceğin para\", sec:[\"Hiç ayıramam\",\"5.000 TL'ye kadar\",\"5.000–25.000 TL\",\"25.000–100.000 TL\",\"100.000 TL üstü\"] },"
+  },
+  {
+   "id": 130,
+   "tur": "js",
+   "tr": "\"Elinde ne var?\"",
+   "baglam": "  eldekiler:  { soru:\"Elinde ne var?\", tip:\"uzun\", yer:\"Bildiğin işler, becerilerin, bilgisayar / araç / ekipman, san"
+  },
+  {
+   "id": 131,
+   "tur": "js",
+   "tr": "\"Bildiğin işler, becerilerin, bilgisayar / araç / ekipman, sana destek olabilecek çevren…\"",
+   "baglam": "  eldekiler:  { soru:\"Elinde ne var?\", tip:\"uzun\", yer:\"Bildiğin işler, becerilerin, bilgisayar / araç / ekipman, sana destek olabilecek çevren…\" },"
+  },
+  {
+   "id": 132,
+   "tur": "js",
+   "tr": "\"Kesinlikle yapmak istemediğin ya da yapamayacağın şeyler\"",
+   "baglam": "  istemedigi: { soru:\"Kesinlikle yapmak istemediğin ya da yapamayacağın şeyler\", tip:\"uzun\", yer:\"örn: kameraya çıkmak istemem, şehir değiştiremem, hafta sonu "
+  },
+  {
+   "id": 133,
+   "tur": "js",
+   "tr": "\"örn: kameraya çıkmak istemem, şehir değiştiremem, hafta sonu çalışamam…\"",
+   "baglam": "  istemedigi: { soru:\"Kesinlikle yapmak istemediğin ya da yapamayacağın şeyler\", tip:\"uzun\", yer:\"örn: kameraya çıkmak istemem, şehir değiştiremem, hafta sonu çalışamam…\" },"
+  },
+  {
+   "id": 134,
+   "tur": "js",
+   "tr": "\"Bir yıl sonra bu konuda ne değişmiş olsun istersin?\"",
+   "baglam": "  hedef:      { soru:\"Bir yıl sonra bu konuda ne değişmiş olsun istersin?\", tip:\"uzun\", yer:\"İçinden geldiği gibi yaz.\" },"
+  },
+  {
+   "id": 135,
+   "tur": "js",
+   "tr": "\"İçinden geldiği gibi yaz.\"",
+   "baglam": "  hedef:      { soru:\"Bir yıl sonra bu konuda ne değişmiş olsun istersin?\", tip:\"uzun\", yer:\"İçinden geldiği gibi yaz.\" },"
+  },
+  {
+   "id": 136,
+   "tur": "js",
+   "tr": "\"İlişkilerde seni en çok ne zorluyor, şu an durum ne?\"",
+   "baglam": "  askDurum:   { soru:\"İlişkilerde seni en çok ne zorluyor, şu an durum ne?\", tip:\"uzun\", yer:\"İçinden geldiği gibi anlat; ne kadar açık yazarsan plan o kad"
+  },
+  {
+   "id": 137,
+   "tur": "js",
+   "tr": "\"İçinden geldiği gibi anlat; ne kadar açık yazarsan plan o kadar sana göre olur.\"",
+   "baglam": "  askDurum:   { soru:\"İlişkilerde seni en çok ne zorluyor, şu an durum ne?\", tip:\"uzun\", yer:\"İçinden geldiği gibi anlat; ne kadar açık yazarsan plan o kadar sana göre olur.\" },"
+  },
+  {
+   "id": 138,
+   "tur": "js",
+   "tr": "\"Nasıl bir ilişki istiyorsun?\"",
+   "baglam": "  askIstek:   { soru:\"Nasıl bir ilişki istiyorsun?\", tip:\"uzun\", yer:\"Hayalindeki ilişkiyi birkaç cümleyle anlat.\" },"
+  },
+  {
+   "id": 139,
+   "tur": "js",
+   "tr": "\"Hayalindeki ilişkiyi birkaç cümleyle anlat.\"",
+   "baglam": "  askIstek:   { soru:\"Nasıl bir ilişki istiyorsun?\", tip:\"uzun\", yer:\"Hayalindeki ilişkiyi birkaç cümleyle anlat.\" },"
+  },
+  {
+   "id": 140,
+   "tur": "js",
+   "tr": "\"Gelir düzenin\"",
+   "baglam": "  gelir:      { soru:\"Gelir düzenin\", sec:[\"Düzenli maaşım var\",\"Gelirim düzensiz\",\"Şu an gelirim yok\"] },"
+  },
+  {
+   "id": 141,
+   "tur": "js",
+   "tr": "\"Düzenli maaşım var\"",
+   "baglam": "  gelir:      { soru:\"Gelir düzenin\", sec:[\"Düzenli maaşım var\",\"Gelirim düzensiz\",\"Şu an gelirim yok\"] },"
+  },
+  {
+   "id": 142,
+   "tur": "js",
+   "tr": "\"Gelirim düzensiz\"",
+   "baglam": "  gelir:      { soru:\"Gelir düzenin\", sec:[\"Düzenli maaşım var\",\"Gelirim düzensiz\",\"Şu an gelirim yok\"] },"
+  },
+  {
+   "id": 143,
+   "tur": "js",
+   "tr": "\"Şu an gelirim yok\"",
+   "baglam": "  gelir:      { soru:\"Gelir düzenin\", sec:[\"Düzenli maaşım var\",\"Gelirim düzensiz\",\"Şu an gelirim yok\"] },"
+  },
+  {
+   "id": 144,
+   "tur": "js",
+   "tr": "\"Paran en çok nereye gidiyor, seni en çok ne zorluyor?\"",
+   "baglam": "  paraSorun:  { soru:\"Paran en çok nereye gidiyor, seni en çok ne zorluyor?\", tip:\"uzun\", yer:\"örn: ay sonunu getiremiyorum, biriktiremiyorum, borç ödüyorum"
+  },
+  {
+   "id": 145,
+   "tur": "js",
+   "tr": "\"örn: ay sonunu getiremiyorum, biriktiremiyorum, borç ödüyorum, ne kazansam harcıyorum…\"",
+   "baglam": "  paraSorun:  { soru:\"Paran en çok nereye gidiyor, seni en çok ne zorluyor?\", tip:\"uzun\", yer:\"örn: ay sonunu getiremiyorum, biriktiremiyorum, borç ödüyorum, ne kazansam harcıyorum…\" },"
+  },
+  {
+   "id": 146,
+   "tur": "js",
+   "tr": "\"Birikim durumun\"",
+   "baglam": "  birikim:    { soru:\"Birikim durumun\", sec:[\"Hiç birikimim yok\",\"Biraz var\",\"Düzenli biriktiriyorum\"] },"
+  },
+  {
+   "id": 147,
+   "tur": "js",
+   "tr": "\"Hiç birikimim yok\"",
+   "baglam": "  birikim:    { soru:\"Birikim durumun\", sec:[\"Hiç birikimim yok\",\"Biraz var\",\"Düzenli biriktiriyorum\"] },"
+  },
+  {
+   "id": 148,
+   "tur": "js",
+   "tr": "\"Biraz var\"",
+   "baglam": "  birikim:    { soru:\"Birikim durumun\", sec:[\"Hiç birikimim yok\",\"Biraz var\",\"Düzenli biriktiriyorum\"] },"
+  },
+  {
+   "id": 149,
+   "tur": "js",
+   "tr": "\"Düzenli biriktiriyorum\"",
+   "baglam": "  birikim:    { soru:\"Birikim durumun\", sec:[\"Hiç birikimim yok\",\"Biraz var\",\"Düzenli biriktiriyorum\"] },"
+  },
+  {
+   "id": 150,
+   "tur": "js",
+   "tr": "\"Kiminle yaşıyorsun?\"",
+   "baglam": "  kimle:      { soru:\"Kiminle yaşıyorsun?\", sec:[\"Yalnız\",\"Ailemle\",\"Eşimle / partnerimle\",\"Ev arkadaşımla\",\"Çocuklarımla\""
+  },
+  {
+   "id": 151,
+   "tur": "js",
+   "tr": "\"Yalnız\"",
+   "baglam": "  kimle:      { soru:\"Kiminle yaşıyorsun?\", sec:[\"Yalnız\",\"Ailemle\",\"Eşimle / partnerimle\",\"Ev arkadaşımla\",\"Çocuklarımla\"] },"
+  },
+  {
+   "id": 152,
+   "tur": "js",
+   "tr": "\"Ailemle\"",
+   "baglam": "  kimle:      { soru:\"Kiminle yaşıyorsun?\", sec:[\"Yalnız\",\"Ailemle\",\"Eşimle / partnerimle\",\"Ev arkadaşımla\",\"Çocuklarımla\"] },"
+  },
+  {
+   "id": 153,
+   "tur": "js",
+   "tr": "\"Eşimle / partnerimle\"",
+   "baglam": "  kimle:      { soru:\"Kiminle yaşıyorsun?\", sec:[\"Yalnız\",\"Ailemle\",\"Eşimle / partnerimle\",\"Ev arkadaşımla\",\"Çocuklarımla\"] },"
+  },
+  {
+   "id": 154,
+   "tur": "js",
+   "tr": "\"Ev arkadaşımla\"",
+   "baglam": "  kimle:      { soru:\"Kiminle yaşıyorsun?\", sec:[\"Yalnız\",\"Ailemle\",\"Eşimle / partnerimle\",\"Ev arkadaşımla\",\"Çocuklarımla\"] },"
+  },
+  {
+   "id": 155,
+   "tur": "js",
+   "tr": "\"Çocuklarımla\"",
+   "baglam": "  kimle:      { soru:\"Kiminle yaşıyorsun?\", sec:[\"Yalnız\",\"Ailemle\",\"Eşimle / partnerimle\",\"Ev arkadaşımla\",\"Çocuklarımla\"] },"
+  },
+  {
+   "id": 156,
+   "tur": "js",
+   "tr": "\"Bir günün nasıl geçiyor?\"",
+   "baglam": "  gunluk:     { soru:\"Bir günün nasıl geçiyor?\", tip:\"uzun\", yer:\"Kaçta kalkıyorsun, iş / okul düzenin nasıl, akşamların nasıl "
+  },
+  {
+   "id": 157,
+   "tur": "js",
+   "tr": "\"Kaçta kalkıyorsun, iş / okul düzenin nasıl, akşamların nasıl geçiyor…\"",
+   "baglam": "  gunluk:     { soru:\"Bir günün nasıl geçiyor?\", tip:\"uzun\", yer:\"Kaçta kalkıyorsun, iş / okul düzenin nasıl, akşamların nasıl geçiyor…\" },"
+  },
+  {
+   "id": 158,
+   "tur": "js",
+   "tr": "\"Seni en çok yoran, değiştirmek istediğin şey\"",
+   "baglam": "  yoran:      { soru:\"Seni en çok yoran, değiştirmek istediğin şey\", tip:\"uzun\", yer:\"İçinden geldiği gibi yaz.\" },"
+  },
+  {
+   "id": 159,
+   "tur": "js",
+   "tr": "\"İçinden geldiği gibi yaz.\"",
+   "baglam": "  yoran:      { soru:\"Seni en çok yoran, değiştirmek istediğin şey\", tip:\"uzun\", yer:\"İçinden geldiği gibi yaz.\" },"
+  },
+  {
+   "id": 160,
+   "tur": "js",
+   "tr": "\"Taşınmayı ya da şehir değiştirmeyi düşünüyor musun? Nereye?\"",
+   "baglam": "  tasinma:    { soru:\"Taşınmayı ya da şehir değiştirmeyi düşünüyor musun? Nereye?\", tip:\"kisa\", yer:\"Düşünmüyorsan boş bırak\" },"
+  },
+  {
+   "id": 161,
+   "tur": "js",
+   "tr": "\"Düşünmüyorsan boş bırak\"",
+   "baglam": "  tasinma:    { soru:\"Taşınmayı ya da şehir değiştirmeyi düşünüyor musun? Nereye?\", tip:\"kisa\", yer:\"Düşünmüyorsan boş bırak\" },"
+  },
+  {
+   "id": 162,
+   "tur": "js",
+   "tr": "\"Eklemek istediğin başka bir şey\"",
+   "baglam": "  ekNot:      { soru:\"Eklemek istediğin başka bir şey\", tip:\"uzun\", yer:\"Bilmemizi istediğin her şey.\" }"
+  },
+  {
+   "id": 163,
+   "tur": "js",
+   "tr": "\"Bilmemizi istediğin her şey.\"",
+   "baglam": "  ekNot:      { soru:\"Eklemek istediğin başka bir şey\", tip:\"uzun\", yer:\"Bilmemizi istediğin her şey.\" }"
+  },
+  {
+   "id": 164,
+   "tur": "js",
+   "tr": "\"saat\"",
+   "baglam": "const PUSULA_OZEL = {\"is\": {\"saat\": {\"soru\": \"Bu işe haftada ne kadar vakit ayırabilirsin?\"}, \"hedef\": {\"soru\": \"B"
+  },
+  {
+   "id": 165,
+   "tur": "js",
+   "tr": "\"Bu işe haftada ne kadar vakit ayırabilirsin?\"",
+   "baglam": "const PUSULA_OZEL = {\"is\": {\"saat\": {\"soru\": \"Bu işe haftada ne kadar vakit ayırabilirsin?\"}, \"hedef\": {\"soru\": \"Bir yıl sonra iş hayatında ne değişmiş olsun istersin?\", \""
+  },
+  {
+   "id": 166,
+   "tur": "js",
+   "tr": "\"Bir yıl sonra iş hayatında ne değişmiş olsun istersin?\"",
+   "baglam": "const PUSULA_OZEL = {\"is\": {\"saat\": {\"soru\": \"Bu işe haftada ne kadar vakit ayırabilirsin?\"}, \"hedef\": {\"soru\": \"Bir yıl sonra iş hayatında ne değişmiş olsun istersin?\", \"yer\": \"örn: işimi değiştirmiş olmak, ek gelirim olsun, kendi işimi kurmuş olm"
+  },
+  {
+   "id": 167,
+   "tur": "js",
+   "tr": "\"örn: işimi değiştirmiş olmak, ek gelirim olsun, kendi işimi kurmuş olmak, daha az yorulup aynı parayı kazanmak…\"",
+   "baglam": "\"soru\": \"Bu işe haftada ne kadar vakit ayırabilirsin?\"}, \"hedef\": {\"soru\": \"Bir yıl sonra iş hayatında ne değişmiş olsun istersin?\", \"yer\": \"örn: işimi değiştirmiş olmak, ek gelirim olsun, kendi işimi kurmuş olmak, daha az yorulup aynı parayı kazanmak…\"}, \"istemedigi\": {\"soru\": \"İş konusunda kesinlikle yapmak istemediğin ya da yapa"
+  },
+  {
+   "id": 168,
+   "tur": "js",
+   "tr": "\"İş konusunda kesinlikle yapmak istemediğin ya da yapamayacağın şeyler\"",
+   "baglam": " \"örn: işimi değiştirmiş olmak, ek gelirim olsun, kendi işimi kurmuş olmak, daha az yorulup aynı parayı kazanmak…\"}, \"istemedigi\": {\"soru\": \"İş konusunda kesinlikle yapmak istemediğin ya da yapamayacağın şeyler\", \"yer\": \"örn: kameraya çıkmak istemem, şehir değiştiremem, hafta sonu çalışamam"
+  },
+  {
+   "id": 169,
+   "tur": "js",
+   "tr": "\"örn: kameraya çıkmak istemem, şehir değiştiremem, hafta sonu çalışamam, satış yapamam…\"",
+   "baglam": " az yorulup aynı parayı kazanmak…\"}, \"istemedigi\": {\"soru\": \"İş konusunda kesinlikle yapmak istemediğin ya da yapamayacağın şeyler\", \"yer\": \"örn: kameraya çıkmak istemem, şehir değiştiremem, hafta sonu çalışamam, satış yapamam…\"}}, \"ask\": {\"hedef\": {\"soru\": \"Bir yıl sonra aşk hayatında ne değişmiş olsun ist"
+  },
+  {
+   "id": 170,
+   "tur": "js",
+   "tr": "\"Bir yıl sonra aşk hayatında ne değişmiş olsun istersin?\"",
+   "baglam": "cağın şeyler\", \"yer\": \"örn: kameraya çıkmak istemem, şehir değiştiremem, hafta sonu çalışamam, satış yapamam…\"}}, \"ask\": {\"hedef\": {\"soru\": \"Bir yıl sonra aşk hayatında ne değişmiş olsun istersin?\", \"yer\": \"örn: güvenebildiğim biriyle olmak, evliliğimde daha az kavga, eskiyi t"
+  },
+  {
+   "id": 171,
+   "tur": "js",
+   "tr": "\"örn: güvenebildiğim biriyle olmak, evliliğimde daha az kavga, eskiyi tamamen geride bırakmak, kendimi yalnız hissetmemek…\"",
+   "baglam": "remem, hafta sonu çalışamam, satış yapamam…\"}}, \"ask\": {\"hedef\": {\"soru\": \"Bir yıl sonra aşk hayatında ne değişmiş olsun istersin?\", \"yer\": \"örn: güvenebildiğim biriyle olmak, evliliğimde daha az kavga, eskiyi tamamen geride bırakmak, kendimi yalnız hissetmemek…\"}, \"istemedigi\": {\"soru\": \"Bir ilişkide asla kabul etmeyeceğin ya da yapamayacağ"
+  },
+  {
+   "id": 172,
+   "tur": "js",
+   "tr": "\"Bir ilişkide asla kabul etmeyeceğin ya da yapamayacağın şeyler\"",
+   "baglam": "enebildiğim biriyle olmak, evliliğimde daha az kavga, eskiyi tamamen geride bırakmak, kendimi yalnız hissetmemek…\"}, \"istemedigi\": {\"soru\": \"Bir ilişkide asla kabul etmeyeceğin ya da yapamayacağın şeyler\", \"yer\": \"örn: uzak mesafe olmaz, tanışma uygulaması kullanmam, şehir değiştirem"
+  },
+  {
+   "id": 173,
+   "tur": "js",
+   "tr": "\"örn: uzak mesafe olmaz, tanışma uygulaması kullanmam, şehir değiştiremem, çocuk istemiyorum, ailemden uzaklaşamam…\"",
+   "baglam": "de bırakmak, kendimi yalnız hissetmemek…\"}, \"istemedigi\": {\"soru\": \"Bir ilişkide asla kabul etmeyeceğin ya da yapamayacağın şeyler\", \"yer\": \"örn: uzak mesafe olmaz, tanışma uygulaması kullanmam, şehir değiştiremem, çocuk istemiyorum, ailemden uzaklaşamam…\"}, \"ekNot\": {\"yer\": \"Bilmemizi istediğin her şey: geçmiş bir ilişki, ailenin tut"
+  },
+  {
+   "id": 174,
+   "tur": "js",
+   "tr": "\"Bilmemizi istediğin her şey: geçmiş bir ilişki, ailenin tutumu, çocuğun olup olmadığı…\"",
+   "baglam": "r\": \"örn: uzak mesafe olmaz, tanışma uygulaması kullanmam, şehir değiştiremem, çocuk istemiyorum, ailemden uzaklaşamam…\"}, \"ekNot\": {\"yer\": \"Bilmemizi istediğin her şey: geçmiş bir ilişki, ailenin tutumu, çocuğun olup olmadığı…\"}}, \"para\": {\"hedef\": {\"soru\": \"Bir yıl sonra para konusunda ne değişmiş olsun i"
+  },
+  {
+   "id": 175,
+   "tur": "js",
+   "tr": "\"Bir yıl sonra para konusunda ne değişmiş olsun istersin?\"",
+   "baglam": "\"}, \"ekNot\": {\"yer\": \"Bilmemizi istediğin her şey: geçmiş bir ilişki, ailenin tutumu, çocuğun olup olmadığı…\"}}, \"para\": {\"hedef\": {\"soru\": \"Bir yıl sonra para konusunda ne değişmiş olsun istersin?\", \"yer\": \"örn: borcum bitsin, kenarda üç aylık param olsun, ay sonunu rahat geti"
+  },
+  {
+   "id": 176,
+   "tur": "js",
+   "tr": "\"örn: borcum bitsin, kenarda üç aylık param olsun, ay sonunu rahat getireyim, ek gelirim olsun…\"",
+   "baglam": "i, ailenin tutumu, çocuğun olup olmadığı…\"}}, \"para\": {\"hedef\": {\"soru\": \"Bir yıl sonra para konusunda ne değişmiş olsun istersin?\", \"yer\": \"örn: borcum bitsin, kenarda üç aylık param olsun, ay sonunu rahat getireyim, ek gelirim olsun…\"}, \"isEgitim\": {\"soru\": \"Ne iş yapıyorsun, elinden ne gelir?\", \"yer\": \"Sana uygu"
+  },
+  {
+   "id": 177,
+   "tur": "js",
+   "tr": "\"Ne iş yapıyorsun, elinden ne gelir?\"",
+   "baglam": " istersin?\", \"yer\": \"örn: borcum bitsin, kenarda üç aylık param olsun, ay sonunu rahat getireyim, ek gelirim olsun…\"}, \"isEgitim\": {\"soru\": \"Ne iş yapıyorsun, elinden ne gelir?\", \"yer\": \"Sana uygun bir ek gelir yolu bulabilmemiz için kısaca yaz.\"}, \"istemed"
+  },
+  {
+   "id": 178,
+   "tur": "js",
+   "tr": "\"Sana uygun bir ek gelir yolu bulabilmemiz için kısaca yaz.\"",
+   "baglam": "da üç aylık param olsun, ay sonunu rahat getireyim, ek gelirim olsun…\"}, \"isEgitim\": {\"soru\": \"Ne iş yapıyorsun, elinden ne gelir?\", \"yer\": \"Sana uygun bir ek gelir yolu bulabilmemiz için kısaca yaz.\"}, \"istemedigi\": {\"soru\": \"Para konusunda yapmak istemediğin ya da yapamayacağın"
+  },
+  {
+   "id": 179,
+   "tur": "js",
+   "tr": "\"Para konusunda yapmak istemediğin ya da yapamayacağın şeyler\"",
+   "baglam": "\"soru\": \"Ne iş yapıyorsun, elinden ne gelir?\", \"yer\": \"Sana uygun bir ek gelir yolu bulabilmemiz için kısaca yaz.\"}, \"istemedigi\": {\"soru\": \"Para konusunda yapmak istemediğin ya da yapamayacağın şeyler\", \"yer\": \"örn: borç almak istemem, ek işte çalışamam, harcamalarımı tek tek yaza"
+  },
+  {
+   "id": 180,
+   "tur": "js",
+   "tr": "\"örn: borç almak istemem, ek işte çalışamam, harcamalarımı tek tek yazamam, eşimle ayrı hesap tutamam…\"",
+   "baglam": "k gelir yolu bulabilmemiz için kısaca yaz.\"}, \"istemedigi\": {\"soru\": \"Para konusunda yapmak istemediğin ya da yapamayacağın şeyler\", \"yer\": \"örn: borç almak istemem, ek işte çalışamam, harcamalarımı tek tek yazamam, eşimle ayrı hesap tutamam…\"}, \"ekNot\": {\"yer\": \"Bilmemizi istediğin her şey: bakmakla yükümlü olduğun kişil"
+  },
+  {
+   "id": 181,
+   "tur": "js",
+   "tr": "\"Bilmemizi istediğin her şey: bakmakla yükümlü olduğun kişiler, yaklaşan büyük bir harcama…\"",
+   "baglam": " şeyler\", \"yer\": \"örn: borç almak istemem, ek işte çalışamam, harcamalarımı tek tek yazamam, eşimle ayrı hesap tutamam…\"}, \"ekNot\": {\"yer\": \"Bilmemizi istediğin her şey: bakmakla yükümlü olduğun kişiler, yaklaşan büyük bir harcama…\"}}, \"beceri\": {\"saat\": {\"soru\": \"Öğrenmeye haftada ne kadar vakit ayırabilirsin?"
+  },
+  {
+   "id": 182,
+   "tur": "js",
+   "tr": "\"saat\"",
+   "baglam": "sap tutamam…\"}, \"ekNot\": {\"yer\": \"Bilmemizi istediğin her şey: bakmakla yükümlü olduğun kişiler, yaklaşan büyük bir harcama…\"}}, \"beceri\": {\"saat\": {\"soru\": \"Öğrenmeye haftada ne kadar vakit ayırabilirsin?\"}, \"butce\": {\"soru\":"
+  },
+  {
+   "id": 183,
+   "tur": "js",
+   "tr": "\"Öğrenmeye haftada ne kadar vakit ayırabilirsin?\"",
+   "baglam": "ekNot\": {\"yer\": \"Bilmemizi istediğin her şey: bakmakla yükümlü olduğun kişiler, yaklaşan büyük bir harcama…\"}}, \"beceri\": {\"saat\": {\"soru\": \"Öğrenmeye haftada ne kadar vakit ayırabilirsin?\"}, \"butce\": {\"soru\": \"Kurs ve kaynaklar için ayırabileceğin para\"}, \"eldekiler\":"
+  },
+  {
+   "id": 184,
+   "tur": "js",
+   "tr": "\"Kurs ve kaynaklar için ayırabileceğin para\"",
+   "baglam": " kişiler, yaklaşan büyük bir harcama…\"}}, \"beceri\": {\"saat\": {\"soru\": \"Öğrenmeye haftada ne kadar vakit ayırabilirsin?\"}, \"butce\": {\"soru\": \"Kurs ve kaynaklar için ayırabileceğin para\"}, \"eldekiler\": {\"soru\": \"Şimdiye kadar öğrendiklerin ve elindekiler\", \"yer\": \"B"
+  },
+  {
+   "id": 185,
+   "tur": "js",
+   "tr": "\"Şimdiye kadar öğrendiklerin ve elindekiler\"",
+   "baglam": " \"Öğrenmeye haftada ne kadar vakit ayırabilirsin?\"}, \"butce\": {\"soru\": \"Kurs ve kaynaklar için ayırabileceğin para\"}, \"eldekiler\": {\"soru\": \"Şimdiye kadar öğrendiklerin ve elindekiler\", \"yer\": \"Bildiğin diller, programlar, bitirdiğin kurslar, el becerilerin; bilgi"
+  },
+  {
+   "id": 186,
+   "tur": "js",
+   "tr": "\"Bildiğin diller, programlar, bitirdiğin kurslar, el becerilerin; bilgisayarın var mı…\"",
+   "baglam": "\"butce\": {\"soru\": \"Kurs ve kaynaklar için ayırabileceğin para\"}, \"eldekiler\": {\"soru\": \"Şimdiye kadar öğrendiklerin ve elindekiler\", \"yer\": \"Bildiğin diller, programlar, bitirdiğin kurslar, el becerilerin; bilgisayarın var mı…\"}, \"hedef\": {\"soru\": \"Bir yıl sonra ne yapabiliyor olmak istersin?\", \"yer\": \"örn"
+  },
+  {
+   "id": 187,
+   "tur": "js",
+   "tr": "\"Bir yıl sonra ne yapabiliyor olmak istersin?\"",
+   "baglam": "iklerin ve elindekiler\", \"yer\": \"Bildiğin diller, programlar, bitirdiğin kurslar, el becerilerin; bilgisayarın var mı…\"}, \"hedef\": {\"soru\": \"Bir yıl sonra ne yapabiliyor olmak istersin?\", \"yer\": \"örn: evden iş alabilmek, İngilizce derdimi anlatabilmek, işimde yüksel"
+  },
+  {
+   "id": 188,
+   "tur": "js",
+   "tr": "\"örn: evden iş alabilmek, İngilizce derdimi anlatabilmek, işimde yükselmek, kendi ürünümü satabilmek…\"",
+   "baglam": "amlar, bitirdiğin kurslar, el becerilerin; bilgisayarın var mı…\"}, \"hedef\": {\"soru\": \"Bir yıl sonra ne yapabiliyor olmak istersin?\", \"yer\": \"örn: evden iş alabilmek, İngilizce derdimi anlatabilmek, işimde yükselmek, kendi ürünümü satabilmek…\"}, \"istemedigi\": {\"soru\": \"Öğrenirken yapamayacağın ya da hiç sevmediğin şeyler\""
+  },
+  {
+   "id": 189,
+   "tur": "js",
+   "tr": "\"Öğrenirken yapamayacağın ya da hiç sevmediğin şeyler\"",
+   "baglam": "n?\", \"yer\": \"örn: evden iş alabilmek, İngilizce derdimi anlatabilmek, işimde yükselmek, kendi ürünümü satabilmek…\"}, \"istemedigi\": {\"soru\": \"Öğrenirken yapamayacağın ya da hiç sevmediğin şeyler\", \"yer\": \"örn: yüz yüze kursa gidemem, akşamları çalışamam, sayılarla aram yok, "
+  },
+  {
+   "id": 190,
+   "tur": "js",
+   "tr": "\"örn: yüz yüze kursa gidemem, akşamları çalışamam, sayılarla aram yok, uzun video izleyemem…\"",
+   "baglam": "ilmek, işimde yükselmek, kendi ürünümü satabilmek…\"}, \"istemedigi\": {\"soru\": \"Öğrenirken yapamayacağın ya da hiç sevmediğin şeyler\", \"yer\": \"örn: yüz yüze kursa gidemem, akşamları çalışamam, sayılarla aram yok, uzun video izleyemem…\"}}, \"yasam\": {\"hedef\": {\"soru\": \"Bir yıl sonra günlük hayatında ne değişmiş olsu"
+  },
+  {
+   "id": 191,
+   "tur": "js",
+   "tr": "\"Bir yıl sonra günlük hayatında ne değişmiş olsun istersin?\"",
+   "baglam": "eyler\", \"yer\": \"örn: yüz yüze kursa gidemem, akşamları çalışamam, sayılarla aram yok, uzun video izleyemem…\"}}, \"yasam\": {\"hedef\": {\"soru\": \"Bir yıl sonra günlük hayatında ne değişmiş olsun istersin?\", \"yer\": \"örn: sabahları yorgun kalkmamak, kendime ait bir köşem olsun, telefond"
+  },
+  {
+   "id": 192,
+   "tur": "js",
+   "tr": "\"örn: sabahları yorgun kalkmamak, kendime ait bir köşem olsun, telefonda daha az vakit, evde daha az gerginlik…\"",
+   "baglam": "ılarla aram yok, uzun video izleyemem…\"}}, \"yasam\": {\"hedef\": {\"soru\": \"Bir yıl sonra günlük hayatında ne değişmiş olsun istersin?\", \"yer\": \"örn: sabahları yorgun kalkmamak, kendime ait bir köşem olsun, telefonda daha az vakit, evde daha az gerginlik…\"}, \"durum\": {\"soru\": \"Çalışma durumun\"}, \"istemedigi\": {\"soru\": \"Değiştiremeyece"
+  },
+  {
+   "id": 193,
+   "tur": "js",
+   "tr": "\"Çalışma durumun\"",
+   "baglam": "\"yer\": \"örn: sabahları yorgun kalkmamak, kendime ait bir köşem olsun, telefonda daha az vakit, evde daha az gerginlik…\"}, \"durum\": {\"soru\": \"Çalışma durumun\"}, \"istemedigi\": {\"soru\": \"Değiştiremeyeceğin ya da değiştirmek istemediğin şeyl"
+  },
+  {
+   "id": 194,
+   "tur": "js",
+   "tr": "\"Değiştiremeyeceğin ya da değiştirmek istemediğin şeyler\"",
+   "baglam": "ndime ait bir köşem olsun, telefonda daha az vakit, evde daha az gerginlik…\"}, \"durum\": {\"soru\": \"Çalışma durumun\"}, \"istemedigi\": {\"soru\": \"Değiştiremeyeceğin ya da değiştirmek istemediğin şeyler\", \"yer\": \"örn: iş saatlerim sabit, taşınamam, sabah erken kalkamam, ailemle yaşa"
+  },
+  {
+   "id": 195,
+   "tur": "js",
+   "tr": "\"örn: iş saatlerim sabit, taşınamam, sabah erken kalkamam, ailemle yaşamak zorundayım…\"",
+   "baglam": "erginlik…\"}, \"durum\": {\"soru\": \"Çalışma durumun\"}, \"istemedigi\": {\"soru\": \"Değiştiremeyeceğin ya da değiştirmek istemediğin şeyler\", \"yer\": \"örn: iş saatlerim sabit, taşınamam, sabah erken kalkamam, ailemle yaşamak zorundayım…\"}, \"ekNot\": {\"yer\": \"Bilmemizi istediğin her şey: evde bakım verdiğin biri, vard"
+  },
+  {
+   "id": 196,
+   "tur": "js",
+   "tr": "\"Bilmemizi istediğin her şey: evde bakım verdiğin biri, vardiyalı iş, uzun yol…\"",
+   "baglam": "rmek istemediğin şeyler\", \"yer\": \"örn: iş saatlerim sabit, taşınamam, sabah erken kalkamam, ailemle yaşamak zorundayım…\"}, \"ekNot\": {\"yer\": \"Bilmemizi istediğin her şey: evde bakım verdiğin biri, vardiyalı iş, uzun yol…\"}}, \"butun\": {\"saat\": {\"soru\": \"İş ya da öğrenme için haftada ne kadar vakit ayı"
+  },
+  {
+   "id": 197,
+   "tur": "js",
+   "tr": "\"saat\"",
+   "baglam": "lemle yaşamak zorundayım…\"}, \"ekNot\": {\"yer\": \"Bilmemizi istediğin her şey: evde bakım verdiğin biri, vardiyalı iş, uzun yol…\"}}, \"butun\": {\"saat\": {\"soru\": \"İş ya da öğrenme için haftada ne kadar vakit ayırabilirsin?\"}, \"butc"
+  },
+  {
+   "id": 198,
+   "tur": "js",
+   "tr": "\"İş ya da öğrenme için haftada ne kadar vakit ayırabilirsin?\"",
+   "baglam": "undayım…\"}, \"ekNot\": {\"yer\": \"Bilmemizi istediğin her şey: evde bakım verdiğin biri, vardiyalı iş, uzun yol…\"}}, \"butun\": {\"saat\": {\"soru\": \"İş ya da öğrenme için haftada ne kadar vakit ayırabilirsin?\"}, \"butce\": {\"soru\": \"Yeni bir iş ya da kurs için ayırabileceğin para\"}, \"hedef\""
+  },
+  {
+   "id": 199,
+   "tur": "js",
+   "tr": "\"Yeni bir iş ya da kurs için ayırabileceğin para\"",
+   "baglam": "i, vardiyalı iş, uzun yol…\"}}, \"butun\": {\"saat\": {\"soru\": \"İş ya da öğrenme için haftada ne kadar vakit ayırabilirsin?\"}, \"butce\": {\"soru\": \"Yeni bir iş ya da kurs için ayırabileceğin para\"}, \"hedef\": {\"soru\": \"Bir yıl sonra hayatında en çok ne değişmiş olsun istersin?"
+  },
+  {
+   "id": 200,
+   "tur": "js",
+   "tr": "\"Bir yıl sonra hayatında en çok ne değişmiş olsun istersin?\"",
+   "baglam": "renme için haftada ne kadar vakit ayırabilirsin?\"}, \"butce\": {\"soru\": \"Yeni bir iş ya da kurs için ayırabileceğin para\"}, \"hedef\": {\"soru\": \"Bir yıl sonra hayatında en çok ne değişmiş olsun istersin?\", \"yer\": \"İş, ilişki, para, günlük hayat… hangisi önce geliyorsa onu yaz.\"}, \"is"
+  },
+  {
+   "id": 201,
+   "tur": "js",
+   "tr": "\"İş, ilişki, para, günlük hayat… hangisi önce geliyorsa onu yaz.\"",
+   "baglam": " \"Yeni bir iş ya da kurs için ayırabileceğin para\"}, \"hedef\": {\"soru\": \"Bir yıl sonra hayatında en çok ne değişmiş olsun istersin?\", \"yer\": \"İş, ilişki, para, günlük hayat… hangisi önce geliyorsa onu yaz.\"}, \"istemedigi\": {\"soru\": \"Kesinlikle yapmak istemediğin ya da yapamayacağın şey"
+  },
+  {
+   "id": 202,
+   "tur": "js",
+   "tr": "\"Kesinlikle yapmak istemediğin ya da yapamayacağın şeyler\"",
+   "baglam": "ında en çok ne değişmiş olsun istersin?\", \"yer\": \"İş, ilişki, para, günlük hayat… hangisi önce geliyorsa onu yaz.\"}, \"istemedigi\": {\"soru\": \"Kesinlikle yapmak istemediğin ya da yapamayacağın şeyler\", \"yer\": \"İş, ilişki, para ya da günlük hayatla ilgili: örn. şehir değiştiremem,"
+  },
+  {
+   "id": 203,
+   "tur": "js",
+   "tr": "\"İş, ilişki, para ya da günlük hayatla ilgili: örn. şehir değiştiremem, kameraya çıkmam, uzak mesafe ilişki olmaz, borç almam…\"",
+   "baglam": " günlük hayat… hangisi önce geliyorsa onu yaz.\"}, \"istemedigi\": {\"soru\": \"Kesinlikle yapmak istemediğin ya da yapamayacağın şeyler\", \"yer\": \"İş, ilişki, para ya da günlük hayatla ilgili: örn. şehir değiştiremem, kameraya çıkmam, uzak mesafe ilişki olmaz, borç almam…\"}, \"yoran\": {\"soru\": \"Günlük hayatında seni en çok yoran, değiştirmek istediğin "
+  },
+  {
+   "id": 204,
+   "tur": "js",
+   "tr": "\"Günlük hayatında seni en çok yoran, değiştirmek istediğin şey\"",
+   "baglam": "şki, para ya da günlük hayatla ilgili: örn. şehir değiştiremem, kameraya çıkmam, uzak mesafe ilişki olmaz, borç almam…\"}, \"yoran\": {\"soru\": \"Günlük hayatında seni en çok yoran, değiştirmek istediğin şey\"}, \"ekNot\": {\"yer\": \"Bilmemizi istediğin her şey.\"}}};"
+  },
+  {
+   "id": 205,
+   "tur": "js",
+   "tr": "\"Bilmemizi istediğin her şey.\"",
+   "baglam": "ak mesafe ilişki olmaz, borç almam…\"}, \"yoran\": {\"soru\": \"Günlük hayatında seni en çok yoran, değiştirmek istediğin şey\"}, \"ekNot\": {\"yer\": \"Bilmemizi istediğin her şey.\"}}};"
+  },
+  {
+   "id": 206,
+   "tur": "js",
+   "tr": "\"saat\"",
+   "baglam": "  is:     { zorunlu:[\"sehir\",\"durum\",\"isEgitim\",\"saat\",\"butce\",\"eldekiler\",\"hedef\"], istege:[\"istemedigi\",\"ekNot\"] },"
+  },
+  {
+   "id": 207,
+   "tur": "js",
+   "tr": "\"saat\"",
+   "baglam": "  beceri: { zorunlu:[\"sehir\",\"durum\",\"isEgitim\",\"saat\",\"butce\",\"hedef\"], istege:[\"eldekiler\",\"istemedigi\",\"ekNot\"] },"
+  },
+  {
+   "id": 208,
+   "tur": "js",
+   "tr": "\"saat\"",
+   "baglam": "  butun:  { zorunlu:[\"sehir\",\"durum\",\"isEgitim\",\"saat\",\"butce\",\"eldekiler\",\"gelir\",\"paraSorun\",\"askDurum\",\"kimle\",\"gunluk\",\"yoran\",\"he"
+  },
+  {
+   "id": 209,
+   "tur": "js",
+   "tr": "\" <span style='font-size:16px;color:var(--muted)'>tek seferlik</span>\"",
+   "baglam": "const fiyatYaz = f => { document.getElementById(\"price\").innerHTML = \"&#8378;\" + String(f).replace(/\\B(?=(\\d{3})+(?!\\d))/g, \".\") + \" <span style='font-size:16px;color:var(--muted)'>tek seferlik</span>\"; };"
+  },
+  {
+   "id": 210,
+   "tur": "js",
+   "tr": "\" <s style='font-size:20px;color:var(--muted)'>&#8378;\"",
+   "baglam": "  if (A.tanitimda()) document.getElementById(\"price\").innerHTML = \"&#8378;\" + A.bin(U.tanitim) + \" <s style='font-size:20px;color:var(--muted)'>&#8378;\" + A.bin(U.liste) + \"</s>\" +"
+  },
+  {
+   "id": 211,
+   "tur": "js",
+   "tr": "\"<div style='font-size:13px;color:var(--gold);margin-top:6px'>Tanıtım fiyatı\"",
+   "baglam": "    \"<div style='font-size:13px;color:var(--gold);margin-top:6px'>Tanıtım fiyatı\" + (A.bitis ? \" · \" + A.bitisYazi() + \"'a kadar\" : \" · ilk ay\") + \" — sonrasında"
+  },
+  {
+   "id": 212,
+   "tur": "js",
+   "tr": "\"'a kadar\"",
+   "baglam": "    \"<div style='font-size:13px;color:var(--gold);margin-top:6px'>Tanıtım fiyatı\" + (A.bitis ? \" · \" + A.bitisYazi() + \"'a kadar\" : \" · ilk ay\") + \" — sonrasında &#8378;\" + A.bin(U.liste) + \"</div>\";"
+  },
+  {
+   "id": 213,
+   "tur": "js",
+   "tr": "\" · ilk ay\"",
+   "baglam": "    \"<div style='font-size:13px;color:var(--gold);margin-top:6px'>Tanıtım fiyatı\" + (A.bitis ? \" · \" + A.bitisYazi() + \"'a kadar\" : \" · ilk ay\") + \" — sonrasında &#8378;\" + A.bin(U.liste) + \"</div>\";"
+  },
+  {
+   "id": 214,
+   "tur": "js",
+   "tr": "\" — sonrasında &#8378;\"",
+   "baglam": "iv style='font-size:13px;color:var(--gold);margin-top:6px'>Tanıtım fiyatı\" + (A.bitis ? \" · \" + A.bitisYazi() + \"'a kadar\" : \" · ilk ay\") + \" — sonrasında &#8378;\" + A.bin(U.liste) + \"</div>\";"
+  },
+  {
+   "id": 215,
+   "tur": "js",
+   "tr": "\"📄 PDF rapor · &#8378;\"",
+   "baglam": "  tb.querySelector('[data-t=\"pdf\"]').innerHTML = \"📄 PDF rapor · &#8378;\" + info.price;"
+  },
+  {
+   "id": 216,
+   "tur": "js",
+   "tr": "\"🎙️ Sesli anlatım · &#8378;\"",
+   "baglam": "  tb.querySelector('[data-t=\"sesli\"]').innerHTML = \"🎙️ Sesli anlatım · &#8378;\" + s.fiyat;"
+  },
+  {
+   "id": 217,
+   "tur": "js",
+   "tr": "\"WhatsApp numaran (örn: 0555 123 45 67)\"",
+   "baglam": "    adres.placeholder = kanal.value === \"whatsapp\" ? \"WhatsApp numaran (örn: 0555 123 45 67)\" : \"Instagram kullanıcı adın (örn: @kullaniciadi)\";"
+  },
+  {
+   "id": 218,
+   "tur": "js",
+   "tr": "\"Instagram kullanıcı adın (örn: @kullaniciadi)\"",
+   "baglam": "    adres.placeholder = kanal.value === \"whatsapp\" ? \"WhatsApp numaran (örn: 0555 123 45 67)\" : \"Instagram kullanıcı adın (örn: @kullaniciadi)\";"
+  },
+  {
+   "id": 219,
+   "tur": "js",
+   "tr": "\"İş görüşmem olumlu sonuçlanır mı?\"",
+   "baglam": "    \"İş görüşmem olumlu sonuçlanır mı?\","
+  },
+  {
+   "id": 220,
+   "tur": "js",
+   "tr": "\"Kaybettiğim yüzüğüm nerede, bulabilir miyim?\"",
+   "baglam": "    \"Kaybettiğim yüzüğüm nerede, bulabilir miyim?\","
+  },
+  {
+   "id": 221,
+   "tur": "js",
+   "tr": "\"A işini mi B işini mi kabul etmeliyim?\"",
+   "baglam": "    \"A işini mi B işini mi kabul etmeliyim?\","
+  },
+  {
+   "id": 222,
+   "tur": "js",
+   "tr": "\"Sınavdan sonra nasıl bir işe girerim?\"",
+   "baglam": "    \"Sınavdan sonra nasıl bir işe girerim?\","
+  },
+  {
+   "id": 223,
+   "tur": "js",
+   "tr": "\"Bu ev için verdiğim teklif kabul edilir mi?\""
+  },
+  {
+   "id": 224,
+   "tur": "js",
+   "tr": "\"✦ SORU ASTROLOJİSİ ✦\"",
+   "baglam": "  const badge=document.querySelector(\".badge\"); if(badge) badge.textContent=\"✦ SORU ASTROLOJİSİ ✦\";"
+  },
+  {
+   "id": 225,
+   "tur": "js",
+   "tr": "\"#timeWrap label\"",
+   "baglam": "    document.querySelector(\"#timeWrap label\").textContent = \"Doğum Saati *\";"
+  },
+  {
+   "id": 226,
+   "tur": "js",
+   "tr": "\"Doğum Saati *\"",
+   "baglam": "    document.querySelector(\"#timeWrap label\").textContent = \"Doğum Saati *\";"
+  },
+  {
+   "id": 227,
+   "tur": "js",
+   "tr": "\"#pTimeWrap label\"",
+   "baglam": "    const pl = document.querySelector(\"#pTimeWrap label\"); if (pl) pl.textContent = \"Doğum Saati *\";"
+  },
+  {
+   "id": 228,
+   "tur": "js",
+   "tr": "\"Doğum Saati *\"",
+   "baglam": "    const pl = document.querySelector(\"#pTimeWrap label\"); if (pl) pl.textContent = \"Doğum Saati *\";"
+  },
+  {
+   "id": 229,
+   "tur": "js",
+   "tr": "\"Kişiselleştirme için nüfus kaydındaki ya da hastane belgesindeki saati yaz. Doğum saatini bilmiyorsan yukarıdaki kişiselleştirme işaretini kaldırman yeterli; seçim yine yapılır.\"",
+   "baglam": "      ? \"Kişiselleştirme için nüfus kaydındaki ya da hastane belgesindeki saati yaz. Doğum saatini bilmiyorsan yukarıdaki kişiselleştirme işaretini kaldırman yeterli; seçim yine yapılır.\""
+  },
+  {
+   "id": 230,
+   "tur": "js",
+   "tr": "\"Bu rapor doğum saatine göre hesaplanır; nüfus kaydındaki ya da hastane belgesindeki saati yaz. Saatini bilmiyorsan Haritanı Tanı, Kader Matrisi ya da Numeroloji raporlarını tercih edebilirsin.\"",
+   "baglam": "      : \"Bu rapor doğum saatine göre hesaplanır; nüfus kaydındaki ya da hastane belgesindeki saati yaz. Saatini bilmiyorsan Haritanı Tanı, Kader Matrisi ya da Numeroloji raporlarını tercih edebilirsin.\";"
+  },
+  {
+   "id": 231,
+   "tur": "js",
+   "tr": "\"✦ ALTIN PUSULA ✦\"",
+   "baglam": "  const badge = document.querySelector(\".badge\"); if (badge) badge.textContent = Y.pusula === \"butun\" ? \"✦ ALTIN PUSULA ✦\" : Y.pusula ? \"✦ PUSULA SERİSİ ✦\" : \"✦ YENİ RAPOR ✦\";"
+  },
+  {
+   "id": 232,
+   "tur": "js",
+   "tr": "\"✦ PUSULA SERİSİ ✦\"",
+   "baglam": "  const badge = document.querySelector(\".badge\"); if (badge) badge.textContent = Y.pusula === \"butun\" ? \"✦ ALTIN PUSULA ✦\" : Y.pusula ? \"✦ PUSULA SERİSİ ✦\" : \"✦ YENİ RAPOR ✦\";"
+  },
+  {
+   "id": 233,
+   "tur": "js",
+   "tr": "\"✦ YENİ RAPOR ✦\"",
+   "baglam": "cument.querySelector(\".badge\"); if (badge) badge.textContent = Y.pusula === \"butun\" ? \"✦ ALTIN PUSULA ✦\" : Y.pusula ? \"✦ PUSULA SERİSİ ✦\" : \"✦ YENİ RAPOR ✦\";"
+  },
+  {
+   "id": 234,
+   "tur": "js",
+   "tr": "\" (isteğe bağlı)\"",
+   "baglam": "r) => { const a = Object.assign({}, PUSULA_ALAN[k], (PUSULA_OZEL[Y.pusula] || {})[k] || {}); let h = \"<label>\" + es(a.soru) + (zor ? \" *\" : \" (isteğe bağlı)\") + \"</label>\";"
+  },
+  {
+   "id": 235,
+   "tur": "js",
+   "tr": "\"<select id='gf_\"",
+   "baglam": "      if (a.sec) h += \"<select id='gf_\" + k + \"'><option value=''>Seç…</option>\" + a.sec.map(o => \"<option>\" + es(o) + "
+  },
+  {
+   "id": 236,
+   "tur": "js",
+   "tr": "\"'><option value=''>Seç…</option>\"",
+   "baglam": "      if (a.sec) h += \"<select id='gf_\" + k + \"'><option value=''>Seç…</option>\" + a.sec.map(o => \"<option>\" + es(o) + \"</option>\").join(\"\") + \"</select>\";"
+  },
+  {
+   "id": 237,
+   "tur": "js",
+   "tr": "\"<input id='gf_\"",
+   "baglam": "      else if (a.tip === \"kisa\") h += \"<input id='gf_\" + k + \"' maxlength='80' placeholder=\\\"\" + es(a.yer || \"\") + \"\\\">\";"
+  },
+  {
+   "id": 238,
+   "tur": "js",
+   "tr": "\"' maxlength='80' placeholder=\\\"\"",
+   "baglam": "      else if (a.tip === \"kisa\") h += \"<input id='gf_\" + k + \"' maxlength='80' placeholder=\\\"\" + es(a.yer || \"\") + \"\\\">\";"
+  },
+  {
+   "id": 239,
+   "tur": "js",
+   "tr": "\"<textarea id='gf_\"",
+   "baglam": "      else h += \"<textarea id='gf_\" + k + \"' rows='3' maxlength='\" + (k === \"askDurum\" || k === \"paraSorun\" || k =="
+  },
+  {
+   "id": 240,
+   "tur": "js",
+   "tr": "\"' rows='3' maxlength='\"",
+   "baglam": "      else h += \"<textarea id='gf_\" + k + \"' rows='3' maxlength='\" + (k === \"askDurum\" || k === \"paraSorun\" || k === \"gunluk\" || k === \"ekNot\" ? 8"
+  },
+  {
+   "id": 241,
+   "tur": "js",
+   "tr": "\"' placeholder=\\\"\"",
+   "baglam": "textarea id='gf_\" + k + \"' rows='3' maxlength='\" + (k === \"askDurum\" || k === \"paraSorun\" || k === \"gunluk\" || k === \"ekNot\" ? 800 : 600) + \"' placeholder=\\\"\" + es(a.yer || \"\") + \"\\\"></textarea>\";"
+  },
+  {
+   "id": 242,
+   "tur": "js",
+   "tr": "\"<div style='margin-top:26px;padding:14px;background:#03050b;border:1px solid var(--gold2);border-radius:10px;font-size:13px;line-height:1.65;color:var(--ink)'>\"",
+   "baglam": "    kutu.innerHTML = \"<div style='margin-top:26px;padding:14px;background:#03050b;border:1px solid var(--gold2);border-radius:10px;font-size:13px;line-height:1.65;color:var(--ink)'>\" +"
+  },
+  {
+   "id": 243,
+   "tur": "js",
+   "tr": "\"<strong style='color:var(--gold)'>Seni tanımadan plan yapmıyoruz.</strong> Haritan bütçeni, şehrini, vaktini bilmez. Aşağıdaki kısa sorular planın gerçekten senin hayatına oturması için. \"",
+   "baglam": "      \"<strong style='color:var(--gold)'>Seni tanımadan plan yapmıyoruz.</strong> Haritan bütçeni, şehrini, vaktini bilmez. Aşağıdaki kısa sorular planın gerçekten senin hayatına oturması için. \" +"
+  },
+  {
+   "id": 244,
+   "tur": "js",
+   "tr": "\"<span style='color:var(--muted)'>Nasıl yazdığın önemli değil; aklına geldiği gibi, kısa ya da uzun yaz. Yalnızca raporunu hazırlamak için kullanılır.</span><br><span style='color:var(--gold)'>⏳ Teslim:</span> yoğunluğa bağlı olarak \"",
+   "baglam": "      \"<span style='color:var(--muted)'>Nasıl yazdığın önemli değil; aklına geldiği gibi, kısa ya da uzun yaz. Yalnızca raporunu hazırlamak için kullanılır.</span><br><span style='color:var(--gold)'>⏳ Teslim:</span> yoğunluğa bağlı olarak \" + (Y.pusula === \"butun\" ? \"72\" : \"48\") + \" saat içinde, PDF olarak e-postana.</"
+  },
+  {
+   "id": 245,
+   "tur": "js",
+   "tr": "\" saat içinde, PDF olarak e-postana.</div>\"",
+   "baglam": "in kullanılır.</span><br><span style='color:var(--gold)'>⏳ Teslim:</span> yoğunluğa bağlı olarak \" + (Y.pusula === \"butun\" ? \"72\" : \"48\") + \" saat içinde, PDF olarak e-postana.</div>\" +"
+  },
+  {
+   "id": 246,
+   "tur": "js",
+   "tr": "\"Bekar\"",
+   "baglam": "const REL_TEKLI = [\"Bekar\",\"İlişkim var\",\"Nişanlı\",\"Evli\",\"Boşanmış\"];"
+  },
+  {
+   "id": 247,
+   "tur": "js",
+   "tr": "\"İlişkim var\"",
+   "baglam": "const REL_TEKLI = [\"Bekar\",\"İlişkim var\",\"Nişanlı\",\"Evli\",\"Boşanmış\"];"
+  },
+  {
+   "id": 248,
+   "tur": "js",
+   "tr": "\"Nişanlı\"",
+   "baglam": "const REL_TEKLI = [\"Bekar\",\"İlişkim var\",\"Nişanlı\",\"Evli\",\"Boşanmış\"];"
+  },
+  {
+   "id": 249,
+   "tur": "js",
+   "tr": "\"Evli\"",
+   "baglam": "const REL_TEKLI = [\"Bekar\",\"İlişkim var\",\"Nişanlı\",\"Evli\",\"Boşanmış\"];"
+  },
+  {
+   "id": 250,
+   "tur": "js",
+   "tr": "\"Boşanmış\"",
+   "baglam": "const REL_TEKLI = [\"Bekar\",\"İlişkim var\",\"Nişanlı\",\"Evli\",\"Boşanmış\"];"
+  },
+  {
+   "id": 251,
+   "tur": "js",
+   "tr": "\"Yeni tanışıyoruz\"",
+   "baglam": "const REL_CIFT  = [\"Yeni tanışıyoruz\",\"Flört/İlişki\",\"Nişanlı\",\"Evli\"];"
+  },
+  {
+   "id": 252,
+   "tur": "js",
+   "tr": "\"Flört/İlişki\"",
+   "baglam": "const REL_CIFT  = [\"Yeni tanışıyoruz\",\"Flört/İlişki\",\"Nişanlı\",\"Evli\"];"
+  },
+  {
+   "id": 253,
+   "tur": "js",
+   "tr": "\"Nişanlı\"",
+   "baglam": "const REL_CIFT  = [\"Yeni tanışıyoruz\",\"Flört/İlişki\",\"Nişanlı\",\"Evli\"];"
+  },
+  {
+   "id": 254,
+   "tur": "js",
+   "tr": "\"Evli\"",
+   "baglam": "const REL_CIFT  = [\"Yeni tanışıyoruz\",\"Flört/İlişki\",\"Nişanlı\",\"Evli\"];"
+  },
+  {
+   "id": 255,
+   "tur": "js",
+   "tr": "\"Çocuğun Adı Soyadı *\"",
+   "baglam": "  document.getElementById(\"name\").previousElementSibling.textContent = \"Çocuğun Adı Soyadı *\";"
+  },
+  {
+   "id": 256,
+   "tur": "js",
+   "tr": "\"Raporu hazırlanacak çocuğun adı soyadı\"",
+   "baglam": "  document.getElementById(\"name\").placeholder = \"Raporu hazırlanacak çocuğun adı soyadı\";"
+  },
+  {
+   "id": 257,
+   "tur": "js",
+   "tr": "\"İlişkiniz Ne Aşamada? *\"",
+   "baglam": "  document.getElementById(\"relLabel\").textContent = needsPartner ? \"İlişkiniz Ne Aşamada? *\" : \"İlişki Durumun *\";"
+  },
+  {
+   "id": 258,
+   "tur": "js",
+   "tr": "\"İlişki Durumun *\"",
+   "baglam": "  document.getElementById(\"relLabel\").textContent = needsPartner ? \"İlişkiniz Ne Aşamada? *\" : \"İlişki Durumun *\";"
+  },
+  {
+   "id": 259,
+   "tur": "js",
+   "tr": "\"Kadın\"",
+   "baglam": "let gender = \"Kadın\";"
+  },
+  {
+   "id": 260,
+   "tur": "js",
+   "tr": "\"Kız\"",
+   "baglam": "  gb[0].textContent = \"Kız\"; gb[0].dataset.g = \"Kız\";"
+  },
+  {
+   "id": 261,
+   "tur": "js",
+   "tr": "\"Kız\"",
+   "baglam": "  gb[0].textContent = \"Kız\"; gb[0].dataset.g = \"Kız\";"
+  },
+  {
+   "id": 262,
+   "tur": "js",
+   "tr": "\"Kız\"",
+   "baglam": "  gender = \"Kız\";"
+  },
+  {
+   "id": 263,
+   "tur": "js",
+   "tr": "\"status err\"",
+   "baglam": "    statusEl.className = \"status err\";"
+  },
+  {
+   "id": 264,
+   "tur": "js",
+   "tr": "\"Devam etmek için KVKK ve satış sözleşmesi onayını işaretlemelisin.\"",
+   "baglam": "    statusEl.textContent = \"Devam etmek için KVKK ve satış sözleşmesi onayını işaretlemelisin.\";"
+  },
+  {
+   "id": 265,
+   "tur": "js",
+   "tr": "\"status err\"",
+   "baglam": "    statusEl.className = \"status err\";"
+  },
+  {
+   "id": 266,
+   "tur": "js",
+   "tr": "\"Lütfen ilişkinizin aşamasını seçin.\"",
+   "baglam": "    statusEl.textContent = needsPartner ? \"Lütfen ilişkinizin aşamasını seçin.\" : \"Lütfen ilişki durumunu seç.\";"
+  },
+  {
+   "id": 267,
+   "tur": "js",
+   "tr": "\"Lütfen ilişki durumunu seç.\"",
+   "baglam": "    statusEl.textContent = needsPartner ? \"Lütfen ilişkinizin aşamasını seçin.\" : \"Lütfen ilişki durumunu seç.\";"
+  },
+  {
+   "id": 268,
+   "tur": "js",
+   "tr": "\"status err\"",
+   "baglam": "  const hata = m => { statusEl.className = \"status err\"; statusEl.textContent = m; };"
+  },
+  {
+   "id": 269,
+   "tur": "js",
+   "tr": "\"Lütfen doğum tarihini gir.\"",
+   "baglam": "      if (!body.birthDate) return hata(\"Lütfen doğum tarihini gir.\");"
+  },
+  {
+   "id": 270,
+   "tur": "js",
+   "tr": "\"Bu rapor için doğum saati gerekli.\"",
+   "baglam": "        if (!body.birthTime) return hata(\"Bu rapor için doğum saati gerekli.\");"
+  },
+  {
+   "id": 271,
+   "tur": "js",
+   "tr": "\"Lütfen doğum yerini yaz.\"",
+   "baglam": "        if (!body.birthPlace) return hata(\"Lütfen doğum yerini yaz.\");"
+  },
+  {
+   "id": 272,
+   "tur": "js",
+   "tr": "\"Partnerin adı, doğum tarihi, saati ve yeri gerekli.\"",
+   "baglam": "      if (!body.partner.name || !body.partner.birthDate || !body.partner.birthTime || !body.partner.birthPlace) return hata(\"Partnerin adı, doğum tarihi, saati ve yeri gerekli.\");"
+  },
+  {
+   "id": 273,
+   "tur": "js",
+   "tr": "\"Lütfen tarih aralığını seç.\"",
+   "baglam": "      if (!body.basTarih || !body.bitTarih) return hata(\"Lütfen tarih aralığını seç.\");"
+  },
+  {
+   "id": 274,
+   "tur": "js",
+   "tr": "\"Lütfen işin yapılacağı şehri yaz.\"",
+   "baglam": "      if (!body.secimYeri) return hata(\"Lütfen işin yapılacağı şehri yaz.\");"
+  },
+  {
+   "id": 275,
+   "tur": "js",
+   "tr": "\"Lütfen şu soruyu yanıtla: \"",
+   "baglam": "        return hata(\"Lütfen şu soruyu yanıtla: \" + (((PUSULA_OZEL[Y.pusula] || {})[k] || {}).soru || PUSULA_ALAN[k].soru));"
+  },
+  {
+   "id": 276,
+   "tur": "js",
+   "tr": "\"status err\"",
+   "baglam": "      statusEl.className = \"status err\";"
+  },
+  {
+   "id": 277,
+   "tur": "js",
+   "tr": "\"Lütfen sorunuzu yazın (en az 5 karakter).\"",
+   "baglam": "      statusEl.textContent = \"Lütfen sorunuzu yazın (en az 5 karakter).\";"
+  },
+  {
+   "id": 278,
+   "tur": "js",
+   "tr": "\"Ses kaydı için WhatsApp numaranı yaz.\"",
+   "baglam": "    if (tur !== \"eposta\" && adres.length < 3) return hata(tur === \"whatsapp\" ? \"Ses kaydı için WhatsApp numaranı yaz.\" : \"Ses kaydı için Instagram kullanıcı adını yaz.\");"
+  },
+  {
+   "id": 279,
+   "tur": "js",
+   "tr": "\"Ses kaydı için Instagram kullanıcı adını yaz.\"",
+   "baglam": "    if (tur !== \"eposta\" && adres.length < 3) return hata(tur === \"whatsapp\" ? \"Ses kaydı için WhatsApp numaranı yaz.\" : \"Ses kaydı için Instagram kullanıcı adını yaz.\");"
+  },
+  {
+   "id": 280,
+   "tur": "js",
+   "tr": "\"GÖNDERİLİYOR…\"",
+   "baglam": "  btn.disabled = true; btn.textContent = \"GÖNDERİLİYOR…\";"
+  },
+  {
+   "id": 281,
+   "tur": "js",
+   "tr": "\"status info\"",
+   "baglam": "  statusEl.className = \"status info\";"
+  },
+  {
+   "id": 282,
+   "tur": "js",
+   "tr": "\"<span class='dot'></span>Bilgilerin gönderiliyor, lütfen bekle…<br><span style='font-size:12.5px;opacity:.85'>Bu işlem birkaç saniye sürebilir. Birazdan güvenli ödeme sayfasına yönlendirileceksin.</span>\"",
+   "baglam": "  statusEl.innerHTML = \"<span class='dot'></span>Bilgilerin gönderiliyor, lütfen bekle…<br><span style='font-size:12.5px;opacity:.85'>Bu işlem birkaç saniye sürebilir. Birazdan güvenli ödeme sayfasına yönlendirileceksin.</span>\";"
+  },
+  {
+   "id": 283,
+   "tur": "js",
+   "tr": "\"Geçersiz rapor tipi.\"",
+   "baglam": "    if (!res.ok && Y && Y.pusula && (data.errors || []).indexOf(\"Geçersiz rapor tipi.\") >= 0) throw new Error(\"Bu rapor çok yakında satışa açılıyor. Kısa süre sonra t"
+  },
+  {
+   "id": 284,
+   "tur": "js",
+   "tr": "\"Bu rapor çok yakında satışa açılıyor. Kısa süre sonra tekrar dene.\"",
+   "baglam": "    if (!res.ok && Y && Y.pusula && (data.errors || []).indexOf(\"Geçersiz rapor tipi.\") >= 0) throw new Error(\"Bu rapor çok yakında satışa açılıyor. Kısa süre sonra tekrar dene.\");"
+  },
+  {
+   "id": 285,
+   "tur": "js",
+   "tr": "\"Bilinmeyen hata\"",
+   "baglam": "    if (!res.ok) throw new Error((data.errors || [data.error || \"Bilinmeyen hata\"]).join(\" \"));"
+  },
+  {
+   "id": 286,
+   "tur": "js",
+   "tr": "\"status ok\"",
+   "baglam": "    statusEl.className = \"status ok\";"
+  },
+  {
+   "id": 287,
+   "tur": "js",
+   "tr": "\"✦ Bilgilerin alındı — güvenli ödeme sayfasına yönlendiriliyorsun…<br><span style='font-size:12.5px;opacity:.85'>Ödeme ekranında da <strong>aynı e-posta adresini</strong> kullan. \"",
+   "baglam": "    statusEl.innerHTML = \"✦ Bilgilerin alındı — güvenli ödeme sayfasına yönlendiriliyorsun…<br><span style='font-size:12.5px;opacity:.85'>Ödeme ekranında da <strong>aynı e-posta adresini</strong> kullan. \" + (body.sesli ? \"Ödeme onaylanınca haritana bakılıp ses kaydın hazırlanacak.\" :"
+  },
+  {
+   "id": 288,
+   "tur": "js",
+   "tr": "\"Ödeme onaylanınca haritana bakılıp ses kaydın hazırlanacak.\"",
+   "baglam": "liyorsun…<br><span style='font-size:12.5px;opacity:.85'>Ödeme ekranında da <strong>aynı e-posta adresini</strong> kullan. \" + (body.sesli ? \"Ödeme onaylanınca haritana bakılıp ses kaydın hazırlanacak.\" : \"Ödeme onaylanınca raporun sana özel hazırlanıp e-postana gönderilecek.\") + \""
+  },
+  {
+   "id": 289,
+   "tur": "js",
+   "tr": "\"Ödeme onaylanınca raporun sana özel hazırlanıp e-postana gönderilecek.\"",
+   "baglam": "ranında da <strong>aynı e-posta adresini</strong> kullan. \" + (body.sesli ? \"Ödeme onaylanınca haritana bakılıp ses kaydın hazırlanacak.\" : \"Ödeme onaylanınca raporun sana özel hazırlanıp e-postana gönderilecek.\") + \"</span>\";"
+  },
+  {
+   "id": 290,
+   "tur": "js",
+   "tr": "\"ÖDEMEYE GİDİLİYOR…\"",
+   "baglam": "    btn.textContent = \"ÖDEMEYE GİDİLİYOR…\";"
+  },
+  {
+   "id": 291,
+   "tur": "js",
+   "tr": "\"Siparişin alındı.\"",
+   "baglam": "    statusEl.innerHTML = \"✦ \" + (data.message || \"Siparişin alındı.\");"
+  },
+  {
+   "id": 292,
+   "tur": "js",
+   "tr": "\"RAPORUNU SİPARİŞ ET →\"",
+   "baglam": "    btn.disabled = false; btn.textContent = \"RAPORUNU SİPARİŞ ET →\";"
+  },
+  {
+   "id": 293,
+   "tur": "js",
+   "tr": "\"status err\"",
+   "baglam": "    statusEl.className = \"status err\";"
+  },
+  {
+   "id": 294,
+   "tur": "js",
+   "tr": "\"Sipariş alınamadı: \"",
+   "baglam": "    statusEl.textContent = \"Sipariş alınamadı: \" + e.message;"
+  },
+  {
+   "id": 295,
+   "tur": "js",
+   "tr": "\"RAPORUNU SİPARİŞ ET →\"",
+   "baglam": "    btn.disabled = false; btn.textContent = \"RAPORUNU SİPARİŞ ET →\";"
+  },
+  {
+   "id": 296,
+   "tur": "js",
+   "tr": "\"status ok\"",
+   "baglam": "        statusEl.className = \"status ok\";"
+  },
+  {
+   "id": 297,
+   "tur": "js",
+   "tr": "\"✅ Raporun hazırlandı ve e-postana gönderildi! Gelen kutunu (ve spam klasörünü) kontrol et.\"",
+   "baglam": "        statusEl.textContent = \"✅ Raporun hazırlandı ve e-postana gönderildi! Gelen kutunu (ve spam klasörünü) kontrol et.\";"
+  },
+  {
+   "id": 298,
+   "tur": "js",
+   "tr": "\"TAMAMLANDI ✦\"",
+   "baglam": "        btn.textContent = \"TAMAMLANDI ✦\";"
+  },
+  {
+   "id": 299,
+   "tur": "js",
+   "tr": "\"status err\"",
+   "baglam": "        statusEl.className = \"status err\";"
+  },
+  {
+   "id": 300,
+   "tur": "js",
+   "tr": "\"Rapor üretilirken bir sorun oluştu. Lütfen bizimle iletişime geç.\"",
+   "baglam": "        statusEl.textContent = \"Rapor üretilirken bir sorun oluştu. Lütfen bizimle iletişime geç.\";"
+  },
+  {
+   "id": 301,
+   "tur": "js",
+   "tr": "\"TEKRAR DENE →\"",
+   "baglam": "        btn.disabled = false; btn.textContent = \"TEKRAR DENE →\";"
+  }
+ ]
+}
