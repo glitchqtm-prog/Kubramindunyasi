@@ -68,7 +68,7 @@ def yazi(c):
         return None
     if l < 0.55: return None
     if altin(h, s, l): return yaz(38, 0.33 if l < 0.74 else 0.28, min(s, 0.62), a)
-    if s < 0.35 or l > 0.86: return yaz(h if s > 0.05 else 250, 0.12 + (1 - l) * 0.85, min(s, 0.3), a)
+    if s < 0.35 or l > 0.86: return yaz(250, 0.12 + (1 - l) * 0.85, min(s, 0.3) if not (20 <= h <= 70) else 0.3, a)
     return yaz(h, 0.40, min(s, 0.75), a)
 
 def zemin(c):
