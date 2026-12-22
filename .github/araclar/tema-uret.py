@@ -163,7 +163,10 @@ def kurallar(dugumler, sar=None):
                 if b.type != "declaration": continue
                 fn = ozellik_fn(b.lower_name)
                 if not fn: continue
-                v = donustur(tinycss2.serialize(b.value).strip(), fn)
+                ham = tinycss2.serialize(b.value).strip()
+                v = donustur(ham, fn)
+                if fn is zemin and ALTIN_VAR.search(v or ham):
+                    v = ALTIN_VAR.sub(lambda m: "#e7cf95" if re.search(r"soft|2|acik", m.group(1)) else "#d9b96a", v or ham)
                 if v is None: continue
                 satir.append("%s:%s%s" % (b.name, v, " !important" if b.important else ""))
             if satir:
@@ -174,6 +177,8 @@ def kurallar(dugumler, sar=None):
                 cikti.append("@%s %s{%s}" % (n.at_keyword, tinycss2.serialize(n.prelude).strip(), "".join(ic)))
     return cikti
 
+# altın düğmeler aydınlıkta da parlak altın kalır (üstlerindeki koyu yazı okunsun)
+ALTIN_VAR = re.compile(r"var\((--[a-z-]*gold[a-z0-9-]*)\)")
 STIL = re.compile(r"<style([^>]*)>(.*?)</style>", re.S | re.I)
 ICSTIL = re.compile(r'\sstyle="([^"]*)"')
 SVGATTR = re.compile(r'\s(fill|stroke|stop-color)="([^"]+)"')
