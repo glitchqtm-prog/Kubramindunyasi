@@ -133,6 +133,9 @@ def main(yol, dil="en"):
         yeni = baglantilar(yeni, dil, slugs, cevrilmis_jsler(dil))
         yeni, _, _ = sabitler(yeni, yol, dil, slugs)
         hedef = os.path.join(KOK, dil, slugs[yol])
+    # CSS content: içindeki metinler (parçalayıcı görmez)
+    for a, b in {"content:\"Asterna\\'ya sor\"": "content:\"Ask Asterna\"", "content:\"Asterna'ya sor\"": "content:\"Ask Asterna\""}.items():
+        yeni = yeni.replace(a, b)
     fy = os.path.join(CEV, "fiyatlar-usd.json")
     if os.path.exists(fy):
         F = json.load(open(fy, encoding="utf-8"))
