@@ -130,7 +130,7 @@
     +   '<div class="ay">✦</div>'
     +   '<div><div class="ad">Asterna</div><div class="alt">Your astrology &amp; numerology guide</div></div>'
     +   '<button class="yeni" aria-label="Start a new chat" title="New chat">↺</button>'
-    +   '<button class="kapat" aria-label="Kapat">×</button>'
+    +   '<button class="kapat" aria-label="Close">×</button>'
     + '</div>'
     + '<div class="ast-akis" id="ast-akis"></div>'
     + '<div class="ast-rapor-serit" id="ast-rapor-serit">📄 Report analysis mode is on <button id="ast-rapor-kaldir">turn off</button></div>'

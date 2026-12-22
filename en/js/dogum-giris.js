@@ -1,6 +1,6 @@
 /* Astro Yuvam — kolay doğum bilgisi girişi (ortak, hafif bileşen)
-   • input[type=date][data-dg]  → "GG.AA.YYYY" yazılan tek alan (rakam klavyesi, noktalar kendiliğinden)
-   • input[type=time][data-dg]  → "SS:DD" yazılan tek alan
+   • input[type=date][data-dg]  → "DD.MM.YYYY" yazılan tek alan (rakam klavyesi, noktalar kendiliğinden)
+   • input[type=time][data-dg]  → "HH:MM" yazılan tek alan
    • input[data-yer]            → dünya genelinde şehir önerisi ("Şehir, İl, Ülke")
    Asıl alan gizli olarak yerinde kalır ve her zaman ISO değeri taşır (YYYY-AA-GG / SS:DD);
    sayfaların mevcut kodu hiçbir değişiklik olmadan çalışmaya devam eder. */
@@ -107,7 +107,7 @@
   function tarihKur(el) {
     var vis = D.createElement("input");
     vis.type = "text"; vis.inputMode = "numeric"; vis.autocomplete = "off"; vis.className = "dg-in";
-    vis.setAttribute("data-dg-tur", "tarih"); vis.placeholder = "GG.AA.YYYY"; vis.maxLength = 10;
+    vis.setAttribute("data-dg-tur", "tarih"); vis.placeholder = "DD.MM.YYYY"; vis.maxLength = 10;
     vis.setAttribute("enterkeyhint", "next");
     var min = el.min || "1900-01-01", max = el.max || "2100-12-31";
     var ilk = oku(el);
@@ -166,7 +166,7 @@
   function saatKur(el) {
     var vis = D.createElement("input");
     vis.type = "text"; vis.inputMode = "numeric"; vis.autocomplete = "off"; vis.className = "dg-in";
-    vis.setAttribute("data-dg-tur", "saat"); vis.placeholder = "SS:DD"; vis.maxLength = 5;
+    vis.setAttribute("data-dg-tur", "saat"); vis.placeholder = "HH:MM"; vis.maxLength = 5;
     vis.setAttribute("enterkeyhint", "next");
     var ilk = oku(el);
     el.type = "hidden";

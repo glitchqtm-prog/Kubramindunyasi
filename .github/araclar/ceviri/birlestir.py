@@ -134,7 +134,9 @@ def main(yol, dil="en"):
         yeni, _, _ = sabitler(yeni, yol, dil, slugs)
         hedef = os.path.join(KOK, dil, slugs[yol])
     # CSS content: içindeki metinler (parçalayıcı görmez)
-    for a, b in {"content:\"Asterna\\'ya sor\"": "content:\"Ask Asterna\"", "content:\"Asterna'ya sor\"": "content:\"Ask Asterna\""}.items():
+    for a, b in {"content:\"Asterna\\'ya sor\"": "content:\"Ask Asterna\"", "content:\"Asterna'ya sor\"": "content:\"Ask Asterna\"",
+                 '"GG.AA.YYYY"': '"DD.MM.YYYY"', '"SS:DD"': '"HH:MM"', 'aria-label="Kapat"': 'aria-label="Close"',
+                 'aria-label=\\"Kapat\\"': 'aria-label=\\"Close\\"'}.items():
         yeni = yeni.replace(a, b)
     fy = os.path.join(CEV, "fiyatlar-usd.json")
     if os.path.exists(fy):
