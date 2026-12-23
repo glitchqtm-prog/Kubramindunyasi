@@ -1,5 +1,6 @@
 /* sitemap-tarih.mjs — sitemap.xml'deki <lastmod> tarihlerini her sayfanın GERÇEK son değişiklik
    tarihine (git geçmişindeki son commit, İstanbul günü) eşitler.
+   Mesajında [gorunum] geçen commit'ler (yalnızca paylaşım görseli/görünüm) içerik değişikliği sayılmaz.
    Elle tarih yazmaya gerek kalmaz; Google'a yanlış "güncellendi" sinyali gitmez.
    Çalıştırma: node sitemap-tarih.mjs   (tam git geçmişi gerekir: actions/checkout fetch-depth: 0) */
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
@@ -16,7 +17,7 @@ function dosyaYolu(loc){
 }
 function sonDegisiklik(dosya){
   if (!existsSync(dosya)) return null;
-  const out = execFileSync("git", ["log", "-1", "--format=%cI", "--", dosya], { encoding: "utf-8" }).trim();
+  const out = execFileSync("git", ["log", "-1", "--invert-grep", "--fixed-strings", "--grep=[gorunum]", "--format=%cI", "--", dosya], { encoding: "utf-8" }).trim();
   if (!out) return null;
   // İstanbul günü (UTC+3)
   const d = new Date(new Date(out).getTime() + 3 * 3600000);
