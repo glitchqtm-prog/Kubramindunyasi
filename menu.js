@@ -121,6 +121,7 @@
       { href:"/gokyuzu.html",        ad:"✦ Gökyüzü",                alt:"Şu an gökyüzü & günün fısıltısı" },
       { href:"/bugun-gokyuzu.html",  ad:"✦ Bugün Gökyüzü",          alt:"Gezegen dereceleri, retrolar, dolunay takvimi" },
       { href:"/ay-takvimi.html",     ad:"✦ Ay Takvimi",             alt:"Bugünün ay evresi ve ritüeli" },
+      { href:"/dolunay-takvimi.html", ad:"✦ Dolunay Takvimi 2027", alt:"Dolunaylar senin hangi evinde?" },
       { href:"/zaman-makinesi.html", ad:"✦ Gökyüzü Zaman Makinesi", alt:"O gün gökyüzü nasıldı?" },
       { href:"/dugun-tarihi-hesaplama.html", ad:"✦ Düğün Tarihi Hesaplama", alt:"Nikah, nişan ve düğün için en uygun gün" },
       { href:"/haritada-evlilik-gostergeleri.html", ad:"✦ Evlilik Göstergelerim", alt:"7. ev, Juno ve Vertex hesaplama" },
@@ -164,6 +165,7 @@
   var BURC = [
     { href:"/haftalik-burc-yorumlari.html", ad:"✦ Haftalık Burç Yorumları", alt:"Bu haftanın genel gidişatı" },
     { href:"/2027-burc-yorumlari.html",     ad:"✦ 2027 Burç Yorumları",     alt:"12 burç için yıl boyu rehber" },
+    { href:"/dolunay-takvimi.html",          ad:"✦ 2027 Dolunay Takvimi",    alt:"Sıradaki dolunaya kaç gün kaldı?" },
     { href:"/mars-retrosu-2027.html",       ad:"✦ Mars Retrosu 2027",       alt:"10 Ocak – 1 Nisan: sana ne zaman dokunuyor?" }
   ];
 
