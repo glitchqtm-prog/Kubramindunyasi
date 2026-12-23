@@ -1,7 +1,7 @@
 /* 139-gun.js: doğum gününden 139 gün sonrası, Güneş açısı ve iki kişinin gün farkı. Hesap tarayıcıda yapılır. */
 (function(){
 "use strict";
-var B=["Koç","Boğa","İkizler","Yengeç","Aslan","Başak","Terazi","Akrep","Yay","Oğlak","Kova","Balık"],SM=["♈","♉","♊","♋","♌","♍","♎","♏","♐","♑","♒","♓"],AY=["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"],G=864e5,URL_="https://astroyuvam.com/139-gun-ruh-esi-hesaplama.html";
+var B=["Koç","Boğa","İkizler","Yengeç","Aslan","Başak","Terazi","Akrep","Yay","Oğlak","Kova","Balık"],SM=["♈","♉","♊","♋","♌","♍","♎","♏","♐","♑","♒","♓"],AY=["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"],G=864e5,URL_="https://astroyuvam.com/139-gun-ruh-esi-hesaplama";
 var EL=["ateş","toprak","hava","su"];
 var ACI=[[0,"kavuşum","Aynı mevsimin insanlarısınız. Birbirinizi aynada görür gibi tanırsınız, inadınız da benzer."],[30,"yarım altmışlık","Komşu burçların hafif temposu. Biri başlatır, öteki sürdürür."],[60,"altmışlık","Kolay sohbet, kolay arkadaşlık. İlişki dostluktan güç alır."],[90,"kare","Çekim de sürtüşme de yüksek. Birbirinizi büyütürsünüz ama rahat bırakmazsınız."],[120,"üçgen","Aynı elementin akışı. Az konuşup çok anlaşırsınız."],[135,"birbuçuk kare","139 gün kuralının açısı. Rahat durmayan, insanı kendine çeken bir gerilim taşır."],[150,"görmeyen açı","İki farklı dil. Merak bitmez, alışmak zaman ister."],[180,"karşıt","Birbirinizin eksik yarısı gibi. Güçlü çekim, güçlü ayna."]];
 function $(i){return document.getElementById(i)}
@@ -31,7 +31,7 @@ function hesap(){
   var u=oku($("u139").value);
   if(u){var d=fark(t,u),d2=fark(u,t),en=Math.min(Math.abs(d-139),Math.abs(d2-139)),z=Math.abs(gunes(t)-gunes(u));if(z>180)z=360-z;var A=ACI.reduce(function(x,y){return Math.abs(y[0]-z)<Math.abs(x[0]-z)?y:x});
     h+='<div class="ev-zaman-b">Siz ikiniz</div><div class="ev-kart"><div class="ev-deg em-kd">'+(en===0?"Tam 139 gün! Kural sizi buldu.":en<=3?"139'a "+en+" gün kala. Çok yakınsınız.":"Aranızda "+Math.min(d,d2)+" gün var")+"</div><p>Güneşleriniz arasında "+Math.round(z)+"° var, en yakın açı "+A[1]+" ("+A[0]+"°). "+A[2]+"</p></div>"}
-  h+='<div class="y-btns" style="justify-content:center"><button type="button" class="y-btn" id="p139">Arkadaşına gönder</button><a class="y-btn y-ghost" href="/evlenecegim-kisi-nereli.html">Peki nereli?</a></div>';
+  h+='<div class="y-btns" style="justify-content:center"><button type="button" class="y-btn" id="p139">Arkadaşına gönder</button><a class="y-btn y-ghost" href="/evlenecegim-kisi-nereli">Peki nereli?</a></div>';
   SON="doğum günümden 139 gün sonrası "+ga(e)+" çıktı, "+B[k]+" burcu 😳\nbu tarihte doğan biri ruh eşimmiş\n\nseninki kim? 👉 "+URL_;
   var s=$("s139");s.innerHTML=h;s.hidden=false;s.scrollIntoView({behavior:"smooth",block:"start"});
   $("p139").onclick=function(){if(window.gtag)gtag("event","gun139_paylas");if(navigator.share)navigator.share({text:SON}).catch(function(){});else window.open("https://wa.me/?text="+encodeURIComponent(SON),"_blank","noopener")};

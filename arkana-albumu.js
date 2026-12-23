@@ -38,10 +38,10 @@
     var izgara = K.map(function (c, i) {
       var v = say[i]; if (!v) return '<div class="aa-k" title="Henüz çekilmedi"><b>' + c[0] + '</b>?</div>';
       var g = son[i].split("-");
-      return '<a class="aa-k var' + (enSon && enSon.kart === i ? " son" : "") + '" href="/' + c[2] + '.html" title="' + c[1] + ' · ' + v + ' kez · son ' + (+g[2]) + " " + AYL[+g[1] - 1] + '">' + (v > 1 ? '<span class="x">×' + v + '</span>' : "") + '<b>' + c[0] + '</b>' + c[1] + '</a>';
+      return '<a class="aa-k var' + (enSon && enSon.kart === i ? " son" : "") + '" href="/' + c[2] + '" title="' + c[1] + ' · ' + v + ' kez · son ' + (+g[2]) + " " + AYL[+g[1] - 1] + '">' + (v > 1 ? '<span class="x">×' + v + '</span>' : "") + '<b>' + c[0] + '</b>' + c[1] + '</a>';
     }).join("");
     var ust = '<div class="aa-ust"><div class="aa-sayac">' + n + '<small> / 22</small></div><div class="aa-bar"><i style="width:' + Math.round(n / 22 * 100) + '%"></i></div>' +
-      '<a class="btn ghost" href="/gunun-kartin.html">Bugünün kartını çek →</a></div>' +
+      '<a class="btn ghost" href="/gunun-kartin">Bugünün kartını çek →</a></div>' +
       '<p class="not" style="margin:0 0 12px">' + (tam ? "Tebrikler, 22 Majör Arkana'nın hepsini topladın ✦ Kartlara dokunup her birinin anlamını oku." : !L.length ? "Günün Kartın sayfasında her gün çektiğin kart buraya eklenir. Kaç günde 22 kartın hepsini toplayabileceksin?" : "En sık gelen kart, bu dönem hayatında en çok konuşan enerji olabilir. Kartlara dokunup anlamlarını oku.") + '</p>';
     k.innerHTML = '<div class="bolum-b"><h2>Arkana Albümüm</h2><span>Günün Kartın\'da çektiğin kartlar burada birikir</span></div>' + ust + '<div class="aa-g">' + izgara + '</div>';
     k.classList.remove("gizli");

@@ -2,7 +2,7 @@
 (function(){
 "use strict";
 if(window.__EM)return;window.__EM=1;
-var EN=document.documentElement.lang==="en",API="https://astro-rapor.onrender.com/api/es-mesafe",ADRES=EN?"https://astroyuvam.com/en/where-is-my-future-spouse-from.html":"https://astroyuvam.com/evlenecegim-kisi-nereli.html";
+var EN=document.documentElement.lang==="en",API="https://astro-rapor.onrender.com/api/es-mesafe",ADRES=EN?"https://astroyuvam.com/en/where-is-my-future-spouse-from":"https://astroyuvam.com/evlenecegim-kisi-nereli";
 var H_=[],YUK=null;function HEPSI(){return H_}
 function YUKLE(){return YUK||(YUK=fetch("/en/js/world-cities.json").then(function(r){return r.json()}).then(function(j){H_=j.map(function(c){return[c[0],c[2],c[3],c[4],c[1]]});var l=document.getElementById("em-liste");l.innerHTML=H_.map(function(c){return'<option value="'+esc(c[0]+", "+c[4])+'">'}).join("");return H_}))}
 function SEHIR_KUR(f){f.sehir.addEventListener("focus",YUKLE);f.addEventListener("pointerdown",YUKLE,{once:true})}

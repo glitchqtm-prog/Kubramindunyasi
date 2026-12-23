@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="UTF-8">
+<meta charset="UTF-8"><script>/\.html$/.test(location.pathname)&&history.replaceState(null,"",location.pathname.replace(/(index)?\.html$/,"")+location.search+location.hash)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Üye Ol / Giriş Yap · Astro Yuvam</title>
 <meta name="description" content="Astro Yuvam'a ücretsiz üye ol: her gün sana özel Kozmik Panel, kişisel günlük yorum, 30 günlük kişisel gökyüzü takvimi, kayıtlı haritalar ve Asterna ile rapor sohbeti.">
@@ -127,7 +127,7 @@
 <script src="dogum-giris.js" defer></script>
 <meta property="og:title" content="Üye Ol / Giriş Yap · Astro Yuvam">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://astroyuvam.com/giris.html">
+<meta property="og:url" content="https://astroyuvam.com/giris">
 <meta property="og:site_name" content="Astro Yuvam">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:description" content="Astro Yuvam'a ücretsiz üye ol: her gün sana özel Kozmik Panel, kişisel günlük yorum, 30 günlük kişisel gökyüzü takvimi, kayıtlı haritalar ve Asterna ile rapor sohbeti.">
@@ -136,8 +136,8 @@
 <link rel="stylesheet" href="ay-uye.css?v=3">
 </head>
 <body class="u u-giris">
-<div id="astro-menu"><nav class="am-nav"><a class="am-brand" href="/">✦ ASTRO YUVAM</a><div class="am-links"><div class="am-dropdown"><button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">Keşfet <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div><div class="am-dropdown"><button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">Burç Yorumları <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div><a href="/yildiz-gunlugu.html">Yıldız Günlüğü</a><a href="/giris.html">Giriş</a><a href="/#cards" class="am-cta">Raporlar</a></div></nav></div>
-<script>(function(){try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&/^sb-.*-auth-token$/.test(k)){var o=JSON.parse(localStorage.getItem(k)||"{}"),t=o.access_token||(o.currentSession&&o.currentSession.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href="/giris.html"]');if(g)g.outerHTML='<div class="am-dropdown"><button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">Hesabım <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div>';}break;}}}catch(x){}})();</script>
+<div id="astro-menu"><nav class="am-nav"><a class="am-brand" href="/">✦ ASTRO YUVAM</a><div class="am-links"><div class="am-dropdown"><button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">Keşfet <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div><div class="am-dropdown"><button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">Burç Yorumları <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div><a href="/yildiz-gunlugu">Yıldız Günlüğü</a><a href="/giris">Giriş</a><a href="/#cards" class="am-cta">Raporlar</a></div></nav></div>
+<script>(function(){try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&/^sb-.*-auth-token$/.test(k)){var o=JSON.parse(localStorage.getItem(k)||"{}"),t=o.access_token||(o.currentSession&&o.currentSession.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href="/giris"]');if(g)g.outerHTML='<div class="am-dropdown"><button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">Hesabım <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div>';}break;}}}catch(x){}})();</script>
 <div class="wrap">
   <main class="shell">
 
@@ -217,7 +217,7 @@
 
           <label class="consent gizli" id="consentGroup">
             <input type="checkbox" id="consentCheck">
-            <span><a href="/gizlilik-kvkk.html" target="_blank">Gizlilik &amp; KVKK</a> ve <a href="/mesafeli-satis.html" target="_blank">Kullanım Şartları</a> metnini okudum, kabul ediyorum.</span>
+            <span><a href="/gizlilik-kvkk" target="_blank">Gizlilik &amp; KVKK</a> ve <a href="/mesafeli-satis" target="_blank">Kullanım Şartları</a> metnini okudum, kabul ediyorum.</span>
           </label>
 
           <button type="submit" class="submit" id="submitBtn">Giriş Yap</button>
@@ -243,12 +243,12 @@
         <img class="av" src="asterna-selam-web.webp" alt="Asterna" width="92" height="168" decoding="async">
         <h2 id="welcomeTitle">Hoş geldin</h2>
         <p id="welcomeText">Gökyüzün hazır. Bugün seni neler bekliyor, birlikte bakalım.</p>
-        <a class="submit buyuk" href="/panelim.html">✦ Kozmik Panelime git</a>
+        <a class="submit buyuk" href="/panelim">✦ Kozmik Panelime git</a>
         <div class="kisayol">
-          <a href="/gunluk-yorumum.html">Günlük yorumum<small>Bugüne özel, sana özel</small></a>
-          <a href="/profil.html">Profilim<small>Doğum bilgilerim ve kişilerim</small></a>
-          <a href="/dugun-tarihi-hesaplama.html">Düğün tarihi<small>En uygun günü bul</small></a>
-          <a href="/2027-burc-yorumlari.html">2027 yorumum<small>Yıl boyu rehber</small></a>
+          <a href="/gunluk-yorumum">Günlük yorumum<small>Bugüne özel, sana özel</small></a>
+          <a href="/profil">Profilim<small>Doğum bilgilerim ve kişilerim</small></a>
+          <a href="/dugun-tarihi-hesaplama">Düğün tarihi<small>En uygun günü bul</small></a>
+          <a href="/2027-burc-yorumlari">2027 yorumum<small>Yıl boyu rehber</small></a>
         </div>
         <button class="ghost-btn" id="logoutBtn" type="button">Çıkış yap</button>
       </div>
@@ -376,7 +376,7 @@
     $("yenileBtn").disabled = false;
     if(r.error){ showMsg($("yenileMsg"), turkceHata((r.error.code || "") + " " + (r.error.message || "")), "error"); return; }
     showMsg($("yenileMsg"), "Şifren güncellendi ✓ Seni paneline götürüyoruz…", "ok");
-    setTimeout(function(){ location.href = "/panelim.html"; }, 1400);
+    setTimeout(function(){ location.href = "/panelim"; }, 1400);
   });
 
   function girisSonrasi(user){
@@ -423,7 +423,7 @@
   })();
 })();
 </script>
-<div id="ay-cerez" class="ac-in" role="note" aria-label="Çerez bilgilendirmesi"><div class="ay-cerez-in"><p class="ay-cerez-tx">Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href="/gizlilik-kvkk.html">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.</p><div class="ay-cerez-bt"><button type="button" class="ay-cerez-kabul">Tamam</button></div></div></div>
+<div id="ay-cerez" class="ac-in" role="note" aria-label="Çerez bilgilendirmesi"><div class="ay-cerez-in"><p class="ay-cerez-tx">Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href="/gizlilik-kvkk">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.</p><div class="ay-cerez-bt"><button type="button" class="ay-cerez-kabul">Tamam</button></div></div></div>
 <script>try{if(localStorage.getItem("ay_cerez_bilgi_v1")==="1"){var c=document.getElementById("ay-cerez");c.parentNode.removeChild(c);}}catch(e){}</script>
 </body>
 </html>

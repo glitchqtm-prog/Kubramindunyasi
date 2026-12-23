@@ -76,7 +76,7 @@
     bar.setAttribute("aria-label","Cookie notice");
     bar.innerHTML =
         '<div class="ay-cerez-in">'
-      +   '<p class="ay-cerez-tx">We use cookies to improve your experience and to measure site visits. For details, see our <a href="/en/privacy-policy.html">Privacy Policy</a>.</p>'
+      +   '<p class="ay-cerez-tx">We use cookies to improve your experience and to measure site visits. For details, see our <a href="/en/privacy-policy">Privacy Policy</a>.</p>'
       +   '<div class="ay-cerez-bt">'
       +     '<button type="button" class="ay-cerez-kabul">Got it</button>'
       +   '</div>'
@@ -118,26 +118,26 @@
   // Kategorili menü: her yeni araç ilgili grubun items dizisine tek satır.
   var GRUPLAR = [
     { baslik:"Sky & Moon", items:[
-      { href:"/en/birth-chart-calculator.html", ad:"✦ Birth Chart", alt:"Calculate your chart for free" },
-      { href:"/en/where-is-my-future-spouse-from.html", ad:"✦ Where Is My Future Spouse From?", alt:"Distance, direction and cities on a map" },
-      { href:"/en/marriage-indicators-in-the-birth-chart.html", ad:"✦ My Marriage Indicators", alt:"7th house, Juno and Vertex calculator" },
-      { href:"/en/black-moon-lilith-calculator.html", ad:"✦ Lilith Sign Calculator", alt:"Which sign and house is your Black Moon Lilith in?" },
+      { href:"/en/birth-chart-calculator", ad:"✦ Birth Chart", alt:"Calculate your chart for free" },
+      { href:"/en/where-is-my-future-spouse-from", ad:"✦ Where Is My Future Spouse From?", alt:"Distance, direction and cities on a map" },
+      { href:"/en/marriage-indicators-in-the-birth-chart", ad:"✦ My Marriage Indicators", alt:"7th house, Juno and Vertex calculator" },
+      { href:"/en/black-moon-lilith-calculator", ad:"✦ Lilith Sign Calculator", alt:"Which sign and house is your Black Moon Lilith in?" },
     ]},
     { baslik:"Ask & Interpret", items:[
     ]},
     { baslik:"Quizzes & Numbers", items:[
-      { href:"/en/what-is-my-zodiac-sign.html",  ad:"✦ Which Sign Are You?",    alt:"A fun 10-question quiz" },
-      { href:"/en/zodiac-compatibility-test.html",     ad:"✦ Compatibility Test",        alt:"How compatible are you two?" },
-      { href:"/en/life-path-number-calculator.html",     ad:"✦ Your Life Path Number",  alt:"Instantly, from your birth date" },
-      { href:"/en/name-vibration.html", ad:"✦ Your Name’s Vibration", alt:"The numerical vibration of a name" },
+      { href:"/en/what-is-my-zodiac-sign",  ad:"✦ Which Sign Are You?",    alt:"A fun 10-question quiz" },
+      { href:"/en/zodiac-compatibility-test",     ad:"✦ Compatibility Test",        alt:"How compatible are you two?" },
+      { href:"/en/life-path-number-calculator",     ad:"✦ Your Life Path Number",  alt:"Instantly, from your birth date" },
+      { href:"/en/name-vibration", ad:"✦ Your Name’s Vibration", alt:"The numerical vibration of a name" },
     ]},
     { baslik:"Guides", items:[
-      { href:"/en/zodiac-signs.html",   ad:"✦ Zodiac Sign Profiles",   alt:"Personality and traits of all 12 signs" },
-      { href:"/en/major-arcana-tarot-cards.html", ad:"✦ Arcana Profiles", alt:"The 22 Major Arcana and their meanings" }
+      { href:"/en/zodiac-signs",   ad:"✦ Zodiac Sign Profiles",   alt:"Personality and traits of all 12 signs" },
+      { href:"/en/major-arcana-tarot-cards", ad:"✦ Arcana Profiles", alt:"The 22 Major Arcana and their meanings" }
     ]},
     { baslik:"About", items:[
-      { href:"/en/about.html", ad:"✦ What Is Astro Yuvam?", alt:"How we calculate, how we write" },
-      { href:"/en/free-astrology-tools.html", ad:"✦ All Free Tools", alt:"Every tool on one page, no sign-up" },
+      { href:"/en/about", ad:"✦ What Is Astro Yuvam?", alt:"How we calculate, how we write" },
+      { href:"/en/free-astrology-tools", ad:"✦ All Free Tools", alt:"Every tool on one page, no sign-up" },
       { href:"/en/#sss",           ad:"✦ FAQ", alt:"Answers to common questions" }
     ]}
   ];
@@ -147,7 +147,7 @@
   ];
 
   var LINKLER = [
-    { href:"/en/blog.html", ad:"Star Journal" }
+    { href:"/en/blog", ad:"Star Journal" }
   ];
 
   var CSS = ''
@@ -243,7 +243,7 @@
     }, 3000, false);
 
     // Şu anki sayfa (aria-current için)
-    var simdi = (location.pathname.split("/").pop() || "/en/").toLowerCase();
+    var simdi = (location.pathname.split("/").pop() || "index").replace(/\.html$/, "").toLowerCase();
 
     // Keşfet: her kategori = tıklanınca açılıp kapanan bir blok
     var araclarHTML = GRUPLAR.map(function(g){
@@ -277,10 +277,10 @@
     +       '<button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">Explore <span class="am-caret">▾</span></button>'
     +       '<div class="am-drop-menu" role="menu">'+araclarHTML+'</div>'
     +     '</div>'
-    +     '<a href="/en/zodiac-signs.html">Zodiac Signs</a>'
+    +     '<a href="/en/zodiac-signs">Zodiac Signs</a>'
     +     linklerHTML
     +     hesapHTML
-    +     '<a href="/en/birth-chart-calculator.html" class="am-cta">Free Chart</a>'
+    +     '<a href="/en/birth-chart-calculator" class="am-cta">Free Chart</a>'
     +   '</div>'
     + '</nav>';
 

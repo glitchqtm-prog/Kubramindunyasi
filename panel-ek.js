@@ -335,7 +335,7 @@
       '<div class="an">Güneş, doğduğun dereceye ' + an.getDate() + " " + AYL[an.getMonth()] + " " + an.getFullYear() + ", saat " + saat + "'te dönüyor (bu cihazın saatiyle). Yeni yaşın tam o an başlıyor.</div>" +
       '<p><b style="color:var(--gold-soft)">Yeni yaşın havası:</b> ' + DG_AY[burcI(ml)] + ' <span class="an">(o an Ay ' + BDA[burcI(ml)] + ')</span></p>' +
       '<p><b style="color:var(--gold-soft)">Bu yaşta şansının yüzü:</b> Jüpiter senin ' + jev + '. evinde, yani ' + esc(C.EVS[jev]) + '.</p>' +
-      '<div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="/solar-return-analizi.html">Yeni yaşının tam haritası →</a><span class="not" style="margin:0;align-self:center">Solar Return raporu: yeni yaşının 12 ayını ay ay anlatır.</span></div></div>';
+      '<div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="/solar-return-analizi">Yeni yaşının tam haritası →</a><span class="not" style="margin:0;align-self:center">Solar Return raporu: yeni yaşının 12 ayını ay ay anlatır.</span></div></div>';
     k.classList.remove("gizli");
   }
 
@@ -347,7 +347,7 @@
     C.sb.from("charts").select("*").order("created_at", { ascending: true }).then(function(r){
       var L = (r && r.data || []).filter(function(x){ return x && x.birth_date && x.birth_place; });
       if (!L.length){
-        k.innerHTML = '<div class="bolum-b"><h2>Sevdiğinle bu hafta</h2><span>Kayıtlı kişilerinden biriyle ortak günlerinizi gör</span></div><div class="bos">Henüz kayıtlı kimse yok. <a href="/profil.html">Profilinden</a> sevgilini, eşini ya da en yakın arkadaşını ekle; burada ikinizin haftası görünsün.</div>';
+        k.innerHTML = '<div class="bolum-b"><h2>Sevdiğinle bu hafta</h2><span>Kayıtlı kişilerinden biriyle ortak günlerinizi gör</span></div><div class="bos">Henüz kayıtlı kimse yok. <a href="/profil">Profilinden</a> sevgilini, eşini ya da en yakın arkadaşını ekle; burada ikinizin haftası görünsün.</div>';
         k.classList.remove("gizli"); return;
       }
       var son = lsAl("ay_ortak_son");

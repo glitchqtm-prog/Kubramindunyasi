@@ -52,7 +52,7 @@ jobs:
           python3 - <<'PY'
           import json, os, urllib.request
           KEY = "e961c5d994a5720d1338368b2e557152"; S = "https://astroyuvam.com/"
-          urls = [S + p for p in os.environ["SAYFALAR"].split()] + [S, S + "yildiz-gunlugu.html"]
+          urls = [S + p.removesuffix(".html") for p in os.environ["SAYFALAR"].split()] + [S, S + "yildiz-gunlugu"]
           v = json.dumps({"host": "astroyuvam.com", "key": KEY, "keyLocation": S + KEY + ".txt", "urlList": urls}).encode()
           for uc in ("https://api.indexnow.org/indexnow", "https://yandex.com/indexnow"):
               try:

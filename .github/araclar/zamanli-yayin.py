@@ -9,6 +9,9 @@ Kullanım: python3 zamanli-yayin.py <paketlerin olduğu klasör> [--simdi 2026-1
 """
 import datetime, html, json, os, re, shutil, sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from uzantisiz import cevir, sayfa as uzantisiz_sayfa
+
 SITE = "https://astroyuvam.com/"
 TR = datetime.timezone(datetime.timedelta(hours=3))
 oku = lambda p: open(p, encoding="utf-8").read()
@@ -20,7 +23,7 @@ def yaz(p, t):
 
 
 def gunluk_ve_anasayfa(P, sure):
-    d, kat = P["sayfa"], P.get("kat", "burclar")
+    d, kat = P["sayfa"].removesuffix(".html"), P.get("kat", "burclar")   # adresler uzantısız
     y = oku("yildiz-gunlugu.html")
     if f'href="/{d}"' in y:
         return
@@ -49,7 +52,7 @@ def gunluk_ve_anasayfa(P, sure):
 
 
 def harita_ve_llms(P, bugun):
-    d = P["sayfa"]
+    d = P["sayfa"].removesuffix(".html")
     m = oku("sitemap.xml")
     if SITE + d + "<" not in m:
         m = m.replace("</urlset>", f'  <url>\n    <loc>{SITE}{d}</loc>\n    <lastmod>{bugun}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>{P.get("oncelik", "0.9")}</priority>\n  </url>\n</urlset>')
@@ -90,6 +93,9 @@ def main():
         if not os.path.exists(pk):
             continue
         P = json.loads(oku(pk))
+        P["llms"] = cevir(P["llms"])
+        for b in P.get("baglanti", []):
+            b["ara"], b["yerine"] = cevir(b["ara"]), cevir(b["yerine"])
         an = datetime.datetime.fromisoformat(P["yayin"])
         if P.get("durum") == "iptal" or os.path.exists(P["sayfa"]):
             continue
@@ -98,6 +104,8 @@ def main():
             continue
         for f in P["dosyalar"]:
             shutil.copy(os.path.join(kok, ad, f), f)
+            if f.endswith((".html", ".js", ".json")):
+                yaz(f, uzantisiz_sayfa(oku(f), f) if f.endswith(".html") else cevir(oku(f), f))
         s = oku(P["sayfa"])
         sure = re.search(r"· (\d+) dk okuma", s)[1]
         gunluk_ve_anasayfa(P, sure)

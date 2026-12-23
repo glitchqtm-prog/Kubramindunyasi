@@ -276,7 +276,7 @@
           kart("Ay'ın yaşı", r.ay.yas.toFixed(1).replace(".", ",") + " gün", "Son yeni Ay'dan bu yana") +
           kart("Ay'ın burcu", dYaz(r.ay.lon), "Doğduğun andaki konumu") +
           kart("Ay'ın konağı", (r.ay.mz + 1) + ". " + mz[0], mz[1]) + "</div>");
-        h.push('<p class="at-k">Ay o gece 28 konaktan <b>' + (r.ay.mz + 1) + ". konak olan " + esc(mz[0]) + "</b> konağındaydı (" + esc(mzAralik(r.ay.mz)) + "). Bu konağın işaret yıldızı: " + esc(mz[2]) + '. <a href="/ruzname-nedir.html#menzil-' + (r.ay.mz + 1) + '">Ay\'ın 28 konağını oku →</a></p>');
+        h.push('<p class="at-k">Ay o gece 28 konaktan <b>' + (r.ay.mz + 1) + ". konak olan " + esc(mz[0]) + "</b> konağındaydı (" + esc(mzAralik(r.ay.mz)) + "). Bu konağın işaret yıldızı: " + esc(mz[2]) + '. <a href="/ruzname-nedir#menzil-' + (r.ay.mz + 1) + '">Ay\'ın 28 konağını oku →</a></p>');
       }
       // komşu günler
       var jb = r.aksam ? r.j + 1 : r.j, on = hicriJ(jb - 1), so = hicriJ(jb + 1);

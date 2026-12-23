@@ -198,9 +198,9 @@
     out.innerHTML = '<div class="li-ust"><div class="li-cark">' + cark(N, lm, lt) + '<p class="li-kucuk" style="text-align:center">' + LIL + " ortalama Lilith" + (lt != null && Math.abs(fark(lt, lm)) > 4 ? " · gri: gerçek Lilith" : "") + (N && N.cusp ? " · yükselen solda" : "") + '</p></div><div class="li-kartlar">' + h.join("") + "</div></div>" +
       (!saat ? '<p class="li-not">Lilith\'in hangi evde olduğunu ve gezegenlerinle açılarını görmek için doğum saatini ve yerini de ekle.</p>' : "") +
       aciHtml + trHtml + donHtml +
-      '<div class="li-btns"><button type="button" class="li-btn li-paylas">Sonucumu paylaş</button><a class="li-btn li-ghost" href="/dogum-haritasi-analizi.html">Tüm haritamı okut →</a></div>';
+      '<div class="li-btns"><button type="button" class="li-btn li-paylas">Sonucumu paylaş</button><a class="li-btn li-ghost" href="/dogum-haritasi-analizi">Tüm haritamı okut →</a></div>';
     out.hidden = false;
-    $(".li-paylas", out).onclick = function () { var m = ozet + ". Senin Lilith burcun ne? astroyuvam.com/lilith-burcu-hesaplama.html"; if (navigator.share) navigator.share({ text: m }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(m).then(function () { $(".li-paylas", out).textContent = "Kopyalandı ✓"; }); };
+    $(".li-paylas", out).onclick = function () { var m = ozet + ". Senin Lilith burcun ne? astroyuvam.com/lilith-burcu-hesaplama"; if (navigator.share) navigator.share({ text: m }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(m).then(function () { $(".li-paylas", out).textContent = "Kopyalandı ✓"; }); };
     out.scrollIntoView({ behavior: "smooth", block: "start" });
     if (window.gtag) gtag("event", "lilith_hesap", { ev: ev ? "var" : "yok" });
   }

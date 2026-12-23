@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="UTF-8">
+<meta charset="UTF-8"><script>/\.html$/.test(location.pathname)&&history.replaceState(null,"",location.pathname.replace(/(index)?\.html$/,"")+location.search+location.hash)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kozmik Panelim · Astro Yuvam</title>
 <meta name="description" content="Astro Yuvam üyelerine özel Kozmik Panel: bugün Ay hangi evinde, kişisel gün sayın, haritana dokunan açılar ve 30 günlük kişisel gökyüzü takvimin.">
@@ -151,7 +151,7 @@
 <script src="dogum-giris.js" defer></script>
 <meta property="og:title" content="Kozmik Panelim · Astro Yuvam">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://astroyuvam.com/panelim.html">
+<meta property="og:url" content="https://astroyuvam.com/panelim">
 <meta property="og:site_name" content="Astro Yuvam">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:description" content="Astro Yuvam üyelerine özel Kozmik Panel: bugün Ay hangi evinde, kişisel gün sayın, haritana dokunan açılar ve 30 günlük kişisel gökyüzü takvimin.">
@@ -160,8 +160,8 @@
 <link rel="stylesheet" href="ay-uye.css?v=3">
 </head>
 <body class="u u-panel">
-<div id="astro-menu"><nav class="am-nav"><a class="am-brand" href="/">✦ ASTRO YUVAM</a><div class="am-links"><div class="am-dropdown"><button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">Keşfet <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div><div class="am-dropdown"><button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">Burç Yorumları <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div><a href="/yildiz-gunlugu.html">Yıldız Günlüğü</a><a href="/giris.html">Giriş</a><a href="/#cards" class="am-cta">Raporlar</a></div></nav></div>
-<script>(function(){try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&/^sb-.*-auth-token$/.test(k)){var o=JSON.parse(localStorage.getItem(k)||"{}"),t=o.access_token||(o.currentSession&&o.currentSession.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href="/giris.html"]');if(g)g.outerHTML='<div class="am-dropdown"><button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">Hesabım <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div>';}break;}}}catch(x){}})();</script>
+<div id="astro-menu"><nav class="am-nav"><a class="am-brand" href="/">✦ ASTRO YUVAM</a><div class="am-links"><div class="am-dropdown"><button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">Keşfet <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div><div class="am-dropdown"><button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">Burç Yorumları <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div><a href="/yildiz-gunlugu">Yıldız Günlüğü</a><a href="/giris">Giriş</a><a href="/#cards" class="am-cta">Raporlar</a></div></nav></div>
+<script>(function(){try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&/^sb-.*-auth-token$/.test(k)){var o=JSON.parse(localStorage.getItem(k)||"{}"),t=o.access_token||(o.currentSession&&o.currentSession.access_token),e=o.expires_at||(o.currentSession&&o.currentSession.expires_at);if(t&&(!e||e*1000>Date.now())){var g=document.querySelector('#astro-menu a[href="/giris"]');if(g)g.outerHTML='<div class="am-dropdown"><button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">Hesabım <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div>';}break;}}}catch(x){}})();</script>
 <main class="wrap">
   <div class="yukle" id="yukleniyor"><i></i><div>Gökyüzün hazırlanıyor…</div></div>
 
@@ -177,8 +177,8 @@
       <div><b>Haritana dokunan açılar</b>Bugün gökyüzünün seni en çok etkileyen noktaları.</div>
       <div><b>30 günlük kişisel takvim</b>Sana özel tarihler, tek tıkla telefonuna.</div>
     </div>
-    <a class="btn" href="/giris.html?mod=uye&amp;geri=%2Fpanelim.html">✦ Ücretsiz üye ol</a>
-    <div class="not">Zaten üye misin? <a href="/giris.html?mod=giris&amp;geri=%2Fpanelim.html">Giriş yap</a></div>
+    <a class="btn" href="/giris?mod=uye&amp;geri=%2Fpanelim">✦ Ücretsiz üye ol</a>
+    <div class="not">Zaten üye misin? <a href="/giris?mod=giris&amp;geri=%2Fpanelim">Giriş yap</a></div>
   </section>
 
   <!-- DOĞUM BİLGİSİ EKSİKSE -->
@@ -218,7 +218,7 @@
     </nav>
 
     <div class="pn-view on" data-v="bugun">
-      <div class="uyari gizli" id="saatUyari">Doğum saatin kayıtlı olmadığı için evler Güneş burcuna göre yaklaşık hesaplandı. Kesin sonuç için <a href="/profil.html">profilinden saatini ekle</a>.</div>
+      <div class="uyari gizli" id="saatUyari">Doğum saatin kayıtlı olmadığı için evler Güneş burcuna göre yaklaşık hesaplandı. Kesin sonuç için <a href="/profil">profilinden saatini ekle</a>.</div>
       <section class="gizli" id="peDgBolum" aria-label="Doğum günü"></section>
       <div class="grid3">
       <section class="kart ay-kart" aria-label="Bugün Ay">
@@ -233,7 +233,7 @@
       </section>
       <section class="kart yorum-kart" aria-label="Günlük yorum">
         <div><h2>Sana özel günlük yorum</h2><p class="buyuk" style="font-size:21px">Bugün gökyüzü senin için ne söylüyor?</p><p class="kucuk">Doğum haritan ve bugünün transitleriyle, sadece senin için yazılır.</p></div>
-        <a class="btn" href="/gunluk-yorumum.html">Bugünkü yorumumu oku →</a>
+        <a class="btn" href="/gunluk-yorumum">Bugünkü yorumumu oku →</a>
       </section>
     </div>
 
@@ -280,9 +280,9 @@
       <div class="bolum-b"><h2>Aşk haritam</h2><span>Serendip, 7. ev, Vertex ve Groom: evleneceğin kişiyle tanışma işaretlerin</span></div>
       <div class="ask-oz gizli" id="askOz"></div>
       <div class="ask-g" id="askG"></div>
-      <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;align-items:center"><a class="btn ghost" href="/evlenecegin-kisiyle-nerede-tanisirsin.html">Tamamını oku ve paylaş →</a><span class="not" style="margin:0">Haritan değişmediği için bu sonuç hep aynı kalır.</span></div>
+      <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;align-items:center"><a class="btn ghost" href="/evlenecegin-kisiyle-nerede-tanisirsin">Tamamını oku ve paylaş →</a><span class="not" style="margin:0">Haritan değişmediği için bu sonuç hep aynı kalır.</span></div>
     </section>
-      <div class="pn-ipucu">Sevdiğin birini <a href="/profil.html#peopleCard">Hesabım</a> sayfasından eklediğinde, haftanız burada gün gün yan yana görünür.</div>
+      <div class="pn-ipucu">Sevdiğin birini <a href="/profil#peopleCard">Hesabım</a> sayfasından eklediğinde, haftanız burada gün gün yan yana görünür.</div>
     </div>
 
     <div class="pn-view" data-v="defter">
@@ -293,13 +293,13 @@
       <section class="bolum gizli" id="peDonumBolum" aria-label="Hayatının dönüm yılları"></section><section class="bolum">
       <div class="bolum-b"><h2>Senin için</h2></div>
       <div class="kisayol">
-        <a href="/gunluk-yorumum.html">Günlük yorumum<small>Bugüne özel</small></a>
-        <a href="/profil.html">Hesabım ve ayarlar<small>Bilgilerim ve kişilerim</small></a>
-        <a href="/dogum-haritasi-hesaplama.html">Doğum haritam<small>Asteroitler ve ek noktalarla</small></a>
-        <a href="/2027-burc-yorumlari.html" id="k2027">2027 yorumum<small>Yıl boyu rehber</small></a>
-        <a href="/evlenecegin-kisiyle-nerede-tanisirsin.html">Nerede tanışacaksın?<small>Evleneceğin kişiyle</small></a>
-        <a href="/eski-sevgili-geri-doner-mi.html">Eski sevgili geri döner mi?<small>Dönüşlerin şifresi</small></a>
-        <a href="/hayatina-kim-giriyor.html">Hayatına kim giriyor?<small>Onun gezegenleri senin evlerinde</small></a>
+        <a href="/gunluk-yorumum">Günlük yorumum<small>Bugüne özel</small></a>
+        <a href="/profil">Hesabım ve ayarlar<small>Bilgilerim ve kişilerim</small></a>
+        <a href="/dogum-haritasi-hesaplama">Doğum haritam<small>Asteroitler ve ek noktalarla</small></a>
+        <a href="/2027-burc-yorumlari" id="k2027">2027 yorumum<small>Yıl boyu rehber</small></a>
+        <a href="/evlenecegin-kisiyle-nerede-tanisirsin">Nerede tanışacaksın?<small>Evleneceğin kişiyle</small></a>
+        <a href="/eski-sevgili-geri-doner-mi">Eski sevgili geri döner mi?<small>Dönüşlerin şifresi</small></a>
+        <a href="/hayatina-kim-giriyor">Hayatına kim giriyor?<small>Onun gezegenleri senin evlerinde</small></a>
         <a href="/#cards">Kişisel raporlar<small>Derin okumalar</small></a>
       </div>
     </section>
@@ -414,7 +414,7 @@
     var py = indir(indir(+bd[2]) + indir(+bd[1]) + indir(y)), pm = indir(py + d.getMonth() + 1), pd = indir(pm + d.getDate());
     $("gunN").textContent = pd; $("gunBaslik").textContent = GS[pd][0]; $("gunYorum").textContent = GS[pd][1];
     $("aySayi").textContent = "Ay sayın " + pm; $("yilSayi").textContent = y + ": " + py + " · " + YS[py];
-    $("k2027").setAttribute("href", "/2027-burc-yorumlari.html#" + SL[N.gunes]);
+    $("k2027").setAttribute("href", "/2027-burc-yorumlari#" + SL[N.gunes]);
   }
 
   /* ---------- bu hafta gün gün ---------- */
@@ -556,7 +556,7 @@
   }
   $("filtre").addEventListener("click", function(ev){ var b = ev.target.closest("button"); if (!b) return; this.querySelectorAll("button").forEach(function(x){ x.classList.toggle("on", x === b); }); takvimCiz(b.dataset.f); });
   $("icsBtn").onclick = function(){
-    takvimAc({ ad: "Astro Yuvam · Kişisel gökyüzüm", olaylar: OLAYLAR.map(function(e){ return [iso(e.d), e.b.replace(/\uFE0E/g, ""), e.a]; }), dosya: "astroyuvam-30-gun.ics", url: "https://astroyuvam.com/panelim.html" });
+    takvimAc({ ad: "Astro Yuvam · Kişisel gökyüzüm", olaylar: OLAYLAR.map(function(e){ return [iso(e.d), e.b.replace(/\uFE0E/g, ""), e.a]; }), dosya: "astroyuvam-30-gun.ics", url: "https://astroyuvam.com/panelim" });
     if (window.gtag) gtag("event", "panel_ics");
   };
   function takvimAc(opt) { if (window.AYTakvim) return window.AYTakvim.ac(opt); var s = document.createElement("script"); s.src = "takvim-ekle.js"; s.onload = function () { window.AYTakvim.ac(opt); }; document.head.appendChild(s); }
@@ -705,7 +705,7 @@
   })();
 })();
 </script>
-<div id="ay-cerez" class="ac-in" role="note" aria-label="Çerez bilgilendirmesi"><div class="ay-cerez-in"><p class="ay-cerez-tx">Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href="/gizlilik-kvkk.html">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.</p><div class="ay-cerez-bt"><button type="button" class="ay-cerez-kabul">Tamam</button></div></div></div>
+<div id="ay-cerez" class="ac-in" role="note" aria-label="Çerez bilgilendirmesi"><div class="ay-cerez-in"><p class="ay-cerez-tx">Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href="/gizlilik-kvkk">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.</p><div class="ay-cerez-bt"><button type="button" class="ay-cerez-kabul">Tamam</button></div></div></div>
 <script>try{if(localStorage.getItem("ay_cerez_bilgi_v1")==="1"){var c=document.getElementById("ay-cerez");c.parentNode.removeChild(c);}}catch(e){}</script>
 </body>
 </html>

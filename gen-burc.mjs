@@ -868,7 +868,7 @@ function sitemapLastmodGuncelle(urlYollari, iso){
   if(!existsSync(yol)){ console.log("sitemap.xml bulunamadı, lastmod güncellemesi atlandı."); return; }
   let xml = readFileSync(yol, "utf-8"), sayac = 0;
   for(const u of urlYollari){
-    const loc = `https://astroyuvam.com/${u}`;
+    const loc = `https://astroyuvam.com/${u.replace(/\.html$/, "")}`;
     const kacis = loc.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     const re = new RegExp(`(<loc>${kacis}</loc>\\s*<lastmod>)[^<]*(</lastmod>)`);
     if(re.test(xml)){ xml = xml.replace(re, `$1${iso}$2`); sayac++; }

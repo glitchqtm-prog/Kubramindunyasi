@@ -266,7 +266,7 @@ writeFileSync("bugun-gokyuzu.html", sayfa.includes("/*ay-yazi-2*/") ? sayfa : sa
 writeFileSync("gokyuzu.json", JSON.stringify(json, null, 1));
 if (existsSync("sitemap.xml")){
   const sm = readFileSync("sitemap.xml", "utf8");
-  const yeni = sm.replace(/(<loc>https:\/\/astroyuvam\.com\/bugun-gokyuzu\.html<\/loc>\s*<lastmod>)[^<]*/, `$1${bugun}`);
+  const yeni = sm.replace(/(<loc>https:\/\/astroyuvam\.com\/bugun-gokyuzu(?:\.html)?<\/loc>\s*<lastmod>)[^<]*/, `$1${bugun}`);
   if (yeni !== sm) writeFileSync("sitemap.xml", yeni);
 }
 console.log("✓ bugun-gokyuzu.html + gokyuzu.json:", bugun, "| retro:", retroSimdi.join(", ") || "yok", "| olay:", olay.length);

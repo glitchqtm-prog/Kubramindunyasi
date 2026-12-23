@@ -75,7 +75,7 @@
     bar.setAttribute("aria-label","Çerez bilgilendirmesi");
     bar.innerHTML =
         '<div class="ay-cerez-in">'
-      +   '<p class="ay-cerez-tx">Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href="/gizlilik-kvkk.html">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.</p>'
+      +   '<p class="ay-cerez-tx">Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href="/gizlilik-kvkk">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.</p>'
       +   '<div class="ay-cerez-bt">'
       +     '<button type="button" class="ay-cerez-kabul">Tamam</button>'
       +   '</div>'
@@ -117,49 +117,49 @@
   // Kategorili menü: her yeni araç ilgili grubun items dizisine tek satır.
   var GRUPLAR = [
     { baslik:"Gökyüzü & Ay", items:[
-      { href:"/dogum-haritasi-hesaplama.html", ad:"✦ Doğum Haritası", alt:"Haritanı ücretsiz çıkar" },
-      { href:"/gokyuzu.html",        ad:"✦ Gökyüzü",                alt:"Şu an gökyüzü & günün fısıltısı" },
-      { href:"/bugun-gokyuzu.html",  ad:"✦ Bugün Gökyüzü",          alt:"Gezegen dereceleri, retrolar, dolunay takvimi" },
-      { href:"/ay-takvimi.html",     ad:"✦ Ay Takvimi",             alt:"Bugünün ay evresi ve ritüeli" },
-      { href:"/dolunay-takvimi.html", ad:"✦ Dolunay Takvimi 2027", alt:"Dolunaylar senin hangi evinde?" },
-      { href:"/zaman-makinesi.html", ad:"✦ Gökyüzü Zaman Makinesi", alt:"O gün gökyüzü nasıldı?" },
-      { href:"/dugun-tarihi-hesaplama.html", ad:"✦ Düğün Tarihi Hesaplama", alt:"Nikah, nişan ve düğün için en uygun gün" },
-      { href:"/haritada-evlilik-gostergeleri.html", ad:"✦ Evlilik Göstergelerim", alt:"7. ev, Juno ve Vertex hesaplama" },
-      { href:"/lilith-burcu-hesaplama.html", ad:"✦ Lilith Burcu Hesaplama", alt:"Kara Ay Lilith hangi burçta, hangi evde?" },
-      { href:"/sekt-gunduz-gece-haritasi.html", ad:"✦ Haritam Gündüz mü Gece mi?", alt:"Sekt: seni en çok zorlayan gezegen hangisi?" },
-      { href:"/hicri-dogum-gunu-hesaplama.html", ad:"✦ Ay Takvimindeki Doğum Günüm", alt:"Doğduğun gün hicri takvimde kaçıncı gündü?" },
-      { href:"/yaz-saati-dogum-saati.html", ad:"✦ Doğduğum Gün Yaz Saati", alt:"Doğum saatinin UTC karşılığı"  }
+      { href:"/dogum-haritasi-hesaplama", ad:"✦ Doğum Haritası", alt:"Haritanı ücretsiz çıkar" },
+      { href:"/gokyuzu",        ad:"✦ Gökyüzü",                alt:"Şu an gökyüzü & günün fısıltısı" },
+      { href:"/bugun-gokyuzu",  ad:"✦ Bugün Gökyüzü",          alt:"Gezegen dereceleri, retrolar, dolunay takvimi" },
+      { href:"/ay-takvimi",     ad:"✦ Ay Takvimi",             alt:"Bugünün ay evresi ve ritüeli" },
+      { href:"/dolunay-takvimi", ad:"✦ Dolunay Takvimi 2027", alt:"Dolunaylar senin hangi evinde?" },
+      { href:"/zaman-makinesi", ad:"✦ Gökyüzü Zaman Makinesi", alt:"O gün gökyüzü nasıldı?" },
+      { href:"/dugun-tarihi-hesaplama", ad:"✦ Düğün Tarihi Hesaplama", alt:"Nikah, nişan ve düğün için en uygun gün" },
+      { href:"/haritada-evlilik-gostergeleri", ad:"✦ Evlilik Göstergelerim", alt:"7. ev, Juno ve Vertex hesaplama" },
+      { href:"/lilith-burcu-hesaplama", ad:"✦ Lilith Burcu Hesaplama", alt:"Kara Ay Lilith hangi burçta, hangi evde?" },
+      { href:"/sekt-gunduz-gece-haritasi", ad:"✦ Haritam Gündüz mü Gece mi?", alt:"Sekt: seni en çok zorlayan gezegen hangisi?" },
+      { href:"/hicri-dogum-gunu-hesaplama", ad:"✦ Ay Takvimindeki Doğum Günüm", alt:"Doğduğun gün hicri takvimde kaçıncı gündü?" },
+      { href:"/yaz-saati-dogum-saati", ad:"✦ Doğduğum Gün Yaz Saati", alt:"Doğum saatinin UTC karşılığı"  }
     ]},
     { baslik:"Sor & Yorumla", items:[
-      { href:"/asterna.html",        ad:"✦ Asterna",        alt:"Yapay zekâ rehberin — her şeyi sor" },
-      { href:"/ruya-sembolu.html",   ad:"✦ Rüya Sembolü",   alt:"Rüyandaki motif ne anlatıyor?" },
-      { href:"/gunun-kartin.html",   ad:"✦ Günün Kartın",   alt:"Bugüne özel arkana kartın" },
-       { href:"/kozmik-nabiz.html",   ad:"✦ Kozmik Nabzın",      alt:"Bugüne özel kelimen, rengin ve yansıman" }
+      { href:"/asterna",        ad:"✦ Asterna",        alt:"Yapay zekâ rehberin — her şeyi sor" },
+      { href:"/ruya-sembolu",   ad:"✦ Rüya Sembolü",   alt:"Rüyandaki motif ne anlatıyor?" },
+      { href:"/gunun-kartin",   ad:"✦ Günün Kartın",   alt:"Bugüne özel arkana kartın" },
+       { href:"/kozmik-nabiz",   ad:"✦ Kozmik Nabzın",      alt:"Bugüne özel kelimen, rengin ve yansıman" }
     ]},
     { baslik:"Testler & Sayılar", items:[
-      { href:"/hangi-burcsun.html",  ad:"✦ Hangi Burçsun?",    alt:"10 soruluk eğlenceli test" },
-      { href:"/burc-tarihleri.html", ad:"✦ Hangi Tarih Hangi Burç?", alt:"Doğum tarihinden burcunu ve geçiş saatini bul" },
-      { href:"/uyum-testi.html",     ad:"✦ Uyum Testi",        alt:"Sen & O ne kadar uyumlusunuz?" },
-      { href:"/hayatina-kim-giriyor.html", ad:"✦ Hayatına Kim Giriyor?", alt:"Onun gezegenleri senin hangi evine düşüyor?" },
-      { href:"/evlenecegin-kisiyle-nerede-tanisirsin.html", ad:"✦ Nerede Tanışacaksın?", alt:"Evleneceğin kişiyle tanışma sahnen" },
-      { href:"/evlenecegim-kisi-nereli.html", ad:"✦ Evleneceğim Kişi Nereli?", alt:"Mesafesi, yönü ve şehirler haritada" },
-      { href:"/139-gun-ruh-esi-hesaplama.html", ad:"✦ 139 Gün Ruh Eşi", alt:"Doğum gününden 139 gün sonra kim doğdu?" },
-      { href:"/groom-briede-hesaplama.html", ad:"✦ Groom Burcun Ne?", alt:"Evleneceğin kişi nasıl biri, persona haritası" },
-      { href:"/eski-sevgili-geri-doner-mi.html", ad:"✦ Eski Sevgili Geri Döner mi?", alt:"Dönüşün şekli ve eski sevgili dönemi" },
-      { href:"/yasam-yolu.html",     ad:"✦ Yaşam Yolu Sayın",  alt:"Doğum tarihinden anında" },
-      { href:"/isim-titresimi.html", ad:"✦ İsminin Titreşimi", alt:"Bir ismin sayısal titreşimi" },
-      { href:"/astro-ikizin.html",   ad:"✦ Astro İkizin",      alt:"Doğduğun günün mitolojik ikizi" }
+      { href:"/hangi-burcsun",  ad:"✦ Hangi Burçsun?",    alt:"10 soruluk eğlenceli test" },
+      { href:"/burc-tarihleri", ad:"✦ Hangi Tarih Hangi Burç?", alt:"Doğum tarihinden burcunu ve geçiş saatini bul" },
+      { href:"/uyum-testi",     ad:"✦ Uyum Testi",        alt:"Sen & O ne kadar uyumlusunuz?" },
+      { href:"/hayatina-kim-giriyor", ad:"✦ Hayatına Kim Giriyor?", alt:"Onun gezegenleri senin hangi evine düşüyor?" },
+      { href:"/evlenecegin-kisiyle-nerede-tanisirsin", ad:"✦ Nerede Tanışacaksın?", alt:"Evleneceğin kişiyle tanışma sahnen" },
+      { href:"/evlenecegim-kisi-nereli", ad:"✦ Evleneceğim Kişi Nereli?", alt:"Mesafesi, yönü ve şehirler haritada" },
+      { href:"/139-gun-ruh-esi-hesaplama", ad:"✦ 139 Gün Ruh Eşi", alt:"Doğum gününden 139 gün sonra kim doğdu?" },
+      { href:"/groom-briede-hesaplama", ad:"✦ Groom Burcun Ne?", alt:"Evleneceğin kişi nasıl biri, persona haritası" },
+      { href:"/eski-sevgili-geri-doner-mi", ad:"✦ Eski Sevgili Geri Döner mi?", alt:"Dönüşün şekli ve eski sevgili dönemi" },
+      { href:"/yasam-yolu",     ad:"✦ Yaşam Yolu Sayın",  alt:"Doğum tarihinden anında" },
+      { href:"/isim-titresimi", ad:"✦ İsminin Titreşimi", alt:"Bir ismin sayısal titreşimi" },
+      { href:"/astro-ikizin",   ad:"✦ Astro İkizin",      alt:"Doğduğun günün mitolojik ikizi" }
     ]},
     { baslik:"Rehberler", items:[
-      { href:"/burclar.html",   ad:"✦ Burç Profilleri",   alt:"12 burcun karakteri ve özellikleri" },
-      { href:"/arkanalar.html", ad:"✦ Arkana Profilleri", alt:"22 Majör Arkana ve anlamları" }
+      { href:"/burclar",   ad:"✦ Burç Profilleri",   alt:"12 burcun karakteri ve özellikleri" },
+      { href:"/arkanalar", ad:"✦ Arkana Profilleri", alt:"22 Majör Arkana ve anlamları" }
     ]},
     { baslik:"Hakkında", items:[
-      { href:"/hakkimizda.html", ad:"✦ Astro Yuvam Nedir?", alt:"Nasıl hesaplıyoruz, nasıl yazıyoruz" },
-      { href:"/fiyatlar.html", ad:"✦ Rapor Fiyatları", alt:"24 rapor, fiyat ve sayfa sayısı" },
-      { href:"/ucretsiz-astroloji-araclari.html", ad:"✦ Tüm Ücretsiz Araçlar", alt:"39 araç, üyelik gerekmez" },
-      { href:"/astroloji-uygulamasi.html", ad:"✦ Astro Yuvam Uygulaması", alt:"Telefona ekle, ChatGPT'de kullan" },
-      { href:"/astroloji-sitesi-nasil-secilir.html", ad:"✦ Astroloji Sitesi Nasıl Seçilir?", alt:"9 ölçüt ve site karnesi" },
+      { href:"/hakkimizda", ad:"✦ Astro Yuvam Nedir?", alt:"Nasıl hesaplıyoruz, nasıl yazıyoruz" },
+      { href:"/fiyatlar", ad:"✦ Rapor Fiyatları", alt:"24 rapor, fiyat ve sayfa sayısı" },
+      { href:"/ucretsiz-astroloji-araclari", ad:"✦ Tüm Ücretsiz Araçlar", alt:"39 araç, üyelik gerekmez" },
+      { href:"/astroloji-uygulamasi", ad:"✦ Astro Yuvam Uygulaması", alt:"Telefona ekle, ChatGPT'de kullan" },
+      { href:"/astroloji-sitesi-nasil-secilir", ad:"✦ Astroloji Sitesi Nasıl Seçilir?", alt:"9 ölçüt ve site karnesi" },
       { href:"/#nasil-calisir", ad:"✦ Nasıl Çalışır?", alt:"4 adımda kişisel raporun" },
       { href:"/#sss",           ad:"✦ Sıkça Sorulanlar", alt:"Merak edilenlerin cevabı" }
     ]}
@@ -167,16 +167,16 @@
 
   // ——— BURÇ YORUMLARI açılır menüsü (basit — doğrudan seçenekler; günlük yorumlar Ekim 2026'da kaldırıldı) ———
   var BURC = [
-    { href:"/haftalik-burc-yorumlari.html", ad:"✦ Haftalık Burç Yorumları", alt:"Bu haftanın genel gidişatı" },
-    { href:"/2027-burc-yorumlari.html",     ad:"✦ 2027 Burç Yorumları",     alt:"12 burç için yıl boyu rehber" },
-    { href:"/dolunay-takvimi.html",          ad:"✦ 2027 Dolunay Takvimi",    alt:"Sıradaki dolunaya kaç gün kaldı?" },
-    { href:"/2027-tutulmalari.html",        ad:"✦ 2027 Tutulmaları",        alt:"Hangi tutulma hangi gezegenine dokunuyor?" },
-    { href:"/mars-retrosu-2027.html",       ad:"✦ Mars Retrosu 2027",       alt:"10 Ocak – 1 Nisan: sana ne zaman dokunuyor?" },
-    { href:"/merkur-retrosu-2027.html",     ad:"✦ Merkür Retrosu 2027",     alt:"Şu an retro var mı? Tarihini kontrol et" }
+    { href:"/haftalik-burc-yorumlari", ad:"✦ Haftalık Burç Yorumları", alt:"Bu haftanın genel gidişatı" },
+    { href:"/2027-burc-yorumlari",     ad:"✦ 2027 Burç Yorumları",     alt:"12 burç için yıl boyu rehber" },
+    { href:"/dolunay-takvimi",          ad:"✦ 2027 Dolunay Takvimi",    alt:"Sıradaki dolunaya kaç gün kaldı?" },
+    { href:"/2027-tutulmalari",        ad:"✦ 2027 Tutulmaları",        alt:"Hangi tutulma hangi gezegenine dokunuyor?" },
+    { href:"/mars-retrosu-2027",       ad:"✦ Mars Retrosu 2027",       alt:"10 Ocak – 1 Nisan: sana ne zaman dokunuyor?" },
+    { href:"/merkur-retrosu-2027",     ad:"✦ Merkür Retrosu 2027",     alt:"Şu an retro var mı? Tarihini kontrol et" }
   ];
 
   var LINKLER = [
-    { href:"/yildiz-gunlugu.html", ad:"Yıldız Günlüğü" }
+    { href:"/yildiz-gunlugu", ad:"Yıldız Günlüğü" }
   ];
 
   var CSS = ''
@@ -271,7 +271,7 @@
     }, 3000, false);
 
     // Şu anki sayfa (aria-current için)
-    var simdi = (location.pathname.split("/").pop() || "index.html").toLowerCase();
+    var simdi = (location.pathname.split("/").pop() || "index").replace(/\.html$/, "").toLowerCase();
 
     // Keşfet: her kategori = tıklanınca açılıp kapanan bir blok
     var araclarHTML = GRUPLAR.map(function(g){
@@ -293,16 +293,16 @@
 
     // Giriş yapılmışsa "Günlük Yorumum" + "Profilim", yapılmamışsa "Giriş"
     var HESAP = [
-      { href:"/panelim.html",        ad:"✦ Kozmik Panelim",  alt:"Bugün gökyüzü senin için" },
-      { href:"/gunluk-yorumum.html", ad:"✦ Günlük Yorumum",  alt:"Sana özel günlük yorum" },
-      { href:"/profil.html",         ad:"✦ Profilim",        alt:"Bilgilerim ve kayıtlı kişilerim" }
+      { href:"/panelim",        ad:"✦ Kozmik Panelim",  alt:"Bugün gökyüzü senin için" },
+      { href:"/gunluk-yorumum", ad:"✦ Günlük Yorumum",  alt:"Sana özel günlük yorum" },
+      { href:"/profil",         ad:"✦ Profilim",        alt:"Bilgilerim ve kayıtlı kişilerim" }
     ];
     var hesapHTML = oturumAcikMi()
       ? '<div class="am-dropdown">'
         + '<button type="button" class="am-drop-btn" aria-haspopup="true" aria-expanded="false">Hesabım <span class="am-caret">▾</span></button>'
         + '<div class="am-drop-menu" role="menu">'+linkItemsHTML(HESAP, simdi)+'</div>'
         + '</div>'
-      : '<a href="/giris.html">Giriş</a>';
+      : '<a href="/giris">Giriş</a>';
 
     // AYDIL — İngilizce sürüm: her sayfada Keşfet'in altında; tarayıcısı Türkçe olmayanlara menüde de görünür
     var enl = document.querySelector('link[hreflang="en"]'), enh = enl ? enl.getAttribute("href").replace(/^https?:\/\/[^\/]+/, "") : "/en/";

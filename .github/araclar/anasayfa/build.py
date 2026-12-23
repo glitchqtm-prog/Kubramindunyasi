@@ -129,5 +129,7 @@ yeni_ft = body[body.index('<footer class="ft">'):body.index("</footer>")]
 assert eski_linkler <= set(re.findall(r'href="([a-z0-9-]+\.html)"', yeni_ft)), eski_linkler - set(re.findall(r'href="([a-z0-9-]+\.html)"', yeni_ft))
 out = head2 + "</head>\n<body>\n" + body
 open(REPO + "/index.html", "w", encoding="utf-8").write(out)
+import subprocess  # adresleri uzantısız yapar (astroyuvam.com/burclar gibi)
+subprocess.run([sys.executable, REPO + "/.github/araclar/uzantisiz.py"], cwd=REPO, check=True)
 print("yazıldı:", len(out.encode()), "bayt | yazı:", yazi, "| kategoriler:", [(a, txt(b)) for a, b in kats])
 for s in secim: print("  ", posts[s])

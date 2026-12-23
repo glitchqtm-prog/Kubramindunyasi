@@ -39,7 +39,9 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           AI_MODEL: ${{ secrets.AI_MODEL }}
           FORCE_WEEKLY: ${{ inputs.force_weekly }}
-        run: node gen-burc.mjs
+        run: |
+          node gen-burc.mjs
+          python3 .github/araclar/uzantisiz.py   # adresler uzantısız
 
       - name: Değişiklikleri commit'le
         run: |

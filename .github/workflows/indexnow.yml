@@ -53,7 +53,7 @@ jobs:
                       t = open(f, encoding="utf-8", errors="ignore").read(6000)
                       if re.search(r'name="robots"[^>]*noindex', t):
                           continue
-                      urls.add(SITE + "/" + re.sub(r"index\.html$", "", f))
+                      urls.add(SITE + "/" + re.sub(r"(index)?\.html$", "", f))
                   elif f in ("sitemap.xml", "sitemap-en.xml", "llms.txt"):
                       urls.add(SITE + "/" + f)
           urls = sorted(urls)[:10000]

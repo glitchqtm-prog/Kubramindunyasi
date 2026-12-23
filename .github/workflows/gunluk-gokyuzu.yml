@@ -28,7 +28,9 @@ jobs:
         run: npm install --no-save astronomy-engine
 
       - name: Gökyüzü verisini üret
-        run: node gen-gokyuzu.mjs
+        run: |
+          node gen-gokyuzu.mjs
+          python3 .github/araclar/uzantisiz.py   # adresler uzantısız
 
       - name: Değişiklikleri commit'le
         run: |

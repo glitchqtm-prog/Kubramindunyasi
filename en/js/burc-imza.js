@@ -113,7 +113,7 @@
     var kardesler = tri.filter(function (i) { return i !== aktif; });
     var kardesHTML = kardesler.map(function (i) {
       var c = BURCLAR[i];
-      return '<a class="bi-cip" href="/en/' + c.slug + '-burcu.html"><b style="color:' + EL[c.el].renk + '">' + c.glif + '</b> ' + esc(c.ad) + '</a>';
+      return '<a class="bi-cip" href="/en/' + c.slug + '-burcu"><b style="color:' + EL[c.el].renk + '">' + c.glif + '</b> ' + esc(c.ad) + '</a>';
     }).join("");
 
     var kunye = ''
@@ -124,7 +124,7 @@
       + '<div class="bi-sat"><span class="bi-et">Ruler</span><span class="bi-vl" id="bi-yon">' + esc(b.yon) + '</span></div>'
       + '<div class="bi-sat"><span class="bi-et">Polarity</span><span class="bi-vl" id="bi-kut">' + esc(b.kutup === "+" ? "Positive · masculine" : "Negative · feminine") + '</span></div>'
       + '<div class="bi-kardes"><div class="bi-lbl">Element siblings (' + e.ad + ' triangle)</div><div id="bi-kardes-liste">' + kardesHTML + '</div></div>'
-      + '<a class="bi-git" id="bi-git" href="/en/' + b.slug + '-burcu.html">' + esc(b.ad) + ' sign page →</a>';
+      + '<a class="bi-git" id="bi-git" href="/en/' + b.slug + '-burcu">' + esc(b.ad) + ' sign page →</a>';
 
     host.innerHTML =
       '<div class="bi-kart">'

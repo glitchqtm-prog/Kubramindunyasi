@@ -11,37 +11,37 @@
       t: "Doğum haritası hesaplayan bir araç",
       d: "Burada asıl mesele hesabın doğruluğu. Güzel çark çizen ama yükseleni yanlış hesaplayan bir araç, sonraki her yorumu da yanlış temele oturtur.",
       o: [1, 2, 3, 4],
-      l: [["/dogum-haritasi-hesaplama.html", "Ücretsiz doğum haritası hesapla"], ["/yaz-saati-dogum-saati.html", "Doğduğun gün yaz saati var mıydı?"]]
+      l: [["/dogum-haritasi-hesaplama", "Ücretsiz doğum haritası hesapla"], ["/yaz-saati-dogum-saati", "Doğduğun gün yaz saati var mıydı?"]]
     },
     yorum: {
       t: "Kişiye özel yorum veren bir site, rapor ya da astrolog",
       d: "Hesap kadar önemli olan, yorumun haritanın bütününe bakıp bakmadığı ve kimin ya da neyin yazdığının açık olması. Parayı ödemeden önce örnek görmek de hakkın.",
       o: [1, 5, 6, 7, 8],
-      l: [["/dogum-haritasi-analizi.html", "Doğum haritası raporu ve 3 sayfalık örneği"], ["/fiyatlar.html", "Tüm rapor fiyatları"]]
+      l: [["/dogum-haritasi-analizi", "Doğum haritası raporu ve 3 sayfalık örneği"], ["/fiyatlar", "Tüm rapor fiyatları"]]
     },
     iliski: {
       t: "İki haritayı karşılaştıran bir uyum aracı",
       d: "Gerçek ilişki uyumu iki kişinin Güneş burcuna değil, iki doğum haritasının birbirine yaptığı açılara bakar. Burç eşleştirme testleri eğlencelidir ama sinastri değildir.",
       o: [1, 3, 5, 9],
-      l: [["/uyum-testi.html", "Ücretsiz uyum testi"], ["/sinastri-uyum-analizi.html", "Sinastri (ilişki uyumu) raporu"]]
+      l: [["/uyum-testi", "Ücretsiz uyum testi"], ["/sinastri-uyum-analizi", "Sinastri (ilişki uyumu) raporu"]]
     },
     burc: {
       t: "Düzenli burç yorumu yayımlayan bir kaynak",
       d: "İyi bir burç yorumu o dönemin gerçek gökyüzüne dayanır ve ne yapabileceğini söyler; herkese her hafta aynı kalıp cümleleri dağıtmaz. Korku diline özellikle dikkat et.",
       o: [6, 7],
-      l: [["/haftalik-burc-yorumlari.html", "Haftalık burç yorumları"], ["/2027-burc-yorumlari.html", "2027 burç yorumları"]]
+      l: [["/haftalik-burc-yorumlari", "Haftalık burç yorumları"], ["/2027-burc-yorumlari", "2027 burç yorumları"]]
     },
     ogren: {
       t: "Kavramları sade anlatan bir rehber ve deneme araçları",
       d: "Astroloji öğrenirken en hızlı ilerleme, okuduğunu kendi haritanda görerek olur. Ayarları değiştirip sonucu karşılaştırabildiğin bir araç işini çok kolaylaştırır.",
       o: [1, 4],
-      l: [["/astroloji-nedir.html", "Astroloji nedir?"], ["/astrolojide-evler.html", "Astrolojide evler"], ["/yildiz-gunlugu.html", "Yıldız Günlüğü: tüm yazılar"]]
+      l: [["/astroloji-nedir", "Astroloji nedir?"], ["/astrolojide-evler", "Astrolojide evler"], ["/yildiz-gunlugu", "Yıldız Günlüğü: tüm yazılar"]]
     },
     telefon: {
       t: "Telefonda kolay açılan bir uygulama",
       d: "Mağaza uygulaması mı, ana ekrana eklenen web uygulaması mı? İkisinde de abonelik koşullarına ve istenen izinlere bak.",
       o: [7, 9],
-      l: [["/astroloji-uygulamasi.html", "Astro Yuvam'ı telefonuna ekle"], ["/ucretsiz-astroloji-araclari.html", "34 ücretsiz araç"]]
+      l: [["/astroloji-uygulamasi", "Astro Yuvam'ı telefonuna ekle"], ["/ucretsiz-astroloji-araclari", "34 ücretsiz araç"]]
     }
   };
   var OLCUT = ["", "Hesap kaynağı", "Türkiye'nin saat geçmişi", "Saat bilinmeyince uyarı", "Ayarların görünmesi", "Yorumu kimin yazdığı", "Korku ve kesinlik dili", "Fiyat ve abonelik", "Satın almadan örnek", "Doğum bilgisinin korunması"];

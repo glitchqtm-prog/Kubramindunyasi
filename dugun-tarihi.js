@@ -80,7 +80,7 @@
     else if (navigator.clipboard) navigator.clipboard.writeText(m).then(function () { var b = sonuc.querySelector(".dt-pay"); b.textContent = "Bağlantı kopyalandı"; setTimeout(function () { b.textContent = "Bu tarihi paylaş"; }, 2200); });
   }
   function ics() {
-    takvimAc({ ad: "Astro Yuvam · Büyük gün", olaylar: [[iso(sec), "Büyük gün", "Astro Yuvam düğün tarihi kontrolü"]], dosya: "buyuk-gun-" + iso(sec) + ".ics", url: "https://astroyuvam.com/dugun-tarihi-hesaplama.html#t=" + iso(sec) });
+    takvimAc({ ad: "Astro Yuvam · Büyük gün", olaylar: [[iso(sec), "Büyük gün", "Astro Yuvam düğün tarihi kontrolü"]], dosya: "buyuk-gun-" + iso(sec) + ".ics", url: "https://astroyuvam.com/dugun-tarihi-hesaplama#t=" + iso(sec) });
   }
   function takvimAc(opt) { if (window.AYTakvim) return window.AYTakvim.ac(opt); var s = document.createElement("script"); s.src = "/takvim-ekle.js"; s.onload = function () { window.AYTakvim.ac(opt); }; document.head.appendChild(s); }
   /* ---------- en iyi günleri bul ---------- */

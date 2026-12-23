@@ -54,7 +54,7 @@
 
   form.addEventListener("submit", function(e){
     e.preventDefault();
-    if(mod==="giris"){ location.href="/giris.html"; return; }
+    if(mod==="giris"){ location.href="/giris"; return; }
     var bd=dEl?dEl.value:"";
     if(!/^\d{4}-\d{2}-\d{2}$/.test(bd)){ if(notEl) notEl.textContent="Lütfen önce doğum tarihini gir."; return; }
     var yer=(profil&&profil.birthPlace)?profil.birthPlace:"Türkiye";

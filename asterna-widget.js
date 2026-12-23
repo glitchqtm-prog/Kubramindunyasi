@@ -345,7 +345,7 @@
           + '<div class="giris-uyari">Raporlarını görmek ve birlikte analiz etmek için giriş yapman gerekiyor. '
           + 'Güvenlik için yalnızca bizden aldığın, hesabına tanımlı raporları inceleyebilirsin.</div>'
           + '<div class="btnsatir">'
-          +   '<button class="kaydet" onclick="location.href=\'/giris.html\'">Giriş yap / Üye ol</button>'
+          +   '<button class="kaydet" onclick="location.href=\'/giris\'">Giriş yap / Üye ol</button>'
           +   '<button class="vazgec" id="ast-modal-kapat">Vazgeç</button>'
           + '</div>';
         modal.querySelector("#ast-modal-kapat").onclick = raporModalKapat;
@@ -395,7 +395,7 @@
   // ---------- Aç/Kapat ----------
   function ilkKarsilama() {
     if (mesajlar.length) return;
-    var k = "Merhaba, ben Asterna ✦ Astroloji ve numerolojinin her dalında uzmanınım — Astro Yuvam'ın raporları ve araçlarıyla beslendim. Merak ettiğin bir kavramı açıklayabilir, sana en uygun okumayı birlikte bulabilir ya da ücretsiz araçlarda yol gösterebilirim. Üyeysen kendi raporunu satır satır inceleyebiliriz. Aklında ne var?\n\n✦ Beni neden kullanmalısın, neler yapabilirim? İstersen önce kısaca tanışalım: https://astroyuvam.com/asterna.html";
+    var k = "Merhaba, ben Asterna ✦ Astroloji ve numerolojinin her dalında uzmanınım — Astro Yuvam'ın raporları ve araçlarıyla beslendim. Merak ettiğin bir kavramı açıklayabilir, sana en uygun okumayı birlikte bulabilir ya da ücretsiz araçlarda yol gösterebilirim. Üyeysen kendi raporunu satır satır inceleyebiliriz. Aklında ne var?\n\n✦ Beni neden kullanmalısın, neler yapabilirim? İstersen önce kısaca tanışalım: https://astroyuvam.com/asterna";
     ekle("asistan", k); mesajlar.push({ rol: "asistan", metin: k, karsilama: true }); hafizaYaz();
   }
   function ac() {

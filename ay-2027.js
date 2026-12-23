@@ -27,7 +27,7 @@
   function geri(kok) {
     function ciz() {
       var s = Date.now(), i = 0; while (i < D.length && D[i][0] < s) i++;
-      if (i >= D.length) { kok.innerHTML = '<p class="y-kucuk" style="text-align:center">Güncel takvim için <a href="/ay-takvimi.html">Ay Takvimi</a> aracına bak.</p>'; return; }
+      if (i >= D.length) { kok.innerHTML = '<p class="y-kucuk" style="text-align:center">Güncel takvim için <a href="/ay-takvimi">Ay Takvimi</a> aracına bak.</p>'; return; }
       var once = i ? D[i - 1] : [Date.UTC(2026, 11, 9, 0, 52), 0], f = 0; { f = (s - once[0]) / (D[i][0] - once[0]) * .5 + (once[1] ? .5 : 0); }
       var dl = D.filter(function (e) { return e[0] >= s && e[1]; })[0], yn = D.filter(function (e) { return e[0] >= s && !e[1]; })[0];
       function k(e, b) {
@@ -55,7 +55,7 @@
       });
       function sat(x, uz) { var e = x.e; return '<li class="' + (e[1] ? "dl-d" : "dl-y") + '"><div><b>' + tar(e[0], new Date(e[0]).getUTCFullYear() !== 2027) + "</b><small>" + saat(e[0]) + "</small></div><div><b>" + ad(e) + "</b>" + (e[3] ? ' <span class="cip tut">' + e[3] + "</span>" : "") + "<span>" + x.ev + ". evin: " + (e[1] ? DE : YE)[x.ev] + "</span>" + (x.n ? '<em>' + x.n + "</em>" : "") + "</div></li>"; }
       var top = L.filter(function (x) { return x.e[0] > Date.UTC(2026, 11, 31); }).sort(function (a, b) { return b.p - a.p; }).slice(0, 5).sort(function (a, b) { return a.e[0] - b.e[0]; });
-      cik.innerHTML = '<div class="ev-kb" style="text-align:center">' + (f.y.value !== "" ? "Yükselen " : "") + BR[r] + ' için</div><h3 class="dl-h">2027\'de sana en çok dokunan 5 gün</h3><ul class="dl-l">' + top.map(sat).join("") + '</ul><details class="y-det"><summary>Bütün dolunay ve yeni aylar, senin evlerine göre</summary><ul class="dl-l">' + L.map(sat).join("") + '</ul></details><div class="y-btns" style="justify-content:center"><button type="button" class="y-btn" data-ics>Takvimimi telefonuma ekle</button><a class="y-btn y-ghost" href="/lunar-return-analizi.html">Bu ayın duygusal haritası</a></div>' + (f.y.value === "" ? '<p class="ev-kucuk" style="text-align:center">Yükselenini de seçersen evler sana daha yakından uyar. <a href="/yukselen-burc-nedir.html">Yükselenimi bul</a></p>' : "");
+      cik.innerHTML = '<div class="ev-kb" style="text-align:center">' + (f.y.value !== "" ? "Yükselen " : "") + BR[r] + ' için</div><h3 class="dl-h">2027\'de sana en çok dokunan 5 gün</h3><ul class="dl-l">' + top.map(sat).join("") + '</ul><details class="y-det"><summary>Bütün dolunay ve yeni aylar, senin evlerine göre</summary><ul class="dl-l">' + L.map(sat).join("") + '</ul></details><div class="y-btns" style="justify-content:center"><button type="button" class="y-btn" data-ics>Takvimimi telefonuma ekle</button><a class="y-btn y-ghost" href="/lunar-return-analizi">Bu ayın duygusal haritası</a></div>' + (f.y.value === "" ? '<p class="ev-kucuk" style="text-align:center">Yükselenini de seçersen evler sana daha yakından uyar. <a href="/yukselen-burc-nedir">Yükselenimi bul</a></p>' : "");
       cik.hidden = false; cik.querySelector("[data-ics]").addEventListener("click", function () { ics(L); });
       cik.scrollIntoView({ behavior: "smooth", block: "start" });
       if (window.gtag) window.gtag("event", "dolunay_takvim");
@@ -63,7 +63,7 @@
   }
   function ics(L) {
     function z(ms) { return new Date(ms).toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z"; }
-    var s = "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Astro Yuvam//Dolunay Takvimi 2027//TR\r\nX-WR-CALNAME:Dolunay ve Yeni Ay 2027\r\n" + L.map(function (x) { var e = x.e; return "BEGIN:VEVENT\r\nUID:ay-" + e[0] + "@astroyuvam.com\r\nDTSTAMP:20261223T120000Z\r\nDTSTART:" + z(e[0]) + "\r\nDTEND:" + z(e[0] + 18e5) + "\r\nSUMMARY:" + (e[1] ? "🌕 " : "🌑 ") + ad(e) + (e[3] ? " (" + e[3] + ")" : "") + (x.ev ? "\r\nDESCRIPTION:" + x.ev + ". ev: " + (e[1] ? DE : YE)[x.ev].replace(/[,;]/g, "\\$&") : "") + "\r\nURL:https://astroyuvam.com/dolunay-takvimi.html\r\nEND:VEVENT\r\n"; }).join("") + "END:VCALENDAR\r\n";
+    var s = "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Astro Yuvam//Dolunay Takvimi 2027//TR\r\nX-WR-CALNAME:Dolunay ve Yeni Ay 2027\r\n" + L.map(function (x) { var e = x.e; return "BEGIN:VEVENT\r\nUID:ay-" + e[0] + "@astroyuvam.com\r\nDTSTAMP:20261223T120000Z\r\nDTSTART:" + z(e[0]) + "\r\nDTEND:" + z(e[0] + 18e5) + "\r\nSUMMARY:" + (e[1] ? "🌕 " : "🌑 ") + ad(e) + (e[3] ? " (" + e[3] + ")" : "") + (x.ev ? "\r\nDESCRIPTION:" + x.ev + ". ev: " + (e[1] ? DE : YE)[x.ev].replace(/[,;]/g, "\\$&") : "") + "\r\nURL:https://astroyuvam.com/dolunay-takvimi\r\nEND:VEVENT\r\n"; }).join("") + "END:VCALENDAR\r\n";
     var u = URL.createObjectURL(new Blob([s], { type: "text/calendar;charset=utf-8" })), a = document.createElement("a"); a.href = u; a.download = "dolunay-takvimi-2027.ics"; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(u); }, 4e3);
   }
   function bas() {

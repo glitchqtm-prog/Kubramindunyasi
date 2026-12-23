@@ -103,7 +103,7 @@
   function sonuc(k, j, v) {
     var N = hazirla(j), out = $(".ev-sonuc", k), gs = N.p["Güneş"];
     if (!N.saat || !gs || !gs.ev || N.asc == null) {
-      out.innerHTML = '<div class="ev-uyari">Gündüz mü gece mi olduğunu bulmak için doğum saati gerekir: aynı gün sabah doğan biriyle akşam doğan birinin sekti farklıdır. Saatini bilmiyorsan aşağıdaki gökyüzü simülatöründen doğduğun ayda Güneş\'in kaçta battığına bakabilir, saatini öğrenmek için <a href="/dogum-saati-nasil-ogrenilir.html">doğum saatini öğrenme rehberimizi</a> okuyabilirsin.</div>';
+      out.innerHTML = '<div class="ev-uyari">Gündüz mü gece mi olduğunu bulmak için doğum saati gerekir: aynı gün sabah doğan biriyle akşam doğan birinin sekti farklıdır. Saatini bilmiyorsan aşağıdaki gökyüzü simülatöründen doğduğun ayda Güneş\'in kaçta battığına bakabilir, saatini öğrenmek için <a href="/dogum-saati-nasil-ogrenilir">doğum saatini öğrenme rehberimizi</a> okuyabilirsin.</div>';
       out.hidden = false; out.scrollIntoView({ behavior: "smooth", block: "start" }); return;
     }
     var gunduz = gs.ev >= 7;
@@ -114,7 +114,7 @@
     var h = '<div class="sk-hukum ' + (gunduz ? "gun" : "gece") + '"><span class="sk-ikon">' + (gunduz ? "☉" : "☽") + VS + '</span><div><div class="sk-hk">' + ad + "haritan</div>" +
       '<div class="sk-ht">' + (gunduz ? "Gündüz haritası" : "Gece haritası") + "</div>" +
       '<div class="sk-ha">Güneş ' + konum(gs) + " · ufuk çizgisinin " + (gunduz ? "üstünde" : "altında") + "</div></div></div>";
-    if (yakin < 5) h += '<div class="ev-uyari">Güneş ufuk çizgisine çok yakın (yaklaşık ' + Math.max(1, Math.round(yakin)) + '°). Doğum saatin birkaç dakika farklıysa sonuç değişebilir; saatin kesin değilse <a href="/yaz-saati-dogum-saati.html">yaz saati kontrolünü</a> de yap.</div>';
+    if (yakin < 5) h += '<div class="ev-uyari">Güneş ufuk çizgisine çok yakın (yaklaşık ' + Math.max(1, Math.round(yakin)) + '°). Doğum saatin birkaç dakika farklıysa sonuç değişebilir; saatin kesin değilse <a href="/yaz-saati-dogum-saati">yaz saati kontrolünü</a> de yap.</div>';
     h += '<div class="ev-ust"><div class="ev-cark">' + cark(N, gunduz) + '<div class="ev-lej"><span style="color:#f3d27a">☉' + VS + ' Güneş</span><span style="color:#e5624e">◯ en çok zorlayan</span></div></div><div class="ev-kartlar">' +
       kart("Sektin ışığı", g(isik) + " " + isik + " · " + konum(N.p[isik]), gunduz ? "Gündüz doğduğun için Güneş haritanın ana ışığı. Güneş burcun seni iyi anlatır; hedeflerin ve görünür yanın öne çıkar." : "Gece doğduğun için Ay haritanın ana ışığı. Ay burcun ve Ay'ın evi seni Güneş burcundan daha iyi anlatabilir; duygusal ihtiyaçların belirleyicidir.") +
       kart("Yardımcın", g(yard) + " " + yard + " · " + konum(N.p[yard]), YARDIM[yard], N.p[yard] && N.p[yard].ev ? "Bu alan: " + ALAN[N.p[yard].ev - 1] + "." : "") +
@@ -127,10 +127,10 @@
     h += '<div class="ev-zaman-b">Senin için üç küçük öneri</div><ul class="y-l iyi">' + (gunduz ?
       "<li><b>Acele kararları bir gece beklet.</b> Mars'ın hızı en çok anlık tepkilerde sorun çıkarır.</li><li><b>Gününü sıraya koy.</b> Liste ve plan, Satürn'ün iyi tarafını çalıştırır.</li><li><b>Kafan karışınca danış.</b> Güvendiğin birinin fikri Jüpiter'in kapısını açar.</li>" :
       "<li><b>Yardım istemekten çekinme.</b> Satürn'ün yükü paylaşınca hafifler.</li><li><b>Kusursuzu bekleme.</b> Yeterince iyi, çoğu zaman gerçekten yeterlidir.</li><li><b>Sevdiğin biriyle vakit geçir.</b> Venüs seni en çok sohbet ve yakınlıkla toparlar.</li>") + "</ul>";
-    h += '<div class="ev-btns"><button type="button" class="ev-btn ev-ghost sk-paylas">Sonucu paylaş</button><a class="ev-btn" href="/dogum-haritasi-analizi.html">Haritanın tamamını oku →</a></div>';
+    h += '<div class="ev-btns"><button type="button" class="ev-btn ev-ghost sk-paylas">Sonucu paylaş</button><a class="ev-btn" href="/dogum-haritasi-analizi">Haritanın tamamını oku →</a></div>';
     out.innerHTML = h; out.hidden = false;
     $(".sk-paylas", out).onclick = function () {
-      var m = "Benim haritam " + (gunduz ? "gündüz haritası ☉" : "gece haritası ☽") + ", en çok zorlayan gezegenim " + zor + ". Seninki hangisi? astroyuvam.com/sekt-gunduz-gece-haritasi.html";
+      var m = "Benim haritam " + (gunduz ? "gündüz haritası ☉" : "gece haritası ☽") + ", en çok zorlayan gezegenim " + zor + ". Seninki hangisi? astroyuvam.com/sekt-gunduz-gece-haritasi";
       var b = this; if (navigator.share) navigator.share({ text: m }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(m).then(function () { b.textContent = "Kopyalandı ✓"; });
     };
     out.scrollIntoView({ behavior: "smooth", block: "start" });

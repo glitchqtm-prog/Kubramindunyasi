@@ -24,9 +24,9 @@
     ".uk-uye{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border:1px solid rgba(217,185,106,.35);background:rgba(217,185,106,.07);border-radius:16px;padding:14px 18px}" +
     ".uk-uye b{color:#e7cf95}.uk-uye span{font-size:14px;color:#e2d9ee}";
   document.head.appendChild(st);
-  var geri = encodeURIComponent("/panelim.html");
+  var geri = encodeURIComponent("/panelim");
   if (uye) {
-    K.innerHTML = '<div class="uk-uye"><span><b>✦ Bu yorum Güneş burcuna göre genel.</b> Senin haritana göre bu hafta gün gün Kozmik Panelinde hazır.</span><a class="uk-btn" href="/panelim.html">Panelime git →</a></div>';
+    K.innerHTML = '<div class="uk-uye"><span><b>✦ Bu yorum Güneş burcuna göre genel.</b> Senin haritana göre bu hafta gün gün Kozmik Panelinde hazır.</span><a class="uk-btn" href="/panelim">Panelime git →</a></div>';
     return;
   }
   var GUN = ["Paz", "Pzt", "Sal", "Çar", "Per", "Cum", "Cmt"], ET = ["aşk ve keyif", "dinlenme", "hedefler", "arkadaşlar", "ev ve aile", "para", "derin sohbet"], h = "";
@@ -34,6 +34,6 @@
   K.innerHTML = '<div class="uk-kutu"><div class="uk-on" aria-hidden="true">' + h + '</div><div class="uk-ust"><div class="uk-kart">' +
     '<div class="k">Üyelere özel · Ücretsiz</div><h3>Peki senin haritana göre bu hafta?</h3>' +
     '<p>Bu yorum Güneş burcuna göre genel. Kozmik Panelinde Ay\'ın her gün senin hangi evinde olduğu, hangi gün aşk, hangi gün dinlenme için daha uygun olduğu ve haritana dokunan açılar seni bekliyor.</p>' +
-    '<a class="uk-btn" href="/giris.html?geri=' + geri + '">Ücretsiz üye ol, haftamı gör →</a><a class="uk-link" href="/giris.html?geri=' + geri + '">Zaten üyeyim, giriş yap</a></div></div></div>';
+    '<a class="uk-btn" href="/giris?geri=' + geri + '">Ücretsiz üye ol, haftamı gör →</a><a class="uk-link" href="/giris?geri=' + geri + '">Zaten üyeyim, giriş yap</a></div></div></div>';
   if (window.gtag) gtag("event", "uye_kilit_goruntulendi");
 })();

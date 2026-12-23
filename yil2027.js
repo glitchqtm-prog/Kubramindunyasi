@@ -73,7 +73,7 @@
         '<div class="y-oz-t">Senin 2027 takvimin</div><ol class="y-tk">' + takvim + "</ol>" +
         (P.tarih.length > 6 ? '<button type="button" class="y-link y-hepsi">Tüm tarihleri göster (' + P.tarih.length + ")</button>" : "") +
         '<div class="y-btns"><button type="button" class="y-btn y-ics">Tarihleri takvimime ekle</button><button type="button" class="y-btn y-kart">Hikaye kartımı oluştur</button>' +
-        (mod === "hub" ? '<a class="y-btn y-ghost" href="#' + SL[s] + '">Detaylı yorumuma git ↓</a>' : '<a class="y-btn y-ghost" href="/2027-burc-yorumlari.html#' + SL[s] + '">' + BN[s] + " 2027 yorumunun tamamı →</a>") +
+        (mod === "hub" ? '<a class="y-btn y-ghost" href="#' + SL[s] + '">Detaylı yorumuma git ↓</a>' : '<a class="y-btn y-ghost" href="/2027-burc-yorumlari#' + SL[s] + '">' + BN[s] + " 2027 yorumunun tamamı →</a>") +
         '</div><div class="y-onizle"></div>';
       var hb = k.querySelector(".y-hepsi"); if (hb) hb.onclick = function () { k.querySelectorAll(".y-gizli").forEach(function (x) { x.classList.remove("y-gizli"); }); hb.remove(); };
       k.querySelector(".y-ics").onclick = function () { ics(s); };
@@ -92,7 +92,7 @@
     out.push(cur); return out.join("\r\n ");
   }
   function ics(s) {
-    takvimAc({ ad: "Astro Yuvam 2027 · " + BN[s], olaylar: D.P[s].tarih, dosya: "astroyuvam-2027-" + SL[s] + ".ics", url: SITE + "/2027-burc-yorumlari.html#" + SL[s] });
+    takvimAc({ ad: "Astro Yuvam 2027 · " + BN[s], olaylar: D.P[s].tarih, dosya: "astroyuvam-2027-" + SL[s] + ".ics", url: SITE + "/2027-burc-yorumlari#" + SL[s] });
     if (window.gtag) gtag("event", "y27_ics", { burc: SL[s] });
   }
   function takvimAc(opt) { if (window.AYTakvim) return window.AYTakvim.ac(opt); var s = document.createElement("script"); s.src = "/takvim-ekle.js"; s.onload = function () { window.AYTakvim.ac(opt); }; document.head.appendChild(s); }

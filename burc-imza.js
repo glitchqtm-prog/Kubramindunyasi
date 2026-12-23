@@ -113,7 +113,7 @@
     var kardesler = tri.filter(function (i) { return i !== aktif; });
     var kardesHTML = kardesler.map(function (i) {
       var c = BURCLAR[i];
-      return '<a class="bi-cip" href="/' + c.slug + '-burcu.html"><b style="color:' + EL[c.el].renk + '">' + c.glif + '</b> ' + esc(c.ad) + '</a>';
+      return '<a class="bi-cip" href="/' + c.slug + '-burcu"><b style="color:' + EL[c.el].renk + '">' + c.glif + '</b> ' + esc(c.ad) + '</a>';
     }).join("");
 
     var kunye = ''
@@ -124,7 +124,7 @@
       + '<div class="bi-sat"><span class="bi-et">Yönetici</span><span class="bi-vl" id="bi-yon">' + esc(b.yon) + '</span></div>'
       + '<div class="bi-sat"><span class="bi-et">Kutup</span><span class="bi-vl" id="bi-kut">' + esc(b.kutup === "+" ? "Pozitif · eril" : "Negatif · dişil") + '</span></div>'
       + '<div class="bi-kardes"><div class="bi-lbl">Element kardeşleri (' + e.ad + ' üçgeni)</div><div id="bi-kardes-liste">' + kardesHTML + '</div></div>'
-      + '<a class="bi-git" id="bi-git" href="/' + b.slug + '-burcu.html">' + esc(b.ad) + ' burcu sayfası →</a>';
+      + '<a class="bi-git" id="bi-git" href="/' + b.slug + '-burcu">' + esc(b.ad) + ' burcu sayfası →</a>';
 
     host.innerHTML =
       '<div class="bi-kart">'

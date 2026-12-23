@@ -146,7 +146,7 @@
     ELSIRA.forEach(function (el) {
       var hucreler = NITELIK.map(function (nit) {
         var idx = bul(el, nit), c = B[idx], on = (idx === i);
-        return '<td><a class="hucre' + (on ? " akt" : "") + '" href="/en/' + c.slug + '-burcu.html" data-i="' + idx + '" '
+        return '<td><a class="hucre' + (on ? " akt" : "") + '" href="/en/' + c.slug + '-burcu" data-i="' + idx + '" '
           + 'style="border-color:' + (on ? EL[el].renk : "var(--bl-line)") + '">'
           + '<span class="hg" style="color:' + EL[el].renk + '">' + c.glif + '</span>'
           + '<span class="hn">' + esc(c.ad) + '</span></a></td>';

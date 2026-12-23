@@ -200,9 +200,9 @@
     out.innerHTML = '<div class="li-ust"><div class="li-cark">' + cark(N, lm, lt) + '<p class="li-kucuk" style="text-align:center">' + LIL + " mean Lilith" + (lt != null && Math.abs(fark(lt, lm)) > 4 ? " · grey: true Lilith" : "") + (N && N.cusp ? " · Ascendant on the left" : "") + '</p></div><div class="li-kartlar">' + h.join("") + "</div></div>" +
       (!saat ? '<p class="li-not">Add your birth time and place to see which house Lilith is in and the aspects it makes to your planets.</p>' : "") +
       aciHtml + trHtml + donHtml +
-      '<div class="li-btns"><button type="button" class="li-btn li-paylas">Share my result</button><a class="li-btn li-ghost" href="/en/birth-chart-calculator.html">See my full birth chart →</a></div>';
+      '<div class="li-btns"><button type="button" class="li-btn li-paylas">Share my result</button><a class="li-btn li-ghost" href="/en/birth-chart-calculator">See my full birth chart →</a></div>';
     out.hidden = false;
-    $(".li-paylas", out).onclick = function () { var m = ozet + ". What’s your Lilith sign? astroyuvam.com/en/black-moon-lilith-calculator.html"; if (navigator.share) navigator.share({ text: m }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(m).then(function () { $(".li-paylas", out).textContent = "Copied ✓"; }); };
+    $(".li-paylas", out).onclick = function () { var m = ozet + ". What’s your Lilith sign? astroyuvam.com/en/black-moon-lilith-calculator"; if (navigator.share) navigator.share({ text: m }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(m).then(function () { $(".li-paylas", out).textContent = "Copied ✓"; }); };
     out.scrollIntoView({ behavior: "smooth", block: "start" });
     if (window.gtag) gtag("event", "lilith_hesap", { ev: ev ? "var" : "yok" });
   }

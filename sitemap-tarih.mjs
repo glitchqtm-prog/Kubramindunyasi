@@ -13,7 +13,7 @@ function dosyaYolu(loc){
   const p = loc.replace(/^https:\/\/astroyuvam\.com\//, "");
   if (p === "") return "index.html";
   if (p.endsWith("/")) return p + "index.html";
-  return p;
+  return /\.[a-z]+$/.test(p) ? p : p + ".html";   // adresler uzantısız, dosyalar .html
 }
 function sonDegisiklik(dosya){
   if (!existsSync(dosya)) return null;

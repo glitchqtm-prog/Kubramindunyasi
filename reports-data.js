@@ -1,7 +1,7 @@
 const REPORTS = [
   {
     id: "pusula_butun",
-    page: "pusula-serisi.html",
+    page: "pusula-serisi",
     title: "Altın Pusula — Hayatının Bütün Yol Planı",
     short: "İş, aşk, para, yetenek ve yaşam düzeni: beş alan tek haritadan, birbirine bağlı tek planla.",
     price: 1490,
@@ -9,7 +9,7 @@ const REPORTS = [
   },
   {
     id: "pusula_is",
-    page: "pusula-serisi.html",
+    page: "pusula-serisi",
     title: "İş Pusulası",
     short: "Haritanın gösterdiği iş ve adım adım planı.",
     price: 590,
@@ -17,7 +17,7 @@ const REPORTS = [
   },
   {
     id: "pusula_ask",
-    page: "pusula-serisi.html",
+    page: "pusula-serisi",
     title: "Aşk Pusulası",
     short: "Sana uyan ilişki yolu ve planı.",
     price: 590,
@@ -25,7 +25,7 @@ const REPORTS = [
   },
   {
     id: "pusula_para",
-    page: "pusula-serisi.html",
+    page: "pusula-serisi",
     title: "Para Pusulası",
     short: "Kazanç ve birikim planı.",
     price: 590,
@@ -33,7 +33,7 @@ const REPORTS = [
   },
   {
     id: "pusula_beceri",
-    page: "pusula-serisi.html",
+    page: "pusula-serisi",
     title: "Yetenek Pusulası",
     short: "Öğrenilecek beceriler ve öğrenme planı.",
     price: 590,
@@ -41,7 +41,7 @@ const REPORTS = [
   },
   {
     id: "pusula_yasam",
-    page: "pusula-serisi.html",
+    page: "pusula-serisi",
     title: "Yaşam Pusulası",
     short: "Günlük düzen ve yaşam alanı planı.",
     price: 590,
@@ -49,7 +49,7 @@ const REPORTS = [
   },
   {
     id: "natal",
-    page: "dogum-haritasi-analizi.html",
+    page: "dogum-haritasi-analizi",
     title: "Haritanı Tanı Raporu",
     short: "Doğum haritanı bütüncül ele alan, ilişkiler, kariyer ve yeteneklerine dair 20+ sayfalık kapsamlı analiz.",
     price: 400,
@@ -57,7 +57,7 @@ const REPORTS = [
   },
   {
     id: "cocuk",
-    page: "cocugunu-tani-analizi.html",
+    page: "cocugunu-tani-analizi",
     title: "Çocuğunu Tanı Raporu",
     short: "Çocuğun doğum haritasını yaşına göre yorumlayan; öğrenme stilini, güçlü yanlarını, duygusal ihtiyaçlarını, sosyal gelişimini ve yeteneklerini ele alan, sonunda ebeveyne özel uygulama rehberi sunan 14+ sayfalık gelişim ve eğitim raporu.",
     price: 400,
@@ -65,7 +65,7 @@ const REPORTS = [
   },
   {
     id: "solar_return",
-    page: "solar-return-analizi.html",
+    page: "solar-return-analizi",
     title: "Solar Return Raporu",
     short: "Güneş'in natal pozisyonuna döndüğü an için çıkarılan, kişisel yeni yılını temsil eden 14+ sayfalık rapor.",
     price: 200,
@@ -73,7 +73,7 @@ const REPORTS = [
   },
   {
     id: "lunar_return",
-    page: "lunar-return-analizi.html",
+    page: "lunar-return-analizi",
     title: "Lunar Return Raporu",
     short: "Ay'ın natal pozisyonuna döndüğü an için çıkarılan, aylık duygusal döngünü anlatan 12+ sayfalık rapor.",
     price: 120,
@@ -81,7 +81,7 @@ const REPORTS = [
   },
   {
     id: "sinastri",
-    page: "sinastri-uyum-analizi.html",
+    page: "sinastri-uyum-analizi",
     title: "Sinastri Raporu",
     short: "İki kişinin doğum haritaları arasındaki etkileşimi analiz eden 18+ sayfalık ilişki uyum raporu.",
     price: 400,
@@ -89,7 +89,7 @@ const REPORTS = [
   },
   {
     id: "matrix",
-    page: "kader-matrisi-analizi.html",
+    page: "kader-matrisi-analizi",
     title: "Kader Matrisi Raporu",
     short: "Doğum tarihinden hesaplanan 22 Arkana (Ladini yöntemi) oktagramıyla karakterini; karmik kuyruğunu, aşk, para ve yetenek hat kombinasyonlarını, çakralarını, yaşam blokajlarını ve yaş dönemlerini tek tek çözen 24+ sayfalık numeroloji raporu.",
     price: 300,
@@ -97,7 +97,7 @@ const REPORTS = [
   },
   {
     id: "matrix_uyum",
-    page: "kader-matrisi-uyum-analizi.html",
+    page: "kader-matrisi-uyum-analizi",
     title: "Kader Matrisi Uyum Raporu",
     short: "İki kişinin oktagramlarının birleşiminden doğan ortak enerjileri; her iki tarafın hat kombinasyonlarını, bağlanma dinamiklerini, ilişki–para–karmik bağ blokajlarını ve ilişkinin karmik misyonunu derinlemesine analiz eden 30+ sayfalık uyum raporu.",
     price: 400,
@@ -105,7 +105,7 @@ const REPORTS = [
   },
   {
     id: "transit",
-    page: "transit-analizi.html",
+    page: "transit-analizi",
     title: "Transit Raporu",
     short: "Ev geçişleri, açılar ve ev yöneticilikleriyle önümüzdeki 12 ayı tarih tarih yorumlayan 11+ sayfalık öngörü raporu.",
     price: 250,
@@ -113,7 +113,7 @@ const REPORTS = [
   },
   {
     id: "horary",
-    page: "soru-astrolojisi-analizi.html",
+    page: "soru-astrolojisi-analizi",
     title: "Soru Astrolojisi (Horary) Raporu",
     short: "Aklındaki tek bir somut soruya, tam o soruyu sorduğun anın gökyüzünden yanıt arayan kadim bir yöntem. Doğum bilgisi gerekmez — yalnızca net bir soru yeterli. Kayıp bir eşyanın yeri, bir işin olup olmayacağı, iki seçenek arasındaki tercih ya da bir konunun nasıl gelişeceği gibi merak ettiğini; kişiye özel, akıcı ve dürüst bir okumayla yanıtlayan 3-4 sayfalık soru raporu. Kesin kehanet değildir; gökyüzü net konuşmadığında bunu da dürüstçe söyleriz.",
     price: 350,
@@ -121,7 +121,7 @@ const REPORTS = [
   },
   {
     id: "astrokartografi",
-    page: "astrokartografi-analizi.html",
+    page: "astrokartografi-analizi",
     title: "Astrokartografi — Dünyada Senin Yerin",
     short: "Doğduğun anın gökyüzünü dünya haritasına yayar: 40 gezegen hattını dünya ve Türkiye–Avrupa haritalarında gösterir; 81 il ve 170 dünya şehrini gerçek km mesafesiyle tarar. Aşk, kariyer, para ve huzur için sana en iyi gelen şehirleri, dikkat etmen gereken yerleri ve aklındaki şehirlerin sana ne getireceğini net olarak söyler. Doğum saati gerekir. 13+ sayfalık PDF rapor.",
     price: 450,
@@ -129,7 +129,7 @@ const REPORTS = [
   },
   {
     id: "kariyer",
-    page: "kariyer-haritasi-analizi.html",
+    page: "kariyer-haritasi-analizi",
     title: "Kariyer ve Meslek Haritası",
     short: "Doğum haritandaki kariyer göstergelerinden sana en uygun 3 meslek alanını somut meslek örnekleriyle çıkarır; çalışma tarzını, para kazanma yolunu ve kariyer süper gücünü anlatır. Önümüzdeki 24 ayın fırsat ve dikkat dönemlerini gerçek gezegen hareketlerinden tarih tarih verir. 14+ sayfalık PDF rapor.",
     price: 350,
@@ -137,7 +137,7 @@ const REPORTS = [
   },
   {
     id: "ask",
-    page: "ask-haritasi-analizi.html",
+    page: "ask-haritasi-analizi",
     title: "Aşk Haritası",
     short: "Nasıl sevdiğini, kime çekildiğini ve seni mutlu edecek partner tipini anlatır; karşılaşma ihtimalinin en yüksek olduğu ortamı söyler. Önümüzdeki 24 ayda aşk kapılarının açıldığı dönemleri tarihleriyle verir. İlişki durumuna göre (bekâr, ilişkide, evli) anlatım değişir. 11+ sayfalık PDF rapor.",
     price: 350,
@@ -145,7 +145,7 @@ const REPORTS = [
   },
   {
     id: "iliski_haritasi",
-    page: "iliski-haritasi-analizi.html",
+    page: "iliski-haritasi-analizi",
     title: "İlişki Haritası — Kompozit ve Davison",
     short: "Sinastri iki kişiyi karşılaştırır; bu rapor ise ilişkinin kendisini okur. Kompozit ve Davison haritalarıyla ilişkinizin özünü, en güçlü yanını, en büyük sınavını ve birlikte büyüdüğünüz yönü anlatır; önümüzdeki 15 ayın güçlü ve dikkat gerektiren dönemlerini tarihleriyle verir. 14+ sayfalık PDF rapor.",
     price: 400,
@@ -153,7 +153,7 @@ const REPORTS = [
   },
   {
     id: "progresyon",
-    page: "progresyon-analizi.html",
+    page: "progresyon-analizi",
     title: "Progresyon — Ruhsal Olgunlaşma Haritası",
     short: "Doğum haritan tohumsa, progresyon onun bugün hangi evrede olduğunu gösterir. Hayat döngündeki yerini, progres Ay'ın önümüzdeki 3 yıllık duygusal takvimini, kimliğinin olgunlaştığı büyük eşikleri ve yaklaşan dönüm noktalarını tarihleriyle anlatır. 12+ sayfalık PDF rapor.",
     price: 300,
@@ -161,7 +161,7 @@ const REPORTS = [
   },
   {
     id: "secim",
-    page: "secim-astrolojisi-analizi.html",
+    page: "secim-astrolojisi-analizi",
     title: "Seçim Astrolojisi — En Uygun Tarih ve Saat",
     short: "Nikâh, nişan, açılış, sözleşme, taşınma, lansman gibi önemli bir işin için verdiğin tarih aralığındaki her günü 10 dakikalık adımlarla tarar; Ay'ın boşta olduğu, retro ve tutulma gibi sakıncalı anları eler ve sana en uygun gün ile saat penceresini net olarak verir. İki alternatif ve kaçınman gereken günler de raporda. 9+ sayfalık PDF rapor.",
     price: 450,
@@ -169,7 +169,7 @@ const REPORTS = [
   },
   {
     id: "karmik",
-    page: "karmik-harita-analizi.html",
+    page: "karmik-harita-analizi",
     title: "Karmik Harita — Ruhunun Yolculuğu",
     short: "Ay Düğümleri, Satürn, Chiron ve 12. ev üzerinden bu hayattaki ruh görevini, geçmişten getirdiğin armağanları ve hayatının ana dersini anlatır. Düğüm dönüşleri, Satürn ve Chiron dönüşleri gibi karmik eşiklerini yaşlarıyla birlikte bir yaşam çizgisinde gösterir. 13+ sayfalık PDF rapor.",
     price: 300,
@@ -177,7 +177,7 @@ const REPORTS = [
   },
   {
     id: "vedik",
-    page: "vedik-harita-analizi.html",
+    page: "vedik-harita-analizi",
     title: "Vedik Doğum Haritası (Jyotiṣa)",
     short: "Hint astrolojisine göre yıldız zodyakıyla çıkarılan haritan: Vedik yükselenin (Lagna), Ay burcun ve doğum nakşatran; Kuzey Hint çizimiyle Rasi ve Navamşa haritaları, yogaların, Mangal doşa ve Sade Sati durumun. Hayatının gezegen dönemlerini (daşa) gerçek tarihleriyle ve şu an hangi dönemde olduğunu net olarak verir. 12+ sayfalık PDF rapor.",
     price: 350,
@@ -185,7 +185,7 @@ const REPORTS = [
   },
   {
     id: "numeroloji",
-    page: "numeroloji-analizi.html",
+    page: "numeroloji-analizi",
     title: "Kişisel Numeroloji Raporu",
     short: "Doğumdaki tam adından ve doğum tarihinden Pisagor numerolojisinin tüm sayıları: Yaşam Yolu, İfade, Ruh Güdüsü, Kişilik, Olgunluk; karmik borçlar ve eksik sayılar, doğum tarihi ızgaran, hayatının 4 zirvesi ve sınavı, bu yılın ve önümüzdeki 12 ayın kişisel sayıları. 13+ sayfalık PDF rapor.",
     price: 250,
