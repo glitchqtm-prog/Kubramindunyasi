@@ -3,7 +3,7 @@
  * bitis   : tanıtım fiyatının SON günü (YYYY-AA-GG). Bu tarihten sonra sayfalar kendiliğinden liste fiyatını gösterir;
  *           aynı gün Shopier'deki fiyatlar da liste fiyatına çekilmelidir.
  * urun    : rapora özel fiyat (yoksa genel liste/tanitim geçerli). */
-window.AY_PUSULA = { liste: 3000, tanitim: 1500, bitis: "2026-12-12", urun: { butun: { liste: 10000, tanitim: 5000 } } };
+window.AY_PUSULA = { liste: 590, tanitim: 0, bitis: "", urun: { butun: { liste: 1490, tanitim: 0 } } };
 (function (a) {
   var bin = function (n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, "."); };
   a.bul = function (k) { var u = (k && a.urun[k]) || a; return { liste: u.liste, tanitim: u.tanitim }; };
