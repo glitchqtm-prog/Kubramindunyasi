@@ -31,7 +31,8 @@
     });
   }
   function ciz(j, dogum, cik) {
-    var N = [], saat = !!j.yukselen, y = +dogum.slice(0, 4), k2008 = 2008 - y;
+    var N = [], saat = !!j.yukselen, dy = +dogum.slice(0, 4), dag = +dogum.slice(5, 7) * 100 + +dogum.slice(8, 10);
+    function yas08(e) { var p = e.split(" "), ag = (p[1] === "Şubat" ? 200 : 800) + +p[0]; return 2008 - dy - (dag > ag ? 1 : 0); }
     j.gezegenler.forEach(function (p) { var ad = p.ad.replace(" (yaklaşık)", ""); if (!K[ad] || (ad === "Ay" && !saat)) return; N.push([ad, BR.indexOf(p.burc) * 30 + p.derece]); });
     if (saat) { N.push(["Yükselen", BR.indexOf(j.yukselen.burc) * 30 + j.yukselen.derece]); N.push(["MC", BR.indexOf(j.mc.burc) * 30 + j.mc.derece]); }
     var uc = saat ? j.evler.map(function (c) { return BR.indexOf(c.burc) * 30 + c.derece; }) : null;
@@ -41,7 +42,7 @@
       d.sort(function (a, b) { return a[0] - b[0]; }); toplam += d.length;
       return '<div class="ev-kart tt-k' + (d.length ? " var" : "") + '"><div class="ev-kb">' + t.g + " 2027 · " + t.ad + '</div><div class="ev-deg">' + t.d + (uc ? " · " + ev(t.l) + ". evin" : "") + "</div>" + (uc ? "<p><b>Hayat alanı:</b> " + EV[ev(t.l)] + ".</p>" : "") +
         (d.length ? d.slice(0, 3).map(function (x) { return '<p class="tt-d"><b>Tutulma ' + (x[2] === 0 ? GN[x[1]][0] + " üstünde" : x[2] === 1 ? GN[x[1]][0] + " tam karşısında" : GN[x[1]][1] + " kare açı yapıyor") + ".</b> " + K[x[1]][0].charAt(0).toLocaleUpperCase("tr") + K[x[1]][0].slice(1) + " dokunuyor: " + K[x[1]][1].charAt(0).toLocaleLowerCase("tr") + K[x[1]][1].slice(1) + "</p>"; }).join("") : '<p class="ev-kucuk">Gezegenlerine yakın bir dokunuş yok; bu tutulmayı daha çok çevrende izlersin.</p>') +
-        (t.e && k2008 >= 5 && d.length ? '<p class="ev-kucuk">Aynı derecede bir önceki tutulma ' + t.e + "'deydi; " + k2008 + " yaş civarındaydın.</p>" : "") + "</div>";
+        (t.e && yas08(t.e) >= 5 && d.length ? '<p class="ev-kucuk">Aynı derecede bir önceki tutulma ' + t.e + "'deydi; o gün " + yas08(t.e) + " yaşındaydın.</p>" : "") + "</div>";
     }).join("");
     var gb = BR.indexOf((j.gezegenler.filter(function (p) { return p.ad.indexOf("Güneş") === 0; })[0] || {}).burc), yb = saat ? BR.indexOf(j.yukselen.burc) : gb;
     cik.innerHTML = '<div class="tt-oz"><b>' + (toplam >= 5 ? "2027 tutulmaları seni güçlü biçimde ilgilendiriyor" : toplam >= 2 ? "2027'de tutulmaların dokunduğu noktaların var" : toplam ? "Tek ama net bir dokunuş var" : "Tutulmalar haritana doğrudan dokunmuyor") + "</b><span>" + (toplam ? toplam + " yakın temas bulundu." : "Yılın bu yönünü daha sakin geçirebilirsin.") + (k2008 >= 5 ? " 2008'i hatırlıyorsan ipucu orada: beş tutulmanın dördü o yıl da aynı derecelerdeydi." : "") + '</span></div><div class="ev-kartlar">' + h + '</div><div class="y-btns" style="justify-content:center"><a class="y-btn" href="#' + SL[yb] + '">' + BR[yb] + (saat ? " yükseleni" : " burcu") + ' için oku ↓</a><a class="y-btn y-ghost" href="/transit-analizi.html">12 ayımı ayrıntılı gör</a></div>' + (saat ? "" : '<p class="ev-uyari" style="margin-top:12px">Doğum saatini yazarsan tutulmanın hangi evine düştüğünü de görürsün. <a href="/dogum-saati-nasil-ogrenilir.html">Saatimi nasıl öğrenirim?</a></p>');
