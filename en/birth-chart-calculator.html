@@ -267,7 +267,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 </div>
 <div>
 <label for="dtarih">Date of Birth</label>
-<input aria-label="Date of birth (DD.MM.YYYY)" data-dg="" id="dtarih" max="2030-12-31" min="1900-01-01" type="date"/>
+<input aria-label="Date of birth" data-dg="" id="dtarih" max="2030-12-31" min="1900-01-01" type="date"/>
 </div>
 </div>
 <div class="row" style="margin-top:14px">
@@ -966,7 +966,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
   function gonder(){
     gizle($("err")); gizle($("result"));
     var isim=$("ad").value.trim(), t=tarih.value, yer=$("yer").value.trim();
-    if(!/^\d{4}-\d{2}-\d{2}$/.test(t)){ return hata("Please enter your full birth date as day.month.year (e.g. 14.03.1992)."); }
+    if(!/^\d{4}-\d{2}-\d{2}$/.test(t)){ return hata("Please enter your full birth date."); }
     if(!yer){ return hata("Please enter your birth place as city and country (e.g. London, United Kingdom)."); }
     window.SON_YER=yer; var body={ name:isim, birthDate:t, birthPlace:yer };
     var st=(saat.value||"").slice(0,5);

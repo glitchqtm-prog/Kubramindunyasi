@@ -8,6 +8,7 @@
   "use strict";
   if (window.AYDG) return;
   var D = document, LANG = (D.documentElement.lang || "tr").slice(0, 2);
+  var US = /-US$/i.test(navigator.language || ""), SEP = US ? "/" : "."; // US visitors type month/day/year
   var AY = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
   var GUN = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
   var P = HTMLInputElement.prototype;
@@ -93,21 +94,22 @@
   }
   function tarihMaske(r) { // yalnızca rakamlar → GG.AA.YYYY
     r = r.replace(/\D/g, "").slice(0, 8);
-    if (r.length > 4) return r.slice(0, 2) + "." + r.slice(2, 4) + "." + r.slice(4);
-    if (r.length > 2) return r.slice(0, 2) + "." + r.slice(2);
+    if (r.length > 4) return r.slice(0, 2) + SEP + r.slice(2, 4) + SEP + r.slice(4);
+    if (r.length > 2) return r.slice(0, 2) + SEP + r.slice(2);
     return r;
   }
+  function sira(a, b, y) { return US ? [b, a, y] : [a, b, y]; }
   function tarihCoz(metin) { // serbest yazım/yapıştırma: 14.03.1992, 14/3/1992, 1992-03-14, 14 3 1992
     var t = String(metin || "").trim(), m;
     if ((m = /^(\d{4})\D(\d{1,2})\D(\d{1,2})$/.exec(t))) return [+m[3], +m[2], +m[1]];
-    if ((m = /^(\d{1,2})\D+(\d{1,2})\D+(\d{4})$/.exec(t))) return [+m[1], +m[2], +m[3]];
-    if ((m = /^(\d{2})(\d{2})(\d{4})$/.exec(t.replace(/\D/g, ""))) && t.replace(/\D/g, "").length === 8) return [+m[1], +m[2], +m[3]];
+    if ((m = /^(\d{1,2})\D+(\d{1,2})\D+(\d{4})$/.exec(t))) return sira(+m[1], +m[2], +m[3]);
+    if ((m = /^(\d{2})(\d{2})(\d{4})$/.exec(t.replace(/\D/g, ""))) && t.replace(/\D/g, "").length === 8) return sira(+m[1], +m[2], +m[3]);
     return null;
   }
   function tarihKur(el) {
     var vis = D.createElement("input");
     vis.type = "text"; vis.inputMode = "numeric"; vis.autocomplete = "off"; vis.className = "dg-in";
-    vis.setAttribute("data-dg-tur", "tarih"); vis.placeholder = "DD.MM.YYYY"; vis.maxLength = 10;
+    vis.setAttribute("data-dg-tur", "tarih"); vis.placeholder = US ? "MM/DD/YYYY" : "DD.MM.YYYY"; vis.maxLength = 10;
     vis.setAttribute("enterkeyhint", "next");
     var min = el.min || "1900-01-01", max = el.max || "2100-12-31";
     var ilk = oku(el);
@@ -115,12 +117,12 @@
     var z = sar(el, vis, true), s = z.s;
     function goster() {
       var iso = oku(el);
-      if (iso) { var p = iso.split("-"); vis.value = p[2] + "." + p[1] + "." + p[0]; bilgi(+p[0], +p[1], +p[2]); }
+      if (iso) { var p = iso.split("-"); vis.value = (US ? p[1] + SEP + p[2] : p[2] + SEP + p[1]) + SEP + p[0]; bilgi(+p[0], +p[1], +p[2]); }
       else { if (!vis.matches(":focus")) vis.value = ""; durum(s, ""); }
     }
     function bilgi(y, a, g) {
       var gn = new Date(Date.UTC(y, a - 1, g)).getUTCDay();
-      durum(s, "✓ " + g + " " + AY[a - 1] + " " + y + ", " + GUN[gn], "ok");
+      durum(s, "✓ " + (US ? GUN[gn] + ", " + AY[a - 1] + " " + g + ", " + y : g + " " + AY[a - 1] + " " + y + ", " + GUN[gn]), "ok");
     }
     function degerlendir(bitti) {
       var once = oku(el), sonra = "", c = tarihCoz(vis.value);
@@ -132,20 +134,20 @@
         else if (iso < min || iso > max) durum(s, "Please enter a date between " + min.slice(0, 4) + " and " + max.slice(0, 4) + ".", "hata");
         else { sonra = iso; bilgi(y, a, g); }
       } else if (vis.value.replace(/\D/g, "").length === 0) durum(s, "");
-      else if (bitti) durum(s, "Enter the date as day.month.year (e.g. 14.03.1992).", "hata");
+      else if (bitti) durum(s, US ? "Enter the date as month/day/year (e.g. 03/14/1992)." : "Enter the date as day.month.year (e.g. 14.03.1992).", "hata");
       else durum(s, "");
       if (sonra !== once) { yaz(el, sonra); tetikle(el); }
       return !!sonra;
     }
     vis.addEventListener("input", function (e) {
       var ham = vis.value;
-      if (/^\d{4}-/.test(ham) || /[\/\s-]/.test(ham) && tarihCoz(ham)) { // yapıştırılan farklı biçim
-        var c = tarihCoz(ham); if (c) vis.value = pad(c[0]) + "." + pad(c[1]) + "." + c[2];
+      if (/^\d{4}-/.test(ham) || (US ? /[.\s-]/ : /[\/\s-]/).test(ham) && tarihCoz(ham)) { // yapıştırılan farklı biçim
+        var c = tarihCoz(ham); if (c) vis.value = (US ? pad(c[1]) + SEP + pad(c[0]) : pad(c[0]) + SEP + pad(c[1])) + SEP + c[2];
       } else if (!(e.inputType || "").startsWith("delete")) {
         var r = ham.replace(/\D/g, "");
         // 4 → 04 : ilk hane 4-9 ise gün tek hanelidir; ay için 2-9 aynı şekilde
-        if (/^[4-9]$/.test(r)) r = "0" + r;
-        if (r.length === 3 && /[2-9]/.test(r[2])) r = r.slice(0, 2) + "0" + r[2];
+        if ((US ? /^[2-9]$/ : /^[4-9]$/).test(r)) r = "0" + r;
+        if (r.length === 3 && (US ? /[4-9]/ : /[2-9]/).test(r[2])) r = r.slice(0, 2) + "0" + r[2];
         bicimle(vis, tarihMaske(r));
       }
       var tamam = degerlendir(false);
@@ -172,8 +174,13 @@
     el.type = "hidden";
     var z = sar(el, vis, true), s = z.s;
     function bilgi(h, m) {
-      var dilim = h < 5 ? "night" : h < 12 ? "morning" : h < 17 ? "afternoon" : h < 21 ? "evening" : "night";
-      durum(s, "✓ " + dilim + " " + pad(h) + ":" + pad(m), "ok");
+      function on2(h, m) { return (h % 12 || 12) + ":" + pad(m) + (h < 12 ? " AM" : " PM"); }
+      durum(s, "✓ " + on2(h, m), "ok");
+      var cv = D.createElement("button"), h2 = (h + 12) % 24; cv.type = "button"; cv.textContent = "change to " + on2(h2, m);
+      cv.style.cssText = "background:none;border:0;padding:0 0 0 10px;font:inherit;color:inherit;text-decoration:underline;cursor:pointer;opacity:.8";
+      ["mousedown","pointerdown"].forEach(function (o) { cv.addEventListener(o, function (e) { e.preventDefault(); }); }); // keep focus so the button is not redrawn mid-click
+      cv.addEventListener("click", function () { yaz(el, pad(h2) + ":" + pad(m)); vis.value = pad(h2) + ":" + pad(m); bilgi(h2, m); tetikle(el); });
+      s.appendChild(cv);
     }
     function goster() {
       var v = oku(el);
@@ -187,7 +194,7 @@
         if (h > 23 || m > 59) durum(s, "The time must be between 00:00 and 23:59.", "hata");
         else { sonra = pad(h) + ":" + pad(m); bilgi(h, m); }
       } else if (!r.length) durum(s, "");
-      else if (bitti) durum(s, "Enter the time as hours:minutes (e.g. 14:30).", "hata");
+      else if (bitti) durum(s, "Enter the time on the 24-hour clock (2:30 PM is 14:30).", "hata");
       else durum(s, "");
       if (sonra !== once) { yaz(el, sonra); tetikle(el); }
     }
