@@ -166,7 +166,8 @@
     { href:"/haftalik-burc-yorumlari.html", ad:"✦ Haftalık Burç Yorumları", alt:"Bu haftanın genel gidişatı" },
     { href:"/2027-burc-yorumlari.html",     ad:"✦ 2027 Burç Yorumları",     alt:"12 burç için yıl boyu rehber" },
     { href:"/dolunay-takvimi.html",          ad:"✦ 2027 Dolunay Takvimi",    alt:"Sıradaki dolunaya kaç gün kaldı?" },
-    { href:"/mars-retrosu-2027.html",       ad:"✦ Mars Retrosu 2027",       alt:"10 Ocak – 1 Nisan: sana ne zaman dokunuyor?" }
+    { href:"/mars-retrosu-2027.html",       ad:"✦ Mars Retrosu 2027",       alt:"10 Ocak – 1 Nisan: sana ne zaman dokunuyor?" },
+    { href:"/merkur-retrosu-2027.html",     ad:"✦ Merkür Retrosu 2027",     alt:"Şu an retro var mı? Tarihini kontrol et" }
   ];
 
   var LINKLER = [
