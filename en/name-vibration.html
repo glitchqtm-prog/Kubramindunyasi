@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="noindex, follow" name="robots"/>
+<title>✦ Name Numerology Calculator: Your Name's Vibration | Astro Yuvam</title>
+<meta content="Find the numerology vibration of any name instantly. Your own name, a baby name you love or someone dear to you: what energy does it carry? Free and instant." name="description"/>
+<link href="/favicon-32x32.png" rel="icon" sizes="32x32"/>
+<link href="/favicon-16x16.png" rel="icon" sizes="16x16"/>
+<style>
+  :root{
+    --bg-1:#03050b; --bg-2:#04060d; --panel:#0b1020; --panel-2:#0e1630;
+    --gold:#d9b96a; --gold-soft:#e7cf95; --cream:#f0e6d2; --muted:#a39db6; --line:#1f2942;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{
+    background:radial-gradient(ellipse at 50% -10%, #0e1630 0%, var(--bg-2) 55%, var(--bg-1) 100%) fixed;
+    color:var(--cream); font-family:Georgia,'Times New Roman',serif; min-height:100vh; -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--gold); text-decoration:none}
+  .wrap{max-width:640px; margin:0 auto; padding:0 20px 56px}
+
+  nav{display:flex; align-items:center; justify-content:space-between; gap:12px; max-width:720px; margin:0 auto; padding:18px 20px}
+  nav .brand{font-size:18px; letter-spacing:2px; color:var(--gold); font-weight:bold; white-space:nowrap}
+  nav .links{display:flex; gap:18px; font-size:14px; font-family:'Segoe UI',system-ui,sans-serif; align-items:center}
+  nav .links>a{color:var(--cream); opacity:.82}
+  nav .links>a:hover{opacity:1; color:var(--gold-soft)}
+  .dropdown{position:relative; display:inline-block; font-family:'Segoe UI',system-ui,sans-serif}
+  .drop-btn{background:none; border:none; color:var(--cream); opacity:.82; font:inherit; font-size:14px;
+    cursor:pointer; display:inline-flex; align-items:center; gap:6px; padding:0; transition:color .2s,opacity .2s}
+  .drop-btn:hover,.drop-btn[aria-expanded="true"]{opacity:1; color:var(--gold-soft)}
+  .drop-btn .caret{font-size:11px; transition:transform .2s}
+  .drop-btn[aria-expanded="true"] .caret{transform:rotate(180deg)}
+  .drop-menu{position:absolute; top:calc(100% + 12px); right:0; min-width:250px; background:var(--panel-2);
+    border:1px solid var(--line); border-radius:12px; padding:8px; box-shadow:0 16px 40px rgba(0,0,0,.5);
+    opacity:0; visibility:hidden; transform:translateY(-6px); transition:opacity .18s,transform .18s,visibility .18s; z-index:60; text-align:left}
+  .dropdown.open .drop-menu{opacity:1; visibility:visible; transform:translateY(0)}
+  .drop-head{font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--gold); opacity:.85; padding:8px 12px 6px}
+  .drop-menu a{display:block; padding:10px 12px; border-radius:8px; color:var(--cream); font-size:14.5px; text-decoration:none; transition:background .15s}
+  .drop-menu a:hover{background:rgba(217,185,106,.10); color:var(--gold-soft)}
+  .drop-menu a .d-sub{display:block; font-size:12px; color:var(--muted); margin-top:2px}
+  .nav-cta{color:var(--gold) !important; opacity:1 !important; font-weight:bold; border:1px solid var(--line);
+    padding:7px 16px; border-radius:20px; transition:background .2s,border-color .2s}
+  .nav-cta:hover{background:rgba(217,185,106,.12); border-color:var(--gold)}
+
+  header.hero{text-align:center; padding:24px 0 6px}
+  .hero .star{font-size:28px; color:var(--gold); letter-spacing:8px}
+  .hero h1{font-size:32px; margin:8px 0 4px; font-weight:600}
+  .hero p.sub{color:var(--muted); margin:0; font-size:15px; font-style:italic}
+
+  .card{background:linear-gradient(180deg,var(--panel-2),var(--panel)); border:1px solid var(--line);
+    border-radius:16px; padding:24px; margin:22px 0; box-shadow:0 10px 40px rgba(0,0,0,.35)}
+  .eyebrow{font-family:'Segoe UI',system-ui,sans-serif; font-size:11.5px; letter-spacing:3px; text-transform:uppercase; color:var(--gold); opacity:.85; margin:0 0 12px; text-align:center}
+  label{display:block; font-family:'Segoe UI',system-ui,sans-serif; font-size:13.5px; color:var(--muted); margin-bottom:10px; text-align:center}
+  .inrow{display:flex; gap:10px; justify-content:center; flex-wrap:wrap}
+  input[type=text]{flex:1; min-width:220px; background:var(--panel); border:1px solid var(--line); color:var(--cream);
+    border-radius:12px; padding:13px 16px; font-family:'Segoe UI',system-ui,sans-serif; font-size:16px; outline:none; transition:border-color .2s}
+  input[type=text]:focus{border-color:var(--gold)}
+  .btn{background:linear-gradient(180deg,var(--gold-soft),var(--gold)); color:#2a1e08; font-weight:bold; border:none;
+    border-radius:12px; padding:0 26px; height:50px; font-size:15px; cursor:pointer; font-family:'Segoe UI',system-ui,sans-serif;
+    transition:transform .12s,box-shadow .2s}
+  .btn:hover{transform:translateY(-1px); box-shadow:0 8px 20px rgba(217,185,106,.25)}
+  .ipucu{font-family:'Segoe UI',system-ui,sans-serif; font-size:12.5px; color:var(--muted); text-align:center; margin-top:12px}
+  .hata{color:#e0794f; font-family:'Segoe UI',system-ui,sans-serif; font-size:13px; text-align:center; margin-top:10px; min-height:16px}
+
+  #sonuc{opacity:0; transform:translateY(8px); transition:opacity .4s, transform .4s}
+  #sonuc.goster{opacity:1; transform:none}
+  .isim-baslik{text-align:center; font-size:20px; color:var(--gold-soft); margin-bottom:4px}
+  .numara{font-size:72px; line-height:1; color:var(--gold); text-align:center; font-weight:600; margin:2px 0}
+  .usta{display:block; font-family:'Segoe UI',system-ui,sans-serif; font-size:12px; letter-spacing:2px; color:var(--gold-soft); text-transform:uppercase; margin-top:4px}
+  .usta[hidden]{display:none}
+  .tema{text-align:center; font-size:22px; color:var(--cream); margin:8px 0 2px}
+  .anahtar{text-align:center; color:var(--muted); font-family:'Segoe UI',system-ui,sans-serif; font-size:13.5px; letter-spacing:1px; margin-bottom:16px}
+  .yorum{font-size:15.5px; line-height:1.75; color:#efe7f6}
+  .kalp{margin-top:16px; background:rgba(217,185,106,.06); border:1px solid var(--line); border-radius:12px; padding:14px 16px; font-family:'Segoe UI',system-ui,sans-serif; font-size:14px; color:var(--cream); line-height:1.6}
+  .kalp b{color:var(--gold-soft)}
+  details.nasil{margin-top:14px; font-family:'Segoe UI',system-ui,sans-serif}
+  details.nasil summary{cursor:pointer; color:var(--gold); font-size:13.5px}
+  details.nasil .adim{color:var(--muted); font-size:13.5px; line-height:1.9; margin-top:8px; word-spacing:2px}
+
+  .foot{text-align:center; margin-top:28px}
+  .cta{display:inline-block; margin:6px 0 16px; background:linear-gradient(180deg,var(--gold-soft),var(--gold));
+    color:#2a1e08; font-weight:bold; padding:13px 26px; border-radius:30px; font-size:15px; font-family:'Segoe UI',system-ui,sans-serif}
+  .disclaimer{font-family:'Segoe UI',system-ui,sans-serif; font-size:12.5px; color:var(--muted); max-width:520px; margin:0 auto; line-height:1.6}
+
+  @media (max-width:560px){
+    nav{flex-wrap:wrap; justify-content:center}
+    nav .links{flex-wrap:wrap; justify-content:center}
+    .dropdown{position:static}
+    .drop-menu{position:static; opacity:1; visibility:visible; transform:none; box-shadow:none; margin:6px auto 0; display:none; min-width:220px}
+    .dropdown.open .drop-menu{display:block}
+  }
+  @media (prefers-reduced-motion: reduce){ *{animation:none !important; transition:none !important} }
+</style>
+<script>/* Hız: ortak menü betiği ilk içerik çizildikten sonra (ya da ilk dokunuşta) yüklenir */(function(){var o=false,E=["pointerdown","keydown","touchstart"];function y(){if(o)return;o=true;E.forEach(function(e){removeEventListener(e,y,true)});var m=document.createElement("script");m.src="/en/js/menu.js";document.body.appendChild(m);}E.forEach(function(e){addEventListener(e,y,{capture:true,passive:true})});try{var p=new PerformanceObserver(function(l){l.getEntries().forEach(function(x){if(x.name==="first-contentful-paint"){p.disconnect();setTimeout(y,0)}})});p.observe({type:"paint",buffered:true})}catch(e){}setTimeout(y,1500)})();</script>
+<style id="am-kritik">.am-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:820px;margin:0 auto;padding:18px 20px;font-family:"Segoe UI",system-ui,sans-serif}.am-brand{font-family:Georgia,"Times New Roman",serif;font-size:18px;letter-spacing:2px;color:#d9b96a;font-weight:bold;white-space:nowrap;text-decoration:none}.am-links{display:flex;gap:18px;font-size:14px;align-items:center;white-space:nowrap}.am-links>a{color:#f0e6d2;opacity:.82;text-decoration:none;transition:color .2s,opacity .2s}.am-links>a:hover{opacity:1;color:#e7cf95}.am-dropdown{position:relative;display:inline-block}.am-drop-btn{background:none;border:none;color:#f0e6d2;opacity:.82;font:inherit;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:0;transition:color .2s,opacity .2s}.am-drop-btn:hover,.am-drop-btn[aria-expanded="true"]{opacity:1;color:#e7cf95}.am-caret{font-size:11px;transition:transform .2s}.am-drop-btn[aria-expanded="true"] .am-caret{transform:rotate(180deg)}.am-drop-menu{position:absolute;top:calc(100% + 12px);right:0;min-width:262px;background:#0e1630;border:1px solid #1f2942;border-radius:12px;padding:8px;box-shadow:0 16px 40px rgba(0,0,0,.5);opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .18s,transform .18s,visibility .18s;z-index:60;text-align:left}.am-dropdown.open .am-drop-menu{opacity:1;visibility:visible;transform:translateY(0)}.am-cat + .am-cat{border-top:1px solid #19213a;margin-top:2px}.am-cat-btn{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;background:none;border:none;cursor:pointer;font:inherit;color:#d9b96a;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;opacity:.9;padding:12px 12px;text-align:left;border-radius:8px;transition:background .15s,color .15s,opacity .15s}.am-cat-btn:hover{opacity:1;color:#e7cf95;background:rgba(217,185,106,.06)}.am-cat-caret{font-size:10px;opacity:.75;transition:transform .22s}.am-cat.open>.am-cat-btn{color:#e7cf95;opacity:1}.am-cat.open>.am-cat-btn .am-cat-caret{transform:rotate(180deg)}.am-cat-items{display:grid;grid-template-rows:0fr;transition:grid-template-rows .22s ease}.am-cat.open>.am-cat-items{grid-template-rows:1fr}.am-cat-inner{overflow:hidden;min-height:0}.am-drop-menu a{display:block;padding:10px 12px;border-radius:8px;color:#f0e6d2;font-size:14.5px;text-decoration:none;transition:background .15s}.am-drop-menu a:hover{background:rgba(217,185,106,.10);color:#e7cf95}.am-drop-menu a[aria-current="page"]{color:#e7cf95;background:rgba(217,185,106,.08)}.am-sub{display:block;font-size:12px;color:#a39db6;margin-top:2px}.am-cta{color:#d9b96a !important;opacity:1 !important;font-weight:bold;border:1px solid #1f2942;padding:7px 16px;border-radius:20px;transition:background .2s,border-color .2s}.am-cta:hover{background:rgba(217,185,106,.12);border-color:#d9b96a}@media (max-width:600px){.am-nav{flex-wrap:wrap;justify-content:center}.am-links{flex-wrap:wrap;justify-content:center;position:relative}.am-dropdown{position:static}.am-drop-menu{left:50%;right:auto;transform:translate(-50%,-6px);width:min(88vw,320px);min-width:0}.am-dropdown.open .am-drop-menu{transform:translate(-50%,0)}}@media (prefers-reduced-motion:reduce){.am-drop-menu,.am-caret,.am-cat-caret,.am-cat-items,.am-links>a,.am-cta{transition:none !important}}.am-nav{padding:20px}.am-links{gap:24px;font-size:14.5px}.am-links>a,.am-drop-btn{color:#f0e6d2;opacity:.8;font-size:14.5px;min-height:40px;display:inline-flex;align-items:center}.am-links>a:hover,.am-drop-btn:hover,.am-drop-btn[aria-expanded="true"]{opacity:1;color:#e7cf95}.am-cta{border:1px solid rgba(217,185,106,.55);padding:0 22px;border-radius:999px;font-weight:650;letter-spacing:.02em;transition:background .25s,color .25s,border-color .25s}.am-cta:hover{background:#e7cf95;border-color:#e7cf95;color:#17120a !important}.am-drop-menu{background:rgba(7,10,20,.97);border:1px solid rgba(217,185,106,.24);border-radius:18px;padding:10px;min-width:290px;box-shadow:0 30px 80px rgba(0,0,0,.65);top:calc(100% + 10px)}.am-cat + .am-cat{border-top:1px solid rgba(240,230,210,.1)}.am-cat-btn{font-size:11.5px;letter-spacing:.22em;padding:14px 12px;border-radius:10px}.am-drop-menu a{border-radius:10px;padding:10px 12px;font-size:15px;color:#f0e6d2}.am-drop-menu a:hover{background:rgba(217,185,106,.09);color:#e7cf95}.am-sub{color:#aaa5ba;font-size:12.5px;margin-top:3px}@media (max-width:600px){.am-nav{position:relative;display:block;padding:12px 20px 0}.am-brand{display:block;line-height:42px}.am-links{position:static;flex-wrap:nowrap;justify-content:space-between;gap:8px;margin-top:8px;border-top:1px solid rgba(240,230,210,.1);padding:4px 0}.am-links>a,.am-drop-btn{font-size:13.5px;min-height:44px}.am-cta{position:absolute;top:12px;right:20px;min-height:42px;padding:0 20px}.am-drop-menu{top:calc(100% + 6px);width:min(92vw,340px)}}@media (max-width:370px){.am-links>a,.am-drop-btn{font-size:12.5px}}/*ay-menu-2*/.am-tema{flex:none;width:40px;height:40px;padding:0;border-radius:50%;border:1px solid rgba(217,185,106,.35);background:none;color:#e7cf95;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s,border-color .2s}.am-tema:hover{background:rgba(217,185,106,.1);border-color:#d9b96a}.am-tema:focus-visible{outline:2px solid #e7cf95;outline-offset:2px}.am-tema-a{display:none}html[data-tema="acik"] .am-tema-g{display:none}html[data-tema="acik"] .am-tema-a{display:inline}@media (max-width:600px){.am-tema{position:absolute;top:16px;right:120px;width:36px;height:36px}.am-cta{width:92px;padding:0 !important;justify-content:center}}@media (max-width:374px){.am-brand{font-size:16px;letter-spacing:1.5px}.am-tema{right:114px}.am-cta{width:88px}}/*ay-tema-1*/</style>
+<style id="ay-cerez-kritik">#ay-cerez{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#0a0e1c;border-top:1px solid #1f2942;box-shadow:0 -12px 34px rgba(0,0,0,.45);transform:translateY(100%);transition:transform .32s ease;font-family:"Segoe UI",system-ui,sans-serif}#ay-cerez.ac-in{transform:translateY(0)}.ay-cerez-in{max-width:980px;margin:0 auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.ay-cerez-tx{margin:0;color:#f0e6d2;opacity:.9;font-size:13.5px;line-height:1.55;flex:1;min-width:230px}.ay-cerez-tx a{color:#e7cf95;text-decoration:underline}.ay-cerez-bt{display:flex;gap:10px;flex-shrink:0}.ay-cerez-kabul{background:linear-gradient(180deg,#e7cf95,#d9b96a);border:none;color:#090d1a;font:inherit;font-weight:bold;font-size:13.5px;padding:9px 26px;border-radius:20px;cursor:pointer;transition:filter .2s}.ay-cerez-kabul:hover{filter:brightness(1.06)}@media (max-width:600px){.ay-cerez-in{padding:12px 16px}.ay-cerez-bt{width:100%}.ay-cerez-kabul{flex:1}}@media (prefers-reduced-motion:reduce){#ay-cerez{transition:none}}@media (prefers-reduced-motion:reduce){.am-drop-menu,.am-caret,.am-cat-caret,.am-cat-items,.am-links>a,.am-cta{transition:none !important}}#ay-cerez.ac-in{animation:ayCerezGir .32s ease}@keyframes ayCerezGir{from{transform:translateY(100%)}}@media (prefers-reduced-motion:reduce){#ay-cerez.ac-in{animation:none}}#ay-cerez{background:rgba(6,9,18,.97);border-top:1px solid rgba(217,185,106,.24);box-shadow:0 -18px 50px rgba(0,0,0,.5)}#ay-cerez .ay-cerez-tx{color:#d5cfde}#ay-cerez .ay-cerez-kabul{border-radius:999px;min-height:44px}@media (max-width:700px){#ay-cerez .ay-cerez-in{padding:10px 14px;gap:12px;flex-wrap:nowrap;align-items:center}#ay-cerez .ay-cerez-tx{font-size:12px;line-height:1.45;min-width:0}#ay-cerez .ay-cerez-bt{width:auto}#ay-cerez .ay-cerez-kabul{flex:none;padding:0 18px}}/*ay-cerez-2*/</style>
+<link href="/en/manifest.json" rel="manifest"/><meta content="#04060d" name="theme-color"/><meta content="yes" name="mobile-web-app-capable"/><meta content="yes" name="apple-mobile-web-app-capable"/><meta content="Astro Yuvam" name="apple-mobile-web-app-title"/><meta content="black" name="apple-mobile-web-app-status-bar-style"/><link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<style id="ay-bag-css">
+.ay-ro{max-width:720px;margin:30px auto 8px;padding:18px 18px 14px;border:1px solid #283454;border-radius:18px;background:linear-gradient(180deg,#0e1630,#0a0e1c);font-family:'Segoe UI',system-ui,sans-serif;text-align:left}
+.ay-ro-b{font-size:11.5px;letter-spacing:2.5px;text-transform:uppercase;color:#d9b96a;margin:0 0 4px}
+.ay-ro-h{font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.35;color:#f0e6d2;margin:0 0 12px;font-weight:600}
+.ay-ro-g{display:grid;grid-template-columns:1fr;gap:10px}
+@media (min-width:620px){.ay-ro-g{grid-template-columns:1fr 1fr}}
+.ay-ro-k{display:flex;gap:12px;align-items:flex-start;padding:12px;border:1px solid #283454;border-radius:14px;background:rgba(255,255,255,.02);color:#f0e6d2;text-decoration:none;transition:border-color .15s,background .15s}
+.ay-ro-k:hover{border-color:#d9b96a;background:rgba(217,185,106,.07)}
+.ay-ro-i{flex:0 0 48px;width:48px;height:48px}.ay-ro-i svg{width:48px;height:48px;display:block}
+.ay-ro-x b{display:block;font-size:15px;line-height:1.35;color:#e7cf95;margin-bottom:3px}
+.ay-ro-x span{display:block;font-size:13px;line-height:1.5;color:#cfc5e0}
+.ay-ro-x em{display:block;font-style:normal;font-size:12.5px;color:#d9b96a;margin-top:5px}
+.ay-ro-t{display:inline-block;margin-top:12px;font-size:13.5px;color:#d9b96a;text-decoration:none;padding:4px 0}
+.ay-kt-l{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 0 26px}
+.ay-kt-l a{display:inline-block;padding:10px 16px;border:1px solid #283454;border-radius:22px;background:#0b1020;color:#f0e6d2;text-decoration:none;font-size:14.5px;transition:border-color .15s}
+.ay-kt-l a:hover{border-color:#d9b96a}
+.ay-kt .ay-ro{margin-top:0}
+</style>
+<meta content="✦ Name Numerology Calculator: Your Name's Vibration — Astro Yuvam" property="og:title"/>
+<meta content="website" property="og:type"/>
+<meta content="https://astroyuvam.com/en/name-vibration.html" property="og:url"/>
+<meta content="Astro Yuvam" property="og:site_name"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="Find the numerology vibration of any name instantly. Your own name, a baby name you love or someone dear to you: what energy does it carry? Free and instant." property="og:description"/>
+<meta content="https://astroyuvam.com/en/og-en.jpg" property="og:image"/>
+</head>
+<body>
+<div id="astro-menu"><nav class="am-nav"><a class="am-brand" href="/en/">✦ ASTRO YUVAM</a><div class="am-links"><div class="am-dropdown"><button aria-expanded="false" aria-haspopup="true" class="am-drop-btn" type="button">Explore <span class="am-caret">▾</span></button><div class="am-drop-menu" role="menu"></div></div><a href="/en/zodiac-signs.html">Zodiac Signs</a><a href="/en/blog.html">Star Journal</a><a href="/" hreflang="tr" lang="tr">Türkçe</a><a class="am-cta" href="/en/birth-chart-calculator.html">Free Chart</a></div></nav></div>
+<div class="wrap" role="main">
+<header class="hero">
+<span class="star">✦</span>
+<h1>Your Name's Vibration</h1>
+<p class="sub">The numerical energy a name carries, in the hidden language of numerology.</p>
+</header>
+<div class="card">
+<p class="eyebrow">Enter a Name</p>
+<label for="isim">Your own name, a baby name you're considering or someone you're curious about: any name works.</label>
+<div class="inrow">
+<input autocomplete="off" id="isim" maxlength="40" placeholder="e.g. Olivia" type="text"/>
+<button class="btn" id="hesapla">See the Vibration ✦</button>
+</div>
+<div class="ipucu">Every letter in a name corresponds to a number; their total gives the name its “vibration.”</div>
+<div class="hata" id="hata"></div>
+</div>
+<div class="card" hidden="" id="sonuc">
+<div class="isim-baslik" id="s-isim"></div>
+<div class="numara" id="numara">—<span class="usta" hidden="" id="usta">Master Number</span></div>
+<div class="tema" id="tema"></div>
+<div class="anahtar" id="anahtar"></div>
+<div class="yorum" id="yorum"></div>
+<div class="kalp" id="kalp"></div>
+<details class="nasil">
+<summary>How was this calculated?</summary>
+<div class="adim" id="adim"></div>
+</details>
+</div>
+<div class="foot" hidden="" id="foot">
+<p class="disclaimer">
+      A name's vibration is a <strong>general, symbolic</strong> indicator in numerology, not a claim about fate.
+      Think of it as a fun discovery. The decisions are always yours. ✦
+    </p>
+</div>
+</div>
+<script>
+const $ = s => document.querySelector(s);
+
+// Pisagor sistemi (Latin A-Z → 1-9). Türkçe harfler Latin karşılığına göre değerlendirilir.
+const DEGER = {a:1,b:2,c:3,"ç":3,d:4,e:5,f:6,g:7,"ğ":7,h:8,"ı":9,i:9,j:1,k:2,l:3,m:4,n:5,o:6,"ö":6,p:7,q:8,r:9,s:1,"ş":1,t:2,u:3,"ü":3,v:4,w:5,x:6,y:7,z:8,"â":1,"î":9,"û":3};
+const SESLI = new Set(["a","e","ı","i","o","ö","u","ü","â","î","û"]);
+
+const ANLAM = {
+  1:{tema:"Pioneering Expression", anahtar:"Independent · Leader · Enterprising",
+     yorum:"This name carries a vibration that forges its own path. In numerology, 1 is linked with leadership, courage and an original will: an energy that “takes the first step.”"},
+  2:{tema:"Harmonious Expression", anahtar:"Gentle · Cooperative · Intuitive",
+     yorum:"This name carries a soft vibration that builds bridges. In numerology, 2 is linked with harmony, tact and partnership: an energy that brings people together."},
+  3:{tema:"Creative Expression", anahtar:"Expressive · Joyful · Sociable",
+     yorum:"This name carries a bright, inspiring vibration. In numerology, 3 is linked with creativity, communication and joy: an energy that brings color to any room."},
+  4:{tema:"Builder Expression", anahtar:"Reliable · Organized · Hardworking",
+     yorum:"This name carries a solid, steady vibration. In numerology, 4 is linked with discipline, effort and reliability: an energy that lays strong foundations."},
+  5:{tema:"Free Expression", anahtar:"Dynamic · Curious · Changeable",
+     yorum:"This name carries a lively, adventurous vibration. In numerology, 5 is linked with freedom, variety and curiosity: an energy that never stops exploring."},
+  6:{tema:"Caring Expression", anahtar:"Warm · Responsible · Loving",
+     yorum:"This name carries a protective, embracing vibration. In numerology, 6 is linked with love, responsibility and harmony: an energy that cares deeply about home and loved ones."},
+  7:{tema:"Wise Expression", anahtar:"Deep · Intuitive · Inquiring",
+     yorum:"This name carries a thoughtful, mysterious vibration. In numerology, 7 is linked with wisdom, the inner world and seeking: an energy that wonders what lies beyond the surface."},
+  8:{tema:"Powerful Expression", anahtar:"Goal-Driven · Organized · Impressive",
+     yorum:"This name carries an ambitious, abundant vibration. In numerology, 8 is linked with power, success and mastery of the material world: an energy that marches toward its goals."},
+  9:{tema:"Humanitarian Expression", anahtar:"Generous · Idealistic · Compassionate",
+     yorum:"This name carries a big-hearted vibration. In numerology, 9 is linked with universal love, idealism and maturity: an energy that loves to give."},
+  11:{tema:"Master Intuitive", usta:true, anahtar:"Inspiration · Vision · Sensitivity",
+     yorum:"This name carries the high vibration of master number 11. It is linked with inspiration, intuition and awareness: an energy that can be a light for others while staying sensitive."},
+  22:{tema:"Master Builder", usta:true, anahtar:"Big Vision · Making It Real",
+     yorum:"This name carries the powerful vibration of master number 22. It is linked with the potential to turn big dreams into reality, bringing vision and practicality together."},
+  33:{tema:"Master Teacher", usta:true, anahtar:"Compassionate Guidance · Service",
+     yorum:"This name carries the vibration of the rare master number 33. It is linked with guiding and healing through love: the potential for compassionate guidance."}
+};
+
+function indir(n){ while(n>9 && n!==11 && n!==22 && n!==33){ n=String(n).split("").reduce((a,d)=>a+(+d||0),0);} return n; }
+
+function titresim(isim){
+  const s = String(isim).toLocaleLowerCase("tr");
+  let tum=0, sesli=0; const adim=[];
+  for(const ch of s){
+    if(DEGER[ch]!=null){ tum+=DEGER[ch]; if(SESLI.has(ch)) sesli+=DEGER[ch]; adim.push(ch.toLocaleUpperCase("tr")+"("+DEGER[ch]+")"); }
+  }
+  return { ifade: indir(tum), kalp: indir(sesli), tumToplam:tum, sesliToplam:sesli, adim, harfSayisi:adim.length };
+}
+
+function goster(isim, r){
+  const a = ANLAM[r.ifade];
+  $("#s-isim").textContent = isim.trim() + " ✦ Name Vibration";
+  $("#numara").firstChild.textContent = r.ifade;
+  $("#usta").hidden = !a.usta;
+  $("#tema").textContent = a.tema;
+  $("#anahtar").textContent = a.anahtar;
+  $("#yorum").textContent = a.yorum;
+  const k = ANLAM[r.kalp];
+  $("#kalp").innerHTML = `<b>Your Heart Number: ${r.kalp}${k.usta?" (master)":""} — ${k.tema.replace(" Expression","").replace("Master ","")}.</b> ` +
+    `The inner motivation carried by the vowels in the name; it symbolizes what nourishes you from within.`;
+  $("#adim").innerHTML =
+    r.adim.join(" &nbsp;") + `<br>Total: ${r.tumToplam} → <strong style="color:var(--gold)">${r.ifade}</strong>` +
+    (a.usta ? " (master number, not reduced to a single digit)" : "") +
+    `<br><span style="opacity:.8">Vowel total: ${r.sesliToplam} → Heart ${r.kalp}</span>`;
+  const s = $("#sonuc"); s.hidden = false; $("#foot").hidden = false;
+  requestAnimationFrame(()=> s.classList.add("goster"));
+  s.scrollIntoView({ behavior:"smooth", block:"center" });
+}
+
+function calis(){
+  const isim = $("#isim").value;
+  const err = $("#hata"); err.textContent = "";
+  const r = titresim(isim);
+  if(!isim.trim() || r.harfSayisi === 0){ err.textContent = "Please enter a name made up of letters."; return; }
+  $("#sonuc").classList.remove("goster");
+  goster(isim, r);
+}
+
+$("#hesapla").addEventListener("click", calis);
+$("#isim").addEventListener("keydown", e=>{ if(e.key==="Enter") calis(); });
+
+// Keşfet açılır menüsü
+document.querySelectorAll(".dropdown").forEach(dd=>{
+  const btn=dd.querySelector(".drop-btn");
+  btn.addEventListener("click", e=>{ e.stopPropagation(); const o=dd.classList.toggle("open"); btn.setAttribute("aria-expanded", o?"true":"false"); });
+});
+document.addEventListener("click", e=>{ document.querySelectorAll(".dropdown.open").forEach(dd=>{ if(!dd.contains(e.target)){ dd.classList.remove("open"); dd.querySelector(".drop-btn")?.setAttribute("aria-expanded","false"); } }); });
+document.addEventListener("keydown", e=>{ if(e.key==="Escape") document.querySelectorAll(".dropdown.open").forEach(dd=>{ dd.classList.remove("open"); dd.querySelector(".drop-btn")?.setAttribute("aria-expanded","false"); }); });
+</script>
+<div aria-label="Cookie notice" class="ac-in" id="ay-cerez" role="note"><div class="ay-cerez-in"><p class="ay-cerez-tx">We use cookies to improve your experience and to measure site visits. For details, see our <a href="/en/privacy-policy.html">Privacy Policy</a>.</p><div class="ay-cerez-bt"><button class="ay-cerez-kabul" type="button">Got it</button></div></div></div>
+<script>try{if(localStorage.getItem("ay_cerez_bilgi_v1")==="1"){var c=document.getElementById("ay-cerez");c.parentNode.removeChild(c);}}catch(e){}</script>
+</body>
+</html>

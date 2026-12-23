@@ -302,6 +302,11 @@
         + '</div>'
       : '<a href="/giris.html">Giriş</a>';
 
+    // AYDIL — İngilizce sürüm: her sayfada Keşfet'in altında; tarayıcısı Türkçe olmayanlara menüde de görünür
+    var enl = document.querySelector('link[hreflang="en"]'), enh = enl ? enl.getAttribute("href").replace(/^https?:\/\/[^\/]+/, "") : "/en/";
+    araclarHTML += '<a href="'+enh+'" role="menuitem" hreflang="en" lang="en">English<span class="am-sub" lang="tr">Sitenin İngilizce sürümü</span></a>';
+    if(!/^tr/i.test(navigator.language || "tr")) hesapHTML = '<a href="'+enh+'" hreflang="en" lang="en">English</a>' + hesapHTML;
+
     var html = ''
     + '<nav class="am-nav">'
     +   '<a class="am-brand" href="/">✦ ASTRO YUVAM</a>'

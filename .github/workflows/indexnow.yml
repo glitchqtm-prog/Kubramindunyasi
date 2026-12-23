@@ -8,6 +8,7 @@ on:
     paths:
       - "**.html"
       - "sitemap.xml"
+      - "sitemap-en.xml"
       - "llms.txt"
   workflow_dispatch:
     inputs:
@@ -43,17 +44,17 @@ jobs:
           KEY = "e961c5d994a5720d1338368b2e557152"
           urls = set()
           if os.environ.get("HEPSI") == "evet" or not os.environ.get("ONCEKI") or set(os.environ.get("ONCEKI","")) == {"0"}:
-              urls = set(re.findall(r"<loc>(.*?)</loc>", open("sitemap.xml", encoding="utf-8").read()))
+              urls = set(re.findall(r"<loc>(.*?)</loc>", open("sitemap.xml", encoding="utf-8").read() + open("sitemap-en.xml", encoding="utf-8").read()))
           else:
               out = subprocess.run(["git", "diff", "--name-only", "--diff-filter=AM", os.environ["ONCEKI"], os.environ["SONRAKI"]],
                                    capture_output=True, text=True).stdout.split()
               for f in out:
-                  if f.endswith(".html") and "/" not in f and os.path.exists(f):
+                  if f.endswith(".html") and ("/" not in f or re.fullmatch(r"en/[^/]+", f)) and os.path.exists(f):
                       t = open(f, encoding="utf-8", errors="ignore").read(6000)
                       if re.search(r'name="robots"[^>]*noindex', t):
                           continue
-                      urls.add(SITE + "/" if f == "index.html" else SITE + "/" + f)
-                  elif f in ("sitemap.xml", "llms.txt"):
+                      urls.add(SITE + "/" + re.sub(r"index\.html$", "", f))
+                  elif f in ("sitemap.xml", "sitemap-en.xml", "llms.txt"):
                       urls.add(SITE + "/" + f)
           urls = sorted(urls)[:10000]
           if not urls:
