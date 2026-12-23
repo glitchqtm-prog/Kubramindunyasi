@@ -306,10 +306,10 @@ function hesapla(){
   skor = Math.max(44, Math.min(98, skor));
 
   // alt skorlar (belirlenimci, temel skorla harmanlı)
-  const iletisim = altSkor(skor, hash("i"+h), 55, 96);
-  const tutku    = altSkor(skor, hash("t"+h), 55, 98);
-  const uyum     = altSkor(skor, hash("u"+h), 55, 96);
-  const guven    = altSkor(skor, hash("g"+h), 55, 96);
+  const ham = [altSkor(skor, hash("i"+h), 55, 96), altSkor(skor, hash("t"+h), 55, 98), altSkor(skor, hash("u"+h), 55, 96), altSkor(skor, hash("g"+h), 55, 96)];
+  // Dört alt puanın ortalaması genel puana eşitlenir; "hepsi 64 üstü ama toplam 63" gibi tutarsız bir sonuç çıkmaz.
+  const kay = skor - Math.round((ham[0]+ham[1]+ham[2]+ham[3])/4);
+  const [iletisim, tutku, uyum, guven] = ham.map(x => Math.max(35, Math.min(98, x + kay)));
 
   const bandTxt = skor>=85?"Muhteşem Uyum":skor>=70?"Güçlü Uyum":skor>=56?"Dengeli Uyum":"Zorlayıcı ama Öğretici";
   const yorumTxt = yorumMetni(b1,b2,skor);
