@@ -1,0 +1,65 @@
+name: Zamanlı Sayfa Yayını
+
+# Hazır bekleyen sayfaları (zamanli dalı) günü gelince siteye, site haritasına ve listelere ekler,
+# ardından arama motorlarına bildirir. GitHub saatleri gecikebildiği için gün içinde birkaç kez bakılır.
+on:
+  schedule:
+    - cron: "12 7 * * *"      # 10:12 Türkiye
+    - cron: "41 8 * * *"      # 11:41 yedek
+    - cron: "17 11 * * *"     # 14:17 yedek
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-guncelleme
+  cancel-in-progress: false
+
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Siteyi al
+        uses: actions/checkout@v4
+
+      - name: Bekleyen sayfaları al
+        run: |
+          git fetch --depth=1 origin zamanli
+          mkdir -p /tmp/bekleyen
+          git archive FETCH_HEAD | tar -x -C /tmp/bekleyen
+
+      - name: Günü gelenleri ekle
+        id: yayin
+        run: python3 .github/araclar/zamanli-yayin.py /tmp/bekleyen/zamanli
+
+      - name: Yayına al
+        if: steps.yayin.outputs.sayfalar != ''
+        env:
+          MESAJ: ${{ steps.yayin.outputs.mesaj }}
+        run: |
+          git config user.name "astro-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -m "$MESAJ"
+          git pull --rebase
+          git push
+
+      - name: Arama motorlarına bildir
+        if: steps.yayin.outputs.sayfalar != ''
+        env:
+          SAYFALAR: ${{ steps.yayin.outputs.sayfalar }}
+        run: |
+          sleep 180
+          python3 - <<'PY'
+          import json, os, urllib.request
+          KEY = "e961c5d994a5720d1338368b2e557152"; S = "https://astroyuvam.com/"
+          urls = [S + p for p in os.environ["SAYFALAR"].split()] + [S, S + "yildiz-gunlugu.html"]
+          v = json.dumps({"host": "astroyuvam.com", "key": KEY, "keyLocation": S + KEY + ".txt", "urlList": urls}).encode()
+          for uc in ("https://api.indexnow.org/indexnow", "https://yandex.com/indexnow"):
+              try:
+                  r = urllib.request.urlopen(urllib.request.Request(uc, data=v, headers={"Content-Type": "application/json; charset=utf-8"}), timeout=30)
+                  print(uc, r.status, urls)
+              except Exception as e:
+                  print(uc, "hata:", e)
+          PY
