@@ -163,7 +163,8 @@
   // ——— BURÇ YORUMLARI açılır menüsü (basit — doğrudan seçenekler; günlük yorumlar Ekim 2026'da kaldırıldı) ———
   var BURC = [
     { href:"/haftalik-burc-yorumlari.html", ad:"✦ Haftalık Burç Yorumları", alt:"Bu haftanın genel gidişatı" },
-    { href:"/2027-burc-yorumlari.html",     ad:"✦ 2027 Burç Yorumları",     alt:"12 burç için yıl boyu rehber" }
+    { href:"/2027-burc-yorumlari.html",     ad:"✦ 2027 Burç Yorumları",     alt:"12 burç için yıl boyu rehber" },
+    { href:"/mars-retrosu-2027.html",       ad:"✦ Mars Retrosu 2027",       alt:"10 Ocak – 1 Nisan: sana ne zaman dokunuyor?" }
   ];
 
   var LINKLER = [
