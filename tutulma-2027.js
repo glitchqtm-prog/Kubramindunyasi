@@ -5,11 +5,11 @@
   var API = "https://astro-rapor.onrender.com/api/harita";
   var BR = ["Koç","Boğa","İkizler","Yengeç","Aslan","Başak","Terazi","Akrep","Yay","Oğlak","Kova","Balık"], SL = ["koc","boga","ikizler","yengec","aslan","basak","terazi","akrep","yay","oglak","kova","balik"];
   var T = [
-    { g: "6 Şubat", t: "20270206", ad: "Güneş tutulması", l: 317.6, d: "Kova 17°36′", o: 5, e: "7 Şubat 2008" },
-    { g: "21 Şubat", t: "20270221", ad: "Ay tutulması", l: 152.0, d: "Başak 2°00′", o: 3, e: "21 Şubat 2008" },
-    { g: "18 Temmuz", t: "20270718", ad: "Ay tutulması", l: 296.0, d: "Oğlak 26°00′", o: 3, e: null },
-    { g: "2 Ağustos", t: "20270802", ad: "Güneş tutulması", l: 129.9, d: "Aslan 9°54′", o: 5, e: "1 Ağustos 2008" },
-    { g: "17 Ağustos", t: "20270817", ad: "Ay tutulması", l: 324.1, d: "Kova 24°06′", o: 3, e: "17 Ağustos 2008" }
+    { g: "6 Şubat", t: "20270206", ad: "Güneş tutulması", l: 317.63, d: "Kova 17°38′", o: 5, e: "7 Şubat 2008" },
+    { g: "21 Şubat", t: "20270221", ad: "Ay tutulması", l: 152.09, d: "Başak 2°06′", o: 3, e: "21 Şubat 2008" },
+    { g: "18 Temmuz", t: "20270718", ad: "Ay tutulması", l: 295.81, d: "Oğlak 25°49′", o: 3, e: null },
+    { g: "2 Ağustos", t: "20270802", ad: "Güneş tutulması", l: 129.92, d: "Aslan 9°55′", o: 5, e: "1 Ağustos 2008" },
+    { g: "17 Ağustos", t: "20270817", ad: "Ay tutulması", l: 324.2, d: "Kova 24°12′", o: 3, e: "17 Ağustos 2008" }
   ];
   var EV = ["","kendin, görünüşün ve başlangıçların","paran, emeğinin karşılığı ve özgüvenin","kardeşlerin, yakın çevren, sınavların ve yolların","evin, ailen ve köklerin","aşk, çocuklar ve yaratıcılığın","işin, günlük düzenin ve bedenin","ilişkin, eşin ve ortaklıkların","ortak para, borç ve derin değişimler","eğitimin, yolculukların ve inançların","kariyerin ve toplum içindeki yerin","arkadaşların, ekibin ve hayallerin","iç dünyan, dinlenme ve kapanışlar"];
   var K = { "Güneş": ["kimliğine", "Kim olduğun ve nereye gittiğinle ilgili büyük bir karar. Kendini yeni bir rolde görebilirsin."], "Ay": ["duygularına ve yuvana", "Aile, ev ya da duygusal bağlarda bir dönüm noktası. Neye ihtiyacın olduğu açıkça ortaya çıkar."], "Merkür": ["düşüncelerine", "Bir haber, bir konuşma ya da bir belge yönünü değiştirebilir."], "Venüs": ["kalbine ve parana", "İlişkide ciddi bir adım ya da ayıklama; para tarafında yeni bir değer anlayışı."], "Mars": ["enerjine", "Uzun süredir ertelediğin mücadele başlar ya da biter. Harekete geçme isteği yükselir."], "Jüpiter": ["fırsatlarına", "Büyüme, eğitim, yurt dışı ya da destek veren bir kişi. Kapı açılırken seçici ol."], "Satürn": ["sorumluluklarına", "Omzundaki yük yeniden düzenlenir. Kalıcı olanla süresi dolanı ayırırsın."], "Yükselen": ["görünüşüne ve hayata duruşuna", "Çevrenin seni yeniden tanıdığı bir dönem. Tarz, şehir ya da rol değişebilir."], "MC": ["kariyerine", "İş hayatında görünür bir değişim: yeni görev, yeni yön ya da bir dönemin kapanışı."], "Kuzey Ay Düğümü": ["hayat yönüne", "Tesadüf gibi görünen bir karşılaşma ya da karar yolunu değiştirebilir."] };
