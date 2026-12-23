@@ -138,9 +138,11 @@
     ]},
     { baslik:"Testler & Sayılar", items:[
       { href:"/hangi-burcsun.html",  ad:"✦ Hangi Burçsun?",    alt:"10 soruluk eğlenceli test" },
+      { href:"/burc-tarihleri.html", ad:"✦ Hangi Tarih Hangi Burç?", alt:"Doğum tarihinden burcunu ve geçiş saatini bul" },
       { href:"/uyum-testi.html",     ad:"✦ Uyum Testi",        alt:"Sen & O ne kadar uyumlusunuz?" },
       { href:"/hayatina-kim-giriyor.html", ad:"✦ Hayatına Kim Giriyor?", alt:"Onun gezegenleri senin hangi evine düşüyor?" },
       { href:"/evlenecegin-kisiyle-nerede-tanisirsin.html", ad:"✦ Nerede Tanışacaksın?", alt:"Evleneceğin kişiyle tanışma sahnen" },
+      { href:"/groom-briede-hesaplama.html", ad:"✦ Groom Burcun Ne?", alt:"Evleneceğin kişi nasıl biri, persona haritası" },
       { href:"/eski-sevgili-geri-doner-mi.html", ad:"✦ Eski Sevgili Geri Döner mi?", alt:"Dönüşün şekli ve eski sevgili dönemi" },
       { href:"/yasam-yolu.html",     ad:"✦ Yaşam Yolu Sayın",  alt:"Doğum tarihinden anında" },
       { href:"/isim-titresimi.html", ad:"✦ İsminin Titreşimi", alt:"Bir ismin sayısal titreşimi" },
@@ -153,7 +155,7 @@
     { baslik:"Hakkında", items:[
       { href:"/hakkimizda.html", ad:"✦ Astro Yuvam Nedir?", alt:"Nasıl hesaplıyoruz, nasıl yazıyoruz" },
       { href:"/fiyatlar.html", ad:"✦ Rapor Fiyatları", alt:"24 rapor, fiyat ve sayfa sayısı" },
-      { href:"/ucretsiz-astroloji-araclari.html", ad:"✦ Tüm Ücretsiz Araçlar", alt:"34 araç, üyelik gerekmez" },
+      { href:"/ucretsiz-astroloji-araclari.html", ad:"✦ Tüm Ücretsiz Araçlar", alt:"37 araç, üyelik gerekmez" },
       { href:"/astroloji-uygulamasi.html", ad:"✦ Astro Yuvam Uygulaması", alt:"Telefona ekle, ChatGPT'de kullan" },
       { href:"/astroloji-sitesi-nasil-secilir.html", ad:"✦ Astroloji Sitesi Nasıl Seçilir?", alt:"9 ölçüt ve site karnesi" },
       { href:"/#nasil-calisir", ad:"✦ Nasıl Çalışır?", alt:"4 adımda kişisel raporun" },
