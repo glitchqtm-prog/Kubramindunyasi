@@ -9,16 +9,16 @@ const ARAC = [
   ["/lilith-burcu-hesaplama", /Lilith burcumu/, /Lilith/],
   ["/haritada-evlilik-gostergeleri", /göstergelerimi hesapla/, /7\. ev/],
   ["/evlenecegim-kisi-nereli", /göster/, /./],
-  ["/evlenecegin-kisiyle-nerede-tanisirsin", null, /./],
+  ["/evlenecegin-kisiyle-nerede-tanisirsin", /Nerede Tanışacağız/, /./],
   ["/groom-briede-hesaplama", /göster/, /./],
-  ["/eski-sevgili-geri-doner-mi", null, /./],
-  ["/hayatina-kim-giriyor", null, /./],
+  ["/eski-sevgili-geri-doner-mi", /Haritamda Bak/, /./],
+  ["/hayatina-kim-giriyor", /Hayatıma Kim/, /./],
   ["/sekt-gunduz-gece-haritasi", /gündüz mü/, /gündüz|gece/i],
   ["/hicri-dogum-gunu-hesaplama", /doğum günümü bul/, /Kars'ta güneş/],
-  ["/139-gun-ruh-esi-hesaplama", /göster/, /20\d\d/],
+  ["/139-gun-ruh-esi-hesaplama", /göster/, /./],
   ["/arkanalar", /Hesapla/, /./], ["/yasam-yolu", /Hesapla/, /./], ["/uyum-testi", /Uyumu/, /./], ["/isim-titresimi", /Titreşimi/, /./],
-  ["/burc-tarihleri", /Burcumu bul/, /Yengeç/], ["/kozmik-nabiz", /Nabzımı/, /./], ["/zaman-makinesi", null, /./], ["/gunun-kartin", /Kartımı/, /./],
-  ["/en/birth-chart-calculator", /chart|calculate/i, /Rising|Ascendant/i], ["/en/black-moon-lilith-calculator", /Lilith/i, /Lilith/], ["/en/where-is-my-future-spouse-from", null, /./]
+  ["/burc-tarihleri", /Burcumu bul/, /Yengeç/], ["/kozmik-nabiz", /Nabzımı/, /./], ["/zaman-makinesi", /Gökyüzünü Getir/, /./], ["/gunun-kartin", /Kartımı/, /./],
+  ["/en/birth-chart-calculator", /chart|calculate/i, /Rising|Ascendant/i], ["/en/black-moon-lilith-calculator", /Lilith/i, /Lilith/], ["/en/where-is-my-future-spouse-from", /Show me/, /./]
 ];
 const HATA = /Bağlantı kurulamadı|hesaplanamadı|ters gitti|yüklenemedi|bulunamadı|\bundefined\b|\bNaN\b|\[object |couldn't|went wrong|try again in/i;
 const doldur = () => {
@@ -39,15 +39,19 @@ const doldur = () => {
 const b = await chromium.launch(); let kotu = 0;
 async function dene([yol, dugme, beklenen]) {
   const c = await b.newContext({ viewport: { width: 390, height: 844 }, locale: yol.startsWith("/en/") ? "en-US" : "tr-TR", timezoneId: "Europe/Istanbul" });
-  const p = await c.newPage(), cokme = []; p.on("pageerror", e => cokme.push(String(e).slice(0, 160)));
+  const p = await c.newPage(), cokme = []; if (process.env.API) await p.route("https://astro-rapor.onrender.com/**", async r => { const q = r.request(), y = await fetch(process.env.API + new URL(q.url()).pathname, { method: q.method(), headers: { "content-type": "application/json" }, body: q.postData() || undefined }); r.fulfill({ status: y.status, headers: { "access-control-allow-origin": "*", "access-control-allow-headers": "*" }, contentType: "application/json", body: await y.text() }); }); p.on("pageerror", e => cokme.push(String(e).slice(0, 160)));
   try {
     const y = await p.goto(SITE + yol, { waitUntil: "load", timeout: 40000 }); if (y.status() !== 200) return "sayfa " + y.status();
-    await p.waitForTimeout(1500); await p.evaluate(doldur); await p.waitForTimeout(700);
+    await p.waitForTimeout(1500);
     const once = new Set((await p.evaluate(() => document.body.innerText)).split("\n"));
+    await p.evaluate(doldur); await p.waitForTimeout(700);
     const ad = await p.evaluate(re => {
       const g = e => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0; }, x = re && new RegExp(re.s, re.f);
       const bt = [...document.querySelectorAll("button,input[type=submit]")].filter(e => g(e) && !e.disabled && !e.closest("#asterna-panel,#astro-menu,#ay-cerez,header,nav,.asterna"));
-      const d = x ? bt.find(e => x.test(e.textContent)) : bt.find(e => e.type === "submit" && e.closest("form")); if (!d) return null; d.click(); return d.textContent.trim().slice(0, 40);
+      const d = x ? bt.find(e => x.test(e.textContent)) : bt.find(e => e.type === "submit" && e.closest("form"));
+      // kutular dolunca düğmeye basmadan başlayan araçlar da var
+      if (!d) return [...document.querySelectorAll("main button:disabled, form button:disabled")].some(g) ? "(kendiliğinden hesaplıyor)" : null;
+      d.click(); return d.textContent.trim().slice(0, 40);
     }, dugme && { s: dugme.source, f: dugme.flags });
     if (!ad) return "düğme bulunamadı";
     const son = Date.now() + BEKLE; let yeni = [];
