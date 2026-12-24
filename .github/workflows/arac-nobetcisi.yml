@@ -1,0 +1,43 @@
+name: Araç Nöbetçisi
+
+# 1) Her site güncellemesinde betikleri "tanımlanmamış ad" hatasına karşı tarar.
+# 2) Her gün canlı sitedeki ücretsiz araçları tarayıcıda çalıştırır. Bozuk araç varsa GitHub e-posta atar.
+on:
+  push:
+    branches: [main]
+    paths: ["**.js", "**.html"]
+  schedule:
+    - cron: "13 5 * * *"      # her gün 08:13 Türkiye
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Betiklerde tanımsız ad ara
+        run: |
+          npm i --no-save --silent eslint@9 globals eslint-plugin-html
+          cp .github/araclar/eslint-tanimsiz.mjs eslint.config.mjs
+          npx eslint --quiet .
+  araclar:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Canlı araçları çalıştır
+        run: |
+          mkdir -p /tmp/n && cp .github/araclar/arac-nobetcisi.mjs /tmp/n/ && cd /tmp/n
+          npm init -y >/dev/null && npm i --silent playwright && npx playwright install --with-deps chromium >/dev/null
+          node arac-nobetcisi.mjs

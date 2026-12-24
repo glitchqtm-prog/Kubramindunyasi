@@ -103,30 +103,56 @@
 
   /* ---------- Konum ---------- */
   var yerOnb = {};
+  // Türkiye'deki 81 il ve bütün ilçeler /tr-yerler.json dosyasından okunur (arama servisi "Kars" yazana Karşıyaka'yı verebiliyordu); yurt dışı servisten.
+  // Sonuç: { ad, lat, lon, tz } · { belirsiz: "mesaj" } (aynı adlı ilçe birden çok ilde) · null (bulunamadı)
+  var trYer = null;
+  function trYukle() {
+    if (!trYer) trYer = fetch("/tr-yerler.json").then(function (r) { return r.json(); }).then(function (j) {
+      var il = {}, ilce = {};
+      Object.keys(j).forEach(function (a) { il[sade(a)] = a; Object.keys(j[a]).forEach(function (c) { if (c) (ilce[sade(c)] = ilce[sade(c)] || []).push([a, c]); }); });
+      var tk = { urfa: "Şanlıurfa", antep: "Gaziantep", maras: "Kahramanmaraş", afyon: "Afyonkarahisar", icel: "Mersin", istambul: "İstanbul" }; Object.keys(tk).forEach(function (k) { il[k] = tk[k]; });
+      return { j: j, il: il, ilce: ilce };
+    }).catch(function () { trYer = null; return null; });
+    return trYer;
+  }
+  function trBul(T, p) {
+    var tr = function (x) { return x === "turkiye" || x === "turkey" || x === "tr"; }, trYazdi = p.some(tr), k = p.filter(function (x) { return !tr(x); }), i, c;
+    function ver(a, c) { var y = T.j[a][c || ""]; return { ad: (c ? c + ", " : "") + a + ", Türkiye", lat: y[0], lon: y[1], tz: "Europe/Istanbul" }; }
+    if (!k.length) return null;
+    for (i = 0; i < k.length && !T.il[k[i]]; i++);
+    if (i < k.length) {
+      var a = T.il[k[i]];
+      for (var n = 0; n < k.length; n++) if (n !== i) { c = (T.ilce[k[n]] || []).filter(function (x) { return x[0] === a; })[0]; if (c) return ver(a, c[1]); }
+      return k.length === 1 || trYazdi || i > 0 ? ver(a) : null;
+    }
+    c = T.ilce[k[0]]; if (!c || (k.length > 1 && !trYazdi)) return null;
+    if (c.length === 1) return ver(c[0][0], c[0][1]);
+    return { belirsiz: "“" + c[0][1] + "” birden fazla ilde var (" + c.map(function (x) { return x[0]; }).join(", ") + "). İlini de yaz: örneğin “" + c[0][1] + ", " + c[0][0] + "”." };
+  }
   function yerBul(txt) {
-    var parca = String(txt || "").split(",").map(function (x) { return x.trim(); }).filter(Boolean);
+    var parca = String(txt || "").replace(/[\/|;·•()]+|\s+[-–—]\s+/g, ",").split(",").map(function (x) { return x.trim().replace(/\s+(merkez|merkezi|ili|ilçesi)$/i, ""); }).filter(function (x) { return x && !/^merkez$/i.test(x); });
     if (!parca.length) return Promise.resolve(null);
-    var key = parca.join("|").toLocaleLowerCase("tr");
+    if (parca.length === 1) { var m = /^(.+?)\s+(Türkiye|Turkiye|Turkey)$/i.exec(parca[0]); if (m) parca = [m[1], m[2]]; }
+    var key = parca.join("|").toLocaleLowerCase("tr"), p = parca.map(sade);
     if (yerOnb[key]) return yerOnb[key];
-    function sor(q) {
-      return fetch("https://geocoding-api.open-meteo.com/v1/search?name=" + encodeURIComponent(q) + "&count=10&language=tr&format=json")
-        .then(function (r) { return r.json(); }).then(function (j) { return (j && j.results || []).filter(function (r) { return r.latitude != null; }); })
-        .catch(function () { return null; });
+    function servis() {
+      return fetch("https://geocoding-api.open-meteo.com/v1/search?name=" + encodeURIComponent(parca[0]) + "&count=30&language=tr&format=json")
+        .then(function (r) { return r.json(); }).then(function (j) {
+          var ek = p.slice(1), en = null, puan = 0, ing = null; try { ing = new Intl.DisplayNames(["en"], { type: "region" }); } catch (e) {}
+          (j && j.results || []).forEach(function (r) {
+            if (r.latitude == null || !r.timezone || (r.feature_code && !/^PPL/.test(r.feature_code))) return;
+            var ad = sade(r.name), u = ad === p[0] || ad.indexOf(p[0] + " ") === 0, c = [r.country, r.admin1, r.admin2, r.country_code, ing && r.country_code ? ing.of(r.country_code) : ""].map(sade), e = ek.filter(function (x) { return c.indexOf(x) >= 0; }).length;
+            if (!u && (r.population || 0) < 50000) return;
+            if (!u && !e) return;
+            if (ek.length && !e) return;
+            var q = e * 3 + (u ? 1 : 0) + 0.04 * Math.log((r.population || 0) + 1);
+            if (q > puan) { puan = q; en = r; }
+          });
+          return en && { ad: [en.name, en.admin1 && en.admin1 !== en.name ? en.admin1 : "", en.country || ""].filter(Boolean).join(", "), lat: en.latitude, lon: en.longitude, tz: en.timezone };
+        }).catch(function () { return null; });
     }
-    function sec(l, ekler) {
-      if (!l || !l.length) return null;
-      var ek = ekler.map(sade), r = l[0];
-      for (var i = 0; i < l.length && ek.length; i++) {
-        var c = [l[i].country, l[i].admin1, l[i].admin2, l[i].country_code].map(sade);
-        if (ek.some(function (e) { return c.indexOf(e) >= 0 || (e === "turkiye" && l[i].country_code === "TR"); })) { r = l[i]; break; }
-      }
-      return { ad: [r.name, r.admin1 && r.admin1 !== r.name ? r.admin1 : "", r.country || ""].filter(Boolean).join(", "), lat: r.latitude, lon: r.longitude, tz: r.timezone || "Europe/Istanbul" };
-    }
-    yerOnb[key] = sor(parca[0]).then(function (l) {
-      var s = sec(l, parca.slice(1));
-      if (s || parca.length < 2) return s;
-      return sor(parca[1]).then(function (l2) { return sec(l2, parca.slice(2)); });   // ilçe bulunamazsa il
-    });
+    yerOnb[key] = trYukle().then(function (T) { return (T && (trBul(T, p) || (p.length === 1 && p[0].indexOf(" ") > 0 ? trBul(T, p[0].split(" ")) : null))) || servis(); })
+      .then(function (y) { if (!y) delete yerOnb[key]; return y; });
     return yerOnb[key];
   }
 
@@ -229,6 +255,7 @@
       msg.textContent = "Hesaplanıyor…"; btn.disabled = true;
       var yt = fY.value.trim();
       Promise.all([astro().catch(function () { return null; }), yt ? yerBul(yt) : Promise.resolve(null)]).then(function (v) {
+        if (v[1] && v[1].belirsiz) { msg.textContent = v[1].belirsiz; btn.disabled = false; fY.focus(); return; }
         var yer = v[1] || VARSAYILAN, yerNot = !yt ? "Doğum yeri yazılmadığı için gün batımı İstanbul'a göre hesaplandı." : (!v[1] ? "“" + yt + "” bulunamadı; gün batımı İstanbul'a göre hesaplandı." : "");
         var sonuc = hesapla(p[0], p[1], p[2], hm, fN.checked ? (fA.checked ? "aksam" : "gunduz") : null, yer, !!window.Astronomy);
         sonuc.yerNot = yerNot;
@@ -483,7 +510,7 @@
       }
       form.addEventListener("submit", function (e) {
         e.preventDefault(); var v = inp.value.trim(); if (!v) return; msg.textContent = "Konum aranıyor…";
-        yerBul(v).then(function (y) { if (!y) { msg.textContent = "Bu yeri bulamadık; şehri ve ülkeyi yaz."; return; } msg.textContent = ""; yer = y; depo("ay-gs-yer", y); ciz(); });
+        yerBul(v).then(function (y) { if (!y || y.belirsiz) { msg.textContent = y ? y.belirsiz : "Bu yeri bulamadık; şehri ve ülkeyi yaz."; return; } msg.textContent = ""; yer = y; depo("ay-gs-yer", y); ciz(); });
       });
       if (konum) konum.addEventListener("click", function () {
         if (!navigator.geolocation) { msg.textContent = "Tarayıcın konum paylaşımını desteklemiyor."; return; }
@@ -505,6 +532,7 @@
         if (!/^\d{2}:\d{2}/.test(sv)) { msg.textContent = "Gezegen saati için doğum saatini de gir."; return; }
         msg.textContent = "Hesaplanıyor…";
         Promise.all([astro(), yt ? yerBul(yt) : Promise.resolve(null)]).then(function (v) {
+          if (v[1] && v[1].belirsiz) { msg.textContent = v[1].belirsiz; return; }
           var yer = v[1] || VARSAYILAN, p = tv.split("-").map(Number), s = sv.split(":").map(Number), t = yerelUTC(p[0], p[1], p[2], s[0], s[1], yer.tz);
           var g = gezSaatleri(yer, t); if (!g) { msg.textContent = "Bu tarih ve yer için gezegen saati hesaplanamadı."; return; }
           var sa = g.saat.filter(function (x) { return t >= x.bas && t < x.son; })[0];
