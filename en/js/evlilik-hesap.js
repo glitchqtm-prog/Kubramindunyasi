@@ -51,11 +51,11 @@
   /* ---------- harita ---------- */
   function haritaGetir(g) {
     var anahtar = [g.birthDate, g.birthTime, g.birthPlace].join("|");
-    try { var c = JSON.parse(localStorage.getItem("ay_natal_en_v1") || "null"); if (c && c.k === anahtar && c.v && c.v.ok) return Promise.resolve(c.v); } catch (e) {}
-    var b = { name: g.name || "", birthDate: g.birthDate, birthPlace: g.birthPlace }; if (g.birthTime) b.birthTime = g.birthTime;
+    try { var c = JSON.parse(localStorage.getItem("ay_natal_en_v2") || "null"); if (c && c.k === anahtar && c.v && c.v.ok) return Promise.resolve(c.v); } catch (e) {}
+    var b = { name: g.name || "", birthDate: g.birthDate, birthPlace: g.birthPlace, lang: "en" }; if (g.birthTime) b.birthTime = g.birthTime;
     return fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(b) })
       .then(function (r) { return r.json().then(function (j) { j = ayEn(j); if (r.status === 429) throw new Error("You've used up today's calculations. Please try again tomorrow."); return j; }); })
-      .then(function (j) { if (j && j.ok) { delete j.cark; try { localStorage.setItem("ay_natal_en_v1", JSON.stringify({ k: anahtar, v: j })); } catch (e) {} } return j; });
+      .then(function (j) { if (j && j.ok) { delete j.cark; try { localStorage.setItem("ay_natal_en_v2", JSON.stringify({ k: anahtar, v: j })); } catch (e) {} } return j; });
   }
   function hazirla(j) {
     var N = { p: {}, cusp: null };
@@ -181,7 +181,7 @@
       var btn = $(".ev-btn", f); btn.disabled = true; msg.textContent = "Calculating your chart…";
       Promise.all([haritaGetir(g), yukle("/juno-veri.js")]).then(function (r) {
         btn.disabled = false; var j = r[0];
-        if (!j || !j.ok) { msg.textContent = "Your chart couldn't be calculated right now. Could you try again in a moment?"; return; }
+        if (!j || !j.ok) { msg.textContent = (j && j.yer && j.mesaj) || "Your chart couldn't be calculated right now. Could you try again in a moment?"; return; }
         msg.textContent = ""; sonuc(k, j, g);
       }).catch(function (er) { btn.disabled = false; msg.textContent = (er && er.message && er.message.length < 120 ? er.message : "Couldn't connect. Could you try again in a moment?"); });
     });

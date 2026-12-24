@@ -213,10 +213,16 @@
   /* ---------- ŞEHİR + ÜLKE ÖNERİSİ ---------- */
   var onbellek = {};
   function temizUlke(u) { return String(u || "").replace("Türkiye Cumhuriyeti", "Türkiye"); }
-  function etiket(r) {
+  function ulkeAdi(r) {
+    if (r.country) return temizUlke(r.country);
+    try { return new Intl.DisplayNames([LANG], { type: "region" }).of(r.country_code) || ""; } catch (e) { return ""; }
+  }
+  // Aynı bölgede aynı adlı başka yer varsa ilçesi de yazılır ki sunucu doğru olanı bulsun (ör. iki "San Pedro")
+  function etiket(r, liste) {
     var p = [r.name];
+    if (r.admin2 && r.admin2 !== r.name && r.admin2 !== r.admin1 && (liste || []).some(function (x) { return x !== r && x.admin1 === r.admin1 && x.country_code === r.country_code && (x.name === r.name || String(x.name).indexOf(r.name + " ") === 0); })) p.push(r.admin2);
     if (r.admin1 && r.admin1 !== r.name) p.push(r.admin1);
-    if (r.country) p.push(temizUlke(r.country));
+    var u = ulkeAdi(r); if (u) p.push(u);
     return p.join(", ");
   }
   // Türkiye il/ilçe listesi: konum servisinin tanımadığı ilçeler (ör. Çukurova, Sarıçam) için. İlk aramada bir kez yüklenir.
@@ -224,16 +230,19 @@
   function sadeYaz(x) { return String(x || "").toLocaleLowerCase("tr").replace(/ı/g, "i").normalize("NFD").replace(/[̀-ͯ]/g, "").trim(); }
   function ilceler() {
     if (!ilcePromise) ilcePromise = fetch("/ilceler.json").then(function (r) { return r.json(); }).then(function (j) {
-      var l = []; Object.keys(j).forEach(function (il) { j[il].forEach(function (ilce) { l.push({ n: ilce, s: sadeYaz(ilce), il: il }); }); }); return l;
+      var l = [], TK = { urfa: "Şanlıurfa", antep: "Gaziantep", maras: "Kahramanmaraş", "k.maras": "Kahramanmaraş", icel: "Mersin" };
+      Object.keys(j).forEach(function (il) { l.push({ n: il, s: sadeYaz(il), il: il, ilMi: true }); j[il].forEach(function (ilce) { if (ilce !== "Merkez") l.push({ n: ilce, s: sadeYaz(ilce), il: il }); }); });
+      Object.keys(TK).forEach(function (k) { l.push({ n: TK[k], s: k, il: TK[k], ilMi: true }); }); return l;
     }).catch(function () { ilcePromise = null; return []; });
     return ilcePromise;
   }
   function ilceBul(q, liste) {
     var sq = sadeYaz(q); if (sq.length < 3) return [];
-    var tam = [], bas = [];
-    liste.forEach(function (x) { if (x.s === sq) tam.push(x); else if (x.s.indexOf(sq) === 0) bas.push(x); });
-    return tam.concat(bas).slice(0, 4).map(function (x) {
-      return { name: x.n, admin1: x.il, country: "Türkiye", country_code: "TR", ilce: true };
+    // İl adı her zaman ilçelerden önce gelir: "Kars" yazınca ilk sırada Karşıyaka değil Kars çıkar
+    var ilTam = [], tam = [], ilBas = [], bas = [], gor = {};
+    liste.forEach(function (x) { if (x.s === sq) (x.ilMi ? ilTam : tam).push(x); else if (x.s.indexOf(sq) === 0) (x.ilMi ? ilBas : bas).push(x); });
+    return ilTam.concat(tam, ilBas, bas).filter(function (x) { var k = x.n + "|" + x.il + (x.ilMi ? "*" : ""); if (gor[k]) return false; gor[k] = 1; return true; }).slice(0, Math.max(5, ilTam.length + tam.length)).map(function (x) {
+      return { name: x.n, admin1: x.il, country: "Türkiye", country_code: "TR", ilce: !x.ilMi, il: !!x.ilMi, tam: x.s === sq };
     });
   }
   function servis(q) {
@@ -256,11 +265,13 @@
       // Servis ilçeyi doğru ilde zaten bulduysa tekrar ekleme; onu ilçe olarak işaretleyip öne al
       var ekle = ilc.filter(function (d) {
         var var_ = l.filter(function (r) { return r.country_code === "TR" && sadeYaz(r.name) === sadeYaz(d.name) && (sadeYaz(r.admin1) === sadeYaz(d.admin1) || sadeYaz(r.admin2) === sadeYaz(d.admin1)); })[0];
-        if (var_) { var_.ilce = true; var_.admin1 = d.admin1; return false; }
+        if (var_) l.splice(l.indexOf(var_), 1);      // Türkiye'deki yer listemizdeki hâliyle, tek satır olarak gösterilir
         return true;
       });
-      var one = l.filter(function (r) { return r.ilce; }), kalan = l.filter(function (r) { return !r.ilce; });
-      return ekle.concat(one, kalan).slice(0, 8);
+      var kesin = ekle.filter(function (d) { return d.tam; }), benzer = ekle.filter(function (d) { return !d.tam; }), sq = sadeYaz(q);
+      // Tam bu adı taşıyan yerler önce, yalnızca başı benzeyenler sonra
+      var ayni = l.filter(function (r) { return sadeYaz(r.name) === sq; }), diger = l.filter(function (r) { return sadeYaz(r.name) !== sq; });
+      return kesin.concat(ayni, benzer, diger).slice(0, 9);
     });
   }
   function yerKur(el) {
@@ -288,8 +299,8 @@
         ul.appendChild(b);
       } else liste.forEach(function (r, i) {
         var li = D.createElement("li"); li.id = lid + "-" + i; li.setAttribute("role", "option");
-        var ust = r.ilce ? (r.admin1 + " ilçesi · Türkiye")
-          : [r.admin1 !== r.name ? r.admin1 : "", r.admin2 && r.admin2 !== r.name && r.admin2 !== r.admin1 ? r.admin2 : "", temizUlke(r.country)].filter(Boolean).join(" · ");
+        var ust = r.il ? "il · Türkiye" : r.ilce ? (r.admin1 + " ilçesi · Türkiye")
+          : [r.admin1 !== r.name ? r.admin1 : "", r.admin2 && r.admin2 !== r.name && r.admin2 !== r.admin1 ? r.admin2 : "", ulkeAdi(r)].filter(Boolean).join(" · ");
         li.appendChild(D.createTextNode(r.name));
         var sm = D.createElement("small"); sm.textContent = ust; li.appendChild(sm);
         li.addEventListener("mousedown", function (e) { e.preventDefault(); sec_(i); });
@@ -301,7 +312,7 @@
     }
     function sec_(i) {
       var r = sonuc[i]; if (!r) return;
-      var t = etiket(r);
+      var t = etiket(r, sonuc);
       el.value = t; secilen = t;
       durum(s, "✓ Konum: " + t, "ok");
       kapat(); tetikle(el);
@@ -332,12 +343,22 @@
       ara(parca[0]).then(function (l) {
         if (el.value.trim() !== v || l === null) return;
         if (!l.length) { durum(s, "Bu yeri bulamadık; yazımı kontrol et ya da listeden seç.", "hata"); return; }
-        var ek = parca.slice(1).map(sadeYaz), r = l[0];
-        if (ek.length) for (var i = 0; i < l.length; i++) {
-          var c = [l[i].country, l[i].admin1, l[i].admin2, l[i].country_code].map(sadeYaz);
-          if (ek.some(function (e) { return c.indexOf(e) >= 0; })) { r = l[i]; break; }
+        var ULK = { uk: "united kingdom", "u.k.": "united kingdom", england: "united kingdom", usa: "united states", us: "united states", "u.s.": "united states", "u.s.a.": "united states", tr: "turkiye", turkey: "turkiye", abd: "amerika birlesik devletleri", ingiltere: "birlesik krallik" };
+        var ek = parca.slice(1).map(function (x) { x = sadeYaz(x); return ULK[x] || x; }), ilk = sadeYaz(parca[0]);
+        var ayni = l.filter(function (x) { return x.tam || sadeYaz(x.name) === ilk; });
+        if (!ayni.length) ayni = l.filter(function (x) { return sadeYaz(x.name).indexOf(ilk + " ") === 0 || (!x.ilce && !x.il && x.population >= 50000); }).slice(0, 1);
+        if (!ayni.length) { durum(s, "Tam bu adda bir yer bulamadık; çıkan listeden seçer misin?", "hata"); return; }
+        if (ek.length) {
+          ayni = ayni.filter(function (x) { var c = [ulkeAdi(x), x.admin1, x.admin2].map(sadeYaz).map(function (u) { return ULK[u] || u; }); return ek.every(function (e) { return c.indexOf(e) >= 0; }); });
+          if (!ayni.length) { durum(s, "Yerin karışmaması için çıkan listeden seçer misin?"); return; }
         }
-        durum(s, "Bulunan konum: " + etiket(r) + (l.length > 1 ? " — farklıysa listeden seç." : ""), "ok");
+        // İl önce gelir; aynı adlı ilçeler birden fazlaysa sorulur; yoksa en kalabalık olanı alınır (sunucu da böyle seçer)
+        var r = ayni.filter(function (x) { return x.il; })[0], ilceler_ = ayni.filter(function (x) { return x.ilce; });
+        if (!r && ilceler_.length > 1) { durum(s, "“" + parca[0] + "” birden fazla ilde var; hangisi olduğunu listeden seç.", "hata"); return; }
+        r = r || ilceler_[0] || ayni.slice().sort(function (a, b) { return (b.population || 0) - (a.population || 0); })[0];
+        var t = etiket(r, l);
+        el.value = t; secilen = t;                    // hangi yerin kullanılacağı kutuda açıkça görünür
+        durum(s, "Bulunan konum: " + t + (l.length > 1 ? " — farklıysa listeden seç." : ""), "ok");
       });
     });
     if (el.value) secilen = el.value;

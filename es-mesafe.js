@@ -102,7 +102,7 @@ function gorsel(){olay("es_mesafe_gorsel");
 function bas(){
   var f=$("em-form");if(!f)return;var m=$("em-msg"),d=f.querySelector("button[type=submit]");
   $("em-saatyok").addEventListener("change",function(){f.saat.disabled=this.checked;if(this.checked)f.saat.value=""});
-  try{var c=JSON.parse(localStorage.getItem("ay_natal_v1")||"null");if(c&&c.k){var p=String(c.k).split("|");if(!f.tarih.value&&p[0])f.tarih.value=p[0];if(!f.saat.value&&p[1])f.saat.value=p[1].slice(0,5);if(!f.yer.value&&p[2])f.yer.value=p[2]}}catch(e){}
+  try{var c=JSON.parse((localStorage.getItem("ay_natal_v2")||localStorage.getItem("ay_natal_v1"))||"null");if(c&&c.k){var p=String(c.k).split("|");if(!f.tarih.value&&p[0])f.tarih.value=p[0];if(!f.saat.value&&p[1])f.saat.value=p[1].slice(0,5);if(!f.yer.value&&p[2])f.yer.value=p[2]}}catch(e){}
   SEHIR_KUR(f);
   f.addEventListener("submit",function(e){e.preventDefault();
     var a={birthDate:f.tarih.value,birthPlace:f.yer.value.trim()},s=(f.saat.value||"").slice(0,5);if(EN)a.lang="en";

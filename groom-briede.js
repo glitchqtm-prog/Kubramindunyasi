@@ -42,7 +42,7 @@
   function bas() {
     var f = $("gb-form"); if (!f) return;
     $("gb-saatyok").addEventListener("change", function () { f.saat.disabled = this.checked; if (this.checked) f.saat.value = ""; });
-    try { var c = JSON.parse(localStorage.getItem("ay_natal_v1") || "null"); if (c && c.k) { var p = String(c.k).split("|"); if (!f.tarih.value && p[0]) f.tarih.value = p[0]; if (!f.saat.value && p[1]) f.saat.value = p[1].slice(0, 5); if (!f.yer.value && p[2]) f.yer.value = p[2]; } } catch (e) {}
+    try { var c = JSON.parse((localStorage.getItem("ay_natal_v2")||localStorage.getItem("ay_natal_v1")) || "null"); if (c && c.k) { var p = String(c.k).split("|"); if (!f.tarih.value && p[0]) f.tarih.value = p[0]; if (!f.saat.value && p[1]) f.saat.value = p[1].slice(0, 5); if (!f.yer.value && p[2]) f.yer.value = p[2]; } } catch (e) {}
     f.addEventListener("submit", function (e) {
       e.preventDefault(); var m = $("gb-msg"), a = { birthDate: f.tarih.value, birthPlace: f.yer.value.trim() }, s = (f.saat.value || "").slice(0, 5), d = f.querySelector("button[type=submit]");
       if (!/^\d{4}-\d\d-\d\d$/.test(a.birthDate)) { m.textContent = "Doğum tarihini gir."; return; }

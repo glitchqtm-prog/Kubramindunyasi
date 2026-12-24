@@ -37,6 +37,6 @@ function hesap(){
   $("p139").onclick=function(){if(window.gtag)gtag("event","gun139_paylas");if(navigator.share)navigator.share({text:SON}).catch(function(){});else window.open("https://wa.me/?text="+encodeURIComponent(SON),"_blank","noopener")};
   if(window.gtag)gtag("event","gun139_hesapla");
 }
-function bas(){var f=$("f139");if(!f)return;try{var c=JSON.parse(localStorage.getItem("ay_natal_v1")||"null");if(c&&c.k&&!$("t139").value)$("t139").value=String(c.k).split("|")[0]}catch(e){}f.addEventListener("submit",function(e){e.preventDefault();hesap()})}
+function bas(){var f=$("f139");if(!f)return;try{var c=JSON.parse((localStorage.getItem("ay_natal_v2")||localStorage.getItem("ay_natal_v1"))||"null");if(c&&c.k&&!$("t139").value)$("t139").value=String(c.k).split("|")[0]}catch(e){}f.addEventListener("submit",function(e){e.preventDefault();hesap()})}
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",bas);else bas();
 })();

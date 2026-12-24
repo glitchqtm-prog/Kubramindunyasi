@@ -945,7 +945,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
     var kutu=$("evfark"); if(!onceki||!yeni||!onceki.evler||!yeni.evler){ kutu.hidden=true; return; }
     var eski={}; (onceki.gezegenler||[]).forEach(function(p){ eski[temiz(p.ad)]=p.ev; });
     var degisen=(yeni.gezegenler||[]).filter(function(p){ var a=temiz(p.ad); return ANA.indexOf(a)>=0 && eski[a]!=null && eski[a]!==p.ev; })
-      .map(function(p){ var a=temiz(p.ad); return (PL_GLYPH[a]||"")+" "+a+" "+eski[a]+"H → "+p.ev+". eve"; });
+      .map(function(p){ var a=temiz(p.ad); return (PL_GLYPH[a]||"")+" "+a+" "+eski[a]+"H → "+p.ev+"H"; });
     var bas="<b>"+EV_AD[evA]+" → "+EV_AD[evB]+":</b> ";
     kutu.innerHTML = bas + (degisen.length ? "planets that changed house — "+degisen.join(", ")+". The planets' signs and aspects don't change at all; only the area of life (house) they work in does."
       : "no main planet changed house. In this chart both systems show the same areas of life; only the house cusp degrees are different.");
@@ -971,7 +971,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
     var isim=$("ad").value.trim(), t=tarih.value, yer=$("yer").value.trim();
     if(!/^\d{4}-\d{2}-\d{2}$/.test(t)){ return hata("Please enter your full birth date."); }
     if(!yer){ return hata("Please enter your birth place as city and country (e.g. London, United Kingdom)."); }
-    window.SON_YER=yer; var body={ name:isim, birthDate:t, birthPlace:yer };
+    window.SON_YER=yer; var body={ name:isim, birthDate:t, birthPlace:yer, lang:"en" };
     var st=(saat.value||"").slice(0,5);
     if(!saatyok.checked && st){ body.birthTime=st; }
     if(window.AYEK){ var ekSec=AYEK.secili(); if(ekSec.length) body.ekler=ekSec; if(AYEK.yildiz()) body.yildizlar=true; }
@@ -986,6 +986,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
       .then(function(res){
         btn.disabled=false; var j=res.j||{};
         if(res.status===429){ return hata("You've used today's chart limit; come back tomorrow. ✦"); }
+        if(j.yer&&j.mesaj){ return hata(j.mesaj); }
         if(res.status===400){ return hata("Could you check your details?"); }
         if(!j.ok){ return hata("The chart can't be calculated right now; please try again in a moment."); }
         gizle($("loading")); EV_ONBELLEK[ev]=j; AKTIF_EV=ev; evDugmeleri(ev); $("evfark").hidden=true; ciz(j);

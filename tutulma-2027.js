@@ -19,7 +19,7 @@
     kok.innerHTML = '<form class="ev-form" novalidate><label>Doğum tarihin<input type="date" name="t" data-dg min="1930-01-01" max="2027-12-31" required></label><label>Doğum saatin<input type="time" name="s" data-dg><span class="ev-cb"><input type="checkbox" name="y"> Saatimi bilmiyorum</span></label><label class="tam">Doğduğun şehir<input type="text" name="p" data-yer placeholder="Şehir, Ülke" autocomplete="off" required></label><button class="ev-btn tam" type="submit">Tutulmalar bana dokunuyor mu?</button><div class="ev-msg tam" role="status"></div></form><div class="ev-sonuc" hidden></div>';
     var f = kok.querySelector("form"), msg = kok.querySelector(".ev-msg"), cik = kok.querySelector(".ev-sonuc"), btn = kok.querySelector(".ev-btn");
     f.y.addEventListener("change", function () { f.s.disabled = this.checked; if (this.checked) f.s.value = ""; });
-    try { var c = JSON.parse(localStorage.getItem("ay_natal_v1") || "null"); if (c && c.k) { var q = String(c.k).split("|"); if (q[0]) f.t.value = q[0]; if (q[1]) f.s.value = q[1].slice(0, 5); if (q[2]) f.p.value = q[2]; } } catch (e) {}
+    try { var c = JSON.parse((localStorage.getItem("ay_natal_v2")||localStorage.getItem("ay_natal_v1")) || "null"); if (c && c.k) { var q = String(c.k).split("|"); if (q[0]) f.t.value = q[0]; if (q[1]) f.s.value = q[1].slice(0, 5); if (q[2]) f.p.value = q[2]; } } catch (e) {}
     f.addEventListener("submit", function (e) {
       e.preventDefault(); var a = { birthDate: f.t.value, birthPlace: f.p.value.trim() }, s = (f.s.value || "").slice(0, 5);
       if (!/^\d{4}-\d\d-\d\d$/.test(a.birthDate)) { msg.textContent = "Doğum tarihini gir."; return; } if (!a.birthPlace) { msg.textContent = "Doğduğun şehri yaz."; return; } if (s && !f.y.checked) a.birthTime = s;

@@ -295,7 +295,7 @@
   /* ================= 2) HAYATININ DÖNÜM YILLARI ================= */
   function donum(){
     var k = $("peDonumBolum"); if (!k) return;
-    var p = C.prof, anahtar = [p.birthDate, p.birthTime, p.birthPlace].join("|"), c = lsAl("ay_donum_v1");
+    var p = C.prof, anahtar = [p.birthDate, p.birthTime, p.birthPlace].join("|"), c = lsAl("ay_donum_v2");
     function ciz(j){
       if (!j || !j.ok || !j.olaylar || !j.olaylar.length) return;
       var bugun = iso(new Date()), yil = 365.25 * 864e5;
@@ -311,7 +311,7 @@
     if (c && c.k === anahtar && c.v && c.v.ok) return ciz(c.v);
     var body = { birthDate: p.birthDate, birthPlace: p.birthPlace }; if (p.birthTime) body.birthTime = p.birthTime.slice(0,5);
     fetch(C.api + "/api/donum-yillari", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) })
-      .then(function(r){ return r.json(); }).then(function(j){ if (j && j.ok) lsKoy("ay_donum_v1", { k: anahtar, v: j }); ciz(j); }).catch(function(){});
+      .then(function(r){ return r.json(); }).then(function(j){ if (j && j.ok) lsKoy("ay_donum_v2", { k: anahtar, v: j }); ciz(j); }).catch(function(){});
   }
 
   /* ================= 3) DOĞUM GÜNÜ SÜRPRİZİ ================= */
@@ -358,7 +358,7 @@
     }, function(){});
   }
   function hesapla(x){
-    var anahtar = [x.birth_date, x.birth_time || "", x.birth_place].join("|"), c = lsAl("ay_kisi_" + anahtar);
+    var anahtar = [x.birth_date, x.birth_time || "", x.birth_place].join("|"), c = lsAl("ay_kisi2_" + anahtar);
     function ciz(j){
       var O = C.hazirla(j), ad = (x.name || "O").split(" ")[0], satir = [], bugun = new Date();
       for (var i = 0; i < 7; i++){
@@ -376,7 +376,7 @@
     if (c && c.ok) return ciz(c);
     var body = { birthDate: x.birth_date, birthPlace: x.birth_place }; if (x.birth_time) body.birthTime = String(x.birth_time).slice(0,5);
     fetch(C.api + "/api/harita", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) })
-      .then(function(r){ return r.json(); }).then(function(j){ if (!j || !j.ok) throw 0; delete j.cark; lsKoy("ay_kisi_" + anahtar, { ok: true, gezegenler: j.gezegenler, yukselen: j.yukselen, mc: j.mc, evler: j.evler }); ciz(j); })
+      .then(function(r){ return r.json(); }).then(function(j){ if (!j || !j.ok) throw 0; delete j.cark; lsKoy("ay_kisi2_" + anahtar, { ok: true, gezegenler: j.gezegenler, yukselen: j.yukselen, mc: j.mc, evler: j.evler }); ciz(j); })
       .catch(function(){ $("peOrtakSonuc").innerHTML = '<div class="not">Şu an hesaplanamadı, birazdan tekrar dener misin?</div>'; });
   }
 

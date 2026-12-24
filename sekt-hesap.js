@@ -51,11 +51,11 @@
   /* ---------- harita ---------- */
   function haritaGetir(v) {
     var anahtar = [v.birthDate, v.birthTime, v.birthPlace].join("|");
-    try { var c = JSON.parse(localStorage.getItem("ay_natal_v1") || "null"); if (c && c.k === anahtar && c.v && c.v.ok) return Promise.resolve(c.v); } catch (e) {}
+    try { var c = JSON.parse(localStorage.getItem("ay_natal_v2") || "null"); if (c && c.k === anahtar && c.v && c.v.ok) return Promise.resolve(c.v); } catch (e) {}
     var b = { name: v.name || "", birthDate: v.birthDate, birthPlace: v.birthPlace }; if (v.birthTime) b.birthTime = v.birthTime;
     return fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(b) })
       .then(function (r) { return r.json().then(function (j) { if (r.status === 429) throw new Error(j.mesaj || "Bugünlük hesaplama hakkın doldu, yarın tekrar dene."); return j; }); })
-      .then(function (j) { if (j && j.ok) { delete j.cark; try { localStorage.setItem("ay_natal_v1", JSON.stringify({ k: anahtar, v: j })); } catch (e) {} } return j; });
+      .then(function (j) { if (j && j.ok) { delete j.cark; try { localStorage.setItem("ay_natal_v2", JSON.stringify({ k: anahtar, v: j })); } catch (e) {} } return j; });
   }
   function hazirla(j) {
     var N = { p: {}, asc: null, saat: !(j.dogumBilgi && j.dogumBilgi.saatBilinmiyor) };

@@ -92,11 +92,11 @@
   /* ---------- harita (sunucu) ---------- */
   function haritaGetir(g) {
     var anahtar = [g.birthDate, g.birthTime, g.birthPlace].join("|");
-    try { var c = JSON.parse(localStorage.getItem("ay_natal_en_v1") || "null"); if (c && c.k === anahtar && c.v && c.v.ok) return Promise.resolve(c.v); } catch (e) {}
-    var b = { name: "", birthDate: g.birthDate, birthPlace: g.birthPlace }; if (g.birthTime) b.birthTime = g.birthTime;
+    try { var c = JSON.parse(localStorage.getItem("ay_natal_en_v2") || "null"); if (c && c.k === anahtar && c.v && c.v.ok) return Promise.resolve(c.v); } catch (e) {}
+    var b = { name: "", birthDate: g.birthDate, birthPlace: g.birthPlace, lang: "en" }; if (g.birthTime) b.birthTime = g.birthTime;
     return fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(b) })
       .then(function (r) { return r.json().then(function (j) { j = ayEn(j); if (r.status === 429) throw new Error("You’ve used up today’s calculations. Please try again tomorrow."); return j; }); })
-      .then(function (j) { if (j && j.ok) { delete j.cark; try { localStorage.setItem("ay_natal_en_v1", JSON.stringify({ k: anahtar, v: j })); } catch (e) {} } return j; });
+      .then(function (j) { if (j && j.ok) { delete j.cark; try { localStorage.setItem("ay_natal_en_v2", JSON.stringify({ k: anahtar, v: j })); } catch (e) {} } return j; });
   }
   function hazirla(j) {
     var N = { p: {}, cusp: null };
@@ -236,7 +236,7 @@
       btn.disabled = true; msg.textContent = "Calculating your chart…";
       Promise.all([haritaGetir(g), astro()]).then(function (r) {
         btn.disabled = false; var j = r[0];
-        if (!j || !j.ok) { msg.textContent = "We couldn’t calculate your chart right now, so we’re showing your sign only."; sonuc(k, g, null, jd); return; }
+        if (!j || !j.ok) { msg.textContent = (j && j.yer && j.mesaj) || "We couldn’t calculate your chart right now, so we’re showing your sign only."; sonuc(k, g, null, jd); return; }
         msg.textContent = ""; var N = hazirla(j); sonuc(k, g, N, jdDuzelt(jd, N));
       }).catch(function (er) { btn.disabled = false; msg.textContent = (er && er.message && er.message.length < 120 ? er.message : "We couldn’t reach the server, so we’re showing your sign only."); astro().catch(function () {}).then(function () { sonuc(k, g, null, jd); }); });
     });
