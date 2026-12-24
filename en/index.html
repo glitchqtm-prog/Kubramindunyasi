@@ -284,7 +284,7 @@ onNear($("#gok"),function(){
   op(A,"","Month");AYLAR.forEach(function(a,i){op(A,i+1,a)});
   op(Y,"","Year");for(var y=new Date().getFullYear();y>=1925;y--)op(Y,y,y);
   var SIN=[[1,20,10],[2,19,11],[3,21,0],[4,20,1],[5,21,2],[6,21,3],[7,23,4],[8,23,5],[9,23,6],[10,23,7],[11,22,8],[12,22,9]];
-  var EL=["Fire","Earth","Air","Su"],NT=["Cardinal","Fixed","Mutable"];
+  var EL=["Fire","Earth","Air","Water"],ESL=["aries","taurus","gemini","cancer","leo","virgo","libra","scorpio","sagittarius","capricorn","aquarius","pisces"],NT=["Cardinal","Fixed","Mutable"];
   var TRH=["March 21 – April 19","April 20 – May 20","May 21 – June 20","June 21 – July 22","July 23 – August 22","August 23 – September 22","September 23 – October 22","October 23 – November 21","November 22 – December 21","December 22 – January 19","January 20 – February 18","February 19 – March 20"];
   var TEMA={1:"The Pioneer",2:"The Peacemaker",3:"The Creator",4:"The Builder",5:"The Free Spirit",6:"The Nurturer",7:"The Seeker",8:"The Powerhouse",9:"The Humanitarian",11:"Master Intuitive",22:"Master Builder",33:"Master Teacher"};
   function indir(n){while(n>9&&n!==11&&n!==22&&n!==33){n=String(n).split("").reduce(function(a,d){return a+(+d||0)},0)}return n}
@@ -294,7 +294,7 @@ onNear($("#gok"),function(){
     var dt=new Date(y,a-1,g);if(dt.getMonth()!==a-1||dt.getDate()!==g){E.textContent="That date doesn’t exist. Check the day.";R.hidden=true;return}
     var s=SIN[a-1],bi=g>=s[1]?s[2]:(s[2]+11)%12,sinir=Math.abs(g-s[1])<=1||g===s[1]-2;
     var yy=indir(indir(g)+indir(a)+indir(y)),usta=yy>9;
-    R.innerHTML='<a class="mt-k" href="'+SLUG[bi]+'"><small>Your Sun sign</small><b><svg aria-hidden="true"><use href="#g-'+SLUG[bi]+'"/></svg>'+BURC[bi]+"</b><span>"+EL[bi%4]+" · "+NT[bi%3]+" · "+TRH[bi]+'</span></a><a class="mt-k" href="/en/life-path-number-calculator"><small>Your Life Path Number</small><b>'+yy+"</b><span>"+TEMA[yy]+(usta?" · master number":"")+"</span></a>"+(sinir?'<p class="mt-n">You were born close to a sign change. The hour the Sun moves into a new sign shifts from year to year, so your birth chart shows your exact sign.</p>':"")+'<div class="mt-c"><p>For your rising sign and Moon sign, you also need your birth time and birthplace.</p><a class="btn b2" href="/en/birth-chart-calculator">Get your full chart free <svg aria-hidden="true"><use href="#ok"/></svg></a></div>';
+    R.innerHTML='<a class="mt-k" href="/en/'+ESL[bi]+'"><small>Your Sun sign</small><b><svg aria-hidden="true"><use href="#g-'+SLUG[bi]+'"/></svg>'+BURC[bi]+"</b><span>"+EL[bi%4]+" · "+NT[bi%3]+" · "+TRH[bi]+'</span></a><a class="mt-k" href="/en/life-path-number-calculator"><small>Your Life Path Number</small><b>'+yy+"</b><span>"+TEMA[yy]+(usta?" · master number":"")+"</span></a>"+(sinir?'<p class="mt-n">You were born close to a sign change. The hour the Sun moves into a new sign shifts from year to year, so your birth chart shows your exact sign.</p>':"")+'<div class="mt-c"><p>For your rising sign and Moon sign, you also need your birth time and birthplace.</p><a class="btn b2" href="/en/birth-chart-calculator">Get your full chart free <svg aria-hidden="true"><use href="#ok"/></svg></a></div>';
     R.hidden=false;if(W.gtag)gtag("event","anasayfa_mini_arac");
   });
 })();

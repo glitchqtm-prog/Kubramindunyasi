@@ -23,7 +23,7 @@
     fire:  { ad: "Fire",   renk: "#e0894e", not: "Spark, drive, willpower" },
     earth: { ad: "Earth", renk: "#8fb98a", not: "Groundedness, patience, productivity" },
     air:   { ad: "Air",   renk: "#b9aefc", not: "Ideas, communication, connection" },
-    water: { ad: "Su",     renk: "#6fb3d9", not: "Emotion, intuition, depth" }
+    water: { ad: "Water",     renk: "#6fb3d9", not: "Emotion, intuition, depth" }
   };
   var KUTUP = { "+": "Positive / masculine (active, outward-facing)", "−": "Negative / feminine (receptive, inward-facing)" };
 
@@ -113,18 +113,18 @@
     var kardesler = tri.filter(function (i) { return i !== aktif; });
     var kardesHTML = kardesler.map(function (i) {
       var c = BURCLAR[i];
-      return '<a class="bi-cip" href="/en/' + c.slug + '-burcu"><b style="color:' + EL[c.el].renk + '">' + c.glif + '</b> ' + esc(c.ad) + '</a>';
+      return '<a class="bi-cip" href="/en/' + c.ad.toLowerCase() + '"><b style="color:' + EL[c.el].renk + '">' + c.glif + '</b> ' + esc(c.ad) + '</a>';
     }).join("");
 
     var kunye = ''
-      + '<h3 class="bi-ad" id="bi-ad">' + esc(b.ad) + ' Burcu</h3>'
+      + '<h3 class="bi-ad" id="bi-ad">' + esc(b.ad) + '</h3>'
       + '<p class="bi-alt" id="bi-alt">' + esc(b.tarih) + '</p>'
       + '<div class="bi-sat"><span class="bi-et">Element</span><span class="bi-vl" id="bi-el"><span class="bi-nokta" style="background:' + e.renk + '"></span>' + e.ad + '</span></div>'
       + '<div class="bi-sat"><span class="bi-et">Modality</span><span class="bi-vl" id="bi-nit">' + esc(b.nitelik) + '</span></div>'
       + '<div class="bi-sat"><span class="bi-et">Ruler</span><span class="bi-vl" id="bi-yon">' + esc(b.yon) + '</span></div>'
       + '<div class="bi-sat"><span class="bi-et">Polarity</span><span class="bi-vl" id="bi-kut">' + esc(b.kutup === "+" ? "Positive · masculine" : "Negative · feminine") + '</span></div>'
       + '<div class="bi-kardes"><div class="bi-lbl">Element siblings (' + e.ad + ' triangle)</div><div id="bi-kardes-liste">' + kardesHTML + '</div></div>'
-      + '<a class="bi-git" id="bi-git" href="/en/' + b.slug + '-burcu">' + esc(b.ad) + ' sign page →</a>';
+      + '<a class="bi-git" id="bi-git" href="/en/' + b.ad.toLowerCase() + '">' + esc(b.ad) + ' sign page →</a>';
 
     host.innerHTML =
       '<div class="bi-kart">'

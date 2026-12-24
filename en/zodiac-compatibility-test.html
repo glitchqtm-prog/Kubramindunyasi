@@ -137,12 +137,12 @@
 <div class="kisi">
 <div class="b">You</div>
 <input autocomplete="off" id="ad1" maxlength="24" placeholder="Your name" type="text"/>
-<input data-dg="" id="tarih1" max="2025-12-31" min="1900-01-01" type="date"/>
+<input data-dg="" id="tarih1" max="2030-12-31" min="1900-01-01" type="date"/>
 </div>
 <div class="kisi">
 <div class="b">Them</div>
 <input autocomplete="off" id="ad2" maxlength="24" placeholder="Their name" type="text"/>
-<input data-dg="" id="tarih2" max="2025-12-31" min="1900-01-01" type="date"/>
+<input data-dg="" id="tarih2" max="2030-12-31" min="1900-01-01" type="date"/>
 </div>
 </div>
 <button class="btn" id="hesapla">See Our Match 💞</button>
@@ -240,7 +240,7 @@ function burcBul(m,d){
   if(d>=gun) return idx;
   return (idx+11)%12; // önceki burç
 }
-const ELAD={ates:"Fire",toprak:"Earth",hava:"Air",su:"Su"};
+const ELAD={ates:"Fire",toprak:"Earth",hava:"Air",su:"Water"};
 function hash(str){let h=2166136261;for(let i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619);}return (h>>>0);}
 
 function elementSkor(e1,e2){
@@ -306,7 +306,7 @@ function hesapla(){
   $("#band").textContent = bandTxt;
   $("#yorum").textContent = yorumTxt;
   $("#altlar").innerHTML = [["Communication",iletisim],["Passion",tutku],["Harmony",uyum],["Trust",guven]]
-    .map(([ad,v])=>`<div class="alt"><div class="satir"><span>${ad}</span><span>%${v}</span></div><div class="bar"><i data-w="${v}"></i></div></div>`).join("");
+    .map(([ad,v])=>`<div class="alt"><div class="satir"><span>${ad}</span><span>${v}%</span></div><div class="bar"><i data-w="${v}"></i></div></div>`).join("");
 
   // Kozmik Kart için sonucu sakla (testle birebir aynı veriler)
   sonKart = {
@@ -458,7 +458,7 @@ function kozmikKartCiz(d){
     g.textAlign='left';  g.fillStyle=cream;  g.font='30px "Segoe UI",system-ui,sans-serif';
     g.fillText(ad, cx-360, y);
     g.textAlign='right'; g.fillStyle=goldS;
-    g.fillText('%'+v, cx+360, y);
+    g.fillText(v+'%', cx+360, y);
     kBar(g, cx-360, y+18, 720, 14, v/100, gold, goldS, false);
     y+=104;
   });

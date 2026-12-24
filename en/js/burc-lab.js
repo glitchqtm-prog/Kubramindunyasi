@@ -13,7 +13,7 @@
     fire:  { ad: "Fire",   renk: "#e0794f" },
     earth: { ad: "Earth", renk: "#b79a5a" },
     air:   { ad: "Air",   renk: "#6aa9d6" },
-    water: { ad: "Su",     renk: "#5fb3a3" }
+    water: { ad: "Water",     renk: "#5fb3a3" }
   };
   // eksenler: radar için 6 özellik (tüm burçlarda ortak)
   var EKSEN = ["Energy", "Leadership", "Passion", "Patience", "Communication", "Emotion"];
@@ -146,7 +146,7 @@
     ELSIRA.forEach(function (el) {
       var hucreler = NITELIK.map(function (nit) {
         var idx = bul(el, nit), c = B[idx], on = (idx === i);
-        return '<td><a class="hucre' + (on ? " akt" : "") + '" href="/en/' + c.slug + '-burcu" data-i="' + idx + '" '
+        return '<td><a class="hucre' + (on ? " akt" : "") + '" href="/en/' + c.ad.toLowerCase() + '" data-i="' + idx + '" '
           + 'style="border-color:' + (on ? EL[el].renk : "var(--bl-line)") + '">'
           + '<span class="hg" style="color:' + EL[el].renk + '">' + c.glif + '</span>'
           + '<span class="hn">' + esc(c.ad) + '</span></a></td>';

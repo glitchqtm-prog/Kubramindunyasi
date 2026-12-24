@@ -10,7 +10,7 @@
   function ayEn(o){var B={"Koç":"Aries","Boğa":"Taurus","İkizler":"Gemini","Yengeç":"Cancer","Aslan":"Leo","Başak":"Virgo","Terazi":"Libra","Akrep":"Scorpio","Yay":"Sagittarius","Oğlak":"Capricorn","Kova":"Aquarius","Balık":"Pisces"};if(Array.isArray(o))return o.map(ayEn);if(o&&typeof o==="object"){for(var k in o)o[k]=ayEn(o[k]);return o}return typeof o==="string"&&B[o]?B[o]:o}
 
   var GL = ["♈","♉","♊","♋","♌","♍","♎","♏","♐","♑","♒","♓"];
-  var EL = ["Fire","Earth","Air","Su"];
+  var EL = ["Fire","Earth","Air","Water"];
   var AYL = ["January","February","March","April","May","June","July","August","September","October","November","December"];
   var PG = {"Güneş":"☉","Ay":"☽","Merkür":"☿","Venüs":"♀","Mars":"♂","Jüpiter":"♃","Satürn":"♄","Uranüs":"♅","Neptün":"♆","Plüton":"♇","Kuzey Ay Düğümü":"☊","Güney Ay Düğümü":"☋","Chiron":"⚷"};
   var EV = ["","Self","Money and values","Communication","Home and family","Love and creativity","Work and daily life","Relationships and marriage","Deep bonds","Travel and learning","Career","Friends","Inner world"];

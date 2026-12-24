@@ -147,7 +147,7 @@
     var ev = N ? evBul(N, lm) : null, saat = !!(N && N.cusp);
     var h = [];
     h.push(kart("Your mean Lilith sign", konum(lm) + (ev ? " · " + ev + "H" : ""), burcOz(bm) + " " + burcMetni(bm), '<a href="#lilith-' + SL[bm] + '">' + BN[bm] + " Lilith: read the full interpretation →</a>", true));
-    if (lt != null) h.push(kart("True (osculating) Lilith", konum(lt) + (N && N.cusp ? " · " + evBul(N, lt) + "H" : ""), bt === bm ? "True Lilith is in the same sign, so your Lilith themes are clear and consistent." : "True Lilith is in a different sign (" + BN[bt] + "). Read your mean Lilith first; you can treat the " + BN[bt] + " themes as a second layer.", 'Difference between mean and true Lilith: ' + Math.abs(fark(lt, lm)).toFixed(1).replace(".", ",") + "°", false));
+    if (lt != null) h.push(kart("True (osculating) Lilith", konum(lt) + (N && N.cusp ? " · " + evBul(N, lt) + "H" : ""), bt === bm ? "True Lilith is in the same sign, so your Lilith themes are clear and consistent." : "True Lilith is in a different sign (" + BN[bt] + "). Read your mean Lilith first; you can treat the " + BN[bt] + " themes as a second layer.", 'Difference between mean and true Lilith: ' + Math.abs(fark(lt, lm)).toFixed(1) + "°", false));
     if (ev) h.push(kart(ev + "H · Lilith’s house", EVAD[ev], evMetni(ev), '<a href="#lilith-ev-' + ev + '">' + ev + "H Lilith: read the full interpretation →</a>"));
     // açılar
     var acilar = [];
@@ -173,14 +173,14 @@
         else if (x.t === "opposition") yorum = "Lilith, " + tm + ": these two face each other across your chart. This tension often plays out through relationships and the people you meet: an intensity in others that bothers or fascinates you can point to a side of yourself you haven’t owned. Once you find the balance, this axis becomes a powerful source of self-awareness.";
         else if (x.t === "square") yorum = "Lilith, " + tm + ": these two form a square. There’s tension inside you, and a strong driving force. Something you’ve pushed down in this area resurfaces from time to time; used consciously, that energy turns into real motivation.";
         else yorum = "Lilith, " + tm + ": these two form a trine and flow together easily. You can express Lilith’s courage and originality naturally in this area.";
-        return '<div class="li-kart"><div class="li-kb">' + esc(x.a) + " · " + x.t + " · " + x.o.toFixed(1).replace(".", ",") + "°</div><p>" + esc(yorum) + "</p></div>";
+        return '<div class="li-kart"><div class="li-kb">' + esc(x.a) + " · " + x.t + " · " + x.o.toFixed(1) + "°</div><p>" + esc(yorum) + "</p></div>";
       }).join("") : '<p class="li-kucuk">Lilith makes no tight aspects to the Sun, Moon, planets, Ascendant or MC. In that case, Lilith’s sign and house carry the most weight.</p>');
     }
     // Lilith dönüşleri
     var bugun = jdOf(Date.now()), don = [], j2 = jd + 30;
     for (var n = 1; n <= 9; n++) { j2 = ulas(lm, j2 + 3000); don.push(j2); }
     var donHtml = '<div class="li-bolum-b">Your Lilith returns</div><ol class="li-liste">' + don.map(function (x) {
-      var yas = ((x - jd) / 365.25).toFixed(1).replace(".", ","), fk = x - bugun, simdi = Math.abs(fk) <= 45, yaklas = fk > 45 && fk <= 365;
+      var yas = ((x - jd) / 365.25).toFixed(1), fk = x - bugun, simdi = Math.abs(fk) <= 45, yaklas = fk > 45 && fk <= 365;
       var et = simdi ? " · happening now" : yaklasMi(fk) ? " · coming up" : fk > 0 ? " · ahead" : "";
       return '<li><time>' + trT(dateOf(x)) + "</time><div><b>" + yas + " years old" + et + "</b><span>" + (simdi || yaklas ? "Lilith is returning to where it was when you were born: a strong time to let go of old patterns and express yourself more freely." : fk > 0 ? "Lilith will return to its natal position." : "Lilith returned to its natal position.") + "</span></div></li>";
     }).join("") + "</ol>";
@@ -298,7 +298,7 @@
         var i = Math.max(0, Math.min(365, Math.round((px - sol) / iw * 365))), p = veri[i], x = X(i), y = Y(p[1]);
         gx.setAttribute("x1", x); gx.setAttribute("x2", x); gx.setAttribute("visibility", "visible"); gn.setAttribute("cx", x); gn.setAttribute("cy", y); gn.setAttribute("visibility", "visible");
         var lt = gercek(p[0]), lm = ortalama(p[0]);
-        ip.innerHTML = "<b>" + trT(dateOf(p[0])) + "</b><br>True: " + BN[sg(lt)] + " " + derece(lt) + "<br>Mean: " + BN[sg(lm)] + " " + derece(lm) + "<br>Difference: " + (p[1] > 0 ? "+" : "") + p[1].toFixed(1).replace(".", ",") + "°";
+        ip.innerHTML = "<b>" + trT(dateOf(p[0])) + "</b><br>True: " + BN[sg(lt)] + " " + derece(lt) + "<br>Mean: " + BN[sg(lm)] + " " + derece(lm) + "<br>Difference: " + (p[1] > 0 ? "+" : "") + p[1].toFixed(1) + "°";
         ip.style.left = Math.max(16, Math.min(84, x / W * 100)) + "%"; ip.style.top = Math.max(78, y / H * r.height) + "px"; ip.style.opacity = 1;
       }
       function gizle() { gx.setAttribute("visibility", "hidden"); gn.setAttribute("visibility", "hidden"); ip.style.opacity = 0; }
