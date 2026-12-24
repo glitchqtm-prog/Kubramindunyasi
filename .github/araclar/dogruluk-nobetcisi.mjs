@@ -47,5 +47,13 @@ for (const yer of SORULMALI) {
   if (!tamam && s !== 429) hata++;
   console.log((tamam ? "✓ " : "✗ YANLIŞ ") + yer + " → " + (j.ok ? "HESAPLADI: " + j.dogumBilgi.yer : j.mesaj));
 }
+// Asterna'nın cevabı yarıda kesilmemeli ve yedek cümleye düşmemeli (yapay zekâ modeli değişince bozulabiliyor)
+{
+  const r = await fetch(API.replace("/harita", "/asterna"), { method: "POST", headers: { "Content-Type": "application/json" }, signal: AbortSignal.timeout(120000),
+    body: JSON.stringify({ mesajlar: [{ rol: "user", metin: "satürn dönüşüm yaklaşıyor, işimi bırakmak istiyorum; bunu nasıl okumalıyım, ayrıntılı anlatır mısın?" }] }) }).catch(e => null);
+  const j = r && await r.json().catch(() => null), c = String(j?.cevap || ""), tamam = j?.kaynak === "ai" && c.length > 200 && /[.!?…]["”’)»*_\s\p{Extended_Pictographic}\uFE0F✦]*$/u.test(c);
+  if (!tamam && r?.status !== 429) hata++;
+  console.log((tamam ? "✓ " : "✗ YANLIŞ ") + "Asterna cevabı: " + c.length + " harf, sonu: …" + c.slice(-60));
+}
 if (hata) { console.error(`\n${hata} kontrol tutmadı: doğum haritası hesabına hemen bakılmalı.`); process.exit(1); }
 console.log("\nHepsi doğru.");
