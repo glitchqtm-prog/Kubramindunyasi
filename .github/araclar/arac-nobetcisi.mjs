@@ -18,7 +18,7 @@ const ARAC = [
   ["/139-gun-ruh-esi-hesaplama", /göster/, /20\d\d/],
   ["/arkanalar", /Hesapla/, /./], ["/yasam-yolu", /Hesapla/, /./], ["/uyum-testi", /Uyumu/, /./], ["/isim-titresimi", /Titreşimi/, /./],
   ["/burc-tarihleri", /Burcumu bul/, /Yengeç/], ["/kozmik-nabiz", /Nabzımı/, /./], ["/zaman-makinesi", null, /./], ["/gunun-kartin", /Kartımı/, /./],
-  ["/en/birth-chart-calculator", /chart|calculate/i, /Rising|Ascendant/i], ["/en/lilith-sign-calculator", /Lilith/i, /Lilith/], ["/en/where-is-my-future-spouse-from", null, /./]
+  ["/en/birth-chart-calculator", /chart|calculate/i, /Rising|Ascendant/i], ["/en/black-moon-lilith-calculator", /Lilith/i, /Lilith/], ["/en/where-is-my-future-spouse-from", null, /./]
 ];
 const HATA = /Bağlantı kurulamadı|hesaplanamadı|ters gitti|yüklenemedi|bulunamadı|\bundefined\b|\bNaN\b|\[object |couldn't|went wrong|try again in/i;
 const doldur = () => {
