@@ -1,0 +1,22 @@
+name: Doğruluk Nöbetçisi
+
+# Canlı doğum haritası hesabını her gün doğru cevabı bilinen doğumlarla sınar. Tutmazsa GitHub e-posta atar.
+on:
+  schedule:
+    - cron: "43 4 * * *"      # her gün 07:43 Türkiye
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Canlı hesabı sına
+        run: node .github/araclar/dogruluk-nobetcisi.mjs
