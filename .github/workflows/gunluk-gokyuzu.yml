@@ -31,12 +31,14 @@ jobs:
         run: |
           node gen-gokyuzu.mjs
           python3 .github/araclar/uzantisiz.py   # adresler uzantısız
+          python3 .github/araclar/ust-cubuk.py   # dil ve tema düğmesi
+          pip install -q --break-system-packages tinycss2 && python3 .github/araclar/tema-uret.py || echo "aydınlık renkler yenilenemedi, eskiler kalıyor"
 
       - name: Değişiklikleri commit'le
         run: |
           git config user.name "astro-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add bugun-gokyuzu.html gokyuzu.json sitemap.xml
+          git add bugun-gokyuzu.html gokyuzu.json sitemap.xml tema
           if git diff --cached --quiet; then
             echo "Değişiklik yok, commit atlanıyor."
           else

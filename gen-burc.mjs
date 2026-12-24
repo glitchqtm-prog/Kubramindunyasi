@@ -222,6 +222,22 @@ function kozmikPano(ctx){
   </section>`;
 }
 
+// Haftalık sayfalardaki "Bugün Ay ... burcunda" cümlesi ve Kozmik Pano her gün o günün gökyüzüyle yenilenir
+// (yorumlar haftada bir yazılır; bu iş yapay zekâ çağırmaz)
+function panoTazele(t){
+  const ayB=ayBurcu(t), gunB=gunesBurcu(t), evre=ayEvresi(t), gunSayi=evrenselGunSayisi(t);
+  const c={evre, ayAci:A.MoonPhase(t), ayIdx:BURC_ADLARI.indexOf(ayB), gunIdx:BURC_ADLARI.indexOf(gunB), kart:gununKarti(t), renk:gununRengi(gunSayi)};
+  const cumle=`🌙 ${esc(`Bugün Ay ${ayB} burcunda (${evre}); Güneş ${gunB} mevsiminde.`)}`;
+  let n=0;
+  for(const yol of ["haftalik-burc-yorumlari.html", ...BURCLAR.map(b=>`haftalik-burc-yorumlari/${b.slug}.html`)]){
+    if(!existsSync(yol)) continue;
+    const eski=readFileSync(yol,"utf-8");
+    const yeni=eski.replace(/<section class="pano">[\s\S]*?<\/section>/, ()=>kozmikPano(c)).replace(/🌙 Bugün Ay [^<&]*?mevsiminde\./, ()=>cumle);
+    if(yeni!==eski){ writeFileSync(yol, yeni); n++; }
+  }
+  console.log("Kozmik Pano bugünün gökyüzüyle tazelendi:", n, "sayfa");
+}
+
 const AYLAR = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
 const GUNLER = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
 
@@ -936,9 +952,10 @@ function sitemapLastmodGuncelle(urlYollari, iso){
   }
 
   // --- Hepsi hazır: şimdi yaz (kısmi hata riski geçti) ---
-  if(!haftalikDosyalar.length){ console.log("Yazılacak dosya yok."); return; }
+  if(!haftalikDosyalar.length){ panoTazele(gercekNow); return; }
   for(const [yol,icerik] of haftalikDosyalar) yaz(yol, icerik);
   console.log(`Tamam. ${haftalikDosyalar.length} haftalık dosya yazıldı.`);
+  panoTazele(gercekNow);
 
   // --- sitemap.xml lastmod tarihlerini üretilen sayfalar için bugüne çek ---
   try {

@@ -1,0 +1,33 @@
+/* otomatik: .github/araclar/tema-uret.py */
+html[data-tema="acik"]{--bg:#fbf8f1;--panel:#f9f5ec;--field:#f8f3e9;--gold:#866122;--gold-soft:#74531b;--cream:#2d2749;--muted:rgba(45,39,73,0.58);--line:rgba(135,98,34,0.32);--error:#ad521f}
+html[data-tema="acik"] body{background:radial-gradient(1100px 620px at 50% -160px, rgba(135,98,34,0.14), transparent 70%),
+      radial-gradient(900px 500px at 85% 110%, rgba(72,98,158,0.1), transparent 70%),
+      var(--bg);color:var(--cream)}
+html[data-tema="acik"] body::before{background-image:radial-gradient(1.4px 1.4px at 20% 30%, rgba(30,26,50,0.28), transparent),
+      radial-gradient(1.2px 1.2px at 70% 20%, rgba(30,26,50,0.224), transparent),
+      radial-gradient(1.3px 1.3px at 40% 75%, rgba(30,26,50,0.176), transparent),
+      radial-gradient(1.1px 1.1px at 88% 62%, rgba(30,26,50,0.24), transparent),
+      radial-gradient(1.2px 1.2px at 12% 82%, rgba(30,26,50,0.16), transparent)}
+html[data-tema="acik"] .card{background:var(--panel);border:1px solid var(--line);box-shadow:0 30px 70px -30px rgba(71,56,31,0.21), 0 0 60px -30px rgba(217,185,106,.32)}
+html[data-tema="acik"] .brand img{border:1px solid var(--line)}
+html[data-tema="acik"] h1{color:var(--gold-soft)}
+html[data-tema="acik"] .date{color:var(--muted)}
+html[data-tema="acik"] .yorum p{color:var(--cream)}
+html[data-tema="acik"] .temel{border-top:1px solid var(--line)}
+html[data-tema="acik"] .temel-baslik{color:var(--gold)}
+html[data-tema="acik"] .temel-alt{color:var(--muted)}
+html[data-tema="acik"] .tbl-title{color:var(--gold-soft)}
+html[data-tema="acik"] table.veri th,html[data-tema="acik"] table.veri td{border-bottom:1px solid rgba(135,98,34,0.22)}
+html[data-tema="acik"] table.veri th{color:var(--muted)}
+html[data-tema="acik"] table.veri td{color:var(--cream)}
+html[data-tema="acik"] table.veri tr:last-child td{border-bottom:0}
+html[data-tema="acik"] .retro{color:var(--gold)}
+html[data-tema="acik"] .note{border-top:1px solid var(--line);color:var(--muted)}
+html[data-tema="acik"] .orbit::before{border:1px solid var(--line)}
+html[data-tema="acik"] .orbit::after{background:#d9b96a}
+html[data-tema="acik"] .gen p{color:var(--muted)}
+html[data-tema="acik"] .msg{background:rgba(30,26,50,0.08);border:1px solid rgba(30,26,50,0.4);color:var(--error)}
+html[data-tema="acik"] .gold-btn{border:0;color:#090d1a;background:linear-gradient(180deg,#e7cf95,#d9b96a)}
+html[data-tema="acik"] .foot{color:var(--muted)}
+html[data-tema="acik"] .foot a{color:var(--gold-soft)}
+html[data-tema="acik"] .loading{color:var(--muted)}

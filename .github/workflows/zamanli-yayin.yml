@@ -31,6 +31,12 @@ jobs:
         id: yayin
         run: python3 .github/araclar/zamanli-yayin.py /tmp/bekleyen/zamanli
 
+      - name: Üst çubuk ve aydınlık renkler
+        if: steps.yayin.outputs.sayfalar != ''
+        run: |
+          python3 .github/araclar/ust-cubuk.py
+          pip install -q --break-system-packages tinycss2 && python3 .github/araclar/tema-uret.py || echo "aydınlık renkler yenilenemedi"
+
       - name: Yayına al
         if: steps.yayin.outputs.sayfalar != ''
         env:

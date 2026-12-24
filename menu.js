@@ -304,10 +304,11 @@
         + '</div>'
       : '<a href="/giris">Giriş</a>';
 
-    // AYDIL — İngilizce sürüm: her sayfada Keşfet'in altında; tarayıcısı Türkçe olmayanlara menüde de görünür
+    // AYDIL — dil düğmesi (sayfanın İngilizce karşılığına gider, yoksa İngilizce ana sayfaya) ve tema düğmesi: üst çubukta, Raporlar'ın yanında
+    // (aynı parça .github/araclar/ust-cubuk.py içinde; biri değişirse öbürü de değişmeli)
     var enl = document.querySelector('link[hreflang="en"]'), enh = enl ? enl.getAttribute("href").replace(/^https?:\/\/[^\/]+/, "") : "/en/";
-    araclarHTML += '<a href="'+enh+'" role="menuitem" hreflang="en" lang="en">English<span class="am-sub" lang="tr">Sitenin İngilizce sürümü</span></a>';
-    if(!/^tr/i.test(navigator.language || "tr")) hesapHTML = '<a href="'+enh+'" hreflang="en" lang="en">English</a>' + hesapHTML;
+    var ayarHTML = '<span class="am-ayar"><a class="am-dil" href="@@" hreflang="en" lang="en" title="English" aria-label="Switch to English"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3.2 12h17.6M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg>EN</a><button type="button" class="am-tema" aria-label="Aydınlık veya karanlık tema" title="Aydınlık veya karanlık tema"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" focusable="false"><g class="am-tema-g" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.6v2.1M12 19.3v2.1M2.6 12h2.1M19.3 12h2.1M5.4 5.4l1.5 1.5M17.1 17.1l1.5 1.5M5.4 18.6l1.5-1.5M17.1 6.9l1.5-1.5"></path></g><path class="am-tema-a" d="M20.2 14.6A8.4 8.4 0 0 1 9.4 3.8a8.4 8.4 0 1 0 10.8 10.8z" fill="currentColor"></path></svg></button></span>'.replace("@@", enh);
+    if(!/^tr/i.test(navigator.language || "tr")) ayarHTML = ayarHTML.replace('"am-dil"', '"am-dil am-dil-one"'); // tarayıcısı Türkçe olmayana belirgin
 
     var html = ''
     + '<nav class="am-nav">'
@@ -323,6 +324,7 @@
     +     '</div>'
     +     linklerHTML
     +     hesapHTML
+    +     ayarHTML
     +     '<a href="/#cards" class="am-cta">Raporlar</a>'
     +   '</div>'
     + '</nav>';
