@@ -23,7 +23,18 @@
   .card{max-width:520px;margin:48px auto;background:var(--panel);border:1px solid var(--gold2);border-radius:14px;padding:38px 34px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
   .badge{text-align:center;color:var(--gold);font-size:12px;letter-spacing:3px;margin-bottom:14px}
   .rname{text-align:center;color:var(--muted);font-size:15px}
-  .price{text-align:center;font-size:38px;margin:14px 0 26px}
+  h1.rname{font-weight:normal;font-size:19px;line-height:1.4;color:var(--ink)}
+  .price{text-align:center;font-size:38px;margin:10px 0 18px}
+  .alacagin{border:1px solid var(--line);border-radius:12px;padding:16px 18px 14px;margin:0 0 24px;font-size:14px;line-height:1.6}
+  .alacagin ul{list-style:none;padding:0;margin:0}
+  .alacagin li{position:relative;padding-left:24px;margin:7px 0}
+  .alacagin li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:bold}
+  .alacagin.sesli ul{display:none}
+  .alacagin .ne{color:var(--muted);margin:0 0 10px}
+  .alacagin .bag{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+  .alacagin .bag a{color:var(--gold);text-decoration:none;border-bottom:1px solid currentColor}
+  .hazir{font-size:13px;line-height:1.6;color:var(--ink);background:rgba(217,185,106,.08);border:1px solid var(--gold2);border-radius:10px;padding:12px 14px;margin:0 0 6px}
+  .hazir button{background:none;border:0;padding:0;margin-left:6px;color:var(--gold);font:inherit;text-decoration:underline;cursor:pointer}
   label{display:block;font-size:12px;color:var(--muted);letter-spacing:.5px;margin:16px 0 6px;font-weight:bold}
   input,select,textarea{width:100%;padding:12px 14px;background:#03050b;border:1px solid var(--line);border-radius:8px;color:var(--ink);font-family:inherit;font-size:14px}
   textarea{resize:vertical;line-height:1.6}
@@ -37,7 +48,7 @@
   fieldset{border:1px dashed var(--line);border-radius:10px;padding:6px 16px 16px;margin-top:22px;display:none}
   fieldset.show{display:block}
   legend{color:var(--gold);font-size:13px;padding:0 8px}
-  .submit{width:100%;margin-top:26px;padding:15px;border:none;border-radius:9px;background:linear-gradient(180deg,var(--gold),var(--gold2));color:#241a06;font-weight:bold;font-size:15px;letter-spacing:1px;cursor:pointer;font-family:inherit}
+  .submit{width:100%;margin-top:18px;padding:15px;border:none;border-radius:9px;background:linear-gradient(180deg,var(--gold),var(--gold2));color:#241a06;font-weight:bold;font-size:15px;letter-spacing:1px;cursor:pointer;font-family:inherit}
   .submit:disabled{opacity:.55;cursor:wait}
   .note{text-align:center;color:var(--muted);font-size:12px;margin-top:14px}
   .status{margin-top:18px;padding:14px;border-radius:9px;font-size:14px;text-align:center;display:none;line-height:1.7}
@@ -65,9 +76,11 @@
 <header><a href="/" class="logo">✦ Astro Yuvam</a></header>
 
 <div class="card">
-  <div class="badge">✦ EN ÇOK TERCİH EDİLEN ✦</div>
-  <div class="rname" id="reportName">Rapor</div>
+  <div class="badge">✦ SİPARİŞİN ✦</div>
+  <h1 class="rname" id="reportName">Rapor</h1>
   <div class="price" id="price">—</div>
+  <div id="alacagin" class="alacagin" hidden></div>
+  <div id="hazirBilgi" class="hazir" hidden></div>
 
   <label>Ad Soyad *</label>
   <input id="name" placeholder="Rapor için ad soyadı">
@@ -201,14 +214,14 @@
     </div>
   </div>
 
-  <button class="submit" id="btn">RAPORUNU SİPARİŞ ET →</button>
-  <label style="display:flex;align-items:flex-start;gap:9px;margin-top:20px;font-weight:normal;cursor:pointer;line-height:1.5">
+  <label style="display:flex;align-items:flex-start;gap:9px;margin-top:24px;font-weight:normal;cursor:pointer;line-height:1.5">
     <input type="checkbox" id="consent" style="width:auto;margin-top:3px;flex:none">
     <span style="font-size:12.5px;color:var(--muted)">
       <a href="gizlilik-kvkk" target="_blank" style="color:var(--gold)">KVKK Aydınlatma Metni & Gizlilik Politikası</a>'nı ve
       <a href="mesafeli-satis" target="_blank" style="color:var(--gold)">Mesafeli Satış Sözleşmesi</a>'ni okudum; kişisel verilerimin (ve ilişki raporlarında partner bilgilerinin) rapor amacıyla işlenmesini kabul ediyorum.
     </span>
   </label>
+  <button class="submit" id="btn">RAPORUNU SİPARİŞ ET →</button>
 
   <div class="note">🔒 Sonraki adımda güvenli <strong>Shopier</strong> ödeme sayfasına yönlendirileceksin. Ödeme ekranında da <strong>aynı e-posta adresini</strong> kullan ki raporun sana ulaşsın.</div>
   <div class="status" id="status"></div>
@@ -219,7 +232,7 @@
 const API = "https://astro-rapor.onrender.com";
 
 const REPORTS = {
-  natal:        { name: "Haritanı Tanı Raporu",       price: 400 },
+  natal:        { name: "Doğum Haritası Analizi (Haritanı Tanı)",       price: 400 },
   cocuk:        { name: "Çocuğunu Tanı Raporu",        price: 400 },
   solar_return: { name: "Solar Return Raporu",        price: 200 },
   lunar_return: { name: "Lunar Return Raporu",        price: 120 },
@@ -297,6 +310,44 @@ const type = new URLSearchParams(location.search).get("type") || "natal";
 const info = REPORTS[type] || REPORTS.natal;
 const Y = YENI[type] || null;
 document.getElementById("reportName").textContent = info.name;
+// ✦ NE ALIYORSUN: sayfa sayısı, içerik ve örnek; tanıtım sayfalarındaki ve llms.txt'deki bilgilerle AYNI olmalı.
+//    [en az sayfa, içerik, örnek PDF, tanıtım sayfası]
+const ICERIK = {
+  natal:           ["20+", "Güneş, Ay ve Yükselen; 12 evin tek tek yorumu; aşk, kariyer, para, yaşam amacı ve önündeki 12 ay.", "dogum-haritasi", "dogum-haritasi-analizi"],
+  cocuk:           ["14+", "Yaşına göre öğrenme biçimi, dersler, dikkat, duygusal ihtiyaçlar, arkadaşlık ve sana uygulama önerileri.", "cocugunu-tani", "cocugunu-tani-analizi"],
+  kariyer:         ["14+", "Sana uygun 3 meslek alanı, çalışma tarzın, para kazanma yolun ve önündeki 24 ayın kariyer dönemleri.", "kariyer-haritasi", "kariyer-haritasi-analizi"],
+  ask:             ["11+", "Aşk dilin, partner profilin, tanışma ortamların ve önündeki 24 ayın aşk dönemleri.", "ask-haritasi", "ask-haritasi-analizi"],
+  karmik:          ["13+", "Ay Düğümleri, Satürn, Chiron ve 12. ev; karmik eşiklerin yaşlarıyla birlikte.", "karmik-harita", "karmik-harita-analizi"],
+  vedik:           ["12+", "Lagna, nakşatra, Rasi ve Navamşa, yogalar, Sade Sati ve tarihli daşa dönemlerin.", "vedik-harita", "vedik-harita-analizi"],
+  astrokartografi: ["13+", "81 il ve 170 dünya şehri taranır; aşk, kariyer, para ve huzur için sana en iyi gelen şehirler.", "astrokartografi", "astrokartografi-analizi"],
+  transit:         ["11+", "Önündeki 12 ay, ev geçişleri ve açılarla tarih tarih.", "transit", "transit-analizi"],
+  solar_return:    ["14+", "Doğum gününden doğum gününe senin yeni yılın: haritası ve öne çıkan konuları.", "solar-return", "solar-return-analizi"],
+  lunar_return:    ["12+", "Bu ayın duygusal döngüsü: Ay’ın doğum derecene döndüğü anın haritası.", "lunar-return", "lunar-return-analizi"],
+  progresyon:      ["12+", "Hayat döngündeki evren, progres Ay’ın 3 yıllık takvimi ve yaklaşan dönüm noktaların.", "progresyon", "progresyon-analizi"],
+  secim:           ["9+", "Seçtiğin aralıktaki her gün 10 dakikalık adımlarla taranır, en uygun gün ve saat verilir.", "secim-astrolojisi", "secim-astrolojisi-analizi"],
+  sinastri:        ["18+", "İki haritanın karşılaştırması: duygusal, fiziksel, zihinsel uyum ve 12 aylık tarihli öngörüler.", "sinastri", "sinastri-uyum-analizi"],
+  iliski_haritasi: ["14+", "İlişkinin kendi haritası: özü, en güçlü yanı, en büyük sınavı ve önündeki 15 ay.", "iliski-haritasi", "iliski-haritasi-analizi"],
+  matrix:          ["24+", "22 Büyük Arkana ile aşk, para ve yetenek hatların, blokajların ve yaş dönemlerin.", "kader-matrisi", "kader-matrisi-analizi"],
+  matrix_uyum:     ["30+", "İki matrisin birleşimi: ortak yönler, ilişki ve para blokajları, kriz ve çözüm rehberi.", "kader-matrisi-uyum", "kader-matrisi-uyum-analizi"],
+  numeroloji:      ["13+", "Yaşam Yolu, İfade ve Ruh Güdüsü sayıların, karmik borçların, 4 zirven ve bu yılın sayıları.", "numeroloji", "numeroloji-analizi"],
+  horary:          ["3–4", "Sorduğun tek soruya, sorunun sorulduğu anın haritasından en başta net bir cevap ve sebebi.", "soru-astrolojisi", "soru-astrolojisi-analizi"],
+  pusula_butun:    ["", "", "altin-pusula", "pusula-serisi"]
+};
+(function alacagin(){
+  const T = REPORTS[type] ? type : "natal", c = ICERIK[T], pusula = T.indexOf("pusula_") === 0, el = document.getElementById("alacagin");
+  const sure = T === "pusula_butun" ? "72" : pusula ? "48" : "en geç 24";
+  const li = [];
+  if (c && c[0]) li.push("<b>" + c[0] + " sayfa</b>, baştan sana özel hazırlanır");
+  else if (pusula) li.push("Haritana ve yazdıklarına göre baştan sana özel hazırlanır");
+  li.push("Ödemeden sonra <b>" + sure + " saat içinde</b> <span style='white-space:nowrap'>e-postanda</span>");
+  li.push("PDF olarak gelir, hep sende kalır. Üyelik ya da aylık ödeme yok");
+  const bag = [];
+  if (c && c[2]) bag.push("<a href='/ornek-" + c[2] + "-raporu.pdf' target='_blank' rel='noopener' data-ornek>Örneğine bak</a>");
+  bag.push("<a href='/" + (c ? c[3] : "pusula-serisi") + "' target='_blank' rel='noopener'>İçindekilerin tamamı</a>");
+  bag.push("<a href='/iletisim' target='_blank' rel='noopener'>Soru sor</a>");
+  el.innerHTML = (c && c[1] ? "<p class='ne'>" + c[1] + "</p>" : "") + "<ul>" + li.map(x => "<li>" + x + "</li>").join("") + "</ul><div class='bag'>" + bag.join("") + "</div>";
+  el.hidden = false;
+})();
 const fiyatYaz = f => { document.getElementById("price").innerHTML = "&#8378;" + String(f).replace(/\B(?=(\d{3})+(?!\d))/g, ".") + " <span style='font-size:16px;color:var(--muted)'>tek seferlik</span>"; };
 fiyatYaz(info.price);
 // ✦ PUSULA: tanıtım dönemi fiyatı (pusula-ayar.js). Shopier'deki fiyat esastır; burada aynısı gösterilir.
@@ -322,6 +373,7 @@ fetch(API + "/api/sesli-secenekler").then(r => r.json()).then(d => {
     b.classList.add("active"); teslimSekli = b.dataset.t;
     document.getElementById("sesliDetay").style.display = teslimSekli === "sesli" ? "block" : "none";
     fiyatYaz(teslimSekli === "sesli" ? sesliFiyat : info.price);
+    document.getElementById("alacagin").classList.toggle("sesli", teslimSekli === "sesli");
   });
   const kanal = document.getElementById("sesKanal"), adres = document.getElementById("sesAdres");
   kanal.onchange = () => {
@@ -394,7 +446,7 @@ if (Y) {
     kutu.onchange = dogumAlanlari; dogumAlanlari();
   }
   if (type === "numeroloji"){ const ad = document.getElementById("name"), da = document.getElementById("dogumAdi"); ad.addEventListener("input", () => { if (!da.dataset.el) da.value = ad.value; }); da.addEventListener("input", () => { da.dataset.el = "1"; }); }
-  const badge = document.querySelector(".badge"); if (badge) badge.textContent = Y.pusula === "butun" ? "✦ ALTIN PUSULA ✦" : Y.pusula ? "✦ PUSULA SERİSİ ✦" : "✦ YENİ RAPOR ✦";
+  const badge = document.querySelector(".badge"); if (badge) badge.textContent = Y.pusula === "butun" ? "✦ ALTIN PUSULA ✦" : Y.pusula ? "✦ PUSULA SERİSİ ✦" : "✦ SİPARİŞİN ✦";
   if (Y.pusula){
     // ✦ PUSULA: gerçeklik formunu kur (zorunlu alanlar yıldızlı; isteğe bağlılar altta)
     const F = PUSULA_FORM[Y.pusula], kutu = document.getElementById("pusulaBox");
@@ -565,6 +617,27 @@ function olc(ad, ek) {
   try { gtag("event", ad, Object.assign({ analiz: REPORTS[type] || Y ? type : "bilinmiyor", teslim: teslimSekli === "sesli" ? "sesli" : "yazili" }, ek || {})); } catch (e) {}
 }
 olc("siparis_sayfasi");
+document.getElementById("alacagin").addEventListener("click", e => { if (e.target.closest("[data-ornek]")) olc("ornek_acildi"); });
+
+// ✦ HAZIR BİLGİ: kişi az önce bu sekmede ücretsiz haritasını çıkardıysa aynı bilgileri yeniden yazmasın.
+//    Bilgi yalnızca tarayıcının bu sekmesinde durur (sessionStorage); buradan hiçbir yere gönderilmez.
+window.addEventListener("load", () => {
+  if (isChild || isHorary) return;
+  let b = null; try { b = JSON.parse(sessionStorage.getItem("ay_dogum") || "null"); } catch (e) {}
+  if (!b || !/^\d{4}-\d{2}-\d{2}$/.test(b.tarih || "")) return;
+  const A = id => document.getElementById(id), gorunur = el => !!(el && (el.id && A(el.id + "_g") || el).offsetParent);
+  const alan = [["name", b.ad], ["birthDate", b.tarih], ["birthTime", b.saat], ["birthPlace", b.yer]].filter(x => x[1] && gorunur(A(x[0])));
+  if (!alan.some(x => x[0] === "birthDate") || A("birthDate").value) return;
+  const eski = alan.map(x => [x[0], A(x[0]).value]);
+  const koy = l => l.forEach(x => { const el = A(x[0]); el.value = x[1]; el.dispatchEvent(new Event("change", { bubbles: true })); });
+  koy(alan);
+  if (type === "numeroloji" && b.ad && !A("dogumAdi").value) A("dogumAdi").value = b.ad;
+  const kutu = A("hazirBilgi"), dugme = document.createElement("button");
+  kutu.textContent = "Haritanı çıkarırken yazdığın bilgileri yerleştirdik, bir göz at.";
+  dugme.type = "button"; dugme.textContent = "Başkası için alıyorum, temizle";
+  dugme.onclick = () => { koy(eski); if (type === "numeroloji") A("dogumAdi").value = ""; kutu.hidden = true; };
+  kutu.appendChild(dugme); kutu.hidden = false;
+});
 document.addEventListener("input", function ilk() { document.removeEventListener("input", ilk); olc("siparis_formu_basladi"); });
 
 async function poll(id) {

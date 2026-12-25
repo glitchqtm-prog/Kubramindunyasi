@@ -6,7 +6,7 @@
 <script>/\.html$/.test(location.pathname)&&history.replaceState(null,"",location.pathname.replace(/(index)?\.html$/,"")+location.search+location.hash)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ücretsiz Doğum Haritası Hesaplama (Türkçe, Üyeliksiz) | Astro Yuvam</title>
-<meta name="description" content="Türkçe, ücretsiz ve üyeliksiz doğum haritası hesaplama. Yükselen, evler ve açılar anında; Türkiye’nin yaz saati geçmişi otomatik hesaba katılır, 14 ev sistemi var.">
+<meta name="description" content="Türkçe, ücretsiz ve üyeliksiz doğum haritası hesaplama. Güneş, Ay ve Yükselen için kısa yorum; evler ve açılar anında, yaz saati kendiliğinden hesaplanır.">
 <link rel="canonical" href="https://astroyuvam.com/dogum-haritasi-hesaplama">
 <link rel="alternate" hreflang="tr" href="https://astroyuvam.com/dogum-haritasi-hesaplama">
 <link rel="alternate" hreflang="en" href="https://astroyuvam.com/en/birth-chart-calculator">
@@ -39,7 +39,7 @@
     {
       "@type": "Question",
       "name": "Türkçe doğum haritasını ücretsiz ve üye olmadan nereden çıkarabilirim?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Bu sayfadan çıkarabilirsin. Astro Yuvam’ın doğum haritası aracı Türkçedir, ücretsizdir ve üyelik istemez. Doğum tarihini, saatini ve yerini yazınca yükselen burcun, gezegen ve ev yerleşimlerin ile açıların birkaç saniyede görünür." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Bu sayfadan çıkarabilirsin. Astro Yuvam’ın doğum haritası aracı Türkçedir, ücretsizdir ve üyelik istemez. Doğum tarihini, saatini ve yerini yazınca yükselen burcun, gezegen ve ev yerleşimlerin ile açıların birkaç saniyede görünür. Güneş, Ay ve Yükselen burcun için kısa birer yorum da aynı sayfada çıkar." }
     },
     {
       "@type": "Question",
@@ -79,7 +79,7 @@
     {
       "@type": "Question",
       "name": "Doğum haritası hesaplama ücretsiz mi?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Evet. Doğum tarihi, saati ve yerini girerek gerçek doğum haritanı (natal harita) Astro Yuvam'da tamamen ücretsiz çıkarabilir; yükselen burcunu, gezegen ve ev yerleşimlerini görebilirsin." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Evet. Doğum tarihi, saati ve yerini girerek gerçek doğum haritanı (natal harita) Astro Yuvam'da tamamen ücretsiz çıkarabilir; yükselen burcunu, gezegen ve ev yerleşimlerini görebilir, Güneş, Ay ve Yükselen burcun için kısa yorumları okuyabilirsin." }
     },
     {
       "@type": "Question",
@@ -89,7 +89,7 @@
     {
       "@type": "Question",
       "name": "Doğum haritamın kişiye özel yorumunu nasıl alırım?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Haritanın kendisi (çark ve yerleşimler) ücretsizdir. Bu yerleşimlerin senin için ne anlama geldiğini anlatan derin, kişiye özel yorumu ise Astro Yuvam Doğum Haritası raporundan alabilirsin: 20+ sayfalık PDF, 400 TL, tek seferlik." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Haritanın kendisi (çark ve yerleşimler) ile Güneş, Ay ve Yükselen için kısa yorumlar ücretsizdir. Evlerin, açıların ve bütün gezegenlerin birlikte ne söylediğini anlatan derin, kişiye özel yorumu ise Astro Yuvam Doğum Haritası raporundan alabilirsin: 20+ sayfalık PDF, 400 TL, tek seferlik." }
     },
     {
       "@type": "Question",
@@ -116,6 +116,7 @@
   "provider": { "@type": "Organization", "name": "Astro Yuvam", "url": "https://astroyuvam.com" },
   "description": "Doğum tarihi, saati ve yerini girerek gerçek doğum haritanı (natal harita) ücretsiz çıkaran kapsamlı araç. 14 ev sistemi, Tropikal/Sideral/Drakonik zodyak, 50'den fazla asteroit ve nokta, farklı çark biçimleri sunar.",
   "featureList": [
+    "Güneş, Ay ve Yükselen burcu için kısa Türkçe yorum, ücretsiz",
     "14 ev sistemi: Placidus, Koch, Porphyry, Regiomontanus, Campanus, Alcabitius, Topocentrik (Polich-Page), Eşit Ev, Tam Burç (Whole Sign), Vehlow, Eşit (MC), Meridyen, Morinus, Sripati",
     "6 zodyak/hesaplama tekniği: Tropikal, Sideral (Lahiri, Fagan-Bradley, Raman, Krishnamurti/KP), Drakonik",
     "Vedik astroloji için Sideral (Lahiri) + Tam Burç ev sistemi",
@@ -212,6 +213,22 @@
   .faq summary{cursor:pointer;color:var(--gold-soft);font-weight:600;padding:10px 0}
   .faq p{color:var(--muted);margin:.2em 0 12px}
   .hs-blok{margin:26px 0}
+  .uc-izgara{display:grid;grid-template-columns:1fr;gap:12px;margin:12px 0 0}
+  .uc-k{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px;overflow:hidden}
+  .uc-k h3{font-family:Georgia,serif;color:var(--gold-soft);font-size:1.18rem;margin:0 44px 2px 0}
+  .uc-k p{margin:0;color:var(--cream);line-height:1.62;font-size:.97rem}
+  .uc-k .uc-s{color:var(--muted);font-size:.84rem;margin:0 44px 10px 0}
+  .uc-k .uc-n{color:var(--muted);font-size:.82rem;margin-top:10px}
+  .uc-g{font-family:"Segoe UI Symbol","Noto Sans Symbols","Apple Symbols",sans-serif;font-variant-emoji:text;position:absolute;right:14px;top:10px;font-size:1.9rem;line-height:1.2;color:var(--gold);opacity:.8}
+  .uc-alt{color:var(--muted);font-size:.92rem;line-height:1.6;margin:14px 0 0}
+  .uc-alt a{color:var(--gold-soft);white-space:nowrap}
+  .mr-izgara{display:grid;grid-template-columns:1fr;gap:10px;margin:12px 0 0}
+  .mr-s{display:block;text-decoration:none;background:linear-gradient(135deg,#121a2c,#1b2744);border:1px solid var(--line);border-radius:14px;padding:15px 18px;transition:border-color .15s}
+  .mr-s:hover,.mr-s:focus-visible{border-color:var(--gold)}
+  .mr-s b{display:block;color:var(--cream);font-size:1.04rem;line-height:1.4}
+  .mr-s span{display:block;color:var(--muted);font-size:.9rem;line-height:1.55;margin-top:4px}
+  .mr-s i{display:block;font-style:normal;color:var(--gold-soft);font-size:.88rem;margin-top:8px}
+  @media (min-width:760px){.uc-izgara,.mr-izgara{grid-template-columns:repeat(3,1fr)}}
   .hs-bas{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
   .hs-bas h2{margin:.4em 0 .2em}
   .hs-alt{color:var(--muted);font-size:.92rem;margin:.2em 0 12px;max-width:72ch}
@@ -477,6 +494,18 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 
     <div class="note" id="note" style="display:none"></div>
 
+    <section class="hs-blok hs-uclu" id="uclu-bolum" hidden>
+      <h2>Haritan kısaca ne diyor?</h2>
+      <p class="hs-alt">Haritanın en çok konuşan üç noktası: Güneş, Ay ve Yükselen.</p>
+      <div class="uc-izgara" id="uclu"></div>
+      <p class="uc-alt" id="uclu-not"></p>
+    </section>
+
+    <section class="hs-blok hs-merak" id="merak-bolum" hidden>
+      <h2>Haritanda cevabı duran üç soru</h2>
+      <div class="mr-izgara" id="merak"></div>
+    </section>
+
     <section class="hs-blok">
       <div class="hs-bas"><h2>Doğum Haritası Çarkın</h2><span class="hs-dugmeler"><button type="button" class="hs-mini" id="oynat" style="display:none">↻ Yeniden oynat</button><button type="button" class="hs-mini" id="buyut">🔍 Büyüt</button><button type="button" class="hs-mini" id="indir">⬇ İndir (PNG)</button></span></div>
       <div class="hs-filtre" id="gorunum" role="group" aria-label="Çark biçimi">
@@ -609,7 +638,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 
   <section class="kisa-bilgi" aria-label="Kısa bilgi" style="margin:22px 0 6px">
     <h2 style="margin-top:.4em">Türkçe ve üyeliksiz doğum haritası: kısa bilgi</h2>
-    <p class="lede">Astro Yuvam’ın doğum haritası hesaplama aracı <b>Türkçe, ücretsiz ve üyeliksizdir</b>. Doğum tarihini, saatini ve yerini yazarsın; yükselen burcun, gezegenlerin, 12 evin ve açıların aynı sayfada çıkar.</p>
+    <p class="lede">Astro Yuvam’ın doğum haritası hesaplama aracı <b>Türkçe, ücretsiz ve üyeliksizdir</b>. Doğum tarihini, saatini ve yerini yazarsın; yükselen burcun, gezegenlerin, 12 evin ve açıların aynı sayfada çıkar. Güneş, Ay ve Yükselen burcunun ne anlattığını da kısaca okursun.</p>
     <style>.kb{width:100%;border-collapse:collapse;margin:12px 0;font-size:.94rem}.kb th,.kb td{border-bottom:1px solid var(--line);padding:9px 6px;text-align:left;vertical-align:top;line-height:1.5}.kb th{color:var(--gold-soft);font-weight:600;width:38%}.kb td{color:var(--muted)}</style>
     <table class="kb"><tbody>
       <tr><th scope="row">Ücret ve üyelik</th><td>Ücretsiz. Üyelik, e-posta ya da kart bilgisi istenmez.</td></tr>
@@ -619,6 +648,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
       <tr><th scope="row">Doğum yeri</th><td>81 il ve ilçeler ile dünya şehirleri; koordinat ve saat dilimi otomatik bulunur.</td></tr>
       <tr><th scope="row">Hesap</th><td>Yüksek hassasiyetli efemeris; sonuçlar Swiss Ephemeris ile karşılaştırılarak doğrulanır.</td></tr>
       <tr><th scope="row">Ev sistemi ve zodyak</th><td>Placidus (varsayılan) dahil 14 ev sistemi; Tropikal, Sideral (Vedik) ve Drakonik zodyak.</td></tr>
+      <tr><th scope="row">Yorum</th><td>Güneş, Ay ve Yükselen burcun için kısa, anlaşılır birer yorum ücretsiz. Evler ve açılar dahil ayrıntılı yorum <a href="/dogum-haritasi-analizi">kişiye özel analizde</a>.</td></tr>
       <tr><th scope="row">Çıktı</th><td>Etkileşimli çark, derece-dakika tabloları, açı listesi, PNG indirme.</td></tr>
     </tbody></table>
   </section>
@@ -699,13 +729,13 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
   <h2>Sıkça Sorulan Sorular</h2>
   <div class="faq">
     <details><summary>Türkçe doğum haritasını ücretsiz ve üye olmadan nereden çıkarabilirim?</summary>
-      <p>Bu sayfadan çıkarabilirsin. Astro Yuvam’ın doğum haritası aracı Türkçedir, ücretsizdir ve üyelik istemez. Doğum tarihini, saatini ve yerini yazınca yükselen burcun, gezegen ve ev yerleşimlerin ile açıların birkaç saniyede görünür.</p>
+      <p>Bu sayfadan çıkarabilirsin. Astro Yuvam’ın doğum haritası aracı Türkçedir, ücretsizdir ve üyelik istemez. Doğum tarihini, saatini ve yerini yazınca yükselen burcun, gezegen ve ev yerleşimlerin ile açıların birkaç saniyede görünür. Güneş, Ay ve Yükselen burcun için kısa birer yorum da aynı sayfada çıkar.</p>
     </details>
     <details><summary>Yaz saati için doğum saatimi değiştirmem gerekir mi?</summary>
       <p>Hayır. Doğum raporundaki ya da hastane kaydındaki saati olduğu gibi gir. Türkiye’nin geçmiş yıllardaki yaz saati ve saat dilimi değişiklikleri hesaba kendiliğinden katılır. Saati ayrıca bir saat geri ya da ileri alırsan yükselen burcun yanlış çıkabilir.</p>
     </details>
     <details><summary>Doğum haritası hesaplama ücretsiz mi?</summary>
-      <p>Evet. Doğum tarihi, saati ve yerini girerek gerçek doğum haritanı bu sayfada tamamen ücretsiz çıkarabilir; yükselen burcunu, gezegen ve ev yerleşimlerini görebilirsin. Kişiye özel derin yorum ise ücretli raporun kapsamındadır.</p>
+      <p>Evet. Doğum tarihi, saati ve yerini girerek gerçek doğum haritanı bu sayfada tamamen ücretsiz çıkarabilir; yükselen burcunu, gezegen ve ev yerleşimlerini görebilir, Güneş, Ay ve Yükselen burcun için kısa yorumları okuyabilirsin. Evlerin ve açıların kişiye özel, ayrıntılı yorumu ise ücretli analizin kapsamındadır.</p>
     </details>
     <details><summary>Doğum saatimi bilmiyorsam ne olur?</summary>
       <p>Harita yine çıkar: gezegenlerin burçlarını ve aralarındaki açıları görürsün. Yükselen burç ve evler doğum saatine bağlı olduğu için saat girilmeden gösterilmez; Ay’ın derecesi de yaklaşık olur. Saatini nasıl bulabileceğini <a href="/dogum-saati-nasil-ogrenilir">bu rehberde</a> adım adım anlattık; doğduğun gün yaz saati olup olmadığını da <a href="/yaz-saati-dogum-saati">bu araçla</a> kontrol edebilirsin (haritada bu düzeltme kendiliğinden yapılır).</p>
@@ -1056,8 +1086,20 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
     bolum.style.display="block";
   }
 
+  // Kısa yorumlar yalnızca harita çıkarılınca indirilir.
+  function ucluKur(data){
+    if(window.AYUCLU) return AYUCLU.kur(data, SIGN_GLYPH);
+    if(ucluKur.bekle){ ucluKur.bekle=data; return; }
+    ucluKur.bekle=data; var s=document.createElement("script"); s.src="/uclu-yorum.js";
+    s.onload=function(){ if(window.AYUCLU) AYUCLU.kur(ucluKur.bekle, SIGN_GLYPH); ucluKur.bekle=null; };
+    s.onerror=function(){ ucluKur.bekle=null; }; document.head.appendChild(s);
+  }
+  // Ölçüm: yalnızca haritanın çıktığı ve analiz bağlantısına nereden gidildiği sayılır; kişisel bilgi gitmez.
+  function olc(ad, ek){ try{ gtag("event", ad, ek||{}); }catch(e){} }
+  document.addEventListener("click", function(e){ var a=e.target.closest&&e.target.closest('#result a[href^="/dogum-haritasi-analizi"]'); if(a) olc("harita_analiz_tikla",{ yer:a.getAttribute("data-yer")||(a.closest(".cta")?"alt":"detay"), transport_type:"beacon" }); });
+
   function ciz(data, sessiz){
-    VERI=data; ekHazirla(data);
+    VERI=data; ekHazirla(data); ucluKur(data);
     var d=data.dogumBilgi||{}, yer=String(d.yer||"").replace("Türkiye Cumhuriyeti","Türkiye");
     $("ozet").textContent=(d.isim?d.isim+" — ":"")+(d.tarih||"")+(d.saat?(" • "+d.saat):" • saat yok")+(yer?(" • "+yer):"")+((data.zodyakKod&&data.zodyakKod!=="tropikal")?(" • "+data.zodyak):"");
     SON_CIZIMLER=Object.assign({ dairesel:data.cark||"", guney:data.hintGuney||"", kuzey:data.hintKuzey||"", dial:data.dial||"" }, data.sanat||{}); AKTIF_GORUNUM="dairesel";
@@ -1161,6 +1203,9 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
         if(res.status===400){ return hata((j.errors&&j.errors.join("<br>"))||"Bilgileri kontrol eder misin?"); }
         if(!j.ok){ return hata(j.mesaj||"Harita şu an hesaplanamadı, birazdan tekrar dene."); }
         gizle($("loading")); EV_ONBELLEK[ev]=j; AKTIF_EV=ev; evDugmeleri(ev); $("evfark").hidden=true; ciz(j);
+        olc("harita_cikti",{ saat:st&&!saatyok.checked?"var":"yok" });
+        // Sipariş formunda yeniden yazmasın diye yalnızca bu sekmede tutulur; hiçbir yere gönderilmez, sekme kapanınca silinir.
+        try{ sessionStorage.setItem("ay_dogum", JSON.stringify({ ad:isim, tarih:t, saat:body.birthTime||"", yer:yer })); }catch(e){}
       })
       .catch(function(){ btn.disabled=false; hata("Bağlantı kurulamadı. İnternetini kontrol edip tekrar dener misin?"); });
   }
