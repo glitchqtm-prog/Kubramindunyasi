@@ -234,7 +234,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
   .chartbox.yeni{padding:0;border-radius:22px;max-width:860px;margin-left:auto;margin-right:auto;transition:background .3s}
   .chartbox.yeni.buyuk{max-width:none}.chartbox.yeni.buyuk svg{width:1000px}
   @media(max-width:560px){.chartbox.yeni{margin-left:-12px;margin-right:-12px;border-radius:18px}}
-  .chartbox.f-hepsi .cw-yan,.chartbox.odak .cw-yan{display:inline}
+  .chartbox.f-ana [data-b="AC"],.chartbox.f-ana [data-b="MC"]{display:none}
   .ck-palet{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;margin:2px 0 12px}
   .ck-b{font-size:.82rem;color:var(--muted);margin-right:4px}
   .ck-d{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:transparent;color:var(--cream);border-radius:22px;padding:5px 13px 5px 6px;font:inherit;font-size:.86rem;cursor:pointer;min-height:40px}
@@ -298,7 +298,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 .ay-kt-l a:hover{border-color:#d9b96a}
 .ay-kt .ay-ro{margin-top:0}
 </style>
-<script src="/harita-gorsel.js?v=1" defer></script>
+<script src="/harita-gorsel.js?v=2" defer></script>
 <script defer="" src="/en/js/dogum-giris.js"></script>
 <script defer="" src="/en/js/ad-cevir.js"></script>
 <style id="ay-ust">.am-nav{max-width:960px}#astro-menu .am-drop-menu{background:#070a14}#astro-menu .am-ayar{display:inline-flex;align-items:center;gap:4px;margin:0 -6px 0 -4px}#astro-menu .am-dil,#astro-menu .am-tema{display:inline-flex;align-items:center;justify-content:center;min-width:40px;height:40px;padding:0 6px;border:0;border-radius:999px;background:none;color:#f0e6d2;opacity:.85;cursor:pointer;text-decoration:none;font:650 13.5px/1 "Segoe UI",system-ui,sans-serif;letter-spacing:.05em;transition:background .2s,color .2s,opacity .2s}#astro-menu .am-dil{gap:6px}#astro-menu .am-dil svg,#astro-menu .am-tema svg{flex:none;display:block}#astro-menu .am-dil:hover,#astro-menu .am-tema:hover{background:rgba(217,185,106,.12);color:#e7cf95;opacity:1}#astro-menu .am-dil:focus-visible,#astro-menu .am-tema:focus-visible{outline:2px solid #e7cf95;outline-offset:1px}#astro-menu .am-dil-one{background:#d9b96a;color:#17120a;opacity:1;height:30px!important;margin-right:4px}#astro-menu .am-dil-one:hover{background:#e7cf95;color:#17120a}.am-tema-a{display:none}html[data-tema="acik"] .am-tema-g{display:none}html[data-tema="acik"] .am-tema-a{display:inline}@media (min-width:601px) and (max-width:900px){#astro-menu .am-links{gap:13px;font-size:13.5px}#astro-menu .am-links>a,#astro-menu .am-drop-btn{font-size:13.5px}#astro-menu .am-brand{font-size:16px;letter-spacing:1px}#astro-menu .am-cta{padding:0 15px}#astro-menu .am-dil svg{display:none}#astro-menu .am-dil,#astro-menu .am-tema{min-width:34px;padding:0 4px}}@media (min-width:601px) and (max-width:767px){#astro-menu .am-nav{flex-wrap:wrap;justify-content:center;row-gap:4px}}@media (max-width:600px){#astro-menu .am-brand{width:fit-content}#astro-menu .am-cta{width:92px;padding:0!important;justify-content:center;text-align:center}#astro-menu .am-ayar{position:absolute;top:12px;right:calc(var(--pad,20px) + 97px);height:42px;gap:0;margin:0}#astro-menu .am-dil svg{display:none}#astro-menu .am-dil,#astro-menu .am-tema{min-width:38px;height:42px;padding:0 4px;font-size:14px}}@media (max-width:420px){#astro-menu .am-brand{font-size:16px;letter-spacing:1.2px}}@media (max-width:374px){#astro-menu .am-brand{font-size:14.5px;letter-spacing:.6px}#astro-menu .am-cta{width:84px;font-size:13px}#astro-menu .am-ayar{right:calc(var(--pad,20px) + 86px)}#astro-menu .am-dil,#astro-menu .am-tema{min-width:33px;padding:0 2px}}@media (max-width:339px){#astro-menu .am-brand{font-size:13px;letter-spacing:0}}</style>
@@ -455,8 +455,8 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 <div class="hs-rg">
 <div><b>Outer ring: the 12 signs</b><span>The color shows the element: red for fire, green for earth, blue for air, teal for water. Signs that hold a planet or your rising sign are brighter. The small numbers outside the ring are the degrees where each house begins. If no house begins inside a sign, that sign is <em>intercepted</em>.</span></div>
 <div><b>AC, DC, MC and IC</b><span>AC on the left is your rising sign, MC at the top is your Midheaven. The AC–DC line shows the balance between you and your relationships; the MC–IC line, between your work and your roots.</span></div>
-<div><b>Planets</b><span>The bright dot on the inner edge of the ring is the planet’s exact place, with its symbol and degree next to it. A red <em>R</em> means it was retrograde when you were born.</span></div>
-<div><b>The lines and the Moon in the middle</b><span>The lines are the angles between planets: blue ones flow, red ones push you to act, a dashed line asks for small adjustments. The thicker the line, the stronger the contact. The disc in the center is the Moon exactly as it looked when you were born.</span></div>
+<div><b>Planets</b><span>The bright dot on the inner edge of the ring is the planet’s exact place, with its symbol and degree next to it. A red <em>R</em> means it was retrograde when you were born. The smaller symbols are the lunar nodes, Lilith, Chiron and the asteroids; on a phone they sit next to the inner ring.</span></div>
+<div><b>The lines and the Moon in the middle</b><span>The lines are the angles between planets: blue ones flow, red ones push you to act, a dashed line asks for small adjustments. The small mark on each line names the aspect: △ trine, ✶ sextile, □ square, ☍ opposition, ⚻ quincunx. A gold arc on the edge joins planets that sit side by side (a conjunction). The thicker the line, the stronger the contact. The disc in the center is the Moon exactly as it looked when you were born.</span></div>
 </div>
 </details>
 </section>
@@ -684,6 +684,8 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
   function $(id){ return document.getElementById(id); }
   function pad(n){ return (n<10?"0":"")+n; }
   function temiz(a){ return String(a||"").replace(" (yaklaşık)",""); }
+  function nci(n){ return n+(n===1?"st":n===2?"nd":n===3?"rd":"th")+" house"; }
+  function koseAd(a){ return a==="AC"?"Ascendant":a==="MC"?"Midheaven":a; }   // köşelerin listelerdeki adı
   function tarihEn(t){ var m=/^(\d{2})\.(\d{2})\.(\d{4})$/.exec(t||""); return m?["January","February","March","April","May","June","July","August","September","October","November","December"][m[2]-1]+" "+(+m[1])+", "+m[3]:(t||""); }
   function dm(x){ var d=Math.floor(x), m=Math.round((x-d)*60); if(m===60){m=0;d++;} return d+"°"+pad(m)+"′"; }
   function opt(sel, val, text, selected){ var o=document.createElement("option"); o.value=val; o.textContent=text; if(selected)o.selected=true; sel.appendChild(o); }
@@ -720,7 +722,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
   // Ücretsiz araç yalnızca her noktanın HERKES için aynı olan genel amacını gösterir.
   // Burca, eve ve açılara göre kişisel yorum ücretli raporlardadır.
   function amacHTML(p, ad){
-    var y=p.amac||p.yorum, anl=PL[ad]||PL[p.ad]||null, s='';
+    var y=null, anl=PL[ad]||PL[p.ad]||null, s='';   // sunucunun genel açıklaması Türkçe: İngilizce sayfada kendi sözlüğümüz
     if(y && y.baslik) s='<p class="yz-soru"><b>'+y.baslik+'</b><span>'+y.soru+'</span></p>';
     else if(anl && anl[0]) s='<p class="yz-soru"><b>'+(ad||p.ad)+'</b><span>'+anl[0].charAt(0).toUpperCase()+anl[0].slice(1)+'. '+(anl[1]||'')+'</span></p>';
     return s;
@@ -741,11 +743,11 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
     var p=gezegenBul(ad); if(!p) return;
     var d=$("detay"), anl=PL[ad]||["",""], saatVar=!VERI.dogumBilgi.saatBilinmiyor;
     var s='<button class="hs-kapat" type="button" aria-label="Close">×</button><h3>'+(PL_GLYPH[ad]||"")+' '+ad+' — '+(SIGN_GLYPH[p.burc]||"")+' '+p.burc+' '+dm(p.derece)+(p.retro?' ℞':'')+'</h3>';
-    s+='<span class="etiket">'+p.burc+'</span>'+(saatVar&&p.ev?'<span class="etiket">'+p.ev+'H</span>':'')+(p.retro?'<span class="etiket">retrograde (℞)</span>':'');
+    s+='<span class="etiket">'+p.burc+'</span>'+(saatVar&&p.ev?'<span class="etiket">'+nci(p.ev)+'</span>':'')+(p.retro?'<span class="etiket">retrograde (℞)</span>':'');
     s+=amacHTML(p, ad)+RAPOR_CAGRI;
     var al=acilariOf(ad);
     if(al.length){ s+='<p style="margin-bottom:2px"><b>Aspects</b></p><ul>';
-      al.forEach(function(a,i){ var o=temiz(a.a)===ad?temiz(a.b):temiz(a.a); s+='<li data-i="'+VERI.acilar.indexOf(a)+'"><span style="color:'+ASP_COLOR[a.aspect]+'">'+(ASP_GLYPH[a.aspect]||"")+'</span> '+a.aspect+' '+(PL_GLYPH[o]||"")+' '+o+' — '+a.orb.toFixed(1)+'°'+sikilik(a.orb)+'</li>'; });
+      al.forEach(function(a,i){ var o=temiz(a.a)===ad?temiz(a.b):temiz(a.a); s+='<li data-i="'+VERI.acilar.indexOf(a)+'"><span style="color:'+ASP_COLOR[a.aspect]+'">'+(ASP_GLYPH[a.aspect]||"")+'</span> '+a.aspect+' '+(PL_GLYPH[o]||"")+' '+koseAd(o)+' — '+a.orb.toFixed(1)+'°'+sikilik(a.orb)+'</li>'; });
       s+='</ul>'; }
     d.innerHTML=s; d.hidden=false;
     d.querySelector(".hs-kapat").onclick=function(){ d.hidden=true; carkOdak(null); satirIsaret(null); };
@@ -756,7 +758,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 
   function aciDetay(a, kaydir){
     var d=$("acidetay"), A=temiz(a.a), B=temiz(a.b), n=ACI[a.aspect]||["",""];
-    var s='<button class="hs-kapat" type="button" aria-label="Close">×</button><h3>'+(PL_GLYPH[A]||"")+' '+A+' <span style="color:'+ASP_COLOR[a.aspect]+'">'+(ASP_GLYPH[a.aspect]||"")+'</span> '+(PL_GLYPH[B]||"")+' '+B+'</h3>';
+    var s='<button class="hs-kapat" type="button" aria-label="Close">×</button><h3>'+(PL_GLYPH[A]||"")+' '+koseAd(A)+' <span style="color:'+ASP_COLOR[a.aspect]+'">'+(ASP_GLYPH[a.aspect]||"")+'</span> '+(PL_GLYPH[B]||"")+' '+koseAd(B)+'</h3>';
     s+='<p>'+a.aspect+' · orb '+a.orb.toFixed(1)+'°'+sikilik(a.orb)+'</p>';
     if(n[1]) s+='<p class="yz-soru"><b>'+a.aspect+'</b><span>'+n[1]+'</span></p>';
     s+='<p class="yz-rapor">See <a href="/en/astrology-aspects">what each aspect means →</a></p>';
@@ -801,7 +803,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
       if(aciFiltre!=="hepsi" && a.aspect!==aciFiltre) return;
       if(!aciHepsi && ++sayac>SINIR) return;
       var A=temiz(a.a), B=temiz(a.b), tr=document.createElement("tr");
-      tr.innerHTML='<td><span class="g">'+(PL_GLYPH[A]||"")+'</span>'+A+'</td><td><span class="g" style="color:'+ASP_COLOR[a.aspect]+'">'+(ASP_GLYPH[a.aspect]||"")+'</span>'+a.aspect+'</td><td><span class="g">'+(PL_GLYPH[B]||"")+'</span>'+B+'</td><td>'+a.orb.toFixed(1)+'°'+sikilik(a.orb)+'</td>';
+      tr.innerHTML='<td><span class="g">'+(PL_GLYPH[A]||"")+'</span>'+koseAd(A)+'</td><td><span class="g" style="color:'+ASP_COLOR[a.aspect]+'">'+(ASP_GLYPH[a.aspect]||"")+'</span>'+a.aspect+'</td><td><span class="g">'+(PL_GLYPH[B]||"")+'</span>'+koseAd(B)+'</td><td>'+a.orb.toFixed(1)+'°'+sikilik(a.orb)+'</td>';
       tr.onclick=function(){ aciDetay(a, true); };
       tb.appendChild(tr);
     });
@@ -811,7 +813,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
   }
   function izgaraKur(){
     var t=$("izgara"); t.innerHTML="";
-    var adlar=(VERI.gezegenler||[]).map(function(p){ return temiz(p.ad); });
+    var adlar=(VERI.gezegenler||[]).map(function(p){ return temiz(p.ad); }); if((VERI.acilar||[]).some(function(a){ return a.eksen; })) adlar.push("AC","MC");
     var harita={}; (VERI.acilar||[]).forEach(function(a,i){ harita[temiz(a.a)+"|"+temiz(a.b)]=i; harita[temiz(a.b)+"|"+temiz(a.a)]=i; });
     for(var r=0;r<adlar.length;r++){
       var tr=document.createElement("tr");
@@ -862,7 +864,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
     if(sik) kart("Tightest planetary aspect", (PL_GLYPH[temiz(sik.a)]||"")+" "+temiz(sik.a)+" "+ASP_GLYPH[sik.aspect]+" "+(PL_GLYPH[temiz(sik.b)]||"")+" "+temiz(sik.b), sik.aspect+", orb "+sik.orb.toFixed(1)+"° — one of the most prominent contacts in your chart.");
     var ret=ana.filter(function(p){ return p.retro; }).map(function(p){ return temiz(p.ad); });
     kart("Retrograde planets", ret.length ? ret.length+" ℞" : "None", ret.length ? ret.join(", ")+": these themes turn inward first and, over time, gain a depth that's all your own." : "Your planets' energy flows directly and outward.");
-    var uy=0, se=0; (VERI.acilar||[]).forEach(function(a){ if(a.ek) return; if(a.aspect==="Üçgen"||a.aspect==="Sekstil") uy++; if(a.aspect==="Kare"||a.aspect==="Karşıt") se++; });
+    var uy=0, se=0; (VERI.acilar||[]).forEach(function(a){ if(a.ek||a.eksen) return; if(a.aspect==="Üçgen"||a.aspect==="Sekstil") uy++; if(a.aspect==="Kare"||a.aspect==="Karşıt") se++; });
     kart("Aspect balance", uy+" harmonious · "+se+" challenging", uy>=se ? "Flow and ease dominate your chart; your talents come out naturally." : "Tension and action dominate your chart; challenges become an engine that helps you grow.");
   }
 
@@ -886,8 +888,8 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
     if(data.yukselen) L.push("Ascendant: "+data.yukselen.burc+" "+dm(data.yukselen.derece)+(data.mc?" · MC: "+data.mc.burc+" "+dm(data.mc.derece):""));
     L.push("");
     L.push("Planets and points:");
-    (data.gezegenler||[]).forEach(function(p){ L.push("- "+temiz(p.ad)+": "+p.burc+" "+dm(p.derece)+(data.evler&&p.ev?" · "+p.ev+"H":"")+(p.retro&&temiz(p.ad).indexOf("Düğüm")<0?" · retrograde":"")); });
-    if(data.ekNoktalar&&data.ekNoktalar.length){ L.push(""); L.push("Extra points (Astro Yuvam, calculated from JPL orbits):"); data.ekNoktalar.forEach(function(p){ L.push("- "+p.ad+": "+p.burc+" "+dm(p.derece)+(data.evler&&p.ev?" · "+p.ev+"H":"")+(p.retro?" · retrograde":"")); }); }
+    (data.gezegenler||[]).forEach(function(p){ L.push("- "+temiz(p.ad)+": "+p.burc+" "+dm(p.derece)+(data.evler&&p.ev?" · "+nci(p.ev):"")+(p.retro&&temiz(p.ad).indexOf("Düğüm")<0?" · retrograde":"")); });
+    if(data.ekNoktalar&&data.ekNoktalar.length){ L.push(""); L.push("Extra points (Astro Yuvam, calculated from JPL orbits):"); data.ekNoktalar.forEach(function(p){ L.push("- "+p.ad+": "+p.burc+" "+dm(p.derece)+(data.evler&&p.ev?" · "+nci(p.ev):"")+(p.retro?" · retrograde":"")); }); }
     if(data.sabitYildizlar&&data.sabitYildizlar.length){ L.push(""); L.push("Fixed star conjunctions (within 1°): "+data.sabitYildizlar.map(function(y){ return y.yildiz+" – "+y.nokta+" ("+y.orb.toFixed(1)+"°)"; }).join(" · ")); }
     if(data.evler){ L.push(""); var tam=/Tam Burç/.test(data.evSistemi||""); L.push(tam ? "Houses (one sign per house): "+data.evler.map(function(e){ return e.ev+"H "+e.burc; }).join(" · ") : "House cusps: "+data.evler.map(function(e){ return e.ev+". "+e.burc+" "+dm(e.derece); }).join(" · ")); }
     var ac=(data.acilar||[]).filter(function(a){ return ANA.indexOf(temiz(a.a))>=0 && ANA.indexOf(temiz(a.b))>=0; }).sort(function(a,b){ return a.orb-b.orb; }).slice(0,14);
@@ -923,7 +925,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
     ekler.forEach(function(p){
       var ic;
       ic=(p.amac||p.yorum) ? amacHTML(p, p.ad) : '<p class="yz-soru"><b>'+p.ad+'</b><span>'+p.anlam.charAt(0).toUpperCase()+p.anlam.slice(1)+'. '+p.aciklama+'</span></p>';
-      var d=el("div","",'<span class="ek-k">'+p.kod+'</span><b>'+p.ad+'</b><small>'+(SIGN_GLYPH[p.burc]||"")+' '+p.burc+' '+dm(p.derece)+(p.retro?' ℞':'')+(saatVar&&p.ev?' · '+p.ev+'H':'')+'</small>'+ic);
+      var d=el("div","",'<span class="ek-k">'+p.kod+'</span><b>'+p.ad+'</b><small>'+(SIGN_GLYPH[p.burc]||"")+' '+p.burc+' '+dm(p.derece)+(p.retro?' ℞':'')+(saatVar&&p.ev?' · '+nci(p.ev):'')+'</small>'+ic);
       d.onclick=function(){ gezegenDetay(p.ad); var c=$("cark"); if(c.scrollIntoView) c.scrollIntoView({behavior:"smooth",block:"start"}); };
       kutu.appendChild(d);
     });
@@ -1013,7 +1015,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
     var kutu=$("evfark"); if(!onceki||!yeni||!onceki.evler||!yeni.evler){ kutu.hidden=true; return; }
     var eski={}; (onceki.gezegenler||[]).forEach(function(p){ eski[temiz(p.ad)]=p.ev; });
     var degisen=(yeni.gezegenler||[]).filter(function(p){ var a=temiz(p.ad); return ANA.indexOf(a)>=0 && eski[a]!=null && eski[a]!==p.ev; })
-      .map(function(p){ var a=temiz(p.ad); return (PL_GLYPH[a]||"")+" "+a+" "+eski[a]+"H → "+p.ev+"H"; });
+      .map(function(p){ var a=temiz(p.ad); return (PL_GLYPH[a]||"")+" "+a+" "+nci(eski[a])+" → "+nci(p.ev); });
     var bas="<b>"+EV_AD[evA]+" → "+EV_AD[evB]+":</b> ";
     kutu.innerHTML = bas + (degisen.length ? "planets that changed house — "+degisen.join(", ")+". The planets' signs and aspects don't change at all; only the area of life (house) they work in does."
       : "no main planet changed house. In this chart both systems show the same areas of life; only the house cusp degrees are different.");

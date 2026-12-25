@@ -8,11 +8,11 @@
   try{ secili=localStorage.getItem(ANAHTAR); }catch(e){} if(!KUTU[secili]) secili=null;
   function renk(){ return secili||(document.documentElement.getAttribute("data-tema")==="acik"?"atlas":"gece"); }
   function betik(u){ return new Promise(function(ok,no){ var s=document.createElement("script"); s.src=u; s.onload=ok; s.onerror=no; document.head.appendChild(s); }); }
-  function yukle(){ return soz||(soz=Promise.all([window.AYCARK?0:betik("/cark4.js?v=1"),window.AYGOK?0:betik("/gok-kubbesi.js?v=1")]).catch(function(e){ soz=null; throw e; })); }
+  function yukle(){ return soz||(soz=Promise.all([window.AYCARK?0:betik("/cark4.js?v=2"),window.AYGOK?0:betik("/gok-kubbesi.js?v=2")]).catch(function(e){ soz=null; throw e; })); }
   var BURC_EN=["ARIES","TAURUS","GEMINI","CANCER","LEO","VIRGO","LIBRA","SCORPIO","SAGITTARIUS","CAPRICORN","AQUARIUS","PISCES"];
   function svg(data,tam){
     if(!window.AYCARK||!data||!data.cark4) return "";
-    var o={ gorunum:renk(), telefon:!tam&&Math.min(window.innerWidth,screen.width||9999)<600, saatVar:!!data.yukselen, title:en?"Birth chart wheel":"Doğum haritası çarkı" }; if(en) o.burcAdlari=BURC_EN;
+    var o={ gorunum:renk(), telefon:!tam&&Math.min(window.innerWidth,screen.width||9999)<600, saatVar:!!data.yukselen, yanAcik:true, title:en?"Birth chart wheel":"Doğum haritası çarkı" }; if(en) o.burcAdlari=BURC_EN;
     return window.AYCARK.ciz(data.cark4,o);
   }
   // çarkı kutuya koyar; hazır değilse false döner (sayfa eski çizimi gösterir)

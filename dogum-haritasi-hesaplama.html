@@ -351,7 +351,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
   .chartbox.yeni{padding:0;border-radius:22px;max-width:860px;margin-left:auto;margin-right:auto;transition:background .3s}
   .chartbox.yeni.buyuk{max-width:none}.chartbox.yeni.buyuk svg{width:1000px}
   @media(max-width:560px){.chartbox.yeni{margin-left:-12px;margin-right:-12px;border-radius:18px}}
-  .chartbox.f-hepsi .cw-yan,.chartbox.odak .cw-yan{display:inline}
+  .chartbox.f-ana [data-b="AC"],.chartbox.f-ana [data-b="MC"]{display:none}
   .ck-palet{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;margin:2px 0 12px}
   .ck-b{font-size:.82rem;color:var(--muted);margin-right:4px}
   .ck-d{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:transparent;color:var(--cream);border-radius:22px;padding:5px 13px 5px 6px;font:inherit;font-size:.86rem;cursor:pointer;min-height:40px}
@@ -419,7 +419,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 .ay-kt-l a:hover{border-color:#d9b96a}
 .ay-kt .ay-ro{margin-top:0}
 </style>
-<script src="/harita-gorsel.js?v=1" defer></script>
+<script src="/harita-gorsel.js?v=2" defer></script>
 <script src="/dogum-giris.js" defer></script>
 <script src="/ek-katalog.js" defer></script>
 <script src="/ek-secim.js" defer></script>
@@ -607,8 +607,8 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
         <div class="hs-rg">
           <div><b>Dış halka: 12 burç</b><span>Rengi elementini gösterir: kırmızı ateş, yeşil toprak, mavi hava, turkuaz su. İçinde gezegenin ya da yükselenin olan burçlar daha parlaktır. Halkanın dışındaki küçük sayılar evlerin başladığı derecelerdir. Bir burcun içinde hiç ev başlamıyorsa o burç <em>kuşatılmış</em> demektir.</span></div>
           <div><b>AC, DC, MC ve IC</b><span>Soldaki AC yükselenin, üstteki MC Tepe Noktan. AC–DC çizgisi kendin ile ilişkilerin, MC–IC çizgisi işin ile kökün arasındaki dengeyi gösterir.</span></div>
-          <div><b>Gezegenler</b><span>Halkanın iç kenarındaki parlak nokta gezegenin tam yeridir. Yanında simgesi ve derecesi yazar. Kırmızı <em>R</em>, doğduğun anda geri gidiyordu demektir.</span></div>
-          <div><b>Ortadaki çizgiler ve Ay</b><span>Çizgiler gezegenlerin birbiriyle açısıdır: mavi olanlar kolay akar, kırmızı olanlar zorlar ama harekete geçirir, kesik çizgi ince ayar ister. Çizgi ne kadar kalınsa etkisi o kadar güçlüdür. Tam ortadaki daire, doğduğun andaki Ay'ın gerçek hâli.</span></div>
+          <div><b>Gezegenler</b><span>Halkanın iç kenarındaki parlak nokta gezegenin tam yeridir. Yanında simgesi ve derecesi yazar. Kırmızı <em>R</em>, doğduğun anda geri gidiyordu demektir. Küçük simgeler Ay düğümleri, Lilith, Kiron ve asteroitlerdir; telefonda içteki halkanın kenarında dururlar.</span></div>
+          <div><b>Ortadaki çizgiler ve Ay</b><span>Çizgiler gezegenlerin birbiriyle açısıdır: mavi olanlar kolay akar, kırmızı olanlar zorlar ama harekete geçirir, kesik çizgi ince ayar ister. Üstlerindeki küçük işaret açının türüdür: △ üçgen, ✶ sekstil, □ kare, ☍ karşıt, ⚻ quincunx. Kenardaki altın yay yan yana duran gezegenleri (kavuşum) bağlar. Çizgi ne kadar kalınsa etkisi o kadar güçlüdür. Tam ortadaki daire, doğduğun andaki Ay'ın gerçek hâli.</span></div>
         </div>
 </details>
     </section>
@@ -888,6 +888,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
   function $(id){ return document.getElementById(id); }
   function pad(n){ return (n<10?"0":"")+n; }
   function temiz(a){ return String(a||"").replace(" (yaklaşık)",""); }
+  function koseAd(a){ return a==="AC"?"Yükselen":a==="MC"?"Tepe Noktası":a; }   // köşelerin listelerdeki adı
   function dm(x){ var d=Math.floor(x), m=Math.round((x-d)*60); if(m===60){m=0;d++;} return d+"°"+pad(m)+"′"; }
   function opt(sel, val, text, selected){ var o=document.createElement("option"); o.value=val; o.textContent=text; if(selected)o.selected=true; sel.appendChild(o); }
   function el(tag, cls, html){ var e=document.createElement(tag); if(cls)e.className=cls; if(html!=null)e.innerHTML=html; return e; }
@@ -948,7 +949,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
     s+=amacHTML(p, ad)+RAPOR_CAGRI;
     var al=acilariOf(ad);
     if(al.length){ s+='<p style="margin-bottom:2px"><b>Açıları</b></p><ul>';
-      al.forEach(function(a,i){ var o=temiz(a.a)===ad?temiz(a.b):temiz(a.a); s+='<li data-i="'+VERI.acilar.indexOf(a)+'"><span style="color:'+ASP_COLOR[a.aspect]+'">'+(ASP_GLYPH[a.aspect]||"")+'</span> '+a.aspect+' '+(PL_GLYPH[o]||"")+' '+o+' — '+a.orb.toFixed(1)+'°'+sikilik(a.orb)+'</li>'; });
+      al.forEach(function(a,i){ var o=temiz(a.a)===ad?temiz(a.b):temiz(a.a); s+='<li data-i="'+VERI.acilar.indexOf(a)+'"><span style="color:'+ASP_COLOR[a.aspect]+'">'+(ASP_GLYPH[a.aspect]||"")+'</span> '+a.aspect+' '+(PL_GLYPH[o]||"")+' '+koseAd(o)+' — '+a.orb.toFixed(1)+'°'+sikilik(a.orb)+'</li>'; });
       s+='</ul>'; }
     d.innerHTML=s; d.hidden=false;
     d.querySelector(".hs-kapat").onclick=function(){ d.hidden=true; carkOdak(null); satirIsaret(null); };
@@ -959,7 +960,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 
   function aciDetay(a, kaydir){
     var d=$("acidetay"), A=temiz(a.a), B=temiz(a.b), n=ACI[a.aspect]||["",""];
-    var s='<button class="hs-kapat" type="button" aria-label="Kapat">×</button><h3>'+(PL_GLYPH[A]||"")+' '+A+' <span style="color:'+ASP_COLOR[a.aspect]+'">'+(ASP_GLYPH[a.aspect]||"")+'</span> '+(PL_GLYPH[B]||"")+' '+B+'</h3>';
+    var s='<button class="hs-kapat" type="button" aria-label="Kapat">×</button><h3>'+(PL_GLYPH[A]||"")+' '+koseAd(A)+' <span style="color:'+ASP_COLOR[a.aspect]+'">'+(ASP_GLYPH[a.aspect]||"")+'</span> '+(PL_GLYPH[B]||"")+' '+koseAd(B)+'</h3>';
     s+='<p>'+a.aspect+' · orb '+a.orb.toFixed(1)+'°'+sikilik(a.orb)+'</p>';
     if(n[1]) s+='<p class="yz-soru"><b>'+a.aspect+'</b><span>'+n[1]+'</span></p>';
     s+='<p class="yz-rapor">Bu açının sana özel yorumu <a href="/dogum-haritasi-analizi">Haritanı Tanı raporunda →</a></p>';
@@ -1004,7 +1005,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
       if(aciFiltre!=="hepsi" && a.aspect!==aciFiltre) return;
       if(!aciHepsi && ++sayac>SINIR) return;
       var A=temiz(a.a), B=temiz(a.b), tr=document.createElement("tr");
-      tr.innerHTML='<td><span class="g">'+(PL_GLYPH[A]||"")+'</span>'+A+'</td><td><span class="g" style="color:'+ASP_COLOR[a.aspect]+'">'+(ASP_GLYPH[a.aspect]||"")+'</span>'+a.aspect+'</td><td><span class="g">'+(PL_GLYPH[B]||"")+'</span>'+B+'</td><td>'+a.orb.toFixed(1)+'°'+sikilik(a.orb)+'</td>';
+      tr.innerHTML='<td><span class="g">'+(PL_GLYPH[A]||"")+'</span>'+koseAd(A)+'</td><td><span class="g" style="color:'+ASP_COLOR[a.aspect]+'">'+(ASP_GLYPH[a.aspect]||"")+'</span>'+a.aspect+'</td><td><span class="g">'+(PL_GLYPH[B]||"")+'</span>'+koseAd(B)+'</td><td>'+a.orb.toFixed(1)+'°'+sikilik(a.orb)+'</td>';
       tr.onclick=function(){ aciDetay(a, true); };
       tb.appendChild(tr);
     });
@@ -1014,7 +1015,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
   }
   function izgaraKur(){
     var t=$("izgara"); t.innerHTML="";
-    var adlar=(VERI.gezegenler||[]).map(function(p){ return temiz(p.ad); });
+    var adlar=(VERI.gezegenler||[]).map(function(p){ return temiz(p.ad); }); if((VERI.acilar||[]).some(function(a){ return a.eksen; })) adlar.push("AC","MC");
     var harita={}; (VERI.acilar||[]).forEach(function(a,i){ harita[temiz(a.a)+"|"+temiz(a.b)]=i; harita[temiz(a.b)+"|"+temiz(a.a)]=i; });
     for(var r=0;r<adlar.length;r++){
       var tr=document.createElement("tr");
@@ -1065,7 +1066,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
     if(sik) kart("En sıkı gezegen açısı", (PL_GLYPH[temiz(sik.a)]||"")+" "+temiz(sik.a)+" "+ASP_GLYPH[sik.aspect]+" "+(PL_GLYPH[temiz(sik.b)]||"")+" "+temiz(sik.b), sik.aspect+", orb "+sik.orb.toFixed(1)+"° — haritanın en belirgin temaslarından biri.");
     var ret=ana.filter(function(p){ return p.retro; }).map(function(p){ return temiz(p.ad); });
     kart("Geri hareketteki gezegenler", ret.length ? ret.length+" gezegen ℞" : "Hiçbiri", ret.length ? ret.join(", ")+": bu temalar önce içe döner, zamanla sana özgü bir derinlik kazanır." : "Gezegenlerin enerjisi doğrudan, dışa dönük akıyor.");
-    var uy=0, se=0; (VERI.acilar||[]).forEach(function(a){ if(a.ek) return; if(a.aspect==="Üçgen"||a.aspect==="Sekstil") uy++; if(a.aspect==="Kare"||a.aspect==="Karşıt") se++; });
+    var uy=0, se=0; (VERI.acilar||[]).forEach(function(a){ if(a.ek||a.eksen) return; if(a.aspect==="Üçgen"||a.aspect==="Sekstil") uy++; if(a.aspect==="Kare"||a.aspect==="Karşıt") se++; });
     kart("Açı dengesi", uy+" uyumlu · "+se+" zorlayıcı", uy>=se ? "Haritanda akış ve kolaylık ağır basıyor; yeteneklerin kendiliğinden ortaya çıkar." : "Haritanda gerilim ve eylem ağır basıyor; zorluklar seni büyüten bir motora dönüşür.");
   }
 
