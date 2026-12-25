@@ -64,7 +64,7 @@
     if (onb[key]) return onb[key];
     function servis() {
       return fetch("https://geocoding-api.open-meteo.com/v1/search?name=" + encodeURIComponent(parca[0]) + "&count=30&language=tr&format=json").then(function (r) { return r.json(); }).then(function (j) {
-        var ek = p.slice(1), en = null, puan = 0, ing = null; try { ing = new Intl.DisplayNames(["en"], { type: "region" }); } catch (e) {}
+        var KIS = { abd: "amerika birlesik devletleri", usa: "amerika birlesik devletleri", us: "amerika birlesik devletleri", amerika: "amerika birlesik devletleri", ingiltere: "birlesik krallik", england: "birlesik krallik", uk: "birlesik krallik", iskocya: "birlesik krallik", kktc: "kibris" }, ek = p.slice(1).map(function (x) { return KIS[x] || x; }), en = null, puan = 0, ing = null; try { ing = new Intl.DisplayNames(["en"], { type: "region" }); } catch (e) {}
         (j && j.results || []).forEach(function (r) {
           if (r.latitude == null || !r.timezone || (r.feature_code && !/^PPL/.test(r.feature_code))) return;
           var ad = sade(r.name), u = ad === p[0] || ad.indexOf(p[0] + " ") === 0, c = [r.country, r.admin1, r.admin2, r.country_code, ing && r.country_code ? ing.of(r.country_code) : ""].map(sade), e = ek.filter(function (x) { return c.indexOf(x) >= 0; }).length;
