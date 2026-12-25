@@ -29,7 +29,7 @@
     var D = Math.min(7, Math.floor(yas / 10)), sira = ["A", "AB", "B", "BC", "C", "CD", "D", "DA"];
     if (yas >= 0 && yas < 80) { var p = P(sira[D]); s += '<circle cx="' + f1(p[0]) + '" cy="' + f1(p[1]) + '" r="' + (D % 2 ? 33 : 41) + '" fill="none" stroke="#ff9fb6" stroke-width="2.4" stroke-dasharray="5 5"/>'; }
     sira.forEach(function (k, i) { var x = Y[k][0], y = Y[k][1]; s += '<text x="' + f1(c + x * (R + 62)) + '" y="' + f1(c + y * (R + 62) + (y ? 5 : 58)) + '" text-anchor="middle" font-size="16" fill="#b9aecb">' + i * 10 + " yaş</text>"; });
-    s += '<g font-size="19" font-weight="600" fill="#e7cf95" text-anchor="middle"><text x="350" y="36">Yetenek</text><text x="350" y="684">Hayat dersin</text><text x="74" y="296">Kişilik</text><text x="622" y="296">Soydan gelen</text></g>';
+    s += '<g font-size="19" font-weight="600" fill="#e7cf95" text-anchor="middle"><text x="350" y="36">Yetenek</text><text x="350" y="684">Hayat dersin</text><text x="74" y="296">Kişilik</text><text x="600" y="294">Soydan gelen</text></g>';
     return s + "</svg>";
   }
   function oku(n, i) { var e = document.querySelectorAll("#arkana-" + n + " p")[i || 0]; return e ? e.textContent.trim() : ""; }
