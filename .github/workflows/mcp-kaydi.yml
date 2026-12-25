@@ -1,0 +1,76 @@
+name: MCP Kaydı
+
+# Astro Yuvam eklentisini resmî MCP kaydına (registry.modelcontextprotocol.io) yazar.
+# .github/mcp/server.json değişince çalışır. Yayınlanan sürüm silinemez; değişiklik için "version" artırılır.
+# Alan adı kanıtı için her seferinde yeni bir anahtar üretilir: açık yarısı siteye konur, gizli yarısı
+# yalnızca bu çalışmanın geçici klasöründe durur, hiçbir yere kaydedilmez.
+on:
+  push:
+    branches: [main]
+    paths: [".github/mcp/server.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-guncelleme
+  cancel-in-progress: false
+
+jobs:
+  kaydet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Siteyi al
+        uses: actions/checkout@v4
+
+      - name: Eklenti sunucusu ayakta mı
+        run: |
+          URL=$(jq -r '.remotes[0].url' .github/mcp/server.json)
+          curl -fsS --retry 5 --retry-delay 15 --retry-all-errors -m 90 -X POST "$URL" \
+            -H 'content-type: application/json' -H 'accept: application/json, text/event-stream' \
+            -d '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"astroyuvam-kontrol","version":"1"}}}' | head -c 600
+
+      - name: Kayıt aracını indir
+        run: |
+          mkdir -p "$RUNNER_TEMP/kayit" && cd "$RUNNER_TEMP/kayit"
+          curl -fsSL https://github.com/modelcontextprotocol/registry/releases/download/v1.8.5/mcp-publisher_linux_amd64.tar.gz | tar xz mcp-publisher
+          ./mcp-publisher --help | head -20
+          cp "$GITHUB_WORKSPACE/.github/mcp/server.json" .
+          ./mcp-publisher validate server.json || ./mcp-publisher validate
+
+      - name: Alan adı kanıtını siteye koy
+        run: |
+          cd "$RUNNER_TEMP/kayit"
+          openssl genpkey -algorithm Ed25519 -out key.pem
+          ACIK=$(openssl pkey -in key.pem -pubout -outform DER | tail -c 32 | base64)
+          mkdir -p "$GITHUB_WORKSPACE/.well-known"
+          echo "v=MCPv1; k=ed25519; p=${ACIK}" > "$GITHUB_WORKSPACE/.well-known/mcp-registry-auth"
+          cd "$GITHUB_WORKSPACE"
+          git config user.name "Claude"; git config user.email "noreply@anthropic.com"
+          git add .well-known/mcp-registry-auth
+          git commit -m "MCP kaydı: alan adı doğrulama dosyası"
+          git pull --rebase origin main && git push origin HEAD:main
+
+      - name: Dosya yayına çıkana kadar bekle
+        run: |
+          BEK=$(cat .well-known/mcp-registry-auth)
+          for i in $(seq 1 60); do
+            VAR=$(curl -fsS -m 20 "https://astroyuvam.com/.well-known/mcp-registry-auth" 2>/dev/null || true)
+            [ "$VAR" = "$BEK" ] && echo "yayında ($i)" && exit 0
+            sleep 15
+          done
+          echo "dosya yayına çıkmadı"; exit 1
+
+      - name: Giriş yap ve yayınla
+        run: |
+          cd "$RUNNER_TEMP/kayit"
+          GIZLI=$(openssl pkey -in key.pem -noout -text | grep -A3 "priv:" | tail -n +2 | tr -d ' :\n')
+          echo "::add-mask::$GIZLI"
+          ./mcp-publisher login http --domain astroyuvam.com --private-key "$GIZLI"
+          ./mcp-publisher publish
+          rm -f key.pem
+
+      - name: Kaydı oku
+        run: curl -fsS "https://registry.modelcontextprotocol.io/v0/servers?search=com.astroyuvam" | jq .
