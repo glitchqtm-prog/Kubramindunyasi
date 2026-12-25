@@ -421,11 +421,11 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 </div>
 <p class="hs-alt" id="gorunum-alt">Tap a planet: its aspects light up on the wheel, and below you’ll see what it stands for. The stars behind the planets are where they really are in the sky, and the disc in the middle is the Moon as it looked when you were born.</p>
 <div class="hs-filtre" id="filtre">
-<button class="on" data-f="ana" type="button">Planet aspects</button>
-<button data-f="uyumlu" type="button">Harmonious (△ ✶)</button>
-<button data-f="sert" type="button">Challenging (□ ☍)</button>
-<button data-f="hepsi" type="button">All points</button>
-</div>
+        <button type="button" data-f="hepsi" class="on">All aspects</button>
+        <button type="button" data-f="uyumlu">Harmonious (△ ✶)</button>
+        <button type="button" data-f="sert">Challenging (□ ☍)</button>
+        <button type="button" data-f="ana">Planets only</button>
+      </div>
 <div class="hs-evsis" id="evsisbar">
 <span class="hs-evsis-b">House system</span>
 <div aria-label="House system" class="hs-filtre" id="evsecim" role="group">
@@ -465,6 +465,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 <h2>The Sky When You Were Born</h2>
 <p class="hs-alt">This is what you would have seen, looking up from the place you were born. Slide the hour, tap a planet, share it as a story.</p>
 <div id="gokkutu"></div>
+<p class="hs-alt" style="text-align:center;margin-top:16px">Want the sky of the night you met, or the minute your baby was born? Open <a href="/en/sky-when-i-was-born">The Sky When You Were Born</a>.</p>
 </section>
 
 <section class="hs-blok">
@@ -953,7 +954,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
     VERI=data; ekHazirla(data);
     var d=data.dogumBilgi||{}, yer=String((window.SON_YER)||d.yer||"");
     $("ozet").textContent=(d.isim?d.isim+" — ":"")+tarihEn(d.tarih)+(d.saat?(" • "+d.saat):" • no birth time")+(yer?(" • "+yer):"")+((data.zodyakKod&&data.zodyakKod!=="tropikal")?(" • "+data.zodyak):"");
-    SON_CIZIMLER=Object.assign({ dairesel:data.cark||"", guney:data.hintGuney||"", kuzey:data.hintKuzey||"", dial:data.dial||"" }, data.sanat||{}); AKTIF_GORUNUM="dairesel"; carkFiltre="ana";
+    SON_CIZIMLER=Object.assign({ dairesel:data.cark||"", guney:data.hintGuney||"", kuzey:data.hintKuzey||"", dial:data.dial||"" }, data.sanat||{}); AKTIF_GORUNUM="dairesel"; carkFiltre="hepsi";
     var gb=document.querySelectorAll("#gorunum button, #gorunum2 button"); for(var gi=0;gi<gb.length;gi++) gb[gi].classList.toggle("on", gb[gi].getAttribute("data-g")==="dairesel"); if($("oynat")) $("oynat").style.display="none";
     var box=$("cark"); box.className="chartbox"+(box.classList.contains("yeni")?" yeni":""); $("buyut").textContent="🔍 Enlarge"; ["filtre","acifiltre"].forEach(function(k){ var bs=$(k).querySelectorAll("button"); for(var i=0;i<bs.length;i++) bs[i].classList.toggle("on", i===0); }); $("detay").hidden=true; $("acidetay").hidden=true;
     gorunumGorunurluk();
@@ -963,7 +964,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
     $("evsisbar").classList.toggle("kapali", !data.evler);
     goster($("result")); if(!sessiz && $("result").scrollIntoView) $("result").scrollIntoView({behavior:"smooth",block:"start"});
   }
-  var carkFiltre="ana";
+  var carkFiltre="hepsi";
   function filtreKur(kutuId, fn){ var k=$(kutuId); k.addEventListener("click", function(e){ var b=e.target.closest("button"); if(!b) return; var bs=k.querySelectorAll("button"); for(var i=0;i<bs.length;i++) bs[i].classList.toggle("on", bs[i]===b); fn(b.getAttribute("data-f")); }); }
   filtreKur("filtre", function(f){ var c=$("cark"); c.classList.remove("f-uyumlu","f-sert","f-ana","f-hepsi"); carkFiltre=f; c.classList.add("f-"+f); });
   filtreKur("acifiltre", function(f){ aciFiltre=f; acilarDoldur(); });

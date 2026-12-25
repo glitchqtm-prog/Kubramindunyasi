@@ -118,6 +118,7 @@
   var GRUPLAR = [
     { baslik:"Gökyüzü & Ay", items:[
       { href:"/dogum-haritasi-hesaplama", ad:"✦ Doğum Haritası", alt:"Haritanı ücretsiz çıkar" },
+      { href:"/dogdugun-gun-gokyuzu", ad:"✦ Doğduğun Gün Gökyüzü", alt:"O anın gerçek yıldız haritası" },
       { href:"/gokyuzu",        ad:"✦ Gökyüzü",                alt:"Şu an gökyüzü & günün fısıltısı" },
       { href:"/bugun-gokyuzu",  ad:"✦ Bugün Gökyüzü",          alt:"Gezegen dereceleri, retrolar, dolunay takvimi" },
       { href:"/ay-takvimi",     ad:"✦ Ay Takvimi",             alt:"Bugünün ay evresi ve ritüeli" },
@@ -158,7 +159,7 @@
       { href:"/hakkimizda", ad:"✦ Astro Yuvam Nedir?", alt:"Nasıl hesaplıyoruz, nasıl yazıyoruz" },
       { href:"/iletisim", ad:"✦ Bize Yaz", alt:"Sorunu yaz, e-postana cevap verelim" },
       { href:"/fiyatlar", ad:"✦ Rapor Fiyatları", alt:"24 rapor, fiyat ve sayfa sayısı" },
-      { href:"/ucretsiz-astroloji-araclari", ad:"✦ Tüm Ücretsiz Araçlar", alt:"39 araç, üyelik gerekmez" },
+      { href:"/ucretsiz-astroloji-araclari", ad:"✦ Tüm Ücretsiz Araçlar", alt:"40 araç, üyelik gerekmez" },
       { href:"/astroloji-uygulamasi", ad:"✦ Astro Yuvam Uygulaması", alt:"Telefona ekle, ChatGPT'de kullan" },
       { href:"/astroloji-sitesi-nasil-secilir", ad:"✦ Astroloji Sitesi Nasıl Seçilir?", alt:"9 ölçüt ve site karnesi" },
       { href:"/#nasil-calisir", ad:"✦ Nasıl Çalışır?", alt:"4 adımda kişisel raporun" },

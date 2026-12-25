@@ -119,6 +119,7 @@
   var GRUPLAR = [
     { baslik:"Sky & Moon", items:[
       { href:"/en/birth-chart-calculator", ad:"✦ Birth Chart", alt:"Calculate your chart for free" },
+      { href:"/en/sky-when-i-was-born", ad:"✦ The Sky When You Were Born", alt:"The real star map of that moment" },
       { href:"/en/where-is-my-future-spouse-from", ad:"✦ Where Is My Future Spouse From?", alt:"Distance, direction and cities on a map" },
       { href:"/en/marriage-indicators-in-the-birth-chart", ad:"✦ My Marriage Indicators", alt:"7th house, Juno and Vertex calculator" },
       { href:"/en/black-moon-lilith-calculator", ad:"✦ Lilith Sign Calculator", alt:"Which sign and house is your Black Moon Lilith in?" },

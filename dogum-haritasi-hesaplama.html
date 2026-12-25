@@ -573,10 +573,10 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
       </div>
       <p class="hs-alt" id="gorunum-alt">Bir gezegene dokun: açıları çarkta öne çıkar, aşağıda neyi anlattığı açılır. Gezegenlerin arkasındaki yıldızlar gökte gerçekten oradadır, ortadaki daire de doğduğun andaki Ay.</p>
       <div class="hs-filtre" id="filtre">
-        <button type="button" data-f="ana" class="on">Gezegen açıları</button>
+        <button type="button" data-f="hepsi" class="on">Tüm açılar</button>
         <button type="button" data-f="uyumlu">Uyumlu (△ ✶)</button>
         <button type="button" data-f="sert">Zorlayıcı (□ ☍)</button>
-        <button type="button" data-f="hepsi">Tüm noktalar</button>
+        <button type="button" data-f="ana">Yalnız gezegenler</button>
       </div>
       <div class="hs-evsis" id="evsisbar">
         <span class="hs-evsis-b">Ev sistemi</span>
@@ -617,6 +617,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
       <h2>Doğduğun An Gökyüzü</h2>
       <p class="hs-alt">Doğduğun yerde başını kaldırsan tam bunu görürdün. Saati kaydır, gezegenlere dokun, istersen hikâyende paylaş.</p>
       <div id="gokkutu"></div>
+      <p class="hs-alt" style="text-align:center;margin-top:16px">Tanıştığınız akşamın ya da bebeğinin doğduğu anın göğünü de görebilirsin: <a href="/dogdugun-gun-gokyuzu">Doğduğun Gün Gökyüzü</a></p>
     </section>
 
 
@@ -1168,7 +1169,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
     VERI=data; ekHazirla(data); ucluKur(data);
     var d=data.dogumBilgi||{}, yer=String(d.yer||"").replace("Türkiye Cumhuriyeti","Türkiye");
     $("ozet").textContent=(d.isim?d.isim+" — ":"")+(d.tarih||"")+(d.saat?(" • "+d.saat):" • saat yok")+(yer?(" • "+yer):"")+((data.zodyakKod&&data.zodyakKod!=="tropikal")?(" • "+data.zodyak):"");
-    SON_CIZIMLER=Object.assign({ dairesel:data.cark||"", guney:data.hintGuney||"", kuzey:data.hintKuzey||"", dial:data.dial||"" }, data.sanat||{}); AKTIF_GORUNUM="dairesel"; carkFiltre="ana";
+    SON_CIZIMLER=Object.assign({ dairesel:data.cark||"", guney:data.hintGuney||"", kuzey:data.hintKuzey||"", dial:data.dial||"" }, data.sanat||{}); AKTIF_GORUNUM="dairesel"; carkFiltre="hepsi";
     var gb=document.querySelectorAll("#gorunum button, #gorunum2 button"); for(var gi=0;gi<gb.length;gi++) gb[gi].classList.toggle("on", gb[gi].getAttribute("data-g")==="dairesel"); if($("oynat")) $("oynat").style.display="none";
     var box=$("cark"); box.className="chartbox"+(box.classList.contains("yeni")?" yeni":""); $("buyut").textContent="🔍 Büyüt"; ["filtre","acifiltre"].forEach(function(k){ var bs=$(k).querySelectorAll("button"); for(var i=0;i<bs.length;i++) bs[i].classList.toggle("on", i===0); }); $("detay").hidden=true; $("acidetay").hidden=true;
     gorunumGorunurluk();
@@ -1178,7 +1179,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
     $("evsisbar").classList.toggle("kapali", !data.evler);
     goster($("result")); if(!sessiz && $("result").scrollIntoView) $("result").scrollIntoView({behavior:"smooth",block:"start"});
   }
-  var carkFiltre="ana";
+  var carkFiltre="hepsi";
   function filtreKur(kutuId, fn){ var k=$(kutuId); k.addEventListener("click", function(e){ var b=e.target.closest("button"); if(!b) return; var bs=k.querySelectorAll("button"); for(var i=0;i<bs.length;i++) bs[i].classList.toggle("on", bs[i]===b); fn(b.getAttribute("data-f")); }); }
   filtreKur("filtre", function(f){ var c=$("cark"); c.classList.remove("f-uyumlu","f-sert","f-ana","f-hepsi"); carkFiltre=f; c.classList.add("f-"+f); });
   filtreKur("acifiltre", function(f){ aciFiltre=f; acilarDoldur(); });
