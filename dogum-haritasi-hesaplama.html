@@ -1088,10 +1088,10 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 
   // Kısa yorumlar yalnızca harita çıkarılınca indirilir.
   function ucluKur(data){
-    if(window.AYUCLU) return AYUCLU.kur(data, SIGN_GLYPH);
+    if(window.AYUCLU) return window.AYUCLU.kur(data, SIGN_GLYPH);
     if(ucluKur.bekle){ ucluKur.bekle=data; return; }
     ucluKur.bekle=data; var s=document.createElement("script"); s.src="/uclu-yorum.js";
-    s.onload=function(){ if(window.AYUCLU) AYUCLU.kur(ucluKur.bekle, SIGN_GLYPH); ucluKur.bekle=null; };
+    s.onload=function(){ if(window.AYUCLU) window.AYUCLU.kur(ucluKur.bekle, SIGN_GLYPH); ucluKur.bekle=null; };
     s.onerror=function(){ ucluKur.bekle=null; }; document.head.appendChild(s);
   }
   // Ölçüm: yalnızca haritanın çıktığı ve analiz bağlantısına nereden gidildiği sayılır; kişisel bilgi gitmez.
