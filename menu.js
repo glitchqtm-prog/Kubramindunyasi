@@ -19,6 +19,8 @@
   function gaBaslat(){
     var GA_ID = "G-QQ0SREFL4L";
     if(window.__gaYuklendi) return;   // aynı sayfada iki kez yüklenmesin
+    // Kendi ziyaretlerimiz sayılmasın: cihazda bir kez astroyuvam.com/?benim=1 açılır (geri almak için ?benim=0)
+    try{ var bz = /[?&]benim=([01])/.exec(location.search); if(bz) localStorage.setItem("ay_benim", bz[1]); if(localStorage.getItem("ay_benim") === "1"){ window["ga-disable-" + GA_ID] = true; window.__gaYuklendi = true; window.gtag = function(){}; return; } }catch(e){}
     window.__gaYuklendi = true;
     // Sayfa GA'yı kendi <head>'inde zaten yüklüyorsa ikinci kez yükleme (aksi hâlde görüntüleme çift sayılır)
     if(typeof window.gtag === "function" || document.querySelector('script[src*="googletagmanager.com/gtag/js"]')) return;
@@ -75,7 +77,7 @@
     bar.setAttribute("aria-label","Çerez bilgilendirmesi");
     bar.innerHTML =
         '<div class="ay-cerez-in">'
-      +   '<p class="ay-cerez-tx">Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href="/gizlilik-kvkk">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.</p>'
+      +   '<p class="ay-cerez-tx">Site ve ziyaret istatistikleri için çerez kullanıyoruz. <a href="/gizlilik-kvkk">Ayrıntılar</a></p>'
       +   '<div class="ay-cerez-bt">'
       +     '<button type="button" class="ay-cerez-kabul">Tamam</button>'
       +   '</div>'
@@ -89,10 +91,29 @@
     });
   }
 
+  // ——— Rapor sayfalarında telefonda alt çubuk: fiyat ve düğme, ilk düğme ekrandan çıkınca görünür ———
+  function siparisCubugu(){
+    var ilk = document.querySelector(".dh-cta-wrap .dh-btn[href*='order?type=']"), f = ilk && ilk.parentNode.querySelector(".dh-price b");
+    if(!ilk || !f || !window.IntersectionObserver || document.getElementById("ay-alt") || !matchMedia("(max-width:760px)").matches) return;
+    var st = document.createElement("style");
+    st.textContent = "#ay-alt{position:fixed;left:0;right:0;bottom:0;z-index:900;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#0a0e1c;border-top:1px solid rgba(217,185,106,.4);transform:translateY(110%);visibility:hidden;transition:transform .28s ease,visibility .28s}#ay-alt.on{transform:none;visibility:visible}#ay-alt div{font:14px/1.3 'Segoe UI',system-ui,sans-serif;color:#b9aecb}#ay-alt b{display:block;font-size:20px;color:#f0e6d2}#ay-alt a{flex:none;min-height:48px;display:inline-flex;align-items:center;padding:0 22px;border-radius:999px;background:linear-gradient(180deg,#ecd6a0,#d9b96a);color:#17120a;font:650 16px 'Segoe UI',system-ui,sans-serif;text-decoration:none}html[data-tema=acik] #ay-alt{background:#fffaf0}html[data-tema=acik] #ay-alt b{color:#2b2233}html[data-tema=acik] #ay-alt div{color:#5d5368}body.ay-alt-var #asterna-fab{bottom:88px!important}@media (prefers-reduced-motion:reduce){#ay-alt{transition:none}}";
+    document.head.appendChild(st);
+    var c = document.createElement("div"); c.id = "ay-alt";
+    c.innerHTML = "<div><b></b>tek seferlik, 24 saatte</div><a>Raporu hazırlat</a>";
+    c.querySelector("b").textContent = f.textContent; c.querySelector("a").href = ilk.getAttribute("href");
+    document.body.appendChild(c);
+    var gor = new Set(), io = new IntersectionObserver(function(l){
+      l.forEach(function(x){ if(x.isIntersecting) gor.add(x.target); else gor.delete(x.target); });
+      var ac = !gor.size && ilk.getBoundingClientRect().bottom < 0; c.classList.toggle("on", ac); document.body.classList.toggle("ay-alt-var", ac);
+    });
+    document.querySelectorAll(".dh-btn[href*='order?type=']").forEach(function(b){ io.observe(b); });
+  }
+
   // GA herkese açık yüklenir; bant yalnızca bilgi amaçlı gösterilir.
   function cerezBaslat(){
     gaBaslat();
     cerezBandiGoster();
+    try{ siparisCubugu(); }catch(e){}
   }
 
   // ——— Giriş durumu: Supabase oturumu localStorage'da var mı? (kütüphane yüklemeden, hafif) ———

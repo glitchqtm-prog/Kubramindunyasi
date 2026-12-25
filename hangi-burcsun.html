@@ -214,7 +214,7 @@
   <h2 id="hb-tarih">Doğum Tarihine Göre Burcunu mu Arıyorsun?</h2>
   <p>Yukarıdaki test, karakterine en çok benzeyen burç enerjisini eğlencesine bulur. Asıl burcun ise doğum tarihinle belirlenir: doğduğun gün Güneş hangi burçtaysa burcun odur. Doğum tarihini yazıp burcunu, dereceni ve geçiş gününde doğduysan saatini görmek için <a href="/burc-tarihleri">Hangi tarih hangi burç?</a> sayfamıza geç. Orada gün gün burç takvimi de var.</p>
   <h3>Güneş burcu, yükselen ve Ay burcu farkı</h3>
-  <p>Güneş burcu temel kimliği ve yaşam enerjisini anlatır. <a href="/yukselen-burc-nedir">Yükselen burç</a> doğduğun anda doğu ufkunda yükselen burçtur; dışa yansıyan tavrı ve ilk izlenimi gösterir, doğum saati olmadan hesaplanamaz. <a href="/ay-burcu-nedir">Ay burcu</a> ise duygusal ihtiyaçları anlatır. Kendini “burcuma hiç benzemiyorum” diye düşünüyorsan sebep çoğu zaman güçlü bir yükselen ya da Ay burcudur.</p>
+  <p>Güneş burcu temel kimliği ve yaşam enerjisini anlatır. <a href="/yukselen-burc-hesaplama">Yükselen burç</a> doğduğun anda doğu ufkunda yükselen burçtur; dışa yansıyan tavrı ve ilk izlenimi gösterir, doğum saati olmadan hesaplanamaz. <a href="/ay-burcu-nedir">Ay burcu</a> ise duygusal ihtiyaçları anlatır. Kendini “burcuma hiç benzemiyorum” diye düşünüyorsan sebep çoğu zaman güçlü bir yükselen ya da Ay burcudur.</p>
   <h3>Test nasıl çalışıyor?</h3>
   <p>10 sorudaki her seçenek bir elemente (ateş, toprak, hava, su) ve bir niteliğe (öncü, sabit, değişken) puan verir. En yüksek element ile niteliğin kesiştiği burç sonucun olur. Örneğin ateş ve sabit öne çıkarsa sonuç Aslan'dır. Sonuç gerçek burcunla aynı çıkmayabilir; bu, haritandaki diğer yerleşimlerin sesi olabilir.</p>
   <div class="ilgili">
@@ -428,7 +428,7 @@ document.querySelectorAll(".dropdown").forEach(dd=>{
 document.addEventListener("click", e=>{ document.querySelectorAll(".dropdown.open").forEach(dd=>{ if(!dd.contains(e.target)){ dd.classList.remove("open"); dd.querySelector(".drop-btn")?.setAttribute("aria-expanded","false"); } }); });
 document.addEventListener("keydown", e=>{ if(e.key==="Escape") document.querySelectorAll(".dropdown.open").forEach(dd=>{ dd.classList.remove("open"); dd.querySelector(".drop-btn")?.setAttribute("aria-expanded","false"); }); });
 </script>
-<div id="ay-cerez" class="ac-in" role="note" aria-label="Çerez bilgilendirmesi"><div class="ay-cerez-in"><p class="ay-cerez-tx">Deneyimini iyileştirmek ve ziyaret istatistikleri için çerezler kullanıyoruz. Ayrıntılar için <a href="/gizlilik-kvkk">Gizlilik &amp; KVKK</a> metnimize göz atabilirsin.</p><div class="ay-cerez-bt"><button type="button" class="ay-cerez-kabul">Tamam</button></div></div></div>
+<div id="ay-cerez" class="ac-in" role="note" aria-label="Çerez bilgilendirmesi"><div class="ay-cerez-in"><p class="ay-cerez-tx">Site ve ziyaret istatistikleri için çerez kullanıyoruz. <a href="/gizlilik-kvkk">Ayrıntılar</a></p><div class="ay-cerez-bt"><button type="button" class="ay-cerez-kabul">Tamam</button></div></div></div>
 <script>try{if(localStorage.getItem("ay_cerez_bilgi_v1")==="1"){var c=document.getElementById("ay-cerez");c.parentNode.removeChild(c);}}catch(e){}</script>
 </body>
 </html>

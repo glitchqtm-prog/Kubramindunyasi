@@ -1,7 +1,7 @@
 /* Astro Yuvam — service worker (uygulama gibi kullanım + çevrimdışı destek)
    İlke: sayfalar ve kodlar HER ZAMAN önce internetten taze gelir (güncellemeler anında görünür);
    telefondaki kopya yalnızca internet yokken kullanılır. Sadece görseller/ikonlar önbellekten gelir. */
-var SURUM = "ay-v1";
+var SURUM = "ay-v2";
 var SAYFA = SURUM + "-sayfa", DOSYA = SURUM + "-dosya", GORSEL = SURUM + "-gorsel";
 var ONCEDEN = ["/offline.html", "/icon-192.png", "/favicon-32x32.png", "/logo-174.webp"];
 

@@ -80,7 +80,7 @@ for m in re.finditer(r'<a[^>]*href="/?([a-z0-9-]+\.html)"[^>]*>(.*?)</a>', hubm,
     if not h: continue
     meta = re.search(r'(\d{1,2} [A-Za-zÇĞİÖŞÜçğıöşü]+ \d{4})(?:\s*·\s*(\d+ dk okuma))?', txt(inner))
     posts[m.group(1)] = (txt(h.group(1)), meta.group(1) if meta else "", (meta.group(2) or "") if meta else "")
-secim = ["sekt-gunduz-gece-haritasi.html", "2027-burc-yorumlari.html", "yukselen-burc-nedir.html",
+secim = ["sekt-gunduz-gece-haritasi.html", "2027-burc-yorumlari.html", "yukselen-burc-hesaplama.html",
          "dogum-saati-nasil-ogrenilir.html", "kader-matrisi-nedir.html", "neden-hep-ayni-tip-insana-asik-oluyorum.html"]
 yg = ""
 for s in secim:

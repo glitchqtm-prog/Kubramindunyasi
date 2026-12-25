@@ -134,6 +134,22 @@
   fab.setAttribute("aria-label", "Asterna yardımcısını aç");
   fab.innerHTML = '<span>✦</span><span class="pip"></span>';
   document.body.appendChild(fab);
+  // Telefonda okurken yazının üstünü kapatmasın: çerez bandı açıkken ve aşağı kaydırırken gizlenir, yukarı kaydırınca geri gelir
+  if (window.matchMedia && matchMedia("(max-width:760px)").matches) {
+    var gzStil = document.createElement("style"); gzStil.textContent = "body #asterna-fab{transition:transform .25s ease,opacity .25s ease,bottom .25s ease}body #asterna-fab.gizli{transform:translateY(120px);opacity:0;pointer-events:none}@media (prefers-reduced-motion:reduce){body #asterna-fab{transition:none}}"; document.head.appendChild(gzStil);
+    var gzY = window.scrollY, gzA = 0;
+    var gzBak = function () {
+      gzA = 0; var y = window.scrollY, c = document.getElementById("ay-cerez"), acik = panel && panel.classList.contains("acik");
+      if (acik) fab.classList.remove("gizli");
+      else if (c && c.classList.contains("ac-in")) fab.classList.add("gizli");
+      else if (y > gzY + 6 && y > 240) fab.classList.add("gizli");
+      else if (y < gzY - 6 || y < 120) fab.classList.remove("gizli");
+      gzY = y;
+    };
+    window.addEventListener("scroll", function () { if (!gzA) gzA = requestAnimationFrame(gzBak); }, { passive: true });
+    document.addEventListener("click", function (e) { if (e.target.closest && e.target.closest(".ay-cerez-kabul")) setTimeout(function () { gzY = window.scrollY + 20; gzBak(); }, 60); });
+    setTimeout(gzBak, 50); setTimeout(gzBak, 1200);
+  }
 
   var panel = document.createElement("div");
   panel.id = "asterna-panel";
