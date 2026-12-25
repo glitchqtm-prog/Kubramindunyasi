@@ -156,6 +156,7 @@
     ]},
     { baslik:"Hakkında", items:[
       { href:"/hakkimizda", ad:"✦ Astro Yuvam Nedir?", alt:"Nasıl hesaplıyoruz, nasıl yazıyoruz" },
+      { href:"/iletisim", ad:"✦ Bize Yaz", alt:"Sorunu yaz, e-postana cevap verelim" },
       { href:"/fiyatlar", ad:"✦ Rapor Fiyatları", alt:"24 rapor, fiyat ve sayfa sayısı" },
       { href:"/ucretsiz-astroloji-araclari", ad:"✦ Tüm Ücretsiz Araçlar", alt:"39 araç, üyelik gerekmez" },
       { href:"/astroloji-uygulamasi", ad:"✦ Astro Yuvam Uygulaması", alt:"Telefona ekle, ChatGPT'de kullan" },
@@ -261,6 +262,14 @@
       aw.id = "asterna-widget-js"; aw.src = "/asterna-widget.js"; aw.async = true;
       document.body.appendChild(aw);
     }, 0, true);
+
+    // Müşteri yorumları: yalnızca rapor sayfalarında ve ana sayfada; 3 yorum birikene kadar hiçbir şey göstermez.
+    if(/^\/(index|[a-z-]+-analizi|pusula-serisi)?(\.html)?$/.test(location.pathname)) sonraYukle(function(){
+      if(document.getElementById("ay-yorum-js")) return;
+      var yj = document.createElement("script");
+      yj.id = "ay-yorum-js"; yj.src = "/yorumlar.js"; yj.async = true;
+      document.body.appendChild(yj);
+    }, 1200, true);
 
     // Uygulama (PWA) desteği: sayfa tamamen yüklendikten 3 sn sonra — ilk görüntüyü ve hız puanını etkilemez.
     sonraYukle(function(){
