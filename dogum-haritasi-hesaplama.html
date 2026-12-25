@@ -74,7 +74,7 @@
     {
       "@type": "Question",
       "name": "Haritayı farklı çark biçimlerinde görebilir miyim?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Evet. Klasik dairesel çarkın yanında Hint çarkı (Güney ve Kuzey Hindistan stili), 90° Kadran (Uranyen astroloji) vardır. Bunların yanında Kozmik İmza (açı iplikleriyle örülmüş kişiye özel desen), Element Çiçeği ve hareketli Venüs, Merkür, Mars, Jüpiter Çiçekleri gibi hareketli gökyüzü sanatı çarkları da vardır. Çarkı tek dokunuşla değiştirebilir ve PNG olarak indirebilirsin." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Evet. Klasik dairesel çarkın yanında Hint çarkı (Güney ve Kuzey Hindistan stili), 90° Kadran (Uranyen astroloji) vardır. Bunların yanında Kozmik İmza (açı iplikleriyle örülmüş kişiye özel desen), Element Çiçeği ve hareketli Venüs, Merkür, Mars, Jüpiter Çiçekleri gibi hareketli gökyüzü sanatı çarkları da vardır. Dairesel çarkın 6 rengi vardır: Gece, Atlas, Altın, Gül, Zümrüt ve Sade. Aynı sayfada doğduğun anın gerçek gökyüzünü de görürsün. Çarkı tek dokunuşla değiştirebilir ve PNG olarak indirebilirsin." }
     },
     {
       "@type": "Question",
@@ -129,6 +129,8 @@
     "Farklı çark biçimleri: klasik dairesel çark, Hint çarkı (Güney ve Kuzey), 90° Kadran (Uranyen)",
     "Hareketli gökyüzü sanatı çarkları: Kozmik İmza, Element Çiçeği, Venüs/Merkür/Mars/Jüpiter Çiçekleri (doğum anından başlayan gerçek gezegen yolları)",
     "Tüm gezegen açıları, derece-dakika tabloları ve element/nitelik dengesi",
+    "Çark için 6 renk seçeneği: Gece, Atlas, Altın, Gül, Zümrüt, Sade; gezegenlerin arkasındaki yıldızlar gerçek konumlarında",
+    "Doğduğun anın gökyüzü haritası: 4.465 gerçek yıldız, Samanyolu, gezegenler ve Ay'ın evresi; saat kaydırılabilir, hikâye görseli ve video olarak indirilebilir",
     "Çarkı PNG olarak indirme",
     "Haritayı yapay zekâ asistanına aktarma",
     "Üyelik gerektirmez, tamamen ücretsiz, yüksek hassasiyetli (Swiss Ephemeris)"
@@ -345,6 +347,52 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 .ozellik-vitrin>div>div{border-radius:18px!important;background:linear-gradient(180deg,rgba(13,18,36,.6),rgba(7,10,20,.6))!important}
 @media (max-width:600px){.card{padding:20px 16px;border-radius:20px}.wrap{padding-top:20px}}
 /*ay-dh-2*/
+
+  .chartbox.yeni{padding:0;border-radius:22px;max-width:860px;margin-left:auto;margin-right:auto;transition:background .3s}
+  .chartbox.yeni.buyuk{max-width:none}.chartbox.yeni.buyuk svg{width:1000px}
+  @media(max-width:560px){.chartbox.yeni{margin-left:-12px;margin-right:-12px;border-radius:18px}}
+  .chartbox.f-hepsi .cw-yan,.chartbox.odak .cw-yan{display:inline}
+  .ck-palet{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;margin:2px 0 12px}
+  .ck-b{font-size:.82rem;color:var(--muted);margin-right:4px}
+  .ck-d{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:transparent;color:var(--cream);border-radius:22px;padding:5px 13px 5px 6px;font:inherit;font-size:.86rem;cursor:pointer;min-height:40px}
+  .ck-d i{width:26px;height:26px;border-radius:50%;border:1px solid rgba(217,185,106,.55);flex:none}
+  .ck-d.on{border-color:var(--gold);color:var(--gold-soft)}
+  @media (prefers-reduced-motion:no-preference){
+    .chartbox.canli .cw-a{animation:ckYol 1.5s cubic-bezier(.4,0,.2,1) 1.15s both}
+    .chartbox.canli .cw-as{animation:ckBelir .9s ease 2.2s both}
+    .chartbox.canli .cw-p{animation:ckDog .6s cubic-bezier(.2,1.3,.5,1) calc(.35s + var(--i,0)*55ms) both;transform-box:view-box;transform-origin:50% 50%}
+    .chartbox.canli .cw-b,.chartbox.canli .cw-ad{animation:ckBelir 1s ease both}
+    .chartbox.canli .cw-yildiz{animation:ckBelir 1.8s ease both}
+    .chartbox.canli .cw-ay{animation:ckBelir 1s ease 1.4s both}
+    @keyframes ckYol{from{stroke-dasharray:1 1;stroke-dashoffset:1}to{stroke-dasharray:1 1;stroke-dashoffset:0}}
+    @keyframes ckBelir{from{opacity:0}}
+    @keyframes ckDog{from{opacity:0;transform:scale(.82)}}
+  }
+  .gk{position:relative;margin:14px 0 6px;color:var(--cream,#f0e6d2)}
+  .gk-sahne{position:relative;max-width:760px;margin:0 auto}
+  @media(max-width:560px){.gk-sahne{margin:0 -10px}}
+  .gk-c{display:block;width:100%;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:pan-y}
+  .gk-bekle .gk-c{opacity:.35}
+  .gk-kart{position:absolute;left:50%;bottom:9%;transform:translateX(-50%);min-width:210px;max-width:82%;background:rgba(8,14,34,.92);border:1px solid #c79b4b;border-radius:14px;padding:11px 38px 12px 16px;color:#f3ecda;box-shadow:0 18px 40px -16px #000;text-align:left}
+  .gk-kart b{display:block;font-size:1.02rem;color:#f0dba0;font-weight:600}.gk-kart span{font-size:.9rem;line-height:1.45;color:#d6def5}
+  .gk-x{position:absolute;right:3px;top:3px;width:34px;height:34px;border:0;background:none;color:#c9d3f0;font-size:1.3rem;line-height:1;cursor:pointer}
+  .gk-bar{display:flex;align-items:center;gap:12px;max-width:620px;margin:8px auto 0}
+  .gk-oynat{flex:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--gold,#d9b96a);background:rgba(217,185,106,.14);color:var(--gold-soft,#e7cf95);cursor:pointer;display:grid;place-items:center;padding:0}
+  .gk-oynat svg{width:22px;height:22px;fill:currentColor}
+  .gk input.gk-ran{flex:1;width:auto;min-width:0;height:34px;margin:0;padding:0;border:0;border-radius:0;box-shadow:none;background:none;-webkit-appearance:none;appearance:none;cursor:pointer}
+  .gk-ran::-webkit-slider-runnable-track{height:6px;border-radius:6px;background:var(--iz,#33447c)}
+  .gk-ran::-moz-range-track{height:6px;border-radius:6px;background:var(--iz,#33447c)}
+  .gk-ran::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-10px;border-radius:50%;background:#f6e2a8;border:3px solid #8a5e1c;box-shadow:0 2px 8px #0008}
+  .gk-ran::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#f6e2a8;border:3px solid #8a5e1c}
+  .gk-say{flex:none;width:92px;text-align:right;line-height:1.25}.gk-say b{display:block;font-size:1.22rem;font-variant-numeric:tabular-nums;color:var(--gold-soft,#e7cf95);font-weight:600}.gk-say span{display:block;font-size:.72rem;color:var(--muted,#a7a0b8);min-height:1em}
+  .gk-alt{text-align:center;font-size:.88rem;color:var(--muted,#a7a0b8);margin:8px auto 0;max-width:620px;min-height:2.9em;line-height:1.45}
+  .gk-ger{list-style:none;max-width:620px;margin:6px auto 0;padding:0}
+  .gk-ger li{padding:9px 0;border-top:1px solid var(--line,#26304c);font-size:.98rem;line-height:1.55}
+  .gk-dug{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:14px 0 0}
+  .gk-d{border:1px solid var(--line,#26304c);background:var(--bg2,#0f1526);color:var(--cream,#f0e6d2);border-radius:22px;padding:10px 16px;font:inherit;font-size:.9rem;cursor:pointer;min-height:42px}
+  .gk-d.on{border-color:var(--gold,#d9b96a);color:var(--gold-soft,#e7cf95)}.gk-d:disabled{opacity:.45;cursor:default}.gk-d[hidden]{display:none}
+  .gk-ana{background:linear-gradient(180deg,#f0d48c,#cfa24c);border-color:#cfa24c;color:#20180a;font-weight:600}
+  .gk button:focus-visible,.gk-ran:focus-visible{outline:2px solid var(--gold-soft,#e7cf95);outline-offset:2px}
 </style>
 <style id="am-kritik">.am-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:820px;margin:0 auto;padding:18px 20px;font-family:"Segoe UI",system-ui,sans-serif}.am-brand{font-family:Georgia,"Times New Roman",serif;font-size:18px;letter-spacing:2px;color:#d9b96a;font-weight:bold;white-space:nowrap;text-decoration:none}.am-links{display:flex;gap:18px;font-size:14px;align-items:center;white-space:nowrap}.am-links>a{color:#f0e6d2;opacity:.82;text-decoration:none;transition:color .2s,opacity .2s}.am-links>a:hover{opacity:1;color:#e7cf95}.am-dropdown{position:relative;display:inline-block}.am-drop-btn{background:none;border:none;color:#f0e6d2;opacity:.82;font:inherit;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:0;transition:color .2s,opacity .2s}.am-drop-btn:hover,.am-drop-btn[aria-expanded="true"]{opacity:1;color:#e7cf95}.am-caret{font-size:11px;transition:transform .2s}.am-drop-btn[aria-expanded="true"] .am-caret{transform:rotate(180deg)}.am-drop-menu{position:absolute;top:calc(100% + 12px);right:0;min-width:262px;background:#0e1630;border:1px solid #1f2942;border-radius:12px;padding:8px;box-shadow:0 16px 40px rgba(0,0,0,.5);opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .18s,transform .18s,visibility .18s;z-index:60;text-align:left}.am-dropdown.open .am-drop-menu{opacity:1;visibility:visible;transform:translateY(0)}.am-cat + .am-cat{border-top:1px solid #19213a;margin-top:2px}.am-cat-btn{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;background:none;border:none;cursor:pointer;font:inherit;color:#d9b96a;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;opacity:.9;padding:12px 12px;text-align:left;border-radius:8px;transition:background .15s,color .15s,opacity .15s}.am-cat-btn:hover{opacity:1;color:#e7cf95;background:rgba(217,185,106,.06)}.am-cat-caret{font-size:10px;opacity:.75;transition:transform .22s}.am-cat.open>.am-cat-btn{color:#e7cf95;opacity:1}.am-cat.open>.am-cat-btn .am-cat-caret{transform:rotate(180deg)}.am-cat-items{display:grid;grid-template-rows:0fr;transition:grid-template-rows .22s ease}.am-cat.open>.am-cat-items{grid-template-rows:1fr}.am-cat-inner{overflow:hidden;min-height:0}.am-drop-menu a{display:block;padding:10px 12px;border-radius:8px;color:#f0e6d2;font-size:14.5px;text-decoration:none;transition:background .15s}.am-drop-menu a:hover{background:rgba(217,185,106,.10);color:#e7cf95}.am-drop-menu a[aria-current="page"]{color:#e7cf95;background:rgba(217,185,106,.08)}.am-sub{display:block;font-size:12px;color:#a39db6;margin-top:2px}.am-cta{color:#d9b96a !important;opacity:1 !important;font-weight:bold;border:1px solid #1f2942;padding:7px 16px;border-radius:20px;transition:background .2s,border-color .2s}.am-cta:hover{background:rgba(217,185,106,.12);border-color:#d9b96a}@media (max-width:600px){.am-nav{flex-wrap:wrap;justify-content:center}.am-links{flex-wrap:wrap;justify-content:center;position:relative}.am-dropdown{position:static}.am-drop-menu{left:50%;right:auto;transform:translate(-50%,-6px);width:min(88vw,320px);min-width:0}.am-dropdown.open .am-drop-menu{transform:translate(-50%,0)}}@media (prefers-reduced-motion:reduce){.am-drop-menu,.am-caret,.am-cat-caret,.am-cat-items,.am-links>a,.am-cta{transition:none !important}}.am-nav{padding:20px}.am-links{gap:24px;font-size:14.5px}.am-links>a,.am-drop-btn{color:#f0e6d2;opacity:.8;font-size:14.5px;min-height:40px;display:inline-flex;align-items:center}.am-links>a:hover,.am-drop-btn:hover,.am-drop-btn[aria-expanded="true"]{opacity:1;color:#e7cf95}.am-cta{border:1px solid rgba(217,185,106,.55);padding:0 22px;border-radius:999px;font-weight:650;letter-spacing:.02em;transition:background .25s,color .25s,border-color .25s}.am-cta:hover{background:#e7cf95;border-color:#e7cf95;color:#17120a !important}.am-drop-menu{background:rgba(7,10,20,.97);border:1px solid rgba(217,185,106,.24);border-radius:18px;padding:10px;min-width:290px;box-shadow:0 30px 80px rgba(0,0,0,.65);top:calc(100% + 10px)}.am-cat + .am-cat{border-top:1px solid rgba(240,230,210,.1)}.am-cat-btn{font-size:11.5px;letter-spacing:.22em;padding:14px 12px;border-radius:10px}.am-drop-menu a{border-radius:10px;padding:10px 12px;font-size:15px;color:#f0e6d2}.am-drop-menu a:hover{background:rgba(217,185,106,.09);color:#e7cf95}.am-sub{color:#aaa5ba;font-size:12.5px;margin-top:3px}@media (max-width:600px){.am-nav{position:relative;display:block;padding:12px 20px 0}.am-brand{display:block;line-height:42px}.am-links{position:static;flex-wrap:nowrap;justify-content:space-between;gap:8px;margin-top:8px;border-top:1px solid rgba(240,230,210,.1);padding:4px 0}.am-links>a,.am-drop-btn{font-size:13.5px;min-height:44px}.am-cta{position:absolute;top:12px;right:20px;min-height:42px;padding:0 20px}.am-drop-menu{top:calc(100% + 6px);width:min(92vw,340px)}}@media (max-width:370px){.am-links>a,.am-drop-btn{font-size:12.5px}}/*ay-menu-2*/</style>
 <style id="ay-cerez-kritik">#ay-cerez{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#0a0e1c;border-top:1px solid #1f2942;box-shadow:0 -12px 34px rgba(0,0,0,.45);transform:translateY(100%);transition:transform .32s ease;font-family:"Segoe UI",system-ui,sans-serif}#ay-cerez.ac-in{transform:translateY(0)}.ay-cerez-in{max-width:980px;margin:0 auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.ay-cerez-tx{margin:0;color:#f0e6d2;opacity:.9;font-size:13.5px;line-height:1.55;flex:1;min-width:230px}.ay-cerez-tx a{color:#e7cf95;text-decoration:underline}.ay-cerez-bt{display:flex;gap:10px;flex-shrink:0}.ay-cerez-kabul{background:linear-gradient(180deg,#e7cf95,#d9b96a);border:none;color:#090d1a;font:inherit;font-weight:bold;font-size:13.5px;padding:9px 26px;border-radius:20px;cursor:pointer;transition:filter .2s}.ay-cerez-kabul:hover{filter:brightness(1.06)}@media (max-width:600px){.ay-cerez-in{padding:12px 16px}.ay-cerez-bt{width:100%}.ay-cerez-kabul{flex:1}}@media (prefers-reduced-motion:reduce){#ay-cerez{transition:none}}@media (prefers-reduced-motion:reduce){.am-drop-menu,.am-caret,.am-cat-caret,.am-cat-items,.am-links>a,.am-cta{transition:none !important}}#ay-cerez.ac-in{animation:ayCerezGir .32s ease}@keyframes ayCerezGir{from{transform:translateY(100%)}}@media (prefers-reduced-motion:reduce){#ay-cerez.ac-in{animation:none}}#ay-cerez{background:rgba(6,9,18,.97);border-top:1px solid rgba(217,185,106,.24);box-shadow:0 -18px 50px rgba(0,0,0,.5)}#ay-cerez .ay-cerez-tx{color:#d5cfde}#ay-cerez .ay-cerez-kabul{border-radius:999px;min-height:44px}@media (max-width:700px){#ay-cerez .ay-cerez-in{padding:10px 14px;gap:12px;flex-wrap:nowrap;align-items:center}#ay-cerez .ay-cerez-tx{font-size:12px;line-height:1.45;min-width:0}#ay-cerez .ay-cerez-bt{width:auto}#ay-cerez .ay-cerez-kabul{flex:none;padding:0 18px}}/*ay-cerez-2*/</style>
@@ -371,6 +419,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 .ay-kt-l a:hover{border-color:#d9b96a}
 .ay-kt .ay-ro{margin-top:0}
 </style>
+<script src="/harita-gorsel.js?v=1" defer></script>
 <script src="/dogum-giris.js" defer></script>
 <script src="/ek-katalog.js" defer></script>
 <script src="/ek-secim.js" defer></script>
@@ -522,12 +571,12 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
         <button type="button" data-g="mars">♂ Mars Çiçeği</button>
         <button type="button" data-g="jupiter">♃ Jüpiter Çiçeği</button>
       </div>
-      <p class="hs-alt" id="gorunum-alt">Bir gezegene dokun: o gezegenin tüm açıları çarkta öne çıkar ve aşağıda neyi temsil ettiği ile açı listesi açılır. Filtrelerle yalnızca istediğin açıları gösterebilirsin.</p>
+      <p class="hs-alt" id="gorunum-alt">Bir gezegene dokun: açıları çarkta öne çıkar, aşağıda neyi anlattığı açılır. Gezegenlerin arkasındaki yıldızlar gökte gerçekten oradadır, ortadaki daire de doğduğun andaki Ay.</p>
       <div class="hs-filtre" id="filtre">
-        <button type="button" data-f="hepsi" class="on">Tüm açılar</button>
+        <button type="button" data-f="ana" class="on">Gezegen açıları</button>
         <button type="button" data-f="uyumlu">Uyumlu (△ ✶)</button>
         <button type="button" data-f="sert">Zorlayıcı (□ ☍)</button>
-        <button type="button" data-f="ana">Yalnız gezegenler</button>
+        <button type="button" data-f="hepsi">Tüm noktalar</button>
       </div>
       <div class="hs-evsis" id="evsisbar">
         <span class="hs-evsis-b">Ev sistemi</span>
@@ -550,18 +599,26 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
       </div>
       <div class="hs-evfark" id="evfark" hidden></div>
       <div class="chartbox" id="cark"></div>
+      <div class="ck-palet" id="carkrenk" role="group" aria-label="Çark rengi"></div>
       <div class="hs-kusatma" id="kusatma" hidden></div>
       <div class="hs-detay" id="detay" hidden></div>
       <details class="hs-rehber">
         <summary>Çarkı nasıl okursun?</summary>
         <div class="hs-rg">
-          <div><b>Dış halka — ev uçları ve burçlar</b><span>Bu halkayı kesen her çizgi bir evin başlangıcıdır ve üstünde <em>derece · burç · dakika</em> yazar (örneğin 22° ♐ 39′). Kenardaki küçük çentikler 1, 5 ve 10 dereceleri gösterir. Placidus ev sisteminde evler eşit büyüklükte olmadığı için bazı haritalarda bir burçta iki ev başlar, o burç iki kez görünür; bazı burçlarda ise hiç ev başlamaz. İçinde ev başlamayan bu burca <em>kuşatılmış burç</em> denir ve simgesi kendi diliminin ortasında tek başına durur.</span></div>
-          <div><b>AC ve MC okları</b><span>Soldaki ok Yükselen (AC), üstteki ok Tepe Noktası (MC). Yatay eksen kendin ile ilişkilerin, dikey eksen kökün ile kariyerin arasındaki dengeyi gösterir.</span></div>
-          <div><b>Gezegen yığınları</b><span>Her gezegenin simgesinin altında derecesi, burcu ve dakikası yazar; ℞ işareti o gezegenin doğduğun anda geri harekette olduğunu gösterir. Küçük çentik gezegenin tam yerini işaretler.</span></div>
-          <div><b>Ortadaki çizgiler — açılar</b><span>İki gezegen arasındaki açıyı gösterir. <b style="color:#7fb0ff">Mavi</b> çizgiler uyum ve akış (△ üçgen, ✶ sekstil), <b style="color:#ff8a80">kırmızı</b> çizgiler gerilim ve eylem (□ kare, ☍ karşıt), <b style="color:#7fd39a">yeşil</b> çizgiler ayar gerektiren temas (⚻ quincunx). Kalın çizgi daha sıkı, yani daha güçlü açıdır. Kavuşumlar (☌) aynı noktada olduğu için çizgi oluşturmaz; onları aşağıdaki açı tablosunda görürsün.</span></div>
+          <div><b>Dış halka: 12 burç</b><span>Rengi elementini gösterir: kırmızı ateş, yeşil toprak, mavi hava, turkuaz su. İçinde gezegenin ya da yükselenin olan burçlar daha parlaktır. Halkanın dışındaki küçük sayılar evlerin başladığı derecelerdir. Bir burcun içinde hiç ev başlamıyorsa o burç <em>kuşatılmış</em> demektir.</span></div>
+          <div><b>AC, DC, MC ve IC</b><span>Soldaki AC yükselenin, üstteki MC Tepe Noktan. AC–DC çizgisi kendin ile ilişkilerin, MC–IC çizgisi işin ile kökün arasındaki dengeyi gösterir.</span></div>
+          <div><b>Gezegenler</b><span>Halkanın iç kenarındaki parlak nokta gezegenin tam yeridir. Yanında simgesi ve derecesi yazar. Kırmızı <em>R</em>, doğduğun anda geri gidiyordu demektir.</span></div>
+          <div><b>Ortadaki çizgiler ve Ay</b><span>Çizgiler gezegenlerin birbiriyle açısıdır: mavi olanlar kolay akar, kırmızı olanlar zorlar ama harekete geçirir, kesik çizgi ince ayar ister. Çizgi ne kadar kalınsa etkisi o kadar güçlüdür. Tam ortadaki daire, doğduğun andaki Ay'ın gerçek hâli.</span></div>
         </div>
-      </details>
+</details>
     </section>
+
+    <section class="hs-blok" id="gok-bolum" hidden>
+      <h2>Doğduğun An Gökyüzü</h2>
+      <p class="hs-alt">Doğduğun yerde başını kaldırsan tam bunu görürdün. Saati kaydır, gezegenlere dokun, istersen hikâyende paylaş.</p>
+      <div id="gokkutu"></div>
+    </section>
+
 
     <section class="hs-blok">
       <h2>Haritanın Öne Çıkanları</h2>
@@ -762,7 +819,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
       <p>"Ek noktalar ve sabit yıldızlar" bölümünden 70'ten fazla nokta seçebilirsin: 50'den fazla asteroit (Eros, Psyche, Sappho, Juno, Ceres, Pallas, Vesta ve daha fazlası), Arap noktaları/lotlar (Şans, Ruh, Eros, Zorunluluk, Cesaret, Zafer, Nemesis), orta noktalar (Güneş/Ay, Venüs/Mars, AC/MC), Vertex, Doğu Noktası ve sabit yıldız kavuşumları. Her birinin yanında Türkçe anlamı yazar; seçtiklerin çarkına ve tablolarına eklenir.</p>
     </details>
     <details><summary>Haritayı farklı çark biçimlerinde görebilir miyim?</summary>
-      <p>Evet. Çarkın üstündeki düğmelerle klasik dairesel çark, Hint çarkı (Güney ve Kuzey Hindistan stili), 90° Kadran (Uranyen astroloji) arasında geçebilirsin. Bir de hareketli gökyüzü sanatı çarkları var: Kozmik İmzan (haritandaki açıların iplikleri), Element Çiçeğin ve doğduğun andan başlayan Venüs, Merkür, Mars, Jüpiter Çiçekleri (gezegenlerin Dünya'dan görünen gerçek yolları). Hangi biçimde olursa olsun çarkı PNG olarak indirebilirsin.</p>
+      <p>Evet. Çarkın üstündeki düğmelerle klasik dairesel çark, Hint çarkı (Güney ve Kuzey Hindistan stili), 90° Kadran (Uranyen astroloji) arasında geçebilirsin. Bir de hareketli gökyüzü sanatı çarkları var: Kozmik İmzan (haritandaki açıların iplikleri), Element Çiçeğin ve doğduğun andan başlayan Venüs, Merkür, Mars, Jüpiter Çiçekleri (gezegenlerin Dünya'dan görünen gerçek yolları). Dairesel çarkın altından 6 renk arasında seçim yapabilirsin: Gece, Atlas, Altın, Gül, Zümrüt ve Sade. Hemen altında doğduğun anın gerçek gökyüzü var; saati kaydırıp yıldızların nasıl döndüğünü izleyebilirsin. Hangi biçimde olursa olsun çarkı PNG olarak indirebilirsin.</p>
     </details>
     <details><summary>Bu harita ne kadar hassas?</summary>
       <p>Harita gerçek astronomik konumlardan hesaplanır (Placidus ev sistemi, yüksek hassasiyetli efemeris). Doğum saatini ne kadar doğru girersen yükselen ve evler de o kadar hassas olur. Raporlarımızdaki kişiye özel yorumlar ise bu konumları binlerce yıllık astroloji geleneğiyle anlamlandırır.</p>
@@ -877,8 +934,8 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
     var say={}; data.evler.forEach(function(e){ say[e.burc]=(say[e.burc]||0)+1; });
     var yok=BURCLAR.filter(function(b){ return !say[b]; }), iki=BURCLAR.filter(function(b){ return say[b]>1; });
     if(!yok.length){ k.hidden=true; return; }
-    var g=function(l){ return l.map(function(b){ return (SIGN_GLYPH[b]||"")+' '+b; }).join(" ve "); };
-    k.innerHTML='<b>Neden bazı burç simgelerinin derecesi yok?</b> Bu haritada '+g(yok)+' <b>kuşatılmış burç</b>: hiçbir ev bu burçta başlamıyor, bir evin tam ortasında kalıyor. Bu yüzden çarkta derecesi yazmaz; yerini görebilmen için yalnızca simgesi gösterilir. Buna karşılık '+g(iki)+' iki ev ucunda birden yer alır. '+sis.replace(/ \(.*\)/,"")+' gibi evleri eşit bölmeyen sistemlerde, özellikle Türkiye enlemlerinde bu çok yaygındır ve haritanın doğal bir özelliğidir. Kuşatılmış burcun konuları hayatında daha içten, kendi zamanında açılır. Evleri 30° eşit bölen <b>Eşit Ev</b> ya da <b>Tam Burç</b> sistemlerinde her burç bir ev ucunda bulunur.';
+    var g=function(l){ return "<b>"+l.join("</b> ve <b>")+"</b>"; };
+    k.innerHTML='<b>Kuşatılmış burç ne demek?</b> Bu haritada '+g(yok)+' burcunda hiçbir ev başlamıyor, burç bir evin tam içinde kalıyor. Buna <b>kuşatılmış burç</b> denir. '+(iki.length?'Buna karşılık '+g(iki)+' burcunda ikişer ev başlıyor. ':'')+sis.replace(/ \(.*\)/,"")+' gibi evleri eşit bölmeyen sistemlerde çok yaygındır, bir hata değildir. Kuşatılmış burcun konuları hayatında daha içten, kendi zamanında açılır. <b>Eşit Ev</b> ve <b>Tam Burç</b> sistemlerinde kuşatılmış burç olmaz.';
     k.hidden=false;
   }
 
@@ -1012,9 +1069,10 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
   }
 
   function indir(){
-    var svg=$("cark").querySelector("svg"); if(!svg) return;
+    var svg=$("cark").querySelector("svg"), yeni=AKTIF_GORUNUM==="dairesel"&&window.AYGORSEL&&AYGORSEL.svg(VERI,true); if(!svg) return;
+    if(yeni){ var tut=document.createElement("div"); tut.innerHTML=yeni; svg=tut.firstChild; }
     var kl=svg.cloneNode(true); kl.setAttribute("class",((kl.getAttribute("class")||"")+" ka-statik").trim()); var xml=new XMLSerializer().serializeToString(kl), vb=svg.viewBox.baseVal, W=vb.width*2, H=vb.height*2;
-    var img=new Image(); img.onload=function(){ var c=document.createElement("canvas"); c.width=W; c.height=H; var x=c.getContext("2d"); x.fillStyle="#fff"; x.fillRect(0,0,W,H); x.drawImage(img,0,0,W,H);
+    var img=new Image(); img.onload=function(){ var c=document.createElement("canvas"); c.width=W; c.height=H; var x=c.getContext("2d"); x.fillStyle=yeni?AYGORSEL.zemin():"#fff"; x.fillRect(0,0,W,H); x.drawImage(img,0,0,W,H);
       var a=document.createElement("a"); a.download=(SANAT_AD[AKTIF_GORUNUM]||"dogum-haritasi")+"-astroyuvam.png"; a.href=c.toDataURL("image/png"); document.body.appendChild(a); a.click(); a.remove(); };
     img.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(xml);
   }
@@ -1098,30 +1156,39 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
   function olc(ad, ek){ try{ gtag("event", ad, ek||{}); }catch(e){} }
   document.addEventListener("click", function(e){ var a=e.target.closest&&e.target.closest('#result a[href^="/dogum-haritasi-analizi"]'); if(a) olc("harita_analiz_tikla",{ yer:a.getAttribute("data-yer")||(a.closest(".cta")?"alt":"detay"), transport_type:"beacon" }); });
 
+  // Yeni çark (cark4.js) sayfada çizilir; yüklenemezse sunucunun hazır çizimi gösterilir.
+  function carkKoy(canli){
+    var box=$("cark"), d=VERI;
+    function bagla(){ var ps=box.querySelectorAll(".cw-p"); for(var i=0;i<ps.length;i++) ps[i].addEventListener("click", function(){ gezegenDetay(this.getAttribute("data-ad")); }); }
+    function eski(){ box.classList.remove("yeni"); box.style.background=""; box.innerHTML=d.cark||""; bagla(); }
+    if(!(window.AYGORSEL&&d.cark4)) return eski();
+    AYGORSEL.yukle().then(function(){ if(VERI!==d||AKTIF_GORUNUM!=="dairesel") return; if(!AYGORSEL.cark(box,d,canli)) return eski(); bagla(); AYGORSEL.palet($("carkrenk"), function(){ if(AKTIF_GORUNUM==="dairesel") carkKoy(false); }); }).catch(function(){ if(VERI===d) eski(); });
+  }
   function ciz(data, sessiz){
     VERI=data; ekHazirla(data); ucluKur(data);
     var d=data.dogumBilgi||{}, yer=String(d.yer||"").replace("Türkiye Cumhuriyeti","Türkiye");
     $("ozet").textContent=(d.isim?d.isim+" — ":"")+(d.tarih||"")+(d.saat?(" • "+d.saat):" • saat yok")+(yer?(" • "+yer):"")+((data.zodyakKod&&data.zodyakKod!=="tropikal")?(" • "+data.zodyak):"");
-    SON_CIZIMLER=Object.assign({ dairesel:data.cark||"", guney:data.hintGuney||"", kuzey:data.hintKuzey||"", dial:data.dial||"" }, data.sanat||{}); AKTIF_GORUNUM="dairesel";
+    SON_CIZIMLER=Object.assign({ dairesel:data.cark||"", guney:data.hintGuney||"", kuzey:data.hintKuzey||"", dial:data.dial||"" }, data.sanat||{}); AKTIF_GORUNUM="dairesel"; carkFiltre="ana";
     var gb=document.querySelectorAll("#gorunum button, #gorunum2 button"); for(var gi=0;gi<gb.length;gi++) gb[gi].classList.toggle("on", gb[gi].getAttribute("data-g")==="dairesel"); if($("oynat")) $("oynat").style.display="none";
-    var box=$("cark"); box.innerHTML=data.cark||""; box.className="chartbox"; $("buyut").textContent="🔍 Büyüt"; ["filtre","acifiltre"].forEach(function(k){ var bs=$(k).querySelectorAll("button"); for(var i=0;i<bs.length;i++) bs[i].classList.toggle("on", i===0); }); $("detay").hidden=true; $("acidetay").hidden=true;
+    var box=$("cark"); box.className="chartbox"+(box.classList.contains("yeni")?" yeni":""); $("buyut").textContent="🔍 Büyüt"; ["filtre","acifiltre"].forEach(function(k){ var bs=$(k).querySelectorAll("button"); for(var i=0;i<bs.length;i++) bs[i].classList.toggle("on", i===0); }); $("detay").hidden=true; $("acidetay").hidden=true;
     gorunumGorunurluk();
-    var ps=box.querySelectorAll(".cw-p"); for(var i=0;i<ps.length;i++) ps[i].addEventListener("click", function(){ gezegenDetay(this.getAttribute("data-ad")); });
+    carkKoy(!sessiz); if(window.AYGORSEL) AYGORSEL.yukle().then(function(){ if(VERI===data&&!(sessiz&&$("gokkutu").firstChild)) AYGORSEL.gok($("gokkutu"), data); }).catch(function(){});
     bigPoints(data); kusatmaNotu(data); tabloDoldur(data.tumNoktalar); ekBolum(data); yildizBolum(data); if(window.AYEK&&AYEK.haritaHazir) AYEK.haritaHazir(true); aciFiltre="hepsi"; aciHepsi=false; acilarDoldur(); izgaraKur(); denge(); oneCikanlar(); yzKur(data);
     var note=$("note"); if(data.not){ note.textContent=data.not; goster(note); } else { gizle(note); note.textContent=""; }
     $("evsisbar").classList.toggle("kapali", !data.evler);
     goster($("result")); if(!sessiz && $("result").scrollIntoView) $("result").scrollIntoView({behavior:"smooth",block:"start"});
   }
+  var carkFiltre="ana";
   function filtreKur(kutuId, fn){ var k=$(kutuId); k.addEventListener("click", function(e){ var b=e.target.closest("button"); if(!b) return; var bs=k.querySelectorAll("button"); for(var i=0;i<bs.length;i++) bs[i].classList.toggle("on", bs[i]===b); fn(b.getAttribute("data-f")); }); }
-  filtreKur("filtre", function(f){ var c=$("cark"); c.classList.remove("f-uyumlu","f-sert","f-ana"); if(f!=="hepsi") c.classList.add("f-"+f); });
+  filtreKur("filtre", function(f){ var c=$("cark"); c.classList.remove("f-uyumlu","f-sert","f-ana","f-hepsi"); carkFiltre=f; c.classList.add("f-"+f); });
   filtreKur("acifiltre", function(f){ aciFiltre=f; acilarDoldur(); });
   $("indir").addEventListener("click", indir);
-  $("buyut").addEventListener("click", function(){ var c=$("cark"), b=c.classList.toggle("buyuk"); this.textContent=b?"🔍 Küçült":"🔍 Büyüt"; });
+  $("buyut").addEventListener("click", function(){ var c=$("cark"), b=c.classList.toggle("buyuk"); this.textContent=b?"🔍 Küçült":"🔍 Büyüt"; if(AKTIF_GORUNUM==="dairesel") carkKoy(false); });
 
   // —— Çark biçimi: Dairesel · Açı tablosu · Hint çarkı (hepsi yanıtta geldi, yeniden istek yok) ——
   var SON_CIZIMLER={dairesel:"",guney:"",kuzey:"",dial:""}, AKTIF_GORUNUM="dairesel", SANAT_ANAHTAR=["imza","element","venus","merkur","mars","jupiter"];
   var GORUNUM_ALT={
-    dairesel:"Bir gezegene dokun: o gezegenin tüm açıları çarkta öne çıkar ve aşağıda neyi temsil ettiği ile açı listesi açılır.",
+    dairesel:"Bir gezegene dokun: açıları çarkta öne çıkar, aşağıda neyi anlattığı açılır. Gezegenlerin arkasındaki yıldızlar gökte gerçekten oradadır, ortadaki daire de doğduğun andaki Ay.",
     guney:"Güney Hindistan stili: burçlar sabit kutulardadır, gezegenler kendi burcunun kutusunda derecesiyle gösterilir. Lagna = Yükselen.",
     kuzey:"Kuzey Hindistan stili (elmas): evler sabittir, 1. ev (Lagna) üstte. Her evdeki sayı o evin burcunu (1=Koç … 12=Balık) gösterir.",
     dial:"90° Kadran (Uranyen astroloji): her gezegen boylamının 90'a göre kalanına yerleşir; sert açıdaki (kavuşum, kare, karşıt) gezegenler yan yana toplanır.",
@@ -1135,7 +1202,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
   var SANAT_AD={imza:"kozmik-imza",element:"element-cicegi",venus:"venus-cicegi",merkur:"merkur-cicegi",mars:"mars-cicegi",jupiter:"jupiter-cicegi"};
   function gorunumGorunurluk(){
     var dai=AKTIF_GORUNUM==="dairesel";
-    ["filtre","evsisbar"].forEach(function(id){ var e=$(id); if(e) e.style.display=dai?"":"none"; });
+    ["filtre","evsisbar","carkrenk"].forEach(function(id){ var e=$(id); if(e) e.style.display=dai?"":"none"; });
     var alt=$("gorunum-alt"); if(alt) alt.textContent = GORUNUM_ALT[AKTIF_GORUNUM]||GORUNUM_ALT.dairesel;
   }
   function gorunumUygula(v){
@@ -1143,8 +1210,9 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
     AKTIF_GORUNUM=v;
     var gb=document.querySelectorAll("#gorunum button, #gorunum2 button"); for(var i=0;i<gb.length;i++) gb[i].classList.toggle("on", gb[i].getAttribute("data-g")===v);
     var oy=$("oynat"); if(oy) oy.style.display = SANAT_ANAHTAR.indexOf(v)>=0 ? "" : "none";
-    var box=$("cark"); box.innerHTML=SON_CIZIMLER[v]||""; box.className="chartbox"+(SANAT_ANAHTAR.indexOf(v)>=0?" sanat":""); $("buyut").textContent="🔍 Büyüt";
-    if(v==="dairesel"){ var ps=box.querySelectorAll(".cw-p"); for(var j=0;j<ps.length;j++) ps[j].addEventListener("click", function(){ gezegenDetay(this.getAttribute("data-ad")); }); }
+    var box=$("cark"); $("buyut").textContent="🔍 Büyüt";
+    if(v==="dairesel"){ box.className="chartbox yeni f-"+carkFiltre; carkKoy(true); }
+    else { box.style.background=""; box.innerHTML=SON_CIZIMLER[v]||""; box.className="chartbox"+(SANAT_ANAHTAR.indexOf(v)>=0?" sanat":""); }
     gorunumGorunurluk();
   }
   $("gorunum").addEventListener("click", function(e){ var b=e.target.closest("button"); if(b) gorunumUygula(b.getAttribute("data-g")); });
@@ -1192,7 +1260,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
     var zod=($("zodyak")&&$("zodyak").value)||"tropikal"; if(zod!=="tropikal") body.zodyak=zod;
     var dgm=($("dugum")&&$("dugum").value)||"gercek"; if(dgm!=="gercek") body.dugum=dgm;
     var lil=($("lilith")&&$("lilith").value)||"ortalama"; if(lil!=="ortalama") body.lilith=lil;
-    var ev=$("evsis").value||"placidus"; SON_GOVDE={}; for(var k in body) SON_GOVDE[k]=body[k]; EV_ONBELLEK={}; body.evSistemi=ev;
+    var ev=$("evsis").value||"placidus"; if(window.AYGORSEL) AYGORSEL.yukle().catch(function(){}); SON_GOVDE={}; for(var k in body) SON_GOVDE[k]=body[k]; EV_ONBELLEK={}; body.evSistemi=ev;
     var btn=$("git"); btn.disabled=true; goster($("loading"));
     if($("loading").scrollIntoView) $("loading").scrollIntoView({behavior:"smooth",block:"center"});
     fetch(API,{ method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(body) })

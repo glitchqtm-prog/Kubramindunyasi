@@ -35,7 +35,7 @@
 </script>
 <!-- Uygulama / özellik listesi (yapay zekâ asistanları ve arama motorları için) -->
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "WebApplication", "name": "Astro Yuvam Free Birth Chart Calculator", "url": "https://astroyuvam.com/en/birth-chart-calculator", "applicationCategory": "LifestyleApplication", "operatingSystem": "Web (all devices)", "inLanguage": "en", "browserRequirements": "No sign-up needed", "isAccessibleForFree": true, "provider": {"@type": "Organization", "name": "Astro Yuvam", "url": "https://astroyuvam.com"}, "description": "A complete tool that calculates your real birth chart (natal chart) for free from your date, time and place of birth. It offers 14 house systems, tropical/sidereal/draconic zodiacs, more than 50 asteroids and points, and several wheel styles.", "featureList": ["14 house systems: Placidus, Koch, Porphyry, Regiomontanus, Campanus, Alcabitius, Topocentric (Polich-Page), Equal House, Whole Sign, Vehlow, Equal (MC), Meridian, Morinus, Sripati", "6 zodiac/calculation techniques: Tropical, Sidereal (Lahiri, Fagan-Bradley, Raman, Krishnamurti/KP), Draconic", "Sidereal (Lahiri) + Whole Sign house system for Vedic astrology", "Choice of true or mean lunar node", "Choice of mean or true (oscillating) Black Moon Lilith", "More than 50 asteroids: Eros, Psyche, Sappho, Juno, Ceres, Pallas, Vesta, Lilith, Chiron and more, each with a short description of what it represents", "Arabic parts (lots): Fortune, Spirit, Eros, Necessity, Courage, Victory, Nemesis", "Midpoints: Sun/Moon, Venus/Mars, AC/MC", "Vertex, Anti-Vertex, East Point, Part of Fortune and fixed star conjunctions", "Several wheel styles: classic round wheel, Indian chart (South and North), 90° dial (Uranian)", "Animated sky-art wheels: Cosmic Signature, Element Flower, Venus/Mercury/Mars/Jupiter Flowers (real planetary paths starting from your moment of birth)", "All planetary aspects, degree-and-minute tables and element/modality balance", "Download the wheel as a PNG", "Share your chart with an AI assistant", "No sign-up, completely free, high precision (Swiss Ephemeris)"]}
+{"@context": "https://schema.org", "@type": "WebApplication", "name": "Astro Yuvam Free Birth Chart Calculator", "url": "https://astroyuvam.com/en/birth-chart-calculator", "applicationCategory": "LifestyleApplication", "operatingSystem": "Web (all devices)", "inLanguage": "en", "browserRequirements": "No sign-up needed", "isAccessibleForFree": true, "provider": {"@type": "Organization", "name": "Astro Yuvam", "url": "https://astroyuvam.com"}, "description": "A complete tool that calculates your real birth chart (natal chart) for free from your date, time and place of birth. It offers 14 house systems, tropical/sidereal/draconic zodiacs, more than 50 asteroids and points, and several wheel styles.", "featureList": ["14 house systems: Placidus, Koch, Porphyry, Regiomontanus, Campanus, Alcabitius, Topocentric (Polich-Page), Equal House, Whole Sign, Vehlow, Equal (MC), Meridian, Morinus, Sripati", "6 zodiac/calculation techniques: Tropical, Sidereal (Lahiri, Fagan-Bradley, Raman, Krishnamurti/KP), Draconic", "Sidereal (Lahiri) + Whole Sign house system for Vedic astrology", "Choice of true or mean lunar node", "Choice of mean or true (oscillating) Black Moon Lilith", "More than 50 asteroids: Eros, Psyche, Sappho, Juno, Ceres, Pallas, Vesta, Lilith, Chiron and more, each with a short description of what it represents", "Arabic parts (lots): Fortune, Spirit, Eros, Necessity, Courage, Victory, Nemesis", "Midpoints: Sun/Moon, Venus/Mars, AC/MC", "Vertex, Anti-Vertex, East Point, Part of Fortune and fixed star conjunctions", "Several wheel styles: classic round wheel, Indian chart (South and North), 90° dial (Uranian)", "Animated sky-art wheels: Cosmic Signature, Element Flower, Venus/Mercury/Mars/Jupiter Flowers (real planetary paths starting from your moment of birth)", "All planetary aspects, degree-and-minute tables and element/modality balance", "Six wheel colors: Night, Atlas, Gold, Rose, Emerald, Plain, with real stars in their real places behind the planets", "The sky at your birth: 4,465 real stars, the Milky Way, the planets and the Moon phase, with an hour slider, story image and video download", "Download the wheel as a PNG", "Share your chart with an AI assistant", "No sign-up, completely free, high precision (Swiss Ephemeris)"]}
 </script>
 <style>
   :root{
@@ -230,6 +230,52 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 .ozellik-vitrin>div>div{border-radius:18px!important;background:linear-gradient(180deg,rgba(13,18,36,.6),rgba(7,10,20,.6))!important}
 @media (max-width:600px){.card{padding:20px 16px;border-radius:20px}.wrap{padding-top:20px}}
 /*ay-dh-2*/
+
+  .chartbox.yeni{padding:0;border-radius:22px;max-width:860px;margin-left:auto;margin-right:auto;transition:background .3s}
+  .chartbox.yeni.buyuk{max-width:none}.chartbox.yeni.buyuk svg{width:1000px}
+  @media(max-width:560px){.chartbox.yeni{margin-left:-12px;margin-right:-12px;border-radius:18px}}
+  .chartbox.f-hepsi .cw-yan,.chartbox.odak .cw-yan{display:inline}
+  .ck-palet{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;margin:2px 0 12px}
+  .ck-b{font-size:.82rem;color:var(--muted);margin-right:4px}
+  .ck-d{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:transparent;color:var(--cream);border-radius:22px;padding:5px 13px 5px 6px;font:inherit;font-size:.86rem;cursor:pointer;min-height:40px}
+  .ck-d i{width:26px;height:26px;border-radius:50%;border:1px solid rgba(217,185,106,.55);flex:none}
+  .ck-d.on{border-color:var(--gold);color:var(--gold-soft)}
+  @media (prefers-reduced-motion:no-preference){
+    .chartbox.canli .cw-a{animation:ckYol 1.5s cubic-bezier(.4,0,.2,1) 1.15s both}
+    .chartbox.canli .cw-as{animation:ckBelir .9s ease 2.2s both}
+    .chartbox.canli .cw-p{animation:ckDog .6s cubic-bezier(.2,1.3,.5,1) calc(.35s + var(--i,0)*55ms) both;transform-box:view-box;transform-origin:50% 50%}
+    .chartbox.canli .cw-b,.chartbox.canli .cw-ad{animation:ckBelir 1s ease both}
+    .chartbox.canli .cw-yildiz{animation:ckBelir 1.8s ease both}
+    .chartbox.canli .cw-ay{animation:ckBelir 1s ease 1.4s both}
+    @keyframes ckYol{from{stroke-dasharray:1 1;stroke-dashoffset:1}to{stroke-dasharray:1 1;stroke-dashoffset:0}}
+    @keyframes ckBelir{from{opacity:0}}
+    @keyframes ckDog{from{opacity:0;transform:scale(.82)}}
+  }
+  .gk{position:relative;margin:14px 0 6px;color:var(--cream,#f0e6d2)}
+  .gk-sahne{position:relative;max-width:760px;margin:0 auto}
+  @media(max-width:560px){.gk-sahne{margin:0 -10px}}
+  .gk-c{display:block;width:100%;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:pan-y}
+  .gk-bekle .gk-c{opacity:.35}
+  .gk-kart{position:absolute;left:50%;bottom:9%;transform:translateX(-50%);min-width:210px;max-width:82%;background:rgba(8,14,34,.92);border:1px solid #c79b4b;border-radius:14px;padding:11px 38px 12px 16px;color:#f3ecda;box-shadow:0 18px 40px -16px #000;text-align:left}
+  .gk-kart b{display:block;font-size:1.02rem;color:#f0dba0;font-weight:600}.gk-kart span{font-size:.9rem;line-height:1.45;color:#d6def5}
+  .gk-x{position:absolute;right:3px;top:3px;width:34px;height:34px;border:0;background:none;color:#c9d3f0;font-size:1.3rem;line-height:1;cursor:pointer}
+  .gk-bar{display:flex;align-items:center;gap:12px;max-width:620px;margin:8px auto 0}
+  .gk-oynat{flex:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--gold,#d9b96a);background:rgba(217,185,106,.14);color:var(--gold-soft,#e7cf95);cursor:pointer;display:grid;place-items:center;padding:0}
+  .gk-oynat svg{width:22px;height:22px;fill:currentColor}
+  .gk input.gk-ran{flex:1;width:auto;min-width:0;height:34px;margin:0;padding:0;border:0;border-radius:0;box-shadow:none;background:none;-webkit-appearance:none;appearance:none;cursor:pointer}
+  .gk-ran::-webkit-slider-runnable-track{height:6px;border-radius:6px;background:var(--iz,#33447c)}
+  .gk-ran::-moz-range-track{height:6px;border-radius:6px;background:var(--iz,#33447c)}
+  .gk-ran::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-10px;border-radius:50%;background:#f6e2a8;border:3px solid #8a5e1c;box-shadow:0 2px 8px #0008}
+  .gk-ran::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#f6e2a8;border:3px solid #8a5e1c}
+  .gk-say{flex:none;width:92px;text-align:right;line-height:1.25}.gk-say b{display:block;font-size:1.22rem;font-variant-numeric:tabular-nums;color:var(--gold-soft,#e7cf95);font-weight:600}.gk-say span{display:block;font-size:.72rem;color:var(--muted,#a7a0b8);min-height:1em}
+  .gk-alt{text-align:center;font-size:.88rem;color:var(--muted,#a7a0b8);margin:8px auto 0;max-width:620px;min-height:2.9em;line-height:1.45}
+  .gk-ger{list-style:none;max-width:620px;margin:6px auto 0;padding:0}
+  .gk-ger li{padding:9px 0;border-top:1px solid var(--line,#26304c);font-size:.98rem;line-height:1.55}
+  .gk-dug{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:14px 0 0}
+  .gk-d{border:1px solid var(--line,#26304c);background:var(--bg2,#0f1526);color:var(--cream,#f0e6d2);border-radius:22px;padding:10px 16px;font:inherit;font-size:.9rem;cursor:pointer;min-height:42px}
+  .gk-d.on{border-color:var(--gold,#d9b96a);color:var(--gold-soft,#e7cf95)}.gk-d:disabled{opacity:.45;cursor:default}.gk-d[hidden]{display:none}
+  .gk-ana{background:linear-gradient(180deg,#f0d48c,#cfa24c);border-color:#cfa24c;color:#20180a;font-weight:600}
+  .gk button:focus-visible,.gk-ran:focus-visible{outline:2px solid var(--gold-soft,#e7cf95);outline-offset:2px}
 </style>
 <style id="am-kritik">.am-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:820px;margin:0 auto;padding:18px 20px;font-family:"Segoe UI",system-ui,sans-serif}.am-brand{font-family:Georgia,"Times New Roman",serif;font-size:18px;letter-spacing:2px;color:#d9b96a;font-weight:bold;white-space:nowrap;text-decoration:none}.am-links{display:flex;gap:18px;font-size:14px;align-items:center;white-space:nowrap}.am-links>a{color:#f0e6d2;opacity:.82;text-decoration:none;transition:color .2s,opacity .2s}.am-links>a:hover{opacity:1;color:#e7cf95}.am-dropdown{position:relative;display:inline-block}.am-drop-btn{background:none;border:none;color:#f0e6d2;opacity:.82;font:inherit;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:0;transition:color .2s,opacity .2s}.am-drop-btn:hover,.am-drop-btn[aria-expanded="true"]{opacity:1;color:#e7cf95}.am-caret{font-size:11px;transition:transform .2s}.am-drop-btn[aria-expanded="true"] .am-caret{transform:rotate(180deg)}.am-drop-menu{position:absolute;top:calc(100% + 12px);right:0;min-width:262px;background:#0e1630;border:1px solid #1f2942;border-radius:12px;padding:8px;box-shadow:0 16px 40px rgba(0,0,0,.5);opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .18s,transform .18s,visibility .18s;z-index:60;text-align:left}.am-dropdown.open .am-drop-menu{opacity:1;visibility:visible;transform:translateY(0)}.am-cat + .am-cat{border-top:1px solid #19213a;margin-top:2px}.am-cat-btn{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;background:none;border:none;cursor:pointer;font:inherit;color:#d9b96a;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;opacity:.9;padding:12px 12px;text-align:left;border-radius:8px;transition:background .15s,color .15s,opacity .15s}.am-cat-btn:hover{opacity:1;color:#e7cf95;background:rgba(217,185,106,.06)}.am-cat-caret{font-size:10px;opacity:.75;transition:transform .22s}.am-cat.open>.am-cat-btn{color:#e7cf95;opacity:1}.am-cat.open>.am-cat-btn .am-cat-caret{transform:rotate(180deg)}.am-cat-items{display:grid;grid-template-rows:0fr;transition:grid-template-rows .22s ease}.am-cat.open>.am-cat-items{grid-template-rows:1fr}.am-cat-inner{overflow:hidden;min-height:0}.am-drop-menu a{display:block;padding:10px 12px;border-radius:8px;color:#f0e6d2;font-size:14.5px;text-decoration:none;transition:background .15s}.am-drop-menu a:hover{background:rgba(217,185,106,.10);color:#e7cf95}.am-drop-menu a[aria-current="page"]{color:#e7cf95;background:rgba(217,185,106,.08)}.am-sub{display:block;font-size:12px;color:#a39db6;margin-top:2px}.am-cta{color:#d9b96a !important;opacity:1 !important;font-weight:bold;border:1px solid #1f2942;padding:7px 16px;border-radius:20px;transition:background .2s,border-color .2s}.am-cta:hover{background:rgba(217,185,106,.12);border-color:#d9b96a}@media (max-width:600px){.am-nav{flex-wrap:wrap;justify-content:center}.am-links{flex-wrap:wrap;justify-content:center;position:relative}.am-dropdown{position:static}.am-drop-menu{left:50%;right:auto;transform:translate(-50%,-6px);width:min(88vw,320px);min-width:0}.am-dropdown.open .am-drop-menu{transform:translate(-50%,0)}}@media (prefers-reduced-motion:reduce){.am-drop-menu,.am-caret,.am-cat-caret,.am-cat-items,.am-links>a,.am-cta{transition:none !important}}.am-nav{padding:20px}.am-links{gap:24px;font-size:14.5px}.am-links>a,.am-drop-btn{color:#f0e6d2;opacity:.8;font-size:14.5px;min-height:40px;display:inline-flex;align-items:center}.am-links>a:hover,.am-drop-btn:hover,.am-drop-btn[aria-expanded="true"]{opacity:1;color:#e7cf95}.am-cta{border:1px solid rgba(217,185,106,.55);padding:0 22px;border-radius:999px;font-weight:650;letter-spacing:.02em;transition:background .25s,color .25s,border-color .25s}.am-cta:hover{background:#e7cf95;border-color:#e7cf95;color:#17120a !important}.am-drop-menu{background:rgba(7,10,20,.97);border:1px solid rgba(217,185,106,.24);border-radius:18px;padding:10px;min-width:290px;box-shadow:0 30px 80px rgba(0,0,0,.65);top:calc(100% + 10px)}.am-cat + .am-cat{border-top:1px solid rgba(240,230,210,.1)}.am-cat-btn{font-size:11.5px;letter-spacing:.22em;padding:14px 12px;border-radius:10px}.am-drop-menu a{border-radius:10px;padding:10px 12px;font-size:15px;color:#f0e6d2}.am-drop-menu a:hover{background:rgba(217,185,106,.09);color:#e7cf95}.am-sub{color:#aaa5ba;font-size:12.5px;margin-top:3px}@media (max-width:600px){.am-nav{position:relative;display:block;padding:12px 20px 0}.am-brand{display:block;line-height:42px}.am-links{position:static;flex-wrap:nowrap;justify-content:space-between;gap:8px;margin-top:8px;border-top:1px solid rgba(240,230,210,.1);padding:4px 0}.am-links>a,.am-drop-btn{font-size:13.5px;min-height:44px}.am-cta{position:absolute;top:12px;right:20px;min-height:42px;padding:0 20px}.am-drop-menu{top:calc(100% + 6px);width:min(92vw,340px)}}@media (max-width:370px){.am-links>a,.am-drop-btn{font-size:12.5px}}/*ay-menu-2*/</style>
 <style id="ay-cerez-kritik">#ay-cerez{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#0a0e1c;border-top:1px solid #1f2942;box-shadow:0 -12px 34px rgba(0,0,0,.45);transform:translateY(100%);transition:transform .32s ease;font-family:"Segoe UI",system-ui,sans-serif}#ay-cerez.ac-in{transform:translateY(0)}.ay-cerez-in{max-width:980px;margin:0 auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.ay-cerez-tx{margin:0;color:#f0e6d2;opacity:.9;font-size:13.5px;line-height:1.55;flex:1;min-width:230px}.ay-cerez-tx a{color:#e7cf95;text-decoration:underline}.ay-cerez-bt{display:flex;gap:10px;flex-shrink:0}.ay-cerez-kabul{background:linear-gradient(180deg,#e7cf95,#d9b96a);border:none;color:#090d1a;font:inherit;font-weight:bold;font-size:13.5px;padding:9px 26px;border-radius:20px;cursor:pointer;transition:filter .2s}.ay-cerez-kabul:hover{filter:brightness(1.06)}@media (max-width:600px){.ay-cerez-in{padding:12px 16px}.ay-cerez-bt{width:100%}.ay-cerez-kabul{flex:1}}@media (prefers-reduced-motion:reduce){#ay-cerez{transition:none}}@media (prefers-reduced-motion:reduce){.am-drop-menu,.am-caret,.am-cat-caret,.am-cat-items,.am-links>a,.am-cta{transition:none !important}}#ay-cerez.ac-in{animation:ayCerezGir .32s ease}@keyframes ayCerezGir{from{transform:translateY(100%)}}@media (prefers-reduced-motion:reduce){#ay-cerez.ac-in{animation:none}}#ay-cerez{background:rgba(6,9,18,.97);border-top:1px solid rgba(217,185,106,.24);box-shadow:0 -18px 50px rgba(0,0,0,.5)}#ay-cerez .ay-cerez-tx{color:#d5cfde}#ay-cerez .ay-cerez-kabul{border-radius:999px;min-height:44px}@media (max-width:700px){#ay-cerez .ay-cerez-in{padding:10px 14px;gap:12px;flex-wrap:nowrap;align-items:center}#ay-cerez .ay-cerez-tx{font-size:12px;line-height:1.45;min-width:0}#ay-cerez .ay-cerez-bt{width:auto}#ay-cerez .ay-cerez-kabul{flex:none;padding:0 18px}}/*ay-cerez-2*/</style>
@@ -252,6 +298,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 .ay-kt-l a:hover{border-color:#d9b96a}
 .ay-kt .ay-ro{margin-top:0}
 </style>
+<script src="/harita-gorsel.js?v=1" defer></script>
 <script defer="" src="/en/js/dogum-giris.js"></script>
 <script defer="" src="/en/js/ad-cevir.js"></script>
 <style id="ay-ust">.am-nav{max-width:960px}#astro-menu .am-drop-menu{background:#070a14}#astro-menu .am-ayar{display:inline-flex;align-items:center;gap:4px;margin:0 -6px 0 -4px}#astro-menu .am-dil,#astro-menu .am-tema{display:inline-flex;align-items:center;justify-content:center;min-width:40px;height:40px;padding:0 6px;border:0;border-radius:999px;background:none;color:#f0e6d2;opacity:.85;cursor:pointer;text-decoration:none;font:650 13.5px/1 "Segoe UI",system-ui,sans-serif;letter-spacing:.05em;transition:background .2s,color .2s,opacity .2s}#astro-menu .am-dil{gap:6px}#astro-menu .am-dil svg,#astro-menu .am-tema svg{flex:none;display:block}#astro-menu .am-dil:hover,#astro-menu .am-tema:hover{background:rgba(217,185,106,.12);color:#e7cf95;opacity:1}#astro-menu .am-dil:focus-visible,#astro-menu .am-tema:focus-visible{outline:2px solid #e7cf95;outline-offset:1px}#astro-menu .am-dil-one{background:#d9b96a;color:#17120a;opacity:1;height:30px!important;margin-right:4px}#astro-menu .am-dil-one:hover{background:#e7cf95;color:#17120a}.am-tema-a{display:none}html[data-tema="acik"] .am-tema-g{display:none}html[data-tema="acik"] .am-tema-a{display:inline}@media (min-width:601px) and (max-width:900px){#astro-menu .am-links{gap:13px;font-size:13.5px}#astro-menu .am-links>a,#astro-menu .am-drop-btn{font-size:13.5px}#astro-menu .am-brand{font-size:16px;letter-spacing:1px}#astro-menu .am-cta{padding:0 15px}#astro-menu .am-dil svg{display:none}#astro-menu .am-dil,#astro-menu .am-tema{min-width:34px;padding:0 4px}}@media (min-width:601px) and (max-width:767px){#astro-menu .am-nav{flex-wrap:wrap;justify-content:center;row-gap:4px}}@media (max-width:600px){#astro-menu .am-brand{width:fit-content}#astro-menu .am-cta{width:92px;padding:0!important;justify-content:center;text-align:center}#astro-menu .am-ayar{position:absolute;top:12px;right:calc(var(--pad,20px) + 97px);height:42px;gap:0;margin:0}#astro-menu .am-dil svg{display:none}#astro-menu .am-dil,#astro-menu .am-tema{min-width:38px;height:42px;padding:0 4px;font-size:14px}}@media (max-width:420px){#astro-menu .am-brand{font-size:16px;letter-spacing:1.2px}}@media (max-width:374px){#astro-menu .am-brand{font-size:14.5px;letter-spacing:.6px}#astro-menu .am-cta{width:84px;font-size:13px}#astro-menu .am-ayar{right:calc(var(--pad,20px) + 86px)}#astro-menu .am-dil,#astro-menu .am-tema{min-width:33px;padding:0 2px}}@media (max-width:339px){#astro-menu .am-brand{font-size:13px;letter-spacing:0}}</style>
@@ -372,12 +419,12 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 <button data-g="mars" type="button">♂ Mars Flower</button>
 <button data-g="jupiter" type="button">♃ Jupiter Flower</button>
 </div>
-<p class="hs-alt" id="gorunum-alt">Tap a planet: all of its aspects light up on the wheel, and below you’ll see what it represents along with its list of aspects. Use the filters to show only the aspects you want.</p>
+<p class="hs-alt" id="gorunum-alt">Tap a planet: its aspects light up on the wheel, and below you’ll see what it stands for. The stars behind the planets are where they really are in the sky, and the disc in the middle is the Moon as it looked when you were born.</p>
 <div class="hs-filtre" id="filtre">
-<button class="on" data-f="hepsi" type="button">All aspects</button>
+<button class="on" data-f="ana" type="button">Planet aspects</button>
 <button data-f="uyumlu" type="button">Harmonious (△ ✶)</button>
 <button data-f="sert" type="button">Challenging (□ ☍)</button>
-<button data-f="ana" type="button">Planets only</button>
+<button data-f="hepsi" type="button">All points</button>
 </div>
 <div class="hs-evsis" id="evsisbar">
 <span class="hs-evsis-b">House system</span>
@@ -400,18 +447,26 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 </div>
 <div class="hs-evfark" hidden="" id="evfark"></div>
 <div class="chartbox" id="cark"></div>
+      <div class="ck-palet" id="carkrenk" role="group" aria-label="Wheel color"></div>
 <div class="hs-kusatma" hidden="" id="kusatma"></div>
 <div class="hs-detay" hidden="" id="detay"></div>
 <details class="hs-rehber">
 <summary>How to Read the Wheel</summary>
 <div class="hs-rg">
-<div><b>Outer ring — house cusps and signs</b><span>Every line that cuts across this ring marks the start of a house, labeled <em>degree · sign · minute</em> (for example 22° ♐ 39′). The small ticks along the edge mark every 1, 5 and 10 degrees. In the Placidus house system the houses aren’t the same size, so in some charts two houses begin in one sign and that sign shows up twice, while other signs have no house beginning in them at all. A sign with no house cusp inside it is called an <em>intercepted sign</em>, and its symbol sits on its own in the middle of its slice.</span></div>
-<div><b>The AC and MC arrows</b><span>The arrow on the left is the Ascendant (AC), the one at the top is the Midheaven (MC). The horizontal axis shows the balance between you and your relationships; the vertical axis shows the balance between your roots and your career.</span></div>
-<div><b>Planet stacks</b><span>Under each planet’s symbol you’ll find its degree, sign and minute; the ℞ mark means that planet was retrograde when you were born. The small tick marks the planet’s exact position.</span></div>
-<div><b>Lines in the middle — aspects</b><span>These show the aspect between two planets. <b style="color:#7fb0ff">Blue</b> lines are harmony and flow (△ trine, ✶ sextile), <b style="color:#ff8a80">red</b> lines are tension and action (□ square, ☍ opposition), and <b style="color:#7fd39a">green</b> lines are contacts that call for adjustment (⚻ quincunx). A thicker line means a tighter, and so stronger, aspect. Conjunctions (☌) don’t form a line because both planets sit at the same spot; you’ll find them in the aspect table below.</span></div>
+<div><b>Outer ring: the 12 signs</b><span>The color shows the element: red for fire, green for earth, blue for air, teal for water. Signs that hold a planet or your rising sign are brighter. The small numbers outside the ring are the degrees where each house begins. If no house begins inside a sign, that sign is <em>intercepted</em>.</span></div>
+<div><b>AC, DC, MC and IC</b><span>AC on the left is your rising sign, MC at the top is your Midheaven. The AC–DC line shows the balance between you and your relationships; the MC–IC line, between your work and your roots.</span></div>
+<div><b>Planets</b><span>The bright dot on the inner edge of the ring is the planet’s exact place, with its symbol and degree next to it. A red <em>R</em> means it was retrograde when you were born.</span></div>
+<div><b>The lines and the Moon in the middle</b><span>The lines are the angles between planets: blue ones flow, red ones push you to act, a dashed line asks for small adjustments. The thicker the line, the stronger the contact. The disc in the center is the Moon exactly as it looked when you were born.</span></div>
 </div>
 </details>
 </section>
+
+<section class="hs-blok" hidden="" id="gok-bolum">
+<h2>The Sky When You Were Born</h2>
+<p class="hs-alt">This is what you would have seen, looking up from the place you were born. Slide the hour, tap a planet, share it as a story.</p>
+<div id="gokkutu"></div>
+</section>
+
 <section class="hs-blok">
 <h2>Chart Highlights</h2>
 <p class="hs-alt">Highlights that show the overall character of your chart at a glance.</p>
@@ -562,7 +617,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 <p>In the “Extra points and fixed stars” section you can choose from more than 70 points: more than 50 asteroids (Eros, Psyche, Sappho, Juno, Ceres, Pallas, Vesta and more), Arabic parts or lots (Fortune, Spirit, Eros, Necessity, Courage, Victory, Nemesis), midpoints (Sun/Moon, Venus/Mars, AC/MC), the Vertex, the East Point and fixed star conjunctions. Each one comes with its meaning, and the ones you pick are added to your wheel and tables.</p>
 </details>
 <details><summary>Can I see my chart in different wheel styles?</summary>
-<p>Yes. Use the buttons above the wheel to switch between the classic round wheel, Indian charts (South and North Indian style) and a 90° dial (Uranian astrology). There are also animated sky-art wheels: your Cosmic Signature (the threads of the aspects in your chart), your Element Flower and the Venus, Mercury, Mars and Jupiter Flowers that start from the moment you were born (the real paths of the planets as seen from Earth). Whatever the style, you can download the wheel as a PNG.</p>
+<p>Yes. Use the buttons above the wheel to switch between the classic round wheel, Indian charts (South and North Indian style) and a 90° dial (Uranian astrology). There are also animated sky-art wheels: your Cosmic Signature (the threads of the aspects in your chart), your Element Flower and the Venus, Mercury, Mars and Jupiter Flowers that start from the moment you were born (the real paths of the planets as seen from Earth). Under the round wheel you can pick one of six colors: Night, Atlas, Gold, Rose, Emerald or Plain. Right below it is the real sky at the moment you were born; slide the hour and watch the stars turn. Whatever the style, you can download the wheel as a PNG.</p>
 </details>
 <details><summary>How accurate is this chart?</summary>
 <p>The chart is calculated from real astronomical positions (Placidus house system, high-precision ephemeris). The more accurately you enter your birth time, the more precise your rising sign and houses will be.</p>
@@ -676,8 +731,8 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
     var say={}; data.evler.forEach(function(e){ say[e.burc]=(say[e.burc]||0)+1; });
     var yok=BURCLAR.filter(function(b){ return !say[b]; }), iki=BURCLAR.filter(function(b){ return say[b]>1; });
     if(!yok.length){ k.hidden=true; return; }
-    var g=function(l){ return l.map(function(b){ return (SIGN_GLYPH[b]||"")+' '+b; }).join(" and "); };
-    k.innerHTML='<b>Why do some sign symbols have no degree?</b> In this chart, '+g(yok)+' are <b>intercepted signs</b>: no house begins in them, so each one sits entirely inside a house. That\'s why the wheel shows no degree for them, only their symbol, so you can still see where they are. By contrast, '+g(iki)+' each hold two house cusps at once. In '+sis.replace(/ \(.*\)/,"")+' and other systems that don\'t divide the houses equally, this is very common, especially at latitudes like Turkey\'s, and it\'s a natural feature of the chart. The themes of an intercepted sign tend to unfold more inwardly in your life, in their own time. In the <b>Equal House</b> or <b>Whole Sign</b> systems, which divide the houses into equal 30° slices, every sign sits on a house cusp.';
+    var g=function(l){ return "<b>"+l.join("</b> and <b>")+"</b>"; }, tek=yok.length===1;
+    k.innerHTML='<b>What is an intercepted sign?</b> In this chart, no house begins in '+g(yok)+'. '+(tek?'The sign sits':'Each of them sits')+' entirely inside a house, which is called an <b>intercepted sign</b>. '+(iki.length?'In return, '+g(iki)+(iki.length===1?' holds':' each hold')+' the start of two houses. ':'')+'It is common in '+sis.replace(/ \(.*\)/,"")+' and other systems with unequal houses, the more so the farther you were born from the equator. Themes of an intercepted sign tend to unfold inwardly, in their own time. In the <b>Equal House</b> and <b>Whole Sign</b> systems this does not happen.';
     k.hidden=false;
   }
 
@@ -811,9 +866,10 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
   }
 
   function indir(){
-    var svg=$("cark").querySelector("svg"); if(!svg) return;
+    var svg=$("cark").querySelector("svg"), yeni=AKTIF_GORUNUM==="dairesel"&&window.AYGORSEL&&AYGORSEL.svg(VERI,true); if(!svg) return;
+    if(yeni){ var tut=document.createElement("div"); tut.innerHTML=yeni; svg=tut.firstChild; }
     var kl=svg.cloneNode(true); kl.setAttribute("class",((kl.getAttribute("class")||"")+" ka-statik").trim()); var xml=new XMLSerializer().serializeToString(kl), vb=svg.viewBox.baseVal, W=vb.width*2, H=vb.height*2;
-    var img=new Image(); img.onload=function(){ var c=document.createElement("canvas"); c.width=W; c.height=H; var x=c.getContext("2d"); x.fillStyle="#fff"; x.fillRect(0,0,W,H); x.drawImage(img,0,0,W,H);
+    var img=new Image(); img.onload=function(){ var c=document.createElement("canvas"); c.width=W; c.height=H; var x=c.getContext("2d"); x.fillStyle=yeni?AYGORSEL.zemin():"#fff"; x.fillRect(0,0,W,H); x.drawImage(img,0,0,W,H);
       var a=document.createElement("a"); a.download=(SANAT_AD[AKTIF_GORUNUM]||"dogum-haritasi")+"-astroyuvam.png"; a.href=c.toDataURL("image/png"); document.body.appendChild(a); a.click(); a.remove(); };
     img.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(xml);
   }
@@ -885,30 +941,39 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
     bolum.style.display="block";
   }
 
+  // Yeni çark (cark4.js) sayfada çizilir; yüklenemezse sunucunun hazır çizimi gösterilir.
+  function carkKoy(canli){
+    var box=$("cark"), d=VERI;
+    function bagla(){ var ps=box.querySelectorAll(".cw-p"); for(var i=0;i<ps.length;i++) ps[i].addEventListener("click", function(){ gezegenDetay(this.getAttribute("data-ad")); }); }
+    function eski(){ box.classList.remove("yeni"); box.style.background=""; box.innerHTML=d.cark||""; bagla(); }
+    if(!(window.AYGORSEL&&d.cark4)) return eski();
+    AYGORSEL.yukle().then(function(){ if(VERI!==d||AKTIF_GORUNUM!=="dairesel") return; if(!AYGORSEL.cark(box,d,canli)) return eski(); bagla(); AYGORSEL.palet($("carkrenk"), function(){ if(AKTIF_GORUNUM==="dairesel") carkKoy(false); }); }).catch(function(){ if(VERI===d) eski(); });
+  }
   function ciz(data, sessiz){
     VERI=data; ekHazirla(data);
     var d=data.dogumBilgi||{}, yer=String((window.SON_YER)||d.yer||"");
     $("ozet").textContent=(d.isim?d.isim+" — ":"")+tarihEn(d.tarih)+(d.saat?(" • "+d.saat):" • no birth time")+(yer?(" • "+yer):"")+((data.zodyakKod&&data.zodyakKod!=="tropikal")?(" • "+data.zodyak):"");
-    SON_CIZIMLER=Object.assign({ dairesel:data.cark||"", guney:data.hintGuney||"", kuzey:data.hintKuzey||"", dial:data.dial||"" }, data.sanat||{}); AKTIF_GORUNUM="dairesel";
+    SON_CIZIMLER=Object.assign({ dairesel:data.cark||"", guney:data.hintGuney||"", kuzey:data.hintKuzey||"", dial:data.dial||"" }, data.sanat||{}); AKTIF_GORUNUM="dairesel"; carkFiltre="ana";
     var gb=document.querySelectorAll("#gorunum button, #gorunum2 button"); for(var gi=0;gi<gb.length;gi++) gb[gi].classList.toggle("on", gb[gi].getAttribute("data-g")==="dairesel"); if($("oynat")) $("oynat").style.display="none";
-    var box=$("cark"); box.innerHTML=data.cark||""; box.className="chartbox"; $("buyut").textContent="🔍 Enlarge"; ["filtre","acifiltre"].forEach(function(k){ var bs=$(k).querySelectorAll("button"); for(var i=0;i<bs.length;i++) bs[i].classList.toggle("on", i===0); }); $("detay").hidden=true; $("acidetay").hidden=true;
+    var box=$("cark"); box.className="chartbox"+(box.classList.contains("yeni")?" yeni":""); $("buyut").textContent="🔍 Enlarge"; ["filtre","acifiltre"].forEach(function(k){ var bs=$(k).querySelectorAll("button"); for(var i=0;i<bs.length;i++) bs[i].classList.toggle("on", i===0); }); $("detay").hidden=true; $("acidetay").hidden=true;
     gorunumGorunurluk();
-    var ps=box.querySelectorAll(".cw-p"); for(var i=0;i<ps.length;i++) ps[i].addEventListener("click", function(){ gezegenDetay(this.getAttribute("data-ad")); });
+    carkKoy(!sessiz); if(window.AYGORSEL) AYGORSEL.yukle().then(function(){ if(VERI===data&&!(sessiz&&$("gokkutu").firstChild)) AYGORSEL.gok($("gokkutu"), data); }).catch(function(){});
     bigPoints(data); kusatmaNotu(data); tabloDoldur(data.tumNoktalar); ekBolum(data); yildizBolum(data); if(window.AYEK&&AYEK.haritaHazir) AYEK.haritaHazir(true); aciFiltre="hepsi"; aciHepsi=false; acilarDoldur(); izgaraKur(); denge(); oneCikanlar(); yzKur(data);
     var note=$("note"); if(data.not){ note.textContent=data.not; goster(note); } else { gizle(note); note.textContent=""; }
     $("evsisbar").classList.toggle("kapali", !data.evler);
     goster($("result")); if(!sessiz && $("result").scrollIntoView) $("result").scrollIntoView({behavior:"smooth",block:"start"});
   }
+  var carkFiltre="ana";
   function filtreKur(kutuId, fn){ var k=$(kutuId); k.addEventListener("click", function(e){ var b=e.target.closest("button"); if(!b) return; var bs=k.querySelectorAll("button"); for(var i=0;i<bs.length;i++) bs[i].classList.toggle("on", bs[i]===b); fn(b.getAttribute("data-f")); }); }
-  filtreKur("filtre", function(f){ var c=$("cark"); c.classList.remove("f-uyumlu","f-sert","f-ana"); if(f!=="hepsi") c.classList.add("f-"+f); });
+  filtreKur("filtre", function(f){ var c=$("cark"); c.classList.remove("f-uyumlu","f-sert","f-ana","f-hepsi"); carkFiltre=f; c.classList.add("f-"+f); });
   filtreKur("acifiltre", function(f){ aciFiltre=f; acilarDoldur(); });
   $("indir").addEventListener("click", indir);
-  $("buyut").addEventListener("click", function(){ var c=$("cark"), b=c.classList.toggle("buyuk"); this.textContent=b?"🔍 Shrink":"🔍 Enlarge"; });
+  $("buyut").addEventListener("click", function(){ var c=$("cark"), b=c.classList.toggle("buyuk"); this.textContent=b?"🔍 Shrink":"🔍 Enlarge"; if(AKTIF_GORUNUM==="dairesel") carkKoy(false); });
 
   // —— Çark biçimi: Dairesel · Açı tablosu · Hint çarkı (hepsi yanıtta geldi, yeniden istek yok) ——
   var SON_CIZIMLER={dairesel:"",guney:"",kuzey:"",dial:""}, AKTIF_GORUNUM="dairesel", SANAT_ANAHTAR=["imza","element","venus","merkur","mars","jupiter"];
   var GORUNUM_ALT={
-    dairesel:"Tap a planet: all of its aspects light up on the wheel, and below you'll see what it represents along with its list of aspects.",
+    dairesel:"Tap a planet: its aspects light up on the wheel, and below you'll see what it stands for. The stars behind the planets are where they really are in the sky, and the disc in the middle is the Moon as it looked when you were born.",
     guney:"South Indian style: the signs sit in fixed boxes, and each planet appears with its degree in the box of its sign. Lagna = Ascendant.",
     kuzey:"North Indian style (diamond): the houses are fixed, with the 1st house (Lagna) at the top. The number in each house shows that house's sign (1 = Aries … 12 = Pisces).",
     dial:"90° dial (Uranian astrology): each planet is placed by its longitude modulo 90°, so planets in hard aspect (conjunction, square, opposition) cluster side by side.",
@@ -922,7 +987,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
   var SANAT_AD={imza:"kozmik-imza",element:"element-cicegi",venus:"venus-cicegi",merkur:"merkur-cicegi",mars:"mars-cicegi",jupiter:"jupiter-cicegi"};
   function gorunumGorunurluk(){
     var dai=AKTIF_GORUNUM==="dairesel";
-    ["filtre","evsisbar"].forEach(function(id){ var e=$(id); if(e) e.style.display=dai?"":"none"; });
+    ["filtre","evsisbar","carkrenk"].forEach(function(id){ var e=$(id); if(e) e.style.display=dai?"":"none"; });
     var alt=$("gorunum-alt"); if(alt) alt.textContent = GORUNUM_ALT[AKTIF_GORUNUM]||GORUNUM_ALT.dairesel;
   }
   function gorunumUygula(v){
@@ -930,8 +995,9 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
     AKTIF_GORUNUM=v;
     var gb=document.querySelectorAll("#gorunum button, #gorunum2 button"); for(var i=0;i<gb.length;i++) gb[i].classList.toggle("on", gb[i].getAttribute("data-g")===v);
     var oy=$("oynat"); if(oy) oy.style.display = SANAT_ANAHTAR.indexOf(v)>=0 ? "" : "none";
-    var box=$("cark"); box.innerHTML=SON_CIZIMLER[v]||""; box.className="chartbox"+(SANAT_ANAHTAR.indexOf(v)>=0?" sanat":""); $("buyut").textContent="🔍 Enlarge";
-    if(v==="dairesel"){ var ps=box.querySelectorAll(".cw-p"); for(var j=0;j<ps.length;j++) ps[j].addEventListener("click", function(){ gezegenDetay(this.getAttribute("data-ad")); }); }
+    var box=$("cark"); $("buyut").textContent="🔍 Enlarge";
+    if(v==="dairesel"){ box.className="chartbox yeni f-"+carkFiltre; carkKoy(true); }
+    else { box.style.background=""; box.innerHTML=SON_CIZIMLER[v]||""; box.className="chartbox"+(SANAT_ANAHTAR.indexOf(v)>=0?" sanat":""); }
     gorunumGorunurluk();
   }
   $("gorunum").addEventListener("click", function(e){ var b=e.target.closest("button"); if(b) gorunumUygula(b.getAttribute("data-g")); });
@@ -979,7 +1045,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
     var zod=($("zodyak")&&$("zodyak").value)||"tropikal"; if(zod!=="tropikal") body.zodyak=zod;
     var dgm=($("dugum")&&$("dugum").value)||"gercek"; if(dgm!=="gercek") body.dugum=dgm;
     var lil=($("lilith")&&$("lilith").value)||"ortalama"; if(lil!=="ortalama") body.lilith=lil;
-    var ev=$("evsis").value||"placidus"; SON_GOVDE={}; for(var k in body) SON_GOVDE[k]=body[k]; EV_ONBELLEK={}; body.evSistemi=ev;
+    var ev=$("evsis").value||"placidus"; if(window.AYGORSEL) AYGORSEL.yukle().catch(function(){}); SON_GOVDE={}; for(var k in body) SON_GOVDE[k]=body[k]; EV_ONBELLEK={}; body.evSistemi=ev;
     var btn=$("git"); btn.disabled=true; goster($("loading"));
     if($("loading").scrollIntoView) $("loading").scrollIntoView({behavior:"smooth",block:"center"});
     fetch(API,{ method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(body) })
