@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, follow"><title>Ay bugün hangi burçta? | Astro Yuvam</title>
+<style>*{box-sizing:border-box;margin:0}html,body{height:100%}body{font-family:Inter,'Segoe UI',system-ui,-apple-system,sans-serif;background:transparent}
+.k{--z:radial-gradient(ellipse at 20% 0,#241d52,#0b1022 70%);--y:#f7eedb;--s:#b9b2cf;--g:#e7cf95;--c:rgba(231,207,149,.3);height:100%;min-height:196px;padding:18px 18px 14px;border-radius:18px;background:var(--z);border:1px solid var(--c);color:var(--y);display:flex;flex-direction:column;gap:12px}
+.acik .k{--z:linear-gradient(160deg,#fffdf7,#f3ead7);--y:#1c2350;--s:#6b5f7d;--g:#83591a;--c:#dcc391}
+.u{display:flex;gap:16px;align-items:center;flex:1}.u svg{flex:none;width:84px;height:84px}.b small{display:block;font-size:13px;color:var(--s)}.b b{display:block;font:600 25px/1.2 Georgia,'Times New Roman',serif;color:var(--g);margin:2px 0 4px}.b span{font-size:14px;line-height:1.4;display:block}
+.a{display:flex;justify-content:space-between;gap:10px;align-items:flex-end;border-top:1px solid var(--c);padding-top:10px;font-size:12.5px;line-height:1.4;color:var(--s)}.a a{color:var(--g);text-decoration:none;font-weight:600;white-space:nowrap}.a a:hover{text-decoration:underline}
+@media(max-width:270px){.u{flex-direction:column;text-align:center}.a{flex-direction:column;align-items:center;text-align:center}}</style></head>
+<body><div class="k"><div class="u"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><clipPath id="d"><circle cx="50" cy="50" r="48"/></clipPath></defs><g clip-path="url(#d)"><image href="/ay-yuz.webp" width="100" height="100"/><path id="g" fill="#05070f" fill-opacity=".9"/></g><circle cx="50" cy="50" r="48" fill="none" stroke="#e7cf95" stroke-opacity=".45"/></svg><div class="b" aria-live="polite"><small id="t"></small><b id="b"></b><span id="e"></span></div></div><div class="a"><span id="s"></span><a id="l" target="_blank" rel="noopener">Astro Yuvam</a></div></div>
+<script src="/astronomy.browser.min.js"></script>
+<script>(function(){"use strict";var A=window.Astronomy,q=new URLSearchParams(location.search),en=q.get("dil")==="en",tz=en?undefined:"Europe/Istanbul";
+var t=q.get("tema");if(t==="acik"||(t==="oto"&&matchMedia("(prefers-color-scheme: light)").matches))document.documentElement.className="acik";
+var $=function(i){return document.getElementById(i)};
+var B=en?["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"]:["Koç","Boğa","İkizler","Yengeç","Aslan","Başak","Terazi","Akrep","Yay","Oğlak","Kova","Balık"];
+var D=["Koç'ta","Boğa'da","İkizler'de","Yengeç'te","Aslan'da","Başak'ta","Terazi'de","Akrep'te","Yay'da","Oğlak'ta","Kova'da","Balık'ta"],Y=["Koç'a","Boğa'ya","İkizler'e","Yengeç'e","Aslan'a","Başak'a","Terazi'ye","Akrep'e","Yay'a","Oğlak'a","Kova'ya","Balık'a"];
+var E=en?["New Moon","Waxing crescent","First quarter","Waxing gibbous","Full Moon","Waning gibbous","Last quarter","Waning crescent"]:["Yeni Ay","Hilal, büyüyor","İlk dördün","Şişkin Ay, büyüyor","Dolunay","Şişkin Ay, küçülüyor","Son dördün","Hilal, küçülüyor"];
+function lon(d){return A.EclipticGeoMoon(d).lon}
+function gun(d){return new Intl.DateTimeFormat(en?"en":"tr",{day:"numeric",month:"long",timeZone:tz}).format(d)}
+function saat(d){return new Intl.DateTimeFormat(en?"en":"tr",{hour:"2-digit",minute:"2-digit",timeZone:tz}).format(d)}
+function ciz(){var n=new Date(),l=lon(n),i=Math.floor(l/30),f=A.MoonPhase(n),ay=A.Illumination(A.Body.Moon,n).phase_fraction,a=n.getTime(),b=a+72*36e5,h=((i+1)%12);
+for(var k=0;k<40;k++){var m=(a+b)/2,x=Math.floor(lon(new Date(m))/30);if(x===i)a=m;else b=m}var c=new Date(b);
+var ev=Math.abs(f)<6||f>354?0:f<84?1:f<96?2:f<174?3:f<186?4:f<264?5:f<276?6:7;
+var r=48,w=Math.abs(Math.cos(f*Math.PI/180))*r,bu=f<180,T="M50,2A48,48 0 0 "+(bu?0:1)+" 50,98A"+w.toFixed(1)+",48 0 0 "+((bu?f<90:f>270)?(bu?0:1):(bu?1:0))+" 50,2Z";$("g").setAttribute("d",T);
+$("t").textContent=(en?"Moon today, ":"Ay bugün, ")+gun(n);$("b").textContent=en?"in "+B[i]:D[i];$("e").textContent=E[ev]+(en?", "+Math.round(ay*100)+"% lit":", yüzde "+Math.round(ay*100)+" aydınlık");
+$("s").textContent=en?"Enters "+B[h]+" on "+gun(c)+" at "+saat(c):gun(c)+" "+saat(c)+" "+Y[h]+" geçiyor";
+$("l").href=en?"https://astroyuvam.com/en/moon-phases-new-moon-full-moon":"https://astroyuvam.com/ay-takvimi"}
+ciz();setInterval(ciz,6e5);document.documentElement.lang=en?"en":"tr"})();</script></body></html>

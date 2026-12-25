@@ -73,6 +73,7 @@ def sayfa(s, yol):
 def main():
     denetle = "--denetle" in sys.argv; deg = 0
     for yol in sorted(glob.glob("**/*.html", root_dir=ROOT, recursive=True)):
+        if yol.startswith("gomme/"): continue   # başka sitelere gömülen kutular kendi rengini taşır
         if yol.startswith((".github", "node_modules")): continue
         f = os.path.join(ROOT, yol); s = open(f, encoding="utf-8").read(); y = sayfa(s, yol)
         if y != s:

@@ -306,6 +306,7 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     gruplar = {}
     for yol in sorted(glob.glob("**/*.html", root_dir=ROOT, recursive=True)):
+        if yol.startswith("gomme/"): continue   # başka sitelere gömülen kutular kendi rengini taşır
         if yol.startswith((".github", "tema/")) or yol in ATLA_SAYFA or re.sub(r"^en/", "", yol) == "index.html": continue
         src = open(os.path.join(ROOT, yol), encoding="utf-8").read()
         if "ay-tema-js" not in src: continue
