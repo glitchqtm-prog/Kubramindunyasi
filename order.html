@@ -542,6 +542,7 @@ btn.onclick = async () => {
     const data = await res.json();
     if (!res.ok && Y && Y.pusula && (data.errors || []).indexOf("Geçersiz rapor tipi.") >= 0) throw new Error("Bu rapor çok yakında satışa açılıyor. Kısa süre sonra tekrar dene.");
     if (!res.ok) throw new Error((data.errors || [data.error || "Bilinmeyen hata"]).join(" "));
+    olc("begin_checkout", { transport_type: "beacon" });
     statusEl.className = "status ok";
     statusEl.innerHTML = "✦ Bilgilerin alındı — güvenli ödeme sayfasına yönlendiriliyorsun…<br><span style='font-size:12.5px;opacity:.85'>Ödeme ekranında da <strong>aynı e-posta adresini</strong> kullan. " + (body.sesli ? "Ödeme onaylanınca haritana bakılıp ses kaydın hazırlanacak." : "Ödeme onaylanınca raporun sana özel hazırlanıp e-postana gönderilecek.") + "</span>";
     btn.textContent = "ÖDEMEYE GİDİLİYOR…";
@@ -553,9 +554,18 @@ btn.onclick = async () => {
   } catch (e) {
     statusEl.className = "status err";
     statusEl.textContent = "Sipariş alınamadı: " + e.message;
+    olc("siparis_hata");
     btn.disabled = false; btn.textContent = "RAPORUNU SİPARİŞ ET →";
   }
 };
+
+// Ölçüm: yalnızca hangi analizin formunun açıldığı, doldurulmaya başlandığı ve ödemeye geçildiği sayılır.
+// Ad, e-posta, doğum bilgisi ya da soru ASLA gönderilmez.
+function olc(ad, ek) {
+  try { gtag("event", ad, Object.assign({ analiz: REPORTS[type] || Y ? type : "bilinmiyor", teslim: teslimSekli === "sesli" ? "sesli" : "yazili" }, ek || {})); } catch (e) {}
+}
+olc("siparis_sayfasi");
+document.addEventListener("input", function ilk() { document.removeEventListener("input", ilk); olc("siparis_formu_basladi"); });
 
 async function poll(id) {
   const t = setInterval(async () => {
