@@ -301,6 +301,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 <script src="/harita-gorsel.js?v=3" defer></script>
 <script defer="" src="/en/js/dogum-giris.js"></script>
 <script defer="" src="/en/js/ad-cevir.js"></script>
+<style id="dh-duzen">.ek-kutu{margin-top:16px;border:1px solid var(--line,#283454);border-radius:14px;background:rgba(63,92,160,.08)}.ek-kutu>summary{cursor:pointer;list-style:none;padding:13px 16px;font-weight:600;color:var(--gold-soft,#e7cf95);display:flex;justify-content:space-between;gap:10px;align-items:center}.ek-kutu>summary::-webkit-details-marker{display:none}.ek-kutu>summary:after{content:'▾';opacity:.7}.ek-kutu[open]>summary:after{content:'▴'}.hs-sec-govde{padding:0 16px 14px}.dh-git{display:block;width:100%;margin:20px 0 14px;padding:16px 20px;font-size:1.12rem}.dh-ayar>summary{font-weight:500}.dh-ayar[open]{padding-bottom:14px}.dh-ayar>:not(summary){margin-left:14px;margin-right:14px}@media(min-width:760px){.dh-git{max-width:340px}}</style>
 <style id="ay-ust">.am-nav{max-width:960px}#astro-menu .am-drop-menu{background:#070a14}#astro-menu .am-ayar{display:inline-flex;align-items:center;gap:4px;margin:0 -6px 0 -4px}#astro-menu .am-dil,#astro-menu .am-tema{display:inline-flex;align-items:center;justify-content:center;min-width:40px;height:40px;padding:0 6px;border:0;border-radius:999px;background:none;color:#f0e6d2;opacity:.85;cursor:pointer;text-decoration:none;font:650 13.5px/1 "Segoe UI",system-ui,sans-serif;letter-spacing:.05em;transition:background .2s,color .2s,opacity .2s}#astro-menu .am-dil{gap:6px}#astro-menu .am-dil svg,#astro-menu .am-tema svg{flex:none;display:block}#astro-menu .am-dil:hover,#astro-menu .am-tema:hover{background:rgba(217,185,106,.12);color:#e7cf95;opacity:1}#astro-menu .am-dil:focus-visible,#astro-menu .am-tema:focus-visible{outline:2px solid #e7cf95;outline-offset:1px}#astro-menu .am-dil-one{background:#d9b96a;color:#17120a;opacity:1;height:30px!important;margin-right:4px}#astro-menu .am-dil-one:hover{background:#e7cf95;color:#17120a}.am-tema-a{display:none}html[data-tema="acik"] .am-tema-g{display:none}html[data-tema="acik"] .am-tema-a{display:inline}@media (min-width:601px) and (max-width:900px){#astro-menu .am-links{gap:13px;font-size:13.5px}#astro-menu .am-links>a,#astro-menu .am-drop-btn{font-size:13.5px}#astro-menu .am-brand{font-size:16px;letter-spacing:1px}#astro-menu .am-cta{padding:0 15px}#astro-menu .am-dil svg{display:none}#astro-menu .am-dil,#astro-menu .am-tema{min-width:34px;padding:0 4px}}@media (min-width:601px) and (max-width:767px){#astro-menu .am-nav{flex-wrap:wrap;justify-content:center;row-gap:4px}}@media (max-width:600px){#astro-menu .am-brand{width:fit-content}#astro-menu .am-cta{width:92px;padding:0!important;justify-content:center;text-align:center}#astro-menu .am-ayar{position:absolute;top:12px;right:calc(var(--pad,20px) + 97px);height:42px;gap:0;margin:0}#astro-menu .am-dil svg{display:none}#astro-menu .am-dil,#astro-menu .am-tema{min-width:38px;height:42px;padding:0 4px;font-size:14px}}@media (max-width:420px){#astro-menu .am-brand{font-size:16px;letter-spacing:1.2px}}@media (max-width:374px){#astro-menu .am-brand{font-size:14.5px;letter-spacing:.6px}#astro-menu .am-cta{width:84px;font-size:13px}#astro-menu .am-ayar{right:calc(var(--pad,20px) + 86px)}#astro-menu .am-dil,#astro-menu .am-tema{min-width:33px;padding:0 2px}}@media (max-width:339px){#astro-menu .am-brand{font-size:13px;letter-spacing:0}}</style>
 </head>
 <body>
@@ -308,7 +309,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 <div class="wrap" role="main">
 <span class="dh-ust">Free tool · no sign-up needed</span>
 <h1>Free Birth Chart Calculator</h1>
-<p class="lede">Enter your date, time and place of birth to instantly calculate, for free, the real sky at the moment you were born — your rising sign, your planet and house placements, your element balance. Every position is calculated with high-precision ephemeris data and checked against the Swiss Ephemeris.</p>
+<p class="lede">Enter your date, time and place of birth to see your rising sign, planets, houses and short readings in seconds. Positions are checked against the <b>Swiss Ephemeris</b>.</p>
 <div class="card">
 <div class="row">
 <div>
@@ -329,9 +330,11 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 <div>
 <label for="yer">Place of Birth (city, country)</label>
 <input autocomplete="off" data-yer="" id="yer" placeholder="City, Country — e.g. London, United Kingdom" type="text"/>
-<div class="hint">Start typing the city you were born in (or the district, if you like) and pick it from the list. Places from all over the world are included; places with the same name are told apart by their region and country.</div>
+<div class="hint">Start typing your birth city and pick it from the list. Places from all over the world are included.</div>
 </div>
 </div>
+<button class="btn dh-git" id="git">✦ Calculate My Chart</button>
+<details class="ek-kutu dh-ayar"><summary>✦ Optional settings: house system, zodiac, nodes</summary>
 <div class="row" style="margin-top:14px">
 <div>
 <label for="evsis">House System</label>
@@ -392,7 +395,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 <div class="hint">For most people the defaults (Tropical · True Node · Mean Lilith) are the right choice. For Vedic astrology, choose Sidereal (Lahiri) with the Whole Sign house system. After changing anything, press “Calculate My Chart” again.</div>
 </div>
 </details>
-<button class="btn" id="git">✦ Calculate My Chart</button>
+</details>
 </div>
 <div class="err" id="err"></div>
 <div class="loading" id="loading">
