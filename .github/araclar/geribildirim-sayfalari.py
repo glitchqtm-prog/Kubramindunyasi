@@ -133,7 +133,7 @@ sayfa("yorumlar","Müşteri Yorumları: Raporunu Alanlar Ne Dedi? | Astro Yuvam"
   <h2 id="kurallar">Yorumlar nasıl yayınlanıyor?</h2>
   <ul class="kural">
     <li><b>Kim yazabilir:</b> Yalnızca raporu satın alan kişi. Teslimden sonra e-postasına ona özel bir bağlantı gönderiyoruz, her rapor için bir yorum yazılabiliyor.</li>
-    <li><b>Ne yayınlanır:</b> Olumlu ya da olumsuz bütün yorumlar, yazıldığı gibi. Yorum için indirim, hediye ya da ücret vermiyoruz.</li>
+    <li><b>Ne yayınlanır:</b> Olumlu ya da olumsuz bütün yorumlar, yazıldığı gibi. Her yorumu yayınlamadan önce hakaret ve kişisel bilgi var mı diye okuyoruz. Yorum için indirim, hediye ya da ücret vermiyoruz.</li>
     <li><b>Ne yayınlanmaz:</b> Hakaret, kişisel bilgi, reklam ve yasaya aykırı içerik (sağlık iddiası gibi). Yayınlanmayan yorumun nedenini yazan kişiye bildiriyoruz.</li>
     <li><b>Sıralama:</b> En yeni yorum üstte durur. İstersen puana göre sıralayabilirsin.</li>
     <li><b>Süre:</b> Yorumlar en az bir yıl yayında kalır.</li>
@@ -203,7 +203,7 @@ sayfa("yorum-yaz","Yorumunu Yaz | Astro Yuvam","Astro Yuvam raporun için yorum 
     is=true;b.disabled=true;b.textContent="Gönderiliyor…";
     fetch(API+"yorum",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({k:k,yildiz:n,metin:$("metin").value,ad:$("ad").value,adGizli:$("gizli").checked,izin:true})})
     .then(function(r){return r.json()}).then(function(j){
-      if(j.ok){if(window.gtag)gtag("event","yorum_yazildi",{yildiz:n});son(TIK+"<h2>Teşekkür ederiz</h2>",j.durum==="yayinda"?'<p>Yorumun yayında. <a href="/yorumlar">Yorumlar sayfasında</a> görebilirsin.</p>':"<p>Yorumunda sağlıkla ilgili bir ifade geçtiği için önce bakacağız. Yayınlayamazsak nedenini e-postana yazarız.</p>",digerleri());return}
+      if(j.ok){if(window.gtag)gtag("event","yorum_yazildi",{yildiz:n});son(TIK+"<h2>Teşekkür ederiz</h2>",'<p>Yorumun bize ulaştı. Okuduktan sonra <a href="/yorumlar">Yorumlar sayfasında</a> yayınlayacağız.</p>',digerleri());return}
       if(j.yazildi){son(TIK+"<h2>Yorumunu almıştık</h2>","<p>Bu rapor için yazdığın yorum bizde.</p>",digerleri());return}
       if(j.alan==="metin"){hata("metin",j.mesaj);$("metin").focus();return}
       g.textContent=j.mesaj||"Şu an kaydedemedik, birazdan yeniden dener misin?";g.classList.add("acik")

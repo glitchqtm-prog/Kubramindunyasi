@@ -157,7 +157,7 @@ h1{font-weight:400;font-size:clamp(30px,5vw,44px);line-height:1.16;letter-spacin
     is=true;b.disabled=true;b.textContent="Gönderiliyor…";
     fetch(API+"yorum",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({k:k,yildiz:n,metin:$("metin").value,ad:$("ad").value,adGizli:$("gizli").checked,izin:true})})
     .then(function(r){return r.json()}).then(function(j){
-      if(j.ok){if(window.gtag)gtag("event","yorum_yazildi",{yildiz:n});son(TIK+"<h2>Teşekkür ederiz</h2>",j.durum==="yayinda"?'<p>Yorumun yayında. <a href="/yorumlar">Yorumlar sayfasında</a> görebilirsin.</p>':"<p>Yorumunda sağlıkla ilgili bir ifade geçtiği için önce bakacağız. Yayınlayamazsak nedenini e-postana yazarız.</p>",digerleri());return}
+      if(j.ok){if(window.gtag)gtag("event","yorum_yazildi",{yildiz:n});son(TIK+"<h2>Teşekkür ederiz</h2>",'<p>Yorumun bize ulaştı. Okuduktan sonra <a href="/yorumlar">Yorumlar sayfasında</a> yayınlayacağız.</p>',digerleri());return}
       if(j.yazildi){son(TIK+"<h2>Yorumunu almıştık</h2>","<p>Bu rapor için yazdığın yorum bizde.</p>",digerleri());return}
       if(j.alan==="metin"){hata("metin",j.mesaj);$("metin").focus();return}
       g.textContent=j.mesaj||"Şu an kaydedemedik, birazdan yeniden dener misin?";g.classList.add("acik")

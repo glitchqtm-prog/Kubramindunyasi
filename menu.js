@@ -263,7 +263,7 @@
       document.body.appendChild(aw);
     }, 0, true);
 
-    // Müşteri yorumları: yalnızca rapor sayfalarında ve ana sayfada; 3 yorum birikene kadar hiçbir şey göstermez.
+    // Müşteri yorumları: yalnızca rapor sayfalarında ve ana sayfada; 5 yorum birikene kadar hiçbir şey göstermez.
     if(/^\/(index|[a-z-]+-analizi|pusula-serisi)?(\.html)?$/.test(location.pathname)) sonraYukle(function(){
       if(document.getElementById("ay-yorum-js")) return;
       var yj = document.createElement("script");

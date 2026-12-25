@@ -1,6 +1,6 @@
 /* yorumlar.js — Astro Yuvam müşteri yorumları (gösterim).
    • Analiz sayfalarında örnek sayfaların hemen altına, ana sayfada raporların altına bir bölüm ekler.
-     Bölüm, toplam 3 yorum birikene kadar HİÇ görünmez (sunucu "acik" der); "0 yorum" kutusu çıkmaz.
+     Bölüm, toplam 5 yorum birikene kadar HİÇ görünmez (sunucu "acik" der); "0 yorum" kutusu çıkmaz.
    • /yorumlar sayfasında hepsini listeler (analize göre süzme, tarihe ya da puana göre sıralama).
    Yorumlar yalnızca satın alanlardan, imzalı e-posta bağlantısıyla gelir; olumlu / olumsuz ayrımı yapılmaz.
    menu.js bu dosyayı yalnızca ilgili sayfalarda, sayfa yüklendikten sonra çağırır. Kaynak: GET /api/yorumlar */
