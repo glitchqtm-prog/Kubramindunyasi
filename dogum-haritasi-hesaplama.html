@@ -419,7 +419,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 .ay-kt-l a:hover{border-color:#d9b96a}
 .ay-kt .ay-ro{margin-top:0}
 </style>
-<script src="/harita-gorsel.js?v=2" defer></script>
+<script src="/harita-gorsel.js?v=3" defer></script>
 <script src="/dogum-giris.js" defer></script>
 <script src="/ek-katalog.js" defer></script>
 <script src="/ek-secim.js" defer></script>
@@ -889,7 +889,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
   function pad(n){ return (n<10?"0":"")+n; }
   function temiz(a){ return String(a||"").replace(" (yaklaşık)",""); }
   function koseAd(a){ return a==="AC"?"Yükselen":a==="MC"?"Tepe Noktası":a; }   // köşelerin listelerdeki adı
-  function dm(x){ var d=Math.floor(x), m=Math.round((x-d)*60); if(m===60){m=0;d++;} return d+"°"+pad(m)+"′"; }
+  function dm(x){ var d=Math.floor(x), m=Math.round((x-d)*60); if(m===60){m=0;d++;} if(d===30){d=29;m=59;} return d+"°"+pad(m)+"′"; }
   function opt(sel, val, text, selected){ var o=document.createElement("option"); o.value=val; o.textContent=text; if(selected)o.selected=true; sel.appendChild(o); }
   function el(tag, cls, html){ var e=document.createElement(tag); if(cls)e.className=cls; if(html!=null)e.innerHTML=html; return e; }
 
