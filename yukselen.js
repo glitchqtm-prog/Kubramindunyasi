@@ -3,7 +3,8 @@
    Saat dilimi: tarayıcının IANA verisi (Türkiye'nin eski yaz saatleri dahil). Swiss Ephemeris ile karşılaştırıldı. */
 (function () {
   "use strict";
-  var K = document.querySelector("[data-yukselen]"); if (!K || window.__yuk) return; window.__yuk = 1;
+  if (window.__yuk) return; window.__yuk = 1;
+  var K = document.querySelector("[data-yukselen]");
   var VS = "\uFE0E", R = Math.PI / 180;
   var BN = ["Koç", "Boğa", "İkizler", "Yengeç", "Aslan", "Başak", "Terazi", "Akrep", "Yay", "Oğlak", "Kova", "Balık"];
   var DE = ["Koç'ta", "Boğa'da", "İkizler'de", "Yengeç'te", "Aslan'da", "Başak'ta", "Terazi'de", "Akrep'te", "Yay'da", "Oğlak'ta", "Kova'da", "Balık'ta"];
@@ -112,6 +113,10 @@
     return l;
   }
 
+  // Aynı hesabı kullanan öteki sayfalar için (ör. Ay burcu hesaplama)
+  window.AyHesap = { norm: norm, pad: pad, esc: esc, ofset: ofset, yerelUTC: yerelUTC, saatYaz: saatYaz, astro: astro, boylam: boylam, yerBul: yerBul, trYukle: trYukle, derece: derece };
+  if (!K) return;
+
   /* ---------- görünüm ---------- */
   var F = $("form"), S = $(".yk-sonuc"), M = $(".yk-msg"), sonSonuc = null;
   function metin(i) { var e = document.getElementById("yukselen-" + SL[i]); return e ? e.querySelector("p").textContent : ""; }
@@ -132,7 +137,7 @@
     }
     S.innerHTML = '<div class="yk-bas"><span class="yk-gl" aria-hidden="true">' + GL[i] + VS + '</span><div><div class="yk-et">Yükselen burcun</div><div class="yk-ad">' + BN[i] + '</div><div class="yk-dr">' + BN[i] + " " + derece(a) + " · " + esc(yer.ad) + "</div></div></div>" +
       '<p class="yk-kisa">' + esc(metin(i)) + ' <a href="#yukselen-' + SL[i] + '">Devamını oku</a></p>' + h2 +
-      '<div class="yk-ucler">' + kart("Güneş", GL[Math.floor(g / 30)], BN[Math.floor(g / 30)], "özün, kimliğin", "/" + SL[Math.floor(g / 30)] + "-burcu") + kart("Ay", GL[Math.floor(ay / 30)], BN[Math.floor(ay / 30)], "iç dünyan", "/ay-burcu-nedir") + kart("Yükselen", GL[i], BN[i], "dışarıdan görünen yanın", "#yukselen-" + SL[i]) + "</div>" +
+      '<div class="yk-ucler">' + kart("Güneş", GL[Math.floor(g / 30)], BN[Math.floor(g / 30)], "özün, kimliğin", "/" + SL[Math.floor(g / 30)] + "-burcu") + kart("Ay", GL[Math.floor(ay / 30)], BN[Math.floor(ay / 30)], "iç dünyan", "/ay-burcu-hesaplama") + kart("Yükselen", GL[i], BN[i], "dışarıdan görünen yanın", "#yukselen-" + SL[i]) + "</div>" +
       '<p class="yk-yon"><b>Haritanın yöneticisi ' + yn[0] + ", " + DE[Math.floor(yl / 30)] + ".</b> " + BN[i] + " yükselenlerin haritasını " + yn[0] + " yönetir; " + YONEK[yn[0]] + " bulunduğu burç, bu yanını nasıl yaşadığını renklendirir.</p>" +
       '<p class="yk-saat">Hesapta kullanılan saat: ' + pad(h) + ":" + pad(mi) + ", UTC" + (of < 0 ? "−" : "+") + Math.floor(Math.abs(of) / 60) + (of % 60 ? ":" + pad(Math.abs(of) % 60) : "") + (yer.tz === "Europe/Istanbul" ? (of === 180 ? (t >= Date.UTC(2016, 2, 27, 1) ? " (Türkiye'nin bugünkü saati)" : t >= Date.UTC(1978, 3, 2) && t < Date.UTC(1984, 10, 1) && (m > 10 || m < 4) ? " (o yıllarda Türkiye kışın da bir saat ileriydi)" : " (o gün Türkiye'de yaz saati vardı)") : of === 240 ? " (1983 yazındaki çift yaz saati)" : " (kış saati)") : "") + ".</p>" +
       '<div class="yk-dug"><a class="yk-btn2" href="/dogum-haritasi-hesaplama">Bütün haritamı ücretsiz çıkar</a><button type="button" class="yk-btn3" data-paylas>Arkadaşına gönder</button></div>' +
