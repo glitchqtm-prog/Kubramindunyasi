@@ -40,7 +40,7 @@
 <header><div class="logo">✦ Astro Yuvam</div></header>
 <div class="wrap" role="main">
   <h1>Astro Yuvam in ChatGPT</h1>
-  <div class="updated">Privacy Policy · Terms of Use · Support — Last updated: 30 September 2026 · <a href="/gizlilik-kvkk#chatgpt">Türkçe</a></div>
+  <div class="updated"><a href="#use">How to use</a> · Privacy Policy · Terms of Use · Support — Last updated: 25 December 2026 · <a href="/gizlilik-kvkk#chatgpt">Türkçe</a></div>
 
   <div class="box">
     <strong>Operator:</strong> Astro Yuvam (individual seller, Türkiye)<br>
@@ -50,9 +50,27 @@
 
   <p>The Astro Yuvam app lets you use Astro Yuvam's astrology and numerology calculation engine inside ChatGPT. It has five read-only tools: <b>Birth Chart</b>, <b>Current Sky</b>, <b>Life Path and Name Numbers</b>, <b>Daylight Saving Check</b> and <b>Ask the Sky</b> (traditional horary astrology). Positions are calculated with Swiss Ephemeris and historical time-zone rules. The app has no accounts, no sign-in, no payments and no advertising.</p>
 
+  <h2 id="use">How to use it</h2>
+  <p><b>In ChatGPT:</b> open Plugins, search for “astro yuvam” and add it. No sign-in is needed. Then ask in your own words. These prompts work as written:</p>
+  <ul>
+    <li>Draw my birth chart: 14 March 1985, 10:40, Izmir.</li>
+    <li>I was born on 6 July 1990 in Berlin and I don't know the time. Where were my planets?</li>
+    <li>Ask the sky: will I find the ring I lost? I'm in Istanbul.</li>
+    <li>Which planets are retrograde right now?</li>
+    <li>What is my life path number? I was born on 14 March 1985.</li>
+  </ul>
+  <p><b>In other AI assistants:</b> any assistant that accepts remote MCP servers, such as Claude, can connect to the same tools at this address, without a key or an account: <code>https://astro-rapor.onrender.com/mcp</code></p>
+  <p><b>If something looks wrong:</b></p>
+  <ul>
+    <li>No rising sign or houses: they need a birth time. Without one, the app gives planet signs only.</li>
+    <li>Wrong city: add the country, for example “Paris, United States”.</li>
+    <li>The rising sign differs from another chart: check the birth time and the city first. The app applies the daylight saving rules that were in force on that date.</li>
+    <li>No chart wheel: some assistants show only text. The positions in the text are the same.</li>
+  </ul>
+
   <h2 id="privacy">1. Privacy Policy</h2>
   <h3>What data the app receives</h3>
-  <p>ChatGPT sends the app only the fields needed for the calculation you ask for:</p>
+  <p>ChatGPT, or another AI assistant you connect the app to, sends only the fields needed for the calculation you ask for:</p>
   <ul>
     <li><b>Birth Chart:</b> birth date, birth time (optional), birth city and, if needed, country, house system, and an optional name shown on the chart wheel.</li>
     <li><b>Current Sky:</b> no personal data (only the language of your message).</li>
@@ -72,7 +90,7 @@
     <li>No data from the app is sent to any AI service, advertiser or data broker, and no data is sold.</li>
   </ul>
   <h3>Your choices</h3>
-  <p>You can disconnect or remove the app at any time in ChatGPT settings. Because we keep no records, there is nothing to delete; you can still contact us with any request at <a href="mailto:astroyuvam@gmail.com">astroyuvam@gmail.com</a>. Your conversation in ChatGPT is processed under OpenAI's own privacy policy.</p>
+  <p>You can disconnect or remove the app at any time in ChatGPT settings. Because we keep no records, there is nothing to delete; you can still contact us with any request at <a href="mailto:astroyuvam@gmail.com">astroyuvam@gmail.com</a>. Your conversation in ChatGPT is processed under OpenAI's own privacy policy; in another assistant, that provider's policy applies.</p>
   <h3>Age</h3>
   <p>The app is not directed at children under 13.</p>
   <p>The full privacy policy of the Astro Yuvam website (in Turkish, under Turkish data-protection law KVKK) is available at <a href="/gizlilik-kvkk">astroyuvam.com/gizlilik-kvkk</a>.</p>
