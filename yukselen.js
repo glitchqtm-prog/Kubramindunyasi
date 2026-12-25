@@ -113,8 +113,27 @@
     return l;
   }
 
+  // Placidus ev uçları [1..12] (derece). Kutup dairesi ötesinde null.
+  function evUclari(t, lat, lon) {
+    var ra = norm(window.Astronomy.SiderealTime(new Date(t)) * 15 + lon), e = egim(t) * R, f = lat * R, asc = yukselen(t, lat, lon), mc = norm(Math.atan2(Math.sin(ra * R), Math.cos(ra * R) * Math.cos(e)) / R), c = [];
+    if (Math.abs(lat) > 66) return null;
+    function lonRA(a) { return norm(Math.atan2(Math.sin(a * R), Math.cos(a * R) * Math.cos(e)) / R); }
+    function ara(ofs, oran, gece) { // yarım gün yayının oranına göre yineleme
+      var a = norm(ra + ofs), l, d, ad, k;
+      for (k = 0; k < 40; k++) {
+        l = lonRA(a); d = Math.asin(Math.sin(e) * Math.sin(l * R)); ad = Math.asin(Math.max(-1, Math.min(1, Math.tan(f) * Math.tan(d)))) / R;
+        var y = gece ? norm(ra + 180 - oran * (90 - ad)) : norm(ra + oran * (90 + ad)), fark = Math.abs(((y - a + 540) % 360) - 180); a = y; if (fark < 1e-6) break;
+      }
+      return lonRA(a);
+    }
+    c[1] = asc; c[10] = mc; c[11] = ara(30, 1 / 3); c[12] = ara(60, 2 / 3); c[2] = ara(120, 2 / 3, 1); c[3] = ara(150, 1 / 3, 1);
+    [[4, 10], [5, 11], [6, 12], [7, 1], [8, 2], [9, 3]].forEach(function (x) { c[x[0]] = norm(c[x[1]] + 180); });
+    return c;
+  }
+  function evBul(l, c) { for (var i = 1; i <= 12; i++) { var a = c[i], b = c[i % 12 + 1]; if (norm(l - a) < norm(b - a)) return i; } return 12; }
+
   // Aynı hesabı kullanan öteki sayfalar için (ör. Ay burcu hesaplama)
-  window.AyHesap = { norm: norm, pad: pad, esc: esc, ofset: ofset, yerelUTC: yerelUTC, saatYaz: saatYaz, astro: astro, boylam: boylam, yerBul: yerBul, trYukle: trYukle, derece: derece };
+  window.AyHesap = { yukselen: yukselen, sinir: sinir, gunListesi: gunListesi, evUclari: evUclari, evBul: evBul, norm: norm, pad: pad, esc: esc, ofset: ofset, yerelUTC: yerelUTC, saatYaz: saatYaz, astro: astro, boylam: boylam, yerBul: yerBul, trYukle: trYukle, derece: derece };
   if (!K) return;
 
   /* ---------- görünüm ---------- */
