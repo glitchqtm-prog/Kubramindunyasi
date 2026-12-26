@@ -325,7 +325,7 @@ function hesapla(){
   $("#band").textContent = bandTxt;
   $("#yorum").textContent = yorumTxt;
   $("#altlar").innerHTML = [["İletişim",iletisim],["Tutku",tutku],["Uyum",uyum],["Güven",guven]]
-    .map(([ad,v])=>`<div class="alt"><div class="satir"><span>${ad}</span><span>%${v}</span></div><div class="bar"><i data-w="${v}"></i></div></div>`).join("");
+    .map(([ad,v])=>`<div class="alt"><div class="satir"><a href="/evlenecegin-kisi-hesaplama">Evleneceğin kişinin kartı</a><a href="/evlenecegin-kisinin-burcu">Evleneceğin kişinin burcu</a><span>${ad}</span><span>%${v}</span></div><div class="bar"><i data-w="${v}"></i></div></div>`).join("");
 
   // Kozmik Kart için sonucu sakla (testle birebir aynı veriler)
   sonKart = {
