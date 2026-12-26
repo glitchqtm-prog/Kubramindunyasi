@@ -5,8 +5,8 @@ import re, os, glob
 K = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", "..")); os.chdir(K)
 IG = '<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.6"/><circle cx="17.6" cy="6.4" r="1.15" fill="currentColor" stroke="none"/></svg>'
 SUT = [("Astro Yuvam", [("about","About Us"),("contact","Contact Us"),("free-astrology-tools","Free Tools")]),
- ("Calculators", [("birth-chart-calculator","Birth Chart"),("venus-and-mars-sign-calculator","Venus and Mars Signs"),("black-moon-lilith-calculator","Lilith Sign"),("life-path-number-calculator","Life Path Number")]),
- ("Read", [("zodiac-signs","Zodiac Signs"),("blog","Star Journal"),("rising-sign","Rising Sign"),("astrology-houses","The 12 Houses")]),
+ ("Calculators", [("birth-chart-calculator","Birth Chart"),("rising-sign","Rising Sign"),("moon-sign","Moon Sign"),("venus-and-mars-sign-calculator","Venus and Mars Signs"),("black-moon-lilith-calculator","Lilith Sign"),("life-path-number-calculator","Life Path Number")]),
+ ("Read", [("zodiac-signs","Zodiac Signs"),("blog","Star Journal"),("sun-moon-rising","Sun, Moon and Rising"),("astrology-houses","The 12 Houses")]),
  ("Legal", [("privacy-policy","Privacy Policy"),("terms-of-use","Terms of Use")])]
 def liste(ev=False):
     o = ""
