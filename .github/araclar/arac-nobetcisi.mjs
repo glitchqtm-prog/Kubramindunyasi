@@ -16,8 +16,11 @@ const ARAC = [
   ["/sekt-gunduz-gece-haritasi", /gündüz mü/, /gündüz|gece/i],
   ["/hicri-dogum-gunu-hesaplama", /doğum günümü bul/, /Kars'ta güneş/],
   ["/139-gun-ruh-esi-hesaplama", /göster/, /./],
-  ["/arkanalar", /Hesapla/, /./], ["/yasam-yolu", /Hesapla/, /./], ["/uyum-testi", /Uyumu/, /./], ["/isim-titresimi", /Titreşimi/, /./],
+  ["/arkanalar", /Hesapla/, /./], ["/yasam-yolu", /Sayımı göster/, /./], ["/uyum-testi", /Uyumu/, /./], ["/isim-titresimi", /Titreşimi/, /./],
   ["/burc-tarihleri", /Burcumu bul/, /Yengeç/], ["/kozmik-nabiz", /Nabzımı/, /./], ["/zaman-makinesi", /Gökyüzünü Getir/, /./], ["/gunun-kartin", /Kartımı/, /./],
+  ["/ay-burcu-hesaplama", /Ay burcumu göster/, /./], ["/venus-burcu-hesaplama", /Venüs burcumu göster/, /./], ["/mars-burcu-hesaplama", /Mars burcumu göster/, /./], ["/juno-burcu-hesaplama", /Juno burcumu göster/, /./],
+  ["/chiron-burcu-hesaplama", /Chiron burcumu göster/, /./], ["/yukselen-burc-hesaplama", /Yükselenimi göster/, /./], ["/yukselen-yoneticisi-hesaplama", /Yöneticimi bul/, /./], ["/stelyum-hesaplama", /Stelyumumu göster/, /./],
+  ["/kuzey-ay-dugumu-hesaplama", /Düğümlerimi göster/, /./], ["/kader-matrisi-hesaplama", /Matrisimi çiz/, /./],
   ["/en/birth-chart-calculator", /chart|calculate/i, /Rising|Ascendant/i], ["/en/black-moon-lilith-calculator", /Lilith/i, /Lilith/], ["/en/where-is-my-future-spouse-from", /Show me/, /./]
 ];
 const HATA = /Bağlantı kurulamadı|hesaplanamadı|ters gitti|yüklenemedi|bulunamadı|\bundefined\b|\bNaN\b|\[object |couldn't|went wrong|try again in/i;
