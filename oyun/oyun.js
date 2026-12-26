@@ -537,13 +537,20 @@ const TARZ = [
   {bpm:94,  not:T_('ağır ve sıcak'), kik:[0,8,10], tra:[4,12], bas:[0,6,8,14], sap:1},         // toprak
   {bpm:106, not:T_('hafif ve oynak'), kik:[0,7,10], tra:[4,12], bas:[0,4,7,10,12], sap:0},     // hava
   {bpm:88,  not:T_('yumuşak ama kıpır kıpır'), kik:[0,6,10], tra:[4,12], bas:[0,4,6,10,14], sap:1}];       // su
+// Ritim çeşitleri: her unsurun vuruşu, bası, zili ve eşliği haritanın geri kalanına göre değişir.
+const KIK = [[[0,6,8,14],[0,4,8,12],[0,6,10],[0,3,8,11],[0,8,11,14]], [[0,8,10],[0,6,8],[0,8,14],[0,7,8],[0,3,8,10]], [[0,7,10],[0,6,8,11],[0,3,10],[0,8,11],[0,6,10,14]], [[0,6,10],[0,10],[0,6,8,13],[0,8,10],[0,3,10]]];
+const BAS = [[[0,3,6,8,11,14],[0,2,4,6,8,10,12,14],[0,6,8,14],[0,3,6,8,12],[0,4,6,8,12,14]], [[0,6,8,14],[0,8,12],[0,4,8,12],[0,6,10],[0,3,8,14]], [[0,4,7,10,12],[0,3,6,10,12],[0,6,8,12,14],[0,4,8,11,14],[0,7,10,14]], [[0,4,6,10,14],[0,6,12],[0,8,14],[0,4,8,10],[0,6,8,14]]];
+const KIRIK = [[0,1,2,3,2,1,2,1],[0,2,1,2,3,2,1,2],[0,1,2,1,3,2,1,2],[0,2,3,2,1,2,3,2],[0,1,3,2,1,3,2,1]], VUR = [[[0,6,12],[4,12],[0,3,10],[0,10]],[[0,8],[4,12],[0,6],[0,10]]], ZIL = ['tam','sekiz','ara','kayan'];
 const AKOR = {min:[[0,5,2,6],[0,3,6,2],[0,6,5,6],[5,6,0,0],[0,2,3,6],[0,5,3,4]], maj:[[0,4,5,3],[0,5,3,4],[3,4,2,5],[0,2,3,4],[5,3,0,4],[0,3,5,4]]};
 const GAM = {min:[0,2,3,5,7,8,10], maj:[0,2,4,5,7,9,11]};
 const RIT = [[0,3,6,8,12],[0,4,6,8,10],[0,2,4,8,12],[0,6,8,11,14],[0,4,8,10,12],[2,4,6,8,12]];        // ezginin ilk ölçüsü
 const RIT2 = [[0,4,6,8],[0,2,4,8],[0,6,8],[0,4,8,10],[0,3,6,8],[0,2,6,8]];                            // cevap ölçüsü, sonu uzun kalır
 const CALGI = ['g','v','p','p','g','p','v','p','g','p','g','v'], CAD = {p:'piyano', g:'gitar', v:'keman'};
+// 0-n arası seçim: gezegenin derecesi, burcun içindeki yeriyle birlikte
+const sec = (lon, n, k=1) => Math.floor(((lon%360+360)%360)*k/7.5)%n;
+const tarzYap = (x, el, i=0) => { const a = x.asc ?? x.n.Venus, T = TARZ[el]; return {...T, kik:KIK[el][sec(x.n.Mars, 5)], bas:BAS[el][sec(a, 5)], kir:KIRIK[sec(x.n.Moon, 5)], vur:VUR[el%2][sec(x.n.Venus, 4)], zil:ZIL[sec(x.n.Mercury, 4)], sal:[.06,.14,.22,.3][sec(a+x.n.Sun, 4, 2)], tra:sec(x.n.Moon+a, 5)===0 && el%2 ? [8] : [4,12]}; };
 window.parcaYaz = H => {
-  const iki = H[1], orta = (a, b) => mod(b+fark(a, b)/2), h = iki ? {asc:null, n:Object.fromEntries(Object.keys(GEZ).map(g => [g, orta(H[0].n[g], H[1].n[g])]))} : H[0], el = Math.floor(h.n.Sun/30)%4, elK = H.map(x => Math.floor(x.n.Sun/30)%4), bpm = TARZ[el].bpm+(iki ? Math.round(mod(h.n.Sun, 30)/30*12)-6 : 0), T = TARZ[el], ayb = Math.floor(h.n.Moon/30), min = [3,7,9,11,1,5].includes(ayb), tur = min ? 'min' : 'maj', G = GAM[tur], yk = Math.floor((h.asc ?? h.n.Venus)/30);
+  const iki = H[1], orta = (a, b) => mod(b+fark(a, b)/2), h = iki ? {asc:null, n:Object.fromEntries(Object.keys(GEZ).map(g => [g, orta(H[0].n[g], H[1].n[g])]))} : H[0], el = Math.floor(h.n.Sun/30)%4, elK = H.map(x => Math.floor(x.n.Sun/30)%4), bpm = TARZ[el].bpm+Math.round(mod(h.n.Sun, 30)/30*12)-6, T = tarzYap(h, el), ayb = Math.floor(h.n.Moon/30), min = [3,7,9,11,1,5].includes(ayb), tur = min ? 'min' : 'maj', G = GAM[tur], yk = Math.floor((h.asc ?? h.n.Venus)/30);
   const kok = [57,58,55,53,60,56,59,52,54,50,57,53][yk], S1 = AKOR[tur][Math.floor(mod(h.n.Venus)/60)], S2 = AKOR[tur][(Math.floor(mod(h.n.Mars)/60)+2)%6];
   const der = d => kok+12*Math.floor(d/7)+G[mod(d,7)], kat = (m, a, b) => { while (m>b) m -= 12; while (m<a) m += 12; return m; };
   let kl = kok+12; if (kl>68) kl -= 12;   // ezginin oturduğu yer: ne tiz ne pes
@@ -557,17 +564,17 @@ window.parcaYaz = H => {
   const bol = [], onc = {}; let bar = 0; const ezgi = (t0, b, dk, q, c, guc, oct, son) => { const mm = M[q], cev = b%2, R = son ? [0] : cev ? RIT2[mm.r2] : RIT[mm.r], bas = b%4===3 ? 5 : cev ? 5 : 0;
     R.forEach((p,i) => { const x = mm.o[(bas+i)%10]; let d = x.d+(b%4===2 ? 1 : 0)+oct; const sonn = i===R.length-1, guclu = p%8===0 || sonn; if (guclu){ const ak = []; for (let k=-7;k<=14;k+=7) ak.push(dk%7+k, dk%7+k+2, dk%7+k+4); d = ak.reduce((a,y) => Math.abs(y-d)<Math.abs(a-d) ? y : a); } const O = onc[c+q] ||= [99,99]; if (!son && d===O[0]) d += O[1]===O[0] || !sonn ? (d>4 ? -(guclu ? 2 : 1) : (guclu ? 2 : 1)) : 0; O[1] = O[0]; O[0] = d; if (son) d = 0+(oct>3 ? 7 : 0); const bit = R[i+1] ?? 16;
       ek(t0+p*v, c, kat(ez(d), 55, 83), son ? 14*v : (bit-p)*v*(c==='v' ? 1.02 : 1.3), guc*(p%8===0 ? 1.06 : p%2 ? .86 : .95), {ez:q, gz:x.g}); }); };
-  for (const [ad, n] of [[T_('giriş'),2],['A',4],['A2',4],['B',4],['A3',4],['B2',4],['son',2]]){ bol.push({ad, t:bar*16*v}); const B = ad[0]==='B', kis = iki && (ad==='A' || ad==='A2'), eb = kis ? elK[ad==='A' ? 0 : 1] : el, TB = TARZ[eb]; for (let b=0;b<n;b++, bar++){ const t0 = bar*16*v, sonb = ad==='son' && b===1, dk = B ? S2[b%4] : sonb ? 0 : ad==='son' ? S1[3] : S1[b%4], ses = [0,2,4].map(a => kat(der(dk+a), 53, 65));
+  for (const [ad, n] of [[T_('giriş'),2],['A',4],['A2',4],['B',4],['A3',4],['B2',4],['son',2]]){ bol.push({ad, t:bar*16*v}); const B = ad[0]==='B', kis = iki && (ad==='A' || ad==='A2'), eb = kis ? elK[ad==='A' ? 0 : 1] : el, TB = kis ? tarzYap(H[ad==='A' ? 0 : 1], eb) : T; for (let b=0;b<n;b++, bar++){ const t0 = bar*16*v, sonb = ad==='son' && b===1, dk = B ? S2[b%4] : sonb ? 0 : ad==='son' ? S1[3] : S1[b%4], ses = [0,2,4].map(a => kat(der(dk+a), 53, 65));
     // yaylılar: girişte ve nakaratta öne çıkar
     if (ad!=='A') for (const [i,a] of [0,2,4,7].entries()) ek(t0, 's', kat(der(dk+a), 52+i*4, 63+i*5), 16*v*(sonb ? 1.2 : 1.04), B ? .34 : .2);
     // eşlik: gitar ya da piyano kırık akor
-    if (sonb) ses.concat(ses[0]+12).forEach((m,i) => ek(t0+i*.03, esl, m, 18*v, .5)); else for (let i=0;i<8;i++) if (B || i!==7 || b%2) ek(t0+i*2*v, esl, [ses[0], ses[1], ses[2], ses[0]+12, ses[2], ses[1], ses[2], ses[1]][(i+(TB.sap ? 0 : 2*(i%2)))%8], 4*v, (i%4===0 ? .62 : .48)*(B ? 1.1 : 1), {pan:.22});
-    if (B || ad==='A3') if (!sonb) for (const p of eb===0||eb===2 ? [0,6,12] : [0,8]) ses.forEach((m,i) => ek(t0+p*v+i*.008, esl==='g' ? 'p' : 'g', m, 6*v, .3, {pan:-.24}));
+    if (sonb) ses.concat(ses[0]+12).forEach((m,i) => ek(t0+i*.03, esl, m, 18*v, .5)); else for (let i=0;i<8;i++) if (B || i!==7 || b%2) ek(t0+i*2*v, esl, [ses[0], ses[1], ses[2], ses[0]+12][TB.kir[i]], 4*v, (i%4===0 ? .62 : .48)*(B ? 1.1 : 1), {pan:.22});
+    if (B || ad==='A3') if (!sonb) for (const p of TB.vur) ses.forEach((m,i) => ek(t0+p*v+i*.008, esl==='g' ? 'p' : 'g', m, 6*v, .3, {pan:-.24}));
     // bas
     if (ad!=='giriş' || b){ const k = kat(der(dk), 28, 41), be = der(dk+4); (sonb ? [0] : ad==='giriş' ? [0,8] : TB.bas).forEach((p,i,L) => ek(t0+p*v, 'b', i===L.length-1 && L.length>2 && b%2 ? kat(be, 31, 45) : k, sonb ? 14*v : ((L[i+1]??16)-p)*v*.95, .78)); }
     // davul
     if (!sonb && ad!=='giriş'){ const hafif = ad==='A' ; TB.kik.forEach(p => ek(t0+p*v, 'K', 0, .6, p ? .74 : .9)); TB.tra.forEach(p => ek(t0+p*v, hafif ? 'X' : 'S', 0, .6, hafif ? .5 : .62));
-      for (let i=0;i<16;i+=(hafif || eb===1 ? 2 : 1)) ek(t0+(i+(i%2 ? .14 : 0))*v, B && eb!==0 && i%4===0 ? 'R' : 'H', 0, .5, (i%4===2 ? .42 : i%4===0 ? .3 : .16)*(B ? 1.1 : 1), {pan:-.18});
+      for (let i=TB.zil==='ara' ? 2 : 0;i<16;i+=TB.zil==='ara' ? 4 : hafif || eb===1 || TB.zil==='sekiz' ? 2 : TB.zil==='kayan' && i%4===0 ? 3 : 1) ek(t0+(i+(i%2 ? TB.sal : 0))*v, B && eb!==0 && i%4===0 ? 'R' : 'H', 0, .5, (i%4===2 ? .42 : i%4===0 ? .3 : .16)*(B ? 1.1 : 1), {pan:-.18});
       if (b===3){ ek(t0+14*v, 'O', 0, .5, .34, {pan:-.18}); if (!hafif) [13,15].forEach(p => ek(t0+p*v, 'G', 0, .3, .5)); } if (b===0 && ad!=='A') ek(t0, 'C', 0, 3, B ? .42 : .24, {pan:.2}); }
     else if (ad==='giriş' && b) [8,10,12,14].forEach((p,i) => ek(t0+p*v, 'H', 0, .3, .16+i*.06, {pan:-.18}));
     if (sonb){ ek(t0, 'K', 0, .6, .8); ek(t0, 'C', 0, 3.2, .3, {pan:.2}); }
