@@ -36,7 +36,7 @@ const doldur = () => {
     else if (e.type === "date") set(e, k++ ? "1998-11-14" : "2000-07-06");
     else if (/gg|mm.dd|tarih|date/.test(s) && e.type !== "number") set(e, en ? "07/06/2000" : k++ ? "14.11.1998" : "06.07.2000");
     else if (/şehir|sehir|yer|city|place|town/.test(s)) set(e, "Kars, Türkiye");
-    else if (e.type === "time" || /ss:dd|saat|time/.test(s)) set(e, "20:27");
+    else if (e.type === "time" || /ss:dd|hh:mm|saat|time/.test(s)) set(e, "20:27");
     else if (e.type === "number") set(e, /yıl|yil|year/.test(s) ? "1998" : /ay|month/.test(s) ? "7" : "5");
     else set(e, k ? "Ayşe" : "Ümit");
   }
