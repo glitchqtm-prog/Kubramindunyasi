@@ -29,7 +29,7 @@
     var p = String(txt || "").split(/[,;\/]+/).map(function (x) { return x.trim(); }).filter(Boolean), k = p.map(sade); if (!p.length) return Promise.resolve(null);
     var key = k.join("|"); if (onb[key]) return onb[key];
     function servis() {
-      return fetch("https://geocoding-api.open-meteo.com/v1/search?name=" + encodeURIComponent(p[0]) + "&count=50&language=en&format=json").then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) {
+      return fetch("https://astro-rapor.onrender.com/api/yer?name=" + encodeURIComponent(p[0]) + "&count=50&language=en&format=json").then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) {
         var ek = k.slice(1), en = null, puan = 0;
         (j.results || []).forEach(function (r) {
           if (r.latitude == null || !r.timezone || (r.feature_code && !/^PPL/.test(r.feature_code))) return;

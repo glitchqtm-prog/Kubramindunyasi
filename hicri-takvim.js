@@ -1,6 +1,6 @@
 /* ay-takvimi.js — Astro Yuvam: "Doğduğun gün Ay takviminde kaçıncı gündü?" aracı ve "Rûznâme" yazısının etkileşimleri.
  * Hicri tarih: tarayıcının Ümmü'l-Kurâ takvimi (Intl, islamic-umalqura); desteklenmezse aritmetik (tablolu) hicri takvim.
- * Gün batımı, Ay evresi ve Ay'ın boylamı: astronomy-engine (tarayıcıda). Konum: şehir adından koordinat (open-meteo geocoding).
+ * Gün batımı, Ay evresi ve Ay'ın boylamı: astronomy-engine (tarayıcıda). Konum: şehir adından koordinat (kendi sunucumuzdaki GeoNames dizini).
  * Hiçbir doğum bilgisi sunucuya gönderilmez ve kaydedilmez. */
 (function () {
   "use strict";
@@ -136,7 +136,7 @@
     var key = parca.join("|").toLocaleLowerCase("tr"), p = parca.map(sade);
     if (yerOnb[key]) return yerOnb[key];
     function servis() {
-      return fetch("https://geocoding-api.open-meteo.com/v1/search?name=" + encodeURIComponent(parca[0]) + "&count=30&language=tr&format=json")
+      return fetch("https://astro-rapor.onrender.com/api/yer?name=" + encodeURIComponent(parca[0]) + "&count=30&language=tr&format=json")
         .then(function (r) { return r.json(); }).then(function (j) {
           var KIS = { abd: "amerika birlesik devletleri", usa: "amerika birlesik devletleri", us: "amerika birlesik devletleri", amerika: "amerika birlesik devletleri", ingiltere: "birlesik krallik", england: "birlesik krallik", uk: "birlesik krallik", iskocya: "birlesik krallik", kktc: "kibris" }, ek = p.slice(1).map(function (x) { return KIS[x] || x; }), en = null, puan = 0, ing = null; try { ing = new Intl.DisplayNames(["en"], { type: "region" }); } catch (e) {}
           (j && j.results || []).forEach(function (r) {

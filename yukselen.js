@@ -64,7 +64,7 @@
     var key = parca.join("|").toLocaleLowerCase("tr"), p = parca.map(sade);
     if (onb[key]) return onb[key];
     function servis() {
-      return fetch("https://geocoding-api.open-meteo.com/v1/search?name=" + encodeURIComponent(parca[0]) + "&count=30&language=tr&format=json").then(function (r) { return r.json(); }).then(function (j) {
+      return fetch("https://astro-rapor.onrender.com/api/yer?name=" + encodeURIComponent(parca[0]) + "&count=30&language=tr&format=json").then(function (r) { return r.json(); }).then(function (j) {
         var KIS = { abd: "amerika birlesik devletleri", usa: "amerika birlesik devletleri", us: "amerika birlesik devletleri", amerika: "amerika birlesik devletleri", ingiltere: "birlesik krallik", england: "birlesik krallik", uk: "birlesik krallik", iskocya: "birlesik krallik", kktc: "kibris" }, ek = p.slice(1).map(function (x) { return KIS[x] || x; }), en = null, puan = 0, ing = null; try { ing = new Intl.DisplayNames(["en"], { type: "region" }); } catch (e) {}
         (j && j.results || []).forEach(function (r) {
           if (r.latitude == null || !r.timezone || (r.feature_code && !/^PPL/.test(r.feature_code))) return;

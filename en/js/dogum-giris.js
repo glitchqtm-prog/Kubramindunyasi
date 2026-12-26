@@ -255,7 +255,7 @@
   function servis(q) {
     var key = LANG + "|" + q.toLocaleLowerCase("tr");
     if (onbellek[key]) return onbellek[key];
-    var u = "https://geocoding-api.open-meteo.com/v1/search?name=" + encodeURIComponent(q) + "&count=10&language=" + LANG + "&format=json";
+    var u = "https://astro-rapor.onrender.com/api/yer?name=" + encodeURIComponent(q) + "&count=10&language=" + LANG + "&format=json";
     onbellek[key] = fetch(u).then(function (r) { return r.json(); }).then(function (j) {
       var l = (j && j.results || []).filter(function (r) { return r.latitude != null && r.feature_code !== "PCLI"; });
       // Havalimanı, manastır gibi yerleşim olmayan yerleri çıkar (yerleşim kodları PPL ile başlar)
