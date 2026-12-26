@@ -120,24 +120,32 @@
     { baslik:"Sky & Moon", items:[
       { href:"/en/birth-chart-calculator", ad:"✦ Birth Chart", alt:"Calculate your chart for free" },
       { href:"/en/sky-when-i-was-born", ad:"✦ The Sky When You Were Born", alt:"The real star map of that moment" },
-      { href:"/en/where-is-my-future-spouse-from", ad:"✦ Where Is My Future Spouse From?", alt:"Distance, direction and cities on a map" },
-      { href:"/en/marriage-indicators-in-the-birth-chart", ad:"✦ My Marriage Indicators", alt:"7th house, Juno and Vertex calculator" },
       { href:"/en/black-moon-lilith-calculator", ad:"✦ Lilith Sign Calculator", alt:"Which sign and house is your Black Moon Lilith in?" },
     ]},
-    { baslik:"Ask & Interpret", items:[
+    { baslik:"Love & Relationships", items:[
+      { href:"/en/venus-and-mars-sign-calculator", ad:"✦ Venus and Mars Signs", alt:"How you love and what you go after" },
+      { href:"/en/marriage-indicators-in-the-birth-chart", ad:"✦ My Marriage Indicators", alt:"7th house, Juno and Vertex calculator" },
+      { href:"/en/where-is-my-future-spouse-from", ad:"✦ Where Is My Future Spouse From?", alt:"Distance, direction and cities on a map" },
+      { href:"/en/zodiac-compatibility-test", ad:"✦ Compatibility Test", alt:"How compatible are you two?" },
+      { href:"/en/synastry", ad:"✦ What Is Synastry?", alt:"Reading two birth charts together" },
     ]},
     { baslik:"Quizzes & Numbers", items:[
       { href:"/en/what-is-my-zodiac-sign",  ad:"✦ Which Sign Are You?",    alt:"A fun 10-question quiz" },
-      { href:"/en/zodiac-compatibility-test",     ad:"✦ Compatibility Test",        alt:"How compatible are you two?" },
       { href:"/en/life-path-number-calculator",     ad:"✦ Your Life Path Number",  alt:"Instantly, from your birth date" },
+      { href:"/en/name-numerology-calculator", ad:"✦ Name Numerology", alt:"Expression, soul urge and personality numbers" },
+      { href:"/en/destiny-matrix", ad:"✦ Destiny Matrix", alt:"The 22 energies in your birth date" },
       { href:"/en/name-vibration", ad:"✦ Your Name’s Vibration", alt:"The numerical vibration of a name" },
     ]},
     { baslik:"Guides", items:[
       { href:"/en/zodiac-signs",   ad:"✦ Zodiac Sign Profiles",   alt:"Personality and traits of all 12 signs" },
+      { href:"/en/rising-sign", ad:"✦ Rising Sign", alt:"What it is and how to read yours" },
+      { href:"/en/astrology-houses", ad:"✦ The 12 Houses", alt:"Which part of life each house covers" },
+      { href:"/en/astrology-aspects", ad:"✦ Aspects", alt:"How your planets talk to each other" },
       { href:"/en/major-arcana-tarot-cards", ad:"✦ Arcana Profiles", alt:"The 22 Major Arcana and their meanings" }
     ]},
     { baslik:"About", items:[
       { href:"/en/about", ad:"✦ What Is Astro Yuvam?", alt:"How we calculate, how we write" },
+      { href:"/en/contact", ad:"✦ Contact Us", alt:"Write to us, we reply by email" },
       { href:"/en/free-astrology-tools", ad:"✦ All Free Tools", alt:"Every tool on one page, no sign-up" },
       { href:"/en/#sss",           ad:"✦ FAQ", alt:"Answers to common questions" }
     ]}
