@@ -1,4 +1,4 @@
-/* es-mesafe.js: "Evleneceğin kişi nereli?" aracı. Haritayı sunucu hesaplar (Swiss Ephemeris); yön ve şehirler burada bulunur. */
+/* es-mesafe.js: "Evleneceğin kişi nereli?" aracı. Haritayı sunucu hesaplar (NASA/JPL DE440); yön ve şehirler burada bulunur. */
 (function(){
 "use strict";
 if(window.__EM)return;window.__EM=1;

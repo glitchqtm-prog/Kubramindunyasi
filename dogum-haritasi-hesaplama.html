@@ -54,7 +54,7 @@
     {
       "@type": "Question",
       "name": "Hangi ev sistemlerini destekliyor?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Astro Yuvam ücretsiz doğum haritası aracı 14 ev sistemi sunar: Placidus, Koch, Porphyry, Regiomontanus, Campanus, Alcabitius, Topocentrik (Polich-Page), Eşit Ev, Tam Burç (Whole Sign), Vehlow, Eşit (MC'den), Meridyen (Axial), Morinus ve Sripati. Hepsi Swiss Ephemeris ile yüksek hassasiyetle hesaplanır ve harita çıktıktan sonra tek dokunuşla karşılaştırılır." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Astro Yuvam ücretsiz doğum haritası aracı 14 ev sistemi sunar: Placidus, Koch, Porphyry, Regiomontanus, Campanus, Alcabitius, Topocentrik (Polich-Page), Eşit Ev, Tam Burç (Whole Sign), Vehlow, Eşit (MC'den), Meridyen (Axial), Morinus ve Sripati. Hepsi NASA/JPL DE440 verisiyle yüksek hassasiyetle hesaplanır ve harita çıktıktan sonra tek dokunuşla karşılaştırılır." }
     },
     {
       "@type": "Question",
@@ -133,7 +133,7 @@
     "Doğduğun anın gökyüzü haritası: 4.465 gerçek yıldız, Samanyolu, gezegenler ve Ay'ın evresi; saat kaydırılabilir, hikâye görseli ve video olarak indirilebilir",
     "Çarkı PNG olarak indirme",
     "Haritayı yapay zekâ asistanına aktarma",
-    "Üyelik gerektirmez, tamamen ücretsiz, yüksek hassasiyetli (Swiss Ephemeris)"
+    "Üyelik gerektirmez, tamamen ücretsiz, yüksek hassasiyetli (NASA/JPL DE440)"
   ]
 }
 </script>
@@ -434,7 +434,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 <div class="wrap" role="main">
   <span class="dh-ust">Ücretsiz araç · üyelik gerekmez</span>
 <h1>Ücretsiz Doğum Haritası Hesaplama</h1>
-  <p class="lede">Doğum tarihini, saatini ve yerini yaz; yükselenin, gezegenlerin, evlerin ve kısa yorumları saniyeler içinde çıksın. Ücretli raporlarımızla <b>aynı</b> hassas hesap (Swiss Ephemeris).</p>
+  <p class="lede">Doğum tarihini, saatini ve yerini yaz; yükselenin, gezegenlerin, evlerin ve kısa yorumları saniyeler içinde çıksın. Ücretli raporlarımızla <b>aynı</b> hassas hesap (NASA/JPL DE440).</p>
 
   
 
@@ -708,7 +708,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
       <tr><th scope="row">Gereken bilgiler</th><td>Doğum tarihi, saati ve yeri. Saatini bilmiyorsan harita yine çıkar; yükselen ve evler hesaplanamaz.</td></tr>
       <tr><th scope="row">Yaz saati</th><td>Türkiye’nin geçmişteki yaz saati ve saat dilimi değişiklikleri kendiliğinden hesaba katılır; doğum raporundaki ya da hastane kaydındaki saati olduğu gibi yazman yeterli.</td></tr>
       <tr><th scope="row">Doğum yeri</th><td>81 il ve ilçeler ile dünya şehirleri; koordinat ve saat dilimi otomatik bulunur.</td></tr>
-      <tr><th scope="row">Hesap</th><td>Yüksek hassasiyetli efemeris; sonuçlar Swiss Ephemeris ile karşılaştırılarak doğrulanır.</td></tr>
+      <tr><th scope="row">Hesap</th><td>NASA/JPL DE440 gezegen verisi (1550–2150).</td></tr>
       <tr><th scope="row">Ev sistemi ve zodyak</th><td>Placidus (varsayılan) dahil 14 ev sistemi; Tropikal, Sideral (Vedik) ve Drakonik zodyak.</td></tr>
       <tr><th scope="row">Yorum</th><td>Güneş, Ay ve Yükselen burcun için kısa, anlaşılır birer yorum ücretsiz. Evler ve açılar dahil ayrıntılı yorum <a href="/dogum-haritasi-analizi">kişiye özel analizde</a>.</td></tr>
       <tr><th scope="row">Çıktı</th><td>Etkileşimli çark, derece-dakika tabloları, açı listesi, PNG indirme.</td></tr>
@@ -1087,7 +1087,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
   var YZ_BURC_GLIF = {"Koç":"♈","Boğa":"♉","İkizler":"♊","Yengeç":"♋","Aslan":"♌","Başak":"♍","Terazi":"♎","Akrep":"♏","Yay":"♐","Oğlak":"♑","Kova":"♒","Balık":"♓"};
   function yzKur(data){
     var d=data.dogumBilgi||{}, L=[], yer=String(d.yer||"").replace("Türkiye Cumhuriyeti","Türkiye");
-    L.push("Bu, Astro Yuvam'da (astroyuvam.com) Swiss Ephemeris ile doğrulanarak hesaplanmış doğum haritam. Lütfen bunu hatırla ve astroloji sorularımda gezegen konumlarını yeniden tahmin etmek yerine bu değerleri kullan.");
+    L.push("Bu, Astro Yuvam'da (astroyuvam.com) NASA/JPL DE440 verisiyle hesaplanmış doğum haritam. Lütfen bunu hatırla ve astroloji sorularımda gezegen konumlarını yeniden tahmin etmek yerine bu değerleri kullan.");
     L.push("");
     L.push("Doğum: "+(d.isim?d.isim+" · ":"")+(d.tarih||"")+(d.saat?" · saat "+d.saat:" · saat bilinmiyor (12:00 varsayıldı)")+(yer?" · "+yer:""));
     L.push("Zodyak: "+(data.zodyak||"Tropikal")+(data.ayanamsa?" (ayanamsa "+data.ayanamsa.toFixed(2)+"°)":"")+" · Ev sistemi: "+(data.evSistemi||"Placidus")+(data.dugumTipi?" · "+data.dugumTipi+" Düğüm":"")+(data.lilithTipi?" · "+data.lilithTipi+" Lilith":""));

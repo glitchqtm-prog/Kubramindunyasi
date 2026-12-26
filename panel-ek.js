@@ -1,6 +1,6 @@
 /* panel-ek.js — Kozmik Panel'in üyelere özel ek bölümleri.
  * 1) Haritan seni nasıl anlatıyor: Chiron / Ay / Venüs / Lilith burcundan "ayna cümleleri" + hikâye kartı (1080×1920 PNG)
- * 2) Hayatının dönüm yılları (sunucuda Swiss Ephemeris ile hesaplanır, cihazda saklanır)
+ * 2) Hayatının dönüm yılları (sunucuda NASA/JPL DE440 ile hesaplanır, cihazda saklanır)
  * 3) Doğum günü sürprizi: Güneş'in doğduğun dereceye döndüğü an + yeni yaşın havası
  * 4) Kayıtlı kişiyle ortak hafta
  * 5) Pazartesi e-postası izni
