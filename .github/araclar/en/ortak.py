@@ -44,7 +44,7 @@ def contact():
     g = re.sub(r'<h2>Belki cevabı burada</h2>\s*<div class="sss">.*?</div>', lambda m: '<h2>Quick answers</h2>\n  <div class="sss">\n'+"\n".join('    <details><summary>%s</summary><p>%s</p></details>' % z for z in S)+'\n  </div>', g, flags=re.S)
     ck = re.sub(r'<!--ae-->.*?<!--/ae-->', '', ck, flags=re.S)
     open("en/contact.html","w",encoding="utf-8").write(kafa + '<body>\n' + nav + '\n' + yuk + '\n' + g + ck)
-    if 'hreflang="en"' not in t: open("iletisim.html","w",encoding="utf-8").write(t.replace('<link rel="canonical" href="https://astroyuvam.com/iletisim">','<link rel="canonical" href="https://astroyuvam.com/iletisim">\n<link rel="alternate" hreflang="tr" href="https://astroyuvam.com/iletisim">\n<link rel="alternate" hreflang="en" href="https://astroyuvam.com/en/contact">'))
+    if 'href="https://astroyuvam.com/en/contact"' not in t: open("iletisim.html","w",encoding="utf-8").write(t.replace('<link rel="canonical" href="https://astroyuvam.com/iletisim">','<link rel="canonical" href="https://astroyuvam.com/iletisim">\n<link rel="alternate" hreflang="tr" href="https://astroyuvam.com/iletisim">\n<link rel="alternate" hreflang="en" href="https://astroyuvam.com/en/contact">'))
 
 def altlar():
     n = 0
