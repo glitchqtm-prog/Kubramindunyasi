@@ -43,6 +43,11 @@
     }
     document.getElementById("merak").innerHTML=S.map(function(q,i){ return '<a class="mr-s" href="'+LINK+'" data-yer="soru'+(i+1)+'"><b>'+q[0]+'</b><span>'+q[1]+'</span><i>Cevabı analizinde →</i></a>'; }).join("");
     m.hidden=false;
+    // Analiz sayfası cevabı buradan başlatır; yalnız bu sekmede durur.
+    var Z={}; ANA.forEach(function(n){ var p=bul(d,n); if(p) Z[n]={ b:p.burc, e:ev?p.ev:0 }; });
+    var ozet={ g:g.burc, a:a.burc, y:saat&&y?y.burc:"", z:Z, u:ev?d.evler.map(function(q){ return q.burc; }):null, s:"" };
+    function yaz(k){ ozet.s=k; try{ sessionStorage.setItem("ay_ozet",JSON.stringify(ozet)); }catch(e){} }
+    yaz(""); document.getElementById("merak").onclick=function(e){ var q=e.target.closest("[data-yer]"); if(q) yaz({ soru1:"ask", soru2:"para", soru3:"sinav" }[q.getAttribute("data-yer")]||""); };
   }
   window.AYUCLU={ kur:kur };
 })();
