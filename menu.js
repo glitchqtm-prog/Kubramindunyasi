@@ -191,6 +191,7 @@
   // ——— BURÇ YORUMLARI açılır menüsü (basit — doğrudan seçenekler; günlük yorumlar Ekim 2026'da kaldırıldı) ———
   var BURC = [
     { href:"/haftalik-burc-yorumlari", ad:"✦ Haftalık Burç Yorumları", alt:"Bu haftanın genel gidişatı" },
+    { href:"/ocak-2027-burc-yorumlari", ad:"✦ Ocak 2027 Burç Yorumları", alt:"Bu ayın önemli günleri burcuna göre" },
     { href:"/2027-burc-yorumlari",     ad:"✦ 2027 Burç Yorumları",     alt:"12 burç için yıl boyu rehber" },
     { href:"/dolunay-takvimi",          ad:"✦ 2027 Dolunay Takvimi",    alt:"Sıradaki dolunaya kaç gün kaldı?" },
     { href:"/2027-tutulmalari",        ad:"✦ 2027 Tutulmaları",        alt:"Hangi tutulma hangi gezegenine dokunuyor?" },
