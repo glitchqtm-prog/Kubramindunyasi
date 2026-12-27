@@ -122,6 +122,7 @@
       { href:"/en/sun-moon-rising", ad:"✦ Sun, Moon & Rising", alt:"Your big three and how they get along" },
       { href:"/en/birth-chart-report", ad:"✦ Birth Chart Report", alt:"30+ pages written for your chart, with a sample" },
       { href:"/en/sky-when-i-was-born", ad:"✦ The Sky When You Were Born", alt:"The real star map of that moment" },
+      { href:"/en/north-node-calculator", ad:"✦ North Node Calculator", alt:"Where you grow and what you already know" },
       { href:"/en/black-moon-lilith-calculator", ad:"✦ Lilith Sign Calculator", alt:"Which sign and house is your Black Moon Lilith in?" },
     ]},
     { baslik:"Love & Relationships", items:[
@@ -139,7 +140,7 @@
       { href:"/en/what-is-my-zodiac-sign",  ad:"✦ Which Sign Are You?",    alt:"A fun 10-question quiz" },
       { href:"/en/life-path-number-calculator",     ad:"✦ Your Life Path Number",  alt:"Instantly, from your birth date" },
       { href:"/en/name-numerology-calculator", ad:"✦ Name Numerology", alt:"Expression, soul urge and personality numbers" },
-      { href:"/en/destiny-matrix", ad:"✦ Destiny Matrix", alt:"The 22 energies in your birth date" },
+      { href:"/en/destiny-matrix", ad:"✦ Destiny Matrix Calculator", alt:"Your chart, karmic tail, love and money lines" },
       { href:"/en/name-vibration", ad:"✦ Your Name’s Vibration", alt:"The numerical vibration of a name" },
     ]},
     { baslik:"Guides", items:[
