@@ -124,6 +124,10 @@
     ]},
     { baslik:"Love & Relationships", items:[
       { href:"/en/venus-and-mars-sign-calculator", ad:"✦ Venus and Mars Signs", alt:"How you love and what you go after" },
+      { href:"/en/future-spouse-calculator", ad:"✦ Future Spouse Calculator", alt:"See the photo of your first meeting" },
+      { href:"/en/what-zodiac-sign-will-i-marry", ad:"✦ What Sign Will I Marry?", alt:"Your chart ranks the signs" },
+      { href:"/en/future-spouse-profession-calculator", ad:"✦ My Spouse’s Profession", alt:"Three strongest career fields" },
+      { href:"/en/where-will-i-meet-my-future-spouse", ad:"✦ Where Will I Meet My Spouse?", alt:"The place and the coincidence" },
       { href:"/en/marriage-indicators-in-the-birth-chart", ad:"✦ My Marriage Indicators", alt:"7th house, Juno and Vertex calculator" },
       { href:"/en/where-is-my-future-spouse-from", ad:"✦ Where Is My Future Spouse From?", alt:"Distance, direction and cities on a map" },
       { href:"/en/zodiac-compatibility-test", ad:"✦ Compatibility Test", alt:"How compatible are you two?" },
