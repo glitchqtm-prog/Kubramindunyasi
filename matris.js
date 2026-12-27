@@ -9,10 +9,10 @@
   function r22(n) { while (n > 22) n = String(n).split("").reduce(function (s, d) { return s + +d; }, 0); return n || 22; }
   function rak(n) { return String(n).split("").reduce(function (s, d) { return s + +d; }, 0); }
   function matris(g, a, y) {
-    var A = r22(g), B = r22(a), C = r22(rak(y)), D = r22(A + B + C), E = r22(A + B + C + D), AB = r22(A + B), BC = r22(B + C), CD = r22(C + D), DA = r22(D + A);
+    var A = r22(g), B = r22(a), C = r22(rak(y)), D = r22(A + B + C), E = r22(A + B + C + D), AB = r22(A + B), BC = r22(B + C), CD = r22(C + D), DA = r22(D + A), M = r22(D + E), L = r22(C + E), X = r22(M + L);
     function kol(k) { var o = r22(k + E); return [r22(k + o), o, r22(o + E)]; }
     return { A: A, B: B, C: C, D: D, E: E, AB: AB, BC: BC, CD: CD, DA: DA, kol: { A: kol(A), B: kol(B), C: kol(C), D: kol(D) }, ic: { AB: r22(AB + E), BC: r22(BC + E), CD: r22(CD + E), DA: r22(DA + E) },
-      kuyruk: [C, CD, r22(C + CD)], ask: [AB, E, CD], para: [C, BC, r22(BC + E)], yas: [A, AB, B, BC, C, CD, D, DA] };
+      kuyruk: [M, r22(D + M), D], ask: [M, r22(M + X), X], para: [L, r22(L + X), X], yas: [A, AB, B, BC, C, CD, D, DA] };
   }
   function yilSayi(g, a, y) { return r22(r22(g) + r22(a) + r22(rak(y))); }
   function ciz(m, yas) {
@@ -22,8 +22,10 @@
     var s = '<svg class="km-svg" viewBox="34 14 632 678" role="img" aria-label="Kader matrisi sekizgeni: kişilik ' + m.A + ", yetenek " + m.B + ", soydan gelen " + m.C + ", hayat dersi " + m.D + ", merkez " + m.E + '"><defs><radialGradient id="kmg"><stop offset="0" stop-color="#2a2552" stop-opacity=".9"/><stop offset="1" stop-color="#0b1020" stop-opacity="0"/></radialGradient></defs><circle cx="350" cy="350" r="330" fill="url(#kmg)"/>';
     s += cok(["A", "AB", "B", "BC", "C", "CD", "D", "DA"], "#8f86b8", 0.55) + cok(["A", "B", "C", "D"], "#e7cf95", 0.75) + cok(["AB", "BC", "CD", "DA"], "#a99be0", 0.6);
     [["A", "C"], ["B", "D"], ["AB", "CD"], ["BC", "DA"]].forEach(function (x) { var a = P(x[0]), b = P(x[1]); s += '<path d="M' + f1(a[0]) + "," + f1(a[1]) + "L" + f1(b[0]) + "," + f1(b[1]) + '" stroke="#8f86b8" stroke-opacity=".4" stroke-width="1.2"/>'; });
-    ["A", "B", "C", "D"].forEach(function (k) { [0.72, 0.5, 0.29].forEach(function (f, i) { s += dug(P(k, f), i === 1 ? 20 : 18, m.kol[k][i], "#151c38", "#e6e0f5", "#5d5a86", i === 1 ? 20 : 18.5); }); });
-    ["AB", "BC", "CD", "DA"].forEach(function (k) { s += dug(P(k, 0.5), 18, m.ic[k], "#151c38", "#e6e0f5", "#5d5a86", 18.5) + dug(P(k), 25, m[k], "#3a3370", "#f3ecff", "#a99be0", 23); });
+    ["A", "B", "C", "D"].forEach(function (k) { [0.72, 0.5, 0.29].forEach(function (f, i) { if (i === 2 && (k === "C" || k === "D")) return; s += dug(P(k, f), i === 1 ? 20 : 18, m.kol[k][i], "#151c38", "#e6e0f5", "#5d5a86", i === 1 ? 20 : 18.5); }); });
+    s += '<path d="M350,466L466,350" stroke="#ff9fb6" stroke-opacity=".7" stroke-width="1.6"/>';
+    [[379, 437, m.ask[1]], [408, 408, m.ask[2]], [437, 379, m.para[1]]].forEach(function (x) { s += dug([x[0], x[1]], 16, x[2], "#2b1a35", "#ffe3ea", "#ff9fb6", 17); });
+    ["AB", "BC", "CD", "DA"].forEach(function (k) { s += (k === "CD" ? "" : dug(P(k, 0.5), 18, m.ic[k], "#151c38", "#e6e0f5", "#5d5a86", 18.5)) + dug(P(k), 25, m[k], "#3a3370", "#f3ecff", "#a99be0", 23); });
     ["A", "B", "C", "D"].forEach(function (k) { s += dug(P(k), 33, m[k], "#1c2650", "#ffe9ae", "#e7cf95", 31); });
     s += '<circle cx="350" cy="350" r="50" fill="#e7cf95" fill-opacity=".16"/>' + dug([350, 350], 38, m.E, "#e7cf95", "#2a1e08", "#fff3cf", 37);
     var D = Math.min(7, Math.floor(yas / 10)), sira = ["A", "AB", "B", "BC", "C", "CD", "D", "DA"];
@@ -45,7 +47,9 @@
     [["Kişilik", m.A, "İnsanların seni ilk tanıdığı hâl."], ["Yetenek", m.B, "Kullandıkça açılan taraf."], ["Soydan gelen", m.C, "Ailenden ve kuşağından taşıdığın konu."]].forEach(function (x) { o += '<div class="yy-kutu"><b>' + x[0] + ": " + x[1] + " " + AD[x[1] - 1] + "</b><p><small>" + x[2] + "</small> " + esc(oku(x[1])) + "</p></div>"; });
     o += '<div class="yy-kutu"><b>Hayat dersin: ' + m.D + " " + AD[m.D - 1] + "</b><p><small>Hayatın sana tekrar tekrar sorduğu konu.</small> " + esc(oku(m.D, 1)) + "</p></div>";
     if (tek.length) o += '<div class="yy-kutu"><b>Tekrar eden sayın</b><p>' + tek.slice(0, 2).map(function (k) { return bag(+k) + " matrisinde " + say[k] + " ana noktada çıkıyor"; }).join(", ") + ". Bu konu sende iki kat duyulur.</p></div>";
-    o += '<div class="km-hat"><div><i>Aşk hattın</i>' + m.ask.map(bag).join(" → ") + "</div><div><i>Para hattın</i>" + m.para.map(bag).join(" → ") + "</div><div><i>Karmik kuyruğun</i>" + m.kuyruk.map(bag).join(" → ") + "</div></div>";
+    o += '<div class="km-hat"><div><i>Aşk hattın</i>' + m.ask.map(bag).join(" → ") + "</div><div><i>Para hattın</i>" + m.para.map(bag).join(" → ") + "</div></div>";
+    var kod = m.kuyruk.join("-"), kt = document.getElementById("kuyruk-" + kod), kp = kt && kt.querySelector("p"), ko = kt && kt.querySelector("small");
+    o += '<div class="yy-kutu"><b>Karmik kuyruğun: ' + kod + "</b><p>" + (kp ? kp.innerHTML : m.kuyruk.map(bag).join(", ")) + (ko ? " <small>" + ko.textContent + " oranında görülüyor.</small>" : "") + "</p></div>";
     if (yas >= 0 && yas < 80) { var d = Math.floor(yas / 10); o += '<div class="yy-kutu"><b>Bulunduğun dönem (' + d * 10 + "–" + (d * 10 + 10) + " yaş): " + m.yas[d] + " " + AD[m.yas[d] - 1] + "</b><p>" + esc(oku(m.yas[d])) + (d < 7 ? " Sıradaki dönemin arkanası " + bag(m.yas[d + 1]) + "." : "") + "</p></div>"; }
     o += '<div class="yy-kutu"><b>' + by + " yılın " + bu + " " + AD[bu - 1] + ", " + (by + 1) + " yılın " + ge + " " + AD[ge - 1] + "</b><p>" + (by + 1) + " için: " + esc(oku(ge)) + "</p></div>" +
       '<div class="yk-dug"><a class="yk-btn2" href="/kader-matrisi-analizi">Matrisimin tamamını okuyayım</a><button type="button" class="yk-btn3" data-paylas>Arkadaşına gönder</button></div>' +
