@@ -20,7 +20,17 @@
   function derece(l) { var x = norm(l) % 30, d = Math.floor(x), m = Math.floor((x - d) * 60); return d + "°" + pad(m) + "′"; }
 
   /* ---------- saat dilimi ---------- */
+  /* Tarayıcıların saat verisi bu yerlerin 1970 öncesini komşu ülkeyle birleştiriyor; gerçek geçişler burada (dakika, 36 tabanında fark _ UTC farkı; kaynak: IANA tzdb). Son madde tablonun bittiği an. */
+  var ESKI = {"Europe/Oslo":"-a0qo0_60 teso_120 p3h0_60 4jc0_120 5u00_60 5m80_120 5m80_60 5m80_120 5m80_60 47mw0_120 5u00_60 5m80_120 5m80_60 5m80_120 5m80_60 5m80_120 5m80_60 5m80_120 5m80_60 5m80_120 5u00_60 6p40_120 4jc0_60 17ac_0","Europe/Stockholm":"-a0qo0_60 3po80_0","Europe/Copenhagen":"-a0qo0_60 qp2c_120 rt7c_60 4jc0_120 5u00_60 5m80_120 5m80_60 5m80_120 4600_60 7zs0_120 3so0_60 7k80_120 30w0_60 8fc0_120 2t40_60 e5yc_0","Europe/Amsterdam":"-a0qo0_20 44ys_80 4bk0_20 6y00_80 4i80_20 6tgo_120 rs28_60 4jc0_120 5u00_60 5m80_120 5m80_60 5m80_120 55k0_60 d32c_0","Atlantic/Reykjavik":"-a0qo0_-60 exs0_0 5mbc_-60 3o9o_0 7ryc_-60 3o80_0 7k80_-60 3w00_0 74o0_-60 43s0_0 74o0_-60 43s0_0 74o0_-60 43s0_0 7cg0_-60 3w00_0 7cg0_-60 4yw0_0 69k0_-60 4yw0_0 69k0_-60 4yw0_0 6hc0_-60 4r40_0 69k0_-60 4yw0_0 6hc0_-60 4yw0_0 69k0_-60 4yw0_0 69k0_-60 4yw0_0 69k0_-60 4yw0_0 69k0_-60 4yw0_0 6hc0_-60 4yw0_0 69k0_-60 4yw0_0 69k0_-60 4yw0_0 69k0_-60 4yw0_0 69k0_-60 4yw0_0 69k0_-60 4yw0_0 6hc0_-60 4yw0_0 69k0_-60 4yw0_0 69k0_-60 4yw0_0 69k0_-60 4yw0_0 69k0_-60 4yw0_0 6hc0_-60 4yw0_0 178o_0","America/Nassau":"-a0qo0_-300 1cu0c_-240 u3ac_-300 yho_-240 7zqc_-300 5odlc_0"};
+  function eskiOfset(tz, t) {
+    var l = ESKI[tz], m = t / 6e4, a = 0, o = null, i, p; if (!l || t > 0) return null;
+    if (typeof l === "string") l = ESKI[tz] = l.split(" ").map(function (x) { p = x.split("_"); a += parseInt(p[0], 36); return [a, +p[1]]; });
+    if (m < l[0][0] || m >= l[l.length - 1][0]) return null;
+    for (i = 0; i < l.length && l[i][0] <= m; i++) o = l[i][1];
+    return o;
+  }
   function ofset(tz, t) {
+    var e = eskiOfset(tz, t); if (e !== null) return e;
     var f = new Intl.DateTimeFormat("en-US", { timeZone: tz, hourCycle: "h23", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit" }), p = {};
     f.formatToParts(new Date(t)).forEach(function (x) { p[x.type] = x.value; });
     return Math.round((Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour % 24, +p.minute, +p.second) - t) / 6e4);

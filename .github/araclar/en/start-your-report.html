@@ -69,6 +69,7 @@ input::placeholder,textarea::placeholder{color:#837c96}
 <div class="adim"><b>3</b><h2>So it speaks to your life</h2></div>
 <div class="iz">
 <div class="al tam"><label for="iliski">Relationship status</label><select id="iliski"><option value="">Choose one</option><option>Single</option><option>In a relationship</option><option>Engaged</option><option>Married</option><option>Separated or divorced</option><option>Widowed</option><option>Prefer not to say</option></select></div>
+<div class="al tam"><label for="yasa">Where do you live now? <small>Optional. So the everyday examples and the spelling fit your country.</small></label><input type="text" id="yasa" data-yer placeholder="City, then pick it from the list"></div>
 <div class="al tam"><label for="soru">Is there a question on your mind? <small>Optional. We answer it in its own section.</small></label><textarea id="soru" maxlength="500" placeholder="For example: I keep changing jobs. Is there a kind of work that would hold my interest?"></textarea></div>
 <div class="al tam"><label for="eposta">Email address for the report</label><input type="email" id="eposta" autocomplete="email" inputmode="email"></div>
 <div class="tam"><label class="cb"><input type="checkbox" id="onay"><span>I’m 18 or older, and I agree that these details are used to prepare my report, as described in the <a href="/en/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>.</span></label></div>
@@ -130,8 +131,8 @@ $("f").addEventListener("submit",function(e){e.preventDefault();var h=[],k=kodNo
   if(!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test($("eposta").value.trim()))h.push("Please enter a valid email address.");
   if(!$("onay").checked)h.push("Please tick the consent box.");
   hata("hata",h);if(h.length)return;
-  veri={code:k,name:$("ad").value.trim(),birthDate:$("tarih").value,birthTime:yok?"":$("saat").value.slice(0,5),timeUnknown:yok,birthPlace:$("yer").value.trim(),relationship:$("iliski").value,note:$("soru").value.trim(),email:$("eposta").value.trim(),consent:true};
-  var o=$("ozet");o.innerHTML="";[["Name",veri.name],["Born",tarihYaz(veri.birthDate)+(veri.birthTime?", "+saatYaz(veri.birthTime):", time unknown")],["Place",veri.birthPlace],["Status",veri.relationship],["Send to",veri.email]].concat(veri.note?[["Question",veri.note]]:[]).forEach(function(x){var a=document.createElement("dt"),b=document.createElement("dd");a.textContent=x[0];b.textContent=x[1];o.appendChild(a);o.appendChild(b)});
+  veri={code:k,name:$("ad").value.trim(),birthDate:$("tarih").value,birthTime:yok?"":$("saat").value.slice(0,5),timeUnknown:yok,birthPlace:$("yer").value.trim(),relationship:$("iliski").value,livesIn:$("yasa").value.trim(),note:$("soru").value.trim(),email:$("eposta").value.trim(),consent:true};
+  var o=$("ozet");o.innerHTML="";[["Name",veri.name],["Born",tarihYaz(veri.birthDate)+(veri.birthTime?", "+saatYaz(veri.birthTime):", time unknown")],["Place",veri.birthPlace],["Status",veri.relationship]].concat(veri.livesIn?[["Lives in",veri.livesIn]]:[],[["Send to",veri.email]],veri.note?[["Question",veri.note]]:[]).forEach(function(x){var a=document.createElement("dt"),b=document.createElement("dd");a.textContent=x[0];b.textContent=x[1];o.appendChild(a);o.appendChild(b)});
   hata("hata2");$("f").hidden=true;$("kontrol").hidden=false;$("kontrol").scrollIntoView({block:"center"})});
 $("geri").addEventListener("click",function(){$("kontrol").hidden=true;$("f").hidden=false});
 $("gonder").addEventListener("click",function(){var b=this;b.disabled=true;b.textContent="Sending…";hata("hata2");

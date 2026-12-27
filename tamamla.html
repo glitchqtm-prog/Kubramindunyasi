@@ -105,6 +105,8 @@ function formuKur(){
         : `<label>Doğum Saati</label><input type="time" id="birthTime" data-dg>
            <div class="hint">Yükselenin ve evlerin bu saatten çıkar. Bilmiyorsan önce <a href="/dogum-saati-nasil-ogrenilir" target="_blank" rel="noopener">saati bulmanın yollarına</a> bak; bulamazsan <a href="/iletisim" target="_blank" rel="noopener">bize yaz</a>, birlikte çözelim.</div>`;
       h += `<label>Doğum Yeri</label><input type="text" id="birthPlace" data-yer placeholder="Şehir, Ülke (ör. İstanbul, Türkiye)">`;
+      h += `<label>Şu an yaşadığın şehir <span style="color:var(--muted);font-weight:normal">(isteğe bağlı)</span></label><input type="text" id="yasadigi" data-yer placeholder="Şehir, Ülke (ör. Berlin, Almanya)">
+            <div class="hint">Türkiye dışında yaşıyorsan yaz. Tarihler, saatler ve örnekler yaşadığın yere göre hazırlanır.</div>`;
     }
     // cinsiyet
     const gLabels = (type==="cocuk") ? ["Kız","Erkek"] : ["Kadın","Erkek"];
@@ -148,6 +150,7 @@ async function gonder(){
     if(!isNumerology(type)){
       body.birthTime = val("birthTime");
       body.birthPlace = val("birthPlace");
+      if(val("yasadigi")) body.yasadigiSehir = val("yasadigi");
       if(!body.birthTime && type !== "cocuk"){ return msg("Lütfen doğum saatini gir. Bilmiyorsan saat alanının altındaki yollara bak.","err"); }
       if(!body.birthPlace){ return msg("Lütfen doğum yerini gir.","err"); }
     }

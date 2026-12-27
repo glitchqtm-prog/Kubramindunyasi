@@ -182,6 +182,13 @@
   <input id="birthPlace" data-yer placeholder="Şehir, Ülke (örn: İstanbul, Türkiye)">
   </div>
 
+  <!-- ✦ Yaşadığı yer (isteğe bağlı): tarih ve saatler oranın saatiyle, örnekler oranın hayatıyla yazılır -->
+  <div id="yasaBox" style="display:none">
+    <label id="yasaEtiket">Şu an yaşadığın şehir (isteğe bağlı)</label>
+    <input id="yasadigi" data-yer placeholder="Şehir, Ülke (örn: Berlin, Almanya)">
+    <div id="yasaNot" style="font-size:11.5px;color:var(--muted);margin-top:6px;line-height:1.55">Türkiye dışında yaşıyorsan yaz. Raporundaki tarihler, saatler ve örnekler yaşadığın yere göre hazırlanır.</div>
+  </div>
+
   <!-- ✦ ASTROKARTOGRAFİ: kişinin kendi şehirleri (isteğe bağlı) -->
   <div id="acgBox" style="display:none">
     <label>Şu an yaşadığın şehir (isteğe bağlı)</label>
@@ -294,7 +301,7 @@ const YENI = {
 };
 // ✦ PUSULA: gerçeklik formu — anahtarlar sunucudaki lib/pusula.js → GF_ALANLAR ile AYNI
 const PUSULA_ALAN = {
-  sehir:      { soru:"Şu an yaşadığın şehir", tip:"kisa", yer:"örn: İzmir" },
+  sehir:      { soru:"Şu an yaşadığın şehir", tip:"kisa", yer:"Şehir, Ülke (örn: İzmir, Türkiye)", konum:true },
   durum:      { soru:"Şu anki durumun", sec:["Çalışıyorum (maaşlı)","Kendi işimi yapıyorum","Öğrenciyim","İş arıyorum","Çalışmıyorum / ev hayatı","Emekliyim"] },
   isEgitim:   { soru:"Şu an ne iş yapıyorsun, ne okudun?", tip:"uzun", yer:"Kısaca anlat: mesleğin, kaç yıldır yaptığın, okuduğun bölüm…" },
   saat:       { soru:"Buna haftada ne kadar vakit ayırabilirsin?", sec:["5 saatten az","5–10 saat","10–20 saat","20 saatten fazla"] },
@@ -313,6 +320,8 @@ const PUSULA_ALAN = {
   tasinma:    { soru:"Taşınmayı ya da şehir değiştirmeyi düşünüyor musun? Nereye?", tip:"kisa", yer:"Düşünmüyorsan boş bırak" },
   ekNot:      { soru:"Eklemek istediğin başka bir şey", tip:"uzun", yer:"Bilmemizi istediğin her şey." }
 };
+// Yazılan son parça bir ülke adı mı? ("Berlin, Almanya" → evet · "Kadıköy, İstanbul" → hayır)
+const ULKE_SON = (() => { let h; return x => { if (!h){ h = new Set(["kktc","kuzey kıbrıs","ingiltere","abd","amerika","usa","uk","england","bae"]); try { for (const d of ["tr","en"]) { const g = new Intl.DisplayNames([d], { type:"region" }), A = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"; for (const a of A) for (const b of A) { let ad; try { ad = g.of(a + b); } catch (e) {} if (ad && ad !== a + b) h.add(ad.toLocaleLowerCase("tr")); } } } catch (e) {} ["türkiye","turkey","türkiye cumhuriyeti"].forEach(t => h.delete(t)); } return h.has(String(x).toLocaleLowerCase("tr")); }; })();
 // Rapora özel soru ve örnek metinleri (yoksa yukarıdaki genel metin kullanılır)
 const PUSULA_OZEL = {"is": {"saat": {"soru": "Bu işe haftada ne kadar vakit ayırabilirsin?"}, "hedef": {"soru": "Bir yıl sonra iş hayatında ne değişmiş olsun istersin?", "yer": "örn: işimi değiştirmiş olmak, ek gelirim olsun, kendi işimi kurmuş olmak, daha az yorulup aynı parayı kazanmak…"}, "istemedigi": {"soru": "İş konusunda kesinlikle yapmak istemediğin ya da yapamayacağın şeyler", "yer": "örn: kameraya çıkmak istemem, şehir değiştiremem, hafta sonu çalışamam, satış yapamam…"}}, "ask": {"hedef": {"soru": "Bir yıl sonra aşk hayatında ne değişmiş olsun istersin?", "yer": "örn: güvenebildiğim biriyle olmak, evliliğimde daha az kavga, eskiyi tamamen geride bırakmak, kendimi yalnız hissetmemek…"}, "istemedigi": {"soru": "Bir ilişkide asla kabul etmeyeceğin ya da yapamayacağın şeyler", "yer": "örn: uzak mesafe olmaz, tanışma uygulaması kullanmam, şehir değiştiremem, çocuk istemiyorum, ailemden uzaklaşamam…"}, "ekNot": {"yer": "Bilmemizi istediğin her şey: geçmiş bir ilişki, ailenin tutumu, çocuğun olup olmadığı…"}}, "para": {"hedef": {"soru": "Bir yıl sonra para konusunda ne değişmiş olsun istersin?", "yer": "örn: borcum bitsin, kenarda üç aylık param olsun, ay sonunu rahat getireyim, ek gelirim olsun…"}, "isEgitim": {"soru": "Ne iş yapıyorsun, elinden ne gelir?", "yer": "Sana uygun bir ek gelir yolu bulabilmemiz için kısaca yaz."}, "istemedigi": {"soru": "Para konusunda yapmak istemediğin ya da yapamayacağın şeyler", "yer": "örn: borç almak istemem, ek işte çalışamam, harcamalarımı tek tek yazamam, eşimle ayrı hesap tutamam…"}, "ekNot": {"yer": "Bilmemizi istediğin her şey: bakmakla yükümlü olduğun kişiler, yaklaşan büyük bir harcama…"}}, "beceri": {"saat": {"soru": "Öğrenmeye haftada ne kadar vakit ayırabilirsin?"}, "butce": {"soru": "Kurs ve kaynaklar için ayırabileceğin para"}, "eldekiler": {"soru": "Şimdiye kadar öğrendiklerin ve elindekiler", "yer": "Bildiğin diller, programlar, bitirdiğin kurslar, el becerilerin; bilgisayarın var mı…"}, "hedef": {"soru": "Bir yıl sonra ne yapabiliyor olmak istersin?", "yer": "örn: evden iş alabilmek, İngilizce derdimi anlatabilmek, işimde yükselmek, kendi ürünümü satabilmek…"}, "istemedigi": {"soru": "Öğrenirken yapamayacağın ya da hiç sevmediğin şeyler", "yer": "örn: yüz yüze kursa gidemem, akşamları çalışamam, sayılarla aram yok, uzun video izleyemem…"}}, "yasam": {"hedef": {"soru": "Bir yıl sonra günlük hayatında ne değişmiş olsun istersin?", "yer": "örn: sabahları yorgun kalkmamak, kendime ait bir köşem olsun, telefonda daha az vakit, evde daha az gerginlik…"}, "durum": {"soru": "Çalışma durumun"}, "istemedigi": {"soru": "Değiştiremeyeceğin ya da değiştirmek istemediğin şeyler", "yer": "örn: iş saatlerim sabit, taşınamam, sabah erken kalkamam, ailemle yaşamak zorundayım…"}, "ekNot": {"yer": "Bilmemizi istediğin her şey: evde bakım verdiğin biri, vardiyalı iş, uzun yol…"}}, "butun": {"saat": {"soru": "İş ya da öğrenme için haftada ne kadar vakit ayırabilirsin?"}, "butce": {"soru": "Yeni bir iş ya da kurs için ayırabileceğin para"}, "hedef": {"soru": "Bir yıl sonra hayatında en çok ne değişmiş olsun istersin?", "yer": "İş, ilişki, para, günlük hayat… hangisi önce geliyorsa onu yaz."}, "istemedigi": {"soru": "Kesinlikle yapmak istemediğin ya da yapamayacağın şeyler", "yer": "İş, ilişki, para ya da günlük hayatla ilgili: örn. şehir değiştiremem, kameraya çıkmam, uzak mesafe ilişki olmaz, borç almam…"}, "yoran": {"soru": "Günlük hayatında seni en çok yoran, değiştirmek istediğin şey"}, "ekNot": {"yer": "Bilmemizi istediğin her şey."}}};
 const PUSULA_FORM = {
@@ -470,14 +479,33 @@ if (Y) {
     const es = t => String(t).replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
     const alanHTML = (k, zor) => { const a = Object.assign({}, PUSULA_ALAN[k], (PUSULA_OZEL[Y.pusula] || {})[k] || {}); let h = "<label>" + es(a.soru) + (zor ? " *" : " (isteğe bağlı)") + "</label>";
       if (a.sec) h += "<select id='gf_" + k + "'><option value=''>Seç…</option>" + a.sec.map(o => "<option>" + es(o) + "</option>").join("") + "</select>";
-      else if (a.tip === "kisa") h += "<input id='gf_" + k + "' maxlength='80' placeholder=\"" + es(a.yer || "") + "\">";
+      else if (a.tip === "kisa") h += "<input id='gf_" + k + "' maxlength='80'" + (a.konum ? " data-yer" : "") + " placeholder=\"" + es(a.yer || "") + "\">";
       else h += "<textarea id='gf_" + k + "' rows='3' maxlength='" + (k === "askDurum" || k === "paraSorun" || k === "gunluk" || k === "ekNot" ? 800 : 600) + "' placeholder=\"" + es(a.yer || "") + "\"></textarea>";
       return h; };
     kutu.innerHTML = "<div style='margin-top:26px;padding:14px;background:#03050b;border:1px solid var(--gold2);border-radius:10px;font-size:13px;line-height:1.65;color:var(--ink)'>" +
       "<strong style='color:var(--gold)'>Seni tanımadan plan yapmıyoruz.</strong> Haritan bütçeni, şehrini, vaktini bilmez. Aşağıdaki kısa sorular planın gerçekten senin hayatına oturması için. " +
       "<span style='color:var(--muted)'>Nasıl yazdığın önemli değil; aklına geldiği gibi, kısa ya da uzun yaz. Yalnızca raporunu hazırlamak için kullanılır.</span><br><span style='color:var(--gold)'>⏳ Teslim:</span> yoğunluğa bağlı olarak " + (Y.pusula === "butun" ? "72" : "48") + " saat içinde, PDF olarak e-postana.</div>" +
       F.zorunlu.map(k => alanHTML(k, true)).join("") + F.istege.map(k => alanHTML(k, false)).join("");
+    // Türkiye dışında yaşayana bütçe TL ile değil, kendi hayatındaki ölçülerle sorulur
+    const seh = document.getElementById("gf_sehir"), but = document.getElementById("gf_butce");
+    if (seh && but){
+      const TLSEC = PUSULA_ALAN.butce.sec, DISSEC = ["Hiç ayıramam","Haftalık mutfak masrafım kadar","Bir aylık kiram kadar","Birkaç aylık kiram kadar","Daha fazlası"];
+      const uyarla = () => { const p = seh.value.split(","), son = p.length > 1 ? p[p.length - 1].trim() : "", dis = !!son && !/^t[uü]rk/i.test(son), l = dis && ULKE_SON(son) ? DISSEC : TLSEC;
+        if (but.dataset.l === String(l === DISSEC)) return; but.dataset.l = String(l === DISSEC);
+        const v = but.selectedIndex; but.innerHTML = "<option value=''>Seç…</option>" + l.map(o => "<option>" + es(o) + "</option>").join(""); but.selectedIndex = v < 0 ? 0 : v; };
+      seh.addEventListener("change", uyarla); seh.addEventListener("input", uyarla); but.addEventListener("focus", uyarla);
+    }
   }
+}
+
+// Yaşadığı yer: doğum haritasıyla çalışan raporlarda sorulur (Pusula ve astrokartografide kendi sorusu var; seçimde işin yapılacağı şehir)
+const YASA = !isNumerology && !isHorary && !(Y && (Y.sadeceTarih || Y.secim || Y.pusula || type === "astrokartografi"));
+if (YASA){
+  document.getElementById("yasaBox").style.display = "block";
+  const n = document.getElementById("yasaNot");
+  if (type === "solar_return") n.textContent = "Yıl haritası yaşadığın yere göre çizilir. Boş bırakırsan doğduğun yer alınır.";
+  if (type === "lunar_return") n.textContent = "Ay haritası yaşadığın yere göre çizilir. Boş bırakırsan doğduğun yer alınır.";
+  if (type === "cocuk"){ document.getElementById("yasaEtiket").textContent = "Şu an yaşadığınız şehir (isteğe bağlı)"; n.textContent = "Türkiye dışında yaşıyorsanız yazın. Okul ve günlük hayat örnekleri yaşadığınız yere göre hazırlanır."; }
 }
 
 // ÇOCUK raporu: muhatap ebeveyndir; ilişki durumu anlamsız olduğu için hiç sorulmaz.
@@ -605,6 +633,8 @@ btn.onclick = async () => {
       if (!isNumerology) { if ($("pTime")) body.partner.birthTime = $("pTime"); body.partner.birthPlace = $("pPlace"); }
     }
   }
+
+  if (YASA && $("yasadigi")) body.yasadigiSehir = $("yasadigi");
 
   if (teslimSekli === "sesli") {
     const tur = document.getElementById("sesKanal").value, adres = $("sesAdres");
