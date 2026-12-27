@@ -322,6 +322,8 @@
            + '</div>';
     }).join("");
 
+    araclarHTML = '<a href="/yenilikler" role="menuitem"'+(simdi === "yenilikler" ? ' aria-current="page"' : '')+'>✦ Yenilikler<span class="am-sub">Son eklenen araçlar</span></a>' + araclarHTML;
+
     // Burç Yorumları: iki doğrudan seçenek
     var burcHTML = linkItemsHTML(BURC, simdi);
 
