@@ -4,7 +4,7 @@
 import re, os, glob
 K = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", "..")); os.chdir(K)
 IG = '<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.6"/><circle cx="17.6" cy="6.4" r="1.15" fill="currentColor" stroke="none"/></svg>'
-SUT = [("Astro Yuvam", [("about","About Us"),("contact","Contact Us"),("free-astrology-tools","Free Tools")]),
+SUT = [("Astro Yuvam", [("about","About Us"),("contact","Contact Us"),("free-astrology-tools","Free Tools"),("birth-chart-report","Birth Chart Report")]),
  ("Calculators", [("birth-chart-calculator","Birth Chart"),("rising-sign","Rising Sign"),("moon-sign","Moon Sign"),("venus-and-mars-sign-calculator","Venus and Mars Signs"),("black-moon-lilith-calculator","Lilith Sign"),("life-path-number-calculator","Life Path Number")]),
  ("Read", [("zodiac-signs","Zodiac Signs"),("blog","Star Journal"),("sun-moon-rising","Sun, Moon and Rising"),("astrology-houses","The 12 Houses")]),
  ("Legal", [("privacy-policy","Privacy Policy"),("terms-of-use","Terms of Use")])]
@@ -29,7 +29,7 @@ def contact():
     kafa = kafa.replace("https://astroyuvam.com/iletisim", "https://astroyuvam.com/en/contact"); kafa = re.sub(r'<link[^>]*hreflang[^>]*>\n?', "", kafa); kafa = re.sub(r'<link[^>]*manifest[^>]*>', pwa, kafa)
     kafa = re.sub(r'<script type="application/ld\+json">.*?</script>', '<script type="application/ld+json">{"@context":"https://schema.org","@type":"ContactPage","name":"Contact Us","url":"https://astroyuvam.com/en/contact","inLanguage":"en","mainEntity":{"@type":"Organization","@id":"https://astroyuvam.com/#org","name":"Astro Yuvam","url":"https://astroyuvam.com/","email":"astroyuvam@gmail.com"}}</script>', kafa, count=1, flags=re.S)
     kafa = kafa.replace('<link rel="canonical" href="https://astroyuvam.com/en/contact">', '<link rel="canonical" href="https://astroyuvam.com/en/contact">\n<link rel="alternate" hreflang="tr" href="https://astroyuvam.com/iletisim">\n<link rel="alternate" hreflang="en" href="https://astroyuvam.com/en/contact">')
-    g = t[t.index('<article class="wrap">'):t.index('<div id="ay-cerez"')]
+    g = t[t.index('<article class="wrap"'):t.index('<div id="ay-cerez"')]
     C = [("İletişim","Contact"),("<h1>Bize yaz</h1>","<h1>Write to us</h1>"),('Mesajını okuyup en geç iki gün içinde <span class="nb">e-postana</span> cevap veriyoruz.',"We read every message and reply by email within two days."),('aria-label="Mesaj formu"','aria-label="Message form"'),
      ('>Konu</label>','>Topic</label>'),("Siparişim ya da raporum","My order or report"),("Rapor almadan önce sorum var","A question about my birth chart"),("Sitede bir sorun gördüm","Something on the site is not working"),("Öneri ya da görüş","A suggestion"),(">Diğer<",">Something else<"),
      ('>Adın</label>','>Your name</label>'),('>E-postan</label>','>Your email</label>'),("Sipariş verdiysen siparişte yazdığın adresi yaz, hemen bulalım.","If you ordered a report, use the same address so we can find it."),('>Mesajın</label>','>Your message</label>'),("Burayı boş bırak","Leave this empty"),

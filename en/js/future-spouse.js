@@ -190,6 +190,7 @@
   function sor(q) { return '<div class="yy-kutu es-tut"><b>' + q + '</b><p class="yk-dug"><button type="button" class="yk-btn3" data-tut="1">Yes, it matches</button><button type="button" class="yk-btn3" data-tut="0">No, not really</button></p></div>'; }
   function liste(L) { return '<ul class="es-l">' + L.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>"; }
   var DUG = '<div class="yk-dug"><button type="button" class="yk-btn2" data-paylas>Send to a friend</button>';
+  var RAPOR = '<div class="yy-kutu es-zam"><b>Curious about the rest of your chart?</b><p>Your Birth Chart Report has a whole chapter on how you love and the partner you keep meeting, plus your next twelve months with dates. More than 30 pages, written for your chart.</p><p class="yk-dug"><a class="yk-btn2" href="/en/birth-chart-report">See what’s inside</a></p><p class="yk-saat">$9.99, paid once.</p></div>';
   function saatsiz(x) { return '<p class="ev-uyari">' + x + " Your birth certificate or a parent is the best place to find it.</p>"; }
   function gosterBurc(h, yer) {
     var S = burcSirala(h), a = S[0], b = S[1], c = S[2], top = S.reduce(function (x, y) { return x + y.n.length; }, 0), o;
@@ -198,7 +199,7 @@
     if (b) o += '<div class="yk-ucler es-iki">' + [b, c].filter(Boolean).map(function (x, i) { return '<a class="yk-uc" href="#fs-' + SL[x.b] + '"><i>' + (i ? "Third" : "Second") + " sign</i><b><span aria-hidden=\"true\">" + GL[x.b] + VS + "</span>" + BN[x.b] + "</b><small>" + esc(x.n[0]) + "</small></a>"; }).join("") + "</div>";
     o += '<div class="yy-kutu nb-es"><b>Is there someone on your mind?</b><p>Add their birth date and we’ll compare it with the signs in your chart.</p><label>Their birth date<input type="date" class="es-t2" data-dg min="1900-01-01" max="2030-12-31" aria-label="Their birth date"></label><div class="nb-r2 es-r2" aria-live="polite"></div></div>';
     if (!h.saat) o += saatsiz("Without a birth time we could only read Venus, Mars and Juno. Add your time and birthplace and your marriage house joins in.");
-    o += sor("Already married? Is your spouse’s sign one of these three?") + DUG + '<a class="yk-btn3" href="/en/future-spouse-profession-calculator">What do they do for work?</a></div>';
+    o += sor("Already married? Is your spouse’s sign one of these three?") + DUG + '<a class="yk-btn3" href="/en/future-spouse-profession-calculator">What do they do for work?</a></div>' + RAPOR;
     son = { h: h, m: "the sign I’m going to marry, according to my chart: " + BN[a.b] + (b ? "\nsecond guess: " + BN[b.b] : "") + "\n\nwhat’s yours? 👉 " };
     return o;
   }
@@ -209,7 +210,7 @@
       '<p class="yk-kisa">' + esc(yazi("#fs-" + SL[h.b4] + " p")) + ' <a href="#fs-' + SL[h.b4] + '">Read more</a></p>' +
       '<div class="yk-ucler es-iki">' + [S[1], S[2]].map(function (x, i) { return '<div class="yk-uc"><i>' + (i ? "Third" : "Second") + " possibility</i><b>" + AL[x.a][0] + "</b><small>" + AL[x.a][1] + "</small></div>"; }).join("") + "</div>" +
       '<div class="yy-kutu"><b>Where does your chart say this?</b><p>Your 4th house is in ' + BN[h.b4] + ". Its ruler, " + G[h.y4] + ", is in " + BN[h.p[h.y4].b] + " in your " + sira(h.p[h.y4].ev) + " house. " + (n.length ? "You have " + nn + " in the 4th house, so " + (n.length > 1 ? "those themes come" : "that theme comes") + " into their work." : "Your 4th house is empty, so the ruler does the talking.") + " The planet that describes your spouse is " + G[h.y7] + ", in " + BN[h.p[h.y7].b] + ".</p>" + (yer ? '<p class="yk-saat">Calculated for ' + esc(yer.ad) + ".</p>" : "") + "</div>" +
-      sor("Already married? Does your spouse work in one of these fields?") + DUG + '<a class="yk-btn3" href="/en/what-zodiac-sign-will-i-marry">What’s their sign?</a></div>';
+      sor("Already married? Does your spouse work in one of these fields?") + DUG + '<a class="yk-btn3" href="/en/what-zodiac-sign-will-i-marry">What’s their sign?</a></div>' + RAPOR;
     son = { h: h, m: "my future spouse’s job, according to my chart: " + y[0].toLowerCase() + "\nsecond guess: " + AL[S[1].a][0].toLowerCase() + "\n\nwhat does yours do? 👉 " };
     return o;
   }
@@ -223,7 +224,7 @@
       '<div class="yy-kutu"><b>Where does your chart get this face?</b><dl class="ef-sat ef-ned">' + C.neden.map(function (x) { return "<dt>" + esc(x[0]) + "</dt><dd>" + esc(buyuk(x[1])) + "<small>" + esc(x[2]) + "</small></dd>"; }).join("") + "</dl></div>" +
       '<div class="yy-kutu"><b>What are they like?</b><dl class="ef-sat">' + L.map(function (x) { return "<dt>" + x[0] + "</dt><dd>" + esc(x[1]) + "</dd>"; }).join("") + "</dl></div>" +
       (h.saat ? "" : saatsiz("Without a birth time the houses are counted from your Sun sign. Add your time and the face and the meeting place come from your own houses.")) +
-      sor("Already married? Does it look like your spouse?") + '<div class="yk-dug"><a class="yk-btn3" href="/en/what-zodiac-sign-will-i-marry">Their zodiac sign</a><a class="yk-btn3" href="/en/where-will-i-meet-my-future-spouse">Where you’ll meet</a></div>';
+      sor("Already married? Does it look like your spouse?") + '<div class="yk-dug"><a class="yk-btn3" href="/en/what-zodiac-sign-will-i-marry">Their zodiac sign</a><a class="yk-btn3" href="/en/where-will-i-meet-my-future-spouse">Where you’ll meet</a></div>' + RAPOR;
   }
   function fotoGetir() {
     var C = son.K, B = $(".ef-bek"), A = $(".ef-alt"), V = $(".es-kart"); B.style.display = ""; A.hidden = true;
@@ -265,7 +266,7 @@
     });
     if (!d.saatVar) h += saatsiz("Without a birth time the houses are counted from your Sun sign and the Vertex is left out. Your birth time makes the place exact.");
     son = { m: "where I’ll meet the person I’m going to marry 😳\n📍 " + by.yedinci.yer.toLowerCase().replace(/\bi\b/g, "I") + (by.serendip ? "\n🍀 what brings us together: " + by.serendip.yer.toLowerCase() : "") + "\n\nwhere will you meet yours? 👉 " };
-    return h + (d.yer ? '<p class="yk-saat">Calculated for ' + esc(d.yer) + ".</p>" : "") + sor("Already married? Is this how you met?") + DUG + '<a class="yk-btn3" href="/en/future-spouse-calculator">See their photo</a></div>';
+    return h + (d.yer ? '<p class="yk-saat">Calculated for ' + esc(d.yer) + ".</p>" : "") + sor("Already married? Is this how you met?") + DUG + '<a class="yk-btn3" href="/en/future-spouse-calculator">See their photo</a></div>' + RAPOR;
   }
 
   var F = $("form"), sk = $(".es-saatyok"), e0 = null;
