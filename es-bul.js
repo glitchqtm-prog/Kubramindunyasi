@@ -112,21 +112,35 @@
     son = { h: h, S: S, m: "haritama göre eşimin mesleği: " + y[0].toLocaleLowerCase("tr") + "\nikinci ihtimal: " + AL[S[1].a][0].toLocaleLowerCase("tr") + "\n\nseninkinin işi ne? 👉 " };
     return o;
   }
-  function gosterKart(h, yer) {
-    var A = window.AyKart, S = burcSirala(h), I = h.saat ? AL[isSirala(h)[0].a] : null, d = A.satirlar(h, S, I), b = S[0].b;
-    son = { h: h, S: S, d: d, m: "evleneceğim kişinin kartı çıktı 👀\n\n" + BN[b] + " burcu güçlü biri\n" + d.L.map(function (x) { return x[0].toLocaleLowerCase("tr") + ": " + x[1].charAt(0).toLocaleLowerCase("tr") + x[1].slice(1); }).join("\n") + "\n\nseninki nasıl biri? 👉 " };
-    return '<canvas class="es-kart" role="img" aria-label="' + H.esc("Evleneceğin kişinin kartı: " + BN[b] + " burcu güçlü. " + d.L.map(function (x) { return x[0].toLocaleLowerCase("tr") + ": " + x[1]; }).join(". ")) + '"></canvas>' +
-      '<div class="yk-dug"><button type="button" class="yk-btn2" data-resim>Resmi paylaş ya da kaydet</button><button type="button" class="yk-btn3" data-paylas>Arkadaşına yaz</button></div>' +
-      '<p class="yk-kisa">' + H.esc(oku("#es-" + A.sl[b] + " p")) + ' <a href="#es-' + A.sl[b] + '">Görünüşünü oku</a></p>' +
-      '<div class="yy-kutu"><b>Haritan bunu nereden söylüyor?</b>' + liste([(S[0].n[0] + (S[0].n[1] ? ". " + S[0].n[1] : ""))].concat(h.saat ? ["İşi 4. evinden: " + BN[h.b4] + " burcunda, yöneticisi " + G[h.y4] + " " + h.p[h.y4].ev + ". evde", "Tanışma yeri 7. evin yöneticisinden: " + G[h.y7] + " " + h.p[h.y7].ev + ". evde"] : [])) + "</div>" +
-      (h.saat ? "" : '<p class="ev-uyari">Doğum saatin olmadan işi ve tanışma yeri çıkmaz. <a href="/dogum-saati-nasil-ogrenilir">Saatini nasıl öğrenirsin?</a></p>') +
-      '<div class="yy-kutu es-zam"><b>Peki ne zaman?</b><p>Kartta olmayan tek şey zamanı. Önündeki 24 ayın en güçlü üç aşk dönemi, tarihleriyle birlikte Aşk Haritası raporunda. Partnerini ve tanışma ortamını da uzun uzun anlatır.</p><p class="yk-dug"><a class="yk-btn2" href="/ask-haritasi-analizi">Aşk Haritası raporuna bak</a></p><p class="yk-saat">350 TL, tek seferlik. Önce örneğini okuyabilirsin.</p></div>' + sor("Evli misin? Kart eşine benziyor mu?");
+  function gosterFoto(h, yer, kadin, yas) {
+    var S = burcSirala(h), I = h.saat ? AL[isSirala(h)[0].a] : null, d = window.AyKart.satirlar(h, S, I), b = S[0].b, K = window.AyFoto.kart(h, kadin, yas);
+    son = { h: h, S: S, K: K, m: K.yazi + " 😳\n\nseninki kim? 👉 " };
+    return '<div class="ef-cer"><canvas class="es-kart" width="1080" height="1920" role="img" aria-label="Haritana göre oluşturulan fotoğraf"></canvas><div class="ef-bek" role="status"><b>Haritan okundu</b><span>Fotoğraf geliyor, birkaç saniye sürer</span></div></div>' +
+      '<div class="ef-alt" hidden><div class="yk-dug"><button type="button" class="yk-btn2" data-resim>Hikâyende paylaş</button><button type="button" class="yk-btn3" data-indir>İndir</button></div>' +
+      '<p class="ef-not">Fotoğraf haritandaki işaretlerden yapay zekâ ile oluşturuldu, gerçek bir kişi değil. Sembolik bir yorumdur, kesin kehanet değildir.</p><button type="button" class="ef-yeni" data-yeni>Fotoğrafta tuhaf bir şey mi var? Yeniden çek</button></div>' +
+      '<div class="yy-kutu es-zam"><b>Peki ne zaman karşılaşacaksınız?</b><p>Aşk Haritası raporu önündeki 24 ayın en güçlü üç aşk dönemini tarihleriyle yazar, onu ve tanışma ortamınızı uzun uzun anlatır.</p><p class="yk-dug"><a class="yk-btn2" href="/ask-haritasi-analizi">Örneğine ve içeriğine bak</a></p><p class="yk-saat">350 TL, tek seferlik.</p></div>' +
+      '<div class="yy-kutu"><b>Yüzünü haritan nereden söylüyor?</b><dl class="ef-sat ef-ned">' + K.neden.map(function (x) { return "<dt>" + H.esc(x[0]) + "</dt><dd>" + H.esc(x[1].charAt(0).toLocaleUpperCase("tr") + x[1].slice(1)) + "<small>" + H.esc(x[2]) + "</small></dd>"; }).join("") + "</dl></div>" +
+      '<div class="yy-kutu"><b>Nasıl biri?</b><dl class="ef-sat"><dt>Burcu</dt><dd>' + BN[b] + " güçlü</dd>" + d.L.filter(function (x) { return x[0] !== "GÖRÜNÜŞÜ" && x[0] !== "NEREDE TANIŞACAKSINIZ"; }).map(function (x) { return "<dt>" + ({ "HUYU": "Huyu", "İŞİ": "İşi", "NEREDEN GELİYOR": "Nereden" }[x[0]] || x[0]) + "</dt><dd>" + H.esc(x[1]) + "</dd>"; }).join("") + "</dl></div>" +
+      (h.saat ? "" : '<p class="ev-uyari">Doğum saatin olmadan evler Güneş burcundan sayıldı. Saatini eklersen yüzü ve karşılaşma yeri kendi evlerine göre çıkar. <a href="/dogum-saati-nasil-ogrenilir">Saatini nasıl öğrenirsin?</a></p>') +
+      sor("Evli misin? Eşine benziyor mu?");
   }
-  function resim(b) {
-    var c = $(".es-kart"); if (window.gtag) window.gtag("event", "es_kart_resim");
-    c.toBlob(function (B) { if (!B) return; var d = new File([B], "evlenecegin-kisi.png", { type: "image/png" });
-      if (navigator.canShare && navigator.canShare({ files: [d] })) navigator.share({ files: [d], text: "evleneceğim kişinin kartı 👀 seninki 👉 https://astroyuvam.com/evlenecegin-kisi-hesaplama" }).catch(function () {});
-      else { var a = document.createElement("a"); a.href = URL.createObjectURL(B); a.download = d.name; document.body.appendChild(a); a.click(); a.remove(); b.textContent = "Kaydedildi"; } }, "image/png");
+  function fotoGetir() {
+    var K = son.K, B = $(".ef-bek"), A = $(".ef-alt"), C = $(".es-kart"); B.style.display = ""; A.hidden = true;
+    B.innerHTML = "<b>Haritan okundu</b><span>Fotoğraf geliyor, birkaç saniye sürer</span>";
+    window.AyFoto.iste(K).then(function (im) {
+      if (son.K !== K) return; window.AyFoto.ciz(C, im, K.yazi); C.setAttribute("aria-label", "Haritana göre oluşturulan fotoğraf. Üzerinde yazan: " + K.yazi); B.style.display = "none"; A.hidden = false;
+      if (window.gtag) window.gtag("event", "es_foto_cikti");
+    }).catch(function (e) {
+      if (son.K !== K) return; var m = e.message;
+      B.innerHTML = m === "kisi" ? "<b>Bugünlük fotoğraf hakkın doldu</b><span>Yarın yeniden bekleriz.</span>" : m === "site" ? "<b>Bugünün fotoğrafları bitti</b><span>Yarın yeniden gel, fotoğrafını görürsün. Nasıl biri olduğu aşağıda yazıyor.</span>" : '<b>Fotoğraf gelmedi</b><span>Bağlantı kopmuş olabilir.</span><button type="button" class="yk-btn2" style="flex:none" data-tekrar>Tekrar dene</button>';
+      if (window.gtag) window.gtag("event", "es_foto_hata", { sebep: m });
+    });
+  }
+  function resim(b, indir) {
+    if (window.gtag) window.gtag("event", indir ? "es_foto_indir" : "es_foto_paylas");
+    $(".es-kart").toBlob(function (B) { if (!B) return; var d = new File([B], "ilk-karsilasma.jpg", { type: "image/jpeg" });
+      if (!indir && navigator.canShare && navigator.canShare({ files: [d] })) navigator.share({ files: [d] }).catch(function () {});
+      else { var a = document.createElement("a"); a.href = URL.createObjectURL(B); a.download = d.name; document.body.appendChild(a); a.click(); a.remove(); b.textContent = "Kaydedildi"; } }, "image/jpeg", .93);
   }
   function onaBak(T) {
     var R = $(".es-r2"), p = T.split("-").map(Number); if (!R || !p[0] || p[0] < 1900) return;
@@ -149,6 +163,11 @@
     if (!/^\d{4}-\d\d-\d\d$/.test(T)) return msg("Doğum tarihini gün, ay, yıl olarak yaz.");
     if (!yok && !/^\d\d:\d\d$/.test(s)) return msg(sk ? "Doğum saatini yaz ya da “Saatimi bilmiyorum” kutusunu işaretle." : "Eşinin işi evlerden okunur, evler de doğum saatine bağlıdır. Saatini bilmiyorsan önce “Doğum saatimi nasıl öğrenirim?” yazısına bak.");
     if (!yok && !Y) return msg("Doğduğun şehri yaz.");
+    var kim = $("[name=kim]:checked"), q = T.split("-").map(Number), bg = new Date(), yas = bg.getFullYear() - q[0] - (bg.getMonth() + 1 < q[1] || (bg.getMonth() + 1 === q[1] && bg.getDate() < q[2]) ? 1 : 0);
+    if (TUR === "kart") {
+      if (!kim) return msg("Kimi görmek istediğini seç: kadın ya da erkek.");
+      if (yas < 18) return msg("Bu araç 18 yaş ve üzeri için.");
+    }
     var b = $("button[type=submit]"), eski = b.textContent; b.disabled = true; b.textContent = "Haritana bakılıyor…";
     Promise.all([yok ? { ad: "", tz: TR } : H.yerBul(Y), H.astro()]).then(function (v) {
       var yer = v[0], p = T.split("-").map(Number);
@@ -157,8 +176,8 @@
       if (yer.belirsiz) return msg(yer.belirsiz);
       if (!yok && Math.abs(yer.lat) > 66) return msg("Kutup dairesinin ötesinde evler bu yöntemle hesaplanamıyor.");
       var h = harita(H.yerelUTC(p[0], p[1], p[2], yok ? 12 : +s.slice(0, 2), yok ? 0 : +s.slice(3), yer.tz), yok ? null : yer), S = $(".yk-sonuc");
-      S.innerHTML = TUR === "kart" ? gosterKart(h, yer) : TUR === "is" ? gosterIs(h, yer) : gosterBurc(h, yok ? null : yer);
-      if (TUR === "kart") window.AyKart.ciz($(".es-kart"), son.d);
+      S.innerHTML = TUR === "kart" ? gosterFoto(h, yer, kim.value === "kadin", yas) : TUR === "is" ? gosterIs(h, yer) : gosterBurc(h, yok ? null : yer);
+      if (TUR === "kart") fotoGetir();
       try { sessionStorage.setItem("ay_dogum", JSON.stringify({ ad: "", tarih: T, saat: yok ? "" : s, yer: Y })); } catch (x) {}
       S.hidden = false; S.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
       if (window.gtag) window.gtag("event", "es_" + ({ is: "meslek", kart: "kart" }[TUR] || "burc") + "_hesap");
@@ -167,7 +186,9 @@
   $(".yk-sonuc").addEventListener("click", function (e) {
     var b = e.target.closest("button"); if (!b) return;
     if (b.hasAttribute("data-tut")) { var k = b.closest(".es-tut"); if (window.gtag) window.gtag("event", "es_" + ({ is: "meslek", kart: "kart" }[TUR] || "burc") + "_" + (b.getAttribute("data-tut") === "1" ? "tuttu" : "tutmadi")); k.innerHTML = "<b>Teşekkürler, cevabını saydık.</b>"; return; }
-    if (b.hasAttribute("data-resim")) return resim(b);
+    if (b.hasAttribute("data-resim")) return resim(b); if (b.hasAttribute("data-indir")) return resim(b, true);
+    if (b.hasAttribute("data-tekrar")) return fotoGetir();
+    if (b.hasAttribute("data-yeni")) { var y = son.K, z = {}, k; for (k in y) z[k] = y[k]; z.t = y.t + 1; z.n = (y.n || 0) + 1; son.K = z; fotoGetir(); if (z.n > 1) b.remove(); if (window.gtag) window.gtag("event", "es_foto_yeni"); return; }
     if (!b.hasAttribute("data-paylas")) return;
     var x = son.m + "https://astroyuvam.com/" + ({ is: "esinin-meslegi-hesaplama", kart: "evlenecegin-kisi-hesaplama" }[TUR] || "evlenecegin-kisinin-burcu");
     if (window.gtag) window.gtag("event", "es_paylas");

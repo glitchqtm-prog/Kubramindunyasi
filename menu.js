@@ -164,7 +164,7 @@
       { href:"/burc-tarihleri", ad:"✦ Hangi Tarih Hangi Burç?", alt:"Doğum tarihinden burcunu ve geçiş saatini bul" },
       { href:"/uyum-testi",     ad:"✦ Uyum Testi",        alt:"Sen & O ne kadar uyumlusunuz?" },
       { href:"/hayatina-kim-giriyor", ad:"✦ Hayatına Kim Giriyor?", alt:"Onun gezegenleri senin hangi evine düşüyor?" },
-      { href:"/evlenecegin-kisi-hesaplama", ad:"✦ Evleneceğin Kişinin Kartı", alt:"Burcu, işi, görünüşü tek resimde" },
+      { href:"/evlenecegin-kisi-hesaplama", ad:"✦ Evleneceğin Kişinin Fotoğrafı", alt:"Haritana göre ilk karşılaşmanız" },
       { href:"/evlenecegin-kisinin-burcu", ad:"✦ Evleneceğin Kişinin Burcu", alt:"Haritan kimi gösteriyor?" },
       { href:"/esinin-meslegi-hesaplama", ad:"✦ Eşinin Mesleği", alt:"Hangi alanda çalışıyor?" },
       { href:"/evlenecegin-kisiyle-nerede-tanisirsin", ad:"✦ Nerede Tanışacaksın?", alt:"Evleneceğin kişiyle tanışma sahnen" },
