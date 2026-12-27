@@ -15,12 +15,12 @@
     if (h.saat) { ana = p[h.y7].b; e(NIT[h.b7], 3); e(NIT[ana], 3); e(EVM[p[h.y7].ev], 2); }
     e(NIT[p.Venus.b], h.saat ? 2 : 3); e(NIT[kb], h.saat ? 2 : 3);
     var q = t / w, m = q < .75 ? 0 : q < 1.25 ? 1 : 2, ev = h.saat ? p[h.y7].ev : 0;
-    return { m: m, y: YD[ana], t: m === 0 ? "Yakınında, senin şehrinden" : m === 1 ? "Birkaç saat uzaktan, " + YD[ana] + " yönünden" : (ev === 9 || ev === 12) ? "Uzaktan, belki yurt dışından" : "Uzaktan, " + YD[ana] + " yönünden" };
+    return { m: m, y: YD[ana], ek: m > 0 && ev && ev <= 4 ? ". Ama onu kendi çevrende tanırsın" : m === 0 && (ev === 9 || ev === 12) ? ". Ama onunla yolda ya da uzakta tanışırsın" : "", t: m === 0 ? "Yakınında, senin şehrinden" : m === 1 ? "Birkaç saat uzaktan, " + YD[ana] + " yönünden" : (ev === 9 || ev === 12) ? "Uzaktan, belki yurt dışından" : "Uzaktan, " + YD[ana] + " yönünden" };
   }
   function satirlar(h, S, I) {
     var b = S[0].b, L = [["HUYU", HUY[b]], ["GÖRÜNÜŞÜ", GOR[b]]];
     if (I) L.push(["İŞİ", I[0]]);
-    L.push(["NEREDEN GELİYOR", uzak(h).t]);
+    L.push(["NEREDEN GELİYOR", uzak(h).t, uzak(h).ek]);
     if (h.saat) L.push(["NEREDE TANIŞACAKSINIZ", YER[h.p[h.y7].ev]]);
     return { b: b, L: L };
   }

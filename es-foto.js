@@ -15,36 +15,57 @@
   var MK = ["çok kısa pixie kesim", "kısa, katlı küt", "yüksek at kuyruğu", "göğsünü geçen gür düz saç", "omuz hizası gür küt", "ensede topuz", "kâküllü, çene hizası küt", "uzun, katlı ince saç", "kulağının arkasına attığı kısa saç", "omuz hizası yumuşak dalga", "omzuna düşen örgü", "yarısı toplu dalgalı saç", "kocaman kıvırcık saç", "uzun, parlak dalgalar", "omuz hizası sık bukle", "alçak at kuyruğu", "ortadan ayrılmış düz saç", "düzgün topuz", "perde kâküllü uzun saç", "yandan ayrılmış dalgalı saç", "tutamları düşen gevşek topuz", "beline kadar düz saç", "kabarık sık kıvırcık saç", "geriye taranmış kısa saç", "rüzgârda dağılmış uzun saç", "iki gevşek örgü", "tepede dağınık topuz", "keskin, çene hizası küt", "ortadan ayrılmış dümdüz saç", "sıkı yüksek topuz", "asimetrik kısa kesim", "bir yanı kazınmış saç", "katlı, asi kesim", "çok uzun, dalgalı saç", "omuz hizası ince düz saç", "dağınık alçak topuz"];
   var ME = ["*sıfıra vurulmuş saç", "kısa, dik saç", "*kel", "geriye taranmış gür saç", "sık ve kısa saç", "omzuna inen saç", "alnına düşen perçem", "orta boy dağınık saç", "üstü bukleli, yanları kısa saç", "alnına düşen dalgalı saç", "-alnı açık, kısa saç", "kulak hizası düz saç", "kocaman kıvırcık saç", "topuz yaptığı uzun saç", "geriye giden hacimli saç", "yandan ayrılmış düzgün saç", "çok kısa saç", "-seyrek, düzgün taranmış saç", "orta boy dalgalı saç", "kulak hizası ipek gibi saç", "önü yüksek taranmış saç", "*kel", "geriye yatırılmış saç", "kısa ve sık bukle", "rüzgârda dağılmış uzunca saç", "makineyle kısaltılmış saç", "kısa at kuyruğu", "-yüksek alınlı kısa saç", "asker tıraşı", "-tepesi açık, yanları kısa saç", "arkası uzun kesim", "yanları kazınmış, üstü uzun saç", "yuvarlak afro", "omuz hizası dalgalı saç", "ince telli yumuşak saç", "katlı, dağınık saç"];
   var TEN = ["güneş yanığı", "zeytin tonu", "açık ve pembe", "çok açık", "altın bronz", "buğday", "porselen gibi açık", "koyu esmer", "bronz ve çilli", "esmer", "açık", "açık ve çilli"];
-  var YAPI = ["çok uzun ve ince", "kısa ve sağlam yapılı", "ince, dar omuzlu", "kısa ve yumuşak hatlı", "uzun ve geniş omuzlu", "ince, orta boylu", "uzun ve zarif", "kısa ve kaslı", "çok uzun ve atletik", "zayıf ve kemikli", "sağlam yapılı, orta boylu", "balık etli, orta boylu"];
+  var YAPI = ["orta boylu, ince ve çevik", "kısa ve sağlam yapılı", "ince, dar omuzlu", "kısa ve yumuşak hatlı", "uzun ve geniş omuzlu", "ince, orta boylu", "uzun ve zarif", "kısa ve kaslı", "çok uzun ve atletik", "zayıf ve kemikli", "uzun ve sağlam yapılı", "balık etli, orta boylu"];
   var BAKIS = ["kahkaha atan", "sakin gülümseyen", "tek kaşı havada, muzip", "utangaç gülen", "kendinden emin", "nazikçe gülümseyen", "başını yana eğip gülen", "derin bakan", "gözleri kısılarak gülen", "ciddi ama sıcak bakan", "meraklı bakan", "dalgın gülümseyen"];
-  var IZ = ["burnunda çiller", "gözünün yanında küçük bir ben", "yuvarlak gözlük", "yanaklarında gamze", "çenesinde çukur", "ön dişleri aralıklı", "gülünce çıkan çizgiler", "küçük bir takı", "dalgın gözler", "belirgin kaşlar"];
+  var IZ = ["burnunda çiller", "gözünün yanında küçük bir ben", "yuvarlak gözlük", "yanaklarında gamze", "çenesinde çukur", "ön dişleri aralıklı", "belirgin elmacık kemiği", "küçük bir takı", "dalgın gözler", "belirgin kaşlar"];
   var TARZ = ["sporcu", "rahat ve kaliteli", "genç ve desenli", "yumuşak ve bol", "gösterişli", "sade ve ütülü", "şık ve uyumlu", "koyu ve dar", "doğaya çıkar gibi", "ciddi ve klasik", "alışılmadık", "bol ve hayalperest"];
   /* gezegenin rahat ve zor burçları: yöneticinin gücü yüzün ne kadar dikkat çektiğini belirler */
   var IYI = [[4, 0], [3, 1], [2, 5], [1, 6, 11], [0, 7, 9], [8, 11, 3], [9, 10, 6]], ZOR = [[10, 6], [9, 7], [8, 11], [7, 0, 5], [6, 1, 3], [2, 5, 9], [3, 4, 0]];
   /* sunucudaki yer listesiyle aynı sıra; {n}: kadın/adam, {i}: kadınla/adamla */
-  var YZ = [null, ["evleneceğim {n} yanımdan geçmiş, ikimiz de dönüp bakmışız", "evleneceğim {i} aynı kafenin önünde bekliyormuşuz"], ["evleneceğim {i} pazarda aynı tezgâhtaymışız", "evleneceğim {n} fırında tam önümdeymiş"], ["evleneceğim {i} vapurda karşılaşmışız", "evleneceğim {n} iki sokak ötede oturuyormuş"], ["evleneceğim {n} bize misafirliğe gelmiş", "evleneceğim {n} bizim memlekettenmiş"], ["evleneceğim {i} konserde yan yana düşmüşüz", "evleneceğim {i} aynı kursa yazılmışız"], ["evleneceğim {n} yeni iş arkadaşımmış", "evleneceğim {i} aynı spor salonuna gidiyormuşuz"], ["evleneceğim {i} bir düğünde tanışmışız", "evleneceğim {i} bizi bir arkadaşımız tanıştırmış"], ["evleneceğim {n} yan binaya taşınıyormuş", "evleneceğim {n} alt kata taşınmış"], ["evleneceğim {i} havalimanında tanışmışız", "evleneceğim {i} aynı trene binmişiz"], ["evleneceğim {i} bir toplantıda tanışmışız", "evleneceğim {i} bir seminerde tanışmışız"], ["evleneceğim {n} arkadaşların masasındaymış", "evleneceğim {i} piknikte tanışmışız"], ["evleneceğim {i} sahilde karşılaşmışız", "evleneceğim {i} kütüphanede karşılaşmışız"]];
+  var YZ = [null, ["evleneceğim {n} yanımdan geçmiş, ikimiz de dönüp bakmışız", "evleneceğim {i} aynı kafenin önünde bekliyormuşuz"], ["evleneceğim {i} pazarda aynı tezgâhtaymışız", "evleneceğim {n} fırında tam önümdeymiş"], ["evleneceğim {i} vapurda karşılaşmışız", "evleneceğim {n} her gün geçtiğim sokaktaymış"], ["evleneceğim {n} bize misafirliğe gelmiş", "evleneceğim {i} bir aile yemeğinde tanışmışız"], ["evleneceğim {i} konserde yan yana düşmüşüz", "evleneceğim {i} aynı kursa yazılmışız"], ["evleneceğim {i} iş yerinde tanışmışız", "evleneceğim {i} aynı spor salonuna gidiyormuşuz"], ["evleneceğim {i} bir düğünde tanışmışız", "evleneceğim {i} bizi bir arkadaşımız tanıştırmış"], ["evleneceğim {n} yan binaya taşınıyormuş", "evleneceğim {n} alt kata taşınmış"], ["evleneceğim {i} havalimanında tanışmışız", "evleneceğim {i} aynı trene binmişiz"], ["evleneceğim {i} bir toplantıda tanışmışız", "evleneceğim {i} bir seminerde tanışmışız"], ["evleneceğim {n} arkadaşların masasındaymış", "evleneceğim {i} piknikte tanışmışız"], ["evleneceğim {i} sahilde karşılaşmışız", "evleneceğim {i} kütüphanede karşılaşmışız"]];
   function aci(a, b) { var d = Math.abs(a - b) % 360; return d > 180 ? 360 - d : d; }
   /* haritadan yüz kartı (sıra sunucudaki lib/yuz.js ile aynı). Doğum saati yoksa güneş evleri kullanılır (Güneş'in burcu 1. ev) */
-  function kart(h, kadin, yas) {
+  function sade(ad) { return String(ad || "").trim().split(/\s+/)[0].toLocaleLowerCase("tr").replace(/[çğıöşüâîû]/g, function (c) { return { "ç": "c", "ğ": "g", "ı": "i", "ö": "o", "ş": "s", "ü": "u", "â": "a", "î": "i", "û": "u" }[c]; }); }
+  /* 7. evin burcuna ters düşen boy/yapı alınmaz, yerine burcun kendi tarifi geçer (sayfadaki "Eşi Nasıl Görünür" yazılarıyla çelişmesin) */
+  var TERS = [[3, 4, 6, 8, 10, 11], [2, 6, 9], [1, 3, 4, 10, 11], [4, 6, 8, 9, 10], [], [1, 3, 4, 10, 11], [9], [4, 6, 8, 10, 11], [0, 1, 2, 3, 5, 7, 9, 11], [4, 6, 8, 10, 11], [1, 3, 7, 11], [4, 7, 8, 9, 10]];
+  function kart(h, kadin, yas, ad) {
     var p = h.p, b7 = h.saat ? h.b7 : (p.Sun.b + 6) % 12, y = YON[b7], Y = p[y], yi = SIRA.indexOf(y), ev = h.saat ? Y.ev : (Y.b - p.Sun.b + 12) % 12 + 1, iz = -1, en = 99, dolu = h.saat && h.i7.length;
     function dl(n, boy) { return Math.min(Math.floor(30 / boy) - 1, Math.floor(p[n].l % 30 / boy)); }
     if (dolu) iz = SIRA.indexOf(h.i7.slice().sort(function (a, b) { return aci(p[a].l, Y.l) - aci(p[b].l, Y.l); })[0]);
     else SIRA.forEach(function (n, i) { if (n === y) return; [0, 60, 90, 120, 180].forEach(function (a) { var s = Math.abs(aci(p[n].l, Y.l) - a); if (s < en) { en = s; iz = i; } }); });
-    var dogu = (p.Sun.l - Y.l + 360) % 360 < 180, e = yas + (yi === 6 || iz === 6 ? 4 : 0) + (yi === 2 ? -2 : 0) + (dogu ? -1 : 2), ask = kadin ? "Venus" : "Mars", ob = kadin ? "Mars" : "Venus";
-    e = Math.max(24, Math.min(68, Math.round(e)));
-    var ju = p.Juno ? p.Juno.b : Y.b, md = p[ask].b * 3 + dl(ask, 10), gz = IYI[yi].indexOf(Y.b) >= 0 ? 2 : ZOR[yi].indexOf(Y.b) >= 0 ? 0 : 1;
-    var k = [b7, yi, Y.b, iz, ju, md, p.Sun.b, p.Moon.b, p.Mercury.b, p[ob].b, ev, dl("Venus", 15), p.Moon.b * 3 + dl("Moon", 10), dl("Mercury", 2.5), gz, e];
-    var t = 7, s = [p.Sun.l, p.Moon.l, p.Venus.l, p.Mars.l].map(function (x) { return Math.round(x * 100); }).join() + b7, i; for (i = 0; i < s.length; i++) t = (t * 31 + s.charCodeAt(i)) % 1999999973;
+    var dogu = (p.Sun.l - Y.l + 360) % 360 < 180, e = yas + (yi === 6 || iz === 6 ? 2 : 0) + (yi === 2 ? -1 : 0) + (dogu ? 0 : 1), ask = kadin ? "Venus" : "Mars", ob = kadin ? "Mars" : "Venus";
+    e = Math.max(23, Math.min(68, Math.round(e)));
+    var ju = p.Juno ? p.Juno.b : Y.b, md = p[ask].b * 3 + dl(ask, 10), ters = TERS[b7].indexOf(p[ob].b) >= 0, yp = ters ? b7 : p[ob].b, gz = IYI[yi].indexOf(Y.b) >= 0 ? 2 : ZOR[yi].indexOf(Y.b) >= 0 ? 0 : 1;
+    if (!kadin && (b7 === 1 || b7 === 4)) while (/[*-]/.test(ME[md][0])) md = (md + 1) % 36; /* Boğa ve Aslan gür saçı anlatır */
+    var k = [b7, yi, Y.b, iz, ju, md, p.Sun.b, p.Moon.b, p.Mercury.b, yp, ev, dl("Venus", 15), p.Moon.b * 3 + dl("Moon", 10), dl("Mercury", 2.5), gz, e];
+    var t = 7, s = [p.Sun.l, p.Moon.l, p.Venus.l, p.Mars.l].map(function (x) { return Math.round(x * 100); }).join() + b7 + sade(ad), i; for (i = 0; i < s.length; i++) t = (t * 31 + s.charCodeAt(i)) % 1999999973;
     var m = (kadin ? MK : ME)[md], kel = m[0] === "*"; if (m[0] === "-") m = e < 32 ? "makineyle kısaltılmış saç" : m.slice(1); if (kel) m = m.slice(1);
     var ten = (ju === 7 || ju === 9) && [4, 6, 8, 10, 11].indexOf(Y.b) >= 0 ? "sıcak bronz" : TEN[ju];
     return { k: k, t: t, kadin: kadin, yazi: YZ[ev][k[11]].replace("{n}", kadin ? "kadın" : "adam").replace("{i}", kadin ? "kadınla" : "adamla"),
-      neden: [["Yüzü", YUZ[b7], (h.saat ? "7. evin " : "Güneş'ine göre 7. evin ") + BN[b7] + " burcunda"], ["Gözü ve burnu", BURUN[yi], "7. evin yöneticisi " + G[y]], ["Göz rengi", GOZ[p.Moon.b], "Ay " + DE[p.Moon.b]], [kel ? "Kaşı" : "Saç rengi", SAC[Y.b], G[y] + " " + DE[Y.b]], ["Saçı", m, G[ask] + " " + DE[p[ask].b]], ["Teni", ten, "Juno " + DE[ju]], ["Boyu ve yapısı", YAPI[p[ob].b], G[ob] + " " + DE[p[ob].b]], ["Bakışı", BAKIS[p.Mercury.b], "Merkür " + DE[p.Mercury.b]], ["Ayırt eden yanı", IZ[iz], G[SIRA[iz]] + (dolu ? " 7. evinde" : ", yöneticiye en yakın açıda")], ["Giyimi", TARZ[p.Moon.b], "Ay " + DE[p.Moon.b]]] };
+      neden: [["Yüzü", YUZ[b7], (h.saat ? "7. evin " : "Güneş'ine göre 7. evin ") + BN[b7] + " burcunda"], ["Gözü ve burnu", BURUN[yi], "7. evin yöneticisi " + G[y]], ["Göz rengi", GOZ[p.Moon.b], "Ay " + DE[p.Moon.b]], [kel ? "Kaşı" : "Saç rengi", SAC[Y.b], G[y] + " " + DE[Y.b]], ["Saçı", m, G[ask] + " " + DE[p[ask].b]], ["Teni", ten, "Juno " + DE[ju]], ["Boyu ve yapısı", YAPI[yp], ters ? (h.saat ? "7. evin " : "Güneş'ine göre 7. evin ") + BN[b7] + " burcunda" : G[ob] + " " + DE[p[ob].b]], ["Bakışı", BAKIS[p.Mercury.b], "Merkür " + DE[p.Mercury.b]], ["Ayırt eden yanı", IZ[iz], G[SIRA[iz]] + (dolu ? " 7. evinde" : ", yöneticiye en yakın açıda")], ["Giyimi", TARZ[p.Moon.b], "Ay " + DE[p.Moon.b]]] };
   }
+  /* Bu cihazda daha önce çıkan fotoğraf yeniden istenmez: hem aynı kişi görünür hem hak harcanmaz */
+  var ANAHTAR = "ay_es_foto", GUNLUK = 3;
+  function oku() { try { var d = JSON.parse(localStorage.getItem(ANAHTAR)) || {}; } catch (e) { d = {}; } d.kisi = d.kisi || {}; var b = new Date(), g = b.getFullYear() + "-" + b.getMonth() + "-" + b.getDate(); if (d.gun !== g) { d.gun = g; d.say = 0; } return d; }
+  function yaz(d) { try { localStorage.setItem(ANAHTAR, JSON.stringify(d)); } catch (e) {} }
+  function adres(K) { return "/es-foto-kayit/" + (K.kadin ? "k" : "e") + K.t + "-" + (K.n || 0); }
+  function dolap() { return window.caches ? caches.open("ay-es-foto") : Promise.reject(); }
+  function resme(b) { return new Promise(function (ol, ret) { var i = new Image(); i.onload = function () { ol(i); }; i.onerror = ret; i.src = URL.createObjectURL(b); }); }
+  function hatirla(K) { var x = oku().kisi[(K.kadin ? "k" : "e") + K.t]; if (x) K.n = x.n; return K; }
   function iste(K) {
-    return fetch(UC, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ k: K.k, kadin: K.kadin, t: K.t }) }).then(function (r) {
-      if (!r.ok) return r.json().catch(function () { return {}; }).then(function (j) { throw new Error(j.sebep || "hata"); });
-      return r.blob();
-    }).then(function (b) { return new Promise(function (ol, ret) { var i = new Image(); i.onload = function () { ol(i); }; i.onerror = ret; i.src = URL.createObjectURL(b); }); });
+    var D = oku(), A = (K.kadin ? "k" : "e") + K.t, tanidik = D.kisi[A];
+    return dolap().then(function (c) { return c.match(adres(K)); }).then(function (r) { return r ? r.blob() : null; }).catch(function () { return null; }).then(function (b) {
+      if (b) return b;
+      if (!tanidik && D.say >= GUNLUK) throw new Error("kisi");
+      return fetch(UC, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ k: K.k, kadin: K.kadin, t: K.t, n: K.n || 0 }) }).then(function (r) {
+        if (!r.ok) return r.json().catch(function () { return {}; }).then(function (j) { throw new Error(j.sebep || "hata"); });
+        return r.blob();
+      }).then(function (B) {
+        D = oku(); if (!D.kisi[A]) D.say++; D.kisi[A] = { n: K.n || 0 }; yaz(D);
+        dolap().then(function (c) { c.put(adres(K), new Response(B, { headers: { "Content-Type": B.type } })); return c.keys().then(function (l) { if (l.length > 8) c.delete(l[0]); }); }).catch(function () {});
+        return B;
+      });
+    }).then(resme);
   }
   /* 1080x1920: fotoğraf + hikâye yazısı */
   function ciz(c, im, yazi) {
@@ -57,5 +78,5 @@
     x.font = "500 27px " + F; x.shadowColor = "rgba(0,0,0,.7)"; x.shadowBlur = 8; x.fillStyle = "rgba(255,255,255,.92)"; x.fillText("astroyuvam.com · yapay zekâ ile oluşturuldu", W / 2, 1852); x.shadowBlur = 0;
     function kutu(a, b, w, h, r) { x.beginPath(); x.moveTo(a + r, b); x.arcTo(a + w, b, a + w, b + h, r); x.arcTo(a + w, b + h, a, b + h, r); x.arcTo(a, b + h, a, b, r); x.arcTo(a, b, a + w, b, r); x.closePath(); x.fill(); }
   }
-  window.AyFoto = { kart: kart, iste: iste, ciz: ciz };
+  window.AyFoto = { kart: kart, iste: iste, ciz: ciz, hatirla: hatirla };
 })();

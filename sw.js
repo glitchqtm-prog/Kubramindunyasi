@@ -12,7 +12,7 @@ self.addEventListener("activate", function (e) {
   e.waitUntil((async function () {
     if (self.registration.navigationPreload) { try { await self.registration.navigationPreload.enable(); } catch (x) {} }
     var ad = await caches.keys();
-    await Promise.all(ad.filter(function (k) { return k.indexOf(SURUM) !== 0; }).map(function (k) { return caches.delete(k); }));
+    await Promise.all(ad.filter(function (k) { return k.indexOf(SURUM) !== 0 && k !== "ay-es-foto"; }).map(function (k) { return caches.delete(k); }));
     await self.clients.claim();
   })());
 });
