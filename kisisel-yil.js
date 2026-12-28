@@ -9,7 +9,7 @@
   function yz(s) { var e = D.querySelector(s); return e ? e.textContent.trim() : ""; }
   function ad(n) { return yz("#yil-" + n + " .ky-ad"); }
   function renk(n) { return D.getElementById("yil-" + n).dataset.renk; }
-  function esle(g, a) { function f() { var m = SG[a.value - 1], i; for (i = 28; i < 31; i++) g.options[i].disabled = i >= m; if (+g.value > m) g.value = m; } a.addEventListener("change", f); f(); }
+  function esle(g, a) { function f() { var m = SG[a.value - 1] || 31, i; for (i = 29; i < 32; i++) g.options[i].disabled = i > m; if (+g.value > m) g.value = m; } a.addEventListener("change", f); f(); }
   var son = null, G = $(".ky-g"), A = $(".ky-a"); esle(G, A);
   function serit(n) {
     var b = Y - n + 1, h = "", i;
