@@ -89,7 +89,7 @@ function harita(s,W,H,k,paylas){
   h+='<g transform="translate('+(W-26*k)+" "+30*k+') scale('+k+')"><path d="M0-15 5 3 0-1-5 3Z" fill="#ffe3a0"/><text y="18" text-anchor="middle" '+ff+' font-size="12" font-weight="700" fill="#ffe3a0">K</text></g>';
   return h;
 }
-function yaninda(z){return z.x.ad+(z.x.il!==S.ev.il&&z.x.d!=="Merkez"?" ("+z.x.il+")":"")}
+function adi(z){return z.x.ad+(/^(Akdeniz|Marmara)$/.test(z.x.d)?" ilçesi":"")}function yaninda(z){return adi(z)+(z.x.il!==S.ev.il&&z.x.d!=="Merkez"?" ("+z.x.il+")":"")}
 function goster(){
   var s=S,h='<svg class="th-h" viewBox="0 0 640 640" role="img" aria-label="'+esc("Tanışma çizgin "+s.ev.ad+" ilçesinden başlıyor, geçtiği ilçeler: "+s.ana.map(yaninda).join(", "))+'">'+harita(s,640,640,kok.clientWidth<480?1.5:1)+"</svg>";
   h+='<p class="th-lj" style="background:#0b1228;color:#dfe3f7;border-radius:10px;padding:8px 10px"><span><i style="border-color:#fff6dc"></i>tanışma çizgin</span>'+(V.ask?'<span><i style="border-color:#ff8fb4;border-style:dotted"></i>Venüs çizgin</span>':"")+"</p>";
@@ -106,8 +106,8 @@ function goster(){
 }
 function olay(a){if(window.gtag)window.gtag("event",a)}
 function paylas(){olay("tanisma_harita_paylas");
-  var s=S,W=1080,H=1350,l=s.ana.slice(0,4).map(function(z){return z.x.ad}).join(" · ")||s.ev.ad,f='font-family="Georgia,Times New Roman,serif"',g='font-family="Segoe UI,system-ui,Arial,sans-serif"';
-  var m="evleneceğim kişiyle tanışma çizgim "+(s.ana.slice(0,3).map(function(z){return z.x.ad}).join(", ")||s.ev.ad)+" tarafından geçiyormuş 😳\n\nseninki nereden geçiyor 👉 "+ADRES;
+  var s=S,W=1080,H=1350,l=s.ana.slice(0,4).map(adi).join(" · ")||s.ev.ad,f='font-family="Georgia,Times New Roman,serif"',g='font-family="Segoe UI,system-ui,Arial,sans-serif"';
+  var m="evleneceğim kişiyle tanışma çizgim "+(s.ana.slice(0,3).map(adi).join(", ")||s.ev.ad)+" tarafından geçiyormuş 😳\n\nseninki nereden geçiyor 👉 "+ADRES;
   function yazi(){if(navigator.share)navigator.share({text:m}).catch(function(){});else window.open("https://wa.me/?text="+encodeURIComponent(m),"_blank","noopener")}
   var v='<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+" "+H+'"><rect width="'+W+'" height="'+H+'" fill="#060a17"/><text x="540" y="86" text-anchor="middle" '+g+' font-size="28" letter-spacing="5" fill="#d9b96a">EVLENECEĞİM KİŞİYLE</text><text x="540" y="166" text-anchor="middle" '+f+' font-size="62" fill="#f7eedb">Tanışma çizgim</text><svg x="70" y="205" width="940" height="940" viewBox="0 0 940 940">'+harita(s,940,940,1.5,1)+'</svg><rect x="70" y="205" width="940" height="940" fill="none" stroke="#d9b96a" stroke-opacity=".6" stroke-width="2"/><text x="540" y="1215" text-anchor="middle" '+g+' font-size="'+(l.length>46?28:35)+'" font-weight="600" fill="#f0e6d2">'+esc(l)+'</text><text x="540" y="1296" text-anchor="middle" '+f+' font-size="32" letter-spacing="3" fill="#d9b96a">✦ ASTRO YUVAM</text><text x="1010" y="1168" text-anchor="end" '+g+' font-size="17" fill="#8f97bd">harita verisi © OpenStreetMap katkıcıları</text></svg>';
   var im=new Image();im.onload=function(){var c=document.createElement("canvas");c.width=W;c.height=H;c.getContext("2d").drawImage(im,0,0);c.toBlob(function(b){if(!b)return yazi();var d=new File([b],"tanisma-cizgim.png",{type:"image/png"});
@@ -141,5 +141,5 @@ function kur(yer,v,dogum){
     (k&&k.indexOf("|")>0?Promise.resolve(k.split("|")):coz(dogum)).then(function(b){if(!b)return;$(".th-i").value=b[0];return ilceDoldur(b[0],b[1]).then(function(a){if(b[1]&&a.indexOf(b[1])>=0){sec(b[0],b[1]);if(!k)$(".th-n").textContent="Doğduğun ilçeyle başladık. Başka yerde yaşıyorsan yukarıdan değiştir."}else $(".th-n").textContent="İlçeni seç, haritan açılsın."})});
   }).catch(function(){kok.hidden=true});
 }
-window.AYTH={kur:kur,ilceler:function(){return S?S.ana.concat(S.ana.length<3?S.oteki:[]).slice(0,3).map(function(z){return z.x.ad}).join(", "):""}};
+window.AYTH={kur:kur,ilceler:function(){return S?S.ana.concat(S.ana.length<3?S.oteki:[]).slice(0,3).map(adi).join(", "):""}};
 })();
