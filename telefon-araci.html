@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Telefon aracı</title><style>
+body{margin:0;background:#0b1020;color:#f2ead8;font:16px/1.5 system-ui;display:flex;gap:20px;padding:16px}#sol{width:330px}button,input{font:inherit;padding:9px 12px;margin:4px 4px 4px 0;border-radius:9px;border:1px solid #6b6a86;background:#1a2342;color:inherit}button:disabled{opacity:.4}#ac{background:#e7cf95;color:#161616}#dur{background:#7a2236}#ekran{height:94vh;border-radius:12px;background:#000;touch-action:none}#yazi,#dosya{width:290px;box-sizing:border-box}#durum{min-height:48px;color:#e7cf95}</style></head><body>
+<div id="sol"><h1 style="font-size:20px;margin:0">Telefon aracı</h1><p id="durum" role="status">Telefon bağlı değil.</p>
+<button id="ac">Telefonu bağla</button><button id="dur">Bitir ve izni sil</button><hr>
+<div id="is"><button data-t="4">Geri</button><button data-t="3">Ana ekran</button><button id="yenile">Ekranı yenile</button><button id="ig">Instagram'ı aç</button><br>
+<input id="yazi" placeholder="Yazı (Türkçe harfsiz)"><button id="yaz">Yaz</button><br>
+<label>Gönderi görselleri<br><input id="dosya" type="file" accept="image/jpeg,image/png" multiple></label></div></div>
+<img id="ekran" alt="Telefon ekranı" draggable="false">
+<script>
+'use strict';
+// Bu araç yalnızca aşağıdaki IZIN listesindeki işleri yapar; internete bağlantısı CSP ile kapalıdır.
+const $=s=>document.querySelector(s),enc=new TextEncoder(),dec=new TextDecoder();
+const CMD={CNXN:0x4e584e43,AUTH:0x48545541,OPEN:0x4e45504f,OKAY:0x59414b4f,CLSE:0x45534c43,WRTE:0x45545257};
+const sayi=v=>{if(!Number.isInteger(v)||v<0||v>9999)throw Error('Geçersiz sayı');return v};
+const IZIN={ekran:()=>'screencap -p',dokun:(x,y)=>`input tap ${sayi(x)} ${sayi(y)}`,kaydir:(a,b,c,d,ms)=>`input swipe ${sayi(a)} ${sayi(b)} ${sayi(c)} ${sayi(d)} ${sayi(ms)}`,
+ tus:k=>{if(![3,4,66,67].includes(k))throw Error('İzinsiz tuş');return `input keyevent ${k}`},
+ yaz:t=>{if(!/^[A-Za-z0-9 .,:_#@!?-]{1,200}$/.test(t))throw Error('Bu yazıda desteklenmeyen harf var');return `input text '${t.replace(/ /g,'%s')}'`},
+ instagram:()=>'monkey -p com.instagram.android -c android.intent.category.LAUNCHER 1',
+ tara:ad=>{if(!/^[a-z0-9_-]+\.(jpg|png)$/.test(ad))throw Error('Dosya adı');return `am broadcast -a android.intent.action.MEDIA_SCANNER_SCAN_FILE -d file:///sdcard/Pictures/AstroYuvam/${ad}`}};
+/* --- anahtar (yalnız bu sekmenin belleğinde) --- */
+const b2i=b=>{let h='0x';for(const x of b)h+=x.toString(16).padStart(2,'0');return BigInt(h)};
+const b64u=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
+const be=(n,l)=>{const o=new Uint8Array(l);for(let i=l-1;i>=0;i--){o[i]=Number(n&255n);n>>=8n}return o};
+const us=(b,e,m)=>{let r=1n;b%=m;while(e){if(e&1n)r=r*b%m;b=b*b%m;e>>=1n}return r};
+async function anahtarYap(){const k=await crypto.subtle.generateKey({name:'RSASSA-PKCS1-v1_5',modulusLength:2048,publicExponent:new Uint8Array([1,0,1]),hash:'SHA-1'},true,['sign','verify']);const j=await crypto.subtle.exportKey('jwk',k.privateKey);return{n:b2i(b64u(j.n)),d:b2i(b64u(j.d))}}
+function imzala(k,token){const on=[0x30,0x21,0x30,9,6,5,0x2b,0x0e,3,2,0x1a,5,0,4,0x14],m=new Uint8Array(256).fill(255);m[0]=0;m[1]=1;m[220]=0;m.set(on,221);m.set(token,236);return be(us(b2i(m),k.d,k.n),256)}
+function acikAnahtar(k){const o=new Uint8Array(524),v=new DataView(o.buffer),B=1n<<32n,n0=k.n%B;let inv=1n;for(let i=0;i<5;i++)inv=((inv*(2n-n0*inv))%B+B)%B;v.setUint32(0,64,true);v.setUint32(4,Number((B-inv)%B),true);o.set(be(k.n,256).reverse(),8);o.set(be((1n<<4096n)%k.n,256).reverse(),264);v.setUint32(520,65537,true);return enc.encode(btoa(String.fromCharCode(...o))+' astroyuvam-arac\0')}
+/* --- telefonla konuşma --- */
+class Telefon{
+ constructor(d){this.d=d;this.no=1;this.sira=Promise.resolve()}
+ async ac(durum){const d=this.d;await d.open();let f;for(const c of d.configurations)for(const i of c.interfaces)for(const a of i.alternates)if(a.interfaceClass===255&&a.interfaceSubclass===66&&a.interfaceProtocol===1)f={c,i,a};if(!f)throw Error('USB hata ayıklama kapalı görünüyor');
+  if(!d.configuration||d.configuration.configurationValue!==f.c.configurationValue)await d.selectConfiguration(f.c.configurationValue);await d.claimInterface(f.i.interfaceNumber);this.arayuz=f.i.interfaceNumber;
+  for(const e of f.a.endpoints)if(e.type==='bulk'){if(e.direction==='in')this.gir=e;else this.cik=e}
+  await this.yolla(CMD.CNXN,0x01000001,262144,enc.encode('host::\0'));const k=await anahtarYap();let denendi=0;
+  for(;;){const m=await this.al();if(m.c===CMD.CNXN){this.enc=Math.min(m.a1,65536);return}
+   if(m.c===CMD.AUTH&&m.a0===1){if(!denendi++)await this.yolla(CMD.AUTH,2,0,imzala(k,m.v));else if(denendi===2){durum('Telefonda çıkan soruda "İzin ver"e bas.');await this.yolla(CMD.AUTH,3,0,acikAnahtar(k))}else throw Error('Telefon izin vermedi')}}}
+ async yolla(c,a0,a1,v=new Uint8Array()){const h=new DataView(new ArrayBuffer(24));let t=0;for(const x of v)t=(t+x)>>>0;[c,a0,a1,v.length,t,(c^0xffffffff)>>>0].forEach((x,i)=>h.setUint32(i*4,x,true));await this.usbYaz(new Uint8Array(h.buffer));if(v.length)await this.usbYaz(v)}
+ async usbYaz(b){const e=this.cik;let r=await this.d.transferOut(e.endpointNumber,b);if(r.status!=='ok')throw Error('USB yazma hatası');if(b.length%e.packetSize===0)await this.d.transferOut(e.endpointNumber,new Uint8Array())}
+ async usbOku(n){const o=new Uint8Array(n);let i=0;const p=this.gir.packetSize;while(i<n){const r=await this.d.transferIn(this.gir.endpointNumber,Math.ceil((n-i)/p)*p);if(r.status!=='ok')throw Error('USB okuma hatası');const u=new Uint8Array(r.data.buffer,r.data.byteOffset,r.data.byteLength);if(u.length>n-i)throw Error('Beklenmeyen veri');o.set(u,i);i+=u.length}return o}
+ async al(){let h;do h=new DataView((await this.usbOku(24)).buffer);while(((h.getUint32(0,true)^0xffffffff)>>>0)!==h.getUint32(20,true));const n=h.getUint32(12,true);if(n>1048576)throw Error('Aşırı büyük veri');return{c:h.getUint32(0,true),a0:h.getUint32(4,true),a1:h.getUint32(8,true),v:n?await this.usbOku(n):new Uint8Array()}}
+ tek(f){const s=this.sira.then(f);this.sira=s.catch(()=>{});return s}
+ async hat(ad){const y=this.no++;await this.yolla(CMD.OPEN,y,0,enc.encode(ad+'\0'));const h={y,u:0,gelen:[],bitti:false};await this.bekle(h,()=>h.u||h.bitti);if(!h.u)throw Error('Telefon bu işi kabul etmedi');return h}
+ async bekle(h,kosul){while(!kosul()){const m=await this.al();if(m.a1!==h.y)continue;if(m.c===CMD.OKAY){h.u=m.a0;h.onay=true}else if(m.c===CMD.WRTE){h.gelen.push(m.v);await this.yolla(CMD.OKAY,h.y,m.a0)}else if(m.c===CMD.CLSE){h.bitti=true;if(m.a0)await this.yolla(CMD.CLSE,h.y,m.a0)}}}
+ async gonder(h,v){h.onay=false;await this.yolla(CMD.WRTE,h.y,h.u,v);await this.bekle(h,()=>h.onay||h.bitti);if(!h.onay)throw Error('Aktarım yarıda kaldı')}
+ yap(is,...p){const k=IZIN[is](...p);return this.tek(async()=>{const h=await this.hat('exec:'+k);await this.bekle(h,()=>h.bitti);return new Uint8Array(await new Blob(h.gelen).arrayBuffer())})}
+ dosya(ad,veri){IZIN.tara(ad);return this.tek(async()=>{const h=await this.hat('sync:'),p=(id,n,v=new Uint8Array())=>{const o=new Uint8Array(8+v.length);o.set(enc.encode(id));new DataView(o.buffer).setUint32(4,n,true);o.set(v,8);return o};
+  const yol=enc.encode(`/sdcard/Pictures/AstroYuvam/${ad},33188`);await this.gonder(h,p('SEND',yol.length,yol));const adim=this.enc-8;for(let i=0;i<veri.length;i+=adim){const v=veri.subarray(i,i+adim);await this.gonder(h,p('DATA',v.length,v))}
+  await this.gonder(h,p('DONE',Math.floor(Date.now()/1000)));await this.bekle(h,()=>h.gelen.length||h.bitti);const c=h.gelen.length?dec.decode(h.gelen[0].subarray(0,4)):'';await this.gonder(h,p('QUIT',0)).catch(()=>{});if(!h.bitti)await this.yolla(CMD.CLSE,h.y,h.u);if(c!=='OKAY')throw Error('Görsel telefona yazılamadı')})}
+}
+/* --- ekran --- */
+let T=null,url='';const durum=t=>$('#durum').textContent=t;const calis=f=>async(...a)=>{try{await f(...a)}catch(e){durum('Olmadı: '+e.message)}};const bekleMs=n=>new Promise(r=>setTimeout(r,n));
+const kilit=()=>document.querySelectorAll('#is button,#is input').forEach(e=>e.disabled=!T);kilit();
+async function yenile(){const v=await T.yap('ekran');if(v[0]!==137)throw Error('Ekran görüntüsü alınamadı');const y=URL.createObjectURL(new Blob([v],{type:'image/png'}));$('#ekran').src=y;await $('#ekran').decode();if(url)URL.revokeObjectURL(url);url=y;durum('Hazır.')}
+const sonra=async()=>{await bekleMs(900);await yenile()};
+$('#ac').onclick=calis(async()=>{if(!navigator.usb)throw Error('Bu tarayıcı USB desteklemiyor');const d=await navigator.usb.requestDevice({filters:[{classCode:255,subclassCode:66,protocolCode:1}]});durum('Bağlanıyor…');const t=new Telefon(d);await t.ac(durum);T=t;kilit();await yenile()});
+$('#dur').onclick=calis(async()=>{const t=T;T=null;kilit();$('#ekran').removeAttribute('src');if(t){await t.d.close();if(t.d.forget)await t.d.forget()}durum('Bağlantı kapandı, izin silindi. Telefonda USB hata ayıklamayı da kapat.')});
+$('#yenile').onclick=calis(yenile);$('#ig').onclick=calis(async()=>{await T.yap('instagram');await bekleMs(2000);await yenile()});
+document.querySelectorAll('[data-t]').forEach(b=>b.onclick=calis(async()=>{await T.yap('tus',+b.dataset.t);await sonra()}));
+$('#yaz').onclick=calis(async()=>{await T.yap('yaz',$('#yazi').value);await sonra()});
+$('#dosya').onchange=calis(async()=>{let i=0;const L=[...$('#dosya').files];for(const f of L){const v=new Uint8Array(await f.arrayBuffer()),ad=`g${Date.now()}_${String(++i).padStart(2,'0')}.${f.type==='image/png'?'png':'jpg'}`;durum(`Görsel ${i}/${L.length}`);await T.dosya(ad,v);await T.yap('tara',ad)}durum(L.length+' görsel telefona aktarıldı.')});
+let bas=null;const yer=e=>{const g=$('#ekran'),r=g.getBoundingClientRect();return[Math.round((e.clientX-r.left)*g.naturalWidth/r.width),Math.round((e.clientY-r.top)*g.naturalHeight/r.height)].map(v=>Math.max(0,v))};
+$('#ekran').onpointerdown=e=>{if(T){bas=[...yer(e),Date.now()];e.target.setPointerCapture(e.pointerId)}};
+$('#ekran').onpointerup=calis(async e=>{if(!bas||!T)return;const b=bas,s=yer(e),ms=Math.min(2000,Date.now()-b[2]);bas=null;if(Math.hypot(s[0]-b[0],s[1]-b[1])<20&&ms<500)await T.yap('dokun',...s);else await T.yap('kaydir',b[0],b[1],...s,Math.max(200,ms));await sonra()});
+</script></body></html>
