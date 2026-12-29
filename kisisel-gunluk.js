@@ -60,9 +60,12 @@
     var yer=(profil&&profil.birthPlace)?profil.birthPlace:"Türkiye";
     var eski=btn.textContent; btn.disabled=true; btn.textContent="Yıldızlar okunuyor…";
     if(sonuc){ sonuc.hidden=false; sonuc.innerHTML='<div class="ky-yukleniyor">Gökyüzü hesaplanıyor, birkaç saniye sürebilir… ✦</div>'; }
-    fetch(BACKEND+"/api/kisisel-yorum",{
-      method:"POST", headers:{ "Content-Type":"application/json" },
+    sb.auth.getSession().then(function(o){
+      var j=o&&o.data&&o.data.session&&o.data.session.access_token;   // oturum süresi dolduysa kitaplık burada tazeler
+      return fetch(BACKEND+"/api/kisisel-yorum",{
+      method:"POST", headers:{ "Content-Type":"application/json", "Authorization":"Bearer "+(j||"") },
       body:JSON.stringify({ type:tur, name:(profil&&profil.name)||"", birthDate:bd, birthTime:(tEl?tEl.value:"")||"", birthPlace:yer })
+      });
     })
     .then(function(r){ return r.json().catch(function(){ return {}; }); })
     .then(function(d){

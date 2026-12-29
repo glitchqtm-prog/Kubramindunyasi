@@ -241,9 +241,10 @@
     genText.textContent = "Yıldızlar haritanı okuyor…";
     var yavasTimer = setTimeout(function(){ genText.textContent = "Gökyüzü hesaplanıyor, birkaç saniye sürebilir…"; }, 6000);
     try{
+      var ot = await sb.auth.getSession(), jeton = (ot && ot.data && ot.data.session && ot.data.session.access_token) || "";
       var r = await fetch(BACKEND + "/api/kisisel-yorum", {
         method:"POST",
-        headers:{ "Content-Type":"application/json" },
+        headers:{ "Content-Type":"application/json", "Authorization":"Bearer " + jeton },
         body: JSON.stringify({ type:"daily", name:profil.name, birthDate:profil.birthDate, birthTime:profil.birthTime, birthPlace:profil.birthPlace })
       });
       clearTimeout(yavasTimer);
