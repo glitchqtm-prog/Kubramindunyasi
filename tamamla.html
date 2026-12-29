@@ -36,6 +36,10 @@
   .msg{ margin-top:18px; padding:14px 16px; border-radius:10px; font-size:14.5px; display:none; }
   .msg.err{ display:block; background:#3a1720; border:1px solid #7a2b3b; color:#f3c9d2; }
   .msg.ok{ display:block; background:#16301f; border:1px solid #2f6b45; color:#c7ecd4; }
+  .kisi{ display:block; width:100%; margin:0 0 12px; padding:15px 16px; text-align:left; background:#07090e; border:1px solid var(--line); border-radius:12px; color:var(--cream); font-family:inherit; font-size:16px; line-height:1.5; cursor:pointer; overflow-wrap:anywhere; }
+  .kisi span{ display:block; color:var(--text); font-size:14px; }
+  .kisi span + b{ display:block; margin-top:8px; }
+  .kisi[aria-pressed=true]{ border-color:var(--gold); box-shadow:0 0 0 1px var(--gold) inset; }
   .center{ text-align:center; }
   .foot{ text-align:center; color:var(--muted); font-size:12px; margin-top:22px; }
 </style>
@@ -137,10 +141,28 @@ function formuKur(){
 
 function val(id){ const e=document.getElementById(id); return e ? e.value.trim() : ""; }
 
+// Aynı e-postayla birden çok kişi için form doldurulmuşsa: bilgiler yeniden yazılmaz, kişi seçilir
+let secim = null, secmeli = false;
+function secimiKur(L){
+  secmeli = true;
+  const f = document.getElementById("form"), go = document.getElementById("go"); f.innerHTML = "";
+  L.forEach(x => {
+    const b = document.createElement("button"); b.type = "button"; b.className = "kisi"; b.setAttribute("aria-pressed", "false");
+    x.satirlar.forEach(([ad, ek]) => { const a = document.createElement("b"); a.textContent = ad; b.appendChild(a); if(ek){ const e = document.createElement("span"); e.textContent = ek; b.appendChild(e); } });
+    b.onclick = () => { secim = x.id; msg("",""); f.querySelectorAll(".kisi").forEach(y => y.setAttribute("aria-pressed", String(y === b))); };
+    f.appendChild(b);
+  });
+  const h = document.createElement("div"); h.className = "hint"; h.textContent = "Aradığın kişi burada yoksa ya da bir bilgi yanlışsa astroyuvam@gmail.com adresine yaz, birlikte düzeltelim."; f.appendChild(h);
+  f.style.display = "block"; go.style.display = "block";
+}
+
 async function gonder(){
   const go = document.getElementById("go");
   const body = { token, type };
-  if(type === "horary"){
+  if(secmeli){
+    if(!secim) return msg("Lütfen raporu kimin için istediğini seç.","err");
+    body.secim = secim;
+  } else if(type === "horary"){
     body.konu = state.konu; body.soru = val("soru");
     if(!body.soru || body.soru.length < 5){ return msg("Lütfen sorunu yaz (en az 5 karakter).","err"); }
   } else {
@@ -201,6 +223,11 @@ async function baslat(){
           document.getElementById("lead").textContent = "";
           document.getElementById("baslik").textContent = "Bilgilerin Alınmıştı";
           return msg("Bu form için bilgilerin daha önce alınmış; raporun hazırlanıyor. ✦","ok");
+        }
+        if(d.secenekler && d.secenekler.length){
+          document.getElementById("baslik").textContent = "Raporu Kimin İçin Hazırlayalım?";
+          document.getElementById("lead").textContent = (d.rapor ? d.rapor + " raporun için ödemen bize ulaştı ✦ " : "Ödemen bize ulaştı ✦ ") + "Bu e-posta adresiyle birden fazla kişi için form doldurulmuş. Hangisini istediğini seç.";
+          return secimiKur(d.secenekler);
         }
       } else {
         document.getElementById("baslik").textContent = "Bağlantı Geçersiz";
