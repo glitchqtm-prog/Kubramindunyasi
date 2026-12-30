@@ -212,7 +212,7 @@ const govde = `
   <div class="gz-tablo gz-kart"><table><thead><tr><th>Gök cismi</th><th>Burç</th><th>Derece</th><th>Hareket</th><th>Sonraki burç</th></tr></thead><tbody>${satir}</tbody></table></div>
   <h2>Ay bugün</h2>
   <div class="gz-ay">${ayCiz}<p style="flex:1 1 260px;margin:0">${esc(ayMetin)}</p></div>
-  <p>Ay her burçta yaklaşık iki buçuk gün kalır; duygusal iklimi ve günlük ritmi en hızlı değiştiren gök cismidir. Evrelerin anlamı için <a href="/dolunay-yeni-ay-ay-dongusu.html">Ay döngüsü rehberine</a>, günlük ritüel için <a href="/ay-takvimi.html">Ay takvimine</a> bakabilirsin.</p>
+  <p>Ay her burçta yaklaşık iki buçuk gün kalır; duygusal iklimi ve günlük ritmi en hızlı değiştiren gök cismidir. Evrelerin anlamı için <a href="/dolunay-yeni-ay-ay-dongusu.html">Ay döngüsü rehberine</a>, günlük ritüel için <a href="/ay-takvimi.html">Ay takvimine</a> bakabilirsin. Ay'ın şu an <a href="/ay-boslukta-takvimi">boşlukta olup olmadığını</a> da canlı görebilirsin.</p>
   <h2>Retro gezegenler ve retro takvimi</h2>
   <p>${esc(merkurMetin)} Retro, gezegenin Dünya'dan bakınca geri gidiyormuş gibi görünmesidir; <a href="/retrograd-nedir.html">retrograd nedir?</a> yazısında animasyonla anlatıyoruz.</p>
   <div class="gz-tablo gz-kart"><table><thead><tr><th>Gezegen</th><th>Şu an</th><th>Sonraki retro dönemi</th></tr></thead><tbody>${retroSatir}</tbody></table></div>
