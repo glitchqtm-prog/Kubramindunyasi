@@ -4,7 +4,7 @@
 (function () {
   "use strict";
   /* ---- çekirdek: gezegen harfleri G A M V R J S, Y yükselen ---- */
-  var AD = { G: "Güneş", A: "Ay", M: "Merkür", V: "Venüs", R: "Mars", J: "Jüpiter", S: "Satürn", Y: "Yükselen" }, SIRA = "GAMVRJS", EN = { G: "Sun", A: "Moon", M: "Mercury", V: "Venus", R: "Mars", J: "Jupiter", S: "Saturn" };
+  var AD = { G: "Güneş", A: "Ay", M: "Merkür", V: "Venüs", R: "Mars", J: "Jüpiter", S: "Satürn", U: "Uranüs", N: "Neptün", P: "Plüton", Y: "Yükselen" }, SIRA = "GAMVRJS", TUM = SIRA + "UNP", EN = { U: "Uranus", N: "Neptune", P: "Pluto", G: "Sun", A: "Moon", M: "Mercury", V: "Venus", R: "Mars", J: "Jupiter", S: "Saturn" };
   var ACI = [[0, 6, "k", "kavuşum"], [60, 4, "u", "altmışlık"], [90, 5, "z", "kare"], [120, 5, "u", "üçgen"], [180, 5, "z", "karşıt"]];
   /* bölüm: [ağırlık, kavuşum, uyumlu, zorlu] */
   var BOL = { cekim: { GV: 1, GR: 1, VV: .8, VR: 1.4, RR: .6 }, duygu: { GA: 1.4, AA: 1.2, AV: 1.2, AJ: .7, AS: .6, GG: .5 }, konus: { GM: .9, MM: 1.3, MV: 1, MR: .6, MJ: .8 }, kalici: { GS: 1.1, VS: 1.2, MS: .7, RS: .5, GJ: .5 } };
@@ -26,14 +26,20 @@
   window.AySinastri = { temas: temas, puan: puan };
   var K = document.querySelector("[data-sinastri]"), H = window.AyHesap; if (!K || !H) return;
   var BN = ["Koç", "Boğa", "İkizler", "Yengeç", "Aslan", "Başak", "Terazi", "Akrep", "Yay", "Oğlak", "Kova", "Balık"];
-  var IY = { G: "Güneş'i", A: "Ay'ı", M: "Merkür'ü", V: "Venüs'ü", R: "Mars'ı", J: "Jüpiter'i", S: "Satürn'ü", Y: "yükseleni" };
+  var IY = { U: "Uranüs'ü", N: "Neptün'ü", P: "Plüton'u", G: "Güneş'i", A: "Ay'ı", M: "Merkür'ü", V: "Venüs'ü", R: "Mars'ı", J: "Jüpiter'i", S: "Satürn'ü", Y: "yükseleni" };
   var EV = ["", "kendisi, görünüşü", "parası, sahip oldukları", "sohbeti, kardeşleri", "evi, ailesi", "aşkı, keyfi", "günlük düzeni, işi", "evliliği, ortağı", "mahremi, ortak parası", "yolu, öğrendikleri", "kariyeri, adı", "arkadaşları, hayalleri", "iç dünyası, sırları"];
   var BAD = { cekim: "Çekim", duygu: "Duygu ve ev", konus: "Konuşma", kalici: "Kalıcılık" };
+  /* güçlü, zayıf */
   var BMT = {
-    cekim: ["Yan yana gelince başkaları da fark ediyor.", "Çekim yavaş ısınıyor. Bu ikilide önce arkadaşlık, sonra gerisi geliyor."],
-    duygu: ["Birbirinizin yanında rol yapmıyorsunuz. Kapıdan girince omuzlar düşüyor, gün orada bitiyor.", "Duygularınızı farklı dillerde yaşıyorsunuz. Tahmin etmek yerine sormak iyi gelir."],
-    konus: ["Başkasına anlatamadığını birbirinize anlatıyorsunuz.", "Konuşma kendiliğinden akmıyor. Telefon yerine yürürken konuşmayı deneyin."],
-    kalici: ["Zor gün gelince ikiniz de kapıyı çarpıp gitmiyorsunuz.", "Sizi bir arada tutan alışkanlık değil istek. Ortak bir düzen kurmak iyi gelir."]
+    cekim: ["Aranızda hemen fark edilen bir çekim var. Aynı odaya girince ikiniz de öbürünün nerede durduğunu biliyorsunuz.", "Çekim ilk günden patlamıyor, yavaş ısınıyor. Baş başa, telefonsuz geçen bir akşam bu ikilide çok şey değiştirir."],
+    duygu: ["Birbirinizin yanında rol yapmıyorsunuz. Kötü geçen gün kapıdan girince hafifliyor.", "Duygularınızı ayrı dillerde yaşıyorsunuz. \"Neyin var?\" yerine \"nasıl geçti günün?\" diye sormak kapıyı daha kolay açar."],
+    konus: ["Sizi asıl bağlayan şey sohbet. Başkasına anlatamadığınızı birbirinize anlatıyor, bazen bir bakışla anlaşıyorsunuz.", "Lafı birbirinizin ağzından almıyorsunuz, araya sessizlik giriyor. Yürürken ya da yolda konuşmak size daha kolay gelir."],
+    kalici: ["Zor gün gelince ikiniz de kapıyı çarpıp gitmiyorsunuz. Verilen söz, yapılan plan havada kalmıyor.", "Sizi bir arada tutan alışkanlık değil istek. Her hafta aynı gün yapılan küçük bir şey, pazar kahvaltısı gibi, bağı güçlendirir."]
+  };
+  var HAL = {
+    A: ["Üzülünce", ["önce kızar, üzüldüğünü bir saat sonra anlar.", "bir şeyler yiyip sessizce oturur, üstüne gidilmesini istemez.", "üç arkadaşına birden anlatır, anlattıkça hafifler.", "eve kapanır, eski fotoğraflara bakar.", "belli etmez, ama ilgi görmezse daha çok kırılır.", "evi toplar, bulaşığı yıkar, sonra konuşur.", "\"yok bir şey\" der, ortam bozulmasın ister.", "kimseye söylemez, ama unutmaz da.", "çıkıp gider, hava alınca döner.", "işine gömülür, üzgün olduğunu en son kendisi fark eder.", "uzaklaşıp düşünür, sarılmadan önce biraz yalnız kalmak ister.", "şarkı açıp ağlar, sonra herkesi affeder."]],
+    V: ["Sevince", ["ilk mesajı atar, beklemeyi sevmez.", "sevdiğini besler, yanında uzun uzun oturur.", "gün boyu yazar, her şeyi önce ona anlatmak ister.", "sevdiğini ailesinin içine alır, onu korur.", "herkes bilsin ister, hediyeyi büyük alır.", "sözle değil işle gösterir, ilacının saatini hatırlatır.", "baş başa yemek, güzel kıyafet, nazik söz ister.", "ya hep ya hiç sever, yarım ilgiyle yetinmez.", "birlikte yola çıkmak ve gülmek ister.", "ağırdan alır, sevdiyse gelecek planı yapar.", "önce arkadaş olur, sıkıştırılınca geri çekilir.", "kendinden önce onu düşünür, hayalini birlikte kurar."]],
+    R: ["Kızınca", ["hemen patlar, beş dakikada geçer.", "geç kızar, kızınca da kolay yumuşamaz.", "laf sokar, lafı da kolay bitmez.", "surat asar, sebebini karşısındaki bulsun ister.", "sesini yükseltir, özür duyunca yumuşar.", "tek tek hepsini sayar, tarih de verir.", "kavgadan kaçar, içinde biriktirir.", "susar, o sessizlik bağırmaktan beterdir.", "aklına geleni söyler, sonra \"öyle demek istemedim\" der.", "soğur, kısa cevaplara geçer.", "tartışmayı kesip çıkar, mantığa sığınır.", "konuyu kapatır, kırıldığını başka gün söyler."]]
   };
   function $(s) { return K.querySelector(s); }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
@@ -49,45 +55,114 @@
   function sayi(n, den) { var o = { 1: "inde", 2: "sinde", 3: "ünde", 4: "ünde", 5: "inde", 6: "sında", 7: "sinde", 8: "inde", 9: "unda", 10: "unda", 20: "sinde", 30: "unda", 40: "ında", 50: "sinde", 60: "ında", 70: "inde", 80: "inde", 90: "ında" }; return n + "'" + o[n % 10 || n] + (den ? "n" : ""); }
   function yuzde(b, x) { var q = DAG[b], n = 0; while (n < q.length && x > q[n]) n++; return n >= q.length ? 97 : Math.max(3, n * 5); }
 
-  function kisi(k) { var s = K.querySelector('[data-kisi="' + k + '"]'); return { ad: s.querySelector(".sn-ad").value.trim().slice(0, 24), tarih: s.querySelector(".yk-tarih").value, saat: s.querySelector(".yk-saati").value.slice(0, 5), yer: s.querySelector(".yk-yer").value.trim(), yok: s.querySelector(".es-saatyok").checked }; }
+  function kisi(k) { var s = K.querySelector('[data-kisi="' + k + '"]'); return { ad: s.querySelector(".sn-ad").value.trim().replace(/\s+/g, " ").slice(0, 24).replace(/(^|\s)(\S)/g, function (_, b, c) { return b + c.toLocaleUpperCase("tr"); }), tarih: s.querySelector(".yk-tarih").value, saat: s.querySelector(".yk-saati").value.slice(0, 5), yer: s.querySelector(".yk-yer").value.trim(), yok: s.querySelector(".es-saatyok").checked }; }
   ["a", "b"].forEach(function (k) { var s = K.querySelector('[data-kisi="' + k + '"]'), c = s.querySelector(".es-saatyok"); c.addEventListener("change", function () { s.querySelectorAll(".sn-saatli").forEach(function (e) { e.hidden = c.checked; }); }); });
   try { var e0 = JSON.parse(sessionStorage.getItem("ay_dogum") || "null"); if (e0) { var s0 = K.querySelector('[data-kisi="a"]'); s0.querySelector(".sn-ad").value = e0.ad || ""; s0.querySelector(".yk-tarih").value = e0.tarih || ""; s0.querySelector(".yk-saati").value = e0.saat || ""; s0.querySelector(".yk-yer").value = e0.yer || ""; } } catch (x) {}
 
   function yasi(p) { var b = new Date(); return b.getFullYear() - p[0] - (b.getMonth() + 1 < p[1] || (b.getMonth() + 1 === p[1] && b.getDate() < p[2]) ? 1 : 0); }
   function harita(k, yer) {
     var p = k.tarih.split("-").map(Number), t = H.yerelUTC(p[0], p[1], p[2], k.yok ? 12 : +k.saat.slice(0, 2), k.yok ? 0 : +k.saat.slice(3), yer ? yer.tz : "Europe/Istanbul"), o = {}, i;
-    for (i = 0; i < 7; i++) o[SIRA[i]] = H.boylam(EN[SIRA[i]], t);
+    for (i = 0; i < 10; i++) o[TUM[i]] = H.boylam(EN[TUM[i]], t);
+    var ayB = Math.floor(o.A / 30); if (k.yok && Math.floor(H.boylam("Moon", t - 432e5) / 30) !== Math.floor(H.boylam("Moon", t + 43194e3) / 30)) ayB = -1;
     var c = yer ? H.evUclari(t, yer.lat, yer.lon) : null; if (c) o.Y = c[1];
-    return { tam: o, hes: k.yok ? Object.keys(o).reduce(function (r, x) { if (x !== "A") r[x] = o[x]; return r; }, {}) : o, ev: c, ad: k.ad };
+    return { tam: o, hes: k.yok ? Object.keys(o).reduce(function (r, x) { if (x !== "A") r[x] = o[x]; return r; }, {}) : o, ev: c, ad: k.ad, ayB: ayB };
   }
 
-  /* iç içe iki çark */
-  function cark(A, B, L) {
-    var C = window.AYCARK, R0 = A.tam.Y != null ? A.tam.Y : 0, f = function (n) { return n.toFixed(1); }, s = '<circle cx="360" cy="360" r="358" style="fill:#070b18"/>';
-    function xy(l, r) { var a = (180 + (l - R0)) * Math.PI / 180; return [360 + r * Math.cos(a), 360 - r * Math.sin(a)]; }
-    function yol(d, x, y, b, renk, k) { return '<path d="' + d + '" transform="translate(' + f(x - b / 2) + " " + f(y - b / 2) + ") scale(" + (b / 24).toFixed(3) + ')" fill="none" stroke="' + renk + '" stroke-width="' + (k * 24 / b).toFixed(2) + '" stroke-linecap="round" stroke-linejoin="round"/>'; }
-    var ER = ["#e07a5f", "#8fb573", "#e0c36a", "#6fa8dc"];
-    for (var i = 0; i < 12; i++) { var a = xy(i * 30, 352), b = xy(i * 30, 300), m = xy(i * 30 + 15, 326); s += '<path d="M' + f(a[0]) + " " + f(a[1]) + "L" + f(b[0]) + " " + f(b[1]) + '" stroke="#5f5538" stroke-width="1.4"/>' + yol(C.BURC[i], m[0], m[1], 27, ER[i % 4], 1.9); }
-    [352, 300, 232, 164].forEach(function (r, j) { s += '<circle cx="360" cy="360" r="' + r + '" fill="none" stroke="' + (j ? "#4a4330" : "#b89a55") + '" stroke-width="' + (j ? 1.2 : 2) + '"/>'; });
-    var gos = L.slice(0, 12); gos.slice().reverse().forEach(function (t) { var p = xy(A.tam[t.pa], 164), q = xy(B.tam[t.pb], 164); s += '<path d="M' + f(p[0]) + " " + f(p[1]) + "L" + f(q[0]) + " " + f(q[1]) + '" stroke="' + (t.t === "z" ? "#d9607f" : t.t === "k" ? "#f3d98f" : "#7fb0e6") + '" stroke-width="' + (t.g > .7 ? 3 : 1.8) + '" stroke-opacity="' + (t.g > .7 ? .95 : .6) + '"/>'; });
-    function halka(X, r, uc, renk, sap) {
-      var P = SIRA.split("").map(function (g) { return { g: g, l: X.tam[g], d: X.tam[g] }; }).sort(function (x, y) { return x.l - y.l; });
-      var bas = 0, enb = -1, i, z, n = P.length; for (i = 0; i < n; i++) { var bo = H.norm(P[(i + 1) % n].l - P[i].l); if (bo > enb) { enb = bo; bas = (i + 1) % n; } }
-      P = P.slice(bas).concat(P.slice(0, bas)); for (i = 1; i < n; i++) while (P[i].d < P[i - 1].d) P[i].d += 360;
-      for (z = 0; z < 200; z++) for (i = 1; i < n; i++) { var kk = sap - (P[i].d - P[i - 1].d); if (kk > 0) { P[i].d += kk / 2; P[i - 1].d -= kk / 2; } }
-      P.forEach(function (u) { var q = xy(u.d, r), p1 = xy(u.l, uc), p2 = xy(u.d, uc + (r > uc ? 12 : -12)); s += '<path d="M' + f(p1[0]) + " " + f(p1[1]) + "L" + f(p2[0]) + " " + f(p2[1]) + '" stroke="' + renk + '" stroke-opacity=".6" stroke-width="1.3"/><circle cx="' + f(p1[0]) + '" cy="' + f(p1[1]) + '" r="3" fill="' + renk + '"/><g' + (u.g === "A" && !X.hes.A ? ' opacity=".45"' : "") + ">" + yol(C.GEZEGEN[AD[u.g]], q[0], q[1], 33, renk, 2.5) + (u.g === "G" ? '<circle cx="' + f(q[0]) + '" cy="' + f(q[1]) + '" r="2.6" fill="' + renk + '"/>' : "") + "</g>"; });
-      if (X.tam.Y != null) { var y1 = xy(X.tam.Y, uc), y2 = xy(X.tam.Y, uc + 60); s += '<path d="M' + f(y1[0]) + " " + f(y1[1]) + "L" + f(y2[0]) + " " + f(y2[1]) + '" stroke="' + renk + '" stroke-width="3" stroke-dasharray="7 5"/>'; }
+  /* iç içe iki çark: doğum haritası çarkıyla aynı dil (cark4.js simgeleri ve yazı tipleri) */
+  var GR = { G: "#ffd45e", A: "#eef2ff", M: "#b7e0d2", V: "#ffb9c6", R: "#ff7a58", J: "#ffc07a", S: "#dcc68c", U: "#86e3ee", N: "#8fabff", P: "#d5a3f2" }, ELR = ["#ff9573", "#a9d57e", "#a3c8ff", "#67d6cf"], ELD = ["#b0402c", "#4a7a3a", "#3a5fb0", "#1b7c8c"], CR = { k: "#f0d48c", u: "#7db4ff", z: "#ff7f72" };
+  var ISR = { altmışlık: "M12 3V21M4.2 7.5L19.8 16.5M19.8 7.5L4.2 16.5", üçgen: "M12 3.5L21.4 20H2.6Z", kare: "M4.5 4.5H19.5V19.5H4.5Z", karşıt: "M2.6 17.2a4.2 4.2 0 1 0 8.4 0a4.2 4.2 0 1 0 -8.4 0M13 6.8a4.2 4.2 0 1 0 8.4 0a4.2 4.2 0 1 0 -8.4 0M9.8 14.2L14.2 9.8" };
+  function cark(A, B, L, tel) {
+    var C = window.AYCARK, R0 = A.tam.Y != null ? A.tam.Y : 0, O = 540, DIS = 474, BANT = 466, BUR = tel ? 396 : 402, ORT = tel ? 307 : 322, ACI = tel ? 218 : 241, f = function (n) { return (+n).toFixed(1); }, s = "", d = "", i, id = "sn" + (tel ? "t" : "g");
+    function xy(l, r) { var a = (180 + (l - R0)) * Math.PI / 180; return [O + r * Math.cos(a), O - r * Math.sin(a)]; }
+    function p(l, r) { return xy(l, r).map(f).join(" "); }
+    function dilim(a, b, r1, r2) { var k = H.norm(b - a) > 180 ? 1 : 0; return "M" + p(a, r2) + "A" + r2 + " " + r2 + " 0 " + k + " 0 " + p(b, r2) + "L" + p(b, r1) + "A" + r1 + " " + r1 + " 0 " + k + " 1 " + p(a, r1) + "Z"; }
+    function daire(r, dolgu, cizgi, w, op) { return '<circle cx="540" cy="540" r="' + r + '" style="fill:' + dolgu + ";stroke:" + (cizgi || "none") + ";stroke-width:" + (w || 0) + ";stroke-opacity:" + (op || 1) + '"/>'; }
+    function cz(l, r1, r2, renk, w, op, ek) { return '<path d="M' + p(l, r1) + "L" + p(l, r2) + '" style="stroke:' + renk + ";stroke-width:" + w + ";stroke-opacity:" + (op || 1) + '"' + (ek || "") + "/>"; }
+    function im(yol, x, y, b, renk, k, ek) { var o = b / 24; return '<g transform="translate(' + f(x - b / 2) + " " + f(y - b / 2) + ") scale(" + o.toFixed(4) + ')"' + (ek || "") + '><path d="' + yol + '" style="fill:none;stroke:#070d20;stroke-width:' + ((k + (tel ? 7 : 5)) / o).toFixed(2) + ';stroke-linejoin:round;stroke-linecap:round;stroke-opacity:.85"/><path d="' + yol + '" style="fill:none;stroke:' + renk + ";stroke-width:" + (k / o).toFixed(2) + ';stroke-linejoin:round;stroke-linecap:round"/></g>'; }
+    function yz(x, y, t, b, renk, ek) { return '<text x="' + f(x) + '" y="' + f(y) + '" text-anchor="middle" dominant-baseline="central" style="font-size:' + b + "px;fill:" + renk + ';paint-order:stroke;stroke:#070d20;stroke-width:5px;stroke-linejoin:round" ' + (ek || "") + ">" + t + "</text>"; }
+    function gecis(ad, a, b, c, r) { return '<radialGradient id="' + id + ad + '" gradientUnits="userSpaceOnUse" cx="540" cy="540" r="' + r + '"><stop offset="0" style="stop-color:' + a + '"/><stop offset=".62" style="stop-color:' + b + '"/><stop offset="1" style="stop-color:' + c + '"/></radialGradient>'; }
+    d += gecis("z", "#182a55", "#0b1534", "#060b1c", 470) + '<radialGradient id="' + id + 'h"><stop offset=".84" style="stop-color:#6a83d8;stop-opacity:.36"/><stop offset="1" style="stop-color:#6a83d8;stop-opacity:0"/></radialGradient><linearGradient id="' + id + 'm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:#f6e6b4"/><stop offset=".5" style="stop-color:#c9a552"/><stop offset="1" style="stop-color:#f6e6b4"/></linearGradient>';
+    d += '<radialGradient id="' + id + 'b" gradientUnits="userSpaceOnUse" cx="540" cy="540" r="' + BUR + '"><stop offset="' + (ORT / BUR).toFixed(3) + '" style="stop-color:#e87fa0;stop-opacity:.05"/><stop offset="1" style="stop-color:#e87fa0;stop-opacity:.26"/></radialGradient><radialGradient id="' + id + 'a" gradientUnits="userSpaceOnUse" cx="540" cy="540" r="' + ORT + '"><stop offset="' + (ACI / ORT).toFixed(3) + '" style="stop-color:#4a6fd6;stop-opacity:.06"/><stop offset="1" style="stop-color:#4a6fd6;stop-opacity:.34"/></radialGradient>';
+    d += '<filter id="' + id + 'i" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="' + (tel ? 8 : 6) + '"/></filter>';
+    for (i = 0; i < 4; i++) d += '<radialGradient id="' + id + "e" + i + '" gradientUnits="userSpaceOnUse" cx="540" cy="540" r="' + BANT + '"><stop offset="' + (BUR / BANT).toFixed(3) + '" style="stop-color:' + ELD[i] + ';stop-opacity:.22"/><stop offset="1" style="stop-color:' + ELD[i] + ';stop-opacity:.72"/></radialGradient>';
+    s += '<circle cx="540" cy="540" r="536" style="fill:url(#' + id + 'h)"/>' + daire(DIS, "url(#" + id + "z)");
+    /* yıldızlar: her zaman aynı yerde duran serpinti */
+    var r = 20270, y1 = "", y2 = ""; for (i = 0; i < 230; i++) { r = r * 16807 % 2147483647; var u = r / 2147483647 * 6.2832; r = r * 16807 % 2147483647; var q = Math.sqrt(r / 2147483647) * (BUR - 8), n = "M" + f(O + q * Math.cos(u)) + " " + f(O + q * Math.sin(u)) + "h.01"; if (r % 7) y1 += n; else y2 += n; }
+    s += '<g style="fill:none;stroke:#dfe8ff;stroke-linecap:round"><path d="' + y1 + '" style="stroke-width:1.7;stroke-opacity:.5"/><path d="' + y2 + '" style="stroke-width:3.4;stroke-opacity:.75"/></g>';
+    s += '<path fill-rule="evenodd" d="M' + (O - BUR) + " 540a" + BUR + " " + BUR + " 0 1 0 " + 2 * BUR + " 0a" + BUR + " " + BUR + " 0 1 0 -" + 2 * BUR + " 0M" + (O - ORT) + " 540a" + ORT + " " + ORT + " 0 1 0 " + 2 * ORT + " 0a" + ORT + " " + ORT + " 0 1 0 -" + 2 * ORT + ' 0" style="fill:url(#' + id + 'b)"/><path fill-rule="evenodd" d="M' + (O - ORT) + " 540a" + ORT + " " + ORT + " 0 1 0 " + 2 * ORT + " 0a" + ORT + " " + ORT + " 0 1 0 -" + 2 * ORT + " 0M" + (O - ACI) + " 540a" + ACI + " " + ACI + " 0 1 0 " + 2 * ACI + " 0a" + ACI + " " + ACI + " 0 1 0 -" + 2 * ACI + ' 0" style="fill:url(#' + id + 'a)"/>';
+    /* burç kuşağı */
+    for (i = 0; i < 12; i++) {
+      var e = i % 4, ust = H.norm(180 + i * 30 + 15 - R0) <= 180, gb = tel ? 46 : 38, sr = tel ? 431 : 446, yr = ust ? 410 : 421;
+      s += '<path d="' + dilim(i * 30, i * 30 + 30, BUR, BANT) + '" style="fill:url(#' + id + "e" + e + ')"/>' + cz(i * 30, BUR, BANT, "#d9b96a", 1.2, .75);
+      var m = xy(i * 30 + 15, sr); s += im(C.BURC[i], m[0], m[1], gb, ELR[e], tel ? 3.6 : 2.4);
+      if (!tel) { var a1 = i * 30 + 15 + (ust ? -14 : 14) * -1, a2 = i * 30 + 15 - (ust ? -14 : 14) * -1; if (!ust) { var tt = a1; a1 = a2; a2 = tt; } d += '<path id="' + id + "y" + i + '" d="M' + p(ust ? i * 30 + 29 : i * 30 + 1, yr) + "A" + yr + " " + yr + " 0 0 " + (ust ? 1 : 0) + " " + p(ust ? i * 30 + 1 : i * 30 + 29, yr) + '"/>'; s += '<text class="ya" text-anchor="middle" style="font-size:14px;letter-spacing:2.4px;fill:#f3ecda;fill-opacity:.85"><textPath href="#' + id + "y" + i + '" startOffset="50%">' + BN[i].toLocaleUpperCase("tr") + "</textPath></text>"; }
     }
-    halka(A, 202, 164, "#f0cf7d", 15); halka(B, 270, 232, "#f29ab4", 11);
-    return '<svg viewBox="0 0 720 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="' + esc(ek(A.ad, "in")) + " ve " + esc(ek(B.ad, "in")) + ' haritası iç içe: içte ' + esc(A.ad) + ", dışta " + esc(B.ad) + '">' + s + "</svg>";
+    var c1 = "", c2 = "", c3 = ""; for (i = 0; i < 360; i++) { var h = i % 10 === 0 ? 10 : i % 5 === 0 ? 7 : 4, w = "M" + p(i, BUR) + "L" + p(i, BUR - h); if (i % 10 === 0) c3 += w; else if (i % 5 === 0) c2 += w; else c1 += w; }
+    s += (tel ? "" : '<path d="' + c1 + '" style="stroke:#8fa0cc;stroke-width:.8;stroke-opacity:.55"/>') + '<path d="' + c2 + '" style="stroke:#8fa0cc;stroke-width:1;stroke-opacity:.8"/><path d="' + c3 + '" style="stroke:#d9b96a;stroke-width:1.4"/>';
+    s += daire(DIS, "none", "url(#" + id + "m)", 3) + daire(BANT, "none", "#d9b96a", 1, .7) + daire(BUR, "none", "url(#" + id + "m)", 1.8) + daire(ORT, "none", "#d9b96a", 1.4, .8) + '<circle cx="540" cy="540" r="' + ACI + '" style="fill:#0a1230;fill-opacity:.72;stroke:#d9b96a;stroke-width:1.4;stroke-opacity:.85"/>';
+    /* birinci kişinin evleri */
+    if (A.ev) for (i = 1; i <= 12; i++) { if (i % 2) s += '<path d="' + dilim(A.ev[i], A.ev[i % 12 + 1], ACI, ORT) + '" style="fill:#c9d4ff;fill-opacity:.055"/>'; s += cz(A.ev[i], ACI, ORT, "#8fa0cc", 1, .4); }
+    /* yükselenler */
+    function yuk(X, renk, r1, r2) {
+      if (X.tam.Y == null) return; var l = X.tam.Y, uc = xy(l, 496), a = (180 + l - R0) * Math.PI / 180, x = Math.cos(a), y = -Math.sin(a), l2 = l; if (X === B && A.tam.Y != null) { var fr = H.norm(l - R0); if (fr > 180) fr -= 360; if (Math.abs(fr) < 9) l2 = R0 + (fr < 0 ? -9 : 9); }
+      var t = xy(l2, 520), sn = tel ? 24 : 18; t[0] = Math.max(sn, Math.min(1080 - sn, t[0])); t[1] = Math.max(sn, Math.min(1080 - sn, t[1])); s += cz(l, r1, r2, renk, tel ? 4 : 3) + cz(l, DIS, 486, renk, 3) + '<path d="M' + f(uc[0] + x * 9) + " " + f(uc[1] + y * 9) + "L" + f(uc[0] - x * 7 - y * 8) + " " + f(uc[1] - y * 7 + x * 8) + "L" + f(uc[0] - x * 7 + y * 8) + " " + f(uc[1] - y * 7 - x * 8) + 'Z" style="fill:' + renk + '"/>' + yz(t[0], t[1] + (Math.abs(y) < .35 ? (tel ? -34 : -26) : 0), "AC", tel ? 30 : 21, renk, 'class="ya"');
+    }
+    yuk(A, "#f0d48c", ACI, ORT); yuk(B, "#ff9fb9", ORT, BUR);
+    /* açılar */
+    var ust2 = "", isl = [], im2 = "";
+    var ANA = L.slice(0, 16).filter(function (t) { return t.pa !== "Y" && t.pb !== "Y" || t.g >= .6; }), VAR = {}; ANA.forEach(function (t) { VAR[t.pa + t.pb] = 1; });
+    cizgiler(A.hes, B.hes).filter(function (t) { return !VAR[t.pa + t.pb]; }).map(function (t) { t.ince = 1; return t; }).sort(function (x, y) { return x.g - y.g; }).concat(ANA.slice().reverse()).forEach(function (t) {
+      var la = A.tam[t.pa], lb = B.tam[t.pb], P1 = xy(la, ACI - 6), P2 = xy(lb, ACI - 6), renk = CR[t.t], guc = t.g, ek = ' class="sn-a" pathLength="1" data-a="a' + t.pa + '" data-b="b' + t.pb + '"', yol, w = t.ince ? (tel ? 1.8 : 1.1) + guc * (tel ? 1.4 : 1) : (tel ? 1.7 : 1.2) + guc * (tel ? 3.6 : 2.6);
+      if (t.t === "k") { var f1 = H.norm(lb - la), bb = f1 <= 180 ? la : lb, bs = f1 <= 180 ? lb : la, or = bb + H.norm(bs - bb) / 2, kr = xy(or, ACI - 34); yol = "M" + P1.map(f).join(" ") + "Q" + kr.map(f).join(" ") + " " + P2.map(f).join(" "); if (!t.ince) w += 1.6; }
+      else { var mx = (P1[0] + P2[0]) / 2, my = (P1[1] + P2[1]) / 2, cx = mx + (O - mx) * .2, cy = my + (O - my) * .2; yol = "M" + P1.map(f).join(" ") + "Q" + f(cx) + " " + f(cy) + " " + P2.map(f).join(" "); }
+      if (!t.ince && guc > .62) ust2 += "<path" + ek + ' d="' + yol + '" style="fill:none;stroke:' + renk + ";stroke-width:" + f(w * 3.6) + ';stroke-opacity:.16;stroke-linecap:round"/>';
+      ust2 += "<path" + ek + ' d="' + yol + '" style="fill:none;stroke:' + renk + ";stroke-width:" + f(w) + ";stroke-opacity:" + (t.ince ? .5 + guc * .35 : .45 + guc * .5).toFixed(2) + ';stroke-linecap:round"/>';
+      if (!t.ince && t.t !== "k" && guc > .4) [.5, .4, .6, .3, .7, .22, .78].some(function (z) { var k = 1 - z, X = k * k * P1[0] + 2 * k * z * cx + z * z * P2[0], Y = k * k * P1[1] + 2 * k * z * cy + z * z * P2[1], bo = tel ? 26 : 18; if (Math.hypot(X - O, Y - O) < 46 + bo || isl.some(function (v) { return Math.hypot(v[0] - X, v[1] - Y) < bo * 1.3; })) return false; isl.push([X, Y]); im2 += '<g class="sn-a" data-a="a' + t.pa + '" data-b="b' + t.pb + '"><circle cx="' + f(X) + '" cy="' + f(Y) + '" r="' + f(bo * .68) + '" style="fill:#0a1230"/>' + im(ISR[t.ad], X, Y, bo, renk, tel ? 2.8 : 1.7) + "</g>"; return true; });
+    });
+    s += ust2 + im2;
+    /* ortada iç içe iki halka */
+    s += '<circle cx="540" cy="540" r="38" style="fill:#081028;stroke:#d9b96a;stroke-width:1.4;stroke-opacity:.8"/><circle cx="530" cy="540" r="17" style="fill:none;stroke:#f0d48c;stroke-width:4"/><circle cx="550" cy="540" r="17" style="fill:none;stroke:#ff9fb9;stroke-width:4"/><path d="M' + f(540) + " " + f(553.7) + 'A17 17 0 0 0 547 540" style="fill:none;stroke:#f0d48c;stroke-width:4"/>';
+    /* gezegenler */
+    function halka(X, kod, ic, dis, sap) {
+      var P = TUM.split("").map(function (g) { return { g: g, l: X.tam[g], d: X.tam[g] }; }).sort(function (x, y) { return x.l - y.l; }), bas = 0, enb = -1, i, z, n = P.length;
+      for (i = 0; i < n; i++) { var bo = H.norm(P[(i + 1) % n].l - P[i].l); if (bo > enb) { enb = bo; bas = (i + 1) % n; } }
+      P = P.slice(bas).concat(P.slice(0, bas)); for (i = 1; i < n; i++) while (P[i].d < P[i - 1].d) P[i].d += 360;
+      for (z = 0; z < 300; z++) for (i = 1; i < n; i++) { var kk = sap - (P[i].d - P[i - 1].d); if (kk > 0) { P[i].d += kk / 2; P[i - 1].d -= kk / 2; } }
+      var gr = (ic + dis) / 2 + (tel ? 14 : 16), dr = (ic + dis) / 2 - (tel ? 28 : 24);
+      P.forEach(function (u) {
+        var renk = GR[u.g], b = xy(u.l, dis), g = xy(u.d, gr), t = xy(u.d, dr), son = xy(u.l, ACI - 6), tdk = Math.min(1799, Math.round(H.norm(u.l) % 30 * 60)), der = Math.floor(tdk / 60), dak = tdk % 60, sonuk = u.g === "A" && !X.hes.A;
+        s += '<g class="sn-g" data-g="' + kod + u.g + '" tabindex="0" role="button" aria-label="' + esc(ek(X.ad, "in")) + " " + IY[u.g] + ", " + BN[Math.floor(H.norm(u.l) / 30)] + " " + der + ' derece"' + (sonuk ? ' style="opacity:.5"' : "") + '><path d="M' + p(u.l, dis - 4) + "L" + p(u.d, gr + (tel ? 25 : 20)) + '" style="stroke:' + renk + ';stroke-width:1.4;stroke-opacity:.7"/><circle cx="' + f(b[0]) + '" cy="' + f(b[1]) + '" r="' + (tel ? 15 : 12) + '" style="fill:' + renk + ";fill-opacity:.55;filter:url(#" + id + 'i)"/><circle cx="' + f(b[0]) + '" cy="' + f(b[1]) + '" r="' + (tel ? 7 : 5.5) + '" style="fill:' + renk + ';stroke:#070d20;stroke-width:1.5"/><circle cx="' + f(son[0]) + '" cy="' + f(son[1]) + '" r="' + (tel ? 5 : 3.6) + '" style="fill:' + renk + '"/>' + im(C.GEZEGEN[AD[u.g]], g[0], g[1], tel ? 50 : 38, renk, tel ? 4.4 : 3) + (u.g === "G" ? '<circle cx="' + f(g[0]) + '" cy="' + f(g[1]) + '" r="' + (tel ? 4.4 : 3.2) + '" style="fill:' + renk + '"/>' : "") + yz(t[0], t[1], der + "°" + (tel || sonuk ? "" : '<tspan style="font-size:12px;fill:#a9b5d8" dy="-4">' + (dak < 10 ? "0" : "") + dak + "'</tspan>"), tel ? 27 : 19, "#f3ecda", 'class="sy"') + '<circle cx="' + f(g[0]) + '" cy="' + f(g[1]) + '" r="34" style="fill:transparent"/></g>';
+      });
+      /* isim, halkanın en boş yerine kavisli yazılır */
+      var son1 = P[n - 1].d + sap / 2, acik = (H.norm(P[0].d - P[n - 1].d) || 360) - sap, ac = X.tam.Y == null ? -1 : H.norm(X.tam.Y - son1); if (ac > 0 && ac < acik) { if (ac > acik / 2) acik = ac - 3; else { son1 += ac + 3; acik -= ac + 3; } }
+      var ort = son1 + acik / 2, us = H.norm(180 + ort - R0) <= 180, rr = us ? (ic + dis) / 2 - 6 : (ic + dis) / 2 + 8, b2 = tel ? 25 : 19, yay = Math.min(acik, 100), ad = X.ad.toLocaleUpperCase("tr");
+      if (ad.length * b2 * .82 < yay * Math.PI / 180 * rr) { d += '<path id="' + id + "n" + kod + '" d="M' + p(us ? ort + yay / 2 : ort - yay / 2, rr) + "A" + f(rr) + " " + f(rr) + " 0 0 " + (us ? 1 : 0) + " " + p(us ? ort - yay / 2 : ort + yay / 2, rr) + '"/>'; s += '<text class="ya" text-anchor="middle" style="font-size:' + b2 + "px;letter-spacing:4px;fill:" + (kod === "a" ? "#f0d48c" : "#ff9fb9") + ';fill-opacity:.95"><textPath href="#' + id + "n" + kod + '" startOffset="50%">' + esc(ad) + "</textPath></text>"; }
+    }
+    halka(A, "a", ACI, ORT, tel ? 13.5 : 10.5); halka(B, "b", ORT, BUR, tel ? 9.6 : 7.6);
+    return '<svg viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg" class="sn-svg" role="img" aria-label="' + esc(ek(A.ad, "in")) + " ve " + esc(ek(B.ad, "in")) + ' haritası iç içe: içte ' + esc(A.ad) + ", dışta " + esc(B.ad) + '"><style>.sn-svg .ya{font-family:\'AY Yazi\',\'Marcellus\',Georgia,serif}.sn-svg .sy{font-family:\'AY Sayi\',\'Jost\',\'Segoe UI\',sans-serif;font-weight:500}</style><defs>' + d + "</defs>" + s + "</svg>";
   }
 
+  /* çarkın ortasındaki bütün çizgiler: on gezegen + yükselen, sinastride alışılmış geniş paylarla. Puan ve yorumlar dar payla (temas) hesaplanır. */
+  var GEN = [8, 6, 7, 8, 8];
+  function cizgiler(a, b) {
+    var L = [], P = TUM + "Y", i, j, k;
+    for (i = 0; i < 11; i++) for (j = 0; j < 11; j++) {
+      var p = P[i], q = P[j]; if (a[p] == null || b[q] == null || (p === "Y" && q === "Y")) continue; var u = mut(a[p] - b[q]);
+      for (k = 0; k < 5; k++) { var o = Math.abs(u - ACI[k][0]); if (o <= GEN[k]) { L.push({ pa: p, pb: q, t: ACI[k][2], ad: ACI[k][3], o: o, g: 1 - o / GEN[k], dar: o <= ACI[k][1] }); break; } }
+    }
+    return L;
+  }
+  var DIS_M = {
+    U: { k: "{o} yanındayken hiçbir gün öbürüne benzemiyor.", u: "{o}, {k} için yeni bir şey denemenin bahanesi oluyor.", z: "{o} son anda plan değiştiriyor, {k} buna alışmakta zorlanıyor." },
+    N: { k: "{k}, {o} hakkında çok hayal kuruyor. Arada gerçeğini sormak da iyi gelir.", u: "Birlikte film, müzik, sessizlik güzel gidiyor. Çok anlatmaya gerek kalmıyor.", z: "Söylenmeyen şeyler yanlış anlaşılıyor. Açık konuşmak işinizi kolaylaştırır." },
+    P: { k: "{o}, {k} üzerinde iz bırakıyor. Kolay unutulan bir bağ değil.", u: "Zor günde {o}, {k} için sağlam bir dayanak.", z: "Kim haklı inadı uzayabiliyor. Kıskançlık çıkarsa içine atma, konuş." }
+  };
   /* görülme oranı, açının tamlığıyla birlikte küçülür */
   function nadir(t) { var m = t.t === "k" ? 6 : t.ad === "altmışlık" ? 4 : 5, n = 100 / (SIK[t.c + t.t] * Math.max(t.o, .06) / m); n = n < 20 ? Math.round(n) : n < 100 ? Math.round(n / 5) * 5 : n < 1000 ? Math.round(n / 50) * 50 : 1000; return "her " + (n >= 1000 ? "1.000" : n) + " çiftten birinde"; }
   function baslik(t, A, B) { var x = t.xa ? A : B, y = t.xa ? B : A; return "<b>" + esc(ek(x.ad, "in")) + " " + IY[t.x] + " ile " + esc(ek(y.ad, "in")) + " " + IY[t.y] + "</b>"; }
   function kart(t, A, B) {
     var x = t.xa ? A.ad : B.ad, y = t.xa ? B.ad : A.ad;
-    return '<li class="sn-t ' + t.t + '">' + baslik(t, A, B) + '<i>' + t.ad + " · bu kadar yakını " + nadir(t) + '</i><p>' + doldur(MET[t.c + t.t], x, y) + (t.y === "Y" && t.ad === "karşıt" ? " Tam karşıda durması aynı zamanda bir eş işareti." : "") + "</p></li>";
+    return '<li class="sn-t ' + t.t + '">' + baslik(t, A, B) + '<i>' + t.ad + " · " + nadir(t) + " görülür" + '</i><p>' + doldur(MET[t.c + t.t], x, y) + (t.y === "Y" && t.ad === "karşıt" ? " Tam karşıda durması aynı zamanda bir eş işareti." : "") + "</p></li>";
   }
   var son = null;
   function goster(A, B) {
@@ -95,14 +170,18 @@
     var L = temas(A.hes, B.hes); L.forEach(function (t) { t.p = t.g * (ONEM[t.c] || .9) * (t.t === "k" ? 1.25 : 1); }); L.sort(function (x, y) { return y.p - x.p; });
     var p = puan(L), ayVar = !!(A.hes.A && B.hes.A), BL = ["cekim", "konus", "kalici"]; if (ayVar) BL.splice(1, 0, "duygu");
     var Y = BL.map(function (b) { return { b: b, y: yuzde(b, p[b]) }; }), en = Y.slice().sort(function (x, y) { return y.y - x.y; }), iyi = L.filter(function (t) { return t.t !== "z"; }), zor = L.filter(function (t) { return t.t === "z"; }), gerisi = iyi.slice(5).concat(zor.slice(3)).sort(function (x, y) { return y.p - x.p; });
-    var h = '<div class="sn-bas"><i>' + esc(A.ad) + " &amp; " + esc(B.ad) + "</i><b>" + (en[0].y >= 40 ? "En güçlü yanınız: " + BAD[en[0].b].toLocaleLowerCase("tr") : "Sakin bir ikilisiniz") + "</b><p>" + (en[0].y >= 40 ? BMT[en[0].b][0] : "Haritalarınız birbirine az dokunuyor. Birbirini serbest bırakan, kendi hayatını da yaşayan çiftlerde sık görülür.") + (en[en.length - 1].y < 35 && en[0].y >= 40 ? " " + BMT[en[en.length - 1].b][1] : "") + "</p></div>";
-    h += '<div class="sn-cark">' + cark(A, B, L) + '<p><span class="ic"></span>İçteki halka ' + esc(A.ad) + ' <span class="di"></span>Dıştaki halka ' + esc(B.ad) + "</p></div>";
-    h += '<h3 class="ab-h">Başka çiftlere göre neredesiniz?</h3><ul class="sn-b">' + Y.map(function (x) { return "<li><b>" + BAD[x.b] + '</b><span><u style="width:' + x.y + '%"></u></span><em>100 çiftin ' + sayi(x.y, 1) + " güçlü</em></li>"; }).join("") + "</ul>" + (ayVar ? "" : '<p class="y-kucuk">Ay günde bir burcun yarısı kadar ilerler. İkinizin de doğum saati yazılınca duygu bölümü de çıkar.</p>');
+    var ust = en[0], alt = en[en.length - 1], guclu = ust.y >= 40, YI = function (n) { return esc(n); };
+    var h = '<div class="sn-bas"><i>' + YI(A.ad) + " ve " + YI(B.ad) + "</i><b>" + (guclu ? "En güçlü yanınız: " + BAD[ust.b].toLocaleLowerCase("tr") : "Sakin bir ikilisiniz") + "</b><p>" + (guclu ? BMT[ust.b][0] : "Haritalarınız birbirine az dokunuyor. Birbirini serbest bırakan, kendi hayatını da yaşayan bir ikili anlatır.") + "</p>" + (alt.y < 35 && guclu ? "<p>" + BMT[alt.b][1] + "</p>" : "") + "</div>";
+    var tel = Math.min(window.innerWidth, screen.width || 9999) < 620;
+    h += '<div class="sn-cark">' + cark(A, B, L, tel) + '<ul class="sn-is"><li class="ic"><span></span><b>' + YI(A.ad) + '</b> iç halka</li><li class="di"><span></span><b>' + YI(B.ad) + '</b> dış halka</li></ul><ul class="sn-rk"><li class="u">kolay akan</li><li class="k">yan yana duran</li><li class="z">emek isteyen</li></ul><p class="sn-ip">Aranızda ' + cizgiler(A.hes, B.hes).length + ' bağ var. Kalın çizgiler en güçlüleri. Bir gezegene dokun, neye bağlandığını gör.</p><div class="sn-dt" hidden aria-live="polite"></div></div>';
+    h += '<h3 class="ab-h">Başka çiftlere göre neredesiniz?</h3><ul class="sn-b">' + Y.map(function (x) { return "<li><b>" + BAD[x.b] + '</b><span><u style="width:' + Math.max(6, x.y) + '%"></u></span><em>' + (x.y >= 75 ? "Çok güçlü" : x.y >= 50 ? "Güçlü" : x.y >= 25 ? "Dengeli" : x === alt && guclu ? "Emek isteyen yer" : "Sakin") + (x.y >= 25 ? ", 100 çiftin " + sayi(x.y, 1) + " önde" : "") + "</em></li>"; }).join("") + '</ul><p class="y-kucuk">20.000 rastgele çiftle karşılaştırıldı.' + (ayVar ? "" : " Duygu bölümü için ikinizin de doğum saati gerekir, çünkü Ay hızlı ilerler.") + "</p>";
+    h += '<h3 class="ab-h">Üzülünce, sevince, kızınca</h3><div class="sn-hal">' + ["A", "V", "R"].map(function (g) { return '<div class="sn-hk"><h4>' + HAL[g][0] + "</h4>" + [A, B].map(function (X, i) { var b = g === "A" ? X.ayB : Math.floor(X.tam[g] / 30); return b < 0 ? "" : '<p class="' + (i ? "di" : "ic") + '"><b>' + YI(X.ad) + "</b> " + HAL[g][1][b] + " <i>" + IY[g] + " " + BN[b] + "</i></p>"; }).join("") + "</div>"; }).join("") + "</div>";
     if (iyi.length) h += '<h3 class="ab-h">Sizi yakınlaştıranlar</h3><ul class="sn-l">' + iyi.slice(0, 5).map(function (t) { return kart(t, A, B); }).join("") + "</ul>";
     if (zor.length) h += '<h3 class="ab-h">Emek isteyenler</h3><ul class="sn-l">' + zor.slice(0, 3).map(function (t) { return kart(t, A, B); }).join("") + "</ul>";
     if (gerisi.length) h += '<details class="sn-d"><summary>Kalan ' + gerisi.length + ' teması da göster</summary><ul class="sn-l">' + gerisi.map(function (t) { return kart(t, A, B); }).join("") + "</ul></details>";
     function evler(X, Z) { if (!X.ev) return ""; return "<li><b>" + esc(ek(Z.ad, "in")) + " gezegenleri " + esc(ek(X.ad, "in")) + " evlerinde</b><p>" + ["G", "A", "V", "R"].filter(function (g) { return g !== "A" || Z.hes.A; }).map(function (g) { var n = H.evBul(Z.tam[g], X.ev); return IY[g] + " " + n + ". evde <span>(" + EV[n] + ")</span>"; }).join("<br>") + "</p></li>"; }
     var ev = evler(A, B) + evler(B, A); if (ev) h += '<h3 class="ab-h">Birbirinizin hayatının neresine dokunuyorsunuz?</h3><ul class="sn-l sn-ev">' + ev + '</ul><p class="y-kucuk">Her evin yorumu için: <a href="/hayatina-kim-giriyor">Hayatına kim giriyor?</a></p>';
+    h += '<div class="cta-kutu sn-rp"><h3>' + esc(A.ad) + " ile " + esc(ek(B.ad, "in")) + ' hikâyesinin tamamı</h3><p>Bu sayfa ilişkinizin özeti. Sinastri raporunda bütün temaslarınız, ortak haritanız ve önünüzdeki 12 ayın önemli dönemleri tarihleriyle yazıyor. 18 sayfadan uzun, yalnız ikinize hazırlanıyor.</p><a class="cta" href="/sinastri-uyum-analizi" data-sn-rapor>Örnek sayfalara bak →</a></div>';
     h += '<div class="sn-pay"><button type="button" class="ev-btn" data-sn="resim">Resmini paylaş</button><button type="button" class="sn-ik" data-sn="yazi">Yazıyla gönder</button></div><p class="y-kucuk" style="text-align:center">Sembolik yorumdur, kesin kehanet değildir. Bir ilişkiyi harita değil iki kişi yürütür.</p>';
     son = { A: A, B: B, Y: Y, en: en, L: L, iyi: iyi };
     return h;
@@ -124,23 +203,44 @@
       try { sessionStorage.setItem("ay_dogum", JSON.stringify({ ad: a.ad, cins: (e0 && e0.cins) || "", tarih: a.tarih, saat: a.yok ? "" : a.saat, yer: a.yer })); } catch (x) {}
     }).catch(function (x) { if (window.console) console.error(x); msg("Hesap yapılamadı. Sayfayı yenileyip bir daha dener misin?"); }).then(function () { dg.disabled = false; dg.textContent = es; });
   });
-  function yazi() { return son.A.ad + " & " + son.B.ad + " haritalarımız uyuşuyor mu diye baktım 👀\nen güçlü yanımız: " + BAD[son.en[0].b].toLocaleLowerCase("tr") + " (100 çiftin " + son.en[0].y + " tanesinden güçlü)\n\nsiz de bakın: astroyuvam.com/sinastri-hesaplama"; }
+  function yazi() { return son.A.ad + " & " + son.B.ad + ", haritalarımız uyuşuyor mu diye baktım 👀\n" + (son.en[0].y >= 40 ? "en güçlü yanımız: " + BAD[son.en[0].b].toLocaleLowerCase("tr") + ", 100 çiftin " + sayi(son.en[0].y, 1) + " önde" : "birbirini serbest bırakan bir ikili çıktık") + "\n\nsiz de bakın: astroyuvam.com/sinastri-hesaplama"; }
   function resim() {
     var W = 1080, HH = 1920, c = document.createElement("canvas"), x = c.getContext("2d"); c.width = W; c.height = HH;
     var g = x.createLinearGradient(0, 0, 0, HH); g.addColorStop(0, "#0b1024"); g.addColorStop(.5, "#141335"); g.addColorStop(1, "#070a16"); x.fillStyle = g; x.fillRect(0, 0, W, HH);
     var r = 7; for (var i = 0; i < 150; i++) { r = (r * 16807) % 2147483647; var u = r % W; r = (r * 16807) % 2147483647; var v = r % HH; x.fillStyle = "rgba(255,244,214," + (.15 + (r % 60) / 130) + ")"; x.fillRect(u, v, 2 + r % 2, 2 + r % 2); }
-    return Promise.all([new Promise(function (ok, no) { var im = new Image(); im.onload = function () { ok(im); }; im.onerror = no; im.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(cark(son.A, son.B, son.L).replace("<svg ", '<svg width="860" height="860" ')); }), document.fonts ? document.fonts.ready : 0]).then(function (v) {
-      function yz(t, y, b, renk, f) { x.font = b + "px " + (f || "Georgia,'Times New Roman',serif"); var n = b; while (x.measureText(t).width > W - 130 && n > 24) { n -= 2; x.font = x.font.replace(/[\d.]+px/, n + "px"); } x.fillStyle = renk; x.textAlign = "center"; x.fillText(t, W / 2, y); }
-      yz(son.A.ad + " & " + son.B.ad, 300, 84, "#f6e6bd"); yz("En güçlü yanımız: " + BAD[son.en[0].b].toLocaleLowerCase("tr"), 375, 42, "#d9b96a", "'Segoe UI',system-ui,sans-serif");
-      x.drawImage(v[0], 110, 430, 860, 860);
-      var KY = son.en.filter(function (o, i) { return i < 3 && (i < 2 || o.y >= 40); }); KY.forEach(function (o, i) { var y = 1385 + i * 84; x.textAlign = "left"; x.font = "600 36px 'Segoe UI',system-ui,sans-serif"; x.fillStyle = "#f0e6d2"; x.fillText(BAD[o.b], 120, y + 12); x.fillStyle = "#2a3050"; kut(430, y - 14, 440, 28); x.fillStyle = "#e2c06c"; kut(430, y - 14, Math.max(28, 440 * o.y / 100), 28); x.textAlign = "right"; x.fillText("%" + o.y, 965, y + 12); });
+    return Promise.all([new Promise(function (ok, no) { var im = new Image(); im.onload = function () { ok(im); }; im.onerror = no; im.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(cark(son.A, son.B, son.L, true).replace("<svg ", '<svg width="1000" height="1000" ').replace("<style>", "<style>" + ((document.getElementById("ay-cark-yazi") || {}).textContent || ""))); }), document.fonts ? document.fonts.ready : 0]).then(function (v) {
+      function yz(t, y, b, renk, f) { x.font = b + "px " + (f || "'AY Yazi',Georgia,serif"); var n = b; while (x.measureText(t).width > W - 130 && n > 24) { n -= 2; x.font = x.font.replace(/[\d.]+px/, n + "px"); } x.fillStyle = renk; x.textAlign = "center"; x.fillText(t, W / 2, y); }
+      yz(son.A.ad + " & " + son.B.ad, 260, 84, "#f6e6bd"); yz(son.en[0].y >= 40 ? "En güçlü yanımız: " + BAD[son.en[0].b].toLocaleLowerCase("tr") : "Birbirini serbest bırakan bir ikili", 332, 42, "#d9b96a", "'Segoe UI',system-ui,sans-serif");
+      x.drawImage(v[0], 40, 370, 1000, 1000);
+      var KY = son.en.filter(function (o, i) { return i < 3 && o.y >= (i < 2 ? 25 : 40); }); KY.forEach(function (o, i) { var y = 1440 + i * 80; x.textAlign = "left"; x.font = "600 36px 'Segoe UI',system-ui,sans-serif"; x.fillStyle = "#f0e6d2"; x.fillText(BAD[o.b], 120, y + 12); x.fillStyle = "#2a3050"; kut(430, y - 14, 440, 28); x.fillStyle = "#e2c06c"; kut(430, y - 14, Math.max(28, 440 * o.y / 100), 28); x.textAlign = "right"; x.fillText("%" + o.y, 965, y + 12); });
       function kut(a, b, w, h) { x.beginPath(); if (x.roundRect) x.roundRect(a, b, w, h, 14); else x.rect(a, b, w, h); x.fill(); }
-      yz("20.000 çift içindeki yerimiz", 1385 + KY.length * 84 + 4, 28, "#a39db6", "'Segoe UI',system-ui,sans-serif"); yz("astroyuvam.com", 1735, 36, "#d9b96a", "'Segoe UI',system-ui,sans-serif");
+      if (KY.length) yz("20.000 çift içindeki yerimiz", 1440 + KY.length * 80 - 4, 28, "#a39db6", "'Segoe UI',system-ui,sans-serif"); yz("astroyuvam.com", 1760, 38, "#d9b96a", "'Segoe UI',system-ui,sans-serif");
       return new Promise(function (ok) { c.toBlob(ok, "image/png"); });
     });
   }
-  window.AySinastri.resim = resim;
+  window.AySinastri.resim = resim; window.AySinastri.goster = goster; window.AySinastri.harita = harita; window.AySinastri.ek = ek;
+  function detay(k, T) {
+    var b1 = k[0] === "a", v = {}, g = k[1], X = b1 ? son.A : son.B, Z = b1 ? son.B : son.A, h = ""; T.forEach(function (t) { v[t.pa + t.pb] = 1; });
+    var C = cizgiler(son.A.hes, son.B.hes).filter(function (t) { return (b1 ? t.pa : t.pb) === g && !v[t.pa + t.pb]; }).sort(function (x, y) { return y.g - x.g; }), hafif = [];
+    C.forEach(function (t) {
+      var q = b1 ? t.pb : t.pa, ag = "UNP".indexOf(g) >= 0, aq = "UNP".indexOf(q) >= 0;
+      if (!t.dar || ag === aq || "GAMVRY".indexOf(ag ? q : g) < 0) { hafif.push(IY[q] + " (" + t.ad + ")"); return; }
+      h += '<li class="sn-t ' + t.t + '"><b>' + esc(ek(X.ad, "in")) + " " + IY[g] + " ile " + esc(ek(Z.ad, "in")) + " " + IY[q] + "</b><i>" + t.ad + "</i><p>" + DIS_M[ag ? g : q][t.t].replace(/\{o\}/g, esc(ag ? X.ad : Z.ad)).replace(/\{k\}/g, esc(ag ? Z.ad : X.ad)) + "</p></li>";
+    });
+    h = T.map(function (t) { return kart(t, son.A, son.B); }).join("") + h;
+    return (h ? '<ul class="sn-l">' + h + "</ul>" : "") + (hafif.length ? "<p>" + (h ? "Daha hafif bağlar" : "Yalnız hafif bağları var") + ": " + esc(ek(Z.ad, "in")) + " " + hafif.join(", ") + ".</p>" : "") + (!h && !hafif.length ? "<p>Bu gezegen karşı tarafın gezegenlerine değmiyor. Bu konuda herkes kendi bildiğini yapıyor.</p>" : "");
+  }
+  function gezegen(el) {
+    var v = $(".sn-svg"), dt = $(".sn-dt"), k = el.getAttribute("data-g"), ay = v.getAttribute("data-sec") === k; v.querySelectorAll(".on").forEach(function (x) { x.classList.remove("on"); });
+    if (ay) { v.removeAttribute("data-sec"); dt.hidden = true; return; } v.setAttribute("data-sec", k); el.classList.add("on");
+    var X = k[0] === "a" ? son.A : son.B, l = X.tam[k[1]], T = son.L.filter(function (t) { return (k[0] === "a" ? t.pa : t.pb) === k[1]; });
+    v.querySelectorAll(".sn-a").forEach(function (x) { if (x.getAttribute("data-" + k[0]) === k) { x.classList.add("on"); var o = v.querySelector('[data-g="' + x.getAttribute("data-" + (k[0] === "a" ? "b" : "a")) + '"]'); if (o) o.classList.add("on"); } });
+    dt.innerHTML = "<h4>" + esc(ek(X.ad, "in")) + " " + IY[k[1]] + ": " + BN[Math.floor(l / 30)] + " " + Math.floor(l % 30) + "°</h4>" + (k[1] === "A" && !X.hes.A ? "<p>Doğum saati yazılmadığı için Ay'ın yeri yaklaşık, temasları sayılmadı.</p>" : detay(k, T)); dt.hidden = false; olay("sinastri_gezegen");
+  }
+  $(".yk-sonuc").addEventListener("keydown", function (e) { var g = e.target.closest && e.target.closest(".sn-g"); if (g && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); gezegen(g); } });
   $(".yk-sonuc").addEventListener("click", function (e) {
+    var gz = e.target.closest(".sn-g"); if (gz && son) return gezegen(gz);
+    if (e.target.closest("[data-sn-rapor]")) return olay("sinastri_rapor");
     var b = e.target.closest("[data-sn]"); if (!b || !son) return;
     if (b.getAttribute("data-sn") === "yazi") { olay("sinastri_yazi"); if (navigator.share) navigator.share({ text: yazi() }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(yazi()).then(function () { b.textContent = "Kopyalandı"; }); return; }
     var es = b.textContent; b.disabled = true; b.textContent = "Hazırlanıyor…"; olay("sinastri_resim");
