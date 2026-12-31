@@ -77,9 +77,10 @@
       '<div class="yk-ucler ab-uc">' + kart("Güneş", gz, gs === gz ? "olmak istediğin" : "o gün " + BN[gs] + " bitti", "/" + SL[gz] + "-burcu") + kart("Ay", i, iki ? "ya da " + BN[o.b[1]] : "ihtiyaç duyduğun", "#ay-" + SL[i]) + '<a class="yk-uc" href="/yukselen-burc-hesaplama"><i>Yükselen</i><b>?</b><small>onu da hesapla</small></a></div>';
     if (!iki) h += '<div class="ab-gel"><b>Ay senin burcuna ne zaman geliyor?</b><p>Yaklaşık 27 günde bir gökyüzündeki Ay, doğduğun günkü burcuna döner. Bu iki günde hislerin yüzeye yakındır; dinlenmek ve içini dökmek için iyi zamandır.</p><ul>' + gelis(i, btz) + '</ul><small>Saatler bulunduğun yerin saatine göredir.</small></div>';
     h += '<div class="ab-o"><b>Bir de onun Ay burcuna bak</b><p>Eşinin, annenin ya da arkadaşının doğum tarihini yaz, ikinizin Ay\'ını yan yana koyalım.</p><div class="ab-of"><label>Onun doğum tarihi<input type="date" class="ab-ot" data-dg min="1900-01-01" max="2030-12-31"></label><label>Saati (varsa)<input type="time" class="ab-os" data-dg></label><button type="button" class="yk-btn2 ab-ob">Yan yana koy</button></div><div class="ab-or" aria-live="polite" hidden></div></div>' +
-      '<div class="yk-dug"><a class="yk-btn2" href="/dogum-haritasi-hesaplama">Bütün haritamı ücretsiz çıkar</a><button type="button" class="yk-btn3" data-paylas>Arkadaşına gönder</button></div>' +
+      '<div class="ay-kart" hidden></div><div class="yk-dug"><a class="yk-btn2" href="/dogum-haritasi-hesaplama">Bütün haritamı ücretsiz çıkar</a><button type="button" class="yk-btn3" data-paylas>Arkadaşına gönder</button></div>' +
       '<p class="yk-rap">Bu ayın duygusal gidişatını sana özel okumak istersen: <a href="/lunar-return-analizi">Lunar Return raporu</a>, 12 sayfadan uzun PDF, 120 TL, tek seferlik.</p>';
     S.innerHTML = h;
+    if (!iki && H.kart) H.kart($(".ay-kart"), "ay", { i: i, g: gz, t: o.t, not: ["güneşim " + BN[gz], "doğduğum gün Ay yüzde " + y.ayd + " aydınlıktı"], ad: "Ay burcum " + BN[i] });
   }
   function yanYana() {
     var T = $(".ab-ot").value, s = $(".ab-os").value, R = $(".ab-or"); R.hidden = false;

@@ -45,9 +45,11 @@
       }
     } else o += '<p class="yk-saat">Doğum saatini ve şehrini de yazarsan gezegenlerin hangi evde toplandığını da gösteririz.</p>';
     o += not + '<details class="st-liste"><summary>On gezegenin tek tek yeri</summary><ul>' + G.map(function (g, i) { return "<li>" + g[2] + VS + " " + g[1] + "<span>" + BN[B[i]] + (i === 1 && !s ? "" : " " + H.derece(L[i])) + "</span></li>"; }).join("") + "</ul></details>" +
-      '<div class="yk-dug"><a class="yk-btn2" href="/dogum-haritasi-hesaplama">Bütün haritamı ücretsiz çıkar</a><button type="button" class="yk-btn3" data-paylas>Arkadaşına gönder</button></div>' +
+      '<div class="ay-kart" hidden></div><div class="yk-dug"><a class="yk-btn2" href="/dogum-haritasi-hesaplama">Bütün haritamı ücretsiz çıkar</a><button type="button" class="yk-btn3" data-paylas>Arkadaşına gönder</button></div>' +
       '<p class="yk-rap">Bu kalabalığın ilişkine, işine ve önündeki 12 aya etkisini sana özel okumak istersen: <a href="/dogum-haritasi-analizi">Doğum Haritası Analizi</a>, 20 sayfadan uzun PDF, 400 TL, tek seferlik.</p>';
-    $(".yk-sonuc").innerHTML = o;
+    $(".yk-sonuc").innerHTML = o; var sb = st[0], NAD = { 4: "beş", 5: "25", 6: "160", 7: "2.600" };
+    if (H.kart) H.kart($(".ay-kart"), "stelyum", sb ? { i: sb[0], g: B[0], a: B[1], t: t, kuc: sb[1].length + " gezegenim aynı burçta", soz: adlar(sb[1]) + ", hepsi bir arada", not: NAD[sb[1].length] ? ["bu, " + NAD[sb[1].length] + " haritadan birinde var"] : ["güneşim " + BN[B[0]]], soru: "sende stelyum var mı?", ad: son }
+      : { i: B[0], g: B[1], t: t, kuc: "Gezegenlerim", buyuk: "dağılmış", soz: "beni tek kelimeyle anlatmak zor", not: ["güneşim " + BN[B[0]] + ", ayım " + BN[B[1]]], soru: "sende stelyum var mı?", ad: son });
   }
   var F = $("form");
   F.addEventListener("submit", function (e) {

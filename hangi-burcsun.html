@@ -202,6 +202,7 @@
       <div class="anahtar" id="s-anahtar"></div>
       <div class="burc-yorum" id="s-yorum"></div>
       <div class="burc-isik" id="s-isik"></div>
+      <div class="ay-kart" id="s-kart" hidden></div>
       <div class="aksiyon">
         <button class="btn btn-gold" id="paylas">Sonucu Paylaş ✦</button>
         <button class="btn btn-ghost" id="tekrar">Tekrar Dene</button>
@@ -393,12 +394,14 @@ function bitir(){
   $("#s-yorum").textContent = b.yorum;
   $("#s-isik").textContent = b.isik;
   $("#paylas").dataset.burc = enIyi;
+  kartBetik().then(()=>{ const K=window.AYKART, i=K.B.indexOf(enIyi); K.yerlestir($("#s-kart"), K.arac("hangi", { i, not:["burcum ne derse desin, içim böyle"] }, "/nadir-kart/"), "Testte ben "+enIyi, "astroyuvam-hangi-burcsun.jpg", "hangi_kart"); }).catch(()=>{});
   $("#quiz").hidden = true;
   const s = $("#sonuc"); s.hidden = false;
   requestAnimationFrame(()=> s.classList.add("goster"));
   s.scrollIntoView({ behavior:"smooth", block:"center" });
 }
 
+function kartBetik(){ return window.AYKART?Promise.resolve():kartBetik.p||(kartBetik.p=new Promise((ok,no)=>{ const e=document.createElement("script"); e.src="/nadir-kart/kart.js?v=4"; e.onload=ok; e.onerror=()=>{ kartBetik.p=null; no(); }; document.head.appendChild(e); })); }
 async function paylas(){
   const burc = $("#paylas").dataset.burc || "";
   const url = location.origin + "/hangi-burcsun";

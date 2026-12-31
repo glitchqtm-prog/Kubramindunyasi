@@ -36,9 +36,10 @@
       (acilar.length ? "<p>Yöneticin haritanda " + acilar.slice(0, 2).map(function (x) { return x[1]; }).join(", ") + ". Bu gezegenlerin konusu da hayatının ana işine karışır.</p>" : "") + "</div>";
     if (MOD[h.i]) { var m = MOD[h.i], ml = H.boylam(m, t), me = H.evBul(ml, h.c); o += '<div class="yy-kutu"><b>Modern yöneticin ' + G[m][0] + ": " + DE[Math.floor(ml / 30)] + ", " + me + '. evde</b><p>' + BN[h.i] + " yükselenin iki yöneticisi vardır. Önce " + g[0] + "'ı oku; ".replace("'ı", h.y === "Mars" ? "'ı" : h.y === "Saturn" ? "'ü" : "'i") + G[m][0] + " yaşıtlarınla paylaştığın daha derin temayı, " + '<a href="#ev-' + me + '">' + me + ". evin</a> konusunda gösterir.</p></div>"; }
     o += '<div class="yy-kutu"><b>Saatin biraz şaşsa ne değişir?</b><p>' + (degis.length ? H.esc(degis.join(". ")) + ". Kayıtlardaki saat çoğu zaman yuvarlanır, komşu anlatımı da oku." : "15 dakika erken ya da geç doğmuş olsan da yöneticin aynı evde kalırdı.") + (tam !== h.ev ? " Tam Burç ev sistemini kullananlar için yöneticin " + tam + ". evdedir." : "") + "</p></div>" +
-      '<div class="yk-dug"><a class="yk-btn2" href="/dogum-haritasi-hesaplama">Bütün haritamı ücretsiz çıkar</a><button type="button" class="yk-btn3" data-paylas>Arkadaşına gönder</button></div>' +
+      '<div class="ay-kart" hidden></div><div class="yk-dug"><a class="yk-btn2" href="/dogum-haritasi-hesaplama">Bütün haritamı ücretsiz çıkar</a><button type="button" class="yk-btn3" data-paylas>Arkadaşına gönder</button></div>' +
       '<p class="yk-rap">Yöneticini açıları ve önündeki 12 ayla birlikte sana özel okumak istersen: <a href="/dogum-haritasi-analizi">Doğum Haritası Analizi</a>, 20 sayfadan uzun PDF, 400 TL, tek seferlik.</p>';
     S.innerHTML = o; son = g[0] + " " + h.ev + ". evde";
+    if (H.kart) H.kart($(".ay-kart"), "yonetici", { i: h.i, g: h.b, n: h.ev - 1, t: t, as: h.c[1], kuc: "Haritamı yöneten", buyuk: g[0], not: [BN[h.i] + " yükselenim, yöneticim " + DE[h.b] + ", " + h.ev + ". evde"], soru: "seninkini kim yönetiyor?", ad: "Haritamın yöneticisi " + son });
   }
   var F = $("form");
   F.addEventListener("submit", function (e) {

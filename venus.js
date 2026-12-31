@@ -31,9 +31,10 @@
       '<div class="yy-kutu"><b>Mars\'ın ' + DE[o.m] + "</b><p>" + H.esc(oku('[data-mars="' + o.m + '"]')) + "</p></div>" +
       '<div class="yy-kutu"><b>' + (u === 0 ? "Venüs'ün Güneş burcunla aynı" : "Aşktaki burcun Güneş burcundan farklı") + "</b><p>" + (u === 0 ? "Dört kişiden birinde böyledir. Aşkta da günlük hayatta da aynı kişisin, seni tanıyan şaşırmaz." : "Günlük hayatta " + BN[o.g] + ", aşkta " + BN[i] + " gibisin. Aşk yorumlarını okurken " + BN[i] + " burcuna da bak.") + (retro("Venus", o.t) ? " Doğduğunda Venüs retroydu: sevgini önce içinde yaşar, beğendiğini söylemekte gecikirsin." : "") + "</p></div>" +
       '<div class="ab-o"><b>Onun Venüs\'ü seninkiyle nasıl?</b><p>Sevdiğin kişinin doğum tarihini yaz.</p><div class="ab-of"><label>Onun doğum tarihi<input type="date" class="ab-ot" data-dg min="1900-01-01" max="2030-12-31"></label><button type="button" class="yk-btn2 ab-ob">Yan yana koy</button></div><div class="ab-or" aria-live="polite" hidden></div></div>' +
-      '<div class="yk-dug"><a class="yk-btn2" href="/ay-burcu-hesaplama">Ay burcuma da bak</a><button type="button" class="yk-btn3" data-paylas>Arkadaşına gönder</button></div>' +
+      '<div class="ay-kart" hidden></div><div class="yk-dug"><a class="yk-btn2" href="/ay-burcu-hesaplama">Ay burcuma da bak</a><button type="button" class="yk-btn3" data-paylas>Arkadaşına gönder</button></div>' +
       '<p class="yk-rap">Sana uygun kişi, tanışma ortamların ve önündeki 24 ay: <a href="/ask-haritasi-analizi">Aşk Haritası raporu</a>, 11 sayfadan uzun PDF, 350 TL, tek seferlik.</p>';
     $(".yk-sonuc").innerHTML = h;
+    if (!o.gecis && H.kart) H.kart($(".ay-kart"), "venus", { i: i, g: o.g, a: o.m, t: o.t, not: ["güneşim " + BN[o.g] + ", Mars’ım " + BN[o.m]], ad: "Venüs burcum " + BN[i] });
   }
   function yanYana() {
     var T = $(".ab-ot").value, R = $(".ab-or"); R.hidden = false;

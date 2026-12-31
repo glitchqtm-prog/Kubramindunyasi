@@ -100,6 +100,9 @@
 
   function kart(b, deg, metin, alt, cls) { return '<div class="ev-kart' + (cls ? " " + cls : "") + '"><div class="ev-kb">' + esc(b) + '</div><div class="ev-deg">' + deg + "</div><p>" + esc(metin) + "</p>" + (alt ? '<p class="ev-kucuk">' + esc(alt) + "</p>" : "") + "</div>"; }
 
+  /* paylaşım kartı */
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=4"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  var ONLU = ["Güneş", "Ay", "Merkür", "Venüs", "Mars", "Jüpiter", "Satürn", "Uranüs", "Neptün", "Plüton"];
   function sonuc(k, j, v) {
     var N = hazirla(j), out = $(".ev-sonuc", k), gs = N.p["Güneş"];
     if (!N.saat || !gs || !gs.ev || N.asc == null) {
@@ -127,8 +130,13 @@
     h += '<div class="ev-zaman-b">Senin için üç küçük öneri</div><ul class="y-l iyi">' + (gunduz ?
       "<li><b>Acele kararları bir gece beklet.</b> Mars'ın hızı en çok anlık tepkilerde sorun çıkarır.</li><li><b>Gününü sıraya koy.</b> Liste ve plan, Satürn'ün iyi tarafını çalıştırır.</li><li><b>Kafan karışınca danış.</b> Güvendiğin birinin fikri Jüpiter'in kapısını açar.</li>" :
       "<li><b>Yardım istemekten çekinme.</b> Satürn'ün yükü paylaşınca hafifler.</li><li><b>Kusursuzu bekleme.</b> Yeterince iyi, çoğu zaman gerçekten yeterlidir.</li><li><b>Sevdiğin biriyle vakit geçir.</b> Venüs seni en çok sohbet ve yakınlıkla toparlar.</li>") + "</ul>";
-    h += '<div class="ev-btns"><button type="button" class="ev-btn ev-ghost sk-paylas">Sonucu paylaş</button><a class="ev-btn" href="/dogum-haritasi-analizi">Haritanın tamamını oku →</a></div>';
+    h += '<div class="ay-kart" hidden></div><div class="ev-btns"><button type="button" class="ev-btn ev-ghost sk-paylas">Sonucu paylaş</button><a class="ev-btn" href="/dogum-haritasi-analizi">Haritanın tamamını oku →</a></div>';
     out.innerHTML = h; out.hidden = false;
+    kartBetik().then(function () {
+      var K = window.AYKART, gb = Math.floor(gs.lon / 30), ab = N.p["Ay"] ? Math.floor(N.p["Ay"].lon / 30) : gb;
+      K.yerlestir($(".ay-kart", out), K.kart({ fig: [gunduz ? gb : ab], renk: gunduz ? ["#ff9500", "#ff6a2b", "#ffc928", "#fff0a8", "#ff8a1f"] : ["#050a38", "#2b2196", "#150b52", "#b9c6ff", "#5a4bff"], der: ONLU.map(function (a) { return N.p[a] && N.p[a].lon; }).filter(function (x) { return x != null; }), as: N.asc,
+        kuc: "Ben doğduğumda", buyuk: gunduz ? "gündüzdü" : "geceydi", soz: "en çok " + zor + " zorlar, " + yard + " elimden tutar", not: ["güneşim " + K.B[gb] + ", ayım " + K.B[ab]], soru: "sen ne zaman doğdun?" }, "/nadir-kart/"), gunduz ? "Gündüz haritası" : "Gece haritası", "astroyuvam-gunduz-gece.jpg", "sekt_kart");
+    }).catch(function () {});
     $(".sk-paylas", out).onclick = function () {
       var m = "Benim haritam " + (gunduz ? "gündüz haritası ☉" : "gece haritası ☽") + ", en çok zorlayan gezegenim " + zor + ". Seninki hangisi? astroyuvam.com/sekt-gunduz-gece-haritasi";
       var b = this; if (navigator.share) navigator.share({ text: m }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(m).then(function () { b.textContent = "Kopyalandı ✓"; });

@@ -139,6 +139,10 @@
   }
   function kart(b, deg, metin, alt, ana) { return '<div class="li-kart' + (ana ? " ana" : "") + '"><div class="li-kb">' + esc(b) + '</div><div class="li-deg">' + deg + "</div>" + (metin ? "<p>" + esc(metin) + "</p>" : "") + (alt ? '<p class="li-kucuk">' + alt + "</p>" : "") + "</div>"; }
 
+  /* paylaşım kartı */
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=4"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  function gokler(A, d) { return ["Sun", "Moon", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto"].map(function (b) { if (b === "Sun") return norm(A.SunPosition(d).elon); if (b === "Moon") return norm(A.EclipticGeoMoon(d).lon); var v = A.RotateVector(A.Rotation_EQJ_ECT(d), A.GeoVector(A.Body[b], d, true)); return norm(Math.atan2(v.y, v.x) / R); }); }
+  var ONLU = ["Güneş", "Ay", "Merkür", "Venüs", "Mars", "Jüpiter", "Satürn", "Uranüs", "Neptün", "Plüton"];
   /* ---------- sonuç ---------- */
   function sonuc(k, g, N, jd) {
     var out = $(".li-sonuc", k), lm = ortalama(jd), lt = window.Astronomy ? gercek(jd) : null, bm = sg(lm), bt = lt != null ? sg(lt) : null;
@@ -198,8 +202,13 @@
     out.innerHTML = '<div class="li-ust"><div class="li-cark">' + cark(N, lm, lt) + '<p class="li-kucuk" style="text-align:center">' + LIL + " ortalama Lilith" + (lt != null && Math.abs(fark(lt, lm)) > 4 ? " · gri: gerçek Lilith" : "") + (N && N.cusp ? " · yükselen solda" : "") + '</p></div><div class="li-kartlar">' + h.join("") + "</div></div>" +
       (!saat ? '<p class="li-not">Lilith\'in hangi evde olduğunu ve gezegenlerinle açılarını görmek için doğum saatini ve yerini de ekle.</p>' : "") +
       aciHtml + trHtml + donHtml +
-      '<div class="li-btns"><button type="button" class="li-btn li-paylas">Sonucumu paylaş</button><a class="li-btn li-ghost" href="/dogum-haritasi-analizi">Tüm haritamı okut →</a></div>';
+      '<div class="ay-kart" hidden></div><div class="li-btns"><button type="button" class="li-btn li-paylas">Sonucumu paylaş</button><a class="li-btn li-ghost" href="/dogum-haritasi-analizi">Tüm haritamı okut →</a></div>';
     out.hidden = false;
+    kartBetik().then(function () {
+      var Y = window.Astronomy, gn = N && N.p["Güneş"] ? sg(N.p["Güneş"].lon) : null, der = !N && Y ? gokler(Y, dateOf(jd)) : N ? ONLU.map(function (a) { return N.p[a] && N.p[a].lon; }).filter(function (x) { return x != null; }) : [];
+      if (gn == null && der.length) gn = sg(der[0]);
+      window.AYKART.yerlestir($(".ay-kart", out), window.AYKART.arac("lilith", { i: bm, g: gn, der: der, as: N ? N.asc : null, not: [ev ? "Lilith’im " + ev + ". evde" : "", gn == null ? "" : "güneşim " + BN[gn]].filter(Boolean) }, "/nadir-kart/"), "Lilith burcum " + BN[bm], "astroyuvam-lilith.jpg", "lilith_kart");
+    }).catch(function () {});
     $(".li-paylas", out).onclick = function () { var m = ozet + ". Senin Lilith burcun ne? astroyuvam.com/lilith-burcu-hesaplama"; if (navigator.share) navigator.share({ text: m }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(m).then(function () { $(".li-paylas", out).textContent = "Kopyalandı ✓"; }); };
     out.scrollIntoView({ behavior: "smooth", block: "start" });
     if (window.gtag) gtag("event", "lilith_hesap", { ev: ev ? "var" : "yok" });

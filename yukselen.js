@@ -142,8 +142,16 @@
   }
   function evBul(l, c) { for (var i = 1; i <= 12; i++) { var a = c[i], b = c[i % 12 + 1]; if (norm(l - a) < norm(b - a)) return i; } return 12; }
 
+  /* Paylaşım kartı (/nadir-kart/kart.js): kap = boş kutu, tur = araç adı, v = kart bilgisi; v.t verilirse halkaya o andaki on gezegen konur */
+  var GZ = ["Sun", "Moon", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto"];
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=4"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  function kartKoy(kap, tur, v) {
+    if (!kap) return; if (v.t != null) try { v.der = GZ.map(function (g) { return boylam(g, v.t); }); } catch (e) {}
+    kartBetik().then(function () { return window.AYKART.yerlestir(kap, window.AYKART.arac(tur, v, "/nadir-kart/"), v.ad || "Paylaşım kartı", "astroyuvam-" + tur + ".jpg", tur + "_kart"); }).catch(function () {});
+  }
+
   // Aynı hesabı kullanan öteki sayfalar için (ör. Ay burcu hesaplama)
-  window.AyHesap = { yukselen: yukselen, sinir: sinir, gunListesi: gunListesi, evUclari: evUclari, evBul: evBul, norm: norm, pad: pad, esc: esc, ofset: ofset, yerelUTC: yerelUTC, saatYaz: saatYaz, astro: astro, boylam: boylam, yerBul: yerBul, trYukle: trYukle, derece: derece };
+  window.AyHesap = { yukselen: yukselen, sinir: sinir, gunListesi: gunListesi, evUclari: evUclari, evBul: evBul, norm: norm, pad: pad, esc: esc, ofset: ofset, yerelUTC: yerelUTC, saatYaz: saatYaz, astro: astro, boylam: boylam, yerBul: yerBul, trYukle: trYukle, derece: derece, kart: kartKoy, kartBetik: kartBetik };
   if (!K) return;
 
   /* ---------- görünüm ---------- */
@@ -169,9 +177,10 @@
       '<div class="yk-ucler">' + kart("Güneş", GL[Math.floor(g / 30)], BN[Math.floor(g / 30)], "özün, kimliğin", "/" + SL[Math.floor(g / 30)] + "-burcu") + kart("Ay", GL[Math.floor(ay / 30)], BN[Math.floor(ay / 30)], "iç dünyan", "/ay-burcu-hesaplama") + kart("Yükselen", GL[i], BN[i], "dışarıdan görünen yanın", "#yukselen-" + SL[i]) + "</div>" +
       '<p class="yk-yon"><b>Haritanın yöneticisi ' + yn[0] + ", " + DE[Math.floor(yl / 30)] + ".</b> " + BN[i] + " yükselenlerin haritasını " + yn[0] + " yönetir; " + YONEK[yn[0]] + " bulunduğu burç, bu yanını nasıl yaşadığını renklendirir.</p>" +
       '<p class="yk-saat">Hesapta kullanılan saat: ' + pad(h) + ":" + pad(mi) + ", UTC" + (of < 0 ? "−" : "+") + Math.floor(Math.abs(of) / 60) + (of % 60 ? ":" + pad(Math.abs(of) % 60) : "") + (yer.tz === "Europe/Istanbul" ? (of === 180 ? (t >= Date.UTC(2016, 2, 27, 1) ? " (Türkiye'nin bugünkü saati)" : t >= Date.UTC(1978, 3, 2) && t < Date.UTC(1984, 10, 1) && (m > 10 || m < 4) ? " (o yıllarda Türkiye kışın da bir saat ileriydi)" : " (o gün Türkiye'de yaz saati vardı)") : of === 240 ? " (1983 yazındaki çift yaz saati)" : " (kış saati)") : "") + ".</p>" +
-      '<div class="yk-dug"><a class="yk-btn2" href="/dogum-haritasi-hesaplama">Bütün haritamı ücretsiz çıkar</a><button type="button" class="yk-btn3" data-paylas>Arkadaşına gönder</button></div>' +
+      '<div class="ay-kart" hidden></div><div class="yk-dug"><a class="yk-btn2" href="/dogum-haritasi-hesaplama">Bütün haritamı ücretsiz çıkar</a><button type="button" class="yk-btn3" data-paylas>Arkadaşına gönder</button></div>' +
       '<p class="yk-rap">Evlerin, ilişkilerin ve önündeki 12 ay da sana özel yazılsın istersen: <a href="/dogum-haritasi-analizi">Doğum Haritası Analizi</a>, 20 sayfadan uzun, tek seferlik.</p>';
-    sonSonuc = i;
+    sonSonuc = i; var gi = Math.floor(g / 30), ai = Math.floor(ay / 30);
+    kartKoy($(".ay-kart"), "yukselen", { i: i, g: gi, a: ai, t: t, as: a, not: ["güneşim " + BN[gi] + ", ayım " + BN[ai]], ad: "Yükselenim " + BN[i] });
   }
   var DILIM = [["Gece yarısından sabaha karşı", 0, 6], ["Sabah", 6, 12], ["Öğleden sonra", 12, 18], ["Akşam ve gece", 18, 24]];
   function listele(y, m, d, yer) {

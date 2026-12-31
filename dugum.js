@@ -35,9 +35,10 @@
     else o += '<p class="yk-saat">Doğum saatini ve şehrini yazarsan düğümlerinin hangi evde olduğunu da gösteririz.</p>';
     var simdi = Date.now(), dl = donusler(t), sira = dl.filter(function (x) { return x[0] > simdi; })[0];
     o += '<div class="yy-kutu"><b>Düğüm dönüşlerin</b><ul class="kd-don">' + dl.slice(0, 4).map(function (x) { return "<li" + (x === sira ? ' class="sira"' : x[0] < simdi ? ' class="gecti"' : "") + "><span>" + x[1] + "</span><small>" + x[2] + " yaş" + (x === sira ? " · sıradaki" : "") + "</small></li>"; }).join("") + "</ul><p>Geçmişteki dönüşünü hatırla: o yıl neyi bıraktın, neye başladın? Sıradakinde benzer bir kapı açılır.</p></div>" +
-      '<div class="yk-dug"><a class="yk-btn2" href="/dogum-haritasi-hesaplama">Bütün haritamı ücretsiz çıkar</a><button type="button" class="yk-btn3" data-paylas>Arkadaşına gönder</button></div>' +
+      '<div class="ay-kart" hidden></div><div class="yk-dug"><a class="yk-btn2" href="/dogum-haritasi-hesaplama">Bütün haritamı ücretsiz çıkar</a><button type="button" class="yk-btn3" data-paylas>Arkadaşına gönder</button></div>' +
       '<p class="yk-rap">Düğümlerini Satürn ve 12. evinle birlikte sana özel okumak istersen: <a href="/karmik-harita-analizi">Karmik Harita raporu</a>, 13 sayfadan uzun PDF, 300 TL, tek seferlik.</p>';
     $(".yk-sonuc").innerHTML = o; son = BN[n];
+    if (H.kart) H.kart($(".ay-kart"), "dugum", { i: n, g: g, t: t, not: ["geldiğim yer: " + BN[g] + ", gittiğim yer: " + BN[n]], ad: "Kuzey Ay Düğümüm " + BN[n] });
   }
   var F = $("form");
   F.addEventListener("submit", function (e) {
