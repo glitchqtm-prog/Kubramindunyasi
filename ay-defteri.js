@@ -264,7 +264,7 @@
     };
     if ($("tyKart")) $("tyKart").onclick = tyKart;
   }
-  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=8"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=9"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
   function tyKart() {
     var no = Math.floor(KAYIT.length / TY_N) - 1, S = sekil(no), ad = tyAdlar()[no] || "İsimsiz takımyıldızım", kel = ad.split(" "), ort = Math.ceil(kel.length / 2), iki = ad.length > 12 && kel.length > 1;
     if (window.gtag) gtag("event", "takimyildiz_kart");

@@ -8,7 +8,7 @@
   try{ secili=localStorage.getItem(ANAHTAR); }catch(e){} if(!KUTU[secili]) secili=null;
   function renk(){ return secili||(document.documentElement.getAttribute("data-tema")==="acik"?"atlas":"gece"); }
   function betik(u){ return new Promise(function(ok,no){ var s=document.createElement("script"); s.src=u; s.onload=ok; s.onerror=no; document.head.appendChild(s); }); }
-  function yukle(){ return soz||(soz=Promise.all([window.AYCARK?0:betik("/cark4.js?v=3"),window.AYGOK?0:betik("/gok-kubbesi.js?v=2")]).catch(function(e){ soz=null; throw e; })); }
+  function yukle(){ return soz||(soz=Promise.all([window.AYCARK?0:betik("/cark4.js?v=3"),window.AYGOK?0:betik("/gok-kubbesi.js?v=3")]).catch(function(e){ soz=null; throw e; })); }
   var BURC_EN=["ARIES","TAURUS","GEMINI","CANCER","LEO","VIRGO","LIBRA","SCORPIO","SAGITTARIUS","CAPRICORN","AQUARIUS","PISCES"];
   function svg(data,tam){
     if(!window.AYCARK||!data||!data.cark4) return "";
@@ -23,7 +23,7 @@
     isaretle(kap); new MutationObserver(function(){ if(!secili){ isaretle(kap); degisti(); } }).observe(document.documentElement,{ attributes:true, attributeFilter:["data-tema"] });
   }
   function isaretle(kap){ if(!kap) return; var r=renk(); [].forEach.call(kap.querySelectorAll(".ck-d"),function(d){ var o=d.getAttribute("data-r")===r; d.classList.toggle("on",o); d.setAttribute("aria-pressed",o); }); }
-  function gok(kutu,data){ if(!kutu) return; var bol=kutu.closest("section")||kutu; if(!data.gok||!window.AYGOK){ bol.hidden=true; return; } bol.hidden=false; var d=data.dogumBilgi||{}; window.AYGOK.kur(kutu,data.gok,{ dil:en?"en":"tr", isim:d.isim||"", tarih:d.tarih||"", saat:d.saat||"", yer:d.yer||"" }); }
+  function gok(kutu,data){ if(!kutu) return; var bol=kutu.closest("section")||kutu; if(!data.gok||!window.AYGOK){ bol.hidden=true; return; } bol.hidden=false; var d=data.dogumBilgi||{}; window.AYGOK.kur(kutu,data.gok,{ dil:en?"en":"tr", isim:d.isim||"", tarih:d.tarih||"", saat:d.saat||"", yer:d.yer||"", ornek:d.ornek }); }
   function zemin(){ return window.AYCARK?window.AYCARK.ZEMIN[renk()]:"#fff"; }
   window.AYGORSEL={ yukle:yukle, svg:svg, cark:cark, palet:palet, gok:gok, zemin:zemin, renk:renk };
 })();

@@ -246,7 +246,7 @@ function nabizHesapla(ad, dateStr){
   function tekrar(){ $("reveal").style.display="none"; $("form-panel").style.display="block"; $("ad").focus(); window.scrollTo({top:0,behavior:"smooth"}); }
 
   /* paylaşım kartı: zemin günün rengi */
-  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=8"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=9"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
   function karistir(a,b,t){ const h=c=>[1,3,5].map(i=>parseInt(c.substr(i,2),16)); const p=h(a),q=h(b); return "#"+p.map((v,i)=>("0"+Math.round(v+(q[i]-v)*t).toString(16)).slice(-2)).join(""); }
   function kartGoster(v){
     kartBetik().then(function(){

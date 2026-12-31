@@ -88,7 +88,7 @@
   }
   function kart(x, r, t, ust) { return '<div class="ey-k"><i>' + ust + "</i><b>" + x.a + " yaş</b><span>" + aralik(t, x.a) + '</span><ul class="es-l">' + neden(x, r) + "</ul></div>"; }
   var son = null;
-  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=8"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=9"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
   // halkadaki küreler o yaştan önceki ve sonraki yılların gücü
   function kartGoster() {
     var k = son.k; if (!k) return;

@@ -158,7 +158,7 @@
     $("peKartBtn").disabled = true; $("peKartBtn").textContent = "Kartın hazırlanıyor…";
     ciz(S);
   }
-  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=8"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=9"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
   function ciz(S){
     var ad = ($("peIsim") && $("peIsim").checked) ? (C.prof.name || "").split(" ")[0] : "", np = C.N.noktalar || {}, kap = $("peKart");
     $("peOnizle").classList.add("acik"); $("peNot").textContent = "";

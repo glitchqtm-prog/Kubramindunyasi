@@ -105,7 +105,7 @@ function goster(){
   var o=$(".th-s");o.innerHTML=h;paylas();
 }
 function olay(a){if(window.gtag)window.gtag("event",a)}
-function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=8"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=9"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
 function paylas(){
   var s=S,ilk=s.ana.length?s.ana[0].x.ad:s.ev.ad,l=s.ana.slice(1,4).map(adi).join(", ");
   kartBetik().then(function(){var C=window.AYKART,r=(V.ev+2)%12,q=(r+5)%12;return C.svgResim('<svg xmlns="http://www.w3.org/2000/svg" width="940" height="940" viewBox="0 0 940 940">'+harita(s,940,940,1.5,1)+"</svg>").then(function(im){

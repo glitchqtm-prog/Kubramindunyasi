@@ -43,7 +43,7 @@
       if (window.gtag) window.gtag("event", "il_burc", { il: il });
     });
   }
-  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=8"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=9"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
   // harita: bütün iller yarı saydam, aynı burçtakiler daha belirgin, seçilen il dolu beyaz
   function haritaCiz(x, il, b) {
     K.querySelectorAll("path[data-il]").forEach(function (p) { if (p.getAttribute("data-il") === il) return; var q = new Path2D(p.getAttribute("d")); x.fillStyle = "rgba(255,255,255," + (+p.getAttribute("data-b") === b ? .5 : .2) + ")"; x.fill(q); x.strokeStyle = "rgba(255,255,255,.55)"; x.lineWidth = 1.2; x.stroke(q); });

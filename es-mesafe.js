@@ -91,7 +91,7 @@ function metin(){var s=S,l=s.ad.slice(0,4).join(", ");
   return EN?"my future spouse: "+T.b[s.m].toLowerCase()+", "+s.yon.ad+" of "+s.ev[0]+" 👀\nmaybe "+l+"\n\nwhere is yours from? 👉 "+ADRES
   :"evleneceğim kişi "+["yakınımdaymış","birkaç saat uzaktaymış","uzaktan geliyormuş"][s.m]+" 👀\nyönü: "+s.yon.ad+"\nşehirler: "+l+"\n\nseninki nereli? 👉 "+ADRES}
 function gonder(){olay("es_mesafe_paylas");var t=metin();if(navigator.share){navigator.share({text:t}).catch(function(){});return}window.open("https://wa.me/?text="+encodeURIComponent(t),"_blank","noopener")}
-function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=8"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=9"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
 var KB=EN?[["Close","by"],["A road","away"],["Coming from","far away"]]:[["Yakınımda",""],["Arada","yol var"],["Uzaktan","geliyor"]],KS=EN?["we've probably stood in the same line","a few hours by road, I'd go","I should probably start packing"]:["belki aynı markette sıraya girmişizdir","birkaç saatlik yol, ben giderim","bavulu hazırlasam iyi olacak"];
 function gorsel(){olay("es_mesafe_gorsel");
   var s=S,kap=document.getElementById("em-kart"),l=(s.m?[]:[s.ev[0]]).concat(s.L.map(function(x){return x.c[0]})).slice(0,4).join(", "),r=[1,2,8][s.m],q=[6,9,3][s.m];

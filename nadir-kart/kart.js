@@ -85,7 +85,7 @@
         var b = 50, Q; for (;;) { x.font = b + "px " + BK; if ("letterSpacing" in x) x.letterSpacing = -.035 * b + "px"; Q = o.liste.map(function (l) { var S = [], s1 = ""; l.metin.split(" ").forEach(function (w) { var d = s1 ? s1 + " " + w : w; if (x.measureText(d).width > G && s1) { S.push(s1); s1 = w; } else s1 = d; }); S.push(s1); return { u: l.ust, s: S }; }); if (b <= 34 || Y + Q.reduce(function (t, q) { return t + 46 + q.s.length * b * 1.1 + 24; }, 0) < 1770) break; b -= 2; }
         Q.forEach(function (q) { yaz(q.u, L, Y, 32, OR, MA, -.015, G); Y += b + 4; q.s.forEach(function (t) { yaz(t, L, Y, b, BK, MA, -.035, G); Y += b * 1.1; }); Y += 30; });
       })();
-      if (o.sayi) { Y += o.soz ? 44 : 60; o.sayi.forEach(function (p, n) { var X = L + n * (G / o.sayi.length); yaz(String(p[1]), X, Y, 82, BK, MA, -.05); yaz(p[0], X, Y + 44, 32, OR, MA, -.015, G / o.sayi.length - 16); }); Y += 100; }
+      if (o.sayi) { var vb = Math.min.apply(null, o.sayi.map(function (p) { return sig(String(p[1]), G / o.sayi.length - 30, 82, BK, -.05); })); Y += o.soz ? 44 : 60; o.sayi.forEach(function (p, n) { var X = L + n * (G / o.sayi.length); yaz(String(p[1]), X, Y, vb, BK, MA, -.05); yaz(p[0], X, Y + 44, 32, OR, MA, -.015, G / o.sayi.length - 16); }); Y += 100; }
       (o.not || []).forEach(function (t) { yaz(t, L, Y, 36, OR, MA, -.015, G); Y += 47; });
       yaz(o.soru, L, 1836, 36, OR, MA, -.015, G - 370); x.textAlign = "right"; x.fillText("astroyuvam.com", W - 72, 1836);
       return c;

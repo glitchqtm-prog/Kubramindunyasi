@@ -401,7 +401,7 @@ function bitir(){
   s.scrollIntoView({ behavior:"smooth", block:"center" });
 }
 
-function kartBetik(){ return window.AYKART?Promise.resolve():kartBetik.p||(kartBetik.p=new Promise((ok,no)=>{ const e=document.createElement("script"); e.src="/nadir-kart/kart.js?v=8"; e.onload=ok; e.onerror=()=>{ kartBetik.p=null; no(); }; document.head.appendChild(e); })); }
+function kartBetik(){ return window.AYKART?Promise.resolve():kartBetik.p||(kartBetik.p=new Promise((ok,no)=>{ const e=document.createElement("script"); e.src="/nadir-kart/kart.js?v=9"; e.onload=ok; e.onerror=()=>{ kartBetik.p=null; no(); }; document.head.appendChild(e); })); }
 async function paylas(){
   const burc = $("#paylas").dataset.burc || "";
   const url = location.origin + "/hangi-burcsun";

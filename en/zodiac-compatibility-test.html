@@ -318,7 +318,7 @@ async function paylas(){
 }
 
 /* ═══════════════ PAYLAŞIM KARTI (1080×1920, ziyaretçinin cihazında çizilir) ═══════════════ */
-function aykart(){ return window.AYKART?Promise.resolve():aykart.p||(aykart.p=new Promise((ok,no)=>{ const e=document.createElement("script"); e.src="/nadir-kart/kart.js?v=8"; e.onload=ok; e.onerror=()=>{ aykart.p=null; no(); }; document.head.appendChild(e); })); }
+function aykart(){ return window.AYKART?Promise.resolve():aykart.p||(aykart.p=new Promise((ok,no)=>{ const e=document.createElement("script"); e.src="/nadir-kart/kart.js?v=9"; e.onload=ok; e.onerror=()=>{ aykart.p=null; no(); }; document.head.appendChild(e); })); }
 function kartKoy(){
   const d=sonKart, a=d.i1, b=d.i2;
   aykart().then(()=>{ const K=window.AYKART, R=K.R;

@@ -335,7 +335,7 @@
   }
 
   /* ---------- 3. Paylaşım kartı ---------- */
-  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=8"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=9"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
   function paylasimKarti(r, alan) {
     var n = r.h.d, v = gunVeri(n), yil = false, hukum = v && v[0] !== "yok", faz = r.ay ? r.ay.faz : tipikFaz(n);
     alan.hidden = false; alan.innerHTML = '<div class="ay-kart" hidden></div><label class="li-cb at-cb" style="justify-content:center;text-align:center;display:block"><input type="checkbox" data-at-tg> Hicri yılı da kartta göster</label>';

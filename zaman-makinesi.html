@@ -379,7 +379,7 @@ document.addEventListener("DOMContentLoaded", function(){
     }, 240);
   }
 
-  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=8"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=9"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
   // paylaşım kartı: halkada o günün gerçek gezegen konumları
   function kartGoster(dt, pos, evre, oran){
     var L=currentLabel; kartBetik().then(function(){ var C=window.AYKART, g=C.B.indexOf(pos.Sun.sign), a=C.B.indexOf(pos.Moon.sign), p=fmtDateTR(dt,false).split(" ");

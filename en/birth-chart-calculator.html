@@ -298,7 +298,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
 .ay-kt-l a:hover{border-color:#d9b96a}
 .ay-kt .ay-ro{margin-top:0}
 </style>
-<script src="/harita-gorsel.js?v=3" defer></script>
+<script src="/harita-gorsel.js?v=4" defer></script>
 <script defer="" src="/en/js/dogum-giris.js"></script>
 <script defer="" src="/en/js/ad-cevir.js"></script>
 <style id="dh-duzen">.ek-kutu{margin-top:16px;border:1px solid var(--line,#283454);border-radius:14px;background:rgba(63,92,160,.08)}.ek-kutu>summary{cursor:pointer;list-style:none;padding:13px 16px;font-weight:600;color:var(--gold-soft,#e7cf95);display:flex;justify-content:space-between;gap:10px;align-items:center}.ek-kutu>summary::-webkit-details-marker{display:none}.ek-kutu>summary:after{content:'▾';opacity:.7}.ek-kutu[open]>summary:after{content:'▴'}.hs-sec-govde{padding:0 16px 14px}.dh-git{display:block;width:100%;margin:20px 0 14px;padding:16px 20px;font-size:1.12rem}.dh-ayar>summary{font-weight:500}.dh-ayar[open]{padding-bottom:14px}.dh-ayar>:not(summary){margin-left:14px;margin-right:14px}@media(min-width:760px){.dh-git{max-width:340px}}</style>
@@ -877,6 +877,8 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
     if(yeni){ var tut=document.createElement("div"); tut.innerHTML=yeni; svg=tut.firstChild; }
     var kl=svg.cloneNode(true); kl.setAttribute("class",((kl.getAttribute("class")||"")+" ka-statik").trim()); var xml=new XMLSerializer().serializeToString(kl), vb=svg.viewBox.baseVal, W=vb.width*2, H=vb.height*2;
     var img=new Image(); img.onload=function(){ var c=document.createElement("canvas"); c.width=W; c.height=H; var x=c.getContext("2d"); x.fillStyle=yeni?AYGORSEL.zemin():"#fff"; x.fillRect(0,0,W,H); x.drawImage(img,0,0,W,H);
+      var k=W/1100, acik=!yeni||["atlas","gul","sade"].indexOf(AYGORSEL.renk())>=0; x.save(); x.font="700 "+30*k+"px 'Segoe UI',Roboto,Arial,sans-serif"; x.textAlign="center"; x.fillStyle=acik?"rgba(50,30,90,.13)":"rgba(255,255,255,.15)";
+      for(var sy=0,yy=60*k; yy<H+60*k; yy+=190*k, sy++) for(var xx=(sy%2?0:180)*k; xx<W+180*k; xx+=360*k){ x.save(); x.translate(xx,yy); x.rotate(-.42); x.fillText("astroyuvam.com",0,0); x.restore(); } x.restore();
       var a=document.createElement("a"); a.download=(SANAT_AD[AKTIF_GORUNUM]||"dogum-haritasi")+"-astroyuvam.png"; a.href=c.toDataURL("image/png"); document.body.appendChild(a); a.click(); a.remove(); };
     img.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(xml);
   }

@@ -207,7 +207,7 @@
   }
 
   /* ---------- paylaşım kartı ---------- */
-  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=8"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=9"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
   var SOZ = { enerjik: "yerinde duramıyor, bugün önünden çekilin", ask: "herkese kalp atıyor, sebebini sormayın", huzurlu: "bugün onu kimse kızdıramaz", dalgin: "çaydanlığı ocakta unuttu, hâlâ farkında değil", yorgun: "saat dokuzda uyuyacak, aramayın", gergin: "bugün şaka yapılacak gün değil" };
   function kartOlustur() {
     var dun = SEKME === "dun", O = ozet(VERI && (dun ? VERI.d : VERI.b)), o = oyum(), E = enler(O, 2), e = E[0], kap = $("bnKart"), b = e ? e.b.i : o ? o.b : null, h = e ? e.h : o ? HI[o.h] : null; if (b == null || !h) return;
