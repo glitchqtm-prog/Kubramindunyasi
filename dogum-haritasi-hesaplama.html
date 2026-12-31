@@ -1192,7 +1192,7 @@ h1+.lede{font-size:1.06rem;line-height:1.65;max-width:62ch}
   function nadirKur(data){
     if(window.AYNADIR) return window.AYNADIR.kur(data);
     if(nadirKur.bekle){ nadirKur.bekle=data; return; }
-    nadirKur.bekle=data; var s=document.createElement("script"); s.src="/nadirlik.js?v=2";
+    nadirKur.bekle=data; var s=document.createElement("script"); s.src="/nadirlik.js?v=3";
     s.onload=function(){ if(window.AYNADIR) window.AYNADIR.kur(nadirKur.bekle); nadirKur.bekle=null; };
     s.onerror=function(){ nadirKur.bekle=null; }; document.head.appendChild(s);
   }

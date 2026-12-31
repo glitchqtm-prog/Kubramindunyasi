@@ -30,8 +30,11 @@
       function isik(X, Y, q, renk, o) { var k = x.createRadialGradient(X, Y, 0, X, Y, q), v = hx(renk).map(function (n) { return Math.round(n * 255); }).join(); k.addColorStop(0, "rgba(" + v + "," + o + ")"); k.addColorStop(.5, "rgba(" + v + "," + o * .35 + ")"); k.addColorStop(1, "rgba(" + v + ",0)"); x.fillStyle = k; x.fillRect(0, 0, W, H); }
       isik(W * .5, 930, 640, rgbHex(ara(orta, "#ffffff", .42)), .5);
       var MU = parlak(lab(ust)) > .5 ? "#1c0b2e" : "#ffffff", MA = parlak(son) > .36 ? "#140a24" : "#ffffff";
+      // filigran: nereden kırpılırsa kırpılsın adres kalır; büyük yazıların altına girmez
+      x.save(); x.textAlign = "center"; x.textBaseline = "middle"; x.font = "36px AYK9, Archivo, sans-serif"; if ("letterSpacing" in x) x.letterSpacing = "-.5px"; x.fillStyle = "rgba(255,255,255,.25)";
+      [[130, 70], [540, 92], [950, 70], [175, 668], [545, 680], [925, 668], [40, 890], [1045, 850], [300, 1060], [780, 1060], [60, 1250], [470, 1312], [905, 1322], [1062, 1462]].forEach(function (p) { x.save(); x.translate(p[0], p[1]); x.rotate(-.42); x.fillText("astroyuvam.com", 0, 0); x.restore(); }); x.restore();
       // figür kutusu
-      var nd = s.yuzde >= 75, bw = 1010, bh = nd ? 730 : 676, o = Math.min(bw / im.width, bh / im.height), fw = im.width * o, fh = im.height * o, cx = W / 2, cy = nd ? 950 : 976, fx = cx - fw / 2, fy = cy - fh / 2; if (D[g] === "aslan") { o = (nd ? 1050 : 980) / im.width; fw = im.width * o; fh = im.height * o; fx = 0; fy = nd ? 575 : 600; }   // aslan soldan taşar, altı zemine karışır
+      var nd = s.yuzde >= 75, bw = 1010, bh = nd ? 740 : 690, o = Math.min(bw / im.width, bh / im.height), fw = im.width * o, fh = im.height * o, cx = W / 2, cy = nd ? 965 : 992, fx = cx - fw / 2, fy = cy - fh / 2; if (D[g] === "aslan") { o = (nd ? 1050 : 980) / im.width; fw = im.width * o; fh = im.height * o; fx = 0; fy = nd ? 575 : 600; }   // aslan soldan taşar, altı zemine karışır
       // halka
       var rx = 500, ry = 168, e = -.2, hy = cy + 70, C = Math.cos(e), S = Math.sin(e);
       function nok(d) { var u = Math.PI + (d - (s.as == null ? 0 : s.as)) * Math.PI / 180, X = Math.cos(u) * rx, Y = -Math.sin(u) * ry; return [cx + X * C - Y * S, hy + X * S + Y * C, -Math.sin(u)]; }   // yükselen solda, ufkun altı önde, burçlar gerçek yönünde
@@ -53,12 +56,10 @@
       var L = 72, G = W - 144, BK = "AYK9, Archivo, sans-serif", OR = "AYK7, Archivo, sans-serif", b1, b2;
       if (nd) { var n = "%" + (100 - s.yuzde); yaz("Haritam Türkiye’de en nadir", L, 250, 58, BK, MU, -.035, G); b1 = sig(n, 650, 400, BK, -.045); var m = yaz(n, L - b1 * .03, 268 + b1 * .7, b1, BK, MU, -.045); yaz("içinde", L + m.w + 22, 268 + b1 * .7, 104, BK, MU, -.05, W - 72 - L - m.w - 22); }
       else { yaz("Türkiye’de benden", L, 236, 58, BK, MU, -.035, G); b1 = sig(s.kisi, G, 236, BK, -.045); yaz(s.kisi, L - b1 * .03, 260 + b1 * .7, b1, BK, MU, -.045); b2 = sig("tane var", G, 158, BK, -.045); yaz("tane var", L - b2 * .03, 260 + b1 * .7 + 26 + b2 * .7, b2, BK, MU, -.045); }
-      // adres figürle isimlerin arasında: alttan kırpılınca silinmesin
-      var sk = "seninki kaç?", ad = "astroyuvam.com", bb = 46, hh = 74, yy = 1358; x.font = bb + "px " + BK; if ("letterSpacing" in x) x.letterSpacing = -.035 * bb + "px"; var aw = x.measureText(ad).width + 52, ax = W - 72 - aw;
-      x.fillStyle = MA; x.beginPath(); if (x.roundRect) x.roundRect(ax, yy, aw, hh, hh / 2); else x.rect(ax, yy, aw, hh); x.fill(); yaz(ad, ax + 26, yy + 53, bb, BK, MA === "#ffffff" ? "#140a24" : "#ffffff", -.035); yaz(sk, L, yy + 53, bb, BK, MA, -.035);
-      var Y0 = 1530, u = [s.us[0] + " güneş", s.us[1] + " ay"].concat(s.us[2] ? [s.us[2] + " yükselen"] : []); u.forEach(function (t, n) { yaz(t, L, Y0 + n * 84, 88, BK, MA, -.05, G); });
-      var Y1 = Y0 + u.length * 84 - 2, o1 = s.L[0]; if (o1 && o1.n >= 8) { yaz(o1.n.toLocaleString("tr-TR") + " kişiden birinde olan şey bende var:", L, Y1, 36, OR, MA, -.015, G); yaz(ben(o1.b), L, Y1 + 47, 36, OR, MA, -.015, G); }
+      var Y0 = 1452, u = [s.us[0] + " güneş", s.us[1] + " ay"].concat(s.us[2] ? [s.us[2] + " yükselen"] : []); u.forEach(function (t, n) { yaz(t, L, Y0 + n * 84, 88, BK, MA, -.05, G); });
+      var Y1 = Y0 + u.length * 84 + 4, o1 = s.L[0]; if (o1 && o1.n >= 8) { yaz(o1.n.toLocaleString("tr-TR") + " kişiden birinde olan şey bende var:", L, Y1, 36, OR, MA, -.015, G); yaz(ben(o1.b), L, Y1 + 47, 36, OR, MA, -.015, G); }
       
+      yaz("seninki kaç?", L, 1836, 36, OR, MA, -.015); x.textAlign = "right"; x.fillText("astroyuvam.com", W - 72, 1836);
       return c;
     });
   }
