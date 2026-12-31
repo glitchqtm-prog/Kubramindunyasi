@@ -50,10 +50,10 @@
       var rx = 500, ry = cift ? 215 : 168, e = cift ? .42 : -.2, hy = cift ? 965 : cy + 70, C = Math.cos(e), S = Math.sin(e);
       function nok(d) { var u = Math.PI + d * Math.PI / 180, X = Math.cos(u) * rx, Y = -Math.sin(u) * ry; return [cx + X * C - Y * S, hy + X * S + Y * C, -Math.sin(u)]; }   // yükselen solda, ufkun altı önde, burçlar gerçek yönünde
       function yay(on) { x.save(); x.lineCap = "round"; x.beginPath(); x.ellipse(cx, hy, rx, ry, e, on ? 0 : Math.PI, on ? Math.PI : 2 * Math.PI); x.strokeStyle = "rgba(255,255,255,.22)"; x.lineWidth = on ? 15 : 8; x.stroke(); x.strokeStyle = "#fff"; x.lineWidth = on ? 4.5 : 2.5; x.shadowColor = hal; x.shadowBlur = 22; x.stroke(); x.restore(); }
-      var K = (o.der || []).map(function (d, n) { var p = nok(d - (o.as == null ? 0 : o.as)); return { x: p[0], y: p[1], z: p[2], r: (BOY[n] || 18) * (1 + .32 * p[2]) }; });
+      var K = []; [[o.der, hal, hal2], [o.der2, o.renk[5], o.renk[6]]].forEach(function (g, gi) { (g[0] || []).forEach(function (d, n) { var p = nok(d - (o.as == null ? 0 : o.as)); K.push({ x: p[0], y: p[1], z: p[2], r: (BOY[n] || 18) * (o.der2 ? .82 : 1) * (1 + .32 * p[2]), a: g[1], b: g[2] }); }); });
       function kure(p) {
-        var q = p.r; x.save(); x.shadowColor = "rgba(10,0,30,.35)"; x.shadowBlur = q * .9; x.shadowOffsetY = q * .35; x.fillStyle = hal; x.beginPath(); x.arc(p.x, p.y, q, 0, 7); x.fill(); x.restore();
-        var k = x.createRadialGradient(p.x - q * .35, p.y - q * .4, q * .05, p.x, p.y, q); k.addColorStop(0, "#fff"); k.addColorStop(.28, "rgba(255,255,255,.85)"); k.addColorStop(.52, hal); k.addColorStop(.78, hal2); k.addColorStop(.92, "#ffb3ec"); k.addColorStop(1, "#fff"); x.fillStyle = k; x.beginPath(); x.arc(p.x, p.y, q, 0, 7); x.fill();
+        var q = p.r; x.save(); x.shadowColor = "rgba(10,0,30,.35)"; x.shadowBlur = q * .9; x.shadowOffsetY = q * .35; x.fillStyle = p.a; x.beginPath(); x.arc(p.x, p.y, q, 0, 7); x.fill(); x.restore();
+        var k = x.createRadialGradient(p.x - q * .35, p.y - q * .4, q * .05, p.x, p.y, q); k.addColorStop(0, "#fff"); k.addColorStop(.28, "rgba(255,255,255,.85)"); k.addColorStop(.52, p.a); k.addColorStop(.78, p.b); k.addColorStop(.92, "#ffb3ec"); k.addColorStop(1, "#fff"); x.fillStyle = k; x.beginPath(); x.arc(p.x, p.y, q, 0, 7); x.fill();
         x.strokeStyle = "rgba(255,255,255,.9)"; x.lineWidth = Math.max(1.5, q * .08); x.stroke(); x.fillStyle = "rgba(255,255,255,.95)"; x.beginPath(); x.ellipse(p.x - q * .33, p.y - q * .42, q * .26, q * .15, -.6, 0, 7); x.fill();
       }
       K.sort(function (p, q) { return p.z - q.z; });
@@ -65,11 +65,11 @@
       if (kisa) { yaz(o.kuc, L, 250, 58, BK, MU, -.035, G); b1 = sig(o.buyuk, o.ek ? 650 : G, o.ek ? 400 : 330, BK, -.045); var by = 268 + b1 * .7 + (/^[%\d]/.test(o.buyuk) ? 0 : 14) + (/İ/.test(o.buyuk) ? b1 * .15 : 0); m = yaz(o.buyuk, L - b1 * .03, by, b1, BK, MU, -.045); if (o.ek) yaz(o.ek, L + m.w + 22, by, 104, BK, MU, -.05, W - 72 - L - m.w - 22); }
       else { yaz(o.kuc, L, 236, 58, BK, MU, -.035, G); b1 = sig(o.buyuk, G, 236, BK, -.045); yaz(o.buyuk, L - b1 * .03, 260 + b1 * .7, b1, BK, MU, -.045); b2 = sig(o.buyuk2, G, 158, BK, -.045); yaz(o.buyuk2, L - b2 * .03, 260 + b1 * .7 + 26 + b2 * .7, b2, BK, MU, -.045); }
       var Y = 1452; (o.satir || []).forEach(function (t) { yaz(t, L, Y, 88, BK, MA, -.05, G); Y += 84; }); Y += 4;
-      if (o.sayi) { Y += 60; o.sayi.forEach(function (p, n) { var X = L + n * (G / o.sayi.length); yaz(String(p[1]), X, Y, 82, BK, MA, -.05); yaz(p[0], X, Y + 44, 32, OR, MA, -.015, G / o.sayi.length - 16); }); Y += 100; }
       if (o.soz) { // kişinin kendi ağzından tek cümle
         var sb = 64, kir = function (n, G1) { var G = G1 || W - 144; x.font = n + "px " + BK; if ("letterSpacing" in x) x.letterSpacing = -.035 * n + "px"; var S = [], s1 = ""; o.soz.split(" ").forEach(function (w) { var d = s1 ? s1 + " " + w : w; if (x.measureText(d).width > G && s1) { S.push(s1); s1 = w; } else s1 = d; }); S.push(s1); return S; }, Z = kir(sb); while (Z.length > 3 && sb > 44) Z = kir(sb -= 2); for (var gg = G - 20; gg > 420; gg -= 20) { var z2 = kir(sb, gg); if (z2.length > Z.length) break; Z = z2; }   // satırlar dengeli dursun
         Y = 1452 + (o.satir || []).length * 84; Z.forEach(function (t) { yaz(t, L, Y, sb, BK, MA, -.035); Y += sb * 1.1; }); Y += 14;
       }
+      if (o.sayi) { Y += o.soz ? 44 : 60; o.sayi.forEach(function (p, n) { var X = L + n * (G / o.sayi.length); yaz(String(p[1]), X, Y, 82, BK, MA, -.05); yaz(p[0], X, Y + 44, 32, OR, MA, -.015, G / o.sayi.length - 16); }); Y += 100; }
       (o.not || []).forEach(function (t) { yaz(t, L, Y, 36, OR, MA, -.015, G); Y += 47; });
       yaz(o.soru, L, 1836, 36, OR, MA, -.015, G - 370); x.textAlign = "right"; x.fillText("astroyuvam.com", W - 72, 1836);
       return c;

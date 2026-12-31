@@ -182,7 +182,7 @@
     function evler(X, Z) { if (!X.ev) return ""; return "<li><b>" + esc(ek(Z.ad, "in")) + " gezegenleri " + esc(ek(X.ad, "in")) + " evlerinde</b><p>" + ["G", "A", "V", "R"].filter(function (g) { return g !== "A" || Z.hes.A; }).map(function (g) { var n = H.evBul(Z.tam[g], X.ev); return IY[g] + " " + n + ". evde <span>(" + EV[n] + ")</span>"; }).join("<br>") + "</p></li>"; }
     var ev = evler(A, B) + evler(B, A); if (ev) h += '<h3 class="ab-h">Birbirinizin hayatının neresine dokunuyorsunuz?</h3><ul class="sn-l sn-ev">' + ev + '</ul><p class="y-kucuk">Her evin yorumu için: <a href="/hayatina-kim-giriyor">Hayatına kim giriyor?</a></p>';
     h += '<div class="cta-kutu sn-rp"><h3>' + esc(A.ad) + " ile " + esc(ek(B.ad, "in")) + ' hikâyesinin tamamı</h3><p>Bu sayfa ilişkinizin özeti. Sinastri raporunda bütün temaslarınız, ortak haritanız ve önünüzdeki 12 ayın önemli dönemleri tarihleriyle yazıyor. 18 sayfadan uzun, yalnız ikinize hazırlanıyor.</p><a class="cta" href="/sinastri-uyum-analizi" data-sn-rapor>Örnek sayfalara bak →</a></div>';
-    h += '<div class="sn-pay"><button type="button" class="ev-btn" data-sn="resim">Resmini paylaş</button><button type="button" class="sn-ik" data-sn="yazi">Yazıyla gönder</button></div><p class="y-kucuk" style="text-align:center">Sembolik yorumdur, kesin kehanet değildir. Bir ilişkiyi harita değil iki kişi yürütür.</p>';
+    h += '<div class="ay-kart" hidden></div><div class="sn-pay"><button type="button" class="sn-ik" data-sn="yazi">Yazıyla gönder</button></div><p class="y-kucuk" style="text-align:center">Sembolik yorumdur, kesin kehanet değildir. Bir ilişkiyi harita değil iki kişi yürütür.</p>';
     son = { A: A, B: B, Y: Y, en: en, L: L, iyi: iyi };
     return h;
   }
@@ -199,26 +199,21 @@
     function betik() { return window.AYCARK ? 0 : new Promise(function (ok, no) { var s = document.createElement("script"); s.src = "/cark4.js?v=3"; s.onload = ok; s.onerror = no; document.head.appendChild(s); }); }
     Promise.all([a.yok ? null : H.yerBul(a.yer), b.yok ? null : H.yerBul(b.yer), H.astro(), betik()]).then(function (v) {
       for (var i = 0; i < 2; i++) { var kk = i ? b : a, yy = v[i]; if (kk.yok) continue; if (!yy) return msg("“" + kk.yer + "” bulunamadı. Yazımını kontrol et ya da bağlı olduğu ili yaz."); if (yy.hata) return msg("Şehir listesine ulaşılamadı. İnternetini kontrol edip bir daha dene."); if (yy.belirsiz) return msg(yy.belirsiz); }
-      var S = $(".yk-sonuc"); S.innerHTML = goster(harita(a, v[0]), harita(b, v[1])); S.hidden = false; S.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); olay("sinastri_hesap");
+      var S = $(".yk-sonuc"); S.innerHTML = goster(harita(a, v[0]), harita(b, v[1])); S.hidden = false; kartim(); S.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); olay("sinastri_hesap");
       try { sessionStorage.setItem("ay_dogum", JSON.stringify({ ad: a.ad, cins: (e0 && e0.cins) || "", tarih: a.tarih, saat: a.yok ? "" : a.saat, yer: a.yer })); } catch (x) {}
     }).catch(function (x) { if (window.console) console.error(x); msg("Hesap yapılamadı. Sayfayı yenileyip bir daha dener misin?"); }).then(function () { dg.disabled = false; dg.textContent = es; });
   });
   function yazi() { return son.A.ad + " & " + son.B.ad + ", haritalarımız uyuşuyor mu diye baktım 👀\n" + (son.en[0].y >= 40 ? "en güçlü yanımız: " + BAD[son.en[0].b].toLocaleLowerCase("tr") + ", 100 çiftin " + sayi(son.en[0].y, 1) + " önde" : "birbirini serbest bırakan bir ikili çıktık") + "\n\nsiz de bakın: astroyuvam.com/sinastri-hesaplama"; }
-  function resim() {
-    var W = 1080, HH = 1920, c = document.createElement("canvas"), x = c.getContext("2d"); c.width = W; c.height = HH;
-    var g = x.createLinearGradient(0, 0, 0, HH); g.addColorStop(0, "#0b1024"); g.addColorStop(.5, "#141335"); g.addColorStop(1, "#070a16"); x.fillStyle = g; x.fillRect(0, 0, W, HH);
-    var r = 7; for (var i = 0; i < 150; i++) { r = (r * 16807) % 2147483647; var u = r % W; r = (r * 16807) % 2147483647; var v = r % HH; x.fillStyle = "rgba(255,244,214," + (.15 + (r % 60) / 130) + ")"; x.fillRect(u, v, 2 + r % 2, 2 + r % 2); }
-    return Promise.all([new Promise(function (ok, no) { var im = new Image(); im.onload = function () { ok(im); }; im.onerror = no; im.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(cark(son.A, son.B, son.L, true).replace("<svg ", '<svg width="1000" height="1000" ').replace("<style>", "<style>" + ((document.getElementById("ay-cark-yazi") || {}).textContent || ""))); }), document.fonts ? document.fonts.ready : 0]).then(function (v) {
-      function yz(t, y, b, renk, f) { x.font = b + "px " + (f || "'AY Yazi',Georgia,serif"); var n = b; while (x.measureText(t).width > W - 130 && n > 24) { n -= 2; x.font = x.font.replace(/[\d.]+px/, n + "px"); } x.fillStyle = renk; x.textAlign = "center"; x.fillText(t, W / 2, y); }
-      yz(son.A.ad + " & " + son.B.ad, 260, 84, "#f6e6bd"); yz(son.en[0].y >= 40 ? "En güçlü yanımız: " + BAD[son.en[0].b].toLocaleLowerCase("tr") : "Birbirini serbest bırakan bir ikili", 332, 42, "#d9b96a", "'Segoe UI',system-ui,sans-serif");
-      x.drawImage(v[0], 40, 370, 1000, 1000);
-      var KY = son.en.filter(function (o, i) { return i < 3 && o.y >= (i < 2 ? 25 : 40); }); KY.forEach(function (o, i) { var y = 1440 + i * 80; x.textAlign = "left"; x.font = "600 36px 'Segoe UI',system-ui,sans-serif"; x.fillStyle = "#f0e6d2"; x.fillText(BAD[o.b], 120, y + 12); x.fillStyle = "#2a3050"; kut(430, y - 14, 440, 28); x.fillStyle = "#e2c06c"; kut(430, y - 14, Math.max(28, 440 * o.y / 100), 28); x.textAlign = "right"; x.fillText("%" + o.y, 965, y + 12); });
-      function kut(a, b, w, h) { x.beginPath(); if (x.roundRect) x.roundRect(a, b, w, h, 14); else x.rect(a, b, w, h); x.fill(); }
-      if (KY.length) yz("20.000 çift içindeki yerimiz", 1440 + KY.length * 80 - 4, 28, "#a39db6", "'Segoe UI',system-ui,sans-serif"); yz("astroyuvam.com", 1760, 38, "#d9b96a", "'Segoe UI',system-ui,sans-serif");
-      return new Promise(function (ok) { c.toBlob(ok, "image/png"); });
-    });
+  /* paylaşım kartı: iki Güneş burcu, halkada iki haritanın gezegenleri (ortak kart motoru: /nadir-kart/kart.js) */
+  function kartim() {
+    if (!H.kartBetik) return; var A = son.A, B = son.B, u = son.en[0], guclu = u.y >= 40, KB = { cekim: "çekim", duygu: "ev hali", konus: "konuşma", kalici: "kalıcılık" };
+    H.kartBetik().then(function () {
+      var C = window.AYKART, R = C.R, a = Math.floor(A.tam.G / 30), b = Math.floor(B.tam.G / 30), der = function (X) { return TUM.slice(0, 10).split("").map(function (g) { return X.tam[g]; }); };
+      C.yerlestir($(".ay-kart"), C.kart({ fig: [a, b], renk: [R[a][0], R[a][1], R[b][2], R[a][3], R[a][2], R[b][3], R[b][2]], der: der(A), der2: der(B), as: A.tam.Y, kuc: A.ad + " & " + B.ad + (guclu ? ": en güçlü yanımız" : ""), buyuk: guclu ? KB[u.b] : "sakin", ek: "", soz: guclu ? "100 çiftin " + sayi(u.y, 1) + " öndeyiz" : "birbirimizi serbest bırakan bir ikiliyiz",
+        sayi: son.Y.map(function (o) { return [KB[o.b], o.y]; }), soru: "siz nasılsınız?" }, "/nadir-kart/"), A.ad + " & " + B.ad + " uyum kartı", "uyumumuz.jpg", "sinastri_kart");
+    }).catch(function () {});
   }
-  window.AySinastri.resim = resim; window.AySinastri.goster = goster; window.AySinastri.harita = harita; window.AySinastri.ek = ek;
+  window.AySinastri.goster = goster; window.AySinastri.harita = harita; window.AySinastri.ek = ek;
   function detay(k, T) {
     var b1 = k[0] === "a", v = {}, g = k[1], X = b1 ? son.A : son.B, Z = b1 ? son.B : son.A, h = ""; T.forEach(function (t) { v[t.pa + t.pb] = 1; });
     var C = cizgiler(son.A.hes, son.B.hes).filter(function (t) { return (b1 ? t.pa : t.pb) === g && !v[t.pa + t.pb]; }).sort(function (x, y) { return y.g - x.g; }), hafif = [];
@@ -243,12 +238,6 @@
     if (e.target.closest("[data-sn-rapor]")) return olay("sinastri_rapor");
     var b = e.target.closest("[data-sn]"); if (!b || !son) return;
     if (b.getAttribute("data-sn") === "yazi") { olay("sinastri_yazi"); if (navigator.share) navigator.share({ text: yazi() }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(yazi()).then(function () { b.textContent = "Kopyalandı"; }); return; }
-    var es = b.textContent; b.disabled = true; b.textContent = "Hazırlanıyor…"; olay("sinastri_resim");
-    resim().then(function (bl) {
-      var d = null; try { d = new File([bl], "uyumumuz.png", { type: "image/png" }); } catch (x) {}
-      if (d && navigator.canShare && navigator.canShare({ files: [d] })) return navigator.share({ files: [d] }).catch(function () {});
-      var u = URL.createObjectURL(bl), l = document.createElement("a"); l.href = u; l.download = "uyumumuz.png"; document.body.appendChild(l); l.click(); l.remove(); setTimeout(function () { URL.revokeObjectURL(u); }, 5e3);
-    }).catch(function () { msg("Resim hazırlanamadı. Ekran görüntüsü de alabilirsin."); }).then(function () { b.disabled = false; b.textContent = es; });
   });
   K.querySelector("form").addEventListener("focusin", function () { H.trYukle(); H.astro().catch(function () {}); }, { once: true });
 })();

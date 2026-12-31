@@ -72,12 +72,12 @@
         '<div class="y-oz-iki"><div><div class="y-oz-t">En parlak dönemlerin</div><ul class="y-l iyi">' + iyi + '</ul></div><div><div class="y-oz-t">Dikkat isteyen dönemler</div><ul class="y-l dik">' + dik + "</ul></div></div>" +
         '<div class="y-oz-t">Senin 2027 takvimin</div><ol class="y-tk">' + takvim + "</ol>" +
         (P.tarih.length > 6 ? '<button type="button" class="y-link y-hepsi">Tüm tarihleri göster (' + P.tarih.length + ")</button>" : "") +
-        '<div class="y-btns"><button type="button" class="y-btn y-ics">Tarihleri takvimime ekle</button><button type="button" class="y-btn y-kart">Hikaye kartımı oluştur</button>' +
+        '<div class="y-btns"><button type="button" class="y-btn y-ics">Tarihleri takvimime ekle</button>' +
         (mod === "hub" ? '<a class="y-btn y-ghost" href="#' + SL[s] + '">Detaylı yorumuma git ↓</a>' : '<a class="y-btn y-ghost" href="/2027-burc-yorumlari#' + SL[s] + '">' + BN[s] + " 2027 yorumunun tamamı →</a>") +
-        '</div><div class="y-onizle"></div>';
+        '</div><div class="ay-kart" hidden></div>';
       var hb = k.querySelector(".y-hepsi"); if (hb) hb.onclick = function () { k.querySelectorAll(".y-gizli").forEach(function (x) { x.classList.remove("y-gizli"); }); hb.remove(); };
       k.querySelector(".y-ics").onclick = function () { ics(s); };
-      k.querySelector(".y-kart").onclick = function () { kart(s, k.querySelector(".y-onizle")); };
+      kart(s, k.querySelector(".ay-kart"));
       if (mod === "sans") grafik(k.querySelector(".y-graf"), s);
       document.querySelectorAll(".burc-kart,.sira").forEach(function (c) { c.classList.toggle("secili", c.dataset.s == s); });
       if (kaynak === "tik" && k.getBoundingClientRect().top > innerHeight * 0.8) k.scrollIntoView({ behavior: red ? "auto" : "smooth", block: "start" });
@@ -101,48 +101,17 @@
     setTimeout(function () { URL.revokeObjectURL(u); a.remove(); }, 4000);
   }
 
-  /* ---------- 4) hikaye kartı (1080×1920 PNG) ---------- */
+  /* ---------- 4) hikaye kartı (ortak kart motoru) ---------- */
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=5"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
   function kart(s, yer) {
-    var P = D.P[s], c = document.createElement("canvas"); c.width = 1080; c.height = 1920;
-    var x = c.getContext("2d"), W = 1080, H = 1920;
-    var bg = x.createRadialGradient(W / 2, 520, 60, W / 2, 900, 1300); bg.addColorStop(0, "#1b2640"); bg.addColorStop(.55, "#090b11"); bg.addColorStop(1, "#030508");
-    x.fillStyle = bg; x.fillRect(0, 0, W, H);
-    var r = 7 + s * 13; function rnd() { r = (r * 16807) % 2147483647; return r / 2147483647; }
-    for (var i = 0; i < 220; i++) { x.globalAlpha = .25 + rnd() * .6; x.fillStyle = "#f0e6d2"; x.beginPath(); x.arc(rnd() * W, rnd() * H, rnd() * 2.1 + .4, 0, 7); x.fill(); }
-    x.globalAlpha = 1;
-    var CX = W / 2, CY = 600, R1 = 330, R2 = 262, SYM = "'Segoe UI Symbol','Apple Symbols','Noto Sans Symbols 2','DejaVu Sans',sans-serif";
-    x.strokeStyle = "rgba(217,185,106,.55)"; x.lineWidth = 2; [R1, R2, 200].forEach(function (rr) { x.beginPath(); x.arc(CX, CY, rr, 0, 7); x.stroke(); });
-    for (var k = 0; k < 12; k++) {
-      var a = (k * 30 - 90 - s * 30) * Math.PI / 180, a2 = a + 15 * Math.PI / 180;
-      x.beginPath(); x.moveTo(CX + Math.cos(a) * R2, CY + Math.sin(a) * R2); x.lineTo(CX + Math.cos(a) * R1, CY + Math.sin(a) * R1); x.stroke();
-      x.font = "44px " + SYM; x.textAlign = "center"; x.textBaseline = "middle"; x.fillStyle = k === s ? "#f3dca0" : "rgba(231,207,149,.6)";
-      x.fillText(g(k), CX + Math.cos(a2) * (R1 + R2) / 2, CY + Math.sin(a2) * (R1 + R2) / 2);
+    var P = D.P[s], kc = function (t) { return t.toLocaleLowerCase("tr").replace(/ & /g, " ve "); };
+    function bas() {
+      kartBetik().then(function () {
+        window.AYKART.yerlestir(yer, window.AYKART.arac("yil", { i: s, der: D.bodies.map(function (_, b) { return lonF(1, b); }), as: s * 30, kuc: "2027’de bir", soz: P.slogan.charAt(0).toLocaleLowerCase("tr") + P.slogan.slice(1),
+          not: ["önce " + kc(P.kart[0][1]) + ", sonra " + kc(P.kart[1][1]), "en parlak zamanım: " + P.kart[2][1]], soru: "2027 sana ne getiriyor?" }, "/nadir-kart/"), BN[s] + " 2027 kartı", "astroyuvam-2027-" + SL[s] + ".jpg", "y27_kart");
+      }).catch(function () {});
     }
-    var hg = x.createRadialGradient(CX, CY, 10, CX, CY, 200); hg.addColorStop(0, "rgba(217,185,106,.28)"); hg.addColorStop(1, "rgba(217,185,106,0)");
-    x.fillStyle = hg; x.beginPath(); x.arc(CX, CY, 200, 0, 7); x.fill();
-    x.fillStyle = "#f3dca0"; x.font = "210px " + SYM; x.fillText(g(s), CX, CY + 8);
-    x.textAlign = "center"; x.fillStyle = "#d9b96a"; x.font = "600 34px 'Segoe UI',system-ui,sans-serif"; x.fillText("ASTRO YUVAM · 2027", CX, 1030);
-    x.fillStyle = "#f0e6d2"; x.font = "bold 96px Georgia,'Times New Roman',serif"; x.fillText(BN[s] + " 2027", CX, 1130);
-    x.fillStyle = "#cfc4e6"; x.font = "italic 40px Georgia,serif"; sar(x, P.slogan, CX, 1215, 900, 52);
-    var y = 1370;
-    P.kart.forEach(function (sat) {
-      x.fillStyle = "rgba(217,185,106,.10)"; yuv(x, 110, y - 58, 860, 112, 26); x.fill();
-      x.strokeStyle = "rgba(217,185,106,.35)"; x.lineWidth = 2; x.stroke();
-      x.textAlign = "left"; x.fillStyle = "#e7cf95"; x.font = "600 30px 'Segoe UI',system-ui,sans-serif"; x.fillText(sat[0], 150, y - 16);
-      x.fillStyle = "#f0e6d2"; x.font = "38px Georgia,serif"; x.fillText(sat[1], 150, y + 30); y += 140;
-    });
-    x.textAlign = "center"; x.fillStyle = "#d9b96a"; x.font = "600 38px 'Segoe UI',system-ui,sans-serif"; x.fillText("astroyuvam.com", CX, 1850);
-    c.toBlob(function (blob) {
-      if (!blob) return;
-      var ad = "astroyuvam-2027-" + SL[s] + ".png", u = URL.createObjectURL(blob);
-      yer.innerHTML = '<img alt="' + BN[s] + ' 2027 hikaye kartı" src="' + u + '"><div class="y-btns"><button type="button" class="y-btn y-pay">Paylaş</button><button type="button" class="y-btn y-ghost y-ind">İndir</button></div>';
-      var f = null; try { f = new File([blob], ad, { type: "image/png" }); } catch (e) {}
-      var pay = yer.querySelector(".y-pay");
-      if (!(f && navigator.canShare && navigator.canShare({ files: [f] }))) pay.remove();
-      else pay.onclick = function () { navigator.share({ files: [f], title: BN[s] + " 2027", text: "2027'de " + BN[s] + " burcu · astroyuvam.com" }).catch(function () {}); };
-      yer.querySelector(".y-ind").onclick = function () { indir(blob, ad); };
-      if (window.gtag) gtag("event", "y27_kart", { burc: SL[s] });
-    }, "image/png");
+    if ("IntersectionObserver" in window) { yer.hidden = false; yer.style.minHeight = "1px"; var g = new IntersectionObserver(function (l) { if (l.some(function (e) { return e.isIntersecting; })) { g.disconnect(); bas(); } }, { rootMargin: "400px" }); g.observe(yer); } else bas();
   }
   function yuv(x, a, b, w, h, r) { x.beginPath(); x.moveTo(a + r, b); x.arcTo(a + w, b, a + w, b + h, r); x.arcTo(a + w, b + h, a, b + h, r); x.arcTo(a, b + h, a, b, r); x.arcTo(a, b, a + w, b, r); x.closePath(); }
   function sar(x, t, cx, y, w, lh) { var ks = t.split(" "), s = ""; ks.forEach(function (k) { var d = s ? s + " " + k : k; if (x.measureText(d).width > w) { x.fillText(s, cx, y); y += lh; s = k; } else s = d; }); if (s) x.fillText(s, cx, y); }
