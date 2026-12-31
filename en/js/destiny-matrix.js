@@ -39,13 +39,18 @@
   function kutu(b, p) { return '<div class="yy-kutu"><b>' + b + "</b><p>" + p + "</p></div>"; }
   function hat(b, l, ad) { return '<div class="yy-kutu"><b>' + b + ": " + l.join("-") + '</b><ul class="km-uc">' + l.map(function (n, i) { return "<li><small>" + ad[i] + "</small>" + bag(n) + "</li>"; }).join("") + "</ul></div>"; }
   function yasBul(p) { var b = new Date(), y = b.getFullYear() - p[0]; if (b.getMonth() + 1 < p[1] || (b.getMonth() + 1 === p[1] && b.getDate() < p[2])) y--; return y; }
+  function kartEN() { function yukle(u) { return new Promise(function (ok, no) { var e = document.createElement("script"); e.src = u; e.onload = ok; e.onerror = function () { kartEN.p = null; no(); }; document.head.appendChild(e); }); } return kartEN.p || (kartEN.p = (window.AYKART ? Promise.resolve() : yukle("/nadir-kart/kart.js?v=8")).then(function () { return window.AYKARTEN || yukle("/nadir-kart/en.js?v=1"); }).then(function () { return window.AYKARTEN; })); }
+  function kartGoster(m) {
+    kartEN().then(function (E) { var C = window.AYKART, n = m.E, q = C.SR[n] ? n : n % 9 || 9, k = AD[n - 1].replace(/^The /, "").split(" "), D = [m.A, m.AB, m.B, m.BC, m.C, m.CD, m.D, m.DA];
+      E.kart($(".ay-kart"), { gorsel: C.hane(n), renk: C.SR[q], kuc: "The center of my destiny matrix", buyuk: k[0], buyuk2: k.slice(1).join(" "), soz: E.ARK[n - 1], sayi: [["personality", m.A], ["talent", m.B], ["family", m.C], ["lesson", m.D]], soru: "what’s yours?", der: D.map(function (_, i) { return i * 45; }), boy: D.map(function (x, i) { return i % 2 ? 11 + x * .3 : 18 + x * .6; }) }, "The center of my destiny matrix: " + n + " " + AD[n - 1], "my-destiny-matrix.jpg", "en_matris_kart"); }).catch(function () {});
+  }
   var son = "";
   function goster(p, q) {
     var m = matris(p[2], p[1], p[0]), yas = yasBul(p), by = new Date().getFullYear(), bu = yil(p[2], p[1], by), ge = yil(p[2], p[1], by + 1), or = RATE[m.E], kod = m.tail.join("-"), o;
     var say = {}; [m.A, m.B, m.C, m.D, m.E, m.AB, m.BC, m.CD, m.DA].forEach(function (x) { say[x] = (say[x] || 0) + 1; });
     var tek = Object.keys(say).filter(function (k) { return say[k] > 1; }).sort(function (a, b) { return say[b] - say[a]; });
     o = '<div class="yk-et" style="text-align:center">Your center</div><div class="yk-ad" style="text-align:center">' + m.E + " · " + AD[m.E - 1] + "</div>" + ciz(m, yas) +
-      '<p class="yk-kisa"><b>Center, where you feel like yourself.</b> ' + esc(yazi(m.E)) + "</p>" + (or ? '<p class="yk-saat">' + or + "% of people born between 1950 and 2010 have " + m.E + " in the center" + (or < 1 ? ". That’s very rare." : ".") + "</p>" : "");
+      '<p class="yk-kisa"><b>Center, where you feel like yourself.</b> ' + esc(yazi(m.E)) + "</p>" + (or ? '<p class="yk-saat">' + or + "% of people born between 1950 and 2010 have " + m.E + " in the center" + (or < 1 ? ". That’s very rare." : ".") + "</p>" : "") + '<div class="ay-kart" hidden></div>';
     [["Personality", m.A, "How people see you at first."], ["Talent", m.B, "What grows the more you use it."], ["From your family", m.C, "A subject you carry from your parents and their generation."]].forEach(function (x) { o += kutu(x[0] + ": " + x[1] + " " + AD[x[1] - 1], "<small>" + x[2] + "</small> " + esc(yazi(x[1]))); });
     o += kutu("Life lesson: " + m.D + " " + AD[m.D - 1], "<small>What life keeps asking you.</small> " + esc(yazi(m.D, 1)));
     var t = document.getElementById("tail-" + kod), tp = t && t.querySelector("p"), to = t && t.querySelector("small");
@@ -56,9 +61,9 @@
     o += kutu("Your " + by + " number: " + bu + " " + AD[bu - 1] + ". Your " + (by + 1) + " number: " + ge + " " + AD[ge - 1], "For " + (by + 1) + ": " + esc(yazi(ge)));
     if (q) { var n = matris(q[2], q[1], q[0]), oe = r22(m.E + n.E), od = r22(m.D + n.D);
       o += kutu("The two of you, at home: " + oe + " " + AD[oe - 1], esc(yazi(oe))) + kutu("The two of you, your shared lesson: " + od + " " + AD[od - 1], esc(yazi(od, 1)) + (m.tail.join() === n.tail.join() ? " You also have the same karmic tail, so you’ll recognize each other’s bad days." : "")); }
-    o += '<div class="yk-dug"><button type="button" class="yk-btn2" data-paylas>Share my matrix</button><a class="yk-btn3" href="/en/birth-chart-calculator">See my birth chart</a></div>' +
+    o += '<div class="yk-dug"><button type="button" class="yk-btn3" data-paylas>Send as text</button><a class="yk-btn3" href="/en/birth-chart-calculator">See my birth chart</a></div>' +
       '<div class="yy-kutu es-zam"><b>Your birth date has a sky, too</b><p>The matrix reads the calendar. The Birth Chart Report reads the planets: more than 30 pages on love, work, money and your next twelve months with dates.</p><p class="yk-dug"><a class="yk-btn2" href="/en/birth-chart-report">See what’s inside</a></p><p class="yk-saat">$9.99, paid once.</p></div>';
-    $(".yk-sonuc").innerHTML = o;
+    $(".yk-sonuc").innerHTML = o; kartGoster(m);
     son = "my destiny matrix ✨\ncenter: " + m.E + " " + AD[m.E - 1] + "\nkarmic tail: " + kod + (to ? " (" + to.textContent + " of people)" : "") + "\n\nwhat’s yours? 👉 https://astroyuvam.com/en/destiny-matrix";
   }
   function msg(x) { var M = $(".yk-msg"); M.textContent = x || ""; M.hidden = !x; }

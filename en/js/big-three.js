@@ -65,11 +65,16 @@
         "People meet " + an(y) + " first. After a while they notice the " + BN[g] + " Sun, and only the ones close to you know the " + BN[a] + " Moon.";
       o += kutu("What people notice first", R);
     }
-    o += '<div class="yk-dug"><button type="button" class="yk-btn2" data-paylas>Share my big three</button><a class="yk-btn3" href="/en/birth-chart-calculator">See my full chart</a></div>';
+    o += '<div class="ay-kart" hidden></div><div class="yk-dug"><button type="button" class="yk-btn3" data-paylas>Send as text</button><a class="yk-btn3" href="/en/birth-chart-calculator">See my full chart</a></div>';
     if (yer) o += '<p class="yk-saat">Calculated for ' + H.esc(yer) + ".</p>";
     o += '<div class="yy-kutu es-zam"><b>Want all of it, written out?</b><p>The Birth Chart Report starts with your big three and goes on for more than 30 pages: love, work, money and your next twelve months with dates.</p><p class="yk-dug"><a class="yk-btn2" href="/en/birth-chart-report">See what’s inside</a></p><p class="yk-saat">$9.99, paid once.</p></div>';
     son = "my big three ✨\n☀️ " + BN[g] + "\n🌙 " + a2.map(function (x) { return BN[x]; }).join(" or ") + (y === null ? "" : "\n⬆️ " + BN[y] + " rising") + "\n\nwhat’s yours? 👉 https://astroyuvam.com/en/sun-moon-rising";
     return o;
+  }
+  function kartEN() { function yukle(u) { return new Promise(function (ok, no) { var e = document.createElement("script"); e.src = u; e.onload = ok; e.onerror = function () { kartEN.p = null; no(); }; document.head.appendChild(e); }); } return kartEN.p || (kartEN.p = (window.AYKART ? Promise.resolve() : yukle("/nadir-kart/kart.js?v=8")).then(function () { return window.AYKARTEN || yukle("/nadir-kart/en.js?v=1"); }).then(function () { return window.AYKARTEN; })); }
+  function kartGoster(g, a, y, t, as) {
+    kartEN().then(function (E) { var R = window.AYKART.R, m = a[0], u = y === null ? m : y;
+      E.kart($(".ay-kart"), { fig: [g], renk: [R[g][0], R[g][1], R[m][2], R[u][3], R[u][2]], der: ["Sun", "Moon", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto"].map(function (k) { return H.boylam(k, t); }), as: as, kuc: "My big three", buyuk: BN[g], satir: ["Moon: " + a.map(function (x) { return BN[x]; }).join(" or ")].concat(y === null ? [] : ["Rising: " + BN[y]]), not: [y === null ? "" : "you meet the " + BN[y] + " first"].filter(Boolean), soru: "what’s yours?" }, "My big three", "my-big-three.jpg", "en_big_three_kart"); }).catch(function () {});
   }
   var son = "", F = $("form"), sk = $(".es-saatyok");
   sk.addEventListener("change", function () { $(".yk-saati").disabled = sk.checked; if (sk.checked) $(".yk-saati").value = ""; });
@@ -94,7 +99,7 @@
         if (Math.abs(yer.lat) > 66) return msg("The rising sign can’t be calculated this way beyond the polar circle. Tick “I don’t know my birth time” to see your Sun and Moon.");
         t = H.yerelUTC(p[0], p[1], p[2], +s.slice(0, 2), +s.slice(3), yer.tz); g = bk(H.boylam("Sun", t)); a = [bk(H.boylam("Moon", t))]; y = bk(H.evUclari(t, yer.lat, yer.lon)[1]);
       }
-      var S = $(".yk-sonuc"); S.innerHTML = goster(g, a, y, yer.ad); S.hidden = false;
+      var S = $(".yk-sonuc"); S.innerHTML = goster(g, a, y, yer.ad); S.hidden = false; kartGoster(g, a, y, yok ? H.yerelUTC(p[0], p[1], p[2], 12, 0, yer.tz) : t, yok ? null : H.evUclari(t, yer.lat, yer.lon)[1]);
       try { sessionStorage.setItem("ay_dogum_en", JSON.stringify({ ad: (e0 && e0.ad) || "", cins: (e0 && e0.cins) || "", tarih: T, saat: yok ? "" : s, yer: Y })); } catch (x) {}
       S.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
       if (window.gtag) window.gtag("event", "en_big_three_hesap");

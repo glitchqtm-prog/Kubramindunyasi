@@ -81,7 +81,7 @@ function ciz(j,ev){
   j.kartlar.forEach(function(k){h+='<div class="ev-kart"><div class="ev-kb">'+esc(k.baslik)+' <i class="em-m em-m'+k.mesafe+'">'+T.y[k.mesafe]+'</i></div><div class="ev-deg em-kd">'+esc(k.alt)+"</div><p>"+esc(k.metin)+"</p></div>"});
   h+="</div>";
   if(!j.saatVar)h+='<p class="ev-uyari" style="margin-top:12px">'+T.saat+"</p>";
-  h+='<div class="y-btns" style="justify-content:center"><button type="button" class="y-btn" id="em-gor">'+T.gor+'</button><button type="button" class="y-btn y-ghost" id="em-pay">'+T.pay+'</button><button type="button" class="y-btn y-ghost" id="em-tek">'+T.tekrar+"</button></div>";
+  h+='<div class="ay-kart" id="em-kart" hidden></div><div class="y-btns" style="justify-content:center"><button type="button" class="y-btn y-ghost" id="em-pay">'+T.pay+'</button><button type="button" class="y-btn y-ghost" id="em-tek">'+T.tekrar+"</button></div>";
   h+='<div class="em-evli" id="em-evli"><b>'+T.evli+'</b><div class="y-btns" style="justify-content:center;margin-top:8px"><button type="button" class="y-btn y-ghost" data-c="tuttu">'+T.evet+'</button><button type="button" class="y-btn y-ghost" data-c="tutmadi">'+T.hayir+"</button></div></div>";
   return h;
 }
@@ -90,13 +90,12 @@ function metin(){var s=S,l=s.ad.slice(0,4).join(", ");
   return EN?"my future spouse: "+T.b[s.m].toLowerCase()+", "+s.yon.ad+" of "+s.ev[0]+" 👀\nmaybe "+l+"\n\nwhere is yours from? 👉 "+ADRES
   :"evleneceğim kişi "+["yakınımdaymış","birkaç saat uzaktaymış","uzaktan geliyormuş"][s.m]+" 👀\nyönü: "+s.yon.ad+"\nşehirler: "+l+"\n\nseninki nereli? 👉 "+ADRES}
 function gonder(){olay("es_mesafe_paylas");var t=metin();if(navigator.share){navigator.share({text:t}).catch(function(){});return}window.open("https://wa.me/?text="+encodeURIComponent(t),"_blank","noopener")}
+function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=8"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+var KB=EN?[["Close","by"],["A road","away"],["Coming from","far away"]]:[["Yakınımda",""],["Arada","yol var"],["Uzaktan","geliyor"]],KS=EN?["we've probably stood in the same line","a few hours by road, I'd go","I should probably start packing"]:["belki aynı markette sıraya girmişizdir","birkaç saatlik yol, ben giderim","bavulu hazırlasam iyi olacak"];
 function gorsel(){olay("es_mesafe_gorsel");
-  var s=S,W=1080,H=1350,f='font-family="Georgia,Times New Roman,serif"',g='font-family="Segoe UI,system-ui,Arial,sans-serif"',l=(s.m?[]:[s.ev[0]]).concat(s.L.map(function(x){return x.c[0]})).slice(0,5).join(" · ");
-  var v='<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+" "+H+'"><rect width="'+W+'" height="'+H+'" fill="#060a17"/><text x="540" y="92" text-anchor="middle" '+g+' font-size="30" letter-spacing="5" fill="#d9b96a">'+esc(T.kart.toLocaleUpperCase(EN?"en":"tr"))+'</text><text x="540" y="182" text-anchor="middle" '+f+' font-size="70" fill="#f7eedb">'+esc(T.b[s.m])+'</text><g transform="translate(80 215)">'+harita(s.ev,s.m,s.yon.derece,s.L,920,920,esc(s.ev[0]))+'</g><text x="540" y="1200" text-anchor="middle" '+g+' font-size="'+(l.length>52?28:34)+'" fill="#f0e6d2">'+esc(l)+'</text><text x="540" y="1290" text-anchor="middle" '+f+' font-size="34" letter-spacing="3" fill="#d9b96a">✦ ASTRO YUVAM</text></svg>';
-  var im=new Image();im.onload=function(){var c=document.createElement("canvas");c.width=W;c.height=H;c.getContext("2d").drawImage(im,0,0);c.toBlob(function(b){if(!b)return gonder();var d=new File([b],EN?"future-spouse.png":"evlenecegim-kisi.png",{type:"image/png"});
-    if(navigator.canShare&&navigator.canShare({files:[d]}))navigator.share({files:[d],text:metin()}).catch(function(){});
-    else{var a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=d.name;document.body.appendChild(a);a.click();a.remove()}},"image/png")};
-  im.onerror=gonder;im.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(v);
+  var s=S,kap=document.getElementById("em-kart"),l=(s.m?[]:[s.ev[0]]).concat(s.L.map(function(x){return x.c[0]})).slice(0,4).join(", "),r=[1,2,8][s.m],q=[6,9,3][s.m];
+  kartBetik().then(function(){var C=window.AYKART;return C.svgResim('<svg xmlns="http://www.w3.org/2000/svg" width="920" height="920" viewBox="0 0 920 920">'+harita(s.ev,s.m,s.yon.derece,s.L,920,920,esc(s.ev[0]))+"</svg>").then(function(im){
+    return C.yerlestir(kap,C.kart({halka:false,renk:[C.R[r][0],C.R[r][1],C.R[q][2],C.R[q][3],C.R[q][2]],kuc:EN?"My future spouse":"Evleneceğim kişi",buyuk:KB[s.m][0],buyuk2:KB[s.m][1],cizim:function(x,R,k){C.mercek(x,im,k.x,k.y,k.h/2-14)},soz:KS[s.m],sayi:[[EN?"direction":"yönü",s.yon.ad]],not:[(EN?"maybe ":"belki ")+l],soru:EN?"where is yours from?":"seninki nereli?"},"/nadir-kart/"),EN?"My future spouse":"Evleneceğim kişi nereli",EN?"future-spouse.jpg":"evlenecegim-kisi.jpg","es_mesafe_kart")})}).catch(function(){});
 }
 function bas(){
   var f=$("em-form");if(!f)return;var m=$("em-msg"),d=f.querySelector("button[type=submit]");
@@ -113,7 +112,7 @@ function bas(){
       fetch(API,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(a)}).then(function(r){return r.json()}).then(function(j){
         d.disabled=false;if(!j||!j.ok){m.textContent=(j&&j.errors&&j.errors.join(" "))||(j&&j.mesaj)||T.hata;return}
         m.textContent="";var o=$("em-sonuc");o.innerHTML=ciz(j,ev);o.hidden=false;
-        $("em-pay").onclick=gonder;$("em-gor").onclick=gorsel;$("em-tek").onclick=function(){f.reset();f.saat.disabled=false;["tarih","saat","yer"].forEach(function(n){try{f[n].dispatchEvent(new Event("change",{bubbles:true}))}catch(x){}});o.hidden=true;f.scrollIntoView({behavior:"smooth",block:"center"})};
+        $("em-pay").onclick=gonder;gorsel();$("em-tek").onclick=function(){f.reset();f.saat.disabled=false;["tarih","saat","yer"].forEach(function(n){try{f[n].dispatchEvent(new Event("change",{bubbles:true}))}catch(x){}});o.hidden=true;f.scrollIntoView({behavior:"smooth",block:"center"})};
         $("em-evli").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;olay("es_mesafe_"+b.getAttribute("data-c")+"_"+["yakin","orta","uzak"][S.m]);this.innerHTML="<b>"+T.tsk+"</b>"});
         o.scrollIntoView({behavior:"smooth",block:"start"});olay("es_mesafe_hesapla");
       }).catch(function(){d.disabled=false;m.textContent=T.bag});

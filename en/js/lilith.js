@@ -142,6 +142,7 @@
   function kart(b, deg, metin, alt, ana) { return '<div class="li-kart' + (ana ? " ana" : "") + '"><div class="li-kb">' + esc(b) + '</div><div class="li-deg">' + deg + "</div>" + (metin ? "<p>" + esc(metin) + "</p>" : "") + (alt ? '<p class="li-kucuk">' + alt + "</p>" : "") + "</div>"; }
 
   /* ---------- sonuç ---------- */
+  function kartEN() { function yukle(u) { return new Promise(function (ok, no) { var e = document.createElement("script"); e.src = u; e.onload = ok; e.onerror = function () { kartEN.p = null; no(); }; document.head.appendChild(e); }); } return kartEN.p || (kartEN.p = (window.AYKART ? Promise.resolve() : yukle("/nadir-kart/kart.js?v=8")).then(function () { return window.AYKARTEN || yukle("/nadir-kart/en.js?v=1"); }).then(function () { return window.AYKARTEN; })); }
   function sonuc(k, g, N, jd) {
     var out = $(".li-sonuc", k), lm = ortalama(jd), lt = window.Astronomy ? gercek(jd) : null, bm = sg(lm), bt = lt != null ? sg(lt) : null;
     var ev = N ? evBul(N, lm) : null, saat = !!(N && N.cusp);
@@ -196,12 +197,13 @@
         return "<li><time>" + trT(dateOf(o.jd)) + "</time><div><b>Transit Lilith, natal " + esc(o.a) + "</b><span>" + esc(TRANSIT[o.a] || "") + "</span></div></li>";
       }).join("") + "</ol>";
     }
-    var ozet = "Lilith'im " + BN[bm] + (ev ? ", " + ev + "H" : "");
+    var ozet = "My Lilith is in " + BN[bm] + (ev ? ", house " + ev : "");
     out.innerHTML = '<div class="li-ust"><div class="li-cark">' + cark(N, lm, lt) + '<p class="li-kucuk" style="text-align:center">' + LIL + " mean Lilith" + (lt != null && Math.abs(fark(lt, lm)) > 4 ? " · grey: true Lilith" : "") + (N && N.cusp ? " · Ascendant on the left" : "") + '</p></div><div class="li-kartlar">' + h.join("") + "</div></div>" +
       (!saat ? '<p class="li-not">Add your birth time and place to see which house Lilith is in and the aspects it makes to your planets.</p>' : "") +
       aciHtml + trHtml + donHtml +
-      '<div class="li-btns"><button type="button" class="li-btn li-paylas">Share my result</button><a class="li-btn li-ghost" href="/en/birth-chart-calculator">See my full birth chart →</a></div>';
+      '<div class="ay-kart" hidden></div><div class="li-btns"><button type="button" class="li-btn li-ghost li-paylas">Send as text</button><a class="li-btn li-ghost" href="/en/birth-chart-calculator">See my full birth chart →</a></div>';
     out.hidden = false;
+    kartEN().then(function (E) { var A = ["Güneş", "Ay", "Merkür", "Venüs", "Mars", "Jüpiter", "Satürn", "Uranüs", "Neptün", "Plüton"], der = N ? A.filter(function (a) { return N.p[a]; }).map(function (a) { return N.p[a].lon; }) : [], g = N && N.p["Güneş"] ? Math.floor(N.p["Güneş"].lon / 30) : null; E.sign($(".ay-kart", out), "lilith", { i: bm, g: g, a: g, der: der.concat(der.length ? [] : [lm]), as: N ? N.asc : null, not: [ev ? "in my house " + ev : "", g == null ? "" : "Sun in " + BN[g]].filter(Boolean) }); }).catch(function () {});
     $(".li-paylas", out).onclick = function () { var m = ozet + ". What’s your Lilith sign? astroyuvam.com/en/black-moon-lilith-calculator"; if (navigator.share) navigator.share({ text: m }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(m).then(function () { $(".li-paylas", out).textContent = "Copied ✓"; }); };
     out.scrollIntoView({ behavior: "smooth", block: "start" });
     if (window.gtag) gtag("event", "lilith_hesap", { ev: ev ? "var" : "yok" });

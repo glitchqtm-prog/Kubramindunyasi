@@ -177,6 +177,7 @@
     var W = 1080, Y = 1920, x = c.getContext("2d"), o = Math.max(W / im.naturalWidth, Y / im.naturalHeight), w = im.naturalWidth * o, h = im.naturalHeight * o, F = '-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif'; c.width = W; c.height = Y;
     x.drawImage(im, (W - w) / 2, (Y - h) / 2, w, h);
     x.font = "600 54px " + F; x.textAlign = "center"; x.textBaseline = "middle";
+    x.save(); x.font = "700 34px " + F; x.fillStyle = "rgba(255,255,255,.2)"; [[150, 90], [560, 120], [950, 80], [80, 640], [1010, 620], [110, 1180], [980, 1170], [250, 1660], [820, 1680]].forEach(function (p) { x.save(); x.translate(p[0], p[1]); x.rotate(-.42); x.fillText("astroyuvam.com", 0, 0); x.restore(); }); x.restore();
     var L = [], s = "", S = yazi.split(" "), tm = x.measureText(yazi).width, en = tm > 700 ? Math.min(760, tm / Math.ceil(tm / 700) + 90) : 700; S.forEach(function (q) { var d = s ? s + " " + q : q; if (x.measureText(d).width > en && s) { L.push(s); s = q; } else s = d; }); L.push(s);
     var y0 = 1430 - (L.length - 1) * 42; x.fillStyle = "#fff"; L.forEach(function (l, i) { var g = x.measureText(l).width + 56; kutu(W / 2 - g / 2, y0 + i * 84 - 43, g, 86, 18); });
     x.fillStyle = "#111"; L.forEach(function (l, i) { x.fillText(l, W / 2, y0 + i * 84 + 2); });
@@ -189,13 +190,23 @@
   function bas(gl, et, ad, dr) { return '<div class="yk-bas"><span class="yk-gl" aria-hidden="true">' + gl + '</span><div><div class="yk-et">' + et + '</div><div class="yk-ad">' + ad + '</div><div class="yk-dr">' + dr + "</div></div></div>"; }
   function sor(q) { return '<div class="yy-kutu es-tut"><b>' + q + '</b><p class="yk-dug"><button type="button" class="yk-btn3" data-tut="1">Yes, it matches</button><button type="button" class="yk-btn3" data-tut="0">No, not really</button></p></div>'; }
   function liste(L) { return '<ul class="es-l">' + L.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>"; }
+  function kartEN() { function yukle(u) { return new Promise(function (ok, no) { var e = document.createElement("script"); e.src = u; e.onload = ok; e.onerror = function () { kartEN.p = null; no(); }; document.head.appendChild(e); }); } return kartEN.p || (kartEN.p = (window.AYKART ? Promise.resolve() : yukle("/nadir-kart/kart.js?v=8")).then(function () { return window.AYKARTEN || yukle("/nadir-kart/en.js?v=1"); }).then(function () { return window.AYKARTEN; })); }
+  function kartGoster(tur, v) {
+    kartEN().then(function (E) { var C = window.AYKART, h = v.h, der = h ? ["Sun", "Moon", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto"].filter(function (k) { return h.p[k]; }).map(function (k) { return h.p[k].l; }) : [], S;
+      if (tur === "burc") { S = burcSirala(h); return E.sign($(".ay-kart"), "spouse", { i: S[0].b, g: S[1] ? S[1].b : S[0].b, a: S[1] ? S[1].b : S[0].b, der: der, not: S[1] ? ["second guess: " + BN[S[1].b]] : [] }); }
+      if (tur === "is") { S = isSirala(h); var ad = AL[S[0].a][0].replace(",", "").split(" "); return C.yerlestir($(".ay-kart"), C.arac("is", { i: h.b4, g: h.b7, a: S[0].a, der: der, kuc: "My future spouse’s job", buyuk: ad[0], buyuk2: ad.slice(1).join(" "), soz: ["they’ll run our house like a meeting", "I’ll sneeze once and get three questions", "I’m never winning an argument", "they’ll haggle, I’ll carry the bags", "they’ll split the bill in their head", "nothing in our house stays broken for long", "I’ll feel safe walking home at night", "they’re picking the paint colors", "“just a minute” will mean two hours", "my friends will text them instead of me", "I’m never cooking again", "they’ll knock on the walls before we buy the house"][S[0].a], not: ["second guess: " + AL[S[1].a][0].toLowerCase()], soru: "what does yours do?" }, "/nadir-kart/"), "My future spouse’s job", "future-spouse-job.jpg", "en_es_is_kart"); }
+      var y = v.d.kartlar.filter(function (k) { return k.tur === "yedinci"; })[0], s = v.d.kartlar.filter(function (k) { return k.tur === "serendip"; })[0]; if (!y || !y.ev) return;
+      var r = (y.ev + 2) % 12, q = (r + 4) % 12, D = [], O = [], i; for (i = 1; i <= 12; i++) { D.push((70 + (i - y.ev) * 30 + 720) % 360); O.push(i === y.ev ? 36 : 14); }
+      E.kart($(".ay-kart"), { gorsel: ["konum"], renk: [C.R[r][0], C.R[r][1], C.R[q][2], C.R[r][3], C.R[q][2]], kuc: "Where I’ll meet my spouse", buyuk: [["Without","looking"], ["While","shopping"], ["Around the","corner"], ["Through","family"], ["Somewhere","fun"], ["At","work"], ["Through","a friend"], ["During","a big change"], ["On a","trip"], ["In my","career circle"], ["In a","friend group"], ["Somewhere","quiet"]][y.ev - 1][0], buyuk2: [["Without","looking"], ["While","shopping"], ["Around the","corner"], ["Through","family"], ["Somewhere","fun"], ["At","work"], ["Through","a friend"], ["During","a big change"], ["On a","trip"], ["In my","career circle"], ["In a","friend group"], ["Somewhere","quiet"]][y.ev - 1][1], soz: ["please not on a day I’m wearing pajamas outside", "I guess I need to shop more often", "my mom was right, I should go out more", "no more excuses to skip family dinners", "I’m done saying “I’ll stay in tonight”", "I’m dressing up for work tomorrow", "friends, please introduce me to people", "I’ll be extra nice to the new neighbors", "bag packed, just missing a ticket", "turning my camera on in every meeting now", "I’m not canceling on the group chat again", "it’ll be the day I didn’t brush my hair"][y.ev - 1], not: s && s.yer ? ["thanks to " + s.yer.charAt(0).toLowerCase() + s.yer.slice(1)] : [], soru: "where’s yours?", der: D, boy: O }, "Where I’ll meet my spouse", "where-we-meet.jpg", "en_nerede_kart");
+    }).catch(function () {});
+  }
   var DUG = '<div class="yk-dug"><button type="button" class="yk-btn2" data-paylas>Send to a friend</button>';
   var RAPOR = '<div class="yy-kutu es-zam"><b>Curious about the rest of your chart?</b><p>Your Birth Chart Report has a whole chapter on how you love and the partner you keep meeting, plus your next twelve months with dates. More than 30 pages, written for your chart.</p><p class="yk-dug"><a class="yk-btn2" href="/en/birth-chart-report">See what’s inside</a></p><p class="yk-saat">$9.99, paid once.</p></div>';
   function saatsiz(x) { return '<p class="ev-uyari">' + x + " Your birth certificate or a parent is the best place to find it.</p>"; }
   function gosterBurc(h, yer) {
     var S = burcSirala(h), a = S[0], b = S[1], c = S[2], top = S.reduce(function (x, y) { return x + y.n.length; }, 0), o;
     o = bas(GL[a.b] + VS, "Strongest sign", BN[a.b], (a.n.length === 1 ? "your heaviest indicator is here" : a.n.length + " of your " + top + " indicators are here") + (yer ? " · " + esc(yer.ad) : ""));
-    o += '<p class="yk-kisa">' + esc(yazi("#fs-" + SL[a.b] + " p")) + ' <a href="#fs-' + SL[a.b] + '">Read more</a></p>' + liste(a.n);
+    o += '<p class="yk-kisa">' + esc(yazi("#fs-" + SL[a.b] + " p")) + ' <a href="#fs-' + SL[a.b] + '">Read more</a></p><div class="ay-kart" hidden></div>' + liste(a.n);
     if (b) o += '<div class="yk-ucler es-iki">' + [b, c].filter(Boolean).map(function (x, i) { return '<a class="yk-uc" href="#fs-' + SL[x.b] + '"><i>' + (i ? "Third" : "Second") + " sign</i><b><span aria-hidden=\"true\">" + GL[x.b] + VS + "</span>" + BN[x.b] + "</b><small>" + esc(x.n[0]) + "</small></a>"; }).join("") + "</div>";
     o += '<div class="yy-kutu nb-es"><b>Is there someone on your mind?</b><p>Add their birth date and we’ll compare it with the signs in your chart.</p><label>Their birth date<input type="date" class="es-t2" data-dg min="1900-01-01" max="2030-12-31" aria-label="Their birth date"></label><div class="nb-r2 es-r2" aria-live="polite"></div></div>';
     if (!h.saat) o += saatsiz("Without a birth time we could only read Venus, Mars and Juno. Add your time and birthplace and your marriage house joins in.");
@@ -207,7 +218,7 @@
     var S = isSirala(h), a = S[0], y = AL[a.a], n = h.i4.map(function (x) { return G[x]; }), o;
     var nn = n.length > 1 ? n.slice(0, -1).join(", ") + " and " + n[n.length - 1] : n[0];
     o = '<div class="es-is"><div class="yk-et">Your spouse’s strongest field</div><div class="yk-ad">' + y[0] + "</div><p>For example: " + y[1] + ".</p></div>" +
-      '<p class="yk-kisa">' + esc(yazi("#fs-" + SL[h.b4] + " p")) + ' <a href="#fs-' + SL[h.b4] + '">Read more</a></p>' +
+      '<p class="yk-kisa">' + esc(yazi("#fs-" + SL[h.b4] + " p")) + ' <a href="#fs-' + SL[h.b4] + '">Read more</a></p><div class="ay-kart" hidden></div>' +
       '<div class="yk-ucler es-iki">' + [S[1], S[2]].map(function (x, i) { return '<div class="yk-uc"><i>' + (i ? "Third" : "Second") + " possibility</i><b>" + AL[x.a][0] + "</b><small>" + AL[x.a][1] + "</small></div>"; }).join("") + "</div>" +
       '<div class="yy-kutu"><b>Where does your chart say this?</b><p>Your 4th house is in ' + BN[h.b4] + ". Its ruler, " + G[h.y4] + ", is in " + BN[h.p[h.y4].b] + " in your " + sira(h.p[h.y4].ev) + " house. " + (n.length ? "You have " + nn + " in the 4th house, so " + (n.length > 1 ? "those themes come" : "that theme comes") + " into their work." : "Your 4th house is empty, so the ruler does the talking.") + " The planet that describes your spouse is " + G[h.y7] + ", in " + BN[h.p[h.y7].b] + ".</p>" + (yer ? '<p class="yk-saat">Calculated for ' + esc(yer.ad) + ".</p>" : "") + "</div>" +
       sor("Already married? Does your spouse work in one of these fields?") + DUG + '<a class="yk-btn3" href="/en/what-zodiac-sign-will-i-marry">What’s their sign?</a></div>' + RAPOR;
@@ -266,7 +277,7 @@
     });
     if (!d.saatVar) h += saatsiz("Without a birth time the houses are counted from your Sun sign and the Vertex is left out. Your birth time makes the place exact.");
     son = { m: "where I’ll meet the person I’m going to marry 😳\n📍 " + by.yedinci.yer.toLowerCase().replace(/\bi\b/g, "I") + (by.serendip ? "\n🍀 what brings us together: " + by.serendip.yer.toLowerCase() : "") + "\n\nwhere will you meet yours? 👉 " };
-    return h + (d.yer ? '<p class="yk-saat">Calculated for ' + esc(d.yer) + ".</p>" : "") + sor("Already married? Is this how you met?") + DUG + '<a class="yk-btn3" href="/en/future-spouse-calculator">See their photo</a></div>' + RAPOR;
+    son.d = d; return h + '<div class="ay-kart" hidden></div>' + (d.yer ? '<p class="yk-saat">Calculated for ' + esc(d.yer) + ".</p>" : "") + sor("Already married? Is this how you met?") + DUG + '<a class="yk-btn3" href="/en/future-spouse-calculator">See their photo</a></div>' + RAPOR;
   }
 
   var F = $("form"), sk = $(".es-saatyok"), e0 = null;
@@ -287,7 +298,7 @@
     }
     var b = $("button[type=submit]"), eski = b.textContent, S = $(".yk-sonuc"); b.disabled = true; b.textContent = "Reading your chart…";
     function bitir(ic) {
-      S.innerHTML = ic; if (TUR === "kart") fotoGetir();
+      S.innerHTML = ic; if (TUR === "kart") fotoGetir(); else kartGoster(TUR, son);
       try { sessionStorage.setItem("ay_dogum_en", JSON.stringify({ ad: $(".ef-ad") ? $(".ef-ad").value.trim() : (e0 && e0.ad) || "", cins: kim ? kim.value : (e0 && e0.cins) || "", tarih: T, saat: yok ? "" : s, yer: Y })); } catch (x) {}
       S.hidden = false; S.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); olc("hesap");
     }

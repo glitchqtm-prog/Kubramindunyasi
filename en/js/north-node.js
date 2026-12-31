@@ -42,6 +42,7 @@
   function burc(t) { var m = t / 6e4, i = GEC.length - 1; while (i > 0 && GEC[i][0] > m) i--; return i; }
   function donusler(t) { var P = 360 / (1934.1362891 / 36525), l = []; for (var k = 1; k <= 4; k++) { var x = new Date(t + k * P * GUN); l.push([x.getTime(), AY[x.getUTCMonth()] + " " + x.getUTCFullYear(), Math.floor(k * P / 365.2425)]); } return l; }
   function kutu(b, p) { return '<div class="yy-kutu"><b>' + b + "</b><p>" + p + "</p></div>"; }
+  function kartEN() { function yukle(u) { return new Promise(function (ok, no) { var e = document.createElement("script"); e.src = u; e.onload = ok; e.onerror = function () { kartEN.p = null; no(); }; document.head.appendChild(e); }); } return kartEN.p || (kartEN.p = (window.AYKART ? Promise.resolve() : yukle("/nadir-kart/kart.js?v=8")).then(function () { return window.AYKARTEN || yukle("/nadir-kart/en.js?v=1"); }).then(function () { return window.AYKARTEN; })); }
   var son = "";
   function goster(p, s, yer, q) {
     var tz = yer ? yer.tz : bizimTz(), t = H.yerelUTC(p[0], p[1], p[2], s ? +s.slice(0, 2) : 12, s ? +s.slice(3) : 0, tz), d = burc(t), n = GEC[d][1], g = (n + 6) % 12, b = boylam(t), not = "", o;
@@ -66,9 +67,10 @@
         f >= 78 && f <= 102 ? "Your nodes pull in different directions. You may push each other to grow in ways neither of you planned, and it won’t always feel comfortable." :
         "You’re growing in different directions, and that’s fine. Read their sign below and you’ll see what they’re working on."));
     }
-    o += '<div class="yk-dug"><button type="button" class="yk-btn2" data-paylas>Share my North Node</button><a class="yk-btn3" href="/en/birth-chart-calculator">See my full chart</a></div>' +
+    o += '<div class="ay-kart" hidden></div><div class="yk-dug"><button type="button" class="yk-btn3" data-paylas>Send as text</button><a class="yk-btn3" href="/en/birth-chart-calculator">See my full chart</a></div>' +
       '<div class="yy-kutu es-zam"><b>Your North Node in the rest of your chart</b><p>The Birth Chart Report has a whole chapter on where your life is pointing, read together with your Saturn, your houses and your next twelve months. More than 30 pages.</p><p class="yk-dug"><a class="yk-btn2" href="/en/birth-chart-report">See what’s inside</a></p><p class="yk-saat">$9.99, paid once.</p></div>';
     $(".yk-sonuc").innerHTML = o;
+    kartEN().then(function (E) { E.sign($(".ay-kart"), "node", { i: n, g: g, a: g, der: ["Sun", "Moon", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto"].map(function (k) { return H.boylam(k, t); }), as: c ? c[1] : null, not: ["what I already know: " + BN[g]] }); }).catch(function () {});
     son = "my nodes ✨\nnorth node: " + BN[n] + "\nsouth node: " + BN[g] + "\n\nwhat’s yours? 👉 https://astroyuvam.com/en/north-node-calculator";
   }
   var F = $("form"), e0 = null;

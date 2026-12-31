@@ -119,6 +119,11 @@
   }
 
   /* ---------- sonuç ---------- */
+  function kartEN() { function yukle(u) { return new Promise(function (ok, no) { var e = document.createElement("script"); e.src = u; e.onload = ok; e.onerror = function () { kartEN.p = null; no(); }; document.head.appendChild(e); }); } return kartEN.p || (kartEN.p = (window.AYKART ? Promise.resolve() : yukle("/nadir-kart/kart.js?v=8")).then(function () { return window.AYKARTEN || yukle("/nadir-kart/en.js?v=1"); }).then(function () { return window.AYKARTEN; })); }
+  function kartGoster(out, N, ven, ju) {
+    kartEN().then(function (E) { var C = window.AYKART, d = N.cusp ? sg(N.cusp[6]) : null, v = ven ? sg(ven.lon) : sg(ju), i = d == null ? v : d, u = sg(ju), der = ["Güneş", "Ay", "Merkür", "Venüs", "Mars", "Jüpiter", "Satürn", "Uranüs", "Neptün", "Plüton"].filter(function (a) { return N.p[a]; }).map(function (a) { return N.p[a].lon; });
+      E.kart($(".ay-kart", out), { gorsel: ["yuzuk"], en: 900, renk: [C.R[i][0], C.R[i][1], C.R[v][2], C.R[u][3], C.R[u][2]], kuc: d == null ? "My love language" : "My marriage house", buyuk: BN[i], soz: E.S.juno[1][i], sayi: [["Venus", BN[v]], ["Juno", BN[u]]], soru: "what’s yours?", der: der, as: N.asc }, "My marriage indicators", "my-marriage-indicators.jpg", "en_evlilik_kart"); }).catch(function () {});
+  }
   function sonuc(k, j, g) {
     var N = hazirla(j), out = $(".ev-sonuc", k), saat = !!N.cusp;
     var p = g.birthDate.split("-"), hh = g.birthTime ? g.birthTime.split(":") : ["12", "00"], of = trOfset(+p[0], +p[1], +p[2]);
@@ -137,7 +142,7 @@
     }
     if (ven) kartlar.push(kart("Venus: your love language", konum(ven.lon) + (saat ? " · " + ven.ev + "H" : ""), T.venus[BN[sg(ven.lon)]], ""));
     kartlar.push(kart("Juno: the marriage asteroid", konum(ju) + (saat ? " · " + evBul(N, ju) + "H" : ""), T.juno[BN[sg(ju)]], "Juno describes what you need from marriage in the long run."));
-    ozet.push("My Venus: " + (ven ? BN[sg(ven.lon)] : "?"), "Juno'm " + BN[sg(ju)]);
+    ozet.push("My Venus: " + (ven ? BN[sg(ven.lon)] : "?"), "My Juno: " + BN[sg(ju)]);
     var partner = $(".ev-partner", k).value, pHtml = "";
     if (partner !== "" && saat) {
       var ps = +partner, ds = sg(N.cusp[6]), ayni = ps === ds, el = ps % 4 === ds % 4, zit = norm((ps - ds) * 30) === 180;
@@ -146,10 +151,10 @@
     var ekler = [];
     if (saat) { if (ven) ekler.push({ l: ven.lon, g: "♀" + VS, renk: "#f3b6c8" }); ekler.push({ l: ju, g: "⚵", renk: "#a99cf0" }); ekler.push({ l: vertex(N.asc, N.mc, jd), g: "Vx", renk: "#8fd8b0" }); }
     out.innerHTML = (saat ? "" : '<div class="ev-uyari">Because you didn\'t enter a birth time, your 7th house, its ruler and the Vertex couldn\'t be calculated. Venus and Juno still tell you a lot; add your birth time for the full result.</div>') +
-      (saat ? '<div class="ev-ust"><div class="ev-cark">' + cark(N, ekler) + '<div class="ev-lej"><span style="color:#f3b6c8">♀' + VS + ' Venus</span><span style="color:#a99cf0">⚵ Juno</span><span style="color:#8fd8b0">Vx Vertex</span><span style="color:#e7cf95">▮ 7th house</span></div></div><div class="ev-kartlar">' + kartlar.slice(0, 2).join("") + "</div></div>" + '<div class="ev-kartlar ev-iki">' + kartlar.slice(2).join("") + "</div>" : '<div class="ev-kartlar ev-iki">' + kartlar.join("") + "</div>") + pHtml +
+      (saat ? '<div class="ev-ust"><div class="ev-cark">' + cark(N, ekler) + '<div class="ev-lej"><span style="color:#f3b6c8">♀' + VS + ' Venus</span><span style="color:#a99cf0">⚵ Juno</span><span style="color:#8fd8b0">Vx Vertex</span><span style="color:#e7cf95">▮ 7th house</span></div></div><div class="ev-kartlar">' + kartlar.slice(0, 2).join("") + "</div></div>" + '<div class="ev-kartlar ev-iki">' + kartlar.slice(2).join("") + "</div>" : '<div class="ev-kartlar ev-iki">' + kartlar.join("") + "</div>") + '<div class="ay-kart" hidden></div>' + pHtml +
       (saat ? '<div class="ev-zaman-b">Your strongest periods for relationships in the next 6 years</div><ol class="ev-zaman"><li class="yuk">Calculating…</li></ol><p class="ev-kucuk">These dates don\'t guarantee a marriage; they show the periods when the sky supports relationships most. Eclipses and Saturn periods aren\'t easy, but they are decisive.</p>' : "") +
       '<div class="ev-btns"><button type="button" class="ev-btn ev-paylas">Share my result</button><a class="ev-btn ev-ghost" href="/en/zodiac-compatibility-test">Try the compatibility test →</a></div>';
-    out.hidden = false;
+    out.hidden = false; kartGoster(out, N, ven, ju);
     $(".ev-paylas", out).onclick = function () { var m = ozet.join(", ") + ". What do the marriage indicators in your chart say? astroyuvam.com/en/marriage-indicators-in-the-birth-chart"; if (navigator.share) navigator.share({ text: m }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(m).then(function () { $(".ev-paylas", out).textContent = "Copied ✓"; }); };
     if (saat) yukle("/astronomy.browser.min.js").then(function () {
       var E = zaman(N), ol = $(".ev-zaman", out);

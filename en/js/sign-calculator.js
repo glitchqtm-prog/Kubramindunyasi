@@ -73,6 +73,12 @@
     function ofs(tz, t) { var o = H.ofset(tz, t), a = Math.abs(o); return (o < 0 ? "−" : "+") + Math.floor(a / 60) + (a % 60 ? ":" + H.pad(a % 60) : ""); }
     function goster(h) { S.innerHTML = h; S.hidden = false; var t2 = $(".sc-t2"); if (t2) t2.addEventListener("change", function () { esBak(t2.value); }); S.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
 
+    function kartEN() { function yukle(u) { return new Promise(function (ok, no) { var e = document.createElement("script"); e.src = u; e.onload = ok; e.onerror = function () { kartEN.p = null; no(); }; document.head.appendChild(e); }); } return kartEN.p || (kartEN.p = (window.AYKART ? Promise.resolve() : yukle("/nadir-kart/kart.js?v=8")).then(function () { return window.AYKARTEN || yukle("/nadir-kart/en.js?v=1"); }).then(function () { return window.AYKARTEN; })); }
+    function kartKoy(L) { // L: [[tür, burç, notlar]]
+      kartEN().then(function (E) { var D = S.querySelectorAll(".ay-kart"), t = ben.t, der = ["Sun", "Moon", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto"].map(function (g) { return H.boylam(g, t); }), g = Math.floor(der[0] / 30), m = Math.floor(der[1] / 30);
+        L.forEach(function (x, k) { if (D[k]) E.sign(D[k], x[0], { i: x[1], g: x[0] === "moon" ? g : m, a: g === x[1] ? m : g, der: der, as: x[3], not: x[2] }); }); }).catch(function () {});
+    }
+
     /* ---------- yükselen ---------- */
     function yukselenYaz(p, T, yer) {
       if (Math.abs(yer.lat) > 66) return msg("Above the polar circle some signs never rise, so this calculator can't give a reliable result for that place.");
@@ -81,7 +87,7 @@
         return goster('<div class="sc-et">Rising signs on ' + gun(l[0].a + 36e5, yer.tz) + " in " + H.esc(yer.ad) + '</div><p class="sc-metin">Without a birth time all twelve are possible, but each one only rose for a while. Ask your family whether it was morning, lunchtime or night, then read the two or three signs around it.</p><ul class="sc-saatler">' + l.map(function (x) { return "<li><span>" + saat(x.a, yer.tz) + " – " + saat(x.z, yer.tz) + "</span>" + bag("rising", x.b) + "</li>"; }).join("") + "</ul>" + son(yer));
       }
       var t = H.yerelUTC(p[0], p[1], p[2], T[0], T[1], yer.tz), a = H.yukselen(t, yer.lat, yer.lon), i = Math.floor(a / 30), once = H.sinir(t, yer.lat, yer.lon, -1), sonra = H.sinir(t, yer.lat, yer.lon, 1); ben = { t: t, ad: BN[i] };
-      var h = bas("Your rising sign", i, "Ascendant at " + H.derece(a) + " " + BN[i]) + metin("rising", i);
+      var h = bas("Your rising sign", i, "Ascendant at " + H.derece(a) + " " + BN[i]) + metin("rising", i) + '<div class="ay-kart" hidden></div>';
       if (once && sonra) {
         var io = Math.floor(H.yukselen(once - 3e4, yer.lat, yer.lon) / 30), is = Math.floor(H.yukselen(sonra + 3e4, yer.lat, yer.lon) / 30), b0 = t - once, s0 = sonra - t, y = Math.min(b0, s0), k = b0 < s0 ? io : is;
         h += '<div class="sc-kutu2"><b>How sure are you about the time?</b><div class="sc-yol"><span style="left:' + (100 * b0 / (sonra - once)).toFixed(1) + '%"></span></div><div class="sc-uclar"><span>' + saat(once, yer.tz) + "<small>" + BN[io] + " ended</small></span><span>" + saat(sonra, yer.tz) + "<small>" + BN[is] + " began</small></span></div><p>" +
@@ -89,7 +95,7 @@
       }
       var g = Math.floor(H.boylam("Sun", t) / 30), m = Math.floor(H.boylam("Moon", t) / 30), r = YON[i], rb = Math.floor(H.boylam(r, t) / 30);
       h += '<div class="sc-ucler">' + kart("Sun sign", "☉", BN[g], "who you are", "/en/" + sl(g)) + kart("Moon sign", "☽", BN[m], "how you feel", "/en/moon-sign#moon-" + sl(m)) + kart("Chart ruler", "✦", r, "in " + BN[rb], "/en/what-is-a-birth-chart") + "</div>";
-      goster(h + son(yer, 1));
+      goster(h + son(yer, 1)); kartKoy([["rising", i, ["Sun in " + BN[g] + ", Moon in " + BN[m]], a]]);
     }
 
     /* ---------- Ay ve öbür noktalar ---------- */
@@ -100,7 +106,7 @@
       if (iki) {
         var g = gecis(n, t0, t1), b0 = B(n, t0), b1 = B(n, t1);
         h = '<div class="sc-et">Your ' + AD[n] + ' sign</div><div class="sc-ad">' + BN[b0] + " or " + BN[b1] + "</div>" + kutu(AD[n] + " changed signs that day", "Before " + (n === "moon" || n === "venus" || n === "mars" ? saat(g, tz) : "about " + saat(Math.round(g / 36e5) * 36e5, tz)) + " it was in " + bag(n, b0) + ", after that in " + bag(n, b1) + ". Add your birth time and place for one answer. If you can't find the time, read both and see which one sounds like you.");
-      } else h = bas("Your " + AD[n] + " sign", i, IS[n] + VS + " " + (T ? H.derece(l) + " " : "") + BN[i] + (retro ? " · retrograde" : "") + (ev ? " · " + sira(ev) + " house" : T || n === "moon" ? "" : " · your date was enough")) + metin(n, i);
+      } else h = bas("Your " + AD[n] + " sign", i, IS[n] + VS + " " + (T ? H.derece(l) + " " : "") + BN[i] + (retro ? " · retrograde" : "") + (ev ? " · " + sira(ev) + " house" : T || n === "moon" ? "" : " · your date was enough")) + metin(n, i) + '<div class="ay-kart" hidden></div>';
       if (ev && document.getElementById(n + "-house-" + ev)) h += kutu(AD[n] + " in your " + sira(ev) + " house", H.esc(document.getElementById(n + "-house-" + ev).textContent));
       return { h: h + (iki ? "" : ozel(n, t, i, l, tz)), t: t, i: i, iki: iki };
     }
@@ -135,6 +141,7 @@
         if (N === "rising") return yukselenYaz(p, T, yer);
         var l = N.split(" ").map(function (n) { return noktaYaz(n, p, T, yer); }); ben = { t: l[0].t, i: l[0].i, ad: l.some(function (x) { return x.iki; }) ? null : l.map(function (x) { return BN[x.i]; }) };
         goster(l.map(function (x) { return x.h; }).join('<hr class="sc-hr">') + son(yer, T));
+        kartKoy(l.map(function (x, k) { var n = N.split(" ")[k]; return x.iki ? null : [n, x.i, n === "moon" ? ["Sun in " + BN[Math.floor(H.boylam("Sun", ben.t) / 30)]] : []]; }).filter(Boolean));
       }).catch(function () { if (no === sira_) msg("The calculator couldn't load. Check your connection and try again."); });
     });
     S.addEventListener("click", function (e) {
