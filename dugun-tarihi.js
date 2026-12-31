@@ -56,14 +56,22 @@
     var kalan = Math.round((d - new Date(new Date().getFullYear(), new Date().getMonth(), new Date().getDate())) / 864e5);
     sonuc.innerHTML = '<div class="y-dg-kart ' + sn[0] + '"><div class="y-dg-rozet">' + sn[1] + '</div><div class="y-dg-t">' + trT(d, true) + '</div><div class="y-dg-mini">Ay ' + BN[v.ms] + " · Venüs " + BN[v.vs] + (kalan > 0 ? " · " + kalan + " gün kaldı" : "") + '</div><div class="dt-puan" aria-label="Puan">' + puanCubugu(top) + "</div></div>" +
       '<ul class="y-dg-n">' + li.map(function (x) { return '<li class="n' + (x[0] === "+" ? "a" : x[0] === "-" ? "e" : "n") + '">' + x[1] + "</li>"; }).join("") + "</ul>" +
-      '<div class="y-btns"><button type="button" class="y-btn dt-pay">Bu tarihi paylaş</button><button type="button" class="y-btn y-ghost dt-ics">Takvimime ekle</button><button type="button" class="y-btn y-ghost dt-yakin">Yakındaki daha iyi günler</button></div><div class="dt-yakin-l"></div>';
-    sonuc.querySelector(".dt-pay").onclick = paylas; sonuc.querySelector(".dt-ics").onclick = ics;
+      '<div class="ay-kart" hidden></div><div class="y-btns"><button type="button" class="y-btn dt-pay">Bu tarihi paylaş</button><button type="button" class="y-btn y-ghost dt-ics">Takvimime ekle</button><button type="button" class="y-btn y-ghost dt-yakin">Yakındaki daha iyi günler</button></div><div class="dt-yakin-l"></div>';
+    kartGoster(d, v, sinif(top)); sonuc.querySelector(".dt-pay").onclick = paylas; sonuc.querySelector(".dt-ics").onclick = ics;
     sonuc.querySelector(".dt-yakin").onclick = function () { yakin(d); };
     try { history.replaceState(null, "", "#t=" + iso(d)); } catch (e) {}
     document.querySelectorAll(".dt-tv .gn.on").forEach(function (x) { x.classList.remove("on"); });
     var hc = document.querySelector('.dt-tv .gn[data-i="' + idx(d) + '"]'); if (hc) hc.classList.add("on");
     if (kaydir) sonuc.scrollIntoView({ behavior: red ? "auto" : "smooth", block: "center" });
     if (window.gtag) gtag("event", "dugun_tarih", { tarih: iso(d), sonuc: sn[0] });
+  }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=6"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  var SOZ = ["gökyüzü biraz nazlandı ama son sözü biz söyleriz", "gökyüzü “fena değil” dedi, kayınvalide de uygunsa tamam", "gökyüzünden onay geldi, sıra salonda", "gökyüzü de “evet” dedi, geriye salon kaldı"];
+  function kartGoster(d, v, s) {
+    kartBetik().then(function () {
+      var C = window.AYKART, a = v.ms, b = v.vs;
+      return C.yerlestir(sonuc.querySelector(".ay-kart"), C.kart({ gorsel: ["yuzuk"], en: 900, renk: [C.R[b][0], C.R[b][1], C.R[a][2], C.R[a][3], C.R[a][2]], kuc: "Büyük gün", buyuk: String(d.getDate()), ek: AYL[d.getMonth()] + " " + d.getFullYear(), soz: SOZ[s], not: [GUN[d.getDay()].toLocaleLowerCase("tr") + ", Ay " + BN[a] + " burcunda, Venüs " + BN[b] + " burcunda"], soru: "sizin tarih ne?", der: [a * 30 + 15, b * 30 + 15], boy: [34, 24] }, "/nadir-kart/"), "Büyük gün " + trT(d), "buyuk-gun-" + iso(d) + ".jpg", "dugun_tarih_kart");
+    }).catch(function () {});
   }
   function puanCubugu(t) { var p = Math.max(0, Math.min(100, (t + 8) / 14 * 100)); return '<span class="dt-bar"><i style="width:' + p.toFixed(0) + '%"></i></span><span class="dt-p">' + (t > 0 ? "+" : "") + t + "</span>"; }
   function yakin(d) {

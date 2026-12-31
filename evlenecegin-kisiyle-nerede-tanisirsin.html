@@ -167,6 +167,7 @@
   <div class="card" id="sonuc" hidden>
     <p class="ozet" id="ozet"></p>
     <div id="ozetk"></div>
+    <div class="ay-kart" id="paykart" hidden></div>
     <div id="kartlar"></div>
     <div class="aksiyon">
       <button class="abtn gold" id="paylas">📤 Arkadaşına gönder</button>
@@ -238,7 +239,18 @@
     d.kartlar.forEach(function(k,i){
       h+='<div class="kart'+(i===0?' ilk':'')+'">'+'<h3>'+k.ikon+' '+esc(k.baslik)+'</h3><div class="alt">'+esc(k.alt)+'</div>'+(k.yer?'<div class="yer">'+esc(k.yer)+'</div>':'')+'<p>'+esc(k.metin)+'</p>'+(k.evMetni?'<p class="evm"><b>Hangi alanda: </b>'+esc(k.evMetni)+'</p>':'')+'<details><summary>Bu gösterge nedir?</summary><p>'+esc(k.aciklama)+'</p></details></div>';
     });
-    $("kartlar").innerHTML=h; ilceHaritasi();
+    $("kartlar").innerHTML=h; kartGoster(); ilceHaritasi();
+  }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=6"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  /** on iki ev halkada, seçilen ev önde ve büyük */
+  function halka(ev){ var der=[],boy=[],i; for(i=1;i<=12;i++){ der.push((70+(i-ev)*30+720)%360); boy.push(i===ev?36:14); } return {der:der,boy:boy}; }
+  var YER=[["Hiç","aramazken"],["Alışverişte",""],["Mahallede","ya da okulda"],["Memlekette",""],["Eğlencede",""],["İş yerinde",""],["Tanıdık","sayesinde"],["Taşınırken",""],["Yolculukta",""],["Kariyer","çevremde"],["Arkadaş","grubunda"],["Sakin","bir yerde"]];
+  var SOZ=["bari pijamayla markete indiğim gün olmasa","demek ki alışverişe biraz daha sık çıkıyorum","annem “biraz dışarı çık” derken haklıymış","bayramda memlekete gitmemek için bahanem kalmadı","hafta sonu “evdeyim” demeyi bırakıyorum","yarın işe biraz daha özenli gidiyorum","arkadaşlar, beni artık birileriyle tanıştırın","yeni eve taşınınca zili çalan herkese bakacağım","bavul hazır, bir bilet eksik","toplantılarda kamerayı açmaya karar verdim","grup buluşmalarını bir daha ertelemiyorum","en beklemediğim günde saçımı taramış olayım"];
+  function kartGoster(){
+    var y=VERI.kartlar.filter(function(k){ return k.tur==="yedinci"; })[0], s=VERI.kartlar.filter(function(k){ return k.tur==="serendip"; })[0]; if(!y||!y.ev){ $("paykart").hidden=true; return; }
+    kartBetik().then(function(){ var C=window.AYKART, ev=y.ev, r=(ev+2)%12, h=halka(ev), b=YER[ev-1];
+      return C.yerlestir($("paykart"), C.kart({ gorsel:["konum"], renk:[C.R[r][0],C.R[r][1],C.R[(r+4)%12][2],C.R[r][3],C.R[(r+4)%12][2]], kuc:"Evleneceğim kişiyle tanışma", buyuk:b[0], buyuk2:b[1], soz:SOZ[ev-1], not:s&&s.yer?["araya giren: "+s.yer.charAt(0).toLocaleLowerCase("tr")+s.yer.slice(1)]:[], soru:"siz nerede?", der:h.der, boy:h.boy },"/nadir-kart/"), "Evleneceğim kişiyle tanışma: "+y.yer, "nerede-tanisacagiz.jpg", "nerede_tanis_kart");
+    }).catch(function(){});
   }
   /* İlçe haritası yalnız sonuç çıkınca yüklenir, sayfanın açılışına yük olmaz */
   function ilceHaritasi(){

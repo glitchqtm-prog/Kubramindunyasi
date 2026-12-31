@@ -152,6 +152,7 @@
   <div class="card" id="sonuc" hidden>
     <p class="ozet" id="ozet"></p>
     <div id="ozetk"></div>
+    <div class="ay-kart" id="paykart" hidden></div>
     <div id="kartlar"></div>
     <p class="tekkisi">Bu sonuç belirli bir kişiyi değil, haritanda dönüşlerin nasıl yaşandığını anlatır. Aklındaki kişi için “o geri döner mi?” sorusunun net cevabını <a href="/soru-astrolojisi-analizi">Soru Astrolojisi</a> verir.</p>
     <div class="aksiyon">
@@ -200,7 +201,16 @@
     d.kartlar.forEach(function(k,i){
       h+='<div class="kart'+(i===0?' ilk':'')+'">'+'<h3>'+k.ikon+' '+esc(k.baslik)+'</h3><div class="alt">'+esc(k.alt)+'</div>'+(k.yer?'<div class="yer">'+esc(k.yer)+'</div>':'')+'<p>'+esc(k.metin)+'</p>'+(k.evMetni?'<p class="evm"><b>Hangi alanda: </b>'+esc(k.evMetni)+'</p>':'')+'<details><summary>Bu gösterge nedir?</summary><p>'+esc(k.aciklama)+'</p></details></div>';
     });
-    $("kartlar").innerHTML=h;
+    $("kartlar").innerHTML=h; kartGoster();
+  }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=6"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  var DON=[["Habersiz","döner"],["Bir eşya","bahanesiyle"],["“naber”","yazar"],["Özel günde","arar"],["Story’me","tepki verir"],["Bir şey","sorar"],["Araya","arkadaş sokar"],["Gece yarısı","yazar"],["Yolculuktan","sonra"],["Yıllar sonra","ciddi gelir"],["Yeni hesaptan","yazar"],["Önce","rüyama girer"]];
+  var BEK=["ya ben de yazarım ya engellerim, ortası yok","ben beklerim, hem de uzun beklerim","eski mesajları kaç kere okuduğumu bir ben bilirim","kapıyı kilitlemem ama belli de etmem","umrumda değil, profiline kaç kere baktığımı da söylemem","nerede yanlış yaptığımı madde madde yazmışımdır","“son bir konuşalım” deriz, üç saat sürer","ya hep ya hiç, arası bana göre değil","o dönene kadar ben üç şehir gezerim","kendime bir tarih koydum, geçerse kapı kapanır","“arkadaş kalırız” dedim, buna ben de inanmadım","her şarkıda bir işaret arıyorum"];
+  function kartGoster(){
+    var by={}, BR=["Koç","Boğa","İkizler","Yengeç","Aslan","Başak","Terazi","Akrep","Yay","Oğlak","Kova","Balık"]; VERI.kartlar.forEach(function(k){ by[k.tur]=k; }); var o=by.odysseus, p=by.penelope, v=by.venus, r=o?BR.indexOf(o.burc):-1, q=p?BR.indexOf(p.burc):r; if(r<0){ $("paykart").hidden=true; return; }
+    kartBetik().then(function(){ var C=window.AYKART;
+      return C.yerlestir($("paykart"), C.kart({ gorsel:["kalp"], renk:[C.R[r][0],C.R[r][1],C.R[q][2],C.R[q][3],C.R[q][2]], kuc:"Eski sevgilim", buyuk:DON[r][0], buyuk2:DON[r][1], soz:BEK[q<0?r:q], not:v?[v.suruyor?"eski sevgili dönemi şu an sürüyor:":"sıradaki eski sevgili dönemi:", v.yer]:[], soru:"seninki nasıl döner?", der:[o,p,by.nostalgia].filter(Boolean).map(function(k){ return BR.indexOf(k.burc)*30+k.derece; }), boy:[34,24,18] },"/nadir-kart/"), "Eski sevgilim "+DON[r].join(" "), "eski-sevgilim.jpg", "geri_donus_kart");
+    }).catch(function(){});
   }
   function kucuk(s){ return s.charAt(0).toLocaleLowerCase("tr")+s.slice(1); }
   function metin(){

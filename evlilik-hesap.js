@@ -117,6 +117,14 @@
   }
 
   /* ---------- sonuç ---------- */
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=6"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  var KSOZ = ["bana “hadi” diyen biri lazım", "akşam eve gelince huzur veren biri lazım", "saatlerce konuşup sıkılmayacağım biri lazım", "hasta olduğumda çorba yapan biri lazım", "beni arkadaşlarına övecek biri lazım", "söz verdiği saatte gelen biri lazım", "son lokmasını bana ayıran biri lazım", "başı sıkışınca ilk beni arayan biri lazım", "“bavulu topla” deyince neresi diye sormayan biri lazım", "“hallederim” deyip gerçekten halleden biri lazım", "benimle saçmalayabilen biri lazım", "anlatmadan anlayan biri lazım"];
+  function kartGoster(out, N, ven, ju) {
+    kartBetik().then(function () {
+      var C = window.AYKART, d = N.cusp ? sg(N.cusp[6]) : null, v = ven ? sg(ven.lon) : sg(ju), i = d == null ? v : d, u = sg(ju), der = ["Güneş", "Ay", "Merkür", "Venüs", "Mars", "Jüpiter", "Satürn", "Uranüs", "Neptün", "Plüton"].filter(function (a) { return N.p[a]; }).map(function (a) { return N.p[a].lon; });
+      return C.yerlestir($(".ay-kart", out), C.kart({ gorsel: ["yuzuk"], en: 900, renk: [C.R[i][0], C.R[i][1], C.R[v][2], C.R[u][3], C.R[u][2]], kuc: d == null ? "Aşkta sevgi dilim" : "Evlilik evim", buyuk: BN[i], soz: KSOZ[i], sayi: [["Venüs", BN[v]], ["Juno", BN[u]]], soru: "seninki hangi burç?", der: der, as: N.asc }, "/nadir-kart/"), "Evlilik göstergelerim", "evlilik-gostergelerim.jpg", "evlilik_gosterge_kart");
+    }).catch(function () {});
+  }
   function sonuc(k, j, g) {
     var N = hazirla(j), out = $(".ev-sonuc", k), saat = !!N.cusp;
     var p = g.birthDate.split("-"), hh = g.birthTime ? g.birthTime.split(":") : ["12", "00"], of = trOfset(+p[0], +p[1], +p[2]);
@@ -144,10 +152,10 @@
     var ekler = [];
     if (saat) { if (ven) ekler.push({ l: ven.lon, g: "♀" + VS, renk: "#f3b6c8" }); ekler.push({ l: ju, g: "⚵", renk: "#a99cf0" }); ekler.push({ l: vertex(N.asc, N.mc, jd), g: "Vx", renk: "#8fd8b0" }); }
     out.innerHTML = (saat ? "" : '<div class="ev-uyari">Doğum saatini girmediğin için 7. ev, yöneticisi ve Vertex hesaplanamadı. Venüs ve Juno yine de sana çok şey söyler; tam sonuç için doğum saatini ekle.</div>') +
-      (saat ? '<div class="ev-ust"><div class="ev-cark">' + cark(N, ekler) + '<div class="ev-lej"><span style="color:#f3b6c8">♀' + VS + ' Venüs</span><span style="color:#a99cf0">⚵ Juno</span><span style="color:#8fd8b0">Vx Vertex</span><span style="color:#e7cf95">▮ 7. ev</span></div></div><div class="ev-kartlar">' + kartlar.slice(0, 2).join("") + "</div></div>" + '<div class="ev-kartlar ev-iki">' + kartlar.slice(2).join("") + "</div>" : '<div class="ev-kartlar ev-iki">' + kartlar.join("") + "</div>") + pHtml +
+      (saat ? '<div class="ev-ust"><div class="ev-cark">' + cark(N, ekler) + '<div class="ev-lej"><span style="color:#f3b6c8">♀' + VS + ' Venüs</span><span style="color:#a99cf0">⚵ Juno</span><span style="color:#8fd8b0">Vx Vertex</span><span style="color:#e7cf95">▮ 7. ev</span></div></div><div class="ev-kartlar">' + kartlar.slice(0, 2).join("") + "</div></div>" + '<div class="ev-kartlar ev-iki">' + kartlar.slice(2).join("") + "</div>" : '<div class="ev-kartlar ev-iki">' + kartlar.join("") + "</div>") + '<div class="ay-kart" hidden></div>' + pHtml +
       (saat ? '<div class="ev-zaman-b">Önümüzdeki 6 yılda ilişkiler için güçlü dönemlerin</div><ol class="ev-zaman"><li class="yuk">Hesaplanıyor…</li></ol><p class="ev-kucuk">Bu tarihler evliliği garanti etmez; gökyüzünün ilişkileri en çok desteklediği dönemleri gösterir. Tutulmalar ve Satürn dönemleri kolay değil ama belirleyicidir.</p>' : "") +
       '<div class="ev-btns"><button type="button" class="ev-btn ev-paylas">Sonucumu paylaş</button><a class="ev-btn ev-ghost" href="/sinastri-uyum-analizi">İkimizin uyumunu analiz et →</a></div>';
-    out.hidden = false;
+    out.hidden = false; kartGoster(out, N, ven, ju);
     $(".ev-paylas", out).onclick = function () { var m = ozet.join(", ") + ". Senin haritanda evlilik göstergeleri ne diyor? astroyuvam.com/haritada-evlilik-gostergeleri"; if (navigator.share) navigator.share({ text: m }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(m).then(function () { $(".ev-paylas", out).textContent = "Kopyalandı ✓"; }); };
     if (saat) yukle("/astronomy.browser.min.js").then(function () {
       var E = zaman(N), ol = $(".ev-zaman", out);

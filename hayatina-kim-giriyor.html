@@ -156,6 +156,7 @@
       <button type="button" data-y="onda">Senin onda dokunduğun alanlar</button>
     </div>
     <p class="ozet" id="ozet"></p>
+    <div class="ay-kart" id="paykart" hidden></div>
     <div id="kartlar"></div>
     <div class="aksiyon">
       <button class="abtn gold" id="paylas">📤 Sonucu ona gönder</button>
@@ -203,8 +204,21 @@
     else liste.forEach(function(k,i){
       h+='<div class="kart'+(i===0?' ilk':'')+'">'+(i===0?'<span class="rozet">En güçlü etki</span>':'')+'<h3>'+k.ikon+' '+esc(k.baslik)+'</h3><div class="alan">'+esc(k.alan)+'</div><p>'+esc(k.metin)+'</p><div class="gz">'+k.gezegenler.map(function(g){ return '<span><b>'+g.simge+'</b>'+esc(g.ad)+' · '+esc(g.oz)+'</span>'; }).join("")+'</div>'+(i<3?'<button type="button" class="gonder" data-i="'+i+'">📤 Bunu ona gönder</button>':'')+'</div>';
     });
-    K.innerHTML=h;
+    K.innerHTML=h; kartGoster(liste&&liste[0]);
     var gb=K.querySelectorAll(".gonder"); for(var j=0;j<gb.length;j++) gb[j].onclick=function(){ gonder(metin(+this.getAttribute("data-i"))); };
+  }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=6"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  /** on iki ev halkada, seçilen ev önde ve büyük */
+  function halka(ev){ var der=[],boy=[],i; for(i=1;i<=12;i++){ der.push((70+(i-ev)*30+720)%360); boy.push(i===ev?36:14); } return {der:der,boy:boy}; }
+  var BAS={ sende:[["Tarzım","değişiyor"],["Param","konuşuluyor"],["Mesajlar","bitmiyor"],["Evim","ev oluyor"],["Flört","başlıyor"],["Düzenim","değişiyor"],["İş ciddiye","biniyor"],["Her şey","derinleşiyor"],["Bavullar","toplanıyor"],["İşim","yükseliyor"],["Arkadaşlar","karışıyor"],["Rüyama","giriyor"]],
+    onda:[["Tarzı","değişiyor"],["Parası","konuşuluyor"],["Mesajlar","bitmiyor"],["Evi","ev oluyor"],["Flört","başlıyor"],["Düzeni","değişiyor"],["İş ciddiye","biniyor"],["Her şey","derinleşiyor"],["Bavullar","toplanıyor"],["İşi","yükseliyor"],["Arkadaşlar","karışıyor"],["Rüyasına","giriyorum"]] };
+  var SOZ={ sende:["aynaya iki kere bakıyorum, o da fark ediyor","hesabı kim ödeyecek diye tartışıp duruyoruz","“iyi geceler” dedikten sonra bir saat daha yazışıyoruz","onu annemle tanıştırmak aklıma geliyor","sebepsiz gülüyorum, evdekiler şüphelendi","sabah kahvesi artık iki kişilik","farkında olmadan “biz” diye konuşuyorum","kimseye anlatmadığımı ona anlatıyorum","“ben gitmem” dediğim yolculuğa çıkıyorum","“sen bunu yaparsın” diyen ilk o oluyor","iki arkadaş grubu tek grup oluyor","aklımdan geçiyor, telefon çalıyor"],
+    onda:["aynaya iki kere bakıyorsa sebebi benim","hesabı ödemek için benimle yarışıyor","“iyi geceler” dese de yarım saat daha yazıyor","beni annesine çoktan anlatmış","evdekiler “kime gülüyorsun” diye soruyormuş","sabah kahvesini artık iki kişilik yapıyor","farkında olmadan “biz” diye konuşuyor","kimseye anlatmadığını bana anlatıyor","“ben gitmem” dediği yolculuğa benimle çıkıyor","ona “sen bunu yaparsın” diyen ilk benim","arkadaşları beni ondan çok arıyor","aklından geçiyor, telefonu çalıyor"] };
+  function kartGoster(k){
+    if(!k){ $("paykart").hidden=true; return; } var y=YON, ev=k.ev, g=k.gezegenler.map(function(z){ return z.ad; }), g1=g.length<2?g[0]:g.slice(0,-1).join(", ")+" ve "+g[g.length-1];
+    kartBetik().then(function(){ var C=window.AYKART, r=ev-1, h=halka(ev);
+      return C.yerlestir($("paykart"), C.kart({ gorsel:["kugu"], en:980, renk:[C.R[r][0],C.R[r][1],C.R[(r+4)%12][2],C.R[r][3],C.R[(r+4)%12][2]], kuc:y==="sende"?"O hayatıma girince":"Ben hayatına girince", buyuk:BAS[y][r][0], buyuk2:BAS[y][r][1], soz:SOZ[y][r], not:[(y==="sende"?"gezegenleri "+ev+". evimde: ":"gezegenlerim "+ev+". evinde: ")+g1], soru:"seninkine de bak", der:h.der, boy:h.boy },"/nadir-kart/"), (y==="sende"?"O hayatıma girince ":"Ben hayatına girince ")+BAS[y][r].join(" "), "hayatima-kim-giriyor.jpg", "ev_bindirme_kart");
+    }).catch(function(){});
   }
   function kucuk(s){ return s.charAt(0).toLocaleLowerCase("tr")+s.slice(1); }
   function metin(i){

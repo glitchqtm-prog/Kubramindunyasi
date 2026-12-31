@@ -30,9 +30,17 @@
     var erkek = CINS === "e", es = erkek ? j.briede : j.groom, ben = erkek ? j.groom : j.briede, ea = erkek ? "Briede" : "Groom", ba = erkek ? "Groom" : "Briede", ei = erkek ? "👰" : "🤵", bi = erkek ? "🤵" : "👰";
     return '<div class="ev-kartlar ev-iki"><div class="ev-kart"><div class="ev-kb">' + ei + " " + ea + " · evleneceğin kişi</div><div class=\"ev-deg\">" + SM[es.i] + "\uFE0E " + der(es) + (es.ev ? " · " + es.ev + ". ev" : "") + (es.retro ? " · geri" : "") + "</div><p>" + G[es.i] + "</p>" + (es.ev ? "<p><b>Nereden gelir?</b> " + GE[es.ev] + "</p>" : "") + aci(es, ea) + '<p><a href="#' + (erkek ? "briede-tablo" : "groom-" + SL[es.i]) + '">' + ea + " " + BR[es.i] + " yorumunu oku ↓</a></p></div>" +
       '<div class="ev-kart"><div class="ev-kb">' + bi + " " + ba + " · evlilikteki sen</div><div class=\"ev-deg\">" + SM[ben.i] + "\uFE0E " + der(ben) + (ben.ev ? " · " + ben.ev + ". ev" : "") + (ben.retro ? " · geri" : "") + "</div><p>" + B[ben.i] + "</p>" + aci(ben, ba) + '<p><a href="#briede-tablo">Briede burçlarını oku ↓</a></p></div></div>' +
-      '<div class="ev-zaman-b">Persona haritaları</div><div class="ev-kartlar ev-iki">' + per(es.persona, ea) + per(ben.persona, ba) + "</div>" +
+      '<div class="ay-kart" id="gb-kart" hidden></div><div class="ev-zaman-b">Persona haritaları</div><div class="ev-kartlar ev-iki">' + per(es.persona, ea) + per(ben.persona, ba) + "</div>" +
       (j.saatVar ? "" : '<p class="ev-uyari" style="margin-top:12px">Doğum saati olmadan burçlar doğru çıkar; ev, persona yükseleni ve persona Ay\'ı için saat gerekir. <a href="/dogum-saati-nasil-ogrenilir">Doğum saatimi nasıl öğrenirim?</a></p>') +
       '<div class="y-btns" style="justify-content:center"><button type="button" class="y-btn" id="gb-pay">Arkadaşına gönder</button><a class="y-btn y-ghost" href="/evlenecegin-kisiyle-nerede-tanisirsin">Onunla nerede tanışırım?</a></div>';
+  }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=6"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  var SOZ = ["üçüncü buluşmada yüzüğe bakmaya başlar", "kalbime giden yolu önce mutfakta bulur", "hiç susmaz, ben de bundan şikâyet etmem", "ilk ay beni annesiyle tanıştırır", "beni herkese göstere göstere sever", "“seni seviyorum” demez, bütün işimi halleder", "kavga ederken bile kibar kalır", "az konuşur ama bir bakışından anlarım", "düğünden önce balayı biletini alır", "evlenmeden beş yıllık planı yapar", "arkadaşlarımın “nerden buldun bunu” diyeceği biri", "filmde benden önce ağlar"];
+  function kartGoster(j) {
+    kartBetik().then(function () {
+      var e = CINS === "e", es = e ? j.briede : j.groom, ben = e ? j.groom : j.briede, p = es.persona, C = window.AYKART;
+      return C.yerlestir($("gb-kart"), C.arac("groom", { i: es.i, g: ben.i, a: ben.i, der: [p.gunes, p.ay, p.venus, p.mars].filter(Boolean).map(function (k) { return k.i * 30 + (k.g || 15); }), kuc: e ? "Briede’im, evleneceğim kişi" : "Groom’um, evleneceğim kişi", soz: SOZ[es.i], not: ["evlilikteki ben: " + (e ? "Groom " : "Briede ") + BR[ben.i], es.ev ? es.ev + ". evimden geliyor" : ""].filter(Boolean), soru: "seninki hangi burç?" }, "/nadir-kart/"), "Evleneceğim kişi " + BR[es.i], "evlenecegim-kisi-burcu.jpg", "groom_briede_kart");
+    }).catch(function () {});
   }
   function gonder() {
     var e = CINS === "e", g = e ? VERI.briede : VERI.groom, t = (e ? "briede burcum " + BR[g.i] + " çıktı 👰\n" : "groom burcum " + BR[g.i] + " çıktı 🤵\n") + "evleneceğim kişi: " + G[g.i].charAt(0).toLocaleLowerCase("tr") + G[g.i].slice(1) + "\n\nseninki ne? 👉 " + ADRES;
@@ -51,7 +59,7 @@
       m.textContent = "Groom ve Briede hesaplanıyor…"; d.disabled = true;
       fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(a) }).then(function (r) { return r.json(); }).then(function (j) {
         d.disabled = false; if (!j || !j.ok) { m.textContent = (j && j.errors && j.errors.join(" ")) || (j && j.mesaj) || "Şu an hesaplanamadı, birazdan tekrar dene."; return; }
-        m.textContent = ""; VERI = j; CINS = f.cins.value; DILIM = j.dilim; var o = $("gb-sonuc"); o.innerHTML = ciz(j); o.hidden = false; $("gb-pay").addEventListener("click", gonder); o.scrollIntoView({ behavior: "smooth", block: "start" });
+        m.textContent = ""; VERI = j; CINS = f.cins.value; DILIM = j.dilim; var o = $("gb-sonuc"); o.innerHTML = ciz(j); o.hidden = false; kartGoster(j); $("gb-pay").addEventListener("click", gonder); o.scrollIntoView({ behavior: "smooth", block: "start" });
         if (window.gtag) window.gtag("event", "groom_briede_hesapla");
       }).catch(function () { d.disabled = false; m.textContent = "Bağlantı kurulamadı. İnternetini kontrol edip tekrar dener misin?"; });
     });

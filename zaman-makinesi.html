@@ -379,6 +379,13 @@ document.addEventListener("DOMContentLoaded", function(){
     }, 240);
   }
 
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=6"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  // paylaşım kartı: halkada o günün gerçek gezegen konumları
+  function kartGoster(dt, pos, evre, oran){
+    var L=currentLabel; kartBetik().then(function(){ var C=window.AYKART, g=C.B.indexOf(pos.Sun.sign), a=C.B.indexOf(pos.Moon.sign), p=fmtDateTR(dt,false).split(" ");
+      return C.yerlestir(document.getElementById("paykart"), C.kart({ gorsel:[L==="Düğünümüz"?"yuzuk":L==="İlk buluşmamız"?"kugu":"kumsaati"], en:920, renk:[C.R[g][0],C.R[g][1],C.R[a][2],C.R[a][3],C.R[a][2]], kuc:L, buyuk:p[0]+" "+p[1], buyuk2:p[2], satir:["Güneş "+pos.Sun.sign,"Ay "+pos.Moon.sign], not:["o gece Ay: "+evre.toLocaleLowerCase("tr")+", %"+oran+" aydınlık"], soru:"senin unutamadığın gün?", der:PLANETS.map(function(q){ var k=pos[q.b]; return C.B.indexOf(k.sign)*30+k.deg; }) },"/nadir-kart/"), L+" "+fmtDateTR(dt,false), "o-gunun-gokyuzu.jpg", "zaman_makinesi_kart");
+    }).catch(function(){});
+  }
   function render(dt, hasTime){
     // gezegen konumları (of-date ekliptik boylam)
     var pos = {};
@@ -497,6 +504,7 @@ document.addEventListener("DOMContentLoaded", function(){
 
     // paylaş
     var shareText = "🌌 "+currentLabel+" ("+fmtDateTR(dt,hasTime)+") gökyüzü: Güneş "+pos.Sun.sign+", Ay "+pos.Moon.sign+lilithShare+" — "+ph.ad+". Sen de kendi anının göğünü keşfet:";
+    html += '<div class="ay-kart" id="paykart" hidden></div>';
     html += '<div class="actions">';
     html +=   '<a class="btn2" id="shareBtn">📤 Paylaş</a>';
     html +=   '<a class="btn2" id="againBtn">🔄 Başka bir gün</a>';
@@ -514,7 +522,7 @@ document.addEventListener("DOMContentLoaded", function(){
     html += '</div>'; // card
 
     var res=document.getElementById("result");
-    res.innerHTML=html; res.style.display="block";
+    res.innerHTML=html; res.style.display="block"; kartGoster(dt, pos, ph.ad, Math.round(illum*100));
 
     // paylaş / tekrar
     document.getElementById("shareBtn").addEventListener("click", function(){
