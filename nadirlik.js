@@ -59,7 +59,7 @@
     function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function kur(d) {
     var k = document.getElementById("nadir-bolum"); if (!k) return; var s = hesap(d); if (!s) { k.hidden = true; return; }
-    var u = s.saat ? s.us[0] + " Güneş, " + s.us[1] + " Ay, " + s.us[2] + " Yükselen" : s.us[0] + " Güneş, " + s.us[1] + " Ay", h = "<h2>Haritan ne kadar nadir?</h2>" + '<div class="nd-kart"><img alt="' + esc(u) + ' haritasının nadirlik kartı" width="1080" height="1920"><div class="nd-kd"><button type="button" class="nd-p" disabled>Hikâyende paylaş</button><button type="button" class="hs-mini" disabled>Resmi indir</button></div></div><div class="nd-yan">';
+    var u = s.saat ? s.us[0] + " Güneş, " + s.us[1] + " Ay, " + s.us[2] + " Yükselen" : s.us[0] + " Güneş, " + s.us[1] + " Ay", h = "<h2>Haritan ne kadar nadir?</h2>" + '<div class="nd-kart"><div class="nd-kr" data-ad="' + esc(u) + ' haritasının nadirlik kartı">Kartın hazırlanıyor…</div><div class="nd-kd"><button type="button" class="nd-p" disabled>Hikâyende paylaş</button><button type="button" class="hs-mini" disabled>Resmi indir</button></div></div><div class="nd-yan">';
     if (s.yuzde >= 50) h += '<p class="nd-b">Her 100 haritanın <b>' + s.yuzde + "</b> tanesinden daha nadir</p>" + yildiz(s.yuzde) + '<p class="nd-k">Parlayan yıldızlar, seninki kadar nadir olanlar.</p>';
     h += '<p class="nd-u"><b>' + u + "</b>Türkiye’de bu " + (s.saat ? "üçlüyü" : "ikiliyi") + " taşıyan yaklaşık <b>" + s.kisi + " kişi</b> var.</p>";
     if (s.L.length) h += '<h3 class="nd-h">' + (s.L.length > 1 ? "Haritanı ayıran yanlar" : "Haritanı ayıran yan") + '</h3><ul class="nd-l">' + s.L.map(function (x) { return "<li><span>her <b>" + x.n.toLocaleString("tr-TR") + "</b> kişiden biri</span><div><b>" + x.b + "</b><p>" + x.c + "</p></div></li>"; }).join("") + "</ul>";
@@ -72,18 +72,25 @@
   /* Paylaşım kartı: çizim dosyaları yalnızca bölüm ekrana yaklaşınca iner. */
   var KOK = "/nadir-kart/", kartS = null;
   function betik() { return window.AYKART ? Promise.resolve() : betik.p || (betik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = KOK + "kart.js?v=2"; e.onload = ok; e.onerror = function () { betik.p = null; no(); }; document.head.appendChild(e); })); }
-  function resim(s) { return betik().then(function () { return window.AYKART.ciz(s, KOK); }).then(function (c) { return new Promise(function (ok, no) { c.toBlob(function (b) { b ? ok(b) : no(); }, "image/png"); }); }); }
+  function resim(s) { return betik().then(function () { return window.AYKART.ciz(s, KOK); }); }
+  function dosyaYap(c) { return new Promise(function (ok, no) { c.toBlob(function (b) { b ? ok(b) : no(); }, "image/jpeg", .95); }); }
   function kartKur(k, s) {
-    var kap = k.querySelector(".nd-kart"), im = kap.querySelector("img"), dug = kap.querySelectorAll("button"), dosya = null, url = null; kartS = s;
+    var kap = k.querySelector(".nd-kart"), yer = kap.querySelector(".nd-kr"), dug = kap.querySelectorAll("button"), dosya = null, url = null; kartS = s;
     function hata() { kap.hidden = true; k.classList.remove("nd-iki"); }
     function basla() {
-      resim(s).then(function (b) { if (kartS !== s) return; dosya = b; url = URL.createObjectURL(b); im.onload = function () { kap.classList.add("tamam"); dug[0].disabled = dug[1].disabled = false; }; im.src = url; }).catch(hata);
+resim(s).then(function (c) {
+        if (kartS !== s) return; c.setAttribute("role", "img"); c.setAttribute("aria-label", yer.getAttribute("data-ad")); yer.textContent = ""; yer.appendChild(c); kap.classList.add("tamam");
+        return dosyaYap(c).then(function (b) {
+          if (kartS !== s) return; dosya = b; url = URL.createObjectURL(b); dug[0].disabled = dug[1].disabled = false;
+          var im = new Image(); im.alt = yer.getAttribute("data-ad"); im.onload = function () { if (c.parentNode === yer) yer.replaceChild(im, c); }; im.src = url;   // telefonda basılı tutup kaydedebilsin
+        });
+      }).catch(hata);
     }
     if ("IntersectionObserver" in window) { var g = new IntersectionObserver(function (l) { if (l.some(function (e) { return e.isIntersecting; })) { g.disconnect(); basla(); } }, { rootMargin: "500px" }); g.observe(kap); } else basla();
     function say(t) { try { window.gtag && window.gtag("event", "nadirlik_kart", { yol: t }); } catch (e) {} }
-    function indir() { var a = document.createElement("a"); a.href = url; a.download = "dogum-haritam.png"; document.body.appendChild(a); a.click(); a.remove(); }
+    function indir() { var a = document.createElement("a"); a.href = url; a.download = "dogum-haritam.jpg"; document.body.appendChild(a); a.click(); a.remove(); }
     dug[0].addEventListener("click", function () {
-      var f = typeof File === "function" ? new File([dosya], "dogum-haritam.png", { type: "image/png" }) : null; say("paylas");
+      var f = typeof File === "function" ? new File([dosya], "dogum-haritam.jpg", { type: "image/jpeg" }) : null; say("paylas");
       if (f && navigator.canShare && navigator.canShare({ files: [f] })) navigator.share({ files: [f] }).catch(function (e) { if (e && e.name !== "AbortError") indir(); }); else indir();
     });
     dug[1].addEventListener("click", function () { say("indir"); indir(); });
