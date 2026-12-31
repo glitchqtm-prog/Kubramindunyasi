@@ -140,7 +140,7 @@
   function kart(b, deg, metin, alt, ana) { return '<div class="li-kart' + (ana ? " ana" : "") + '"><div class="li-kb">' + esc(b) + '</div><div class="li-deg">' + deg + "</div>" + (metin ? "<p>" + esc(metin) + "</p>" : "") + (alt ? '<p class="li-kucuk">' + alt + "</p>" : "") + "</div>"; }
 
   /* paylaşım kartı */
-  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=6"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=7"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
   function gokler(A, d) { return ["Sun", "Moon", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto"].map(function (b) { if (b === "Sun") return norm(A.SunPosition(d).elon); if (b === "Moon") return norm(A.EclipticGeoMoon(d).lon); var v = A.RotateVector(A.Rotation_EQJ_ECT(d), A.GeoVector(A.Body[b], d, true)); return norm(Math.atan2(v.y, v.x) / R); }); }
   var ONLU = ["Güneş", "Ay", "Merkür", "Venüs", "Mars", "Jüpiter", "Satürn", "Uranüs", "Neptün", "Plüton"];
   /* ---------- sonuç ---------- */

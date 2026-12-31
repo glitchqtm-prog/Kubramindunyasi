@@ -22,7 +22,7 @@ function cark(a,b){
 }
 function fark(x,y){var a=new Date(x),b=new Date(y),u=Date.UTC(2023,a.getUTCMonth(),a.getUTCDate()),v=Date.UTC(2023,b.getUTCMonth(),b.getUTCDate()),d=Math.round((v-u)/G);d=(d%365+365)%365;return d}
 var SON="";
-function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=6"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=7"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
 function kartGoster(i,k,e,ac){
   kartBetik().then(function(){var C=window.AYKART,d=ga(e).split(" ");return C.yerlestir($("k139"),C.kart({fig:[k],renk:[C.R[k][0],C.R[k][1],C.R[i][2],C.R[i][3],C.R[i][2]],kuc:"Doğum günümden 139 gün sonra",buyuk:d[0],ek:d[1],soz:"bu tarihte doğan biri ruh eşimmiş, tanıyan varsa etiketlesin",not:["ben "+B[i]+", o "+B[k]+", aramızda "+ac+" derece"],soru:"seninki hangi gün?",der:[40,40+ac],boy:[24,34]},"/nadir-kart/"),"Doğum günümden 139 gün sonrası "+ga(e),"139-gun.jpg","gun139_kart")}).catch(function(){});
 }

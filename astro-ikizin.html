@@ -380,7 +380,7 @@ async function paylas(){
 }
 
 /* ═══════════ PAYLAŞIM KARTLARI (ortak kart motoru: /nadir-kart/kart.js) ═══════════ */
-function kartBetik(){ return window.AYKART?Promise.resolve():kartBetik.p||(kartBetik.p=new Promise((ok,no)=>{ const e=document.createElement("script"); e.src="/nadir-kart/kart.js?v=6"; e.onload=ok; e.onerror=()=>{ kartBetik.p=null; no(); }; document.head.appendChild(e); })); }
+function kartBetik(){ return window.AYKART?Promise.resolve():kartBetik.p||(kartBetik.p=new Promise((ok,no)=>{ const e=document.createElement("script"); e.src="/nadir-kart/kart.js?v=7"; e.onload=ok; e.onerror=()=>{ kartBetik.p=null; no(); }; document.head.appendChild(e); })); }
 const adYaz = t => t.charAt(0)+t.slice(1).toLowerCase();
 function ikizKart(d){
   kartBetik().then(()=>{ const K=window.AYKART; K.yerlestir($("#ikizKart"), K.arac("ikiz", { i:d.idx, kuc:"Kozmik ikizim", buyuk:adYaz(d.twin), soz:d.epithet, not:["ortak yanımız: "+d.isik.replace(" · "," ve ").toLocaleLowerCase("tr"), d.burcAd+" burcuyum"], soru:"seninki kim?" }, "/nadir-kart/"), "Kozmik ikizim "+adYaz(d.twin), "kozmik-ikizim.jpg", "ikiz_kart"); }).catch(()=>{});

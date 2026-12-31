@@ -10,7 +10,7 @@
   function kyil(g, a, y) { return indir(indir(g, 1) + indir(a, 1) + indir(y, 1), 1); }
   function oku(s, i) { var e = document.querySelectorAll(s)[i || 0]; return e ? e.textContent.trim() : ""; }
   var son = 0, SOZ = { 1: "kimse başlamıyorsa ben başlarım", 2: "iki kişi küsse arada ilk ben kalırım", 3: "“kısa anlat” dediler, yarım saat sürdü", 4: "söz verdiysem o iş biter", 5: "aynı yoldan iki kere gidince canım sıkılıyor", 6: "herkes evine vardı mı bilmeden uyuyamam", 7: "bir şeyi merak ettiysem gece üçe kadar bırakmam", 8: "ortada kalan işin başına farkında olmadan geçiyorum", 9: "kırılsam da “onun da derdi vardır” diyorum", 11: "“içime doğdu” dediğimde genelde doğru çıkıyor", 22: "küçük başlayamıyorum, aklımdaki hep büyüğü", 33: "kendi derdimi unuturum, seninkini unutmam" };
-  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=6"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=7"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
   // halkadaki küreler doğum tarihindeki rakamlar: büyük rakam büyük küre
   function kartGoster(g, a, y, s) {
     kartBetik().then(function () {

@@ -60,14 +60,6 @@ body{
 .reveal-in{animation:rise .6s ease both}
 @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 
-.card-emblem{
-  width:210px;max-width:70%;margin:4px auto 22px;aspect-ratio:5/8;
-  border-radius:18px;position:relative;overflow:hidden;
-  background:linear-gradient(160deg,#121827,#080c15);
-  border:1px solid var(--line);
-  box-shadow:0 18px 44px rgba(0,0,0,.5),inset 0 0 0 6px rgba(217,185,106,.08);
-}
-.card-emblem svg{position:absolute;inset:0;width:100%;height:100%}
 
 .card-head{text-align:center;margin-bottom:6px}
 .card-num{color:var(--gold);letter-spacing:.34em;font-size:.78rem;text-transform:uppercase}
@@ -123,15 +115,6 @@ body{
 .footer a{color:var(--gold-soft);text-decoration:none}
 
 /* share overlay */
-.ovl{position:fixed;inset:0;background:rgba(2,3,5,.86);display:none;align-items:center;
-  justify-content:center;padding:20px;z-index:9999}
-.ovl.on{display:flex}
-.ovl-inner{max-width:340px;width:100%;text-align:center}
-.ovl-inner img{width:100%;border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,.6);border:1px solid var(--line)}
-.ovl-btns{display:flex;gap:10px;margin-top:14px}
-.ovl-btns button{flex:1;padding:12px;border-radius:11px;border:1px solid var(--line);
-  background:var(--gold);color:#20180a;font-weight:700;cursor:pointer}
-.ovl-btns button.sec{background:transparent;color:var(--gold-soft)}
 </style>
 <style id="am-kritik">.am-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:820px;margin:0 auto;padding:18px 20px;font-family:"Segoe UI",system-ui,sans-serif}.am-brand{font-family:Georgia,"Times New Roman",serif;font-size:18px;letter-spacing:2px;color:#d9b96a;font-weight:bold;white-space:nowrap;text-decoration:none}.am-links{display:flex;gap:18px;font-size:14px;align-items:center;white-space:nowrap}.am-links>a{color:#f0e6d2;opacity:.82;text-decoration:none;transition:color .2s,opacity .2s}.am-links>a:hover{opacity:1;color:#e7cf95}.am-dropdown{position:relative;display:inline-block}.am-drop-btn{background:none;border:none;color:#f0e6d2;opacity:.82;font:inherit;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:0;transition:color .2s,opacity .2s}.am-drop-btn:hover,.am-drop-btn[aria-expanded="true"]{opacity:1;color:#e7cf95}.am-caret{font-size:11px;transition:transform .2s}.am-drop-btn[aria-expanded="true"] .am-caret{transform:rotate(180deg)}.am-drop-menu{position:absolute;top:calc(100% + 12px);right:0;min-width:262px;background:#0e1630;border:1px solid #1f2942;border-radius:12px;padding:8px;box-shadow:0 16px 40px rgba(0,0,0,.5);opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .18s,transform .18s,visibility .18s;z-index:60;text-align:left}.am-dropdown.open .am-drop-menu{opacity:1;visibility:visible;transform:translateY(0)}.am-cat + .am-cat{border-top:1px solid #19213a;margin-top:2px}.am-cat-btn{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;background:none;border:none;cursor:pointer;font:inherit;color:#d9b96a;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;opacity:.9;padding:12px 12px;text-align:left;border-radius:8px;transition:background .15s,color .15s,opacity .15s}.am-cat-btn:hover{opacity:1;color:#e7cf95;background:rgba(217,185,106,.06)}.am-cat-caret{font-size:10px;opacity:.75;transition:transform .22s}.am-cat.open>.am-cat-btn{color:#e7cf95;opacity:1}.am-cat.open>.am-cat-btn .am-cat-caret{transform:rotate(180deg)}.am-cat-items{display:grid;grid-template-rows:0fr;transition:grid-template-rows .22s ease}.am-cat.open>.am-cat-items{grid-template-rows:1fr}.am-cat-inner{overflow:hidden;min-height:0}.am-drop-menu a{display:block;padding:10px 12px;border-radius:8px;color:#f0e6d2;font-size:14.5px;text-decoration:none;transition:background .15s}.am-drop-menu a:hover{background:rgba(217,185,106,.10);color:#e7cf95}.am-drop-menu a[aria-current="page"]{color:#e7cf95;background:rgba(217,185,106,.08)}.am-sub{display:block;font-size:12px;color:#a39db6;margin-top:2px}.am-cta{color:#d9b96a !important;opacity:1 !important;font-weight:bold;border:1px solid #1f2942;padding:7px 16px;border-radius:20px;transition:background .2s,border-color .2s}.am-cta:hover{background:rgba(217,185,106,.12);border-color:#d9b96a}@media (max-width:600px){.am-nav{flex-wrap:wrap;justify-content:center}.am-links{flex-wrap:wrap;justify-content:center;position:relative}.am-dropdown{position:static}.am-drop-menu{left:50%;right:auto;transform:translate(-50%,-6px);width:min(88vw,320px);min-width:0}.am-dropdown.open .am-drop-menu{transform:translate(-50%,0)}}@media (prefers-reduced-motion:reduce){.am-drop-menu,.am-caret,.am-cat-caret,.am-cat-items,.am-links>a,.am-cta{transition:none !important}}.am-nav{padding:20px}.am-links{gap:24px;font-size:14.5px}.am-links>a,.am-drop-btn{color:#f0e6d2;opacity:.8;font-size:14.5px;min-height:40px;display:inline-flex;align-items:center}.am-links>a:hover,.am-drop-btn:hover,.am-drop-btn[aria-expanded="true"]{opacity:1;color:#e7cf95}.am-cta{border:1px solid rgba(217,185,106,.55);padding:0 22px;border-radius:999px;font-weight:650;letter-spacing:.02em;transition:background .25s,color .25s,border-color .25s}.am-cta:hover{background:#e7cf95;border-color:#e7cf95;color:#17120a !important}.am-drop-menu{background:rgba(7,10,20,.97);border:1px solid rgba(217,185,106,.24);border-radius:18px;padding:10px;min-width:290px;box-shadow:0 30px 80px rgba(0,0,0,.65);top:calc(100% + 10px)}.am-cat + .am-cat{border-top:1px solid rgba(240,230,210,.1)}.am-cat-btn{font-size:11.5px;letter-spacing:.22em;padding:14px 12px;border-radius:10px}.am-drop-menu a{border-radius:10px;padding:10px 12px;font-size:15px;color:#f0e6d2}.am-drop-menu a:hover{background:rgba(217,185,106,.09);color:#e7cf95}.am-sub{color:#aaa5ba;font-size:12.5px;margin-top:3px}@media (max-width:600px){.am-nav{position:relative;display:block;padding:12px 20px 0}.am-brand{display:block;line-height:42px}.am-links{position:static;flex-wrap:nowrap;justify-content:space-between;gap:8px;margin-top:8px;border-top:1px solid rgba(240,230,210,.1);padding:4px 0}.am-links>a,.am-drop-btn{font-size:13.5px;min-height:44px}.am-cta{position:absolute;top:12px;right:20px;min-height:42px;padding:0 20px}.am-drop-menu{top:calc(100% + 6px);width:min(92vw,340px)}}@media (max-width:370px){.am-links>a,.am-drop-btn{font-size:12.5px}}/*ay-menu-2*/</style>
 <style id="ay-cerez-kritik">#ay-cerez{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#0a0e1c;border-top:1px solid #1f2942;box-shadow:0 -12px 34px rgba(0,0,0,.45);transform:translateY(100%);transition:transform .32s ease;font-family:"Segoe UI",system-ui,sans-serif}#ay-cerez.ac-in{transform:translateY(0)}.ay-cerez-in{max-width:980px;margin:0 auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.ay-cerez-tx{margin:0;color:#f0e6d2;opacity:.9;font-size:13.5px;line-height:1.55;flex:1;min-width:230px}.ay-cerez-tx a{color:#e7cf95;text-decoration:underline}.ay-cerez-bt{display:flex;gap:10px;flex-shrink:0}.ay-cerez-kabul{background:linear-gradient(180deg,#e7cf95,#d9b96a);border:none;color:#090d1a;font:inherit;font-weight:bold;font-size:13.5px;padding:9px 26px;border-radius:20px;cursor:pointer;transition:filter .2s}.ay-cerez-kabul:hover{filter:brightness(1.06)}@media (max-width:600px){.ay-cerez-in{padding:12px 16px}.ay-cerez-bt{width:100%}.ay-cerez-kabul{flex:1}}@media (prefers-reduced-motion:reduce){#ay-cerez{transition:none}}@media (prefers-reduced-motion:reduce){.am-drop-menu,.am-caret,.am-cat-caret,.am-cat-items,.am-links>a,.am-cta{transition:none !important}}#ay-cerez.ac-in{animation:ayCerezGir .32s ease}@keyframes ayCerezGir{from{transform:translateY(100%)}}@media (prefers-reduced-motion:reduce){#ay-cerez.ac-in{animation:none}}#ay-cerez{background:rgba(6,9,18,.97);border-top:1px solid rgba(217,185,106,.24);box-shadow:0 -18px 50px rgba(0,0,0,.5)}#ay-cerez .ay-cerez-tx{color:#d5cfde}#ay-cerez .ay-cerez-kabul{border-radius:999px;min-height:44px}@media (max-width:700px){#ay-cerez .ay-cerez-in{padding:10px 14px;gap:12px;flex-wrap:nowrap;align-items:center}#ay-cerez .ay-cerez-tx{font-size:12px;line-height:1.45;min-width:0}#ay-cerez .ay-cerez-bt{width:auto}#ay-cerez .ay-cerez-kabul{flex:none;padding:0 18px}}/*ay-cerez-2*/</style>
@@ -180,7 +163,7 @@ body{
   </div>
 
   <div id="reveal">
-    <div class="card-emblem" id="emblem"></div>
+    <div class="ay-kart" id="paykart" hidden></div>
     <div class="card-head">
       <div class="card-num" id="c-num"></div>
       <div class="card-name" id="c-name"></div>
@@ -203,7 +186,6 @@ body{
     <div class="comeback" id="c-back"></div>
 
     <div class="actions">
-      <button class="btn" id="kart-btn">🖼️ Paylaşılabilir Kart</button>
       <button class="btn ghost" id="tekrar-btn">İsmi Değiştir</button>
     </div>
 
@@ -227,17 +209,6 @@ body{
   </div>
 </div>
 
-<!-- share overlay -->
-<div class="ovl" id="ovl">
-  <div class="ovl-inner">
-    <img id="ovl-img" alt="Günün Kartı">
-    <div class="ovl-btns">
-      <button id="ovl-dl">İndir</button>
-      <button id="ovl-share" style="display:none">Paylaş</button>
-      <button class="sec" id="ovl-close">Kapat</button>
-    </div>
-  </div>
-</div>
 
 <script>/* Hız: ortak menü betiği ilk içerik çizildikten sonra (ya da ilk dokunuşta) yüklenir */(function(){var o=false,E=["pointerdown","keydown","touchstart"];function y(){if(o)return;o=true;E.forEach(function(e){removeEventListener(e,y,true)});var m=document.createElement("script");m.src="/menu.js";document.body.appendChild(m);}E.forEach(function(e){addEventListener(e,y,{capture:true,passive:true})});try{var p=new PerformanceObserver(function(l){l.getEntries().forEach(function(x){if(x.name==="first-contentful-paint"){p.disconnect();setTimeout(y,0)}})});p.observe({type:"paint",buffered:true})}catch(e){}setTimeout(y,1500)})();</script>
 <script>
@@ -360,137 +331,6 @@ function kartHesapla(ad, dateStr){
   return {kart, anahtar, hash:h};
 }
 
-/* ================= KART AMBLEMİ (SVG) ================= */
-function emblemSVG(kart, seed){
-  const numSize = [0,100,92,78,64,52][kart.num.length] || 78; // uzun rakamlar taşmasın
-  const rnd = mulberry32(seed);
-  let stars="";
-  for(let i=0;i<26;i++){
-    const x=(rnd()*100).toFixed(1), y=(rnd()*100).toFixed(1), r=(0.4+rnd()*1.1).toFixed(2);
-    const o=(0.25+rnd()*0.55).toFixed(2);
-    stars+=`<circle cx="${x}%" cy="${y}%" r="${r}" fill="#e7cf95" opacity="${o}"/>`;
-  }
-  return `<svg viewBox="0 0 200 320" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
-    ${stars}
-    <rect x="8" y="8" width="184" height="304" rx="12" fill="none" stroke="#d9b96a" stroke-opacity=".55" stroke-width="1.4"/>
-    <rect x="14" y="14" width="172" height="292" rx="9" fill="none" stroke="#d9b96a" stroke-opacity=".22" stroke-width="1"/>
-    <text x="100" y="70" text-anchor="middle" fill="#d9b96a" fill-opacity=".8" font-size="22" font-family="Georgia,serif">✦</text>
-    <text x="100" y="192" text-anchor="middle" fill="#f0e6d2" font-size="${numSize}" font-family="Georgia,serif" letter-spacing="1">${kart.num}</text>
-    <text x="100" y="248" text-anchor="middle" fill="#d9b96a" fill-opacity=".55" font-size="16" font-family="Georgia,serif">· · ·</text>
-    <text x="100" y="284" text-anchor="middle" fill="#e7cf95" font-size="16" font-family="Georgia,serif" letter-spacing="1">${kart.ad}</text>
-  </svg>`;
-}
-
-/* ================= PAYLAŞILABİLİR KART (canvas 1080x1920) ================= */
-function kRoundRect(ctx,x,y,w,h,r){
-  ctx.beginPath();
-  ctx.moveTo(x+r,y);
-  ctx.arcTo(x+w,y,x+w,y+h,r);
-  ctx.arcTo(x+w,y+h,x,y+h,r);
-  ctx.arcTo(x,y+h,x,y,r);
-  ctx.arcTo(x,y,x+w,y,r);
-  ctx.closePath();
-}
-function kWrap(ctx,text,x,y,maxW,lh){
-  const words=text.split(" "); let line=""; let yy=y;
-  for(let i=0;i<words.length;i++){
-    const test=line?line+" "+words[i]:words[i];
-    if(ctx.measureText(test).width>maxW && line){
-      ctx.fillText(line,x,yy); line=words[i]; yy+=lh;
-    } else line=test;
-  }
-  if(line) ctx.fillText(line,x,yy);
-  return yy+lh;
-}
-function kFit(ctx,text,maxW,base,family,weight){
-  let s=base;
-  do{ ctx.font=(weight||"")+" "+s+"px "+family; if(ctx.measureText(text).width<=maxW) break; s-=2; }while(s>18);
-  return s;
-}
-function kartCiz(ctx, data, ad, dateStr){
-  const W=1080,H=1920, cx=W/2;
-  const kart=data.kart;
-  // arka plan
-  const bg=ctx.createLinearGradient(0,0,0,H);
-  bg.addColorStop(0,"#12192a"); bg.addColorStop(1,"#04060d");
-  ctx.fillStyle=bg; ctx.fillRect(0,0,W,H);
-  // yıldız alanı (belirlenimci)
-  const rnd=mulberry32(data.hash);
-  for(let i=0;i<120;i++){
-    const x=rnd()*W, y=rnd()*H, r=rnd()*2.2+0.4;
-    ctx.globalAlpha=0.2+rnd()*0.55; ctx.fillStyle="#e7cf95";
-    ctx.beginPath(); ctx.arc(x,y,r,0,7); ctx.fill();
-  }
-  ctx.globalAlpha=1;
-  // çerçeve
-  ctx.strokeStyle="rgba(217,185,106,.55)"; ctx.lineWidth=3;
-  kRoundRect(ctx,54,54,W-108,H-108,34); ctx.stroke();
-  ctx.strokeStyle="rgba(217,185,106,.2)"; ctx.lineWidth=1.5;
-  kRoundRect(ctx,74,74,W-148,H-148,26); ctx.stroke();
-
-  ctx.textAlign="center";
-  // başlık
-  ctx.fillStyle="#d9b96a"; ctx.font="34px Georgia, serif";
-  ctx.fillText("✦  G Ü N Ü N   K A R T I  ✦", cx, 200);
-  // tarih
-  ctx.fillStyle="#b9aecb"; ctx.font="30px Georgia, serif";
-  ctx.fillText(tarihTR(dateStr), cx, 250);
-
-  // amblem dairesi
-  const eY=520, eR=200;
-  ctx.beginPath(); ctx.arc(cx,eY,eR,0,7);
-  ctx.fillStyle="rgba(217,185,106,.06)"; ctx.fill();
-  ctx.lineWidth=3; ctx.strokeStyle="rgba(217,185,106,.5)"; ctx.stroke();
-  // roma rakamı (asıl figür) — daire merkezinde + ✦ süsü
-  ctx.fillStyle="rgba(217,185,106,.7)"; ctx.font="48px Georgia, serif";
-  ctx.fillText("✦", cx, eY-116);
-  ctx.textBaseline="middle";
-  const numSize=kFit(ctx, kart.num, 280, 176, "Georgia, serif", "");
-  ctx.fillStyle="#f0e6d2"; ctx.font=numSize+"px Georgia, serif";
-  ctx.fillText(kart.num, cx, eY+24);
-  ctx.textBaseline="alphabetic";
-  ctx.fillStyle="rgba(217,185,106,.55)"; ctx.font="34px Georgia, serif";
-  ctx.fillText("· · ·", cx, eY+150);
-
-  // kart adı
-  const nameSize=kFit(ctx,kart.ad,760,86,"Georgia, serif","");
-  ctx.fillStyle="#ffffff"; ctx.font=nameSize+"px Georgia, serif";
-  ctx.fillText(kart.ad, cx, 830);
-  // öz
-  ctx.fillStyle="#e7cf95"; ctx.font="italic 36px Georgia, serif";
-  let y=kWrap(ctx, kart.ess, cx, 895, 820, 48);
-
-  // ayraç
-  y+=20;
-  ctx.strokeStyle="rgba(217,185,106,.35)"; ctx.lineWidth=2;
-  ctx.beginPath(); ctx.moveTo(cx-90,y); ctx.lineTo(cx+90,y); ctx.stroke();
-  ctx.fillStyle="#d9b96a"; ctx.font="26px Georgia, serif";
-  ctx.fillText("✦", cx, y+9);
-  y+=70;
-
-  // yansıma
-  ctx.fillStyle="#f0e6d2"; ctx.font="40px Georgia, serif";
-  y=kWrap(ctx, kart.refl, cx, y, 840, 58);
-
-  // anahtar kelime kutusu
-  y+=44;
-  const boxW=560, boxH=140, boxX=cx-boxW/2;
-  ctx.strokeStyle="rgba(217,185,106,.5)"; ctx.setLineDash([8,7]); ctx.lineWidth=2;
-  kRoundRect(ctx,boxX,y,boxW,boxH,20); ctx.stroke(); ctx.setLineDash([]);
-  ctx.fillStyle="#d9b96a"; ctx.font="26px Georgia, serif";
-  ctx.fillText("GÜNÜN ANAHTAR KELİMESİ", cx, y+52);
-  ctx.fillStyle="#ffffff"; ctx.font="58px Georgia, serif";
-  ctx.fillText(data.anahtar, cx, y+114);
-
-  // isim
-  ctx.fillStyle="#e7cf95"; ctx.font="italic 38px Georgia, serif";
-  ctx.fillText(ad ? ("— "+ad+" —") : "", cx, H-150);
-  // imza
-  ctx.fillStyle="#8f84a6"; ctx.font="30px Georgia, serif";
-  ctx.fillText("astroyuvam.com", cx, H-96);
-}
-
-
 /* ✦ Arkana Albümü: üye girişliyse bugünün kartı albüme yazılır (günde bir kart; ilk çekilen kalır) */
 function albumeEkle(kartNo, gun){
   var kutu = document.getElementById("album-not");
@@ -525,7 +365,7 @@ function albumeEkle(kartNo, gun){
     sonData = kartHesapla(ad, bugun);
     const k = sonData.kart;
 
-    $("emblem").innerHTML = emblemSVG(k, sonData.hash);
+    kartGoster(k, sonData.anahtar);
     $("c-num").textContent = "Majör Arkana · "+k.num;
     $("c-name").textContent = k.ad;
     $("c-ess").textContent = k.ess;
@@ -543,6 +383,18 @@ function albumeEkle(kartNo, gun){
     rev.scrollIntoView({behavior:"smooth", block:"start"});
   }
 
+  /* paylaşım kartı: her kartın kendi cam figürü ve cümlesi var, halkadaki 22 küreden büyüğü bugünkü kart */
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=7"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  const FIG=["ucak","asa","kure","gul","tac","kitap","kugu","at","aslan","fener","cark","terazi","kumsaati","kelebek","kadeh","zincir","kule","yildiz","ay","gunes","borazan","dunya"], RN=[10,2,3,6,0,5,4,8,1,7,8,6,9,7,2,9,0,10,3,2,11,5];
+  const SOZ=["bugün fazla düşünmeden “tamam” diyorum","ertelediğim o konuyu bugün ben açıyorum","bugün kimseye sormadan içime danışıyorum","bugün bir kendime bakıyorum, bir de sevdiklerime","bugün “hayır” demem gereken yerde diyorum","bugün büyüklerden birini arayıp akıl alıyorum","bugün kalbim ne derse o","bugün bir işi seçtim, bitirmeden kalkmıyorum","bugün sinirlenmiyorum, gerçekten deniyorum","bugün telefonu sessize alıp kendimle kalıyorum","bugün çark bana doğru dönüyor gibi","bugün haklı da olsam güzelce söylüyorum","bugün zorlamıyorum, biraz bekleyince çözülüyor","bugün bir şeyi bitiriyorum, içim de rahatlıyor","bugün ne az ne çok, tam kararında","bugün “son bir bölüm daha” demeden uyuyorum","bugün planım bozulursa yenisini yapıyorum","bugün umutluyum, sebebini ben de bilmiyorum","bugün duyduğumun yarısına inanıyorum","bugün keyfim yerinde, bulaşıcı olabilir","bugün eski bir defteri kapatıyorum","bugün yarım kalan bir işi tamamlıyorum"];
+  function kartGoster(k, anahtar){
+    kartBetik().then(function(){
+      const C=window.AYKART, r=RN[k.n], q=(r+3)%12, a=k.ad.split(" "), der=[], boy=[];
+      for(let i=0;i<22;i++){ der.push((60+(i-k.n)*360/22+720)%360); boy.push(i===k.n?36:9); }
+      return C.yerlestir($("paykart"), C.kart({ gorsel:[FIG[k.n]], en:940, renk:[C.R[r][0],C.R[r][1],C.R[q][2],C.R[q][3],C.R[q][2]], kuc:"Bugünkü kartım", buyuk:a[0], buyuk2:a[1]?a[1].toLocaleLowerCase("tr"):"", soz:SOZ[k.n], sayi:[["günün kelimesi",anahtar]], soru:"sana hangisi çıktı?", der:der, boy:boy },"/nadir-kart/"), "Bugünkü kartım: "+k.ad, "gunun-kartim.jpg", "gunun_karti_kart");
+    }).catch(function(){});
+  }
+
   function tekrar(){
     $("reveal").style.display="none";
     $("form-panel").style.display="block";
@@ -550,36 +402,9 @@ function albumeEkle(kartNo, gun){
     window.scrollTo({top:0,behavior:"smooth"});
   }
 
-  // paylaşılabilir kart
-  async function kartOlustur(){
-    if(!sonData) return;
-    const cv = document.createElement("canvas");
-    cv.width=1080; cv.height=1920;
-    const ctx = cv.getContext("2d");
-    kartCiz(ctx, sonData, sonAd, bugun);
-    cv.toBlob(function(blob){
-      const url = URL.createObjectURL(blob);
-      $("ovl-img").src = url;
-      $("ovl").classList.add("on");
-      // paylaş butonu (destekliyorsa)
-      const shareBtn = $("ovl-share");
-      const file = new File([blob], "gunun-karti.png", {type:"image/png"});
-      if(navigator.canShare && navigator.canShare({files:[file]})){
-        shareBtn.style.display="block";
-        shareBtn.onclick = ()=> navigator.share({files:[file], title:"Günün Kartım", text:"Bugün bana bu kart eşlik ediyor 🎴"}).catch(()=>{});
-      } else shareBtn.style.display="none";
-      $("ovl-dl").onclick = ()=>{
-        const a=document.createElement("a"); a.href=url; a.download="gunun-karti.png"; a.click();
-      };
-    }, "image/png");
-  }
-
   $("ac-btn").onclick = ac;
   $("ad").addEventListener("keydown", e=>{ if(e.key==="Enter") ac(); });
-  $("kart-btn").onclick = kartOlustur;
   $("tekrar-btn").onclick = tekrar;
-  $("ovl-close").onclick = ()=> $("ovl").classList.remove("on");
-  $("ovl").addEventListener("click", e=>{ if(e.target.id==="ovl") $("ovl").classList.remove("on"); });
 })();
 </script>
 <div id="ay-cerez" class="ac-in" role="note" aria-label="Çerez bilgilendirmesi"><div class="ay-cerez-in"><p class="ay-cerez-tx">Site ve ziyaret istatistikleri için çerez kullanıyoruz. <a href="/gizlilik-kvkk">Ayrıntılar</a></p><div class="ay-cerez-bt"><button type="button" class="ay-cerez-kabul">Tamam</button></div></div></div>

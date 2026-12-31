@@ -117,7 +117,7 @@
   }
 
   /* ---------- sonuç ---------- */
-  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=6"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=7"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
   var KSOZ = ["bana “hadi” diyen biri lazım", "akşam eve gelince huzur veren biri lazım", "saatlerce konuşup sıkılmayacağım biri lazım", "hasta olduğumda çorba yapan biri lazım", "beni arkadaşlarına övecek biri lazım", "söz verdiği saatte gelen biri lazım", "son lokmasını bana ayıran biri lazım", "başı sıkışınca ilk beni arayan biri lazım", "“bavulu topla” deyince neresi diye sormayan biri lazım", "“hallederim” deyip gerçekten halleden biri lazım", "benimle saçmalayabilen biri lazım", "anlatmadan anlayan biri lazım"];
   function kartGoster(out, N, ven, ju) {
     kartBetik().then(function () {

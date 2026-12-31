@@ -34,7 +34,7 @@
       (j.saatVar ? "" : '<p class="ev-uyari" style="margin-top:12px">Doğum saati olmadan burçlar doğru çıkar; ev, persona yükseleni ve persona Ay\'ı için saat gerekir. <a href="/dogum-saati-nasil-ogrenilir">Doğum saatimi nasıl öğrenirim?</a></p>') +
       '<div class="y-btns" style="justify-content:center"><button type="button" class="y-btn" id="gb-pay">Arkadaşına gönder</button><a class="y-btn y-ghost" href="/evlenecegin-kisiyle-nerede-tanisirsin">Onunla nerede tanışırım?</a></div>';
   }
-  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=6"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=7"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
   var SOZ = ["üçüncü buluşmada yüzüğe bakmaya başlar", "kalbime giden yolu önce mutfakta bulur", "hiç susmaz, ben de bundan şikâyet etmem", "ilk ay beni annesiyle tanıştırır", "beni herkese göstere göstere sever", "“seni seviyorum” demez, bütün işimi halleder", "kavga ederken bile kibar kalır", "az konuşur ama bir bakışından anlarım", "düğünden önce balayı biletini alır", "evlenmeden beş yıllık planı yapar", "arkadaşlarımın “nerden buldun bunu” diyeceği biri", "filmde benden önce ağlar"];
   function kartGoster(j) {
     kartBetik().then(function () {

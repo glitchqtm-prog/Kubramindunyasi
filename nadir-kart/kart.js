@@ -72,7 +72,7 @@
       yay(true); K.forEach(function (p) { if (p.z >= 0) kure(p); });
       // yazı
       var L = 72, G = W - 144, b1, b2, m;
-      if (kisa) { yaz(o.kuc, L, 250, 58, BK, MU, -.035, G); b1 = sig(o.buyuk, o.ek ? 650 : G, o.ek ? 400 : 330, BK, -.045); var by = 268 + b1 * .7 + (/^[%\d]/.test(o.buyuk) ? 0 : 14) + (/İ/.test(o.buyuk) ? b1 * .15 : 0); m = yaz(o.buyuk, L - b1 * .03, by, b1, BK, MU, -.045); if (o.ek) yaz(o.ek, L + m.w + 22, by, 104, BK, MU, -.05, W - 72 - L - m.w - 22); }
+      if (kisa) { yaz(o.kuc, L, 250, 58, BK, MU, -.035, G); b1 = sig(o.buyuk, o.ek ? 650 : G, o.ek ? 400 : 330, BK, -.045); var by = 268 + b1 * .7 + (/^[%\d]/.test(o.buyuk) ? 0 : 14) + (/[ÖÜ]/.test(o.buyuk) ? b1 * .22 : /İ/.test(o.buyuk) ? b1 * .15 : 0); m = yaz(o.buyuk, L - b1 * .03, by, b1, BK, MU, -.045); if (o.ek) yaz(o.ek, L + m.w + 22, by, 104, BK, MU, -.05, W - 72 - L - m.w - 22); }
       else { yaz(o.kuc, L, 236, 58, BK, MU, -.035, G); b1 = sig(o.buyuk, G, 236, BK, -.045); yaz(o.buyuk, L - b1 * .03, 260 + b1 * .7, b1, BK, MU, -.045); b2 = sig(o.buyuk2, G, 158, BK, -.045); yaz(o.buyuk2, L - b2 * .03, 260 + b1 * .7 + 26 + b2 * .7, b2, BK, MU, -.045); }
       var Y = 1452; (o.satir || []).forEach(function (t) { yaz(t, L, Y, 88, BK, MA, -.05, G); Y += 84; }); Y += 4;
       if (o.soz) { // kişinin kendi ağzından tek cümle

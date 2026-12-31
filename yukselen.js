@@ -144,7 +144,7 @@
 
   /* Paylaşım kartı (/nadir-kart/kart.js): kap = boş kutu, tur = araç adı, v = kart bilgisi; v.t verilirse halkaya o andaki on gezegen konur */
   var GZ = ["Sun", "Moon", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto"];
-  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=6"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=7"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
   function kartKoy(kap, tur, v) {
     if (!kap) return; if (v.t != null) try { v.der = GZ.map(function (g) { return boylam(g, v.t); }); } catch (e) {}
     kartBetik().then(function () { return window.AYKART.yerlestir(kap, window.AYKART.arac(tur, v, "/nadir-kart/"), v.ad || "Paylaşım kartı", "astroyuvam-" + tur + ".jpg", tur + "_kart"); }).catch(function () {});
