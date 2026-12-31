@@ -71,7 +71,7 @@
   }
   /* Paylaşım kartı: çizim dosyaları yalnızca bölüm ekrana yaklaşınca iner. */
   var KOK = "/nadir-kart/", kartS = null;
-  function betik() { return window.AYKART ? Promise.resolve() : betik.p || (betik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = KOK + "kart.js?v=2"; e.onload = ok; e.onerror = function () { betik.p = null; no(); }; document.head.appendChild(e); })); }
+  function betik() { return window.AYKART ? Promise.resolve() : betik.p || (betik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = KOK + "kart.js?v=3"; e.onload = ok; e.onerror = function () { betik.p = null; no(); }; document.head.appendChild(e); })); }
   function resim(s) { return betik().then(function () { return window.AYKART.ciz(s, KOK); }); }
   function dosyaYap(c) { return new Promise(function (ok, no) { c.toBlob(function (b) { b ? ok(b) : no(); }, "image/jpeg", .95); }); }
   function kartKur(k, s) {
