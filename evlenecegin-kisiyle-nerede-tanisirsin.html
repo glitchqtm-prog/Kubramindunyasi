@@ -241,7 +241,7 @@
     });
     $("kartlar").innerHTML=h; kartGoster(); ilceHaritasi();
   }
-  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=7"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=8"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
   /** on iki ev halkada, seçilen ev önde ve büyük */
   function halka(ev){ var der=[],boy=[],i; for(i=1;i<=12;i++){ der.push((70+(i-ev)*30+720)%360); boy.push(i===ev?36:14); } return {der:der,boy:boy}; }
   var YER=[["Hiç","aramazken"],["Alışverişte",""],["Mahallede","ya da okulda"],["Memlekette",""],["Eğlencede",""],["İş yerinde",""],["Tanıdık","sayesinde"],["Taşınırken",""],["Yolculukta",""],["Kariyer","çevremde"],["Arkadaş","grubunda"],["Sakin","bir yerde"]];
@@ -261,7 +261,7 @@
     ilk.after(e); var v={gast:d.cizgi.gast,ana:d.cizgi.ana,ask:d.cizgi.ask,ev:y.ev}, yer=$("ayer").value;
     function ac(){ if(window.AYTH) window.AYTH.kur(e,v,yer); }
     if(window.AYTH) return ac();
-    var s=document.createElement("script"); s.src="/tanisma-harita.js"; s.onload=ac; s.onerror=function(){ e.remove(); }; document.body.appendChild(s);
+    var s=document.createElement("script"); s.src="/tanisma-harita.js?v=2"; s.onload=ac; s.onerror=function(){ e.remove(); }; document.body.appendChild(s);
   }
   function kucuk(s){ return s.charAt(0).toLocaleLowerCase("tr")+s.slice(1); }
   function metin(){

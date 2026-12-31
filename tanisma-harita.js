@@ -101,19 +101,15 @@ function goster(){
     if(s.oteki.length)h+='<div class="alt">Çizginin öbür ucundaki ilçeler</div><p class="th-sh th-o">'+s.oteki.map(function(z){return"<span>"+esc(yaninda(z))+"</span>"}).join("")+'</p><p class="th-k">Aynı çizgi ters yöne de uzanır. Yolun buralara daha sık düşüyorsa onları da hesaba kat.</p>';
   }
   h+='<p class="th-k">'+(V.ask?"<b>Pembe noktalı çizgi Venüs'ün:</b> flörtün ve keyifli buluşmaların kolaylaştığı taraf. Evlilik için asıl çizgi açık renkli olan.":"<b>Eşini anlatan gezegen aynı zamanda Venüs.</b> Aşk ve evlilik senin haritanda aynı çizgide buluşuyor.")+"</p>";
-  h+='<div class="aksiyon" style="margin-top:10px"><button type="button" class="abtn gold" data-g="1">Haritayı paylaş</button></div><p class="th-kn">Sembolik bir yorumdur, kesin kehanet değildir. Seçtiğin ilçe cihazında kalır. İlçe sınırları: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener nofollow">© OpenStreetMap</a> katkıcıları.</p>';
-  var o=$(".th-s");o.innerHTML=h;$("[data-g]").onclick=paylas;
+  h+='<div class="ay-kart th-kart" hidden></div><p class="th-kn">Sembolik bir yorumdur, kesin kehanet değildir. Seçtiğin ilçe cihazında kalır. İlçe sınırları: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener nofollow">© OpenStreetMap</a> katkıcıları.</p>';
+  var o=$(".th-s");o.innerHTML=h;paylas();
 }
 function olay(a){if(window.gtag)window.gtag("event",a)}
-function paylas(){olay("tanisma_harita_paylas");
-  var s=S,W=1080,H=1350,l=s.ana.slice(0,4).map(adi).join(" · ")||s.ev.ad,f='font-family="Georgia,Times New Roman,serif"',g='font-family="Segoe UI,system-ui,Arial,sans-serif"';
-  var m="evleneceğim kişiyle tanışma çizgim "+(s.ana.slice(0,3).map(adi).join(", ")||s.ev.ad)+" tarafından geçiyormuş 😳\n\nseninki nereden geçiyor 👉 "+ADRES;
-  function yazi(){if(navigator.share)navigator.share({text:m}).catch(function(){});else window.open("https://wa.me/?text="+encodeURIComponent(m),"_blank","noopener")}
-  var v='<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+" "+H+'"><rect width="'+W+'" height="'+H+'" fill="#060a17"/><text x="540" y="86" text-anchor="middle" '+g+' font-size="28" letter-spacing="5" fill="#d9b96a">EVLENECEĞİM KİŞİYLE</text><text x="540" y="166" text-anchor="middle" '+f+' font-size="62" fill="#f7eedb">Tanışma çizgim</text><svg x="70" y="205" width="940" height="940" viewBox="0 0 940 940">'+harita(s,940,940,1.5,1)+'</svg><rect x="70" y="205" width="940" height="940" fill="none" stroke="#d9b96a" stroke-opacity=".6" stroke-width="2"/><text x="540" y="1215" text-anchor="middle" '+g+' font-size="'+(l.length>46?28:35)+'" font-weight="600" fill="#f0e6d2">'+esc(l)+'</text><text x="540" y="1296" text-anchor="middle" '+f+' font-size="32" letter-spacing="3" fill="#d9b96a">✦ ASTRO YUVAM</text><text x="1010" y="1168" text-anchor="end" '+g+' font-size="17" fill="#8f97bd">harita verisi © OpenStreetMap katkıcıları</text></svg>';
-  var im=new Image();im.onload=function(){var c=document.createElement("canvas");c.width=W;c.height=H;c.getContext("2d").drawImage(im,0,0);c.toBlob(function(b){if(!b)return yazi();var d=new File([b],"tanisma-cizgim.png",{type:"image/png"});
-    if(navigator.canShare&&navigator.canShare({files:[d]}))navigator.share({files:[d],text:m}).catch(function(){});
-    else{var a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=d.name;document.body.appendChild(a);a.click();a.remove()}},"image/png")};
-  im.onerror=yazi;im.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(v);
+function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=8"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+function paylas(){
+  var s=S,ilk=s.ana.length?s.ana[0].x.ad:s.ev.ad,l=s.ana.slice(1,4).map(adi).join(", ");
+  kartBetik().then(function(){var C=window.AYKART,r=(V.ev+2)%12,q=(r+5)%12;return C.svgResim('<svg xmlns="http://www.w3.org/2000/svg" width="940" height="940" viewBox="0 0 940 940">'+harita(s,940,940,1.5,1)+"</svg>").then(function(im){
+    return C.yerlestir($(".th-kart"),C.kart({halka:false,renk:[C.R[r][0],C.R[r][1],C.R[q][2],C.R[q][3],C.R[q][2]],kuc:"Evleneceğim kişiyle tanışma",buyuk:ilk,cizim:function(x,R,k){C.mercek(x,im,k.x,k.y,k.h/2-14)},soz:s.ana.length?"çizgim buradan geçiyor, gözünüz açık olsun":"çizgim benim ilçemden çıkmıyor, burnumun dibinde",not:[l?"sonra: "+l:"","ilçe sınırları © OpenStreetMap"].filter(Boolean),soru:"seninki nereden geçiyor?"},"/nadir-kart/"),"Tanışma çizgim "+ilk,"tanisma-cizgim.jpg","tanisma_harita_kart")})}).catch(function(){});
 }
 var sira=0;
 function sec(ilS,ilce,sakla){

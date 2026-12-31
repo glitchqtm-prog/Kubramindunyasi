@@ -72,6 +72,7 @@
     var W = 1080, H = 1920, x = c.getContext("2d"), o = Math.max(W / im.naturalWidth, H / im.naturalHeight), w = im.naturalWidth * o, h = im.naturalHeight * o, F = '-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif'; c.width = W; c.height = H;
     x.drawImage(im, (W - w) / 2, (H - h) / 2, w, h);
     x.font = "600 54px " + F; x.textAlign = "center"; x.textBaseline = "middle";
+    x.save(); x.font = "700 34px " + F; x.fillStyle = "rgba(255,255,255,.2)"; [[150, 90], [560, 120], [950, 80], [80, 640], [1010, 620], [110, 1180], [980, 1170], [250, 1660], [820, 1680]].forEach(function (p) { x.save(); x.translate(p[0], p[1]); x.rotate(-.42); x.fillText("astroyuvam.com", 0, 0); x.restore(); }); x.restore();
     var L = [], s = "", S = yazi.split(" "), tm = x.measureText(yazi).width, en = tm > 700 ? Math.min(760, tm / Math.ceil(tm / 700) + 90) : 700; S.forEach(function (q) { var d = s ? s + " " + q : q; if (x.measureText(d).width > en && s) { L.push(s); s = q; } else s = d; }); L.push(s);
     var y0 = 1430 - (L.length - 1) * 42; x.fillStyle = "#fff"; L.forEach(function (l, i) { var g = x.measureText(l).width + 56; kutu(W / 2 - g / 2, y0 + i * 84 - 43, g, 86, 18); });
     x.fillStyle = "#111"; L.forEach(function (l, i) { x.fillText(l, W / 2, y0 + i * 84 + 2); });

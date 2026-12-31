@@ -65,7 +65,7 @@
     if (kaydir) sonuc.scrollIntoView({ behavior: red ? "auto" : "smooth", block: "center" });
     if (window.gtag) gtag("event", "dugun_tarih", { tarih: iso(d), sonuc: sn[0] });
   }
-  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=7"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=8"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
   var SOZ = ["gökyüzü biraz nazlandı ama son sözü biz söyleriz", "gökyüzü “fena değil” dedi, kayınvalide de uygunsa tamam", "gökyüzünden onay geldi, sıra salonda", "gökyüzü de “evet” dedi, geriye salon kaldı"];
   function kartGoster(d, v, s) {
     kartBetik().then(function () {

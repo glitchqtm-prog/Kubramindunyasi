@@ -174,7 +174,7 @@
     }).join("") + '</div>';
     var E = enler(O, 2), enMetin = E.length ? '<p class="bn-not" style="font-size:13.5px;color:#e2d9ee">' + (dun ? "Dün " : "Şu an ") + E.map(function (x) { return x.h.en + " burç <b style=\"color:var(--bn-gs)\">" + BN[x.b.i] + "</b>"; }).join(", ") + ".</p>" : "";
     return '<div class="bn-kart">' + ust + ben + bar + iz + enMetin +
-      '<div class="bn-alt"><button class="bn-btn" type="button" id="bnPaylas">📤 Hikâye kartı oluştur</button><button class="bn-btn gh" type="button" id="bnDegis">Oyumu değiştir</button></div>' +
+      '<div class="bn-alt"><button class="bn-btn" type="button" id="bnPaylas">📤 Hikâye kartı oluştur</button><button class="bn-btn gh" type="button" id="bnDegis">Oyumu değiştir</button></div><div class="ay-kart" id="bnKart" hidden></div>' +
       '<p class="bn-not">Sonuçlar ziyaretçilerimizin gerçek oylarıdır; her cihaz günde bir oy verir. Yüzdeler, en az ' + MIN + ' oy alan burçlarda gösterilir. Gün, Türkiye saatiyle gece yarısı yenilenir.</p></div>';
   }
 
@@ -206,45 +206,18 @@
     if ($("bnPaylas")) $("bnPaylas").onclick = kartOlustur;
   }
 
-  /* ---------- paylaşılabilir hikâye kartı (1080×1920, cihazda çizilir) ---------- */
+  /* ---------- paylaşım kartı ---------- */
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=8"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  var SOZ = { enerjik: "yerinde duramıyor, bugün önünden çekilin", ask: "herkese kalp atıyor, sebebini sormayın", huzurlu: "bugün onu kimse kızdıramaz", dalgin: "çaydanlığı ocakta unuttu, hâlâ farkında değil", yorgun: "saat dokuzda uyuyacak, aramayın", gergin: "bugün şaka yapılacak gün değil" };
   function kartOlustur() {
-    var dun = SEKME === "dun", O = ozet(VERI && (dun ? VERI.d : VERI.b)), o = oyum();
-    var W = 1080, H = 1920, c = document.createElement("canvas"); c.width = W; c.height = H; var x = c.getContext("2d");
-    var g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#0e1630"); g.addColorStop(.55, "#04060d"); g.addColorStop(1, "#03050b"); x.fillStyle = g; x.fillRect(0, 0, W, H);
-    for (var i = 0; i < 140; i++) { var sx = (i * 397) % W, sy = (i * 733) % H, r = (i % 7 === 0) ? 2.4 : 1.2; x.globalAlpha = .25 + (i % 5) * .1; x.fillStyle = "#f0e6d2"; x.beginPath(); x.arc(sx, sy, r, 0, 7); x.fill(); }
-    x.globalAlpha = 1; x.textAlign = "center"; x.textBaseline = "middle";
-    x.fillStyle = "#d9b96a"; x.font = "600 30px 'Segoe UI',sans-serif"; x.fillText("✦  ASTRO YUVAM  ✦", W / 2, 150);
-    x.fillStyle = "#f0e6d2"; x.font = "600 92px Georgia,serif"; x.fillText("Burçların Nabzı", W / 2, 270);
-    var tarih = new Date(); if (dun) tarih.setDate(tarih.getDate() - 1);
-    var AYL = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
-    x.fillStyle = "#a39db6"; x.font = "36px 'Segoe UI',sans-serif"; x.fillText((dun ? "Dün · " : "Bugün · ") + tarih.getDate() + " " + AYL[tarih.getMonth()] + " · " + O.top + " kişi oy verdi", W / 2, 350);
-    var tw = 300, th = 250, gx = (W - tw * 3 - 30 * 2) / 2, gy = 430;
-    O.B.forEach(function (b, k) {
-      var cx = gx + (k % 3) * (tw + 30), cy = gy + Math.floor(k / 3) * (th + 26), az = b.n < MIN || !b.bas, h = az ? null : HI[b.bas], ben = o && o.b === b.i && !dun;
-      x.fillStyle = "rgba(11,16,32,.85)"; yuvarlak(x, cx, cy, tw, th, 26); x.fill();
-      x.lineWidth = ben ? 5 : 2; x.strokeStyle = ben ? "#d9b96a" : "#283454"; yuvarlak(x, cx, cy, tw, th, 26); x.stroke();
-      x.fillStyle = "#e7cf95"; x.font = "56px 'Segoe UI Symbol','Noto Sans Symbols 2','DejaVu Sans',sans-serif"; x.fillText(GL[b.i] + VS, cx + tw / 2, cy + 62);
-      x.fillStyle = "#f0e6d2"; x.font = "600 34px 'Segoe UI',sans-serif"; x.fillText(BN[b.i], cx + tw / 2, cy + 120);
-      if (az) { x.fillStyle = "#a39db6"; x.font = "28px 'Segoe UI',sans-serif"; x.fillText(b.n ? "az oy" : "oy yok", cx + tw / 2, cy + 178); }
-      else {
-        x.fillStyle = h.r; x.beginPath(); x.arc(cx + 48, cy + 178, 13, 0, 7); x.fill();
-        x.fillStyle = "#f0e6d2"; x.font = "600 30px 'Segoe UI',sans-serif"; x.textAlign = "left"; x.fillText(h.ad, cx + 72, cy + 178); x.textAlign = "center";
-        x.fillStyle = "#a39db6"; x.font = "26px 'Segoe UI',sans-serif"; x.fillText("%" + Math.round(b.oran * 100), cx + tw / 2, cy + 222);
-      }
-    });
-    var E = enler(O, 2);
-    x.fillStyle = "#e7cf95"; x.font = "italic 40px Georgia,serif";
-    if (E.length) E.forEach(function (e, j) { x.fillText((j ? "" : (dun ? "Dün " : "Bugün ")) + e.h.en + " burç: " + BN[e.b.i], W / 2, 1600 + j * 60); });
-    x.fillStyle = "#d9b96a"; x.font = "600 40px 'Segoe UI',sans-serif"; x.fillText("Sen de oy ver → astroyuvam.com", W / 2, 1790);
-    c.toBlob(function (blob) {
-      if (!blob) return; var f = null; try { f = new File([blob], "burclarin-nabzi.png", { type: "image/png" }); } catch (e) {}
-      if (f && navigator.canShare && navigator.canShare({ files: [f] })) { navigator.share({ files: [f], title: "Burçların Nabzı", text: "Bugün burçlar nasıl hissediyor? astroyuvam.com" }).catch(function () {}); }
-      else { var a = document.createElement("a"); a.href = URL_.createObjectURL(blob); a.download = "burclarin-nabzi.png"; document.body.appendChild(a); a.click(); setTimeout(function () { URL_.revokeObjectURL(a.href); a.remove(); }, 1500); }
-      if (window.gtag) gtag("event", "burc_nabzi_kart");
-    }, "image/png");
+    var dun = SEKME === "dun", O = ozet(VERI && (dun ? VERI.d : VERI.b)), o = oyum(), E = enler(O, 2), e = E[0], kap = $("bnKart"), b = e ? e.b.i : o ? o.b : null, h = e ? e.h : o ? HI[o.h] : null; if (b == null || !h) return;
+    if (window.gtag) gtag("event", "burc_nabzi_kart");
+    kartBetik().then(function () {
+      var C = window.AYKART, boy = O.B.map(function (z) { return z.i === b ? 36 : 10 + 14 * Math.min(1, z.n / Math.max(1, O.top / 6)); });
+      return C.yerlestir(kap, C.arac("nabiz", { i: b, g: E[1] ? E[1].b.i : b, a: (b + 6) % 12, der: O.B.map(function (z) { return (70 + (z.i - b) * 30 + 720) % 360; }), kuc: e ? (dun ? "Dünün " : "Bugünün ") + h.en + " burcu" : "Bugün ben", soz: SOZ[h.id], not: [E[1] ? (dun ? "dünün " : "bugünün ") + E[1].h.en + " burcu ise " + BN[E[1].b.i] : "", o && !dun ? "ben: " + BN[o.b] + ", bugün " + HI[o.h].k : "", O.top > 20 ? O.top + " kişi oy verdi" : ""].filter(Boolean), soru: "sen nasılsın?" }, "/nadir-kart/"), "Burçların nabzı: " + BN[b], "burclarin-nabzi.jpg", "burc_nabzi_kart");
+    }).catch(function () {});
+    kap.scrollIntoView({ behavior: "smooth", block: "center" });
   }
-  var URL_ = window.URL || window.webkitURL;
-  function yuvarlak(x, a, b, w, h, r) { x.beginPath(); x.moveTo(a + r, b); x.arcTo(a + w, b, a + w, b + h, r); x.arcTo(a + w, b + h, a, b + h, r); x.arcTo(a, b + h, a, b, r); x.arcTo(a, b, a + w, b, r); x.closePath(); }
 
   function baslat() {
     K = $("burcNabzi"); if (!K || K.getAttribute("data-hazir")) return; K.setAttribute("data-hazir", "1");

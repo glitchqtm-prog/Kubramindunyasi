@@ -335,54 +335,19 @@
   }
 
   /* ---------- 3. Paylaşım kartı ---------- */
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=8"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
   function paylasimKarti(r, alan) {
-    var n = r.h.d, v = gunVeri(n), c = D.createElement("canvas"); c.width = 1080; c.height = 1920;
-    var x = c.getContext("2d"), tarihGoster = false;
-    function satir(t, maxw, font) { x.font = font; var k = t.split(" "), l = [], s = ""; k.forEach(function (w) { var d = s ? s + " " + w : w; if (x.measureText(d).width > maxw && s) { l.push(s); s = w; } else s = d; }); if (s) l.push(s); return l; }
+    var n = r.h.d, v = gunVeri(n), yil = false, hukum = v && v[0] !== "yok", faz = r.ay ? r.ay.faz : tipikFaz(n);
+    alan.hidden = false; alan.innerHTML = '<div class="ay-kart" hidden></div><label class="li-cb at-cb" style="justify-content:center;text-align:center;display:block"><input type="checkbox" data-at-tg> Hicri yılı da kartta göster</label>';
     function ciz() {
-      var g = x.createRadialGradient(540, 300, 50, 540, 900, 1300); g.addColorStop(0, "#1a253f"); g.addColorStop(.55, "#04060d"); g.addColorStop(1, "#040508");
-      x.fillStyle = g; x.fillRect(0, 0, 1080, 1920);
-      var s = 7; for (var i = 0; i < 140; i++) { s = (s * 9301 + 49297) % 233280; var px = s / 233280 * 1080; s = (s * 9301 + 49297) % 233280; var py = s / 233280 * 1920; s = (s * 9301 + 49297) % 233280; x.globalAlpha = .25 + s / 233280 * .6; x.fillStyle = "#f0e6d2"; x.beginPath(); x.arc(px, py, 1 + (i % 3) * .7, 0, 7); x.fill(); }
-      x.globalAlpha = 1;
-      x.strokeStyle = "rgba(217,185,106,.55)"; x.lineWidth = 3; x.strokeRect(54, 54, 972, 1812); x.strokeStyle = "rgba(217,185,106,.22)"; x.lineWidth = 1.5; x.strokeRect(72, 72, 936, 1776);
-      x.textAlign = "center"; x.fillStyle = "#d9b96a"; x.font = "600 34px 'Segoe UI', system-ui, sans-serif"; x.fillText("DOĞDUĞUM GÜN AY TAKVİMİNDE", 540, 190);
-      // Ay
-      var faz = r.ay ? r.ay.faz : tipikFaz(n), cx = 540, cy = 470, rr = 170, w = Math.abs(Math.cos(faz * R)) * rr, sag = faz < 180, gib = faz > 90 && faz < 270;
-      x.fillStyle = "#0b1021"; x.beginPath(); x.arc(cx, cy, rr, 0, 7); x.fill(); x.strokeStyle = "#36436e"; x.lineWidth = 3; x.stroke();
-      x.save(); x.fillStyle = "#f0e6d2"; x.shadowColor = "rgba(240,230,210,.45)"; x.shadowBlur = 50; x.beginPath();
-      x.arc(cx, cy, rr, -Math.PI / 2, Math.PI / 2, !sag);
-      x.ellipse(cx, cy, Math.max(w, .01), rr, 0, Math.PI / 2, -Math.PI / 2, sag ? !gib : gib);
-      x.closePath(); x.fill(); x.restore();
-      x.fillStyle = "#f0e6d2"; x.font = "bold 190px Georgia, 'Times New Roman', serif"; x.fillText(n + ".", 540, 860);
-      x.font = "52px Georgia, 'Times New Roman', serif"; x.fillStyle = "#e7cf95"; x.fillText("gün", 540, 930);
-      x.font = "38px 'Segoe UI', system-ui, sans-serif"; x.fillStyle = "#cfc5e0";
-      x.fillText(tarihGoster ? hYaz(r.h) : AYLAR[r.h.m - 1] + " ayının " + n + ". günü", 540, 1000);
-      if (v && v[0] !== "yok") {
-        var l = satir("“" + v[1] + "”", 860, "italic 54px Georgia, 'Times New Roman', serif"), y0 = 1130;
-        x.fillStyle = "#f0e6d2"; l.forEach(function (t, i) { x.fillText(t, 540, y0 + i * 72); });
-        var l2 = satir(v[2], 820, "34px 'Segoe UI', system-ui, sans-serif"), y1 = y0 + l.length * 72 + 40; x.fillStyle = "#b9aecb";
-        l2.forEach(function (t, i) { x.fillText(t, 540, y1 + i * 48); });
-        x.font = "600 30px 'Segoe UI', system-ui, sans-serif"; x.fillStyle = v[0] === "nahs" ? "#ff9a8a" : "#d9b96a"; x.fillText(TUR[v[0]].toUpperCase(), 540, y1 + l2.length * 48 + 60);
-      } else { x.font = "40px 'Segoe UI', system-ui, sans-serif"; x.fillStyle = "#cfc5e0"; x.fillText("Rûznâme bu gün için hüküm yazmamış.", 540, 1160); }
-      x.font = "30px 'Segoe UI', system-ui, sans-serif"; x.fillStyle = "#a39db6"; x.fillText("Sultan Mahmud'a nispet edilen eski bir rûznâmeden", 540, 1690);
-      x.fillStyle = "#d9b96a"; x.font = "bold 40px Georgia, 'Times New Roman', serif"; x.fillText("✦ ASTRO YUVAM", 540, 1770);
+      kartBetik().then(function () {
+        var C = window.AYKART, b = Math.floor((r.ay ? r.ay.lon : n * 12) / 30) % 12, q = (b + 4) % 12;
+        // Ay'ın o geceki gerçek evresi: karanlık taraf gölgede kalır
+        function golge(x, F) { var f = F[0], X = f.x + f.w / 2, Y = f.y + f.h / 2, q1 = f.w / 2 - 6, w = Math.abs(Math.cos(faz * R)) * q1, sag = faz < 180, gib = faz > 90 && faz < 270; x.fillStyle = "rgba(10,4,34,.8)"; x.beginPath(); x.arc(X, Y, q1, -Math.PI / 2, Math.PI / 2, sag); x.ellipse(X, Y, Math.max(w, .01), q1, 0, Math.PI / 2, -Math.PI / 2, sag ? !gib : gib); x.closePath(); x.fill(); }
+        return C.yerlestir($(".ay-kart", alan), C.kart({ gorsel: ["ay"], ustune: golge, renk: [C.R[b][0], C.R[b][1], C.R[q][2], C.R[q][3], C.R[q][2]], kuc: "Ay takviminde doğum günüm", buyuk: n + ".", ek: "gün", soz: hukum && v[0] === "sad" ? "“" + v[1].replace(/ñ/g, "n").replace(/'/g, "’") + "”" : r.ay ? (r.ay.isik > .85 ? "Ay gökyüzünü doldurmuş, ben de tam o gece gelmişim" : r.ay.isik < .15 ? "Ay neredeyse hiç görünmüyormuş, ben sessizce gelmişim" : faz < 180 ? "Ay büyüyormuş, ben de onunla büyümeye başlamışım" : "Ay dinlenmeye çekiliyormuş, ben gelmişim") : "Ay o gece gökyüzünün konuğuymuş, ben evin", not: [yil ? hYaz(r.h) : AYLAR[r.h.m - 1] + " ayının " + n + ". günü"].concat(r.ay ? ["o gece Ay’ın yüzde " + Math.round(r.ay.isik * 100) + " kadarı aydınlık"] : []).concat(hukum && v[0] === "sad" ? ["söz: eski bir rûznâmeden"] : []), soru: "sen kaçıncı günsün?", der: [70 + n * 3], boy: [28] }, "/nadir-kart/"), "Ay takviminde doğum günüm " + n + ". gün", "ay-takviminde-dogum-gunum.jpg", "hicri_kart");
+      }).catch(function () {});
     }
-    ciz();
-    alan.hidden = false;
-    alan.innerHTML = '<div class="at-bb">Paylaşım kartın (1080×1920)</div><img class="at-kart-img" alt="Ay takvimindeki doğum günü paylaşım kartı"><label class="li-cb at-cb"><input type="checkbox" data-at-tg> Hicri yılı da kartta göster</label><p class="at-k">Güvenliğin için kartta doğum tarihin ve saatin yazmaz; yalnızca Ay takvimindeki günün görünür.</p><div class="li-btns"><a class="li-btn" download="ay-takviminde-dogum-gunum.png">Kartı indir</a><button type="button" class="li-btn li-ghost" data-at-pay>Paylaş</button></div>';
-    var img = $("img", alan), a = $("a[download]", alan);
-    function guncelle() { var u = c.toDataURL("image/png"); img.src = u; a.href = u; }
-    guncelle();
-    $("[data-at-tg]", alan).addEventListener("change", function (e) { tarihGoster = e.target.checked; ciz(); guncelle(); });
-    var pb = $("[data-at-pay]", alan);
-    pb.addEventListener("click", function () {
-      if (!c.toBlob) return;
-      c.toBlob(function (b) {
-        var f = new File([b], "ay-takviminde-dogum-gunum.png", { type: "image/png" });
-        if (navigator.canShare && navigator.canShare({ files: [f] })) navigator.share({ files: [f], title: "Doğduğum gün Ay takviminde " + n + ". gündü" }).catch(function () {});
-        else { pb.textContent = "Paylaşım desteklenmiyor — kartı indirebilirsin"; }
-      });
-    });
+    ciz(); $("[data-at-tg]", alan).addEventListener("change", function (e) { yil = e.target.checked; ciz(); });
     alan.scrollIntoView({ behavior: "smooth", block: "center" });
   }
 

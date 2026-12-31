@@ -37,27 +37,41 @@
         '<p class="yk-kisa">' + esc(e.de) + " 25 yılda yaklaşık " + bin(Math.round(h.t / 1000) * 1000) + " bebek doğdu. " + (a.f < 1.5 ? "Dağılım Türkiye geneline çok benziyor, yine de en öne çıkan burç " + BN[a.b] + "." : BN[a.b] + " burada öteki illere göre daha kalabalık.") + " İkinci sırada " + BN[b.b] + " var.</p>" +
         '<div class="yk-ucler"><div class="yk-uc"><i>En çok doğan</i><b>' + BN[h.s[0].b] + "</b><small>%" + yz(h.s[0].p) + '</small></div><div class="yk-uc"><i>En az doğan</i><b>' + BN[h.s[11].b] + "</b><small>%" + yz(h.s[11].p) + '</small></div><div class="yk-uc"><i>2025\'te en çok</i><b>' + BN[h.s5[0].b] + "</b><small>" + bin(h.s5[0].n) + " bebek</small></div></div>" +
         '<div class="yk-cubuk ib-cub">' + h.s.map(function (x) { return '<div class="yk-c"><span class="yk-ci">' + BN[x.b] + '</span><span class="yk-cy"><i style="width:' + Math.round(100 * x.p / mx) + '%"></i></span><span class="yk-cs">%' + yz(x.p) + "</span></div>"; }).join("") + "</div>" +
-        '<div class="yk-dug"><button type="button" class="yk-btn2" data-resim>' + esc(e.in) + ' resmini al</button><button type="button" class="yk-btn3" data-haber>Haber metnini kopyala</button></div><p class="yk-saat" style="text-align:center">Haberinde, sayfanda ve hesabında kullanabilirsin. Kaynak göstermen yeterli.</p>';
-      R.hidden = false; try { history.replaceState(null, "", "#" + il.toLocaleLowerCase("tr").replace(/ı/g, "i").normalize("NFD").replace(/[\u0300-\u036f]/g, "")); } catch (x) {}
+        '<div class="ay-kart" hidden></div><div class="yk-dug"><button type="button" class="yk-btn3" data-resim>Haber görselini indir</button><button type="button" class="yk-btn3" data-haber>Haber metnini kopyala</button></div><p class="yk-saat" style="text-align:center">Haberinde, sayfanda ve hesabında kullanabilirsin. Kaynak göstermen yeterli.</p>';
+      R.hidden = false; kartGoster(h); try { history.replaceState(null, "", "#" + il.toLocaleLowerCase("tr").replace(/ı/g, "i").normalize("NFD").replace(/[\u0300-\u036f]/g, "")); } catch (x) {}
       if (kay) R.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
       if (window.gtag) window.gtag("event", "il_burc", { il: il });
     });
   }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=8"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  // harita: bütün iller yarı saydam, aynı burçtakiler daha belirgin, seçilen il dolu beyaz
+  function haritaCiz(x, il, b) {
+    K.querySelectorAll("path[data-il]").forEach(function (p) { if (p.getAttribute("data-il") === il) return; var q = new Path2D(p.getAttribute("d")); x.fillStyle = "rgba(255,255,255," + (+p.getAttribute("data-b") === b ? .5 : .2) + ")"; x.fill(q); x.strokeStyle = "rgba(255,255,255,.55)"; x.lineWidth = 1.2; x.stroke(q); });
+    var S = K.querySelector('path[data-il="' + il + '"]'), Q = new Path2D(S.getAttribute("d")); x.save(); x.shadowColor = "rgba(255,255,255,.9)"; x.shadowBlur = 40; x.fillStyle = "#fff"; x.fill(Q); x.restore(); x.strokeStyle = "#fff"; x.lineWidth = 3; x.stroke(Q); var k = S.getBBox(); return [k.x + k.width / 2, k.y + k.height / 2];
+  }
+  function kartGoster(h) {
+    var a = h.o[0], e = ek(h.il);
+    kartBetik().then(function () {
+      var C = window.AYKART, r = C.R[a.b], y = C.R[(a.b + 5) % 12];
+      return C.yerlestir($(".ay-kart"), C.kart({ gorsel: ["konum"], halka: false, renk: [r[0], r[1], y[2], y[3], y[2]], kuc: e.in.replace("'", "’") + " burcu", buyuk: BN[a.b],
+        cizim: function (x, R, k) { var o = .985, tx = 24, ty = k.y - 200; x.save(); x.translate(tx - 16 * o, ty - 138 * o); x.scale(o, o); var m = haritaCiz(x, h.il, a.b); x.restore(); var X = tx + (m[0] - 16) * o, Y = ty + (m[1] - 138) * o, g = 230, w = g * R[0].width / R[0].height; x.shadowColor = "rgba(20,0,40,.45)"; x.shadowBlur = 34; x.shadowOffsetY = 18; x.drawImage(R[0], X - w * .47, Y - g + 6, w, g); },
+        soz: "burada en çok " + BN[a.b] + " öne çıkıyor, tanıdıklarını bir düşün", sayi: [["en çok doğan", BN[h.s[0].b]], ["en az doğan", BN[h.s[11].b]]], not: ["Türkiye ortalamasından %" + yz(a.f) + " fazla " + BN[a.b], "TÜİK doğum verileri, 2001-2025"], soru: "seninki hangi burç?" }, "/nadir-kart/"), e.in + " burcu " + BN[a.b], "il-burcu.jpg", "il_burc_resim");
+    }).catch(function () {});
+  }
   function resim(b) {
-    var h = sec, a = h.o[0], e = ek(h.il), W = 1200, H = 1350, c = document.createElement("canvas"), x = c.getContext("2d"); c.width = W; c.height = H;
-    var SE = 'Georgia,"Noto Serif","Times New Roman",serif', SA = '-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif', g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#161d45"); g.addColorStop(1, "#070a18"); x.fillStyle = g; x.fillRect(0, 0, W, H);
-    var r = 91; function rn() { r = (r * 16807) % 2147483647; return r / 2147483647; } for (var i = 0; i < 260; i++) { x.globalAlpha = .12 + rn() * .4; x.fillStyle = "#e6ecff"; x.beginPath(); x.arc(rn() * W, rn() * H, .6 + rn() * 1.4, 0, 7); x.fill(); } x.globalAlpha = 1;
-    function yaz(t, X, Y, f, k, al) { x.font = f; x.fillStyle = k; x.textAlign = al || "center"; x.fillText(t, X, Y); }
-    yaz(e.in + " burcu", W / 2, 118, "400 54px " + SE, "#cfc5e0"); yaz(BN[a.b], W / 2, 250, "600 132px " + SE, "#fbf3e0"); yaz("Türkiye ortalamasından %" + yz(a.f) + " fazla " + BN[a.b] + " bebek", W / 2, 318, "400 36px " + SA, "#e7cf95");
-    x.save(); x.translate(40, 262); x.scale(1.065, 1.065); K.querySelectorAll("path[data-il]").forEach(function (p) { var q = new Path2D(p.getAttribute("d")), o = p.getAttribute("data-il") === h.il; x.globalAlpha = o ? 1 : .42; x.fillStyle = RK[+p.getAttribute("data-b")]; x.fill(q); x.globalAlpha = o ? 1 : .8; x.lineWidth = o ? 4 : 1.2; x.strokeStyle = o ? "#fff" : "#0b1024"; if (!o) x.stroke(q); });
-    var S = K.querySelector('path[data-il="' + h.il + '"]'), Q = new Path2D(S.getAttribute("d")); x.globalAlpha = 1; x.lineWidth = 4; x.strokeStyle = "#fff"; x.stroke(Q); x.restore();
-    var L = N9.filter(function (i) { return K.querySelector('path[data-b="' + i + '"]'); }); L.forEach(function (i, j) { var X = 105 + (j % 5) * 215, Y = 960 + Math.floor(j / 5) * 50; x.fillStyle = RK[i]; x.beginPath(); x.arc(X, Y - 10, 13, 0, 7); x.fill(); yaz(BN[i], X + 26, Y, "400 30px " + SA, "#dcd3ea", "left"); });
-    [["En çok doğan", h.s[0]], ["En az doğan", h.s[11]]].forEach(function (z, j) { var X = j ? 885 : 315; yaz(z[0], X, 1112, "400 32px " + SA, "#b9aecb"); yaz(BN[z[1].b] + " %" + yz(z[1].p), X, 1172, "600 50px " + SE, "#f7eedb"); });
-    yaz("✦ astroyuvam.com", W / 2, 1268, "600 38px " + SA, "#e7cf95"); yaz("Veri: TÜİK doğum istatistikleri, 2001-2025", W / 2, 1312, "400 25px " + SA, "#a39db6");
-    c.toBlob(function (B) { if (!B) return; var d = new File([B], h.il.toLocaleLowerCase("en").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ı/g, "i") + "-burcu.png", { type: "image/png" }); if (window.gtag) window.gtag("event", "il_burc_resim", { il: h.il });
-      if (matchMedia("(pointer: coarse)").matches && navigator.canShare && navigator.canShare({ files: [d] })) navigator.share({ files: [d], text: e.in.toLocaleLowerCase("tr") + " burcu " + BN[a.b] + " çıktı 👀 seninki 👉 " + AD }).catch(function () {});
-      else { var l = document.createElement("a"); l.href = URL.createObjectURL(B); l.download = d.name; document.body.appendChild(l); l.click(); l.remove(); b.textContent = "Kaydedildi"; } }, "image/png");
-    K._resim = c;
+    kartBetik().then(function () { return window.AYKART.yazi("/nadir-kart/"); }).then(function () {
+    var h = sec, a = h.o[0], e = ek(h.il), W = 1200, H = 1350, c = document.createElement("canvas"), x = c.getContext("2d"), r = window.AYKART.R[a.b], y = window.AYKART.R[(a.b + 5) % 12], BK = "AYK9", OR = "AYK7"; c.width = W; c.height = H;
+    var g = x.createLinearGradient(0, 0, W * .15, H); g.addColorStop(0, r[0]); g.addColorStop(.55, r[1]); g.addColorStop(1, y[2]); x.fillStyle = g; x.fillRect(0, 0, W, H);
+    x.save(); x.fillStyle = "rgba(255,255,255,.2)"; x.font = "38px " + BK; x.textAlign = "center"; [[170, 60], [640, 80], [1080, 60], [150, 420], [1060, 430], [620, 930], [120, 960], [1100, 960], [600, 1180], [1120, 1200]].forEach(function (p) { x.save(); x.translate(p[0], p[1]); x.rotate(-.42); x.fillText("astroyuvam.com", 0, 0); x.restore(); }); x.restore();
+    var koyu = [2, 11].indexOf(a.b) > -1 ? "#1c0b2e" : "#fff";
+    function yaz(t, X, Y, n, f, en, renk) { x.fillStyle = renk || koyu; do { x.font = n + "px " + f; if ("letterSpacing" in x) x.letterSpacing = -n * .04 + "px"; n -= 2; } while (x.measureText(t).width > en); x.fillText(t, X, Y); }
+    yaz(e.in.replace("'", "’") + " burcu", 76, 150, 62, BK, W - 150); yaz(BN[a.b], 70, 330, 220, BK, W - 150);
+    x.save(); x.translate(60 - 16 * 1.06, 420 - 138 * 1.06); x.scale(1.06, 1.06); haritaCiz(x, h.il, a.b); x.restore();
+    yaz("Türkiye ortalamasından %" + yz(a.f) + " fazla " + BN[a.b] + " bebek", 76, 1010, 46, BK, W - 150, "#fff");
+    [["en çok doğan", h.s[0]], ["en az doğan", h.s[11]]].forEach(function (z, j) { yaz(BN[z[1].b] + " %" + yz(z[1].p), 76 + j * 540, 1120, 66, BK, 500, "#fff"); yaz(z[0], 76 + j * 540, 1162, 32, OR, 500, "#fff"); });
+    yaz("Veri: TÜİK doğum istatistikleri, 2001-2025", 76, 1282, 30, OR, 700, "#fff"); x.textAlign = "right"; yaz("astroyuvam.com", W - 76, 1282, 34, BK, 400, "#fff");
+    c.toBlob(function (B) { if (!B) return; var d = new File([B], h.il.toLocaleLowerCase("en").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ı/g, "i") + "-burcu.jpg", { type: "image/jpeg" }); if (window.gtag) window.gtag("event", "il_burc_haber", { il: h.il }); var l = document.createElement("a"); l.href = URL.createObjectURL(B); l.download = d.name; document.body.appendChild(l); l.click(); l.remove(); b.textContent = "Kaydedildi"; }, "image/jpeg", .94);
+    K._resim = c; }).catch(function () {});
   }
   K.addEventListener("click", function (e) {
     var p = e.target.closest("[data-il]"); if (p) return goster(p.getAttribute("data-il"), true);

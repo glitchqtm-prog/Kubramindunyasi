@@ -203,7 +203,7 @@
     });
     $("kartlar").innerHTML=h; kartGoster();
   }
-  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=7"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=8"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
   var DON=[["Habersiz","döner"],["Bir eşya","bahanesiyle"],["“naber”","yazar"],["Özel günde","arar"],["Story’me","tepki verir"],["Bir şey","sorar"],["Araya","arkadaş sokar"],["Gece yarısı","yazar"],["Yolculuktan","sonra"],["Yıllar sonra","ciddi gelir"],["Yeni hesaptan","yazar"],["Önce","rüyama girer"]];
   var BEK=["ya ben de yazarım ya engellerim, ortası yok","ben beklerim, hem de uzun beklerim","eski mesajları kaç kere okuduğumu bir ben bilirim","kapıyı kilitlemem ama belli de etmem","umrumda değil, profiline kaç kere baktığımı da söylemem","nerede yanlış yaptığımı madde madde yazmışımdır","“son bir konuşalım” deriz, üç saat sürer","ya hep ya hiç, arası bana göre değil","o dönene kadar ben üç şehir gezerim","kendime bir tarih koydum, geçerse kapı kapanır","“arkadaş kalırız” dedim, buna ben de inanmadım","her şarkıda bir işaret arıyorum"];
   function kartGoster(){

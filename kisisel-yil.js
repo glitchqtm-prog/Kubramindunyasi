@@ -41,7 +41,7 @@
   });
   // paylaşım kartı: halkadaki dokuz küre dokuz yıllık döngü, büyük olan bu yıl
   var SOZ = ["kaç yıldır “bir gün yaparım” dediğim şeye başlıyorum", "acele etmiyorum, yükü de tek başıma taşımıyorum", "çok gülücem, çok konuşucam, az uyuyucam", "önce çekmeceler, sonra bütün hayatım düzene giriyor", "aynı yerde durmak yok, gelecek yıl bu zaman ben bile şaşırırım", "bu yıl telefonum en çok evden çalacak", "aramazsam küsmeyin, biraz kafamı dinliyorum", "yıllardır verdiğim emeğin karşılığını alma sırası bende", "bitmesi gereken biter, ben de peşinden koşmam"];
-  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=7"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=8"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
   function kartGoster(n) {
     kartBetik().then(function () {
       var C = window.AYKART, k = ad(n).split(" "), iki = k.length > 2, der = [], boy = [], i; for (i = 1; i <= 9; i++) { der.push((60 + (i - n) * 40 + 360) % 360); boy.push(i === n ? 38 : 17); }

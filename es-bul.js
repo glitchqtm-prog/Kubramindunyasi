@@ -88,11 +88,22 @@
   function bas(gl, et, ad, dr) { return '<div class="yk-bas"><span class="yk-gl" aria-hidden="true">' + gl + '</span><div><div class="yk-et">' + et + '</div><div class="yk-ad">' + ad + '</div><div class="yk-dr">' + dr + "</div></div></div>"; }
   function sor(q) { return '<div class="yy-kutu es-tut"><b>' + q + '</b><p class="yk-dug"><button type="button" class="yk-btn3" data-tut="1">Evet, tuttu</button><button type="button" class="yk-btn3" data-tut="0">Hayır, tutmadı</button></p></div>'; }
   function liste(L) { return "<ul class=\"es-l\">" + L.map(function (x) { return "<li>" + H.esc(x) + "</li>"; }).join("") + "</ul>"; }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=8"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  var BSOZ = ["üçüncü buluşmada yüzüğe bakmaya başlar", "kalbime giden yolu önce mutfakta bulur", "hiç susmaz, ben de bundan şikâyet etmem", "ilk ay beni annesiyle tanıştırır", "beni herkese göstere göstere sever", "“seni seviyorum” demez, bütün işimi halleder", "kavga ederken bile kibar kalır", "az konuşur ama bir bakışından anlarım", "düğünden önce balayı biletini alır", "evlenmeden beş yıllık planı yapar", "arkadaşlarımın “nerden buldun bunu” diyeceği biri", "filmde benden önce ağlar"];
+  var ISOZ = ["evde de toplantı yaparsa şaşırmam", "hapşırdığım an üç soru soracak", "tartışmayı kazanma şansım yok", "pazarlığı o yapar, poşetleri ben taşırım", "hesabı kafadan bölecek", "evde bozuk hiçbir şey bir günden fazla kalmaz", "gece yürürken içim rahat olacak", "evin rengine o karar verecek", "“bi dakka” dediyse iki saat sürecek", "arkadaşlarım beni bırakıp onunla konuşacak", "mutfağa ben girmem, o girer", "ev bakmaya gidince önce duvarlara vuracak"];
+  function kartGoster(tur) {
+    var h = son.h, S = son.S; kartBetik().then(function () {
+      var C = window.AYKART, der = ["Sun", "Moon", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto"].filter(function (k) { return h.p[k]; }).map(function (k) { return h.p[k].l; }), v;
+      if (tur === "is") { var ad = AL[S[0].a][0].replace(",", "").split(" "); v = C.arac("is", { i: h.b4, g: h.b7, a: S[0].a, der: der, kuc: "Haritama göre eşimin işi", buyuk: ad[0], buyuk2: ad.slice(1).join(" "), soz: ISOZ[S[0].a], not: ["ikinci ihtimal: " + AL[S[1].a][0].toLocaleLowerCase("tr")], soru: "seninkinin işi ne?" }, "/nadir-kart/"); }
+      else v = C.arac("esburc", { i: S[0].b, g: S[1] ? S[1].b : S[0].b, a: S[1] ? S[1].b : S[0].b, der: der, kuc: "Evleneceğim kişinin burcu", soz: BSOZ[S[0].b], not: S[1] ? ["ikinci ihtimal: " + BN[S[1].b]] : [], soru: "seninki hangi burç?" }, "/nadir-kart/");
+      return C.yerlestir($(".ay-kart"), v, tur === "is" ? "Eşimin işi" : "Evleneceğim kişinin burcu", tur === "is" ? "esimin-isi.jpg" : "evlenecegim-kisinin-burcu.jpg", "es_" + tur + "_kart");
+    }).catch(function () {});
+  }
   var DUG = '<div class="yk-dug"><button type="button" class="yk-btn2" data-paylas>Arkadaşına gönder</button>';
   function gosterBurc(h, yer) {
     var S = burcSirala(h), a = S[0], b = S[1], c = S[2], top = S.reduce(function (x, y) { return x + y.n.length; }, 0), o;
     o = bas(GL[a.b] + VS, "En güçlü işaret", BN[a.b], (a.n.length === 1 ? "en ağır gösterge burada" : top + " göstergenin " + a.n.length + " tanesi burada") + (yer ? " · " + H.esc(yer.ad) : ""));
-    o += '<p class="yk-kisa">' + H.esc(oku("#es-" + SL[a.b] + " p")) + ' <a href="#es-' + SL[a.b] + '">Devamını oku</a></p>' + liste(a.n);
+    o += '<p class="yk-kisa">' + H.esc(oku("#es-" + SL[a.b] + " p")) + ' <a href="#es-' + SL[a.b] + '">Devamını oku</a></p><div class="ay-kart" hidden></div>' + liste(a.n);
     if (b) o += '<div class="yk-ucler es-iki">' + [b, c].filter(Boolean).map(function (x, i) { return '<a class="yk-uc" href="#es-' + SL[x.b] + '"><i>' + (i ? "Üçüncü" : "İkinci") + " işaret</i><b><span aria-hidden=\"true\">" + GL[x.b] + VS + "</span>" + BN[x.b] + "</b><small>" + H.esc(x.n[0]) + "</small></a>"; }).join("") + "</div>";
     o += '<div class="yy-kutu nb-es"><b>Aklında biri mi var?</b><p>Doğum tarihini yaz, haritandaki işaretlerle karşılaştıralım.</p><label>Onun doğum tarihi<input type="date" class="es-t2" data-dg min="1900-01-01" max="2030-12-31" aria-label="Onun doğum tarihi (gün.ay.yıl)"></label><div class="nb-r2 es-r2" aria-live="polite"></div></div>';
     if (!h.saat) o += '<p class="ev-uyari">Doğum saatin olmadan yalnız Venüs, Mars ve Juno’ya bakıldı. Saatini ve şehrini eklersen evlilik evin de hesaba girer. <a href="/dogum-saati-nasil-ogrenilir">Doğum saatini nasıl öğrenirsin?</a></p>';
@@ -104,7 +115,7 @@
   function gosterIs(h, yer) {
     var S = isSirala(h), a = S[0], y = AL[a.a], n = h.i4.map(function (x) { return G[x]; }), o;
     o = '<div class="es-is"><div class="yk-et">Eşinin en güçlü iş alanı</div><div class="yk-ad">' + y[0] + '</div><p>Örneğin ' + y[1] + ".</p></div>" +
-      '<p class="yk-kisa">' + H.esc(oku("#es-" + SL[h.b4] + " p")) + ' <a href="#es-' + SL[h.b4] + '">Devamını oku</a></p>' +
+      '<p class="yk-kisa">' + H.esc(oku("#es-" + SL[h.b4] + " p")) + ' <a href="#es-' + SL[h.b4] + '">Devamını oku</a></p><div class="ay-kart" hidden></div>' +
       '<div class="yk-ucler es-iki">' + [S[1], S[2]].map(function (x, i) { return '<div class="yk-uc"><i>' + (i ? "Üçüncü" : "İkinci") + " ihtimal</i><b>" + AL[x.a][0] + "</b><small>" + AL[x.a][1] + "</small></div>"; }).join("") + "</div>" +
       '<div class="yy-kutu"><b>Haritan bunu nereden söylüyor?</b><p>4. evin ' + BN[h.b4] + " burcunda, yöneticisi " + G[h.y4] + " " + DE[h.p[h.y4].b] + " ve " + h.p[h.y4].ev + ". evde. " + (n.length ? "4. evinde " + n.join(", ") + " var, eşinin işinde " + (n.length > 1 ? "bu gezegenlerin" : "bu gezegenin") + " konusu öne çıkar." : "4. evin boş, bu yüzden söz yöneticisinde.") + " Eşini anlatan gezegen " + G[h.y7] + ", o da " + DE[h.p[h.y7].b] + ".</p>" + (yer ? '<p class="yk-saat">' + H.esc(yer.ad) + " için hesaplandı.</p>" : "") + "</div>" +
       sor("Evli misin? Eşinin işi bu alanlardan birinde mi?") + DUG + '<a class="yk-btn3" href="/evlenecegin-kisinin-burcu">Peki burcu ne?</a></div>' +
@@ -179,7 +190,7 @@
       if (!yok && Math.abs(yer.lat) > 66) return msg("Kutup dairesinin ötesinde evler bu yöntemle hesaplanamıyor.");
       var h = harita(H.yerelUTC(p[0], p[1], p[2], yok ? 12 : +s.slice(0, 2), yok ? 0 : +s.slice(3), yer.tz), yok ? null : yer), S = $(".yk-sonuc");
       S.innerHTML = TUR === "kart" ? gosterFoto(h, yer, kim.value === "erkek", yas, $(".ef-ad").value) : TUR === "is" ? gosterIs(h, yer) : gosterBurc(h, yok ? null : yer);
-      if (TUR === "kart") fotoGetir();
+      if (TUR === "kart") fotoGetir(); else kartGoster(TUR === "is" ? "is" : "burc");
       try { sessionStorage.setItem("ay_dogum", JSON.stringify({ ad: $(".ef-ad") ? $(".ef-ad").value.trim() : (e0 && e0.ad) || "", cins: kim ? kim.value : (e0 && e0.cins) || "", tarih: T, saat: yok ? "" : s, yer: Y })); } catch (x) {}
       S.hidden = false; S.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
       if (window.gtag) window.gtag("event", "es_" + ({ is: "meslek", kart: "kart" }[TUR] || "burc") + "_hesap");

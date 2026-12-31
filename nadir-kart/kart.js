@@ -27,7 +27,7 @@
   var SAG = { aslan: 1, basak: 1, oglak: 1, kova: 1 }, SOL = { boga: 1, yay: 1 }, BK = "AYK9, Archivo, sans-serif", OR = "AYK7, Archivo, sans-serif";
   /** Ortak kart. o: {fig:[burç no] ya da iki burç, renk:[üst, orta, alt, küre, küre2], kuc, buyuk, ek, buyuk2, satir:[], sayi:[[ad, değer]], not:[], soru, der:[10 derece], as} */
   function kart(o, kok) {
-    var nes = o.gorsel, fig = nes ? [] : o.fig; return Promise.all((nes || fig.map(function (g) { return D[g]; })).map(function (g) { return yukle(kok + g + ".webp"); }).concat([yazi(kok)])).then(function (r) {
+    var nes = o.gorsel, fig = nes ? [] : o.fig || [], dz = o.duzen || {}; return Promise.all((nes || fig.map(function (g) { return D[g]; })).map(function (g) { return yukle(kok + g + ".webp"); }).concat([yazi(kok)])).then(function (r) {
       var W = 1080, H = 1920, c = document.createElement("canvas"), x = c.getContext("2d"), i, cift = fig.length > 1; c.width = W; c.height = H;
       var ust = o.renk[0], orta = o.renk[1], alt = o.renk[2], hal = o.renk[3], hal2 = o.renk[4] || alt;
       // zemin
@@ -37,14 +37,15 @@
       var MU = parlak(lab(ust)) > .5 ? "#1c0b2e" : "#ffffff", MA = parlak(son) > .36 ? "#140a24" : "#ffffff";
       // filigran: nereden kırpılırsa kırpılsın adres kalır; büyük yazıların altına girmez
       x.save(); x.textAlign = "center"; x.textBaseline = "middle"; x.font = "36px " + BK; if ("letterSpacing" in x) x.letterSpacing = "-.5px"; x.fillStyle = "rgba(255,255,255,.25)";
-      [[130, 70], [540, 92], [950, 70], [175, 668], [545, 680], [925, 668], [40, 890], [1045, 850], [300, 1060], [780, 1060], [60, 1250], [470, 1312], [905, 1322], [1062, 1462]].forEach(function (p) { x.save(); x.translate(p[0], p[1]); x.rotate(-.42); x.fillText("astroyuvam.com", 0, 0); x.restore(); }); x.restore();
+      [[130, 70], [540, 92], [950, 70], [175, 668], [545, 680], [925, 668], [40, 890], [1045, 850], [300, 1060], [780, 1060], [60, 1250], [470, 1312], [905, 1322], [1062, 1462]].forEach(function (p) { if (dz.y && p[1] > dz.y - 40) return; x.save(); x.translate(p[0], p[1]); x.rotate(-.42); x.fillText("astroyuvam.com", 0, 0); x.restore(); }); x.restore();
       function yaz(t, X, Y, b, f, renk, ls, en) { x.fillStyle = renk; x.textBaseline = "alphabetic"; x.textAlign = "left"; var q = function (n) { x.font = n + "px " + f; if ("letterSpacing" in x) x.letterSpacing = (ls * n) + "px"; return x.measureText(t).width; }; var w = q(b); if (en && w > en) { b = b * en / w; w = q(b); } x.fillText(t, X, Y); return { b: b, w: w }; }
       function sig(t, en, enb, f, ls) { x.font = "100px " + f; if ("letterSpacing" in x) x.letterSpacing = ls * 100 + "px"; return Math.min(enb, en / x.measureText(t).width * 100); }
-      var kisa = !o.buyuk2, cx = W / 2, cy = kisa ? 965 : 992, bh = kisa ? 740 : 690;
+      var kisa = !o.buyuk2, cx = W / 2, cy = dz.cy || (kisa ? 965 : 992), bh = dz.bh || (kisa ? 740 : 690), yb = dz.y || 1452;
       // figür kutuları
       function sigdir(im, g, bw, bh, X, Y, ters) { var k = Math.min(bw / im.width, bh / im.height); return { im: im, w: im.width * k, h: im.height * k, x: X - im.width * k / 2, y: Y - im.height * k / 2, ters: ters }; }
       var F;
-      if (nes && RK[nes[0]]) { // cam rakamlar yan yana, gövdeden gövdeye
+      if (o.cizim || !(nes || fig).length) F = [];
+      else if (nes && RK[nes[0]]) { // cam rakamlar yan yana, gövdeden gövdeye
         var tw = 0, bos = -14; nes.forEach(function (g) { tw += RK[g][3] - RK[g][2] + bos; }); var rk = Math.min((nes.length > 1 ? 940 : 760) / tw, (bh - 20) / 743), X0 = cx - tw * rk / 2;
         F = nes.map(function (g, n) { var q = RK[g], f = { im: r[n], w: q[0] * rk, h: q[1] * rk, x: X0 - q[2] * rk, y: cy - q[1] * rk / 2 }; X0 += (q[3] - q[2] + bos) * rk; return f; });
       }
@@ -67,18 +68,23 @@
         x.strokeStyle = "rgba(255,255,255,.9)"; x.lineWidth = Math.max(1.5, q * .08); x.stroke(); x.fillStyle = "rgba(255,255,255,.95)"; x.beginPath(); x.ellipse(p.x - q * .33, p.y - q * .42, q * .26, q * .15, -.6, 0, 7); x.fill();
       }
       K.sort(function (p, q) { return p.z - q.z; });
-      yay(false); K.forEach(function (p) { if (p.z < 0) kure(p); }); F.forEach(koy);
+      if (o.arka) { x.save(); o.arka(x, r); x.restore(); }
+      if (o.halka !== false) yay(false); K.forEach(function (p) { if (p.z < 0) kure(p); }); F.forEach(koy); if (o.cizim) { x.save(); o.cizim(x, r, { x: cx, y: cy, h: bh, kure: kure }); x.restore(); } if (o.ustune) { x.save(); o.ustune(x, F, r); x.restore(); }
       x.globalAlpha = .5; K.forEach(function (p) { if (p.z < 0) kure(p); }); x.globalAlpha = 1;   // arkadakiler camın içinden seçilsin
-      yay(true); K.forEach(function (p) { if (p.z >= 0) kure(p); });
+      if (o.halka !== false) yay(true); K.forEach(function (p) { if (p.z >= 0) kure(p); });
       // yazı
       var L = 72, G = W - 144, b1, b2, m;
       if (kisa) { yaz(o.kuc, L, 250, 58, BK, MU, -.035, G); b1 = sig(o.buyuk, o.ek ? 650 : G, o.ek ? 400 : 330, BK, -.045); var by = 268 + b1 * .7 + (/^[%\d]/.test(o.buyuk) ? 0 : 14) + (/[ÖÜ]/.test(o.buyuk) ? b1 * .22 : /İ/.test(o.buyuk) ? b1 * .15 : 0); m = yaz(o.buyuk, L - b1 * .03, by, b1, BK, MU, -.045); if (o.ek) yaz(o.ek, L + m.w + 22, by, 104, BK, MU, -.05, W - 72 - L - m.w - 22); }
-      else { yaz(o.kuc, L, 236, 58, BK, MU, -.035, G); b1 = sig(o.buyuk, G, 236, BK, -.045); yaz(o.buyuk, L - b1 * .03, 260 + b1 * .7, b1, BK, MU, -.045); b2 = sig(o.buyuk2, G, 158, BK, -.045); yaz(o.buyuk2, L - b2 * .03, 260 + b1 * .7 + 26 + b2 * .7, b2, BK, MU, -.045); }
-      var Y = 1452; (o.satir || []).forEach(function (t) { yaz(t, L, Y, 88, BK, MA, -.05, G); Y += 84; }); Y += 4;
+      else { yaz(o.kuc, L, 236, 58, BK, MU, -.035, G); b1 = sig(o.buyuk, G, 236, BK, -.045); var uk = /[İÖÜ]/.test(o.buyuk) ? b1 * .16 : 0, al = /[gğjpqyşçŞÇ]/.test(o.buyuk) ? 26 + b1 * .1 : 26; yaz(o.buyuk, L - b1 * .03, 260 + uk + b1 * .7, b1, BK, MU, -.045); b2 = sig(o.buyuk2, G, 158, BK, -.045); yaz(o.buyuk2, L - b2 * .03, 260 + uk + b1 * .7 + al + b2 * .7, b2, BK, MU, -.045); }
+      var Y = yb; (o.satir || []).forEach(function (t) { yaz(t, L, Y, 88, BK, MA, -.05, G); Y += 84; }); Y += 4;
       if (o.soz) { // kişinin kendi ağzından tek cümle
         var sb = 64, kir = function (n, G1) { var G = G1 || W - 144; x.font = n + "px " + BK; if ("letterSpacing" in x) x.letterSpacing = -.035 * n + "px"; var S = [], s1 = ""; o.soz.split(" ").forEach(function (w) { var d = s1 ? s1 + " " + w : w; if (x.measureText(d).width > G && s1) { S.push(s1); s1 = w; } else s1 = d; }); S.push(s1); return S; }, Z = kir(sb), cok = o.sayi ? 2 : 3; while (Z.length > cok && sb > (o.sayi ? 50 : 44)) Z = kir(sb -= 2); for (var gg = G - 20; gg > 420; gg -= 20) { var z2 = kir(sb, gg); if (z2.length > Z.length) break; Z = z2; }   // satırlar dengeli dursun
-        Y = 1452 + (o.satir || []).length * 84; Z.forEach(function (t) { yaz(t, L, Y, sb, BK, MA, -.035); Y += sb * 1.1; }); Y += 14;
+        Y = yb + (o.satir || []).length * 84; Z.forEach(function (t) { yaz(t, L, Y, sb, BK, MA, -.035); Y += sb * 1.1; }); Y += 14;
       }
+      (o.liste || []).length && (function () { // birden çok cümle: küçük başlık + cümle
+        var b = 50, Q; for (;;) { x.font = b + "px " + BK; if ("letterSpacing" in x) x.letterSpacing = -.035 * b + "px"; Q = o.liste.map(function (l) { var S = [], s1 = ""; l.metin.split(" ").forEach(function (w) { var d = s1 ? s1 + " " + w : w; if (x.measureText(d).width > G && s1) { S.push(s1); s1 = w; } else s1 = d; }); S.push(s1); return { u: l.ust, s: S }; }); if (b <= 34 || Y + Q.reduce(function (t, q) { return t + 46 + q.s.length * b * 1.1 + 24; }, 0) < 1770) break; b -= 2; }
+        Q.forEach(function (q) { yaz(q.u, L, Y, 32, OR, MA, -.015, G); Y += b + 4; q.s.forEach(function (t) { yaz(t, L, Y, b, BK, MA, -.035, G); Y += b * 1.1; }); Y += 30; });
+      })();
       if (o.sayi) { Y += o.soz ? 44 : 60; o.sayi.forEach(function (p, n) { var X = L + n * (G / o.sayi.length); yaz(String(p[1]), X, Y, 82, BK, MA, -.05); yaz(p[0], X, Y + 44, 32, OR, MA, -.015, G / o.sayi.length - 16); }); Y += 100; }
       (o.not || []).forEach(function (t) { yaz(t, L, Y, 36, OR, MA, -.015, G); Y += 47; });
       yaz(o.soru, L, 1836, 36, OR, MA, -.015, G - 370); x.textAlign = "right"; x.fillText("astroyuvam.com", W - 72, 1836);
@@ -99,6 +105,17 @@
       satir: [s.us[0] + " güneş", s.us[1] + " ay"].concat(s.us[2] ? [s.us[2] + " yükselen"] : []), not: o1 && o1.n >= 8 ? [o1.n.toLocaleString("tr-TR") + " kişiden birinde olan şey bende var:", ben(o1.b)] : [], soru: "seninki kaç?" }, kok);
   }
   function ben(t) { return t.replace(/^Haritanda (.*) var$/, "haritamda $1").replace(/^(.*) doğmuşsun$/, "$1 doğdum").replace(/^(.*geri hareket.*(?:ydi|değildi))$/, "ben doğarken $1").replace(/^(Aynı|Yeniayda|Dolunayda|On|Hiçbir|Beş|Altı|Yedi|Üç|Dört|İki)(?= )/, function (k) { return k.charAt(0).toLocaleLowerCase("tr") + k.slice(1); }).replace("ben doğarken Hiçbir", "ben doğarken hiçbir").replace(/^(ben doğarken )(Beş|Altı|Yedi)/, function (_, p, q) { return p + q.charAt(0).toLocaleLowerCase("tr") + q.slice(1); }); }
+  /** svg metnini resme çevirir */
+  function svgResim(v) { return new Promise(function (ok, no) { var i = new Image(); i.onload = function () { ok(i); }; i.onerror = no; i.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(v); }); }
+  /** haritayı cam merceğin içinde gösterir */
+  function mercek(x, im, X, Y, q) {
+    x.save(); x.shadowColor = "rgba(20,0,40,.4)"; x.shadowBlur = 60; x.shadowOffsetY = 30; x.fillStyle = "#0b1130"; x.beginPath(); x.arc(X, Y, q, 0, 7); x.fill(); x.restore();
+    x.save(); x.beginPath(); x.arc(X, Y, q, 0, 7); x.clip(); x.drawImage(im, X - q, Y - q, 2 * q, 2 * q);
+    var g = x.createRadialGradient(X, Y, q * .72, X, Y, q); g.addColorStop(0, "rgba(255,255,255,0)"); g.addColorStop(1, "rgba(255,255,255,.34)"); x.fillStyle = g; x.fillRect(X - q, Y - q, 2 * q, 2 * q);
+    x.fillStyle = "rgba(255,255,255,.2)"; x.beginPath(); x.ellipse(X - q * .34, Y - q * .66, q * .42, q * .13, -.52, 0, 7); x.fill(); x.restore();
+    var c = x.createConicGradient ? x.createConicGradient(.6, X, Y) : null, L = ["#fff", "#b8c6ff", "#8a5cff", "#ffb3ec", "#fff6c9", "#7ef0e0", "#ffffff", "#c9ccd8", "#ff9ad5", "#9fd0ff", "#fff"]; if (c) L.forEach(function (k, i) { c.addColorStop(i / 10, k); });
+    x.lineWidth = 26; x.strokeStyle = c || "#fff"; x.beginPath(); x.arc(X, Y, q + 4, 0, 7); x.stroke(); x.lineWidth = 3; x.strokeStyle = "rgba(255,255,255,.9)"; x.beginPath(); x.arc(X, Y, q + 17, 0, 7); x.stroke(); x.strokeStyle = "rgba(20,10,50,.35)"; x.beginPath(); x.arc(X, Y, q - 9, 0, 7); x.stroke();
+  }
   /** Kartı sayfaya koyar: önce çizim görünür, dosyası arkada hazırlanır. kap: boş kutu · vaat: kart(...) sonucu */
   function yerlestir(kap, vaat, ad, dosyaAdi, olay) {
     var EN = /^en/.test(document.documentElement.lang || "");
@@ -114,5 +131,5 @@
       c.toBlob(function (b) { if (!b || kap.aySira !== sira) return; dosya = b; url = URL.createObjectURL(b); dug[0].disabled = dug[1].disabled = false; var im = new Image(); im.alt = ad; im.onload = function () { if (c.parentNode === yer) yer.replaceChild(im, c); }; im.src = url; }, "image/jpeg", .95);
     }).catch(function () { if (kap.aySira === sira) kap.hidden = true; });
   }
-  window.AYKART = { ciz: ciz, ben: ben, kart: kart, arac: arac, yerlestir: yerlestir, R: R, SR: SR, hane: hane, B: B };
+  window.AYKART = { ciz: ciz, ben: ben, kart: kart, arac: arac, yerlestir: yerlestir, svgResim: svgResim, mercek: mercek, yazi: yazi, R: R, SR: SR, hane: hane, B: B };
 })();

@@ -249,7 +249,7 @@
     var alt = gecmisTam ? (adi ? "Paylaşılabilir kartını oluştur, sonra bir sonraki takımyıldızına başla." : "30 gün boyunca kendine yazdın. Şimdi ona bir ad ver.") : "Ay Defterine yazdığın her gün, haritandan doğan bu takımyıldızda bir yıldız yakar. Gün atlarsan kaybolmaz; sadece biraz daha bekler.";
     var arac = gecmisTam ? '<div class="ty-arac">' + (adi ? "" : '<input id="tyAd" maxlength="32" placeholder="Takımyıldızına bir ad ver" aria-label="Takımyıldız adı"><button class="btn" type="button" id="tyKaydet">Adını koy</button>') +
       '<button class="btn' + (adi ? "" : " ghost") + '" type="button" id="tyKart">📤 Kartını oluştur</button></div>' : '<div class="ty-ilerle"><b>' + gYanan + '</b> / ' + TY_N + ' yıldız' + (adlar.length ? ' · <span>Önceki: ' + adlar.slice(-3).map(esc).join(", ") + '</span>' : "") + '</div>';
-    return '<div class="ty"><div class="ty-b"><div><h3>' + baslik + '</h3><p>' + alt + '</p></div></div>' + tySVG(S, gYanan, gecmisTam) + arac + '<div class="ad-durum" id="tyDurum"></div></div>';
+    return '<div class="ty"><div class="ty-b"><div><h3>' + baslik + '</h3><p>' + alt + '</p></div></div>' + tySVG(S, gYanan, gecmisTam) + arac + '<div class="ad-durum" id="tyDurum"></div><div class="ty-kart" id="tyPaykart" hidden></div></div>';
   }
   function tyBagla() {
     var n = KAYIT.length, no = Math.floor(n / TY_N);
@@ -264,24 +264,16 @@
     };
     if ($("tyKart")) $("tyKart").onclick = tyKart;
   }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=8"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
   function tyKart() {
-    var no = Math.floor(KAYIT.length / TY_N) - 1, S = sekil(no), ad = tyAdlar()[no] || "İsimsiz takımyıldızım", W = 1080, H = 1350;
-    var c = document.createElement("canvas"); c.width = W; c.height = H; var x = c.getContext("2d");
-    var g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#0e1630"); g.addColorStop(1, "#03050b"); x.fillStyle = g; x.fillRect(0, 0, W, H);
-    for (var i = 0; i < 220; i++) { x.globalAlpha = .12 + (i % 6) * .06; x.fillStyle = "#f0e6d2"; x.beginPath(); x.arc((i * 397) % W, (i * 733) % H, i % 9 ? 1 : 1.8, 0, 7); x.fill(); }
-    x.globalAlpha = 1; x.textAlign = "center"; x.fillStyle = "#d9b96a"; x.font = "600 28px 'Segoe UI',sans-serif"; x.fillText("✦  ASTRO YUVAM  ✦", W / 2, 110);
-    x.fillStyle = "#f0e6d2"; x.font = "600 78px Georgia,serif"; x.fillText(ad, W / 2, 230);
-    x.fillStyle = "#a39db6"; x.font = "34px 'Segoe UI',sans-serif"; x.fillText("30 günde kendi gökyüzümde yaktığım takımyıldız", W / 2, 295);
-    var ox = 60, oy = 400, k = (W - 120) / 560;
-    S.E.forEach(function (e) { var a = S.P[e[0]], b = S.P[e[1]]; x.strokeStyle = "rgba(231,207,149,.7)"; x.lineWidth = 3; x.beginPath(); x.moveTo(ox + a.x * k, oy + a.y * k); x.lineTo(ox + b.x * k, oy + b.y * k); x.stroke(); });
-    S.P.forEach(function (p) { var px = ox + p.x * k, py = oy + p.y * k, rg = x.createRadialGradient(px, py, 0, px, py, p.r * 14);
-      rg.addColorStop(0, "rgba(255,246,216,.9)"); rg.addColorStop(1, "rgba(217,185,106,0)"); x.fillStyle = rg; x.beginPath(); x.arc(px, py, p.r * 14, 0, 7); x.fill();
-      x.fillStyle = "#fff4cf"; x.beginPath(); x.arc(px, py, p.r * 2.4, 0, 7); x.fill(); });
-    x.fillStyle = "#d9b96a"; x.font = "600 36px 'Segoe UI',sans-serif"; x.fillText("Sen de kendi takımyıldızını yak → astroyuvam.com", W / 2, 1250);
-    c.toBlob(function (blob) { if (!blob) return; var f = null; try { f = new File([blob], "takimyildizim.png", { type: "image/png" }); } catch (e) {}
-      if (f && navigator.canShare && navigator.canShare({ files: [f] })) navigator.share({ files: [f], title: ad }).catch(function () {});
-      else { var a = document.createElement("a"), u = (window.URL || window.webkitURL).createObjectURL(blob); a.href = u; a.download = "takimyildizim.png"; document.body.appendChild(a); a.click(); setTimeout(function () { a.remove(); }, 1500); }
-      if (window.gtag) gtag("event", "takimyildiz_kart"); }, "image/png");
+    var no = Math.floor(KAYIT.length / TY_N) - 1, S = sekil(no), ad = tyAdlar()[no] || "İsimsiz takımyıldızım", kel = ad.split(" "), ort = Math.ceil(kel.length / 2), iki = ad.length > 12 && kel.length > 1;
+    if (window.gtag) gtag("event", "takimyildiz_kart");
+    kartBetik().then(function () {
+      var K = window.AYKART, np = C.N.noktalar || {}, g = np["Güneş"] ? Math.floor(np["Güneş"].lon / 30) % 12 : 10, a = np["Ay"] ? Math.floor(np["Ay"].lon / 30) % 12 : 8;
+      return K.yerlestir($("tyPaykart"), K.kart({ halka: false, renk: [K.R[g][0], K.R[g][1], K.R[a][2], K.R[a][3], K.R[a][2]], kuc: "Kendi takımyıldızım", buyuk: iki ? kel.slice(0, ort).join(" ") : ad, buyuk2: iki ? kel.slice(ort).join(" ") : "",
+        cizim: function (x, R, b) { var k = 960 / 560, ox = 60, oy = b.y - 150 * k; x.lineCap = "round"; S.E.forEach(function (e) { var p = S.P[e[0]], q = S.P[e[1]]; [["rgba(255,255,255,.25)", 14], ["#fff", 4]].forEach(function (z) { x.strokeStyle = z[0]; x.lineWidth = z[1]; x.beginPath(); x.moveTo(ox + p.x * k, oy + p.y * k); x.lineTo(ox + q.x * k, oy + q.y * k); x.stroke(); }); }); S.P.forEach(function (p) { b.kure({ x: ox + p.x * k, y: oy + p.y * k, r: 9 + p.r * 5, a: K.R[a][3], b: K.R[g][2] }); }); },
+        soz: "30 gün her gece bir yıldız yaktım, ortaya bu çıktı", not: [KAYIT.length + " günlük Ay defterimden"], soru: "seninki nasıl olurdu?" }, "/nadir-kart/"), ad, "takimyildizim.jpg", "takimyildiz_kart");
+    }).catch(function () {});
   }
   var secGun = null; // bugün mü dün mü kaydediliyor
   function ciz() {
@@ -319,7 +311,7 @@
     var burc = Math.floor(norm(g.lon) / 30);
     function gonder() { if (window.AYNabiz) window.AYNabiz.oyVer(burc, hal).then(function () {
     }).catch(function () {}); }
-    if (window.AYNabiz) gonder(); else { var s = document.createElement("script"); s.src = "/burc-nabzi.js?v=1"; s.onload = gonder; document.head.appendChild(s); }
+    if (window.AYNabiz) gonder(); else { var s = document.createElement("script"); s.src = "/burc-nabzi.js?v=2"; s.onload = gonder; document.head.appendChild(s); }
   }
   function bagla() {
     $("adHal").onclick = function (ev) {
