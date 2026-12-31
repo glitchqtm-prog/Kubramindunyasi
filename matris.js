@@ -38,12 +38,21 @@
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function bag(n) { return '<a href="#arkana-' + n + '">' + n + " " + AD[n - 1] + "</a>"; }
   function yasBul(p) { var b = new Date(), y = b.getFullYear() - p[0]; if (b.getMonth() + 1 < p[1] || (b.getMonth() + 1 === p[1] && b.getDate() < p[2])) y--; return y; }
-  var son = null;
+  var son = null, SOZ = ["söylerim, sonra gidip gerçekten yaparım", "bir şey demem ama çoktan anlamışımdır", "evime gelen ne aç kalkar ne üzgün", "ortada plan yoksa planı ben yaparım", "önce büyüklere sorarım, sonra yine bildiğimi yaparım", "kalbim ikna olmadan imzayı atmam", "yola çıktıysam geri dönmem", "hakkım yenince de başkasınınki yenince de susamam", "kalabalıktan sonra bir gün kimseyle konuşmam", "en olmayacak anda şansım dönüyor", "bağırmadan da dediğimi yaptırırım", "herkes koşarken ben durup tersinden bakarım", "biten şeyin arkasından ağlar, sonra perdeleri değiştiririm", "iki tarafı da dinlemeden söz söylemem", "istediğim şeyi istemiyormuş gibi yapamam", "her şey dağıldığında en sakin ben oluyorum", "en kötü günde bile “hallederiz” diyen benim", "gördüğüm rüyayı sabah anlatmadan güne başlayamam", "ben gelince ev şenleniyor, öyle diyorlar", "ailede herkesin derdi önce bana geliyor", "yarım bıraktığım iş uykumu kaçırır", "valizi son gece toplar, yine de ilk ben çıkarım"];
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=6"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  // halkadaki küreler matrisin sekiz dış noktası
+  function kartGoster(m) {
+    kartBetik().then(function () {
+      var C = window.AYKART, n = m.E, q = C.SR[n] ? n : n % 9 || 9, D = [m.A, m.AB, m.B, m.BC, m.C, m.CD, m.D, m.DA];
+      return C.yerlestir($(".ay-kart"), C.kart({ gorsel: C.hane(n), renk: C.SR[q], kuc: "Kader matrisimin merkezi", buyuk: AD[n - 1].replace(/ (\S+)$/, function (t, k) { return " " + k.toLocaleLowerCase("tr"); }), soz: SOZ[n - 1], sayi: [["kişilik", m.A], ["yetenek", m.B], ["soydan", m.C], ["ders", m.D]], soru: "seninki kaç?", der: D.map(function (_, i) { return i * 45; }), boy: D.map(function (x, i) { return i % 2 ? 11 + x * .3 : 18 + x * .6; }) }, "/nadir-kart/"), "Kader matrisimin merkezi " + n + " " + AD[n - 1], "kader-matrisim.jpg", "matris_kart");
+    }).catch(function () {});
+  }
   function goster(p) {
     var m = matris(p[2], p[1], p[0]), yas = yasBul(p), S = $(".yk-sonuc"), by = new Date().getFullYear(), bu = yilSayi(p[2], p[1], by), ge = yilSayi(p[2], p[1], by + 1), o = "", or = ORAN[m.E];
     var say = {}; [m.A, m.B, m.C, m.D, m.E, m.AB, m.BC, m.CD, m.DA].forEach(function (x) { say[x] = (say[x] || 0) + 1; }); var tek = Object.keys(say).filter(function (k) { return say[k] > 1; }).sort(function (a, b) { return say[b] - say[a]; });
     o = '<div class="yk-et" style="text-align:center">Merkezin</div><div class="yk-ad" style="text-align:center">' + m.E + " · " + AD[m.E - 1] + "</div>" + ciz(m, yas) +
       '<p class="yk-kisa"><b>Merkez, rahat ettiğin yer.</b> ' + esc(oku(m.E)) + ' <a href="#arkana-' + m.E + '">Devamı</a></p>' + (or ? '<p class="yk-saat">Merkezinde ' + m.E + " olanların oranı yüzde " + String(or).replace(".", ",") + (or < 1 ? ". Çok nadir bir merkez." : ".") + " (1950–2010 doğumlular)</p>" : "");
+    o += '<div class="ay-kart" hidden></div>';
     [["Kişilik", m.A, "İnsanların seni ilk tanıdığı hâl."], ["Yetenek", m.B, "Kullandıkça açılan taraf."], ["Soydan gelen", m.C, "Ailenden ve kuşağından taşıdığın konu."]].forEach(function (x) { o += '<div class="yy-kutu"><b>' + x[0] + ": " + x[1] + " " + AD[x[1] - 1] + "</b><p><small>" + x[2] + "</small> " + esc(oku(x[1])) + "</p></div>"; });
     o += '<div class="yy-kutu"><b>Hayat dersin: ' + m.D + " " + AD[m.D - 1] + "</b><p><small>Hayatın sana tekrar tekrar sorduğu konu.</small> " + esc(oku(m.D, 1)) + "</p></div>";
     if (tek.length) o += '<div class="yy-kutu"><b>Tekrar eden sayın</b><p>' + tek.slice(0, 2).map(function (k) { return bag(+k) + " matrisinde " + say[k] + " ana noktada çıkıyor"; }).join(", ") + ". Bu konu sende iki kat duyulur.</p></div>";
@@ -54,7 +63,7 @@
     o += '<div class="yy-kutu"><b>' + by + " yılın " + bu + " " + AD[bu - 1] + ", " + (by + 1) + " yılın " + ge + " " + AD[ge - 1] + "</b><p>" + (by + 1) + " için: " + esc(oku(ge)) + "</p></div>" +
       '<div class="yk-dug"><a class="yk-btn2" href="/kader-matrisi-analizi">Matrisimin tamamını okuyayım</a><button type="button" class="yk-btn3" data-paylas>Arkadaşına gönder</button></div>' +
       '<p class="yk-rap">Hatlarının ne anlattığı, tıkandığın yerler ve 80 yaşa kadar her dönemin: <a href="/kader-matrisi-analizi">Kader Matrisi raporu</a>, 24 sayfadan uzun PDF, 300 TL, tek seferlik.</p>';
-    S.innerHTML = o; son = m.E + " " + AD[m.E - 1];
+    S.innerHTML = o; kartGoster(m); son = m.E + " " + AD[m.E - 1];
   }
   function msg(x) { var M = $(".yk-msg"); M.textContent = x || ""; M.hidden = !x; }
   $("form").addEventListener("submit", function (e) {

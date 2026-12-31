@@ -102,7 +102,7 @@
   }
 
   /* ---------- 4) hikaye kartı (ortak kart motoru) ---------- */
-  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=5"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=6"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
   function kart(s, yer) {
     var P = D.P[s], kc = function (t) { return t.toLocaleLowerCase("tr").replace(/ & /g, " ve "); };
     function bas() {

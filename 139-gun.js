@@ -22,18 +22,22 @@ function cark(a,b){
 }
 function fark(x,y){var a=new Date(x),b=new Date(y),u=Date.UTC(2023,a.getUTCMonth(),a.getUTCDate()),v=Date.UTC(2023,b.getUTCMonth(),b.getUTCDate()),d=Math.round((v-u)/G);d=(d%365+365)%365;return d}
 var SON="";
+function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=6"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+function kartGoster(i,k,e,ac){
+  kartBetik().then(function(){var C=window.AYKART,d=ga(e).split(" ");return C.yerlestir($("k139"),C.kart({fig:[k],renk:[C.R[k][0],C.R[k][1],C.R[i][2],C.R[i][3],C.R[i][2]],kuc:"Doğum günümden 139 gün sonra",buyuk:d[0],ek:d[1],soz:"bu tarihte doğan biri ruh eşimmiş, tanıyan varsa etiketlesin",not:["ben "+B[i]+", o "+B[k]+", aramızda "+ac+" derece"],soru:"seninki hangi gün?",der:[40,40+ac],boy:[24,34]},"/nadir-kart/"),"Doğum günümden 139 gün sonrası "+ga(e),"139-gun.jpg","gun139_kart")}).catch(function(){});
+}
 function hesap(){
   var m=$("m139"),t=oku($("t139").value);if(!t){m.textContent="Doğum gününü gir.";return}m.textContent="";
   var e=t+139*G,o=t-139*G,a=gunes(t),b=gunes(e),i=Math.floor(a/30),k=Math.floor(b/30),adim=(k-i+12)%12,ac=Math.round((b-a+360)%360);
   var h='<div class="em-bas"><span class="em-rozet">139 gün sonrası</span><div class="em-b">'+ga(e)+" · "+B[k]+'</div><p>Kurala göre ruh eşinin doğum günü. Yıl önemli değil; gün ve aya bakılır.</p></div>';
-  h+='<svg class="em-h" style="max-width:400px" viewBox="0 0 400 400" role="img" aria-label="'+B[i]+" ile "+B[k]+" arasında "+ac+' derece">'+cark(a,b)+"</svg>";
+  h+='<div class="ay-kart" id="k139" hidden></div><svg class="em-h" style="max-width:400px" viewBox="0 0 400 400" role="img" aria-label="'+B[i]+" ile "+B[k]+" arasında "+ac+' derece">'+cark(a,b)+"</svg>";
   h+='<div class="ev-kartlar ev-iki"><div class="ev-kart"><div class="ev-kb">İki burcun arası</div><div class="ev-deg em-kd">'+B[i]+" → "+B[k]+" · "+ac+"°</div><p>"+(adim===4?"İkiniz de "+EL[i%4]+" elementindensiniz. Konuşmadan anlaşan, birbirini yormayan bir eşleşme.":adim===5?"Birbirini hiç benzemeyen yerden tanıyan iki burç. Merakı canlı tutar, alışması zaman alır.":"İki burç arasında altı burçluk bir karşıtlık var; çekim güçlüdür.")+'</p></div><div class="ev-kart"><div class="ev-kb">Seni arayan kim?</div><div class="ev-deg em-kd">'+ga(o)+" · "+B[burc(o)]+"</div><p>Kural tersine de işler: bu tarihte doğan biri 139 gün saydığında sana ulaşır.</p></div></div>";
   var u=oku($("u139").value);
   if(u){var d=fark(t,u),d2=fark(u,t),en=Math.min(Math.abs(d-139),Math.abs(d2-139)),z=Math.abs(gunes(t)-gunes(u));if(z>180)z=360-z;var A=ACI.reduce(function(x,y){return Math.abs(y[0]-z)<Math.abs(x[0]-z)?y:x});
     h+='<div class="ev-zaman-b">Siz ikiniz</div><div class="ev-kart"><div class="ev-deg em-kd">'+(en===0?"Tam 139 gün! Kural sizi buldu.":en<=3?"139'a "+en+" gün kala. Çok yakınsınız.":"Aranızda "+Math.min(d,d2)+" gün var")+"</div><p>Güneşleriniz arasında "+Math.round(z)+"° var, en yakın açı "+A[1]+" ("+A[0]+"°). "+A[2]+"</p></div>"}
   h+='<div class="y-btns" style="justify-content:center"><button type="button" class="y-btn" id="p139">Arkadaşına gönder</button><a class="y-btn y-ghost" href="/evlenecegim-kisi-nereli">Peki nereli?</a></div>';
   SON="doğum günümden 139 gün sonrası "+ga(e)+" çıktı, "+B[k]+" burcu 😳\nbu tarihte doğan biri ruh eşimmiş\n\nseninki kim? 👉 "+URL_;
-  var s=$("s139");s.innerHTML=h;s.hidden=false;s.scrollIntoView({behavior:"smooth",block:"start"});
+  var s=$("s139");s.innerHTML=h;s.hidden=false;kartGoster(i,k,e,ac);s.scrollIntoView({behavior:"smooth",block:"start"});
   $("p139").onclick=function(){if(window.gtag)gtag("event","gun139_paylas");if(navigator.share)navigator.share({text:SON}).catch(function(){});else window.open("https://wa.me/?text="+encodeURIComponent(SON),"_blank","noopener")};
   if(window.gtag)gtag("event","gun139_hesapla");
 }

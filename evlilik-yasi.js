@@ -88,13 +88,22 @@
   }
   function kart(x, r, t, ust) { return '<div class="ey-k"><i>' + ust + "</i><b>" + x.a + " yaş</b><span>" + aralik(t, x.a) + '</span><ul class="es-l">' + neden(x, r) + "</ul></div>"; }
   var son = null;
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=6"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  // halkadaki küreler o yaştan önceki ve sonraki yılların gücü
+  function kartGoster() {
+    var k = son.k; if (!k) return;
+    kartBetik().then(function () {
+      var C = window.AYKART, n = k.a, L = son.r.L.filter(function (x) { return Math.abs(x.a - n) <= 5; }), mx = L.reduce(function (m, x) { return Math.max(m, x.p); }, 1e-6), P = [0, 6, 4, 8][n % 4];
+      return C.yerlestir($(".ay-kart"), C.kart({ gorsel: C.hane(n), renk: [C.R[P][0], C.R[P][1], C.R[(P + 6) % 12][2], "#ffd9ea", C.R[P][2]], kuc: "Haritama göre", buyuk: k.evli ? "En açık" : "Evlilik", buyuk2: k.evli ? "evlilik yaşım" : "yaşım", soz: k.evli ? "kaç yaşında evlendiğimi bilen biliyor" : "“ne zaman evleniyosun” diyen teyzelere cevabım hazır", not: k.iki ? ["ikinci güçlü yaşım: " + k.iki] : [], soru: "seninki kaç?", der: L.map(function (x) { return (90 + (x.a - n) * 32 + 720) % 360; }), boy: L.map(function (x) { return x.a === n ? 38 : 9 + 16 * x.p / mx; }) }, "/nadir-kart/"), "Haritama göre evlilik yaşım " + n, "evlilik-yasim.jpg", "evlilik_yasi_kart");
+    }).catch(function () {});
+  }
   function goster(r, t, yas, evli, yer) {
     var bas = Math.max(yas, 20), o, top, ge = r.L.filter(function (x) { return x.a < yas; }), gl = r.L.filter(function (x) { return x.a >= bas && x.a <= bas + 11; });
     var gs = sec(ge, 2), gz = sec(gl, 3);
     if (evli && ge.length) top = sec(ge, 3); else { evli = false; top = gz; }
-    if (!top.length) return '<p class="ev-uyari">Bu araç 18 ile 60 yaş arasına bakıyor. Senin için geride kalan yaşları görmek istersen “Evliyim ya da evlendim” seçeneğini işaretle.</p>';
+    son = null; if (!top.length) return '<p class="ev-uyari">Bu araç 18 ile 60 yaş arasına bakıyor. Senin için geride kalan yaşları görmek istersen “Evliyim ya da evlendim” seçeneğini işaretle.</p>';
     var a = top[0];
-    o = '<div class="ey-bas"><div class="yk-et">' + (evli ? "Evlilik kapının en açık olduğu yaş" : "Önündeki 12 yılın en güçlü evlilik yaşı") + '</div><div class="ey-sayi">' + a.a + '</div><div class="yk-dr">' + aralik(t, a.a) + " · " + a.n.length + " işaret birden" + (yer ? " · " + H.esc(yer.ad) : "") + "</div></div>";
+    o = '<div class="ey-bas"><div class="yk-et">' + (evli ? "Evlilik kapının en açık olduğu yaş" : "Önündeki 12 yılın en güçlü evlilik yaşı") + '</div><div class="ey-sayi">' + a.a + '</div><div class="yk-dr">' + aralik(t, a.a) + " · " + a.n.length + " işaret birden" + (yer ? " · " + H.esc(yer.ad) : "") + "</div></div><div class=\"ay-kart\" hidden></div>";
     o += '<ul class="es-l">' + neden(a, r) + "</ul>" + cubuk(r, t, yas, top.map(function (x) { return x.a; }));
     if (top[1]) o += '<div class="ey-iki">' + kart(top[1], r, t, "İkinci güçlü yaş") + (top[2] ? kart(top[2], r, t, "Üçüncü güçlü yaş") : "") + "</div>";
     if (evli) o += '<div class="yy-kutu ey-sina"><b>Kaç yaşında evlendin?</b><p>Yaz, haritandaki sırasını söyleyelim.</p><p class="yk-dug"><input type="number" inputmode="numeric" class="ey-kac" min="18" max="60" aria-label="Evlendiğin yaş"><button type="button" class="yk-btn2" data-sina>Sırasına bak</button></p><div class="ey-sr" aria-live="polite"></div></div>';
@@ -103,7 +112,7 @@
     o += '<div class="yk-dug"><button type="button" class="yk-btn2" data-paylas>Arkadaşına gönder</button><a class="yk-btn3" href="/evlenecegin-kisi-hesaplama">Peki kim? Fotoğrafını gör</a></div>';
     if (!evli) o += '<p class="yk-rap">Yaşı gördün. Önündeki 24 ayın en güçlü üç aşk dönemini tarihleriyle istersen: <a href="/ask-haritasi-analizi">Aşk Haritası raporu</a>. 350 TL, tek seferlik.</p>';
     o += '<p class="y-kucuk">Sembolik bir yorumdur, kesin kehanet değildir. Kararı harita değil, sen verirsin.</p>';
-    son = { r: r, t: t, m: (evli ? "haritama göre evlilik kapımın en açık olduğu yaş: " : "haritama göre en güçlü evlilik yaşım: ") + a.a + (top[1] ? "\nikinci: " + top[1].a : "") + "\n\nseninki kaç çıkacak? 👉 https://astroyuvam.com/evlilik-yasi-hesaplama" };
+    son = { r: r, t: t, k: { a: a.a, iki: top[1] && top[1].a, evli: evli }, m: (evli ? "haritama göre evlilik kapımın en açık olduğu yaş: " : "haritama göre en güçlü evlilik yaşım: ") + a.a + (top[1] ? "\nikinci: " + top[1].a : "") + "\n\nseninki kaç çıkacak? 👉 https://astroyuvam.com/evlilik-yasi-hesaplama" };
     return o;
   }
   var F = $("form"), sk = $(".es-saatyok");
@@ -128,7 +137,7 @@
       var t = H.yerelUTC(p[0], p[1], p[2], yok ? 12 : +s.slice(0, 2), yok ? 0 : +s.slice(3), yer.tz), S = $(".yk-sonuc");
       S.innerHTML = goster(hesap(t, yok ? null : yer), t, yas, evli, yok ? null : yer);
       try { sessionStorage.setItem("ay_dogum", JSON.stringify({ ad: (e0 && e0.ad) || "", cins: (e0 && e0.cins) || "", tarih: T, saat: yok ? "" : s, yer: Y })); } catch (x) {}
-      S.hidden = false; S.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+      if (son) kartGoster(); S.hidden = false; S.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
       if (window.gtag) window.gtag("event", "evlilik_yasi_hesap");
     }).catch(function () { msg("Hesap yapılamadı. Sayfayı yenileyip bir daha dener misin?"); }).then(function () { b.disabled = false; b.textContent = eski; });
   });

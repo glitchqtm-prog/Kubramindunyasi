@@ -23,12 +23,13 @@
     s.style.setProperty("--r", renk(n));
     s.innerHTML = '<div class="yk-bas"><span class="yk-gl ky-buyuk" aria-hidden="true">' + n + '</span><div><div class="yk-et">' + g + " " + AY[a - 1] + ' · 2027 kişisel yılın</div><div class="yk-ad">' + n + ". yıl: " + ad(n) + '</div><div class="yk-dr">Yılın rengi: ' + D.getElementById("yil-" + n).dataset.ad + "</div></div></div>" +
       '<p class="yk-kisa">' + yz("#yil-" + n + " p") + ' <a href="#yil-' + n + '">Aşk, iş ve dikkat edeceklerin</a></p>' +
+      '<div class="ay-kart" hidden></div>' +
       '<div class="yy-kutu"><b>Dokuz yıllık döngün: ' + bas + " – " + (bas + 8) + "</b>" + serit(n) + "</div>" +
       '<div class="yy-kutu"><b>2018 de senin için ' + n + ". yıldı</b><p>" + yz("#yil-" + n + " .ky-18") + "</p></div>" +
       '<details class="yy-kutu ky-ayd" open><summary>2027 ay ay</summary><ol class="ky-ay">' + m + "</ol></details>" +
-      '<div class="yk-dug"><button type="button" class="yk-btn2" data-gorsel>Görselini indir</button><button type="button" class="yk-btn3" data-paylas>Arkadaşına sor</button></div>' +
+      '<div class="yk-dug"><button type="button" class="yk-btn3" data-paylas>Arkadaşına sor</button></div>' +
       '<p class="yk-rap">Merak ettiğin biri mi var? <a href="#cift">İkinizin yılına birlikte bak</a>. Ömür boyu değişmeyen sayın için <a href="/yasam-yolu">yaşam yolu hesaplama</a>.</p>';
-    s.hidden = false;
+    s.hidden = false; kartGoster(n);
     var g1 = D.querySelector(".ky-g1"), a1 = D.querySelector(".ky-a1"); if (g1) { a1.value = a; a1.dispatchEvent(new Event("change")); g1.value = g; }
     s.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
     if (window.gtag) window.gtag("event", "kisisel_yil_hesap");
@@ -38,28 +39,19 @@
     if (!+G.value || !+A.value) { M.textContent = "Doğduğun günü ve ayı seç."; M.hidden = false; return; }
     M.hidden = true; goster(+G.value, +A.value);
   });
-  function kir(c, t, x, y, w, lh, en) { var k = t.split(" "), s = "", n = 0; k.forEach(function (q) { var d = s ? s + " " + q : q; if (c.measureText(d).width > w && s) { if (n < en) c.fillText(s, x, y + n * lh); n++; s = q; } else s = d; }); if (n < en) c.fillText(s, x, y + n * lh); return n + 1; }
-  function gorsel() {
-    var n = son.n, r = renk(n), W = 1080, H = 1350, c = D.createElement("canvas"), x = c.getContext("2d"), i, b = Y - n + 1, sf = 'Georgia,"Times New Roman",serif', ss = '"Segoe UI",system-ui,-apple-system,Roboto,sans-serif', g; c.width = W; c.height = H;
-    x.fillStyle = "#060a18"; x.fillRect(0, 0, W, H); g = x.createRadialGradient(W / 2, 470, 40, W / 2, 470, 720); g.addColorStop(0, r); g.addColorStop(1, "rgba(6,10,24,0)"); x.globalAlpha = .34; x.fillStyle = g; x.fillRect(0, 0, W, H); x.globalAlpha = 1;
-    x.textAlign = "center"; x.fillStyle = "#e7cf95"; x.font = "600 34px " + ss; x.fillText("2027 BENİM İÇİN", W / 2, 120);
-    x.strokeStyle = r; x.lineWidth = 5; x.beginPath(); x.arc(W / 2, 390, 200, 0, 7); x.stroke(); x.globalAlpha = .35; x.lineWidth = 2; x.beginPath(); x.arc(W / 2, 390, 222, 0, 7); x.stroke(); x.globalAlpha = 1;
-    x.fillStyle = "#fff8e6"; x.font = "400 280px " + sf; x.textBaseline = "middle"; g = x.measureText(n); x.fillText(n, W / 2, 390 + ((g.actualBoundingBoxAscent || 100) - (g.actualBoundingBoxDescent || 100)) / 2); x.textBaseline = "alphabetic";
-    x.fillStyle = "#f7eedb"; x.font = "400 74px " + sf; x.fillText(ad(n), W / 2, 712);
-    x.fillStyle = "#d8d3e8"; x.font = "400 35px " + ss; kir(x, yz("#yil-" + n + " p"), W / 2, 782, 850, 50, 5);
-    for (i = 1; i <= 9; i++) { var X = 108 + (i - 1) * 108; x.fillStyle = i === n ? r : i < n ? "rgba(231,207,149,.35)" : "rgba(255,255,255,.12)"; x.beginPath(); x.arc(X, 1098, i === n ? 40 : 27, 0, 7); x.fill(); x.fillStyle = i === n ? "#0a0d1a" : "#f0e6d2"; x.font = (i === n ? "700 38px " : "600 26px ") + ss; x.fillText(i, X, 1098 + (i === n ? 13 : 9)); x.fillStyle = i === n ? "#fff" : "#a9a3c0"; x.font = (i === n ? "700 26px " : "400 23px ") + ss; x.fillText(b + i - 1, X, 1172); }
-    x.fillStyle = "#e7cf95"; x.font = "400 34px " + sf; x.fillText("✦ ASTRO YUVAM", W / 2, 1282);
-    return c;
+  // paylaşım kartı: halkadaki dokuz küre dokuz yıllık döngü, büyük olan bu yıl
+  var SOZ = ["kaç yıldır “bir gün yaparım” dediğim şeye başlıyorum", "acele etmiyorum, yükü de tek başıma taşımıyorum", "çok gülücem, çok konuşucam, az uyuyucam", "önce çekmeceler, sonra bütün hayatım düzene giriyor", "aynı yerde durmak yok, gelecek yıl bu zaman ben bile şaşırırım", "bu yıl telefonum en çok evden çalacak", "aramazsam küsmeyin, biraz kafamı dinliyorum", "yıllardır verdiğim emeğin karşılığını alma sırası bende", "bitmesi gereken biter, ben de peşinden koşmam"];
+  function kartBetik() { return window.AYKART ? Promise.resolve() : kartBetik.p || (kartBetik.p = new Promise(function (ok, no) { var e = document.createElement("script"); e.src = "/nadir-kart/kart.js?v=6"; e.onload = ok; e.onerror = function () { kartBetik.p = null; no(); }; document.head.appendChild(e); })); }
+  function kartGoster(n) {
+    kartBetik().then(function () {
+      var C = window.AYKART, k = ad(n).split(" "), iki = k.length > 2, der = [], boy = [], i; for (i = 1; i <= 9; i++) { der.push((60 + (i - n) * 40 + 360) % 360); boy.push(i === n ? 38 : 17); }
+      return C.yerlestir($(".ay-kart"), C.kart({ gorsel: C.hane(n), renk: C.SR[n], kuc: "2027 benim için", buyuk: iki ? k.slice(0, -2).join(" ") : k.join(" "), buyuk2: iki ? k.slice(-2).join(" ") : "", soz: SOZ[n - 1], not: ["2018 de benim için " + n + ". yıldı"], soru: "seninki kaç?", der: der, boy: boy }, "/nadir-kart/"), "2027 benim için " + ad(n), "2027-kisisel-yilim.jpg", "kisisel_yil_gorsel");
+    }).catch(function () {});
   }
   $(".yk-sonuc").addEventListener("click", function (e) {
     var b = e.target.closest("button"); if (!b || !son) return;
     var u = "https://astroyuvam.com/kisisel-yil-hesaplama", t = "2027 benim " + son.n + ". yılımmış: " + ad(son.n).toLocaleLowerCase("tr") + ". Seninki kaç?";
-    if (b.hasAttribute("data-gorsel")) {
-      gorsel().toBlob(function (o) { if (!o) return; var f = window.File ? new File([o], "2027-kisisel-yilim.png", { type: "image/png" }) : null;
-        if (f && matchMedia("(pointer: coarse)").matches && navigator.canShare && navigator.canShare({ files: [f] })) return navigator.share({ files: [f] }).catch(function () {});
-        var a = D.createElement("a"); a.href = URL.createObjectURL(o); a.download = "2027-kisisel-yilim.png"; D.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
-      }, "image/png"); if (window.gtag) window.gtag("event", "kisisel_yil_gorsel"); return;
-    }
+    if (!b.hasAttribute("data-paylas")) return;
     if (navigator.share) navigator.share({ title: "2027 kişisel yıl hesaplama", text: t, url: u }).catch(function () {});
     else if (navigator.clipboard) navigator.clipboard.writeText(t + " " + u).then(function () { b.textContent = "Kopyalandı"; });
   });
@@ -75,5 +67,5 @@
       if (window.gtag) window.gtag("event", "kisisel_yil_cift");
     });
   }
-  window.__kyTest = [yil, kok, gorsel, function (n) { son = { n: n }; }];
+  window.__kyTest = [yil, kok];
 })();
