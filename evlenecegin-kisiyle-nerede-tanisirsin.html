@@ -289,7 +289,8 @@
       .then(function(r){ return r.json(); })
       .then(function(j){ btn.disabled=false; btn.textContent=ETIKET;
         if(!j||!j.ok) return hata((j&&j.errors&&j.errors.join("<br>"))||(j&&j.mesaj)||"Şu an hesaplanamadı, birazdan tekrar dene.");
-        VERI=j; ciz(); $("sonuc").hidden=false; if($("sonuc").scrollIntoView) $("sonuc").scrollIntoView({behavior:"smooth",block:"start"}); })
+        VERI=j; ciz(); $("sonuc").hidden=false;
+        try{ var onc=JSON.parse(sessionStorage.getItem("ay_dogum")||"null")||{}; sessionStorage.setItem("ay_dogum",JSON.stringify({ ad:A.name||"", cins:onc.cins||"", tarih:A.birthDate, saat:A.birthTime||"", yer:A.birthPlace })); }catch(x){} if($("sonuc").scrollIntoView) $("sonuc").scrollIntoView({behavior:"smooth",block:"start"}); })
       .catch(function(){ btn.disabled=false; btn.textContent=ETIKET; hata("Bağlantı kurulamadı. İnternetini kontrol edip tekrar dener misin?"); });
   });
 })();
