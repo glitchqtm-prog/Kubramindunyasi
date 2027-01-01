@@ -16,7 +16,7 @@ import tinycss2
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 OUT = os.path.join(ROOT, "tema")
 PRE = 'html[data-tema="acik"]'
-ATLA_SAYFA = {"index.html"}            # ana sayfa tema-acik.css içinde elle
+ATLA_SAYFA = {"index.html", "telefon-araci.html"}            # ana sayfa tema-acik.css içinde elle
 ATLA_SECICI = re.compile(r"\.am-|#astro-menu|#ay-cerez|\.ay-cerez|#asterna|\.ast-")
 ATLA_JS = {"menu.js", "asterna-widget.js", "sw.js", "pwa.js", "astronomy.browser.min.js", "tanisma-harita.js"}   # ortak parçalar tema-acik.css içinde
 

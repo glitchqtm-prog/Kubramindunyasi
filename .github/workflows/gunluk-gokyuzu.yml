@@ -43,6 +43,6 @@ jobs:
             echo "Değişiklik yok, commit atlanıyor."
           else
             git commit -m "Günlük gökyüzü verisi: $(TZ=Europe/Istanbul date +%F)"
-            git pull --rebase
+            git pull --rebase --autostash
             git push
           fi

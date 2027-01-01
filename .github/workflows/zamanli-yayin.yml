@@ -46,7 +46,7 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add -A
           git commit -m "$MESAJ"
-          git pull --rebase
+          git pull --rebase --autostash
           git push
 
       - name: Arama motorlarına bildir

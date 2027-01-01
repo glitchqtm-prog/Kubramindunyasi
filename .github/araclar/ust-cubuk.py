@@ -47,7 +47,7 @@ def ayar(en, href):
         t = "Aydınlık veya karanlık tema"
     return '<span class="am-ayar">%s<button type="button" class="am-tema" aria-label="%s" title="%s">%s</button></span>' % (dil, t, t, AYGUNES)
 
-ATLA = re.compile(r"^(google[0-9a-f]+|offline|asterna-test)\.html$")
+ATLA = re.compile(r"^(google[0-9a-f]+|offline|asterna-test|telefon-araci)\.html$")
 YONLENDIRME = re.compile(r'<meta http-equiv="refresh"', re.I)
 
 def sayfa(s, yol):

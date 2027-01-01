@@ -10,7 +10,7 @@ Kullanım: python3 .github/araclar/uzantisiz.py [--denetle] [dosya ...]
 """
 import os, re, subprocess, sys
 
-ATLA = {"sw.js", "google58017e5d2dc8e588.html"}
+ATLA = {"sw.js", "google58017e5d2dc8e588.html", "telefon-araci.html"}
 TEMIZLE = ('<script>/\\.html$/.test(location.pathname)&&history.replaceState(null,"",location.pathname'
            '.replace(/(index)?\\.html$/,"")+location.search+location.hash)</script>')
 YOL = r"(?:[A-Za-z0-9_-]+/)*"
