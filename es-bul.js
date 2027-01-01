@@ -135,15 +135,28 @@
       (h.saat ? "" : '<p class="ev-uyari">Doğum saatin olmadan evler Güneş burcundan sayıldı. Saatini eklersen yüzü ve karşılaşma yeri kendi evlerine göre çıkar. <a href="/dogum-saati-nasil-ogrenilir">Saatini nasıl öğrenirsin?</a></p>') +
       sor("Evli misin? Eşine benziyor mu?");
   }
+  /* Hak bittiğinde geri sayım. Fotoğraf hakkı 00.00 UTC'de, kişi hakkı cihazın gece yarısında yenilenir. */
+  var sayac = 0;
+  function geriSay(B, tur) {
+    var s = new Date(), hedef = tur === "site" ? Date.UTC(s.getUTCFullYear(), s.getUTCMonth(), s.getUTCDate() + 1) : new Date(s.getFullYear(), s.getMonth(), s.getDate() + 1).getTime(), z = new Date(hedef), iki = function (n) { return (n < 10 ? "0" : "") + n; }, an = iki(z.getHours()) + "." + iki(z.getMinutes());
+    B.classList.add("ef-dol"); B.innerHTML = '<div class="ef-hal" aria-hidden="true"><i>Kalan süre</i><strong></strong></div><b>' + (tur === "site" ? "Bugünün fotoğrafları bitti" : "Bugün 3 kişiye baktın") + "</b><span>" + (tur === "site" ? "Yeni fotoğraflar saat " + an + " olunca açılıyor. Haritandaki kişiyi aşağıda şimdiden okuyabilirsin." : "Yeni hakkın saat " + an + " olunca açılıyor. Önceki fotoğrafların aynı bilgilerle yine açılır.") + '</span><button type="button" class="yk-btn2" data-sakla>Bilgilerimi sakla</button>';
+    var D = B.querySelector("strong"), O = B.querySelector(".ef-hal");
+    function yaz1() {
+      var k = Math.max(0, Math.ceil((hedef - Date.now()) / 1e3)); if (!B.isConnected || !B.contains(D)) return clearInterval(sayac);
+      D.textContent = iki(Math.floor(k / 3600)) + ":" + iki(Math.floor(k / 60) % 60) + ":" + iki(k % 60); O.style.setProperty("--o", (1 - k / 86400).toFixed(4));
+      if (!k) { clearInterval(sayac); B.innerHTML = '<b>Yeni fotoğraflar açıldı</b><button type="button" class="yk-btn2" data-tekrar>Fotoğrafımı göster</button>'; }
+    }
+    clearInterval(sayac); yaz1(); sayac = setInterval(yaz1, 1e3);
+  }
   function fotoGetir() {
-    var K = son.K, B = $(".ef-bek"), A = $(".ef-alt"), C = $(".es-kart"); B.style.display = ""; A.hidden = true;
+    var K = son.K, B = $(".ef-bek"), A = $(".ef-alt"), C = $(".es-kart"); B.style.display = ""; B.classList.remove("ef-dol"); clearInterval(sayac); A.hidden = true;
     B.innerHTML = "<b>Haritan okundu</b><span>Fotoğraf geliyor, birkaç saniye sürer</span>";
     window.AyFoto.iste(K).then(function (im) {
-      if (son.K !== K) return; window.AyFoto.ciz(C, im, K.yazi); C.setAttribute("aria-label", "Haritana göre oluşturulan fotoğraf. Üzerinde yazan: " + K.yazi); B.style.display = "none"; A.hidden = false;
+      if (son.K !== K) return; window.AyFoto.ciz(C, im, K.yazi); C.setAttribute("aria-label", "Haritana göre oluşturulan fotoğraf. Üzerinde yazan: " + K.yazi); B.style.display = "none"; A.hidden = false; try { localStorage.removeItem("ay_es_sonra"); } catch (x) {}
       if (window.gtag) window.gtag("event", "es_foto_cikti");
     }).catch(function (e) {
       if (son.K !== K) return; var m = e.message;
-      B.innerHTML = m === "kisi" ? "<b>Bugün 3 kişiye baktın</b><span>Yeni birine yarın bakabilirsin. Daha önce çıkan fotoğrafların duruyor, aynı bilgileri yazınca yine açılır.</span>" : m === "site" ? "<b>Bugünün fotoğrafları bitti</b><span>Yarın yeniden gel, fotoğrafını görürsün. Nasıl biri olduğu aşağıda yazıyor.</span>" : '<b>Fotoğraf gelmedi</b><span>Bağlantı kopmuş olabilir.</span><button type="button" class="yk-btn2" style="flex:none" data-tekrar>Tekrar dene</button>';
+      if (m === "kisi" || m === "site") geriSay(B, m); else B.innerHTML = '<b>Fotoğraf gelmedi</b><span>Bağlantı kopmuş olabilir.</span><button type="button" class="yk-btn2" style="flex:none" data-tekrar>Tekrar dene</button>';
       if (window.gtag) window.gtag("event", "es_foto_hata", { sebep: m });
     });
   }
@@ -167,7 +180,7 @@
   }
   var F = $("form"), sk = $(".es-saatyok");
   if (sk) sk.addEventListener("change", function () { $(".yk-saati").disabled = sk.checked; if (sk.checked) $(".yk-saati").value = ""; });
-  try { var e0 = JSON.parse(sessionStorage.getItem("ay_dogum") || "null"); if (e0) { if (e0.ad && $(".ef-ad") && !$(".ef-ad").value) $(".ef-ad").value = e0.ad; if (e0.cins && $("[name=kim][value=" + e0.cins + "]")) $("[name=kim][value=" + e0.cins + "]").checked = true; if (e0.tarih && !$(".yk-tarih").value) $(".yk-tarih").value = e0.tarih; if (e0.saat && !$(".yk-saati").value) $(".yk-saati").value = String(e0.saat).slice(0, 5); if (e0.yer && !$(".yk-yer").value) $(".yk-yer").value = e0.yer; } } catch (x) {}
+  try { var e0 = JSON.parse(sessionStorage.getItem("ay_dogum") || (TUR === "kart" && localStorage.getItem("ay_es_sonra")) || "null"); if (e0) { if (e0.ad && $(".ef-ad") && !$(".ef-ad").value) $(".ef-ad").value = e0.ad; if (e0.cins && $("[name=kim][value=" + e0.cins + "]")) $("[name=kim][value=" + e0.cins + "]").checked = true; if (e0.tarih && !$(".yk-tarih").value) $(".yk-tarih").value = e0.tarih; if (e0.saat && !$(".yk-saati").value) $(".yk-saati").value = String(e0.saat).slice(0, 5); if (e0.yer && !$(".yk-yer").value) $(".yk-yer").value = e0.yer; } } catch (x) {}
   F.addEventListener("submit", function (e) {
     e.preventDefault(); msg("");
     var T = $(".yk-tarih").value, s = $(".yk-saati").value.slice(0, 5), Y = $(".yk-yer").value.trim(), yok = sk && sk.checked;
@@ -201,6 +214,7 @@
     if (b.hasAttribute("data-tut")) { var k = b.closest(".es-tut"); if (window.gtag) window.gtag("event", "es_" + ({ is: "meslek", kart: "kart" }[TUR] || "burc") + "_" + (b.getAttribute("data-tut") === "1" ? "tuttu" : "tutmadi")); k.innerHTML = "<b>Teşekkürler, cevabını saydık.</b>"; return; }
     if (b.hasAttribute("data-resim")) return resim(b); if (b.hasAttribute("data-indir")) return resim(b, true);
     if (b.hasAttribute("data-tekrar")) return fotoGetir();
+    if (b.hasAttribute("data-sakla")) { try { localStorage.setItem("ay_es_sonra", sessionStorage.getItem("ay_dogum")); b.textContent = "Bu cihazda saklandı"; b.disabled = true; if (window.gtag) window.gtag("event", "es_foto_sakla"); } catch (x) { b.textContent = "Bu cihazda saklanamadı"; } return; }
     if (b.hasAttribute("data-yeni")) { var y = son.K, z = {}, k; for (k in y) z[k] = y[k]; z.n = 1; son.K = z; fotoGetir(); b.hidden = true; if (window.gtag) window.gtag("event", "es_foto_yeni"); return; }
     if (!b.hasAttribute("data-paylas")) return;
     var x = son.m + "https://astroyuvam.com/" + ({ is: "esinin-meslegi-hesaplama", kart: "evlenecegin-kisi-hesaplama" }[TUR] || "evlenecegin-kisinin-burcu");

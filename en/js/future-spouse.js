@@ -237,14 +237,27 @@
       (h.saat ? "" : saatsiz("Without a birth time the houses are counted from your Sun sign. Add your time and the face and the meeting place come from your own houses.")) +
       sor("Already married? Does it look like your spouse?") + '<div class="yk-dug"><a class="yk-btn3" href="/en/what-zodiac-sign-will-i-marry">Their zodiac sign</a><a class="yk-btn3" href="/en/where-will-i-meet-my-future-spouse">Where you’ll meet</a></div>' + RAPOR;
   }
+  /* Hak bittiğinde geri sayım. Fotoğraf hakkı 00.00 UTC'de, kişi hakkı cihazın gece yarısında yenilenir. */
+  var sayac = 0;
+  function geriSay(B, tur) {
+    var s = new Date(), hedef = tur === "site" ? Date.UTC(s.getUTCFullYear(), s.getUTCMonth(), s.getUTCDate() + 1) : new Date(s.getFullYear(), s.getMonth(), s.getDate() + 1).getTime(), z = new Date(hedef), iki = function (n) { return (n < 10 ? "0" : "") + n; }, an = iki(z.getHours()) + ":" + iki(z.getMinutes());
+    B.classList.add("ef-dol"); B.innerHTML = '<div class="ef-hal" aria-hidden="true"><i>Time left</i><strong></strong></div><b>' + (tur === "site" ? "Today’s photos are all taken" : "You’ve looked at 3 people today") + "</b><span>" + (tur === "site" ? "New photos open at " + an + " your time. You can already read about the person in your chart below." : "Your next one opens at " + an + ". Photos you already have still open with the same details.") + '</span><button type="button" class="yk-btn2" data-sakla>Save my details for later</button>';
+    var D = B.querySelector("strong"), O = B.querySelector(".ef-hal");
+    function yaz1() {
+      var k = Math.max(0, Math.ceil((hedef - Date.now()) / 1e3)); if (!B.isConnected || !B.contains(D)) return clearInterval(sayac);
+      D.textContent = iki(Math.floor(k / 3600)) + ":" + iki(Math.floor(k / 60) % 60) + ":" + iki(k % 60); O.style.setProperty("--o", (1 - k / 86400).toFixed(4));
+      if (!k) { clearInterval(sayac); B.innerHTML = '<b>New photos are open</b><button type="button" class="yk-btn2" data-tekrar>Show my photo</button>'; }
+    }
+    clearInterval(sayac); yaz1(); sayac = setInterval(yaz1, 1e3);
+  }
   function fotoGetir() {
-    var C = son.K, B = $(".ef-bek"), A = $(".ef-alt"), V = $(".es-kart"); B.style.display = ""; A.hidden = true;
+    var C = son.K, B = $(".ef-bek"), A = $(".ef-alt"), V = $(".es-kart"); B.style.display = ""; B.classList.remove("ef-dol"); clearInterval(sayac); A.hidden = true;
     B.innerHTML = "<b>Your chart is ready</b><span>The photo is on its way, a few seconds</span>";
     iste(C).then(function (im) {
-      if (son.K !== C) return; ciz(V, im, C.yazi); V.setAttribute("aria-label", "The photo made from your chart. The caption says: " + C.yazi); B.style.display = "none"; A.hidden = false; olc("cikti");
+      if (son.K !== C) return; ciz(V, im, C.yazi); V.setAttribute("aria-label", "The photo made from your chart. The caption says: " + C.yazi); B.style.display = "none"; A.hidden = false; olc("cikti"); try { localStorage.removeItem("ay_es_sonra_en"); } catch (x) {}
     }).catch(function (e) {
       if (son.K !== C) return; var m = e.message;
-      B.innerHTML = m === "kisi" ? "<b>You’ve looked at 3 people today</b><span>You can try someone new tomorrow. Photos you already have still open with the same details.</span>" : m === "site" ? "<b>Today’s photos are all taken</b><span>Come back tomorrow to see yours. What they’re like is written below.</span>" : '<b>The photo didn’t arrive</b><span>The connection may have dropped.</span><button type="button" class="yk-btn2" style="flex:none" data-tekrar>Try again</button>';
+      if (m === "kisi" || m === "site") geriSay(B, m); else B.innerHTML = '<b>The photo didn’t arrive</b><span>The connection may have dropped.</span><button type="button" class="yk-btn2" style="flex:none" data-tekrar>Try again</button>';
       olc("hata", { sebep: m });
     });
   }
@@ -282,7 +295,7 @@
 
   var F = $("form"), sk = $(".es-saatyok"), e0 = null;
   if (sk) sk.addEventListener("change", function () { $(".yk-saati").disabled = sk.checked; if (sk.checked) $(".yk-saati").value = ""; });
-  try { e0 = JSON.parse(sessionStorage.getItem("ay_dogum_en") || "null"); if (e0) { if (e0.ad && $(".ef-ad") && !$(".ef-ad").value) $(".ef-ad").value = e0.ad; if (e0.cins && $("[name=kim][value=" + e0.cins + "]")) $("[name=kim][value=" + e0.cins + "]").checked = true; if (e0.tarih && !$(".yk-tarih").value) $(".yk-tarih").value = e0.tarih; if (e0.saat && !$(".yk-saati").value) $(".yk-saati").value = e0.saat; if (e0.yer && !$(".yk-yer").value) $(".yk-yer").value = e0.yer; } } catch (x) {}
+  try { e0 = JSON.parse(sessionStorage.getItem("ay_dogum_en") || (TUR === "kart" && localStorage.getItem("ay_es_sonra_en")) || "null"); if (e0) { if (e0.ad && $(".ef-ad") && !$(".ef-ad").value) $(".ef-ad").value = e0.ad; if (e0.cins && $("[name=kim][value=" + e0.cins + "]")) $("[name=kim][value=" + e0.cins + "]").checked = true; if (e0.tarih && !$(".yk-tarih").value) $(".yk-tarih").value = e0.tarih; if (e0.saat && !$(".yk-saati").value) $(".yk-saati").value = e0.saat; if (e0.yer && !$(".yk-yer").value) $(".yk-yer").value = e0.yer; } } catch (x) {}
   F.addEventListener("submit", function (e) {
     e.preventDefault(); msg("");
     var T = $(".yk-tarih").value, s = $(".yk-saati").value.slice(0, 5), Y = $(".yk-yer").value.trim(), yok = sk && sk.checked;
@@ -322,6 +335,7 @@
     if (b.hasAttribute("data-tut")) { olc(b.getAttribute("data-tut") === "1" ? "tuttu" : "tutmadi"); b.closest(".es-tut").innerHTML = "<b>Thank you, we counted your answer.</b>"; return; }
     if (b.hasAttribute("data-resim")) return resim(b); if (b.hasAttribute("data-indir")) return resim(b, true);
     if (b.hasAttribute("data-tekrar")) return fotoGetir();
+    if (b.hasAttribute("data-sakla")) { try { localStorage.setItem("ay_es_sonra_en", sessionStorage.getItem("ay_dogum_en")); b.textContent = "Saved on this device"; b.disabled = true; olc("sakla"); } catch (x) { b.textContent = "Couldn’t save on this device"; } return; }
     if (b.hasAttribute("data-yeni")) { var y = son.K, z = {}, k; for (k in y) z[k] = y[k]; z.n = 1; son.K = z; fotoGetir(); b.hidden = true; olc("yeni"); return; }
     if (!b.hasAttribute("data-paylas")) return;
     var x = son.m + document.querySelector("link[rel=canonical]").href; olc("gonder");
