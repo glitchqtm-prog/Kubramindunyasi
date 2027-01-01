@@ -119,7 +119,7 @@
   }
 
   /* ---------- sonuç ---------- */
-  function kartEN() { function yukle(u) { return new Promise(function (ok, no) { var e = document.createElement("script"); e.src = u; e.onload = ok; e.onerror = function () { kartEN.p = null; no(); }; document.head.appendChild(e); }); } return kartEN.p || (kartEN.p = (window.AYKART ? Promise.resolve() : yukle("/nadir-kart/kart.js?v=9")).then(function () { return window.AYKARTEN || yukle("/nadir-kart/en.js?v=1"); }).then(function () { return window.AYKARTEN; })); }
+  function kartEN() { function yukle(u) { return new Promise(function (ok, no) { var e = document.createElement("script"); e.src = u; e.onload = ok; e.onerror = function () { kartEN.p = null; no(); }; document.head.appendChild(e); }); } return kartEN.p || (kartEN.p = (window.AYKART ? Promise.resolve() : yukle("/nadir-kart/kart.js?v=9")).then(function () { return window.AYKARTEN || yukle("/nadir-kart/en.js?v=2"); }).then(function () { return window.AYKARTEN; })); }
   function kartGoster(out, N, ven, ju) {
     kartEN().then(function (E) { var C = window.AYKART, d = N.cusp ? sg(N.cusp[6]) : null, v = ven ? sg(ven.lon) : sg(ju), i = d == null ? v : d, u = sg(ju), der = ["Güneş", "Ay", "Merkür", "Venüs", "Mars", "Jüpiter", "Satürn", "Uranüs", "Neptün", "Plüton"].filter(function (a) { return N.p[a]; }).map(function (a) { return N.p[a].lon; });
       E.kart($(".ay-kart", out), { gorsel: ["yuzuk"], en: 900, renk: [C.R[i][0], C.R[i][1], C.R[v][2], C.R[u][3], C.R[u][2]], kuc: d == null ? "My love language" : "My marriage house", buyuk: BN[i], soz: E.S.juno[1][i], sayi: [["Venus", BN[v]], ["Juno", BN[u]]], soru: "what’s yours?", der: der, as: N.asc }, "My marriage indicators", "my-marriage-indicators.jpg", "en_evlilik_kart"); }).catch(function () {});

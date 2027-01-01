@@ -195,6 +195,7 @@
 <div class="anahtar" id="s-anahtar"></div>
 <div class="burc-yorum" id="s-yorum"></div>
 <div class="burc-isik" id="s-isik"></div>
+<div id="s-kart" hidden=""></div>
 <div class="aksiyon">
 <button class="btn btn-gold" id="paylas">Share My Result ✦</button>
 <button class="btn btn-ghost" id="tekrar">Try Again</button>
@@ -244,51 +245,51 @@ const $ = s => document.querySelector(s);
 
 // Her burç benzersiz bir element × nitelik birleşimidir (4×3 = 12).
 const BURCLAR = {
-  Koç:{el:"ates", mod:"oncu", glif:"♈", elmod:"Fire · Cardinal",
+  Aries:{el:"ates", mod:"oncu", glif:"♈", elmod:"Fire · Cardinal",
     anahtar:["Brave","Pioneering","Energetic"],
     yorum:"You have the fire of a starter: when an idea strikes, you love to act on it, and obstacles don't scare you off. Aries energy is linked with courage, initiative and fresh starts.",
     isik:"Your bright side: your courage and drive to lead. You're the one who takes the first step."},
-  Boğa:{el:"toprak", mod:"sabit", glif:"♉", elmod:"Earth · Fixed",
+  Taurus:{el:"toprak", mod:"sabit", glif:"♉", elmod:"Earth · Fixed",
     anahtar:["Steady","Patient","Pleasure-loving"],
     yorum:"You have a deep-rooted steadiness: you don't rush, and you love what is beautiful and lasting. Taurus energy is linked with loyalty, patience and enjoying life.",
     isik:"Your bright side: your reliability. People feel safe when you're around."},
-  İkizler:{el:"hava", mod:"degisken", glif:"♊", elmod:"Air · Mutable",
+  Gemini:{el:"hava", mod:"degisken", glif:"♊", elmod:"Air · Mutable",
     anahtar:["Curious","Quick-witted","Funny"],
     yorum:"You have a bright curiosity: you love to learn, talk and connect. Gemini energy is linked with mental agility, communication and versatility.",
     isik:"Your bright side: your wit and adaptability. You bring color to every room."},
-  Yengeç:{el:"su", mod:"oncu", glif:"♋", elmod:"Water · Cardinal",
+  Cancer:{el:"su", mod:"oncu", glif:"♋", elmod:"Water · Cardinal",
     anahtar:["Emotional","Protective","Intuitive"],
     yorum:"You have a caring depth: you look after the people you love and sense the mood in a room. Cancer energy is linked with feelings, belonging and an instinct to protect.",
     isik:"Your bright side: your compassion and intuition. You see with your heart."},
-  Aslan:{el:"ates", mod:"sabit", glif:"♌", elmod:"Fire · Fixed",
+  Leo:{el:"ates", mod:"sabit", glif:"♌", elmod:"Fire · Fixed",
     anahtar:["Passionate","Generous","Radiant"],
     yorum:"You have a warm glow: a sincere, generous energy that loves to be noticed. Leo energy is linked with passion, creativity and leading from the heart.",
     isik:"Your bright side: your generous heart. You warm up every room you walk into."},
-  Başak:{el:"toprak", mod:"degisken", glif:"♍", elmod:"Earth · Mutable",
+  Virgo:{el:"toprak", mod:"degisken", glif:"♍", elmod:"Earth · Mutable",
     anahtar:["Meticulous","Analytical","Helpful"],
     yorum:"You have a fine eye for detail: you notice the little things and love making things better. Virgo energy is linked with precision, service and practical intelligence.",
     isik:"Your bright side: your care. Small touches from you make a big difference."},
-  Terazi:{el:"hava", mod:"oncu", glif:"♎", elmod:"Air · Cardinal",
+  Libra:{el:"hava", mod:"oncu", glif:"♎", elmod:"Air · Cardinal",
     anahtar:["Harmonious","Graceful","Balancing"],
     yorum:"You have a gentle drive for balance: harmony, beauty and fairness matter to you. Libra energy is linked with relationships, aesthetics and diplomacy.",
     isik:"Your bright side: your gift for creating harmony. You're the one who builds the bridges."},
-  Akrep:{el:"su", mod:"sabit", glif:"♏", elmod:"Water · Fixed",
+  Scorpio:{el:"su", mod:"sabit", glif:"♏", elmod:"Water · Fixed",
     anahtar:["Intense","Deep","Determined"],
     yorum:"You have a transformative intensity: the surface isn't enough for you, so you dig down to the truth. Scorpio energy is linked with passion, loyalty and transformation.",
     isik:"Your bright side: your depth. Once you commit, you're in all the way."},
-  Yay:{el:"ates", mod:"degisken", glif:"♐", elmod:"Fire · Mutable",
+  Sagittarius:{el:"ates", mod:"degisken", glif:"♐", elmod:"Fire · Mutable",
     anahtar:["Free","Adventurous","Optimistic"],
     yorum:"You have wide horizons: you love to explore, to learn and to be free. Sagittarius energy is linked with adventure, the search for meaning and optimism.",
     isik:"Your bright side: your optimism. Wherever you go, you bring hope."},
-  Oğlak:{el:"toprak", mod:"oncu", glif:"♑", elmod:"Earth · Cardinal",
+  Capricorn:{el:"toprak", mod:"oncu", glif:"♑", elmod:"Earth · Cardinal",
     anahtar:["Determined","Goal-driven","Responsible"],
     yorum:"You have a patient ambition: you walk toward your goal step by step, with determination. Capricorn energy is linked with discipline, responsibility and long-term success.",
     isik:"Your bright side: your persistence. You take whatever you start all the way to the top."},
-  Kova:{el:"hava", mod:"sabit", glif:"♒", elmod:"Air · Fixed",
+  Aquarius:{el:"hava", mod:"sabit", glif:"♒", elmod:"Air · Fixed",
     anahtar:["Original","Innovative","Visionary"],
     yorum:"You have a forward-looking mind: you think differently and question the usual patterns. Aquarius energy is linked with originality, community spirit and a vision of the future.",
     isik:"Your bright side: your originality. You inspire people without being like anyone else."},
-  Balık:{el:"su", mod:"degisken", glif:"♓", elmod:"Water · Mutable",
+  Pisces:{el:"su", mod:"degisken", glif:"♓", elmod:"Water · Mutable",
     anahtar:["Intuitive","Compassionate","Dreamy"],
     yorum:"You have a boundless sensitivity: you feel, you dream and you wrap others in compassion. Pisces energy is linked with intuition, art and endless empathy.",
     isik:"Your bright side: your empathy. You feel what others can't."}
@@ -397,12 +398,14 @@ function bitir(){
   $("#s-yorum").textContent = b.yorum;
   $("#s-isik").textContent = b.isik;
   $("#paylas").dataset.burc = enIyi;
+  kartEN().then(E=>E.sign($("#s-kart"),"quiz",{ i:E.B.indexOf(enIyi), kuc:"Inside, I’m really "+(/^A/.test(enIyi)?"an":"a"), not:["no matter what my birthday says"], soru:"which one are you?" })).catch(()=>{});
   $("#quiz").hidden = true;
   const s = $("#sonuc"); s.hidden = false;
   requestAnimationFrame(()=> s.classList.add("goster"));
   s.scrollIntoView({ behavior:"smooth", block:"center" });
 }
 
+function kartEN(){ const y=u=>new Promise((ok,no)=>{ const e=document.createElement("script"); e.src=u; e.onload=ok; e.onerror=()=>{ kartEN.p=null; no(); }; document.head.appendChild(e); }); return kartEN.p||(kartEN.p=(window.AYKART?Promise.resolve():y("/nadir-kart/kart.js?v=9")).then(()=>window.AYKARTEN||y("/nadir-kart/en.js?v=2")).then(()=>window.AYKARTEN)); }
 async function paylas(){
   const burc = $("#paylas").dataset.burc || "";
   const url = location.origin + "/en/what-is-my-zodiac-sign";

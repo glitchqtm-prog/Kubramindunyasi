@@ -142,7 +142,7 @@
   function kart(b, deg, metin, alt, ana) { return '<div class="li-kart' + (ana ? " ana" : "") + '"><div class="li-kb">' + esc(b) + '</div><div class="li-deg">' + deg + "</div>" + (metin ? "<p>" + esc(metin) + "</p>" : "") + (alt ? '<p class="li-kucuk">' + alt + "</p>" : "") + "</div>"; }
 
   /* ---------- sonuç ---------- */
-  function kartEN() { function yukle(u) { return new Promise(function (ok, no) { var e = document.createElement("script"); e.src = u; e.onload = ok; e.onerror = function () { kartEN.p = null; no(); }; document.head.appendChild(e); }); } return kartEN.p || (kartEN.p = (window.AYKART ? Promise.resolve() : yukle("/nadir-kart/kart.js?v=9")).then(function () { return window.AYKARTEN || yukle("/nadir-kart/en.js?v=1"); }).then(function () { return window.AYKARTEN; })); }
+  function kartEN() { function yukle(u) { return new Promise(function (ok, no) { var e = document.createElement("script"); e.src = u; e.onload = ok; e.onerror = function () { kartEN.p = null; no(); }; document.head.appendChild(e); }); } return kartEN.p || (kartEN.p = (window.AYKART ? Promise.resolve() : yukle("/nadir-kart/kart.js?v=9")).then(function () { return window.AYKARTEN || yukle("/nadir-kart/en.js?v=2"); }).then(function () { return window.AYKARTEN; })); }
   function sonuc(k, g, N, jd) {
     var out = $(".li-sonuc", k), lm = ortalama(jd), lt = window.Astronomy ? gercek(jd) : null, bm = sg(lm), bt = lt != null ? sg(lt) : null;
     var ev = N ? evBul(N, lm) : null, saat = !!(N && N.cusp);

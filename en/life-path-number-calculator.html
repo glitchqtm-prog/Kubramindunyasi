@@ -181,6 +181,7 @@
 <div class="tema" id="tema"></div>
 <div class="anahtar" id="anahtar"></div>
 <div class="yorum" id="yorum"></div>
+<div id="kart" hidden=""></div>
 <div class="kutuplar">
 <div class="kutup isik"><div class="b">Light Side</div><div class="t" id="isik"></div></div>
 <div class="kutup golge"><div class="b">Shadow Side</div><div class="t" id="golge"></div></div>
@@ -297,6 +298,8 @@ function hesapla(gun, ay, yil){
   return { sonuc, rg, ra, ry, toplam, gun, ay, yil };
 }
 
+const SOZ = { 1:"if nobody’s starting, I’ll start", 2:"when two friends fight, I get both phone calls", 3:"they said “make it short” and I talked for half an hour", 4:"if I said I’d do it, it’s done", 5:"same route twice and I’m already bored", 6:"I can’t sleep until everyone’s texted “home”", 7:"one question and I’m up until 3 a.m.", 8:"I end up in charge and I never even asked", 9:"you hurt me and I still wondered if you were okay", 11:"“I had a feeling” and I’m usually right", 22:"I can’t think small, I’ve tried", 33:"I forget my own problems and remember yours" };
+function kartEN(){ const y=u=>new Promise((ok,no)=>{ const e=document.createElement("script"); e.src=u; e.onload=ok; e.onerror=()=>{ kartEN.p=null; no(); }; document.head.appendChild(e); }); return kartEN.p||(kartEN.p=(window.AYKART?Promise.resolve():y("/nadir-kart/kart.js?v=9")).then(()=>window.AYKARTEN||y("/nadir-kart/en.js?v=2")).then(()=>window.AYKARTEN)); }
 function goster(h){
   const a = ANLAM[h.sonuc];
   $("#numara").firstChild.textContent = h.sonuc;
@@ -310,6 +313,8 @@ function goster(h){
     `Day ${h.gun} → ${h.rg}<br>Month ${h.ay} → ${h.ra}<br>Year ${h.yil} → ${h.ry}<br>` +
     `Total: ${h.rg} + ${h.ra} + ${h.ry} = ${h.toplam} → <strong style="color:var(--gold)">${h.sonuc}</strong>` +
     (a.usta ? " (master number, not reduced to a single digit)" : "");
+  kartEN().then(E=>{ const C=window.AYKART, R=(String(h.gun)+h.ay+h.yil).split("").map(Number);
+    E.kart($("#kart"), { gorsel:C.hane(h.sonuc), renk:C.SR[h.sonuc], kuc:"My life path", buyuk:a.tema, soz:SOZ[h.sonuc], sayi:[["day",h.rg],["month",h.ra],["year",h.ry],["my path",h.sonuc]], soru:"what’s yours?", der:R.map((_,i)=>20+i*360/R.length), boy:R.map(r=>10+r*2.6) }, "My life path number is "+h.sonuc, "my-life-path-"+h.sonuc+".jpg", "en_life_path_kart"); }).catch(()=>{});
   const s = $("#sonuc"); s.hidden = false; $("#foot").hidden = false;
   requestAnimationFrame(()=> s.classList.add("goster"));
   s.scrollIntoView({ behavior:"smooth", block:"center" });
@@ -320,7 +325,7 @@ function calis(){
   const err = $("#hata"); err.textContent = "";
   if(!v){ err.textContent = "Please choose your date of birth."; return; }
   const [y,m,d] = v.split("-").map(Number);
-  if(!y || !m || !d || y<1900 || y>2025){ err.textContent = "Choose a valid date (1900–2025)."; return; }
+  if(!y || !m || !d || y<1900 || y>new Date().getFullYear()+1){ err.textContent = "Please choose a valid date of birth."; return; }
   $("#sonuc").classList.remove("goster");
   goster(hesapla(d, m, y));
 }

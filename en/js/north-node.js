@@ -42,7 +42,7 @@
   function burc(t) { var m = t / 6e4, i = GEC.length - 1; while (i > 0 && GEC[i][0] > m) i--; return i; }
   function donusler(t) { var P = 360 / (1934.1362891 / 36525), l = []; for (var k = 1; k <= 4; k++) { var x = new Date(t + k * P * GUN); l.push([x.getTime(), AY[x.getUTCMonth()] + " " + x.getUTCFullYear(), Math.floor(k * P / 365.2425)]); } return l; }
   function kutu(b, p) { return '<div class="yy-kutu"><b>' + b + "</b><p>" + p + "</p></div>"; }
-  function kartEN() { function yukle(u) { return new Promise(function (ok, no) { var e = document.createElement("script"); e.src = u; e.onload = ok; e.onerror = function () { kartEN.p = null; no(); }; document.head.appendChild(e); }); } return kartEN.p || (kartEN.p = (window.AYKART ? Promise.resolve() : yukle("/nadir-kart/kart.js?v=9")).then(function () { return window.AYKARTEN || yukle("/nadir-kart/en.js?v=1"); }).then(function () { return window.AYKARTEN; })); }
+  function kartEN() { function yukle(u) { return new Promise(function (ok, no) { var e = document.createElement("script"); e.src = u; e.onload = ok; e.onerror = function () { kartEN.p = null; no(); }; document.head.appendChild(e); }); } return kartEN.p || (kartEN.p = (window.AYKART ? Promise.resolve() : yukle("/nadir-kart/kart.js?v=9")).then(function () { return window.AYKARTEN || yukle("/nadir-kart/en.js?v=2"); }).then(function () { return window.AYKARTEN; })); }
   var son = "";
   function goster(p, s, yer, q) {
     var tz = yer ? yer.tz : bizimTz(), t = H.yerelUTC(p[0], p[1], p[2], s ? +s.slice(0, 2) : 12, s ? +s.slice(3) : 0, tz), d = burc(t), n = GEC[d][1], g = (n + 6) % 12, b = boylam(t), not = "", o;
