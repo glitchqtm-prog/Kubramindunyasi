@@ -160,6 +160,7 @@
 <meta property="og:image" content="https://astroyuvam.com/logo-512.png">
 <link rel="preload" as="font" type="font/woff2" href="ay-fraunces-b.woff2" crossorigin>
 <link rel="stylesheet" href="ay-uye.css?v=3">
+<link rel="stylesheet" href="panel-yeni.css?v=4">
 <style id="ay-ust">.am-nav{max-width:960px}#astro-menu .am-drop-menu{background:#070a14}#astro-menu .am-ayar{display:inline-flex;align-items:center;gap:4px;margin:0 -6px 0 -4px}#astro-menu .am-dil,#astro-menu .am-tema{display:inline-flex;align-items:center;justify-content:center;min-width:40px;height:40px;padding:0 6px;border:0;border-radius:999px;background:none;color:#f0e6d2;opacity:.85;cursor:pointer;text-decoration:none;font:650 13.5px/1 "Segoe UI",system-ui,sans-serif;letter-spacing:.05em;transition:background .2s,color .2s,opacity .2s}#astro-menu .am-dil{gap:6px}#astro-menu .am-dil svg,#astro-menu .am-tema svg{flex:none;display:block}#astro-menu .am-dil:hover,#astro-menu .am-tema:hover{background:rgba(217,185,106,.12);color:#e7cf95;opacity:1}#astro-menu .am-dil:focus-visible,#astro-menu .am-tema:focus-visible{outline:2px solid #e7cf95;outline-offset:1px}#astro-menu .am-dil-one{background:#d9b96a;color:#17120a;opacity:1;height:30px!important;margin-right:4px}#astro-menu .am-dil-one:hover{background:#e7cf95;color:#17120a}.am-tema-a{display:none}html[data-tema="acik"] .am-tema-g{display:none}html[data-tema="acik"] .am-tema-a{display:inline}@media (min-width:601px) and (max-width:900px){#astro-menu .am-links{gap:13px;font-size:13.5px}#astro-menu .am-links>a,#astro-menu .am-drop-btn{font-size:13.5px}#astro-menu .am-brand{font-size:16px;letter-spacing:1px}#astro-menu .am-cta{padding:0 15px}#astro-menu .am-dil svg{display:none}#astro-menu .am-dil,#astro-menu .am-tema{min-width:34px;padding:0 4px}}@media (min-width:601px) and (max-width:767px){#astro-menu .am-nav{flex-wrap:wrap;justify-content:center;row-gap:4px}}@media (max-width:600px){#astro-menu .am-brand{width:fit-content}#astro-menu .am-cta{width:92px;padding:0!important;justify-content:center;text-align:center}#astro-menu .am-ayar{position:absolute;top:12px;right:calc(var(--pad,20px) + 97px);height:42px;gap:0;margin:0}#astro-menu .am-dil svg{display:none}#astro-menu .am-dil,#astro-menu .am-tema{min-width:38px;height:42px;padding:0 4px;font-size:14px}}@media (max-width:420px){#astro-menu .am-brand{font-size:16px;letter-spacing:1.2px}}@media (max-width:374px){#astro-menu .am-brand{font-size:14.5px;letter-spacing:.6px}#astro-menu .am-cta{width:84px;font-size:13px}#astro-menu .am-ayar{right:calc(var(--pad,20px) + 86px)}#astro-menu .am-dil,#astro-menu .am-tema{min-width:33px;padding:0 2px}}@media (max-width:339px){#astro-menu .am-brand{font-size:13px;letter-spacing:0}}</style>
 </head>
 <body class="u u-panel">
@@ -169,19 +170,12 @@
   <div class="yukle" id="yukleniyor"><i></i><div>Gökyüzün hazırlanıyor…</div></div>
 
   <!-- ÜYE DEĞİLSE -->
-  <section class="durum gizli" id="girisGerek">
-    <img src="asterna-selam-web.webp" alt="Asterna" width="120" height="219" decoding="async">
-    <h1>Kozmik Panel üyelere özel</h1>
-    <p id="genelGok">Her sabah gökyüzünü senin haritana göre okuyan kişisel bir ekran. Ücretsiz üye ol, 30 saniyede hazır.</p>
-    <div class="ozellik">
-      <div><b>Ay bugün hangi evinde?</b>Duygusal havanı ve günün temasını gösterir.</div>
-      <div><b>Bu hafta gün gün</b>Aşk, iş ya da dinlenmek için hangi gün daha uygun, haritana göre.</div>
-      <div><b>Kişisel gün sayın</b>Numerolojiye göre bugünün enerjisi ve önerisi.</div>
-      <div><b>Haritana dokunan açılar</b>Bugün gökyüzünün seni en çok etkileyen noktaları.</div>
-      <div><b>30 günlük kişisel takvim</b>Sana özel tarihler, tek tıkla telefonuna.</div>
-    </div>
-    <a class="btn" href="/giris?mod=uye&amp;geri=%2Fpanelim">✦ Ücretsiz üye ol</a>
-    <div class="not">Zaten üye misin? <a href="/giris?mod=giris&amp;geri=%2Fpanelim">Giriş yap</a></div>
+  <section class="pk-kapi gizli" id="girisGerek">
+    <div class="pk-bas pk-ilk"><h1>Cevapların haritanda duruyor</h1>
+    <p id="genelGok">Ücretsiz üye ol, doğum bilgini bir kez gir. Cevapların bir daha kaybolmasın, her sabah günün senin haritana göre hazır olsun.</p></div>
+    <div class="pk-kapi-d"><a class="btn" href="/giris?mod=uye&amp;geri=%2Fpanelim">Ücretsiz üye ol</a>
+    <span>Zaten üye misin? <a href="/giris?mod=giris&amp;geri=%2Fpanelim">Giriş yap</a></span></div>
+    <div class="pk-cevap"><a class="pk-c" href="/giris?mod=uye&amp;geri=%2Fpanelim" data-r="0"><img class="pk-c-i" src="/panel-img/yuzuk.webp" alt="" width="118" height="108"><div><h3>Kaç yaşında evleneceğim?</h3></div></a><a class="pk-c" href="/giris?mod=uye&amp;geri=%2Fpanelim" data-r="1"><img class="pk-c-i" src="/panel-img/konum.webp" alt="" width="118" height="108"><div><h3>Onunla nerede tanışacağım?</h3></div></a><a class="pk-c" href="/giris?mod=uye&amp;geri=%2Fpanelim" data-r="2"><img class="pk-c-i" src="/panel-img/kumsaati.webp" alt="" width="118" height="108"><div><h3>En güçlü aşk dönemim ne zaman?</h3></div></a><a class="pk-c" href="/giris?mod=uye&amp;geri=%2Fpanelim" data-r="3"><img class="pk-c-i" src="/panel-img/kalp.webp" alt="" width="118" height="108"><div><h3>Evleneceğim kişinin burcu ne?</h3></div></a><a class="pk-c" href="/giris?mod=uye&amp;geri=%2Fpanelim" data-r="4"><img class="pk-c-i" src="/panel-img/tac.webp" alt="" width="118" height="108"><div><h3>Eşimin mesleği ne olacak?</h3></div></a><a class="pk-c" href="/giris?mod=uye&amp;geri=%2Fpanelim" data-r="5"><img class="pk-c-i" src="/panel-img/kule.webp" alt="" width="118" height="108"><div><h3>Hayatım ne zaman değişecek?</h3></div></a></div>
   </section>
 
   <!-- DOĞUM BİLGİSİ EKSİKSE -->
@@ -199,119 +193,77 @@
 
   <!-- PANEL -->
   <div class="gizli" id="panel">
-    <header class="pn-hero">
-      <div>
-        <div class="k">Kozmik Panelim</div>
-        <h1 id="selam">Merhaba</h1>
-        <div class="t" id="tarih"></div>
-        <div class="pn-uc" id="pnUc" aria-label="Güneş, Ay ve Yükselen burcun"></div>
-      </div>
-      <div class="pn-yan">
-        <div class="pn-akis" id="pnAkis" aria-live="polite"></div>
-        <div class="seri" id="seri" title="Paneline üst üste kaç gündür uğruyorsun"><b id="seriN">1</b><span id="seriT">gündür<br>buradasın</span></div>
-      </div>
-    </header>
-    <nav class="pn-nav" id="pnNav" role="tablist" aria-label="Panel bölümleri">
-      <button type="button" role="tab" data-v="bugun" class="on" aria-selected="true">Bugün</button>
-      <button type="button" role="tab" data-v="hafta" aria-selected="false">Haftam ve takvimim</button>
-      <button type="button" role="tab" data-v="harita" aria-selected="false">Haritam</button>
-      <button type="button" role="tab" data-v="iliski" aria-selected="false">İlişkiler</button>
-      <button type="button" role="tab" data-v="defter" aria-selected="false">Defterim</button>
-      <button type="button" role="tab" data-v="yol" aria-selected="false">Yolculuğum</button>
+    <nav class="pk-dok-bar" id="pnNav" role="tablist" aria-label="Panel bölümleri">
+      <button type="button" role="tab" data-v="bugun" class="on" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M18.5 5.5l-1.7 1.7M7.2 16.8l-1.7 1.7"/></svg><span>Bugün</span></button>
+      <button type="button" role="tab" data-v="cevap" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3S3.8 15.4 3.8 9.6A4.4 4.4 0 0 1 12 7.4a4.4 4.4 0 0 1 8.2 2.2c0 5.8-8.2 10.7-8.2 10.7Z"/></svg><span>Cevaplarım</span></button>
+      <button type="button" role="tab" data-v="hafta" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.6" y="5" width="16.8" height="15.4" rx="3.4"/><path d="M3.6 10h16.8M8.2 3v3.6M15.8 3v3.6"/></svg><span>Haftam</span></button>
+      <button type="button" role="tab" data-v="harita" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><circle cx="12" cy="12" r="3.6"/><path d="M12 3.4v5M12 15.6v5M3.4 12h5M15.6 12h5"/></svg><span>Haritam</span></button>
+      <button type="button" role="tab" data-v="defter" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.6h10.4a2 2 0 0 1 2 2v14.8H7.6A2 2 0 0 1 5.6 18.400V4a.4.4 0 0 1 .4-.4Z"/><path d="M5.6 17.400a2 2 0 0 1 2-1.400h10.800M9.400 8h5.200"/></svg><span>Defterim</span></button>
     </nav>
 
     <div class="pn-view on" data-v="bugun">
-      <div class="uyari gizli" id="saatUyari">Doğum saatin kayıtlı olmadığı için evler Güneş burcuna göre yaklaşık hesaplandı. Kesin sonuç için <a href="/profil">profilinden saatini ekle</a>.</div>
+      <section class="pk-hero" id="pkHero" aria-label="Bugün"></section>
+      <div id="pkPayKart" hidden></div>
+      <div class="uyari gizli" id="saatUyari">Doğum saatin kayıtlı olmadığı için evler yaklaşık hesaplandı. Kesin sonuç için <a href="/profil">saatini ekle</a>.</div>
       <section class="gizli" id="peDgBolum" aria-label="Doğum günü"></section>
-      <div class="grid3">
-      <section class="kart ay-kart" aria-label="Bugün Ay">
-        <div id="ayCiz"></div>
-        <div><h2>Bugün Ay</h2><p class="buyuk" id="ayBurc">…</p><div class="kucuk" id="ayFaz"></div><span class="ev-rozet" id="ayEv"></span></div>
-        <p style="grid-column:1/-1" id="ayYorum"></p>
-      </section>
-      <section class="kart" aria-label="Kişisel gün sayın">
-        <h2>Kişisel gün sayın</h2>
-        <div class="sayi"><div class="n" id="gunN">·</div><div><p class="buyuk" style="font-size:20px" id="gunBaslik"></p><div class="kucuk" id="gunYorum"></div></div></div>
-        <div class="sayi"><div class="alt"><span id="aySayi"></span><span id="yilSayi"></span></div></div>
-      </section>
-      <section class="kart yorum-kart" aria-label="Günlük yorum">
-        <div><h2>Sana özel günlük yorum</h2><p class="buyuk" style="font-size:21px">Bugün gökyüzü senin için ne söylüyor?</p><p class="kucuk">Doğum haritan ve bugünün transitleriyle, sadece senin için yazılır.</p></div>
-        <a class="btn" href="/gunluk-yorumum">Bugünkü yorumumu oku →</a>
-      </section>
+      <div class="pk-serit" id="pkSerit" tabindex="0" role="group" aria-label="Günün kartları, yana kaydır"></div>
+      <section id="pkMerak" hidden></section>
+      <a class="pk-yorum" href="/gunluk-yorumum"><img src="/panel-img/kure.webp" alt="" loading="lazy" decoding="async"><span><b>Bugünkü yorumun hazır</b><small>Haritan ve bugünün gökyüzüyle, yalnız senin için yazıldı</small></span></a>
+      <details class="pk-ac"><summary>Bugün haritana dokunan açılar</summary><div class="acilar" id="acilar"></div></details>
+      <details class="pk-ac gizli" id="pnRetroBolum"><summary>Geri giden gezegenler</summary><div id="pnRetro"></div></details>
     </div>
 
-    <section class="bolum">
-      <div class="bolum-b"><h2>Bugün haritana dokunan gökyüzü</h2><span>Gezegenlerin bugünkü konumu ile doğum haritan arasındaki en güçlü açılar</span></div>
-      <div class="acilar" id="acilar"></div>
-    </section>
-      <section class="bolum gizli" id="pnRetroBolum" aria-label="Geri giden gezegenler">
-        <div class="bolum-b"><h2>Geri giden gezegenler</h2><span>Şu an geri giden gezegenler ve haritanda dokundukları alan</span></div>
-        <div id="pnRetro"></div>
+    <div class="pn-view" data-v="cevap">
+      <header class="pk-bas pk-ilk"><h1>Cevapların</h1><p>Bir kez aç, hep burada kalsın. Hepsi kendi haritandan hesaplanır.</p><div class="pk-durum" id="pkDurum" aria-live="polite"></div></header>
+      <div class="pk-cevap" id="pkCevap"></div>
+      <div class="pk-topla"><button type="button" class="btn" id="pkTopla" hidden>Cevaplarımı tek kartta topla</button><div id="pkToplaKart" hidden></div></div>
+      <section class="bolum gizli" id="askBolum" aria-label="Aşk haritam">
+        <div class="pk-bas"><h2>Tanışacağınız an</h2><p>Haritandaki dört işaret, dört ipucu</p></div>
+        <div class="ask-oz gizli" id="askOz"></div>
+        <div class="ask-g" id="askG"></div>
       </section>
     </div>
 
     <div class="pn-view" data-v="hafta">
-      <section class="bolum" aria-label="Bu hafta gün gün">
-      <div class="bolum-b"><h2>Bu hafta gün gün</h2><span>Ay her 2-3 günde bir evini değiştirir; hangi gün ne için daha uygun, buradan bak</span></div>
-      <div class="enler" id="enler"></div>
-      <div class="hafta" id="hafta" role="tablist"></div>
-      <div class="gun-detay" id="gunDetay" aria-live="polite"></div>
+      <header class="pk-bas pk-ilk"><h1>Haftan</h1><p>Hangi gün ne için daha uygun, haritana göre</p></header>
+      <section aria-label="Bu hafta gün gün">
+        <div class="enler" id="enler"></div>
+        <div class="hafta" id="hafta" role="tablist"></div>
+        <div class="gun-detay" id="gunDetay" aria-live="polite"></div>
+      </section>
+      <section class="bolum gizli" id="peOrtakBolum" aria-label="Sevdiğinle bu hafta"></section>
+      <section class="bolum">
+        <div class="pk-bas"><h2>Önündeki 30 gün</h2></div>
+        <div class="filtre" id="filtre"><button class="on" data-f="hepsi">Tümü</button><button data-f="ay">Ay</button><button data-f="gecis">Geçişler</button><button data-f="aci">Açılar</button><button data-f="retro">Retrolar</button></div>
+        <ol class="zaman" id="takvim"></ol>
+        <div class="pk-ics"><button class="btn" id="icsBtn" type="button">Telefonumun takvimine ekle</button><span class="not">Her tarihten bir gün önce hatırlatır.</span></div>
+      </section>
       <div class="gizli" id="peMail"></div>
-    </section><section class="bolum">
-      <div class="bolum-b"><h2>Önümüzdeki 30 gün</h2>
-        <div class="filtre" id="filtre"><button class="on" data-f="hepsi">Tümü</button><button data-f="ay">Ay</button><button data-f="gecis">Geçişler</button><button data-f="aci">Açılar</button><button data-f="retro">Retrolar</button></div></div>
-      <ol class="zaman" id="takvim"></ol>
-      <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="icsBtn" type="button">Tümünü takvimime ekle</button><span class="not" style="margin:0;align-self:center">Her tarih için bir gün önce hatırlatma kurulur.</span></div>
-    </section>
     </div>
 
     <div class="pn-view" data-v="harita">
-      <section class="bolum">
-      <div class="bolum-b"><h2>Haritan ve bugünün gökyüzü</h2><span>İç halka doğum haritan, dış halka bugünkü gezegenler</span></div>
-      <div class="cark-kutu"><div id="cark"></div><div><div class="ucbuyuk" id="ucbuyuk"></div><div class="tablo-kap"><table class="tablo" id="gTablo"></table></div></div></div>
-      <div class="lejant"><span><i style="background:#f0e6d2"></i>Doğum haritan</span><span><i style="background:#d9b96a"></i>Bugünkü gökyüzü</span></div>
-    </section>
+      <header class="pk-bas pk-ilk"><h1>Haritan</h1><div class="ucbuyuk" id="ucbuyuk"></div></header>
+      <div class="pk-cark" id="cark"></div><div class="pk-renk" id="pkRenk"></div>
+      <details class="pk-ac"><summary>Gezegenlerin doğumda ve bugün</summary><div class="tablo-kap"><table class="tablo" id="gTablo"></table></div></details>
+      <section class="bolum gizli" id="peAynaBolum" aria-label="Haritan seni nasıl anlatıyor"></section>
       <section class="bolum gizli" id="pnElemBolum" aria-label="Element dengen">
-        <div class="bolum-b"><h2>Element dengen</h2><span>Güneş, Ay ve Yükselen iki, diğer gezegenler bir puan sayılır</span></div>
+        <div class="pk-bas"><h2>Element dengen</h2></div>
         <div class="pn-iki" id="pnElem"></div>
       </section>
-      <section class="bolum gizli" id="peAynaBolum" aria-label="Haritan seni nasıl anlatıyor"></section>
-    </div>
-
-    <div class="pn-view" data-v="iliski">
-      <section class="bolum gizli" id="peOrtakBolum" aria-label="Sevdiğinle bu hafta"></section><section class="bolum gizli" id="askBolum" aria-label="Aşk haritam">
-      <div class="bolum-b"><h2>Aşk haritam</h2><span>Serendip, 7. ev, Vertex ve Groom: evleneceğin kişiyle tanışma işaretlerin</span></div>
-      <div class="ask-oz gizli" id="askOz"></div>
-      <div class="ask-g" id="askG"></div>
-      <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;align-items:center"><a class="btn ghost" href="/evlenecegin-kisiyle-nerede-tanisirsin">Tamamını oku ve paylaş →</a><span class="not" style="margin:0">Haritan değişmediği için bu sonuç hep aynı kalır.</span></div>
-    </section>
-      <div class="pn-ipucu">Sevdiğin birini <a href="/profil#peopleCard">Hesabım</a> sayfasından eklediğinde, haftanız burada gün gün yan yana görünür.</div>
+      <section class="bolum gizli" id="peDonumBolum" aria-label="Hayatının dönüm yılları"></section>
     </div>
 
     <div class="pn-view" data-v="defter">
+      <header class="pk-bas pk-ilk"><h1>Defterin</h1><p>Yalnız sen görürsün</p></header>
       <section class="bolum gizli" id="adBolum" aria-label="Ay Defteri"></section><section class="bolum gizli" id="zkBolum" aria-label="Kozmik Zaman Kapsülü"></section><section class="bolum gizli" id="aaBolum" aria-label="Arkana Albümüm"></section>
-    </div>
-
-    <div class="pn-view" data-v="yol">
-      <section class="bolum gizli" id="peDonumBolum" aria-label="Hayatının dönüm yılları"></section><section class="bolum">
-      <div class="bolum-b"><h2>Senin için</h2></div>
-      <div class="kisayol">
-        <a href="/gunluk-yorumum">Günlük yorumum<small>Bugüne özel</small></a>
-        <a href="/profil">Hesabım ve ayarlar<small>Bilgilerim ve kişilerim</small></a>
-        <a href="/dogum-haritasi-hesaplama">Doğum haritam<small>Asteroitler ve ek noktalarla</small></a>
-        <a href="/2027-burc-yorumlari" id="k2027">2027 yorumum<small>Yıl boyu rehber</small></a>
-        <a href="/evlenecegin-kisiyle-nerede-tanisirsin">Nerede tanışacaksın?<small>Evleneceğin kişiyle</small></a>
-        <a href="/eski-sevgili-geri-doner-mi">Eski sevgili geri döner mi?<small>Dönüşlerin şifresi</small></a>
-        <a href="/hayatina-kim-giriyor">Hayatına kim giriyor?<small>Onun gezegenleri senin evlerinde</small></a>
-        <a href="/#cards">Kişisel raporlar<small>Derin okumalar</small></a>
-      </div>
-    </section>
+      <a class="pk-hes" href="/profil">Hesabım ve kayıtlı kişilerim</a>
     </div>
   </div>
 </main>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="astronomy.browser.min.js"></script>
+<script src="panel-yeni.js?v=3"></script>
 <script>/* Hız: ortak menü betiği ilk içerik çizildikten sonra (ya da ilk dokunuşta) yüklenir */(function(){var o=false,E=["pointerdown","keydown","touchstart"];function y(){if(o)return;o=true;E.forEach(function(e){removeEventListener(e,y,true)});var m=document.createElement("script");m.src="menu.js";document.body.appendChild(m);}E.forEach(function(e){addEventListener(e,y,{capture:true,passive:true})});try{var p=new PerformanceObserver(function(l){l.getEntries().forEach(function(x){if(x.name==="first-contentful-paint"){p.disconnect();setTimeout(y,0)}})});p.observe({type:"paint",buffered:true})}catch(e){}setTimeout(y,1500)})();</script>
 <script>
 (function(){
@@ -365,25 +317,17 @@
     var bugun = iso(new Date()), s = { son:"", n:0 };
     try { s = JSON.parse(localStorage.getItem("ay_seri") || '{"son":"","n":0}'); } catch(e){}
     if (s.son !== bugun) { var dun = new Date(); dun.setDate(dun.getDate() - 1); s.n = (s.son === iso(dun)) ? s.n + 1 : 1; s.son = bugun; try { localStorage.setItem("ay_seri", JSON.stringify(s)); } catch(e){} }
-    $("seriN").textContent = s.n; $("seriT").innerHTML = s.n > 1 ? "gündür üst üste<br>buradasın" : "ilk günün,<br>hoş geldin";
-  }
-
-  /* ---------- Ay evresi çizimi ---------- */
-  function ayCiz(faz){
-    var r = 38, c = 43, k = Math.cos(faz * Math.PI / 180), buyur = faz <= 180, sag = [], sol = [];
-    for (var i = 0; i <= 40; i++) { var y = -r + 2 * r * i / 40, w = Math.sqrt(Math.max(0, r * r - y * y));
-      var x1 = buyur ? k * w : -w, x2 = buyur ? w : -k * w; sag.push((c + x2).toFixed(2) + "," + (c + y).toFixed(2)); sol.unshift((c + x1).toFixed(2) + "," + (c + y).toFixed(2)); }
-    return '<svg viewBox="0 0 86 86" aria-hidden="true"><defs><radialGradient id="ayG" cx="40%" cy="35%"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#e7dcc0"/></radialGradient></defs><circle cx="43" cy="43" r="38" fill="#131928" stroke="rgba(217,185,106,.3)"/><polygon points="' + sag.concat(sol).join(" ") + '" fill="url(#ayG)"/><circle cx="43" cy="43" r="41" fill="none" stroke="rgba(217,185,106,.18)"/></svg>';
+    return s.n;
   }
 
   /* ---------- natal harita (sunucudan bir kez, sonra tarayıcıda saklı) ---------- */
   function natalGetir(p){
     var anahtar = [p.birthDate, p.birthTime, p.birthPlace].join("|");
-    try { var c = JSON.parse(localStorage.getItem("ay_natal_v2") || "null"); if (c && c.k === anahtar && c.v && c.v.ok) return Promise.resolve(c.v); } catch(e){}
+    try { var c = JSON.parse(localStorage.getItem("ay_natal_v2") || "null"); if (c && c.k === anahtar && c.v && c.v.ok && (c.v.cark4 || c.n)) return Promise.resolve(c.v); } catch(e){}
     var body = { name: p.name || "", birthDate: p.birthDate, birthPlace: p.birthPlace }; if (p.birthTime) body.birthTime = p.birthTime.slice(0,5);
     return fetch(API, { method:"POST", headers:{ "Content-Type":"application/json" }, body: JSON.stringify(body) })
       .then(function(r){ return r.json(); })
-      .then(function(j){ if (j && j.ok) { delete j.cark; try { localStorage.setItem("ay_natal_v2", JSON.stringify({ k: anahtar, v: j })); } catch(e){} } return j; });
+      .then(function(j){ if (j && j.ok) { ["cark","sanat","hintGuney","hintKuzey","dial"].forEach(function(x){ delete j[x]; }); try { localStorage.setItem("ay_natal_v2", JSON.stringify({ k: anahtar, v: j, n: 1 })); } catch(e){} } return j; });
   }
   function hazirla(j){
     var N = { noktalar: {}, cusp: null, saat: !!(j.evler && j.evler.length), gunes: 0 };
@@ -400,41 +344,30 @@
   }
 
   /* ---------- bugün ---------- */
+  var BUGUN = null, PN_ILK = {};
   function bugun(N, prof){
-    var d = new Date(), saat = d.getHours();
-    var ad = (prof.name || "").split(" ")[0];
-    $("selam").textContent = (saat < 5 ? "İyi geceler" : saat < 12 ? "Günaydın" : saat < 18 ? "İyi günler" : "İyi akşamlar") + (ad ? ", " + ad : "") + " ✦";
-    $("tarih").textContent = d.getDate() + " " + AYL[d.getMonth()] + " " + d.getFullYear() + ", " + GUN[d.getDay()];
-    var ml = lon("Moon", d), faz = A.MoonPhase(d), yuzde = Math.round((1 - Math.cos(faz * Math.PI / 180)) / 2 * 100), ev = evBul(N, ml);
-    var evre = faz < 10 || faz > 350 ? "Yeni Ay" : faz < 80 ? "Hilal, büyüyor" : faz < 100 ? "İlk dördün" : faz < 170 ? "Şişkin, büyüyor" : faz <= 190 ? "Dolunay" : faz < 260 ? "Şişkin, küçülüyor" : faz < 280 ? "Son dördün" : "Hilal, küçülüyor";
-    $("ayCiz").innerHTML = ayCiz(faz);
-    $("ayBurc").innerHTML = '<span class="sym">' + GL[Math.floor(ml / 30)] + VS + "</span> " + BN[Math.floor(ml / 30)] + " burcunda";
-    $("ayFaz").textContent = evre + " · %" + yuzde + " aydınlık";
-    $("ayEv").textContent = "Senin " + ev + ". evinde · " + EV[ev];
-    $("ayYorum").textContent = AY_EV[ev];
-    // numeroloji
-    var bd = prof.birthDate.split("-"), y = d.getFullYear();
-    var py = indir(indir(+bd[2]) + indir(+bd[1]) + indir(y)), pm = indir(py + d.getMonth() + 1), pd = indir(pm + d.getDate());
-    $("gunN").textContent = pd; $("gunBaslik").textContent = GS[pd][0]; $("gunYorum").textContent = GS[pd][1];
-    $("aySayi").textContent = "Ay sayın " + pm; $("yilSayi").textContent = y + ": " + py + " · " + YS[py];
-    $("k2027").setAttribute("href", "/2027-burc-yorumlari#" + SL[N.gunes]);
+    var d = new Date(), ml = lon("Moon", d), faz = A.MoonPhase(d), yuzde = Math.round((1 - Math.cos(faz * Math.PI / 180)) / 2 * 100), ev = evBul(N, ml);
+    var evre = faz < 10 || faz > 350 ? "Yeni Ay" : faz < 80 ? "Hilal, büyüyor" : faz < 100 ? "İlk dördün" : faz < 170 ? "Dolunaya gidiyor" : faz <= 190 ? "Dolunay" : faz < 260 ? "Dolunaydan dönüyor" : faz < 280 ? "Son dördün" : "Hilal, küçülüyor";
+    BUGUN = { faz: faz, yuzde: yuzde, ev: ev, evre: evre, burc: BN[Math.floor(ml / 30)], gun: kisiselGun(prof, d), seri: seri() };
   }
 
   /* ---------- bu hafta gün gün ---------- */
   function kisiselGun(prof, d){ var bd = prof.birthDate.split("-"), py = indir(indir(+bd[2]) + indir(+bd[1]) + indir(d.getFullYear())), pm = indir(py + d.getMonth() + 1); return indir(pm + d.getDate()); }
-  var ENLER = [["💘","Aşk ve buluşma için",[5,7]],["💼","Hedefler ve para için",[10,2,6]],["👯","Arkadaşlar ve sohbet için",[11,3]],["🌙","Dinlenmek için",[12,4]]];
+  var ENLER = [["","Aşk ve buluşma",[5,7],"a"],["","İş ve para",[10,2,6],"p"],["","Arkadaşlar",[11,3],"k"],["","Dinlenme",[12,4],"e"]];
+  var HRENK = ["","k","p","k","e","a","p","a","e","k","p","k","e"];   // a aşk, p para ve iş, k insanlar ve yenilik, e ev ve dinlenme
   function hafta(N, prof){
     var gunler = [], bugunD = new Date();
     for (var i = 0; i < 7; i++) { var d = new Date(bugunD.getFullYear(), bugunD.getMonth(), bugunD.getDate() + i, 12), ml = lon("Moon", d), ev = evBul(N, ml);
       var olay = OLAYLAR.filter(function(e){ return iso(e.d) === iso(d); });
       gunler.push({ d: d, ml: ml, ev: ev, n: kisiselGun(prof, d), olay: olay }); }
     $("enler").innerHTML = ENLER.map(function(e){ var g = null; e[2].some(function(h){ g = gunler.filter(function(x){ return x.ev === h; })[0]; return !!g; });
-      return g ? '<span>' + e[0] + ' ' + e[1] + ': <b>' + (iso(g.d) === iso(bugunD) ? "bugün" : GUN[g.d.getDay()]) + '</b></span>' : ""; }).join("");
+      return g ? '<button type="button" class="en en-' + e[3] + '" data-g="' + gunler.indexOf(g) + '"><small>' + e[1] + '</small><b>' + (iso(g.d) === iso(bugunD) ? "Bugün" : GUN[g.d.getDay()]) + '</b></button>' : ""; }).join("");
+    $("enler").onclick = function(ev){ var b = ev.target.closest("[data-g]"); if (b) $("hafta").querySelectorAll("button")[+b.dataset.g].click(); };
     $("hafta").innerHTML = gunler.map(function(g, i){
-      return '<button type="button" role="tab" data-i="' + i + '"' + (i === 0 ? ' class="on" aria-selected="true"' : ' aria-selected="false"') + '><span class="hg">' + (i === 0 ? "Bugün" : i === 1 ? "Yarın" : ["Paz","Pzt","Sal","Çar","Per","Cum","Cmt"][g.d.getDay()]) + '</span><span class="hn">' + g.n + '</span><div class="ht">' + g.d.getDate() + " " + AYL[g.d.getMonth()].slice(0,3) + '</div><span class="hb"><span class="sym">' + GL[Math.floor(g.ml / 30)] + VS + '</span> Ay ' + g.ev + '. evinde</span><span class="he">' + GUNET[g.ev] + '</span>' + (g.olay.length ? '<i class="hd" title="' + esc(g.olay.map(function(o){ return o.b; }).join(" · ")) + '"></i>' : "") + '</button>';
+      return '<button type="button" role="tab" data-i="' + i + '"' + (i === 0 ? ' class="on" aria-selected="true"' : ' aria-selected="false"') + '><span class="hg">' + ["Paz","Pzt","Sal","Çar","Per","Cum","Cmt"][g.d.getDay()] + '</span><b class="ht">' + g.d.getDate() + '</b><i class="he he-' + HRENK[g.ev] + '"></i>' + (g.olay.length ? '<i class="hd" title="' + esc(g.olay.map(function(o){ return o.b; }).join(" · ")) + '"></i>' : "") + '</button>';
     }).join("");
     function detay(i){ var g = gunler[i];
-      $("gunDetay").innerHTML = '<h3>' + (i === 0 ? "Bugün" : i === 1 ? "Yarın" : GUN[g.d.getDay()]) + ', ' + g.d.getDate() + " " + AYL[g.d.getMonth()] + '</h3><div class="kucuk">Ay ' + BN[Math.floor(g.ml / 30)] + ' burcunda, senin ' + g.ev + '. evinde · kişisel gün sayın ' + g.n + ' (' + GS[g.n][0].toLocaleLowerCase("tr") + ')</div><p>' + AY_EV[g.ev] + '</p>' + g.olay.map(function(o){ return '<div class="olay">✦ ' + esc(o.b) + ': ' + esc(o.a) + '</div>'; }).join("");
+      $("gunDetay").innerHTML = '<small>' + (i === 0 ? "Bugün" : i === 1 ? "Yarın" : GUN[g.d.getDay()]) + ', ' + g.d.getDate() + " " + AYL[g.d.getMonth()] + '</small><h3>' + GUNET[g.ev].charAt(0).toLocaleUpperCase("tr") + GUNET[g.ev].slice(1) + '</h3><p>' + AY_EV[g.ev] + '</p>' + g.olay.map(function(o){ return '<div class="olay">' + esc(o.b) + ': ' + esc(o.a) + '</div>'; }).join("");
     }
     $("hafta").onclick = function(ev){ var b = ev.target.closest("button"); if (!b) return; this.querySelectorAll("button").forEach(function(x){ x.classList.toggle("on", x === b); x.setAttribute("aria-selected", x === b ? "true" : "false"); }); detay(+b.dataset.i); if (window.gtag) gtag("event", "panel_hafta_gun"); };
     detay(0);
@@ -447,8 +380,8 @@
       if (!j || !j.ok || !j.kartlar || !j.kartlar.length) return;
       var ilk = function(t){ t = String(t || ""); var i = t.search(/[.!?]\s/); return i > 0 ? t.slice(0, i + 1) : t; };
       $("askG").innerHTML = j.kartlar.map(function(k){ var ana = k.yer || ilk(k.metin);
-        return '<div class="ask-k"><small>' + k.ikon + ' ' + esc(k.baslik) + '</small><b>' + esc(ana) + '</b><span>' + esc(k.alt) + '</span></div>'; }).join("");
-      if (j.ozet) { $("askOz").innerHTML = j.ozet.ikon + " " + esc(j.ozet.metin); $("askOz").classList.remove("gizli"); }
+        return '<div class="ask-k"><small>' + esc(k.baslik) + '</small><b>' + esc(ana) + '</b><span>' + esc(k.alt) + '</span></div>'; }).join("");
+      if (j.ozet) { $("askOz").textContent = j.ozet.metin; $("askOz").classList.remove("gizli"); }
       $("askBolum").classList.remove("gizli");
     }
     try { var c = JSON.parse(localStorage.getItem("ay_ask_v2") || "null"); if (c && c.k === anahtar && c.v && c.v.ok) return ciz(c.v); } catch(e){}
@@ -528,7 +461,7 @@
                 var f = function(t){ return norm(lon(b, t) - nl - tt + 180) - 180; }, a0 = f(t0), a1 = f(t1);
                 if ((a0 < 0) !== (a1 < 0) && Math.abs(a0 - a1) < 20) {
                   var A_ = ASP.filter(function(z){ return z[0] === asp; })[0];
-                  E.push({ d: kes(f, t0, t1), tip: "aci", b: p[0] + " " + A_[2] + VS + " " + (hn === "Yükselen" ? "Yükselen" : "natal " + hn) + " · " + A_[1], a: TP[p[0]] + " " + NP[hn] + " " + A_[4] });
+                  E.push({ d: kes(f, t0, t1), tip: "aci", b: ({ "Güneş":"Özgüvenin", "Ay":"Duyguların ve ailen", "Venüs":"Aşk ve para", "Yükselen":"Görünüşün" })[hn] + ": " + (A_[3] === "zor" ? "ağırdan al" : A_[3] === "kav" && ["Mars","Satürn"].indexOf(p[0]) >= 0 ? "sabırlı ol" : A_[3] === "kav" ? "günün senin" : "işler kolay"), a: IPUCU[A_[3] === "zor" || (A_[3] === "kav" && ["Mars","Satürn"].indexOf(p[0]) >= 0) ? "zor" : "uyum"][p[0]] + " (" + p[0] + " " + A_[2] + VS + " " + hn + ")" });
                 }
               });
             });
@@ -565,29 +498,14 @@
   function takvimAc(opt) { if (window.AYTakvim) return window.AYTakvim.ac(opt); var s = document.createElement("script"); s.src = "takvim-ekle.js"; s.onload = function () { window.AYTakvim.ac(opt); }; document.head.appendChild(s); }
 
   /* ---------- natal + bugün çift halkalı çark ---------- */
-  function cark(N){
-    var S = 460, C = S / 2, R0 = 222, R1 = 190, R2 = 158, R3 = 64, off = N.noktalar["Yükselen"] ? N.noktalar["Yükselen"].lon : N.gunes * 30;
-    function P(l, r){ var a = (180 + l - off) * Math.PI / 180; return [C + r * Math.cos(a), C - r * Math.sin(a)]; }
-    var h = '<svg viewBox="-18 -18 ' + (S + 36) + ' ' + (S + 36) + '" role="img" aria-label="Doğum haritan ve bugünkü gökyüzü">';
-    h += '<circle cx="' + C + '" cy="' + C + '" r="' + R0 + '" fill="rgba(4,6,13,.7)" stroke="rgba(217,185,106,.55)"/><circle cx="' + C + '" cy="' + C + '" r="' + R1 + '" fill="none" stroke="rgba(217,185,106,.35)"/><circle cx="' + C + '" cy="' + C + '" r="' + R2 + '" fill="none" stroke="rgba(217,185,106,.22)"/><circle cx="' + C + '" cy="' + C + '" r="' + R3 + '" fill="rgba(217,185,106,.05)" stroke="rgba(217,185,106,.22)"/>';
-    for (var s = 0; s < 12; s++) { var a = P(s * 30, R0), b = P(s * 30, R1), m = P(s * 30 + 15, (R0 + R1) / 2); h += '<line x1="' + a[0].toFixed(1) + '" y1="' + a[1].toFixed(1) + '" x2="' + b[0].toFixed(1) + '" y2="' + b[1].toFixed(1) + '" stroke="rgba(217,185,106,.35)"/><text x="' + m[0].toFixed(1) + '" y="' + m[1].toFixed(1) + '" fill="rgba(231,207,149,.85)" font-size="16">' + GL[s] + VS + '</text>'; }
-    var cusp = N.cusp || Array.apply(null, Array(12)).map(function(_, i){ return (N.gunes + i) * 30; });
-    cusp.forEach(function(cl, i){ var a = P(cl, R1), b = P(cl, R3), n = P(cl + norm(cusp[(i + 1) % 12] - cl) / 2, R3 + 12); var ana = i % 3 === 0 && N.cusp;
-      h += '<line x1="' + a[0].toFixed(1) + '" y1="' + a[1].toFixed(1) + '" x2="' + b[0].toFixed(1) + '" y2="' + b[1].toFixed(1) + '" stroke="' + (ana ? "rgba(231,207,149,.6)" : "rgba(143,155,184,.25)") + '" stroke-width="' + (ana ? 1.4 : 1) + '"/><text x="' + n[0].toFixed(1) + '" y="' + n[1].toFixed(1) + '" fill="#a39db6" font-size="10" font-family="Segoe UI,sans-serif">' + (i + 1) + '</text>'; });
-    function yerlestir(list, rYazi, adim, rT1, rT2, renk, boyut){
-      list.sort(function(a,b){ return a.l - b.l; }); var son = -99, kat = 0;
-      list.forEach(function(p){ kat = (p.l - son < 8) ? (kat + 1) % 3 : 0; son = p.l; var q = P(p.l, rYazi - kat * adim), t1 = P(p.l, rT1), t2 = P(p.l, rT2);
-        h += '<line x1="' + t1[0].toFixed(1) + '" y1="' + t1[1].toFixed(1) + '" x2="' + t2[0].toFixed(1) + '" y2="' + t2[1].toFixed(1) + '" stroke="' + renk + '" stroke-opacity=".7"/><text x="' + q[0].toFixed(1) + '" y="' + q[1].toFixed(1) + '" fill="' + renk + '" font-size="' + boyut + '">' + p.g + VS + '</text>'; });
-    }
-    var natal = PL.filter(function(p){ return N.noktalar[p[0]]; }).map(function(p){ return { l: N.noktalar[p[0]].lon, g: p[2] }; });
-    var d = new Date(), trans = PL.map(function(p){ return { l: norm(lon(p[1], d)), g: p[2] }; });
-    yerlestir(natal, R2 - 18, 18, R2, R2 - 7, "#f0e6d2", 15);
-    yerlestir(trans, (R1 + R2) / 2, 0, R1, R1 - 5, "#e7cf95", 14);
-    if (N.noktalar["Yükselen"]) { var ac = P(N.noktalar["Yükselen"].lon, R0 + 12); h += '<text x="' + ac[0].toFixed(1) + '" y="' + ac[1].toFixed(1) + '" fill="#e7cf95" font-size="11" font-family="Segoe UI,sans-serif" font-weight="700">AC</text>'; }
-    h += '<text x="' + C + '" y="' + (C - 6) + '" fill="#e7cf95" font-size="12" font-family="Segoe UI,sans-serif">bugün</text><text x="' + C + '" y="' + (C + 12) + '" fill="#a39db6" font-size="11" font-family="Segoe UI,sans-serif">' + d.getDate() + " " + AYL[d.getMonth()] + '</text></svg>';
-    $("cark").innerHTML = h;
+  function cark(N, ham){
+    var d = new Date(), kur = function(){
+      if (cark.hazir) return; cark.hazir = 1; var s = document.createElement("script"); s.src = "/harita-gorsel.js?v=4";
+      s.onload = function(){ var G = window.AYGORSEL; G.yukle().then(function(){ var ciz = function(canli){ G.cark($("cark"), ham, canli); }; ciz(true); G.palet($("pkRenk"), function(){ ciz(false); }); }).catch(function(){ $("cark").innerHTML = '<div class="bos">Çark şu an çizilemedi. <a href="/dogum-haritasi-hesaplama">Doğum haritası sayfasında aç</a></div>'; }); };
+      document.head.appendChild(s); };
+    PN_ILK.harita = kur; if (document.querySelector('.pn-view.on').getAttribute("data-v") === "harita") kur();
     var uc = [["Güneş","Güneş"],["Ay","Ay"],["Yükselen","Yükselen"]];
-    $("ucbuyuk").innerHTML = uc.map(function(u){ var p = N.noktalar[u[0]]; return '<div><b><span class="sym">' + (p ? GL[Math.floor(p.lon / 30)] + VS : "?") + '</span> ' + (p ? BN[Math.floor(p.lon / 30)] : "Saat gerek") + '</b><span>' + u[1] + '</span></div>'; }).join("");
+    $("ucbuyuk").innerHTML = uc.map(function(u){ var p = N.noktalar[u[0]]; return '<div><b>' + (p ? BN[Math.floor(p.lon / 30)] : "Saat gerek") + '</b><span>' + u[1] + '</span></div>'; }).join("");
     $("gTablo").innerHTML = "<tr><th>Gezegen</th><th>Doğumda</th><th>Bugün</th></tr>" + PL.map(function(p){ var n = N.noktalar[p[0]], t = norm(lon(p[1], d));
       return "<tr><td><span class='sym'>" + p[2] + VS + "</span> " + p[0] + "</td><td>" + (n ? BN[Math.floor(n.lon / 30)] + " " + Math.floor(n.lon % 30) + "°" + (n.ev ? " · " + n.ev + ". ev" : "") : "–") + "</td><td>" + BN[Math.floor(t / 30)] + " · " + evBul(N, t) + ". ev</td></tr>"; }).join("");
   }
@@ -597,21 +515,6 @@
   /* ---------- panel 2: üst özet, element dengesi, geri giden gezegenler, sekmeler ---------- */
   var SON_ACI = [];
   function trh(t){ var y = new Date().getFullYear(); return t.getDate() + " " + AYL[t.getMonth()] + (t.getFullYear() !== y ? " " + t.getFullYear() : ""); }
-  function ucBuyuk(N){
-    var k = $("pnUc"); if (!k) return;
-    k.innerHTML = ["Güneş","Ay","Yükselen"].filter(function(a){ return N.noktalar[a] && (a !== "Yükselen" || N.saat); }).map(function(a){
-      var b = Math.floor(N.noktalar[a].lon / 30); return '<span><i class="sym">' + GL[b] + VS + '</i><b>' + BN[b] + '</b><small>' + a + '</small></span>'; }).join("");
-  }
-  function akis(){
-    var k = $("pnAkis"); if (!k) return; var u = 0, z = 0, o = 0;
-    SON_ACI.slice(0, 6).forEach(function(x){ var t = x.a[3]; if (t === "uyum") u++; else if (t === "zor") z++; else o++; });
-    var b, a;
-    if (!(u + z + o)) { b = "Sakin bir gökyüzü"; a = "Bugün haritana sıkı açı yapan gezegen yok. Günün tonunu Ay'ın bulunduğu ev belirliyor."; }
-    else if (u > z) { b = "Akışı kolay bir gün"; a = "Haritana dokunan açıların çoğu destekleyici. Ertelediğin bir işi öne almak için uygun."; }
-    else if (z > u) { b = "Emek isteyen bir gün"; a = "Haritana dokunan açıların çoğu zorlayıcı. Aceleyle karar vermek yerine sırayla gitmek işini kolaylaştırır."; }
-    else { b = "İki yönlü bir gün"; a = "Destekleyen ve zorlayan açılar dengede. Hangi konuda rahat, hangisinde temkinli olacağın aşağıdaki açılarda yazıyor."; }
-    k.innerHTML = '<div class="k">Bugünün akışı</div><b>' + b + '</b><p>' + a + '</p>' + ((u + z + o) ? '<div class="cub"><i class="u" style="flex:' + u + '"></i><i class="o" style="flex:' + o + '"></i><i class="z" style="flex:' + z + '"></i></div><div class="lej"><span>' + u + ' destekleyen</span><span>' + o + ' kavuşum</span><span>' + z + ' zorlayan</span></div>' : '');
-  }
   var ELM = [
     ["Ateş","Harekete geçmeden rahat edemezsin. Bir şeye inandığında hızla başlar, etrafındakileri de peşinden sürüklersin.","Bir işe başlamak için içinden bir itki gelmesini beklemek yerine küçük bir ilk adım belirlemek sana iyi gelir."],
     ["Toprak","Elle tutulur sonuç görmek istersin. Sabırlısın, verdiğin sözü tutarsın; güven sende somut şeylerle kurulur.","Planı uygulamaya dökmek ve düzeni sürdürmek sana kendiliğinden gelmeyebilir; takvim ve liste işini kolaylaştırır."],
@@ -647,19 +550,21 @@
       : '<div class="bos">Şu an geri giden gezegen yok; hepsi ileri yönde ilerliyor.</div>') +
       (sira.length ? '<div class="pn-sira">' + sira.sort(function(a, b){ return a.t - b.t; }).map(function(x){ return '<span>Sıradaki ' + x.p[0] + ' retrosu: <b>' + trh(x.t) + '</b></span>'; }).join("") + '</div>' : '');
   }
-  function pn2(N){ try { ucBuyuk(N); akis(); element(N); } catch(e){} setTimeout(function(){ try { retro(N); } catch(e){} }, 300); }
+  function pn2(N){ try { element(N); } catch(e){} setTimeout(function(){ try { retro(N); } catch(e){} }, 300); }
+  var PN_SEC = function(){};
   (function(){
     var nav = $("pnNav"); if (!nav) return;
     var bs = [].slice.call(nav.querySelectorAll("button")), vs = [].slice.call(document.querySelectorAll(".pn-view"));
     function sec(v, kaydir){
-      if (!bs.some(function(b){ return b.getAttribute("data-v") === v; })) v = "bugun";
-      bs.forEach(function(b){ var o = b.getAttribute("data-v") === v; b.classList.toggle("on", o); b.setAttribute("aria-selected", o ? "true" : "false"); if (o) nav.scrollLeft = b.offsetLeft - nav.clientWidth / 2 + b.clientWidth / 2; });
+      v = { iliski: "cevap", yol: "harita" }[v] || v; if (!bs.some(function(b){ return b.getAttribute("data-v") === v; })) v = "bugun";
+      bs.forEach(function(b){ var o = b.getAttribute("data-v") === v; b.classList.toggle("on", o); b.setAttribute("aria-selected", o ? "true" : "false"); });
       vs.forEach(function(x){ x.classList.toggle("on", x.getAttribute("data-v") === v); });
       try { history.replaceState(null, "", "#" + v); } catch(e){}
-      if (kaydir) { var y = nav.getBoundingClientRect().top + window.pageYOffset; if (window.pageYOffset > y) window.scrollTo(0, y); if (window.gtag) gtag("event", "panel_sekme", { sekme: v }); }
+      if (PN_ILK[v]) PN_ILK[v]();
+      if (kaydir) { window.scrollTo(0, Math.max(0, $("panel").getBoundingClientRect().top + window.pageYOffset - 8)); if (window.gtag) gtag("event", "panel_sekme", { sekme: v }); }
     }
     nav.addEventListener("click", function(e){ var b = e.target.closest ? e.target.closest("button[data-v]") : null; if (b) sec(b.getAttribute("data-v"), 1); });
-    sec((location.hash || "").slice(1), 0);
+    PN_SEC = sec; sec((location.hash || "").slice(1), 0);
   })();
   function paneliAc(prof){
     goster("yukleniyor");
@@ -667,11 +572,13 @@
       if (!j || !j.ok) throw new Error((j && j.mesaj) || "harita");
       var N = hazirla(j);
       $("saatUyari").classList.toggle("gizli", N.saat);
-      seri(); bugun(N, prof); acilar(N); takvim(N); hafta(N, prof); cark(N); askHaritam(prof); pn2(N);
+      bugun(N, prof); acilar(N); takvim(N); hafta(N, prof); cark(N, j); askHaritam(prof); pn2(N);
       var ctx = { N: N, prof: prof, A: A, lon: lon, evBul: evBul, hazirla: hazirla, EVS: EVS, GUNET: GUNET, sb: sb, kullanici: kullanici, api: API.replace("/api/harita", "") };
-      [["AYDefter", "ay-defteri.js?v=5"], ["AYKapsul", "zaman-kapsulu.js?v=2"], ["AYAlbum", "arkana-albumu.js?v=2"]].forEach(function(m){
+      [["AYDefter", "ay-defteri.js?v=6"], ["AYKapsul", "zaman-kapsulu.js?v=3"], ["AYAlbum", "arkana-albumu.js?v=3"]].forEach(function(m){
         if (window[m[0]]) window[m[0]].baslat(ctx); else { var sc = document.createElement("script"); sc.src = m[1]; sc.onload = function(){ window[m[0]] && window[m[0]].baslat(ctx); }; document.head.appendChild(sc); } });
-      if (window.AYPanelEk) window.AYPanelEk.baslat(ctx); else { var pe = document.createElement("script"); pe.src = "panel-ek.js?v=5"; pe.onload = function(){ window.AYPanelEk && window.AYPanelEk.baslat(ctx); }; document.head.appendChild(pe); }
+      Object.assign(ctx, { ham: j, bugun: BUGUN, AY_EV: AY_EV, GS: GS, IPUCU: IPUCU, acilar: function(){ return SON_ACI; }, sekme: function(v){ PN_SEC(v, 1); } });
+      if (window.AYPanelYeni) window.AYPanelYeni.baslat(ctx);
+      if (window.AYPanelEk) window.AYPanelEk.baslat(ctx); else { var pe = document.createElement("script"); pe.src = "panel-ek.js?v=6"; pe.onload = function(){ window.AYPanelEk && window.AYPanelEk.baslat(ctx); }; document.head.appendChild(pe); }
       goster("panel");
       if (window.gtag) gtag("event", "panel_acildi");
     }).catch(function(e){
@@ -694,7 +601,7 @@
   function genelGok(){
     try { var d = new Date(), ml = lon("Moon", d), faz = A.MoonPhase(d), yuzde = Math.round((1 - Math.cos(faz * Math.PI / 180)) / 2 * 100);
       var ug = indir(String(d.getDate()) .split("").concat(String(d.getMonth()+1).split(""), String(d.getFullYear()).split("")).reduce(function(a,b){ return a + +b; }, 0));
-      $("genelGok").innerHTML = "Şu an Ay <b>" + BN[Math.floor(ml / 30)] + "</b> burcunda ve %" + yuzde + " aydınlık; bugünün evrensel sayısı <b>" + ug + "</b>. Peki Ay senin hangi evinde, senin kişisel gün sayın ne? Kozmik Panel her sabah bunu senin haritana göre okur. Ücretsiz üye ol, 30 saniyede hazır."; } catch(e){}
+      $("genelGok").textContent = "Ay şu an " + BN[Math.floor(ml / 30)] + " burcunda. Senin hayatında hangi konuya denk geldiğini doğum haritan söyler. Ücretsiz üye ol, cevapların burada kalsın, her sabah günün hazır olsun."; } catch(e){}
   }
   (async function init(){
     try {

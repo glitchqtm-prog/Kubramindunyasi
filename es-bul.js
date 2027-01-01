@@ -3,8 +3,8 @@
    Burç ve ev metinleri sayfadan okunur (#es-<burç>). */
 (function () {
   "use strict";
-  var K = document.querySelector("[data-es]"), H = window.AyHesap; if (!K || !H) return;
-  var TUR = K.getAttribute("data-es"), VS = "\uFE0E", TR = "Europe/Istanbul", GUN = 864e5;
+  var K = document.querySelector("[data-es]"), H = window.AyHesap; if (!H) return;
+  var TUR = K ? K.getAttribute("data-es") : "", VS = "\uFE0E", TR = "Europe/Istanbul", GUN = 864e5;
   var BN = ["Koç", "Boğa", "İkizler", "Yengeç", "Aslan", "Başak", "Terazi", "Akrep", "Yay", "Oğlak", "Kova", "Balık"];
   var DE = ["Koç'ta", "Boğa'da", "İkizler'de", "Yengeç'te", "Aslan'da", "Başak'ta", "Terazi'de", "Akrep'te", "Yay'da", "Oğlak'ta", "Kova'da", "Balık'ta"];
   var IN = ["Koç'u", "Boğa'yı", "İkizler'i", "Yengeç'i", "Aslan'ı", "Başak'ı", "Terazi'yi", "Akrep'i", "Yay'ı", "Oğlak'ı", "Kova'yı", "Balık'ı"];
@@ -178,6 +178,8 @@
     }).join("") + "</ul><p><b>" + (say >= 3 ? "Haritan onu çok güçlü gösteriyor." : say === 2 ? "Haritandaki kişiye benziyor." : say === 1 ? "Tek bir ortak işaretiniz var." : "Haritan başka birini tarif ediyor.") + "</b> " + (say ? "Yükselenini de öğrenirsen resim tamamlanır." : "Bu, olmaz demek değil. Yükseleni bu burçlardan biri olabilir.") + ' İkinizin uyumu için <a href="/uyum-testi">uyum testine</a> bakabilirsin.</p>';
     if (window.gtag) window.gtag("event", "es_burc_kisi");
   }
+  window.AyEsBul = { harita: harita, isSirala: isSirala, burcSirala: burcSirala, AL: AL };
+  if (!K) return;   // Kozmik Panelim yalnız hesabı kullanır
   var F = $("form"), sk = $(".es-saatyok");
   if (sk) sk.addEventListener("change", function () { $(".yk-saati").disabled = sk.checked; if (sk.checked) $(".yk-saati").value = ""; });
   try { var e0 = JSON.parse(sessionStorage.getItem("ay_dogum") || (TUR === "kart" && localStorage.getItem("ay_es_sonra")) || "null"); if (e0) { if (e0.ad && $(".ef-ad") && !$(".ef-ad").value) $(".ef-ad").value = e0.ad; if (e0.cins && $("[name=kim][value=" + e0.cins + "]")) $("[name=kim][value=" + e0.cins + "]").checked = true; if (e0.tarih && !$(".yk-tarih").value) $(".yk-tarih").value = e0.tarih; if (e0.saat && !$(".yk-saati").value) $(".yk-saati").value = String(e0.saat).slice(0, 5); if (e0.yer && !$(".yk-yer").value) $(".yk-yer").value = e0.yer; } } catch (x) {}

@@ -299,7 +299,7 @@
     if (n >= ILK) { var O = oruntuler();
       oru = O.length ? '<div class="ad-oruntu">' + O.map(function (o) { return '<div class="ad-o" style="border-left-color:' + (o.t === "zor" ? "var(--pembe)" : "var(--yesil)") + '"><small>' + esc(o.k) + '</small><b>' + esc(o.b) + '</b><p>' + o.p + '</p></div>'; }).join("") + '</div>'
         : '<div class="bos" style="margin-top:14px">Henüz belirgin bir örüntü yok; hâllerin Ay\'ın konumundan bağımsız dengeli görünüyor. Kayıt ekledikçe bu bölüm kendini yeniler.</div>'; }
-    k.innerHTML = '<div class="bolum-b"><h2>Ay Defteri</h2><span>Her gün hâlini işaretle; Ay\'ın senin üzerindeki etkisini kendi kayıtlarından gör</span></div>' +
+    k.innerHTML = '<div class="pk-bas"><h2>Ay Defteri</h2><p>Her gün hâlini işaretle; Ay\'ın senin üzerindeki etkisini kendi kayıtlarından gör</p></div>' +
       '<div class="ad-kap">' + sol + sag + '</div>' + oru + takimyildiz();
     k.classList.remove("gizli");
     bagla();

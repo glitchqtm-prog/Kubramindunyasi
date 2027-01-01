@@ -3,7 +3,7 @@
    Her yaş için şu işaretler toplanır: Jüpiter ve Satürn geçişleri, yıllık ev yöntemi (profeksiyon), ikincil ilerletme ve Güneş yayı. */
 (function () {
   "use strict";
-  var K = document.querySelector("[data-evyas]"), H = window.AyHesap; if (!K || !H) return;
+  var K = document.querySelector("[data-evyas]"), H = window.AyHesap; if (!H) return;
   var GUN = 864e5, YIL = 365.2422 * GUN, TR = "Europe/Istanbul", ILK = 18, SON = 60;
   var BN = ["Koç", "Boğa", "İkizler", "Yengeç", "Aslan", "Başak", "Terazi", "Akrep", "Yay", "Oğlak", "Kova", "Balık"];
   var DE = ["Koç'ta", "Boğa'da", "İkizler'de", "Yengeç'te", "Aslan'da", "Başak'ta", "Terazi'de", "Akrep'te", "Yay'da", "Oğlak'ta", "Kova'da", "Balık'ta"];
@@ -115,6 +115,8 @@
     son = { r: r, t: t, k: { a: a.a, iki: top[1] && top[1].a, evli: evli }, m: (evli ? "haritama göre evlilik kapımın en açık olduğu yaş: " : "haritama göre en güçlü evlilik yaşım: ") + a.a + (top[1] ? "\nikinci: " + top[1].a : "") + "\n\nseninki kaç çıkacak? 👉 https://astroyuvam.com/evlilik-yasi-hesaplama" };
     return o;
   }
+  window.AyEvYas = { hesap: hesap, sec: sec, sirala: sirala };
+  if (!K) return;   // Kozmik Panelim yalnız hesabı kullanır
   var F = $("form"), sk = $(".es-saatyok");
   sk.addEventListener("change", function () { $(".yk-saati").disabled = sk.checked; if (sk.checked) $(".yk-saati").value = ""; });
   var e0 = null; try { e0 = JSON.parse(sessionStorage.getItem("ay_dogum") || "null"); if (e0) { if (e0.tarih && !$(".yk-tarih").value) $(".yk-tarih").value = e0.tarih; if (e0.saat && !$(".yk-saati").value) $(".yk-saati").value = String(e0.saat).slice(0, 5); if (e0.yer && !$(".yk-yer").value) $(".yk-yer").value = e0.yer; } } catch (x) {}
@@ -160,5 +162,4 @@
     }
   });
   F.addEventListener("focusin", function () { H.trYukle(); H.astro().catch(function () {}); }, { once: true });
-  window.AyEvYas = { hesap: hesap, sec: sec, sirala: sirala };
 })();

@@ -92,7 +92,7 @@
     var sag = '<div class="zk-kart"><h3 style="font-size:18px">Geçmiş kapsüllerin</h3>' + (gecmis.length ? '<ul class="zk-gecmis">' + gecmis.map(function (x) {
       return '<li><time>' + tr(x.yeniay) + '</time><div><em>“' + esc(x.niyet) + '”</em><small>' + (x.durum ? DURUM[x.durum][0] + " " + DURUM[x.durum][1] : "işaretlenmedi") + '</small></div></li>'; }).join("") + '</ul>'
       : '<p class="zk-alt" style="margin:0">Her Yeni Ay bir kapsül. Zamanla burada kendi niyetlerinin ve neyin gerçekleştiğinin bir arşivi oluşacak.</p>') + '</div>';
-    k.innerHTML = '<div class="bolum-b"><h2>Kozmik Zaman Kapsülü</h2><span>Yeni Ay\'da niyetini mühürle, Dolunay\'da açılsın</span></div><div class="zk">' + sol + sag + '</div>';
+    k.innerHTML = '<div class="pk-bas"><h2>Kozmik Zaman Kapsülü</h2><p>Yeni Ay\'da niyetini mühürle, Dolunay\'da açılsın</p></div><div class="zk">' + sol + sag + '</div>';
     k.classList.remove("gizli");
     bagla(D, bu);
     if (/^#(zkBolum|kapsul)$/.test(location.hash) && !ciz.kaydi) { ciz.kaydi = 1; setTimeout(function () { k.scrollIntoView({ behavior: "smooth", block: "start" }); }, 300); }

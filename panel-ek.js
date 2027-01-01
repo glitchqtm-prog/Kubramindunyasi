@@ -143,9 +143,9 @@
   function aynaCiz(){
     var L = aynaListe(), k = $("peAynaBolum"); if (!k || !L.length) return;
     var secili = lsAl("ay_ayna_secim") || ["chiron","ay","venus","lilith"];
-    k.innerHTML = '<div class="bolum-b"><h2>Haritan seni nasıl anlatıyor</h2><span>Doğum haritandaki dört noktadan, sana ait dört cümle</span></div>' +
+    k.innerHTML = '<div class="pk-bas"><h2>Haritan seni nasıl anlatıyor</h2><p>Doğum haritandaki dört noktadan, sana ait dört cümle</p></div>' +
       '<div class="pe-ayna" id="peAyna">' + L.map(function(x){ return '<label><input type="checkbox" value="' + x.id + '"' + (secili.indexOf(x.id) >= 0 ? " checked" : "") + '><span><small>' + esc(x.giris) + '…</small><b>' + esc(x.cumle) + '</b><em>' + esc(x.alt) + '</em></span></label>'; }).join("") + '</div>' +
-      '<div class="pe-arac"><button class="btn" type="button" id="peKartBtn">📤 Hikâye kartımı oluştur</button><label><input type="checkbox" id="peIsim" checked> Adım kartta yazsın</label><span class="not" style="margin:0">Tek cümle seçersen kart o cümleyi büyük yazar.</span></div>' +
+      '<div class="pe-arac"><button class="btn" type="button" id="peKartBtn">Hikâye kartımı oluştur</button><label><input type="checkbox" id="peIsim" checked> Adım kartta yazsın</label><span class="not" style="margin:0">Tek cümle seçersen kart o cümleyi büyük yazar.</span></div>' +
       '<div class="pe-onizle" id="peOnizle"><div class="pe-kart" id="peKart" hidden></div><p id="peNot"></p></div>';
     k.classList.remove("gizli");
     $("peAyna").addEventListener("change", function(){ lsKoy("ay_ayna_secim", [].slice.call(this.querySelectorAll("input:checked")).map(function(i){ return i.value; })); });
@@ -162,7 +162,7 @@
   function ciz(S){
     var ad = ($("peIsim") && $("peIsim").checked) ? (C.prof.name || "").split(" ")[0] : "", np = C.N.noktalar || {}, kap = $("peKart");
     $("peOnizle").classList.add("acik"); $("peNot").textContent = "";
-    function bitti(){ $("peKartBtn").disabled = false; $("peKartBtn").textContent = "📤 Hikâye kartımı oluştur"; }
+    function bitti(){ $("peKartBtn").disabled = false; $("peKartBtn").textContent = "Hikâye kartımı oluştur"; }
     kartBetik().then(function(){
       var K = window.AYKART, no = function(a){ return np[a] ? Math.floor(norm(np[a].lon) / 30) : null; }, g = no("Güneş"), a = no("Ay"), y = no("Yükselen"); if (g == null) g = 0; if (a == null) a = g; if (y == null) y = a;
       var der = ["Güneş","Ay","Merkür","Venüs","Mars","Jüpiter","Satürn","Uranüs","Neptün","Plüton"].filter(function(k){ return np[k]; }).map(function(k){ return norm(np[k].lon); }), tek = S.length === 1;
@@ -183,7 +183,7 @@
         var tarih = AYL[ilk.getMonth()] + " " + ilk.getFullYear() + (o.son !== o.ilk && son.getFullYear() * 12 + son.getMonth() !== ilk.getFullYear() * 12 + ilk.getMonth() ? " – " + AYL[son.getMonth()] + " " + son.getFullYear() : "");
         return '<li class="' + durum + '"><div class="yas">' + Math.floor(o.yas) + '<small>yaş</small></div><i class="nk"></i><div><b>' + esc(o.baslik) + '<span class="rz">' + rz + '</span></b><div class="tr">' + tarih + '</div><p>' + esc(o.metin) + (durum === "gecti" ? " <em style='color:var(--gold-soft);font-style:normal'>O yıllarda neler olmuştu, bir hatırla.</em>" : "") + '</p></div></li>';
       }).join("");
-      k.innerHTML = '<div class="bolum-b"><h2>Hayatının dönüm yılları</h2><span>Yavaş gezegenler doğduğun andaki yerlerine döndüğünde hayat yön değiştirir</span></div><ol class="pe-zaman">' + sira + '</ol>';
+      k.innerHTML = '<div class="pk-bas"><h2>Hayatının dönüm yılları</h2><p>Yavaş gezegenler doğduğun andaki yerlerine döndüğünde hayat yön değiştirir</p></div><ol class="pe-zaman">' + sira + '</ol>';
       k.classList.remove("gizli");
     }
     if (c && c.k === anahtar && c.v && c.v.ok) return ciz(c.v);
@@ -225,11 +225,11 @@
     C.sb.from("charts").select("*").order("created_at", { ascending: true }).then(function(r){
       var L = (r && r.data || []).filter(function(x){ return x && x.birth_date && x.birth_place; });
       if (!L.length){
-        k.innerHTML = '<div class="bolum-b"><h2>Sevdiğinle bu hafta</h2><span>Kayıtlı kişilerinden biriyle ortak günlerinizi gör</span></div><div class="bos">Henüz kayıtlı kimse yok. <a href="/profil">Profilinden</a> sevgilini, eşini ya da en yakın arkadaşını ekle; burada ikinizin haftası görünsün.</div>';
+        k.innerHTML = '<div class="pk-bas"><h2>Sevdiğinle bu hafta</h2><p>Kayıtlı kişilerinden biriyle ortak günlerinizi gör</p></div><div class="bos">Henüz kayıtlı kimse yok. <a href="/profil#peopleCard">Hesabından</a> sevgilini, eşini ya da en yakın arkadaşını ekle; burada ikinizin haftası görünsün.</div>';
         k.classList.remove("gizli"); return;
       }
       var son = lsAl("ay_ortak_son");
-      k.innerHTML = '<div class="bolum-b"><h2>Sevdiğinle bu hafta</h2><span>Ay ikinizin haritasında hangi evden geçiyor</span></div><div class="pe-ortak"><select id="peKisi" aria-label="Kişi seç">' + L.map(function(x, i){ return '<option value="' + i + '"' + (son === x.id ? " selected" : "") + '>' + esc(x.name || "İsimsiz") + '</option>'; }).join("") + '</select><div id="peOrtakSonuc"><div class="not">Hesaplanıyor…</div></div></div>';
+      k.innerHTML = '<div class="pk-bas"><h2>Sevdiğinle bu hafta</h2><p>Yedi gün, ikinizin haritasına göre</p></div><div class="pe-ortak"><select id="peKisi" aria-label="Kişi seç">' + L.map(function(x, i){ return '<option value="' + i + '"' + (son === x.id ? " selected" : "") + '>' + esc(x.name || "İsimsiz") + '</option>'; }).join("") + '</select><div id="peOrtakSonuc"><div class="not">Hesaplanıyor…</div></div></div>';
       k.classList.remove("gizli");
       function sec(){ var x = L[+$("peKisi").value]; lsKoy("ay_ortak_son", x.id); hesapla(x); }
       $("peKisi").onchange = sec; sec();
@@ -246,9 +246,10 @@
       var enIyi = satir.slice().sort(function(a, b){ return b.p - a.p; })[0], enZor = satir.slice().sort(function(a, b){ return a.p - b.p; })[0];
       var tur = function(s){ return s === enIyi && s.p >= 3 ? "iyi" : s === enZor && s.p <= 0 ? "zor" : "orta"; };
       var gAd = function(d){ return iso(d) === iso(bugun) ? "Bugün" : GUN[d.getDay()]; };
-      $("peOrtakSonuc").innerHTML = '<div class="enler" style="margin-top:12px">' + (enIyi.p >= 3 ? '<span>💞 ' + esc(ad) + ' ile en güzel gün: <b>' + gAd(enIyi.d) + '</b></span>' : "") + (enZor.p <= 0 ? '<span>🌧️ Hassas gün: <b>' + gAd(enZor.d) + '</b></span>' : "") + '</div>' +
-        '<table><tr><th>Gün</th><th>Sende</th><th>' + esc(ad) + "'" + bulunma(ad) + '</th></tr>' + satir.map(function(s){ var t = tur(s);
-          return '<tr class="' + t + '"><td><b>' + GUNK[s.d.getDay()] + " " + s.d.getDate() + '</b>' + (t !== "orta" ? '<div class="et">' + ORTAK_ET[t] + '</div>' : "") + '</td><td>' + s.e1 + '. ev · ' + esc(C.GUNET[s.e1]) + '</td><td>' + s.e2 + '. ev · ' + esc(C.GUNET[s.e2]) + '</td></tr>'; }).join("") + '</table>' +
+      var renkE = ["","k","p","k","e","a","p","a","e","k","p","k","e"], buyuk = function(s){ return s.charAt(0).toLocaleUpperCase("tr") + s.slice(1); };
+      $("peOrtakSonuc").innerHTML = '<div class="pk-ort-oz">' + (enIyi.p >= 3 ? '<div class="iyi"><small>En güzel gününüz</small><b>' + gAd(enIyi.d) + '</b></div>' : "") + (enZor.p <= 0 ? '<div class="zor"><small>Tartışma çıkmasın</small><b>' + gAd(enZor.d) + '</b></div>' : "") + '</div>' +
+        '<ol class="pk-ort">' + satir.map(function(s){ var t = tur(s);
+          return '<li class="' + t + '"><span class="g"><small>' + GUNK[s.d.getDay()] + '</small>' + s.d.getDate() + '</span><div><i class="he he-' + renkE[s.e1] + '"></i><span>Sen</span><b>' + esc(buyuk(C.GUNET[s.e1])) + '</b></div><div><i class="he he-' + renkE[s.e2] + '"></i><span>' + esc(ad) + '</span><b>' + esc(buyuk(C.GUNET[s.e2])) + '</b></div></li>'; }).join("") + '</ol>' +
         (O.saat ? "" : '<div class="not">' + esc(ad) + ' için doğum saati kayıtlı olmadığından evleri Güneş burcuna göre yaklaşık hesaplandı.</div>');
     }
     if (c && c.ok) return ciz(c);
@@ -262,9 +263,9 @@
   function mail(){
     var k = $("peMail"); if (!k || !C.sb || !C.kullanici) return;
     var m = C.kullanici.user_metadata || {}, acik = m.weekly_mail === true;
-    k.innerHTML = '<div class="pe-mail"><div><b>📬 Her pazartesi haftanı e-postayla gönderelim mi?</b><span>Haftanın gün gün özeti, haritana göre. İstediğin an buradan ya da e-postadaki bağlantıdan kapatabilirsin.</span></div><label class="pe-anahtar"><input type="checkbox" id="peMailA"' + (acik ? " checked" : "") + ' aria-label="Pazartesi e-postası"><i></i></label></div><div class="not" id="peMailN"></div>';
+    k.innerHTML = '<div class="pe-mail"><div><b>Her pazartesi haftanı e-postayla gönderelim mi?</b><span>Haftanın gün gün özeti, haritana göre. İstediğin an buradan ya da e-postadaki bağlantıdan kapatabilirsin.</span></div><label class="pe-anahtar"><input type="checkbox" id="peMailA"' + (acik ? " checked" : "") + ' aria-label="Pazartesi e-postası"><i></i></label></div><div class="not" id="peMailN"></div>';
     var yAcik = m.news_mail === true;
-    k.innerHTML += '<div class="pe-mail"><div><b>✦ Yeniliklerden haberdar olmak ister misin?</b><span>Sitemize yeni bir özellik ya da rapor geldiğinde ara sıra kısa bir e-posta gönderelim. İstediğin an buradan ya da e-postadaki bağlantıdan kapatabilirsin.</span></div><label class="pe-anahtar"><input type="checkbox" id="peYeniA"' + (yAcik ? " checked" : "") + ' aria-label="Yenilik e-postaları"><i></i></label></div><div class="not" id="peYeniN"></div>';
+    k.innerHTML += '<div class="pe-mail"><div><b>Yeniliklerden haberdar olmak ister misin?</b><span>Sitemize yeni bir özellik ya da rapor geldiğinde ara sıra kısa bir e-posta gönderelim. İstediğin an buradan ya da e-postadaki bağlantıdan kapatabilirsin.</span></div><label class="pe-anahtar"><input type="checkbox" id="peYeniA"' + (yAcik ? " checked" : "") + ' aria-label="Yenilik e-postaları"><i></i></label></div><div class="not" id="peYeniN"></div>';
     k.classList.remove("gizli");
     $("peYeniA").onchange = function(){ var v = this.checked, el = this; $("peYeniN").textContent = "Kaydediliyor…";
       C.sb.auth.updateUser({ data: { news_mail: v, news_mail_onay: v ? new Date().toISOString() : null } }).then(function(r){
