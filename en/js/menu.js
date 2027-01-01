@@ -140,6 +140,7 @@
     ]},
     { baslik:"Quizzes & Numbers", items:[
       { href:"/en/what-is-my-zodiac-sign",  ad:"✦ Which Sign Are You?",    alt:"A fun 10-question quiz" },
+      { href:"/en/personal-year-number-calculator", ad:"✦ Personal Year 2027", alt:"Your year number and your months" },
       { href:"/en/life-path-number-calculator",     ad:"✦ Your Life Path Number",  alt:"Instantly, from your birth date" },
       { href:"/en/name-numerology-calculator", ad:"✦ Name Numerology", alt:"Expression, soul urge and personality numbers" },
       { href:"/en/destiny-matrix", ad:"✦ Destiny Matrix Calculator", alt:"Your chart, karmic tail, love and money lines" },
