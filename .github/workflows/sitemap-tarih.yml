@@ -41,6 +41,7 @@ jobs:
             echo "Değişiklik yok."
           else
             git commit -m "Site haritası tarihleri gerçek değişiklik tarihlerine eşitlendi"
-            git pull --rebase --autostash
-            git push
+            # başka bir iş aynı anda yayınlarsa yeniden dene
+            for i in 1 2 3 4; do git pull --rebase --autostash && git push && exit 0; sleep 7; done
+            exit 1
           fi

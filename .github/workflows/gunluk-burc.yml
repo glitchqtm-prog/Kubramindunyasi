@@ -55,6 +55,7 @@ jobs:
           else
             if git diff --cached --name-only | grep -q "\.hafta$"; then M="Haftalık burç yorumları güncellendi"; else M="[gorunum] Haftalık sayfalarda günün Kozmik Panosu"; fi
             git commit -m "$M: $(TZ=Europe/Istanbul date +%F)"
-            git pull --rebase --autostash
-            git push
+            # başka bir iş aynı anda yayınlarsa yeniden dene
+            for i in 1 2 3 4; do git pull --rebase --autostash && git push && exit 0; sleep 7; done
+            exit 1
           fi

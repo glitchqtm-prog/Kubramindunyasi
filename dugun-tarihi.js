@@ -1,4 +1,4 @@
-/* dugun-tarihi.js — Astro Yuvam astrolojik düğün, nikah ve nişan tarihi hesaplayıcı (Ekim 2026 – Aralık 2028).
+/* dugun-tarihi.js — Astro Yuvam astrolojik düğün, nikah ve nişan tarihi hesaplayıcı (2027 – 2028).
  * Günlük puanlar astronomy-engine ile hesaplanan gezegen konumlarından üretilip aşağıya gömülmüştür. */
 (function () {
   "use strict";
@@ -49,7 +49,7 @@
   }
   var sec = null, sonuc, tarihInp, M = {};
   function goster(d, kaydir) {
-    var v = veri(d); if (!v) { sonuc.innerHTML = '<p class="y-kucuk">Lütfen 1 Ekim 2026 – 31 Aralık 2028 arasından bir tarih seç.</p>'; return; }
+    var v = veri(d); if (!v) { sonuc.innerHTML = '<p class="y-kucuk">Lütfen 1 Ocak 2027 – 31 Aralık 2028 arasından bir tarih seç.</p>'; return; }
     sec = d; tarihInp.value = iso(d);
     var ks = kisisel(v), top = v.top + ks.p, sn = SINIF[sinif(top)];
     var li = v.kod.map(function (c) { var n = NEDEN[c]; return [n[0], n[1].replace("{v}", BN[v.vs]).replace("{a}", BN[v.ms])]; }).concat(ks.ek);
@@ -76,7 +76,7 @@
   function puanCubugu(t) { var p = Math.max(0, Math.min(100, (t + 8) / 14 * 100)); return '<span class="dt-bar"><i style="width:' + p.toFixed(0) + '%"></i></span><span class="dt-p">' + (t > 0 ? "+" : "") + t + "</span>"; }
   function yakin(d) {
     var l = [], i0 = idx(d);
-    for (var i = Math.max(0, i0 - 21); i <= Math.min(GUNSAY - 1, i0 + 21); i++) { var g = new Date(T0.getFullYear(), T0.getMonth(), T0.getDate() + i); if (g < ymd("2026-10-01")) continue; var v = veri(g); l.push([g, v.top + kisisel(v).p]); }
+    for (var i = Math.max(0, i0 - 21); i <= Math.min(GUNSAY - 1, i0 + 21); i++) { var g = new Date(T0.getFullYear(), T0.getMonth(), T0.getDate() + i); if (g < ymd("2027-01-01")) continue; var v = veri(g); l.push([g, v.top + kisisel(v).p]); }
     l.sort(function (a, b) { return b[1] - a[1] || Math.abs(idx(a[0]) - i0) - Math.abs(idx(b[0]) - i0); });
     var k = sonuc.querySelector(".dt-yakin-l");
     k.innerHTML = '<div class="y-dg-ay"><span>Üç hafta öncesi ve sonrasında en uyumlu günler:</span> ' + l.slice(0, 6).map(function (x) { return '<button type="button" class="cip" data-t="' + iso(x[0]) + '">' + trT(x[0], true) + "</button>"; }).join("") + "</div>";
@@ -95,7 +95,7 @@
   function bul(k) {
     var yil = k.querySelector(".dt-f-yil").value, ay = k.querySelector(".dt-f-ay").value, tip = k.querySelector(".dt-f-tip").value, l = [];
     for (var i = 0; i < GUNSAY; i++) {
-      var g = new Date(T0.getFullYear(), T0.getMonth(), T0.getDate() + i); if (g < ymd("2026-10-01") || g > ymd("2028-12-31")) continue;
+      var g = new Date(T0.getFullYear(), T0.getMonth(), T0.getDate() + i); if (g < ymd("2027-01-01") || g > ymd("2028-12-31")) continue;
       if (yil !== "hepsi" && g.getFullYear() !== +yil) continue; if (ay !== "hepsi" && g.getMonth() !== +ay) continue;
       var w = g.getDay(); if (tip === "hs" && w !== 0 && w !== 6) continue; if (tip === "cch" && w !== 5 && w !== 6 && w !== 0) continue;
       var v = veri(g); l.push([g, v.top + kisisel(v).p]);
@@ -108,7 +108,7 @@
   }
   /* ---------- renkli takvim ---------- */
   function takvim(k, yil) {
-    var h = "", bas = yil === 2026 ? 9 : 0;
+    var h = "", bas = 0;
     for (var m = bas; m < 12; m++) {
       var ilk = new Date(yil, m, 1), bos = (ilk.getDay() + 6) % 7, n = new Date(yil, m + 1, 0).getDate();
       h += '<div class="ay"><div class="ay-ad">' + AYL[m] + '</div><div class="hg"><i>Pt</i><i>Sa</i><i>Ça</i><i>Pe</i><i>Cu</i><i>Ct</i><i>Pz</i>';
@@ -122,15 +122,15 @@
   function uygulama(k) {
     var secenek = '<option value="">Seç (isteğe bağlı)</option>' + BN.map(function (b, i) { return '<option value="' + i + '">' + GL[i] + VS + " " + b + "</option>"; }).join("");
     k.innerHTML =
-      '<div class="dt-ust"><label class="y-dg-l">Tarih <input type="date" lang="tr" min="2026-10-01" max="2028-12-31" class="dt-tarih"></label>' +
+      '<div class="dt-ust"><label class="y-dg-l">Tarih <input type="date" lang="tr" min="2027-01-01" max="2028-12-31" class="dt-tarih"></label>' +
       '<label class="y-dg-l">1. kişinin burcu <select class="dt-es" data-n="0">' + secenek + '</select></label><label class="y-dg-l">2. kişinin burcu <select class="dt-es" data-n="1">' + secenek + "</select></label></div>" +
       '<div class="dt-sonuc" aria-live="polite"></div>' +
       '<div class="dt-blok"><div class="y-kutu-b">En uygun günleri bul</div><div class="dt-filtre">' +
-      '<select class="dt-f-yil" aria-label="Yıl"><option value="hepsi">Tüm yıllar</option><option value="2026">2026 (Ekim – Aralık)</option><option value="2027" selected>2027</option><option value="2028">2028</option></select>' +
+      '<select class="dt-f-yil" aria-label="Yıl"><option value="hepsi">Tüm yıllar</option><option value="2027" selected>2027</option><option value="2028">2028</option></select>' +
       '<select class="dt-f-ay" aria-label="Ay"><option value="hepsi">Tüm aylar</option>' + AYL.map(function (a, i) { return '<option value="' + i + '">' + a + "</option>"; }).join("") + "</select>" +
       '<select class="dt-f-tip" aria-label="Gün"><option value="hepsi">Her gün</option><option value="cch">Cuma, Cumartesi, Pazar</option><option value="hs" selected>Sadece hafta sonu</option></select>' +
       '<button type="button" class="y-btn dt-bul">Listele</button></div><div class="dt-bul-l"></div></div>' +
-      '<div class="dt-blok"><div class="y-kutu-b">Renkli yıl takvimi</div><div class="dt-sekme" role="tablist"><button type="button" data-y="2026">2026</button><button type="button" data-y="2027" class="on">2027</button><button type="button" data-y="2028">2028</button></div><div class="y-tv dt-tv"></div>' +
+      '<div class="dt-blok"><div class="y-kutu-b">Renkli yıl takvimi</div><div class="dt-sekme" role="tablist"><button type="button" data-y="2027" class="on">2027</button><button type="button" data-y="2028">2028</button></div><div class="y-tv dt-tv"></div>' +
       '<div class="y-tv-lej"><span class="cok">Çok uygun</span><span class="uygun">Uygun</span><span class="notr">İdare eder</span><span class="kacin">Tercih edilmez</span></div></div>';
     sonuc = k.querySelector(".dt-sonuc"); tarihInp = k.querySelector(".dt-tarih");
     var tv = k.querySelector(".dt-tv"), yil = 2027;
@@ -140,7 +140,7 @@
     k.querySelectorAll(".dt-sekme button").forEach(function (b) { b.onclick = function () { k.querySelectorAll(".dt-sekme button").forEach(function (x) { x.classList.toggle("on", x === b); }); yil = +b.dataset.y; takvim(tv, yil); }; });
     tv.addEventListener("click", function (e) { var b = e.target.closest(".gn"); if (!b) return; goster(new Date(T0.getFullYear(), T0.getMonth(), T0.getDate() + +b.dataset.i), true); });
     var h = /#t=(\d{4}-\d{2}-\d{2})/.exec(location.hash), ilk = h ? ymd(h[1]) : ymd("2027-05-15");
-    if (!veri(ilk) || ilk < ymd("2026-10-01")) ilk = ymd("2027-05-15");
+    if (!veri(ilk) || ilk < ymd("2027-01-01")) ilk = ymd("2027-05-15");
     if (ilk.getFullYear() !== 2027) { yil = ilk.getFullYear(); k.querySelectorAll(".dt-sekme button").forEach(function (x) { x.classList.toggle("on", +x.dataset.y === yil); }); }
     takvim(tv, yil); goster(ilk); bul(k);
   }
