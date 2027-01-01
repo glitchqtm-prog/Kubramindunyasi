@@ -131,6 +131,7 @@
       { href:"/en/what-zodiac-sign-will-i-marry", ad:"✦ What Sign Will I Marry?", alt:"Your chart ranks the signs" },
       { href:"/en/future-spouse-profession-calculator", ad:"✦ My Spouse’s Profession", alt:"Three strongest career fields" },
       { href:"/en/where-will-i-meet-my-future-spouse", ad:"✦ Where Will I Meet My Spouse?", alt:"The place and the coincidence" },
+      { href:"/en/when-will-i-get-married", ad:"✦ When Will I Get Married?", alt:"The age your chart points to" },
       { href:"/en/groom-persona-chart-calculator", ad:"✦ Groom Persona Chart", alt:"What your future spouse is like" },
       { href:"/en/marriage-indicators-in-the-birth-chart", ad:"✦ My Marriage Indicators", alt:"7th house, Juno and Vertex calculator" },
       { href:"/en/where-is-my-future-spouse-from", ad:"✦ Where Is My Future Spouse From?", alt:"Distance, direction and cities on a map" },
