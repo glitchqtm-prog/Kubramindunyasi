@@ -147,6 +147,7 @@
       { href:"/en/name-vibration", ad:"✦ Your Name’s Vibration", alt:"The numerical vibration of a name" },
     ]},
     { baslik:"Guides", items:[
+      { href:"/en/mercury-retrograde-2027", ad:"✦ Mercury Retrograde 2027", alt:"Dates, live status and your sign" },
       { href:"/en/zodiac-signs",   ad:"✦ Zodiac Sign Profiles",   alt:"Personality and traits of all 12 signs" },
       { href:"/en/rising-sign", ad:"✦ Rising Sign", alt:"What it is and how to read yours" },
       { href:"/en/astrology-houses", ad:"✦ The 12 Houses", alt:"Which part of life each house covers" },
