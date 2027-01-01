@@ -368,7 +368,7 @@ const ICERIK = {
   li.push("Ödemeden sonra <b>" + sure + " saat içinde</b> <span style='white-space:nowrap'>e-postanda</span>");
   li.push("PDF olarak gelir, hep sende kalır. Üyelik ya da aylık ödeme yok");
   const bag = [];
-  if (c && c[2]) bag.push("<a href='/ornek-" + c[2] + "-raporu.pdf' target='_blank' rel='noopener' data-ornek>Örneğine bak</a>");
+  if (c && c[2]) bag.push("<a href='/ornek-" + c[2] + "-raporu.pdf?v=2' target='_blank' rel='noopener' data-ornek>Örneğine bak</a>");
   bag.push("<a href='/" + (c ? c[3] : "pusula-serisi") + "' target='_blank' rel='noopener'>İçindekilerin tamamı</a>");
   bag.push("<a href='/iletisim' target='_blank' rel='noopener'>Soru sor</a>");
   el.innerHTML = (c && c[1] ? "<p class='ne'>" + c[1] + "</p>" : "") + "<ul>" + li.map(x => "<li>" + x + "</li>").join("") + "</ul><div class='bag'>" + bag.join("") + "</div>";
