@@ -136,7 +136,7 @@
       { href:"/en/marriage-indicators-in-the-birth-chart", ad:"✦ My Marriage Indicators", alt:"7th house, Juno and Vertex calculator" },
       { href:"/en/where-is-my-future-spouse-from", ad:"✦ Where Is My Future Spouse From?", alt:"Distance, direction and cities on a map" },
       { href:"/en/zodiac-compatibility-test", ad:"✦ Compatibility Test", alt:"How compatible are you two?" },
-      { href:"/en/synastry", ad:"✦ What Is Synastry?", alt:"Reading two birth charts together" },
+      { href:"/en/synastry", ad:"✦ Synastry Chart Calculator", alt:"Two birth charts in one wheel" },
     ]},
     { baslik:"Quizzes & Numbers", items:[
       { href:"/en/what-is-my-zodiac-sign",  ad:"✦ Which Sign Are You?",    alt:"A fun 10-question quiz" },
