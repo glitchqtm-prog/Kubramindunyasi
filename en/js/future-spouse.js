@@ -240,6 +240,9 @@
   /* Hak bittiğinde geri sayım. Fotoğraf hakkı 00.00 UTC'de, kişi hakkı cihazın gece yarısında yenilenir. */
   var sayac = 0;
   function geriSay(B, tur) {
+    if (tur === "site") { /* No clock: the provider does not always reopen at the stated hour (2 Jan 2027). */
+      clearInterval(sayac); B.innerHTML = '<b>The photo queue is full right now</b><span>Save your details and come back a little later without typing them again. You can already read about the person in your chart below.</span><button type="button" class="yk-btn2" style="flex:none" data-sakla>Save my details for later</button>'; return;
+    }
     var s = new Date(), hedef = tur === "site" ? Date.UTC(s.getUTCFullYear(), s.getUTCMonth(), s.getUTCDate() + 1) : new Date(s.getFullYear(), s.getMonth(), s.getDate() + 1).getTime(), z = new Date(hedef), iki = function (n) { return (n < 10 ? "0" : "") + n; }, an = iki(z.getHours()) + ":" + iki(z.getMinutes());
     B.classList.add("ef-dol"); B.innerHTML = '<div class="ef-hal" aria-hidden="true"><i>Time left</i><strong></strong></div><b>' + (tur === "site" ? "Today’s photos are all taken" : "You’ve looked at 3 people today") + "</b><span>" + (tur === "site" ? "New photos open at " + an + " your time. You can already read about the person in your chart below." : "Your next one opens at " + an + ". Photos you already have still open with the same details.") + '</span><button type="button" class="yk-btn2" data-sakla>Save my details for later</button>';
     var D = B.querySelector("strong"), O = B.querySelector(".ef-hal");
