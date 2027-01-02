@@ -322,7 +322,7 @@
            + '</div>';
     }).join("");
 
-    araclarHTML = '<a href="/yenilikler" role="menuitem"'+(simdi === "yenilikler" ? ' aria-current="page"' : '')+'>✦ Yenilikler<span class="am-sub">Son eklenen araçlar</span></a>' + araclarHTML;
+    araclarHTML = '<a href="/yenilikler" role="menuitem"'+(simdi === "yenilikler" ? ' aria-current="page"' : '')+'>✦ Yenilikler<span class="am-sub">Son eklenen araçlar</span></a><a href="/chatgpt-eklentisi" role="menuitem"'+(simdi === "chatgpt-eklentisi" ? ' aria-current="page"' : '')+'>✦ ChatGPT Eklentisi<span class="am-sub">Videosu, listesi ve nasıl eklendiği</span></a>' + araclarHTML;
 
     // Burç Yorumları: iki doğrudan seçenek
     var burcHTML = linkItemsHTML(BURC, simdi);
