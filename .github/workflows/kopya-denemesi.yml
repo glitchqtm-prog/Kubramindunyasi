@@ -1,0 +1,35 @@
+name: Kopya Denemesi
+# Yalnız cf-deneme dalında çalışır. Canlı siteye hiçbir şey yazmaz.
+on:
+  push:
+    branches: [cf-deneme]
+permissions:
+  contents: read
+env:
+  KOPYA: https://astroyuvam-deneme.officialkoktensifa.workers.dev
+jobs:
+  sayfalar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: |
+          sleep 60
+          mkdir -p /tmp/n && cp .github/araclar/kopya-denemesi.mjs /tmp/n/ && cd /tmp/n
+          npm init -y >/dev/null && npm i --silent playwright && npx playwright install --with-deps chromium >/dev/null
+          TIPLER=natal,ask,iliski,sinastri,kariyer,karmik,lunar,solar,transit,progresyon,secim,vedik,numeroloji,matrix,horary,cocuk,astrokartografi,pusula node kopya-denemesi.mjs
+  araclar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: |
+          sleep 60
+          echo "127.0.0.1 www.googletagmanager.com www.google-analytics.com" | sudo tee -a /etc/hosts >/dev/null
+          mkdir -p /tmp/n && cp .github/araclar/arac-nobetcisi.mjs /tmp/n/ && cd /tmp/n
+          npm init -y >/dev/null && npm i --silent playwright && npx playwright install --with-deps chromium >/dev/null
+          SITE="$KOPYA" node arac-nobetcisi.mjs
