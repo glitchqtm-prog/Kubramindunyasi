@@ -30,6 +30,7 @@ jobs:
       - run: |
           sleep 60
           echo "127.0.0.1 www.googletagmanager.com www.google-analytics.com" | sudo tee -a /etc/hosts >/dev/null
-          mkdir -p /tmp/n && cp .github/araclar/arac-nobetcisi.mjs /tmp/n/ && cd /tmp/n
+          mkdir -p /tmp/n && cp .github/araclar/kopya-araclar.mjs /tmp/n/ && cd /tmp/n
           npm init -y >/dev/null && npm i --silent playwright && npx playwright install --with-deps chromium >/dev/null
-          SITE="$KOPYA" node arac-nobetcisi.mjs
+          for o in https://astroyuvam.com "$KOPYA"; do echo "izin [$o] → $(curl -s -m 60 -o /dev/null -D - -H "Origin: $o" https://astro-rapor.onrender.com/api/health | grep -i '^access-control-allow-origin' | tr -d '\r')"; done
+          node kopya-araclar.mjs

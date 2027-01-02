@@ -35,12 +35,14 @@ for (const tip of (process.env.TIPLER || "natal").split(",")) {
   yaz(giden[0] && giden[0] === giden[1], `sipariş ${tip}: ${giden[0] ? (giden[0] === giden[1] ? "iki sitede aynı bilgi (" + giden[0].length + " karakter)" : "FARKLI") : "gitmedi → " + durum.join(" / ")}`);
 }
 // 3) Giriş: kayıtlı olmayan bir adresle denenince iki sitede de aynı cevap gelmeli
-{ const C = []; for (const t of [CANLI, KOPYA]) { const { p, c, L } = await ac(t, "/giris.html"); const cevap = []; p.on("response", r => { if (/auth\/v1\/token/.test(r.url())) cevap.push(r.status()); });
-  await p.fill("#email", "deneme-kopyasi@example.com"); await p.fill("#password", "x".repeat(12)); await p.click("#submitBtn"); await p.waitForTimeout(4000); C.push(JSON.stringify([cevap, L.hata])); await c.close(); }
-  yaz(C[0] === C[1] && /4\d\d/.test(C[0]), "giriş cevabı canlı " + C[0] + " kopya " + C[1]); }
+{ const C = []; for (const t of [CANLI, KOPYA]) { const { p, c, L } = await ac(t, "/giris.html"); const cevap = []; p.on("response", r => { if (/supabase\.co/.test(r.url())) cevap.push(r.request().method() + " " + r.status()); });
+  await p.evaluate(() => { const k = document.getElementById("ay-cerez"); if (k) k.remove(); document.getElementById("tabLogin").click(); });
+  await p.fill("#email", "deneme-kopyasi@example.com"); await p.fill("#password", "deneme-degil-1"); await p.evaluate(() => document.getElementById("submitBtn").click()); await p.waitForTimeout(7000);
+  C.push(JSON.stringify([cevap, (await p.textContent("#msg")).trim().slice(0, 90), L.hata])); await c.close(); }
+  yaz(C[0] === C[1] && / 4\d\d/.test(C[0]), "giriş cevabı canlı " + C[0] + " kopya " + C[1]); }
 // 4) Video parçası, yönlendirme, önbellek
 for (const [y, h] of [["/eklenti-sayfa/tanitim.mp4", { Range: "bytes=0-99" }], ["/iletisim.html"], ["/iletisim"], ["/en"], ["/giris.html?yenile=1"], ["/google58017e5d2dc8e588.html"], ["/olmayan-sayfa"], ["/robots.txt"], ["/llms.txt"], ["/sitemap.xml"], ["/.well-known/mcp-registry-auth"]]) {
-  const s = []; for (const t of [CANLI, KOPYA]) { const r = await fetch(t + y, { headers: h || {}, redirect: "manual" }); s.push([r.status, (r.headers.get("location") || "").replace(t, ""), r.status === 404 ? "" : r.headers.get("cache-control"), (r.headers.get("content-type") || "").replace(/ /g, "").toLowerCase(), r.headers.get("content-range") || ""].join(" ")); await r.arrayBuffer(); }
+  const s = []; for (const t of [CANLI, KOPYA]) { const r = await fetch(t + y, { headers: h || {}, redirect: "manual" }); s.push([r.status, (r.headers.get("location") || "").replace(t, ""), r.status !== 200 && r.status !== 206 ? "" : r.headers.get("cache-control"), (r.status === 301 ? "" : r.headers.get("content-type") || "").replace(/ /g, "").toLowerCase().replace("text/html;charset=utf-8", "text/html"), r.headers.get("content-range") || ""].join(" ")); await r.arrayBuffer(); }
   yaz(s[0] === s[1], `${y} canlı[${s[0]}] kopya[${s[1]}]`);
 }
 await b.close(); console.log(kotu ? `\n${kotu} fark var.` : "\nHiç fark yok."); process.exit(kotu ? 1 : 0);

@@ -34,7 +34,7 @@ export default {
       // "/sayfa.html" bugün yönlenmeden açılıyor; aynen öyle kalsın (Google doğrulama dosyası dahil)
       const y = new URL(u); y.pathname = u.pathname.replace(/\/index\.html$/, "/").replace(/\.html$/, "");
       const b = new Headers(istek.headers), r = await env.ASSETS.fetch(new Request(y.toString(), { method: istek.method, headers: b }));
-      return new Response(r.body, { status: r.status, headers: r.status === 200 || r.status === 304 ? kopya(r) : r.headers });
+      return new Response(r.body, { status: r.status, headers: r.status === 200 || r.status === 304 ? kopya(r, { "Content-Type": "text/html; charset=utf-8" }) : r.headers });
     }
     return env.ASSETS.fetch(istek);
   }
