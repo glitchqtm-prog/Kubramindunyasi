@@ -29,8 +29,8 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: GitHub Pages yayınının bitmesini bekle
-        run: sleep 150
+      - name: Cloudflare yayınının bitmesini bekle
+        run: sleep 40   # gizli depoda dakika sınırlı: iş 1 dakikanın altında kalsın
 
       - name: Adresleri topla ve gönder
         env:
