@@ -5,6 +5,7 @@ const ONBELLEK = "max-age=600";
 function kopya(r, ek = {}) {
   const b = new Headers(r.headers);
   b.set("Cache-Control", ONBELLEK);
+  b.set("Access-Control-Allow-Origin", "*");   // ChatGPT eklentisinin kartları yazı tipi ve müzik dosyalarını bu siteden okur
   for (const [k, v] of Object.entries(ek)) b.set(k, v);
   return b;
 }
