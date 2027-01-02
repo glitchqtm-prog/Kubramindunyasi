@@ -34,3 +34,15 @@ jobs:
           npm init -y >/dev/null && npm i --silent playwright && npx playwright install --with-deps chromium >/dev/null
           for o in https://astroyuvam.com "$KOPYA"; do echo "izin [$o] → $(curl -s -m 60 -o /dev/null -D - -H "Origin: $o" https://astro-rapor.onrender.com/api/health | grep -i '^access-control-allow-origin' | tr -d '\r')"; done
           node kopya-araclar.mjs
+  ikinci:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: |
+          sleep 60
+          mkdir -p /tmp/n && cp .github/araclar/kopya-denemesi-2.mjs /tmp/n/ && cd /tmp/n
+          npm init -y >/dev/null && npm i --silent playwright && npx playwright install --with-deps chromium >/dev/null
+          DEPO="$GITHUB_WORKSPACE" node kopya-denemesi-2.mjs
