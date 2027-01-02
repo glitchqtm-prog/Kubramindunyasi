@@ -69,7 +69,7 @@ body,input,select,textarea,button{font-family:"Segoe UI",system-ui,-apple-system
 body{background:radial-gradient(90% 46% at 50% 0%,#2a1547 0%,transparent 70%),#05070f}
 header{padding:18px 20px;border:0;text-align:center}header .logo{font-weight:700;font-size:18px;letter-spacing:.06em}
 .card{max-width:540px;margin:6px auto 40px;padding:8px 20px 30px;background:none;border:0;box-shadow:none}
-.badge{display:none}h1.rname{font-weight:800;font-size:27px;line-height:1.2;letter-spacing:-.02em}
+.badge{display:none}h1.rname{font-weight:800;font-size:27px;line-height:1.2;letter-spacing:-.02em}.rname .rad{display:block;margin-top:6px;font-size:16px;font-weight:500;letter-spacing:0;color:#d9b96a}
 .price{font-weight:800;font-size:34px;margin:6px 0 16px;color:#ffe3a6}
 .alacagin{border:0;border-radius:20px;padding:18px 20px 16px;background:rgba(255,255,255,.06);font-size:15.5px}
 .alacagin .ne{color:#e9e2f2;font-size:16px}.alacagin .bag{border-color:rgba(255,255,255,.14)}.alacagin .bag{gap:4px 14px}.alacagin .bag a{padding:4px 0;font-weight:600;font-size:14.5px}
@@ -278,24 +278,24 @@ input[type=checkbox]{min-height:0;width:22px!important;height:22px;accent-color:
 const API = "https://astro-rapor.onrender.com";
 
 const REPORTS = {
-  natal:        { name: "Doğum Haritası Analizi (Haritanı Tanı)",       price: 400 },
-  cocuk:        { name: "Çocuğunu Tanı Raporu",        price: 400 },
-  solar_return: { name: "Solar Return Raporu",        price: 200 },
-  lunar_return: { name: "Lunar Return Raporu",        price: 120 },
+  natal:        { name: "Aşkta, işte, parada haritam ne diyor?", ad: "Doğum Haritası Analizi",       price: 400 },
+  cocuk:        { name: "Çocuğumun yeteneği ne?", ad: "Çocuğunu Tanı",        price: 400 },
+  solar_return: { name: "Bu yaşım nasıl geçecek?", ad: "Solar Return",        price: 200 },
+  lunar_return: { name: "Bu ay beni ne bekliyor?", ad: "Lunar Return",        price: 120 },
   sinastri:     { name: "Sinastri Raporu",            price: 400 },
-  matrix:       { name: "Kader Matrisi Raporu",       price: 300 },
-  matrix_uyum:  { name: "Kader Matrisi Uyum Raporu",  price: 400 },
-  transit:      { name: "Transit Raporu",             price: 250 },
-  horary:       { name: "Soru Astrolojisi (Horary) Raporu", price: 350 },
-  astrokartografi: { name: "Astrokartografi — Dünyada Senin Yerin", price: 450 },
-  secim:        { name: "Seçim Astrolojisi — En Uygun Tarih", price: 450 },
-  iliski_haritasi: { name: "İlişki Haritası (Kompozit + Davison)", price: 400 },
-  kariyer:      { name: "Kariyer ve Meslek Haritası", price: 350 },
-  ask:          { name: "Aşk Haritası", price: 350 },
-  vedik:        { name: "Vedik Doğum Haritası", price: 350 },
-  progresyon:   { name: "Progresyon — Ruhsal Olgunlaşma Haritası", price: 300 },
-  karmik:       { name: "Karmik Harita", price: 300 },
-  numeroloji:   { name: "Kişisel Numeroloji Raporu", price: 250 },
+  matrix:       { name: "Hayatımda nerede tıkanıyorum?", ad: "Kader Matrisi",       price: 300 },
+  matrix_uyum:  { name: "Biz neden karşılaştık?", ad: "Kader Matrisi Uyum",  price: 400 },
+  transit:      { name: "Önümdeki 12 ayda beni ne bekliyor?", ad: "Transit Raporu",             price: 250 },
+  horary:       { name: "Aklımdaki şey olacak mı?", ad: "Soru Astrolojisi", price: 350 },
+  astrokartografi: { name: "Hangi şehirde yaşamalıyım?", ad: "Astrokartografi", price: 450 },
+  secim:        { name: "Nikâh için en uygun gün hangisi?", ad: "Seçim Astrolojisi", price: 450 },
+  iliski_haritasi: { name: "Bu ilişki nereye gidiyor?", ad: "İlişki Haritası", price: 400 },
+  kariyer:      { name: "Hangi işten para kazanırım?", ad: "Kariyer ve Meslek Haritası", price: 350 },
+  ask:          { name: "Kiminle, ne zaman karşılaşacağım?", ad: "Aşk Haritası", price: 350 },
+  vedik:        { name: "Bu dönem ne zaman bitecek?", ad: "Vedik Doğum Haritası", price: 350 },
+  progresyon:   { name: "Neden eskisi gibi değilim?", ad: "Progresyon", price: 300 },
+  karmik:       { name: "Bu hayata ne için geldim?", ad: "Karmik Harita", price: 300 },
+  numeroloji:   { name: "İsmim benim hakkımda ne söylüyor?", ad: "Kişisel Numeroloji", price: 250 },
   pusula_is:     { name: "İş Pusulası — Yapılacak İş ve Adım Adım Planı", price: 590 },
   pusula_ask:    { name: "Aşk Pusulası — İlişki Yol Planı", price: 590 },
   pusula_para:   { name: "Para Pusulası — Kazanç ve Birikim Planı", price: 590 },
@@ -357,7 +357,9 @@ const PUSULA_FORM = {
 const type = new URLSearchParams(location.search).get("type") || "natal";
 const info = REPORTS[type] || REPORTS.natal;
 const Y = YENI[type] || null;
-document.getElementById("reportName").textContent = info.name;
+const BARISMA = type === "horary" && new URLSearchParams(location.search).get("soru") === "barisma";
+document.getElementById("reportName").textContent = BARISMA ? "Barışır mıyız?" : info.name;
+if (info.ad) { const s = document.createElement("span"); s.className = "rad"; s.textContent = "(" + info.ad + ")"; document.getElementById("reportName").appendChild(s); }
 // ✦ NE ALIYORSUN: sayfa sayısı, içerik ve örnek; tanıtım sayfalarındaki ve llms.txt'deki bilgilerle AYNI olmalı.
 //    [en az sayfa, içerik, örnek PDF, tanıtım sayfası]
 const ICERIK = {
@@ -447,7 +449,9 @@ if (isHorary) {
   // Soru kutusunu göster
   document.getElementById("horaryBox").style.display="block";
   // Örnek soru çipleri
+  if (BARISMA) { document.getElementById("hKonu").value = "Aşk/İlişki"; document.getElementById("hSoru").value = "Eski sevgilimle barışır mıyız?"; }
   const ornekler = [
+    "Eski sevgilimle barışır mıyız?",
     "İş görüşmem olumlu sonuçlanır mı?",
     "Kaybettiğim yüzüğüm nerede, bulabilir miyim?",
     "A işini mi B işini mi kabul etmeliyim?",
