@@ -9,6 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
+          set +e
           K=https://astroyuvam-deneme.officialkoktensifa.workers.dev
           for T in https://astroyuvam.com $K; do for y in /iletisim /iletisim.html /menu.js /og/chatgpt-eklentisi.jpg /en/; do for s in identity br; do
             E=$(curl -s -o /dev/null -D - -H "Accept-Encoding: $s" $T$y | tr -d '\r' | grep -i '^etag:' | sed 's/^[^ ]* //')
