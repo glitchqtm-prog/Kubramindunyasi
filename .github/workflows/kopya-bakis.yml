@@ -1,0 +1,12 @@
+name: Kopya Hizli Bakis
+on:
+  push:
+    branches: [cf-deneme]
+    paths: [".github/workflows/kopya-bakis.yml"]
+permissions: { contents: read }
+jobs:
+  bak:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash .github/araclar/kopya-gercekad.sh

@@ -1,8 +1,10 @@
 name: Kopya Denemesi
 # Yalnız cf-deneme dalında çalışır. Canlı siteye hiçbir şey yazmaz.
 on:
+  workflow_dispatch:
   push:
     branches: [cf-deneme]
+    paths-ignore: [".github/workflows/kopya-bakis.yml", ".github/araclar/kopya-gercekad.sh"]
 permissions:
   contents: read
 env:
