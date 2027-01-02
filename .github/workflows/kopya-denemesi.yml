@@ -3,6 +3,7 @@ name: Kopya Denemesi
 on:
   push:
     branches: [cf-deneme]
+    paths-ignore: [".github/workflows/kopya-tr.yml", ".github/araclar/kopya-tr.py"]
 permissions:
   contents: read
 env:
