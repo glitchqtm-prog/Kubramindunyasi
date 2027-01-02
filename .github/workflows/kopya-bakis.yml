@@ -5,8 +5,28 @@ on:
     paths: [".github/workflows/kopya-bakis.yml"]
 permissions: { contents: read }
 jobs:
-  bak:
+  uygulama:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - run: bash .github/araclar/kopya-gercekad.sh
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: |
+          export YENI_IP=1; bash .github/araclar/kopya-ayna.sh
+          mkdir -p /tmp/n && cp .github/araclar/kopya-uygulama.mjs /tmp/n/ && cd /tmp/n
+          npm init -y >/dev/null && npm i --silent playwright && npx playwright install --with-deps chromium >/dev/null
+          node kopya-uygulama.mjs
+  araclar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: |
+          echo "127.0.0.1 www.googletagmanager.com www.google-analytics.com" | sudo tee -a /etc/hosts >/dev/null
+          export YENI_IP=1; bash .github/araclar/kopya-ayna.sh
+          mkdir -p /tmp/n && cp .github/araclar/kopya-araclar.mjs /tmp/n/ && cd /tmp/n
+          npm init -y >/dev/null && npm i --silent playwright && npx playwright install --with-deps chromium >/dev/null
+          node kopya-araclar.mjs

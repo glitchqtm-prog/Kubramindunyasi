@@ -41,7 +41,7 @@ const doldur = () => {
     else set(e, k ? "Ayşe" : "Ümit");
   }
 };
-const b = await chromium.launch(); let kotu = 0;
+const b = await chromium.launch(process.env.YENI_IP ? { args: [`--host-resolver-rules=MAP astroyuvam.com:443 127.0.0.1:8443`] } : {}); let kotu = 0;
 async function dene([yol, dugme, beklenen]) {
   const c = await b.newContext({ serviceWorkers: "block", viewport: { width: 390, height: 844 }, locale: yol.startsWith("/en/") ? "en-US" : "tr-TR", timezoneId: "Europe/Istanbul" });
   if (process.env.KOPYA) await c.route("https://astroyuvam.com/**", async r => { const q = r.request(); try { await r.fulfill({ response: await r.fetch({ url: q.url().replace("https://astroyuvam.com", process.env.KOPYA), maxRedirects: 5 }) }); } catch (e) { await r.abort(); } });

@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [cf-deneme]
-    paths-ignore: [".github/workflows/kopya-bakis.yml", ".github/araclar/kopya-gercekad.sh"]
+    paths-ignore: [".github/workflows/kopya-bakis.yml", ".github/araclar/**"]
 permissions:
   contents: read
 env:
