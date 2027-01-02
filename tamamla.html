@@ -152,7 +152,7 @@ function secimiKur(L){
     b.onclick = () => { secim = x.id; msg("",""); f.querySelectorAll(".kisi").forEach(y => y.setAttribute("aria-pressed", String(y === b))); };
     f.appendChild(b);
   });
-  const h = document.createElement("div"); h.className = "hint"; h.textContent = "Aradığın kişi burada yoksa ya da bir bilgi yanlışsa astroyuvam@gmail.com adresine yaz, birlikte düzeltelim."; f.appendChild(h);
+  const h = document.createElement("div"); h.className = "hint"; h.textContent = "Aradığın kişi burada yoksa ya da bir bilgi yanlışsa info@astroyuvam.com adresine yaz, birlikte düzeltelim."; f.appendChild(h);
   f.style.display = "block"; go.style.display = "block";
 }
 
@@ -210,7 +210,7 @@ async function baslat(){
   if(!token){
     document.getElementById("lead").textContent = "";
     document.getElementById("baslik").textContent = "Bağlantı Geçersiz";
-    return msg("Bu bağlantı eksik görünüyor. Lütfen sana gönderdiğimiz e-postadaki bağlantıyı kullan ya da astroyuvam@gmail.com'a yaz.","err");
+    return msg("Bu bağlantı eksik görünüyor. Lütfen sana gönderdiğimiz e-postadaki bağlantıyı kullan ya da info@astroyuvam.com'a yaz.","err");
   }
   // token'ı doğrula + rapor adını al (mümkünse); başarısızsa yine de type varsa formu kur
   try{
@@ -232,7 +232,7 @@ async function baslat(){
       } else {
         document.getElementById("baslik").textContent = "Bağlantı Geçersiz";
         document.getElementById("lead").textContent = "";
-        return msg("Bu bağlantının süresi dolmuş olabilir (7 gün). Lütfen astroyuvam@gmail.com'a yaz, hemen yardımcı olalım.","err");
+        return msg("Bu bağlantının süresi dolmuş olabilir (7 gün). Lütfen info@astroyuvam.com'a yaz, hemen yardımcı olalım.","err");
       }
     }
   }catch(e){ /* sunucu uykudaysa: type URL'de olduğu için yine de devam et */ }
@@ -240,7 +240,7 @@ async function baslat(){
   if(!type || !RAPOR_ADI[type]){
     document.getElementById("baslik").textContent = "Bağlantı Geçersiz";
     document.getElementById("lead").textContent = "";
-    return msg("Rapor türü belirlenemedi. Lütfen astroyuvam@gmail.com'a yaz.","err");
+    return msg("Rapor türü belirlenemedi. Lütfen info@astroyuvam.com'a yaz.","err");
   }
   document.getElementById("baslik").textContent = RAPOR_ADI[type] + " Raporun";
   document.getElementById("lead").textContent = "Ödemen bize ulaştı ✦ Raporu hazırlayabilmemiz için birkaç bilgini girmen yeterli.";

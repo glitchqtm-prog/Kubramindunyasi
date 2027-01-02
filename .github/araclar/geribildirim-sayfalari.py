@@ -67,8 +67,8 @@ def sayfa(ad,baslik,aciklama,ld,govde,ek_stil="",robots=None,en=None):
 sayfa("iletisim","Bize Yaz: İletişim ve Müşteri Desteği | Astro Yuvam",
  "Siparişinle ilgili bir sorun mu var, hangi raporu alacağına mı karar veremedin? Mesajını bırak, Astro Yuvam e-postana cevap versin.",
  {"@context":"https://schema.org","@type":"ContactPage","name":"Bize Yaz","url":"https://astroyuvam.com/iletisim","inLanguage":"tr-TR",
-  "mainEntity":{"@type":"Organization","@id":"https://astroyuvam.com/#org","name":"Astro Yuvam","url":"https://astroyuvam.com/","email":"astroyuvam@gmail.com",
-  "contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"astroyuvam@gmail.com","url":"https://astroyuvam.com/iletisim","availableLanguage":["tr"]}}},
+  "mainEntity":{"@type":"Organization","@id":"https://astroyuvam.com/#org","name":"Astro Yuvam","url":"https://astroyuvam.com/","email":"info@astroyuvam.com",
+  "contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"info@astroyuvam.com","url":"https://astroyuvam.com/iletisim","availableLanguage":["tr"]}}},
 """<article class="wrap">
   <p class="kicker">İletişim</p>
   <h1>Bize yaz</h1>
@@ -95,7 +95,7 @@ sayfa("iletisim","Bize Yaz: İletişim ve Müşteri Desteği | Astro Yuvam",
     <details><summary>Hangi raporu alacağımı bilmiyorum</summary><p><a href="/fiyatlar">Rapor fiyatları</a> sayfasında bütün raporlar ve örnekleri var. İstersen sağ alttaki Asterna'ya aklındaki konuyu anlat, sana uygun olanı birlikte bulun.</p></details>
     <details><summary>Bilgilerimin silinmesini istiyorum</summary><p>Konuyu "Diğer" seçip yazman yeterli. Haklarının tamamı <a href="/gizlilik-kvkk">Gizlilik ve KVKK</a> metninde.</p></details>
   </div>
-  <p class="kucuk" style="margin-top:30px">Formu kullanmak istemezsen: <a href="mailto:astroyuvam@gmail.com">astroyuvam@gmail.com</a></p>
+  <p class="kucuk" style="margin-top:30px">Formu kullanmak istemezsen: <a href="mailto:info@astroyuvam.com">info@astroyuvam.com</a></p>
 </article>
 <script>
 (function(){
